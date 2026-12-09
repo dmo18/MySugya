@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-11-19. Version: 15.603.
+Updated: 2026-12-08. Version: 15.604.
 
 ## Done
 
@@ -40,6 +40,25 @@ Updated: 2026-11-19. Version: 15.603.
 Run total including safety work: about 1,712k, plus the 2b first
 pass, whose usage was lost in a container restart.
 
+Cost check (2026-12-08, from the run transcript):
+
+- The table adds up: 335k + 963k + 239k = 1,537k. Six of the eight
+  second-pass rounds are confirmed at 132k, 133k, 133k, 140k, 137k
+  and 98k (773k); rounds 3 and 7 left no token record, so their
+  190k share is inferred from the total.
+- The unit is the size each helper agent's context had reached when
+  it finished, not tokens processed. A helper that is resumed or
+  runs many steps re-reads its context on every step, so the real
+  processing (and spend) is several times higher. Treat 1.54M as a
+  floor, not a cost.
+- The final audit was one helper resumed three times; its 239k is
+  the last reading, not a sum, so it was not double counted.
+- Straight-line projection for the other 171 daf at the 2a rate:
+  about 263M by this measure. Not a reliable forecast: 2a included
+  four rounds spent before the checklist existed. 2b is the first
+  measured daf under the checklist, and from now on the run also
+  records the session's own spend before and after each daf.
+
 Why 2a cost so much: the acceptance standard was only fixed at
 round 5. Rounds 1 to 4 chased reviewer-to-reviewer differences.
 After the checklist existed, each review round found less and the
@@ -73,6 +92,7 @@ record converged.
 | 2a topic 6 keeps its line range (ends at line 38) | 136 daf leave trailing lines unowned; a one-daf change would break that convention |
 | Nothing beyond the page | Owner decision, 2026-11-19 |
 | Up to 4 repair rounds per daf while improving | Owner decision, 2026-11-19 |
+| Code license: all rights reserved (notice in README) | Owner decision, 2026-12-09 |
 
 ## Known issues
 
@@ -88,12 +108,21 @@ Source check against live Sefaria on 2026-11-19:
 - 2a English Rashi helper text (protected layer) overstates the
   Hebrew Rashi in places ("signals to all", "formally"). Reported
   by a reviewer; not changed.
-- `modules/yoma/source_store.js` records 2a topic 2 as ending at
-  Vilna line 13; the learning record says 14 and the Hebrew supports
-  14. Reported by a reviewer; not changed.
+- `modules/yoma/source_store.js` (a retired file the app does not
+  load) says 2a topic 2 ends at line 13; the live learning record
+  says 14. Checked 2026-12-08: certification fingerprints and the app
+  take line ranges only from the learning record, so this has no
+  effect. Left as is
+  (protected file, no benefit in editing it).
 - `scripts/rabbi_cron_trigger.js` is excluded from lint because it
   is a function body, not a standalone file.
-- PR #663 (old 18b attempt) is still open and untouched.
+- PR #663 (old 18b attempt) closed 2026-12-08 by owner decision; 18b
+  will be redone fresh in order.
+- 24b Hebrew and 54b English could not be re-checked on 2026-12-08:
+  this cloud environment cannot reach sefaria.org.
+- Fixed 2026-12-08: a pull request's checks could cancel a GitHub
+  Pages publish already running from `main`. Pull request runs now
+  have their own concurrency group.
 
 ## Open security findings
 
