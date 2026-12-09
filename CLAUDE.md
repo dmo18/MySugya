@@ -83,6 +83,7 @@ MySugya/
     browser/yoma-smoke.spec.js          Playwright Yoma browser smoke test
     browser/runtime-guards.spec.js      Playwright runtime guard smoke test
     browser/rashi-association.spec.js   Playwright linked-association rendering spec, module-aware
+    browser/daf-features.spec.js        Playwright reader feature spec
     fixtures/modules/demotractate/      Phase 3 synthetic replication-proof fixture module (never real content)
   docs/
     semantic-self-heal.md       Mandatory semantic certification protocol
@@ -246,11 +247,12 @@ This builds `dist/`, serves it locally, checks the production bundle, verifies t
 npm run test:browser
 ```
 
-Three Playwright specs run:
+Four Playwright specs run:
 
 - `tests/browser/yoma-smoke.spec.js` - Yoma 2a rendering, Rashi display, previous navigation, mobile overflow, dark mode.
 - `tests/browser/runtime-guards.spec.js` - Landing page featured preview load, unknown module fallback to landing, invalid daf fallback to first daf, clipboard rejection caught without crash.
 - `tests/browser/rashi-association.spec.js` - Rashi linked-association rendering (the only renderer): every declared `linkedGemaraLineIds` association renders under exactly its declared targets with exact text, multi-link comments appear under every target, authorized boundary entries render nowhere, and a leftover `?rashiAssoc` value of any kind (including the retired `legacy`) is ignored and still renders linked. Scope defaults to daf 2a; the sharded workflow runs it across all 173 daf.
+- `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot.
 
 Node unit tests run by `npm test` (not Playwright): `tests/unit/rashi-association.test.mjs` and `tests/unit/rashi-browser-shards.test.mjs`.
 

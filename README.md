@@ -3,7 +3,7 @@
 A React-based web application for studying the Talmud with rich enrichment, literal translations, and Vilna edition reference markers.
 
 **Current Version:** see `VERSION`  
-**Status:** Production-ready app shell with frozen Yoma corpus
+**Status:** Beta. The app shell is production-ready and all 173 daf of Yoma are live. Yoma's learning notes are being re-verified from the Hebrew source, daf by daf; see `docs/STATUS.md` for how far that has reached.
 
 ---
 
@@ -88,10 +88,10 @@ MySugya/
     sync_version.py             Version sync from VERSION
     build/react-shim.js         React injection for esbuild
   modules/
-    yoma/                       Yoma module, 173 daf, frozen corpus
+    yoma/                       Yoma module, 173 daf, protected content
       learning_data.js          Runtime data, generated, canonical data payload
       source_store.js           Retired transitional source store
-      assets/                   Frozen enrichment and layout data
+      assets/                   Protected enrichment and layout data
       scripts/                  Build and validation tools
   tests/
     smoke/render_check.py               Production build smoke test
@@ -100,6 +100,7 @@ MySugya/
     browser/yoma-smoke.spec.js          Playwright Yoma browser smoke test
     browser/runtime-guards.spec.js      Playwright runtime guard smoke test
     browser/rashi-association.spec.js   Playwright linked-association rendering spec
+    browser/daf-features.spec.js        Playwright reader feature spec
   githooks/
     pre-commit                  Version sync plus smoke tests
   shared/
@@ -116,7 +117,7 @@ MySugya/
 
 ### Yoma
 
-- **Corpus Status:** Frozen baseline, do not modify learning content without explicit approval
+- **Corpus Status:** Scope is fixed (173 daf, 492 sugyot). Learning content is protected and is being re-certified from the source; it is not semantically frozen until `validate_semantic_certification.py --strict` passes 492/492
 - **Current App Version:** see `VERSION`
 - **Daf Range:** 2a-88a, 173 daf
 - **Sugyot:** 492
@@ -127,7 +128,7 @@ Do not hand-edit these files unless explicitly approved:
 
 - `learning_data.js`, generated runtime data
 - `source_store.js`, retired transitional source store
-- `assets/`, frozen enrichment and layout data
+- `assets/`, protected enrichment and layout data
 
 ---
 
@@ -175,11 +176,12 @@ This builds `dist/`, serves it locally, verifies the production bundle, checks t
 npm run test:browser
 ```
 
-Three Playwright specs run against built `dist/`:
+Four Playwright specs run against built `dist/`:
 
 - `tests/browser/yoma-smoke.spec.js` - Yoma 2a rendering, Rashi, navigation, mobile overflow, dark mode.
 - `tests/browser/runtime-guards.spec.js` - Landing page featured preview load, unknown module fallback, invalid daf fallback, clipboard rejection handled silently.
 - `tests/browser/rashi-association.spec.js` - Rashi linked-association rendering (the only renderer): every declared `linkedGemaraLineIds` association renders under exactly its declared targets with exact text, multi-link comments appear under every target, authorized boundary entries render nowhere, and a leftover `?rashiAssoc` value of any kind (including the retired `legacy`) is ignored and still renders linked.
+- `tests/browser/daf-features.spec.js` - Reader features: daf header with overview, bookmark and mark complete; sugya timeline, pip dots and bottom dock labels; shared sugya links; quiz with hidden answers; bottom line, common mistakes and related sugyot.
 
 Node unit tests (run by `npm test`, not Playwright): `tests/unit/rashi-association.test.mjs` (grouping plus renderer selection) and `tests/unit/rashi-browser-shards.test.mjs` (shard slicing, merging, artifact validation).
 
@@ -285,7 +287,7 @@ python3 scripts/fetch_literal_en.py --range 31a 60b --skip-existing
 
 ### Add a Single Sugya
 
-The Yoma corpus is frozen. Only modify Yoma learning assets with explicit approval. If approved, edit `modules/yoma/assets/learning/yoma/<daf>.learning.json`, rebuild, validate, sync version, and commit.
+Yoma learning content is protected. Only modify Yoma learning assets with explicit approval or through the source-first recertification campaign. If approved, edit `modules/yoma/assets/learning/yoma/<daf>.learning.json`, rebuild, validate, sync version, and commit.
 
 ### Deploy to Production
 
@@ -300,7 +302,7 @@ everything open, paused, deferred, or operator-owned. Then, for live numbers:
 cat VERSION                                    # canonical platform version
 grep DATA_VERSION modules/yoma/learning_data.js # data-layer version (independent)
 npm test                                       # unit + smoke suite
-npm run test:browser                           # three Playwright specs
+npm run test:browser                           # four Playwright specs
 npm run validate:offline:yoma                  # all offline Yoma gates
 npm run audit:rashi-association:yoma -- --exhaustive-corpus  # 0 broken / 0 cross-daf
 npm run audit:rashi:semantic:yoma              # advisory semantic report

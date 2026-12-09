@@ -2570,7 +2570,8 @@ function LandingPage() {
           </div>
           <p className="landing-beta-note">
             <span className="lbn-pill">Beta</span>
-            Yoma is complete and live. More masechtot are being added - this is an
+            All of Yoma is live. Its learning notes are being re-checked against the
+            Hebrew source, page by page, and more masechtot are on the way. This is an
             early, evolving release.
             <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
               How it works
@@ -2661,9 +2662,9 @@ function LandingPage() {
             {[
               { ic: "§",   he: false, t: "Sugya structure",            d: "Each daf split into labeled discussion units. Navigate by topic, not just by line." },
               { ic: "א",   he: false, t: "Interlinear Hebrew-English", d: "Full nekudot with Sefaria-sourced English. Toggle vowel marks anytime." },
-              { ic: "↯",   he: false, t: "Argument flow",              d: "Question, proof, objection, resolution - mapped for every sugya." },
+              { ic: "↯",   he: false, t: "Argument flow",              d: "Question, proof, objection, resolution - mapped for every sugya, with a quiz and common mistakes to check yourself." },
               { ic: "רש\"י", he: true, t: "Rashi commentary",          d: "All Rashi lines, shown inline with the gemara, with Vilna references and English helpers." },
-              { ic: "מ",   he: false, t: "Glossary per daf",           d: "Aramaic and Hebrew key terms defined in context, in plain language." },
+              { ic: "מ",   he: false, t: "Daf glossaries",             d: "Aramaic and Hebrew key terms defined in context, in plain language, on the pages that have them." },
               { ic: "★",   he: false, t: "Progress tracking",          d: "Bookmark, mark complete, and resume exactly where you left off - stored on your device." },
             ].map(f => (
               <div className="lf-item" key={f.t}>
