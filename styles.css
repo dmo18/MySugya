@@ -2779,3 +2779,8 @@ html.on-landing, html.on-landing body {
 .shas-cell-live:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px var(--accent), 0 10px 22px -10px color-mix(in oklab, var(--accent) 70%, transparent); }
 .shas-cell-live .shas-cell-he { font-family: var(--ff-hebrew); font-size: 0.95rem; color: var(--accent); font-weight: 700; }
 .shas-cell-live .shas-cell-en { color: var(--ink); font-weight: 600; }
+.line-en .src-flag.en-corrected {
+  color: #3d6a9e;
+  background: rgba(61, 106, 158, 0.10);
+  cursor: help;
+}

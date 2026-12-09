@@ -31,6 +31,7 @@ ROOT = Path(__file__).parent.parent
 SOURCE_JS    = ROOT / "source_store.js"    # transitional source store (see module docstring)
 OUT_JS       = ROOT / "learning_data.js"
 LEARN_DIR    = ROOT / "assets" / "learning" / "yoma"
+EN_CORRECTIONS_JSON = ROOT / "assets" / "en_corrections.json"  # owner-approved English corrections
 TALMUDDEV_DIR = ROOT / "assets" / "talmuddev"
 
 ENRICHED = ["2a", "2b", "3a", "3b", "4a", "4b", "5a", "5b", "6a", "6b", "7a", "7b", "8a", "8b", "9a", "9b", "10a", "10b", "11a", "11b", "12a", "12b", "13a", "13b", "14a", "14b", "15a", "15b", "16a", "16b", "17a", "17b", "18a", "18b", "19a", "19b", "20a", "20b", "21a", "21b", "22a", "22b", "23a", "23b", "24a", "24b", "25a", "25b", "26a", "26b", "27a", "27b", "28a", "28b", "29a", "29b", "30a", "30b", "31a", "31b", "32a", "32b", "33a", "33b", "34a", "34b", "35a", "35b", "36a", "36b", "37a", "37b", "38a", "38b", "39a", "39b", "40a", "40b", "41a", "41b", "42a", "42b", "43a", "43b", "44a", "44b", "45a", "45b", "46a", "46b", "47a", "47b", "48a", "48b", "49a", "49b", "50a", "50b", "51a", "51b", "52a", "52b", "53a", "53b", "54a", "54b", "55a", "55b", "56a", "56b", "57a", "57b", "58a", "58b", "59a", "59b", "60a", "60b", "61a", "61b", "62a", "62b", "63a", "63b", "64a", "64b", "65a", "65b", "66a", "66b", "67a", "67b", "68a", "68b", "69a", "69b", "70a", "70b", "71a", "71b", "72a", "72b", "73a", "73b", "74a", "74b", "75a", "75b", "76a", "76b", "77a", "77b", "78a", "78b", "79a", "79b", "80a", "80b", "81a", "81b", "82a", "82b", "83a", "83b", "84a", "84b", "85a", "85b", "86a", "86b", "87a", "87b", "88a"]  # daf rebuilt from the learning enrichment layer
@@ -338,6 +339,50 @@ def slice_between(text, start_token, end_token):
     return text[s:e + len(end_token)]
 
 
+def load_en_corrections(built_daf_content: str) -> dict:
+    """Owner-approved corrections to the Sefaria English of single Gemara lines.
+
+    assets/en_corrections.json lists each corrected line with Sefaria's exact
+    English (sefariaEn) and our corrected English (en). source_store.js and the
+    line objects keep Sefaria's text verbatim; the app shows the correction on
+    top of it, marked as ours. If Sefaria's text for a listed line changes, the
+    entry is stale and the build fails so the correction is reviewed again.
+    """
+    if not EN_CORRECTIONS_JSON.exists():
+        return {}
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from _js_parser import iter_line_object_spans, extract_string_field
+    doc = json.loads(EN_CORRECTIONS_JSON.read_text(encoding="utf-8"))
+    live = {}
+    for a, b in iter_line_object_spans(built_daf_content):
+        block = built_daf_content[a:b]
+        try:
+            live[extract_string_field(block, "id")] = extract_string_field(block, "en")
+        except ValueError:
+            continue
+    out = {}
+    problems = []
+    for c in doc.get("corrections", []):
+        lid = c.get("lineId")
+        for key in ("lineId", "sefariaEn", "en", "reason", "approval"):
+            if not c.get(key):
+                problems.append(f"{lid}: missing {key}")
+        if len(c.get("sources") or []) < 2:
+            problems.append(f"{lid}: needs at least 2 outside sources")
+        if lid in out:
+            problems.append(f"{lid}: listed twice")
+        if lid not in live:
+            problems.append(f"{lid}: no such Gemara line")
+        elif live[lid] != c.get("sefariaEn"):
+            problems.append(f"{lid}: stale, Sefaria English for this line changed; review the correction again")
+        if c.get("en") == c.get("sefariaEn"):
+            problems.append(f"{lid}: correction equals Sefaria's text")
+        out[lid] = {"sefariaEn": c.get("sefariaEn"), "en": c.get("en"), "reason": c.get("reason")}
+    if problems:
+        raise SystemExit("en_corrections.json invalid:\n  " + "\n  ".join(problems))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", help="set DATA_VERSION (else preserve current)")
@@ -425,6 +470,9 @@ def main():
     out.append('const LEARNING_DATA_VERSION = DATA_VERSION;')
     out.append("const TRACTATE_META = " + js(meta, indent=0) + ";")
     out.append("TRACTATE_META.dataVersion = DATA_VERSION;  // always mirrors DATA_VERSION - never a stale literal")
+    en_corrections = load_en_corrections("".join(rebuilt))
+    if en_corrections:
+        out.append("TRACTATE_META.enCorrections = " + json.dumps(en_corrections, ensure_ascii=False, indent=2) + ";  // owner-approved, see assets/en_corrections.json")
     out.append(perek_index_block)
     out.append("")
     out.append(di_comment + daf_index_block)
