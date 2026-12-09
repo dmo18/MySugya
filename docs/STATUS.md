@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-09. Version: 15.606.
+Updated: 2026-12-09. Version: 15.607.
 
 ## Done
 
@@ -160,7 +160,7 @@ Source check against live Sefaria on 2026-11-19:
 
 - Critical or high: none.
 - Resolved: Cloudways publish now runs tests first and cannot
-  overlap with another publish run. Since 15.606 it runs only when
+  overlap with another publish run. Since 15.607 it runs only when
   started by hand, so a merge to `main` no longer force pushes the
   `cloudways` branch.
 - Info: ESLint 9 is marked deprecated by npm. Plan a move to
