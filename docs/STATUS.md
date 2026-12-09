@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-09. Version: 15.609.
+Updated: 2026-12-09. Version: 15.610.
 
 ## Done
 
@@ -135,9 +135,10 @@ Source check against live Sefaria, re-run 2026-12-09:
 - Fixed at 15.609 (owner approved 2026-12-09): 24b Gemara Hebrew
   line l26 had an extra comma after "וְהַמְמַצֶּה" that no Sefaria
   version has. 24b now matches Sefaria exactly.
-- 54b English line l13 is missing "i.e., from Zion the beauty of
-  the world was perfected" after Psalms 50:2. Owner approved the
-  fix 2026-12-09; it lands in the next PR.
+- Fixed at 15.610 (owner approved 2026-12-09): 54b English line
+  l13 was missing "i.e., from Zion the beauty of the world was
+  perfected" after Psalms 50:2; literal layer refreshed. 54b now
+  matches Sefaria exactly.
 - 2a English Rashi helper text (protected layer) overstates the
   Hebrew Rashi in places ("signals to all", "formally"). Reported
   by a reviewer; not changed.
