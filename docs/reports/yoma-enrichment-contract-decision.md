@@ -205,6 +205,37 @@ Every legacy key maps onto a canonical key with no discarded information.
 Legacy keys `name`, `description` and `desc` are transitional inputs only and
 must not survive migration.
 
+## 7. relatedSugyot (addendum, 2026-12-09)
+
+**Canonical shape:**
+
+```
+{ daf: string, sugyaId: string, reason?: string }
+```
+
+The corpus carried two shapes side by side: 275 bare id strings across 76 daf,
+and objects of the form `{ sugyaId, daf, reason }`, while `shared/schema_map.js`
+still declared `string[]`. The object form is canonical because it is the only
+one that can carry a `reason`, and the app already renders both.
+
+**Rules** (`validate_enrichment_contracts.py`): `relatedSugyot_not_list`,
+`relatedSugyot_legacy_string_id`, `relatedSugyot_bad_shape` (unknown keys, or a
+blank `reason`), `relatedSugyot_unresolved_id`, `relatedSugyot_daf_mismatch`,
+`relatedSugyot_self_reference`, `relatedSugyot_duplicate`. Existing legacy
+strings are frozen in the baseline; new strings are new debt.
+
+**Migration:** the `related-sugyot` kind of `enrichment-schema-migration`.
+`scripts/apply_related_sugyot_migration.py` turns each resolving string id into
+`{ daf, sugyaId }` with the daf taken from the id itself. It never invents a
+`reason` and never touches an id that does not resolve. Because this is a
+representation change only, `validate_semantic_certification.py` treats it as a
+schema migration: the semantic payload is compared after canonicalizing both
+sides, and `scripts/migrate_enrichment_schema_certifications.py` rebinds
+certified records, mapping each old `relatedSugyot[i]` path onto the new
+`relatedSugyot[i].daf` and `relatedSugyot[i].sugyaId` paths. A resolving
+`sugyaId`, and a `daf` equal to that sugya's daf, are STRUCTURAL pointer paths;
+`reason` stays SEMANTIC.
+
 ## Validators
 
 `scripts/validate_enrichment_contracts.py` (generic, `--module`) enforces all
