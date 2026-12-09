@@ -49,7 +49,8 @@ Updated: 2026-12-09. Version: 15.627.
   397 topics have no certificate.
 - Source flags from the outside check (not changed): 9b line 1 reads
   שהו where Sefaria has ששהו; 10a line 44 (רבא) versus Rabbah;
-  stray markers on 6a (line 29 [ג], Rashi 053 א]); Sefaria-derived
+  the 6a markers (line 29 [ג], Rashi 053 א]) were checked against the
+  printed Vilna page and are genuine note anchors, so no change; Sefaria-derived
   English errors on 2a, 3a, 3b, 4a, 5b, 8b; literal English carrying
   next-amud text on 6a, 10b; and Rashi helper English errors on most
   amudim. Full list in the external reports.

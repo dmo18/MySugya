@@ -103,13 +103,13 @@ Against Sefaria Rashi (Vilna Edition): 99.7% agreement, 2 differences.
 | Where | Ours | Sefaria | Third party | Verdict |
 |---|---|---|---|---|
 | gemara he, before טבילתן ביום (l28) | ג (raw daftext/talmuddev: חייבי טבילות [ג] טבילתן) | absent | Mechon Mamre absent | tool artifact, fine |
-| rashi he, rashi-yoma-006a-053 | ואח"כ מטמאה את בועלה א] מעת לעת | ואח"כ מטמאה את בועלה מעת לעת |  | FLAG_FOR_OWNER |
+| rashi he, rashi-yoma-006a-053 | ואח"כ מטמאה את בועלה א] מעת לעת | ואח"כ מטמאה את בועלה מעת לעת | Wikisource omits it too; the Vilna page scan (e-daf.com, Yoma 6a) prints [א] here | genuine Vilna note anchor, fine (see resolution below) |
 | gemara he, l02/l06/l08/l18 | ואחכ, קמל, כדקאמרי, עכ, דרע (abbreviations) | ואחר כך, קא משמע לן, כדקאמרינן, עד כאן, דרבי עקיבא | Mechon Mamre uses the same abbreviations as ours | edition variant, fine |
 | dafyomiOutlineQuotes insert at start and after אלא | (not present) | (not present) | outline quotes from 5b and 6b | tool artifact, fine |
 
 ### Reader summary
 
-The Gemara Hebrew matches Mechon Mamre and Sefaria apart from abbreviations and a Vilna note marker. The Gemara English and the write-ups (daf summary, three sugyot, argumentFlow, glossary) follow the Hebrew and agree with Soncino and the Kollel outline on speakers, order, and the open ending at ela. The faults are in the Rashi helper English: line 48 renders the euphemism שמש as sunset, lines 57-58 move Rav Shimi's and Rabbi Zeira's timing by a day (service 'on the eve of Yom Kippur'), line 31-32 misreads על כרחך, and line 63 invents a 6b explanation for a one-word catchword. Soncino's own body text swaps day and night in the l28 baraita; ours is right. A stray א] marker sits in Rashi Hebrew line 53, and the l35 en_lit carries 6b words.
+The Gemara Hebrew matches Mechon Mamre and Sefaria apart from abbreviations and a Vilna note marker. The Gemara English and the write-ups (daf summary, three sugyot, argumentFlow, glossary) follow the Hebrew and agree with Soncino and the Kollel outline on speakers, order, and the open ending at ela. The faults are in the Rashi helper English: line 48 renders the euphemism שמש as sunset, lines 57-58 move Rav Shimi's and Rabbi Zeira's timing by a day (service 'on the eve of Yom Kippur'), line 31-32 misreads על כרחך, and line 63 invents a 6b explanation for a one-word catchword. Soncino's own body text swaps day and night in the l28 baraita; ours is right. The א] in Rashi Hebrew line 53 is a genuine Vilna note anchor, not a stray (resolved 2026-12-09, below), and the l35 en_lit carries 6b words.
 
 ## Sources
 
@@ -135,3 +135,14 @@ The Gemara Hebrew matches Mechon Mamre and Sefaria apart from abbreviations and 
 - Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.
 - The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.
 - FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page).
+
+### Resolution of the Rashi line 53 marker (2026-12-09)
+
+The outside check flagged `א]` in rashi-yoma-006a-053 because Sefaria has no marker there. It was held until more sources could be read. Result:
+
+- Sefaria (Vilna Edition, NLI scan source): no marker. Sefaria drops all printed note anchors.
+- Hebrew Wikisource, page יומא ו א: no marker. Wikisource keeps only some Gemara anchors (it has the (ג) before טבילתן ביום) and none in Rashi.
+- The printed Vilna page itself (e-daf.com scan of Yoma 6a): Rashi ד"ה אלא באחר אחר reads ואח"כ מטמאה את בועלה [א] מעת לעת. The matching gloss sits in the outer margin under הגהות מהר"ב רנשבורג: "[א] ברש"י ד"ה אלא באחר אחר וכו' ואח"כ מטמאה את בועלה, נ"ב ר"ל משום מגע ...".
+
+So the marker is the Vilna anchor for Rabbi Bezalel Ranschburg's gloss, not a typo. The two text sites omit it because they omit note anchors in general, not because the print differs. The same `X]` anchor form appears in the Rashi of about 70 other Yoma daf in this repository. No source change was made. The Gemara `[ג]` on line 28 is likewise printed on the Vilna page.
+
