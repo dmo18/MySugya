@@ -19557,7 +19557,7 @@ const DAF_CONTENT = {
         daf: "9a",
         vilnaLine: 18,
         he: "ששהו",
-        en: "That they delayed",
+        en: "'That they delayed' - the comment breaks off here at the end of the amud and continues on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
