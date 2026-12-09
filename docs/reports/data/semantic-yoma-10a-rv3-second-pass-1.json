@@ -1,0 +1,78 @@
+{
+ "reviewId": "rv3-second1-10a",
+ "reviewerContextId": "rv3-ctx-second1-10a-f40c4c57fb9e8872",
+ "daf": "10a",
+ "sourceFirst": true,
+ "method": "Read all 48 Hebrew Gemara lines of 10a (talmuddev lines), all 35 Hebrew Rashi lines, and the tail of 9b for context; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Segment ownership checked against learning_data.js; validate_source_refs.py --strict --daf 10a: 22 OK, 0 defects. argumentFlow types checked against shared/argument_step_taxonomy.json; takeaway types against shared/schema_map.js.",
+ "independentSourceFlow": [
+  "L1-2: End of the 9b statement (R. Yochanan to R\"A/Resh Lakish): even though God enlarges Yefet, the Shechina rests only in the tents of Shem (Rashi: Persians built the Second Temple, but the Shechina rests only in the First Temple built by Shlomo, of Shem's seed).",
+  "L2-9: How do we know Persians are from Yefet? Gen 10:2 lists Yefet's sons; Gomer=Germamya, Magog=Kandia, Madai=Macedonia, Yavan literal, Tuval=Beit Unyaki, Meshech=Musia; Tiras disputed (R. Simai or R. Simon vs Rabbanan): Beit Trayki or Persia; Rav Yosef taught Tiras=Persia.",
+  "L10-12: 'Savtah and Raamah and Savtecha': Rav Yosef taught inner Sakistan and outer Sakistan, 100 parsa between them, circumference 1000 parsa (Rashi: refers to Savtah and Savtecha, whose names are alike).",
+  "L12-15: Bavel literal, Erech=Orichut, Akkad=Baskar, Kalneh=Nufar Ninfi.",
+  "L15-25: 'From that land went out Asshur' (Rashi: so as not to be in the counsel of the dispersion generation): Rav Yosef: Asshur=Silak; Nineveh literal, Rechovot Ir=Perat deMeishan, Kalach=Perat deBorsif, Resen=Aktisfon; 'the great city' is Nineveh from Jonah 3:3.",
+  "L25-28: Achiman, Sheshai, Talmai children of Anak: most skilled, makes land pits, makes furrows; (Rashi deletes 'davar acher') built Anat, Alush, Talbush; Anak = necklace the sun with their height. Rashi: cited since he was expounding names.",
+  "L28-34: R. Yehoshua ben Levi in Rabbi's name: Rome falls to Persia (Jer 'tze'irei hatzon'); Rabba bar Ulla objects (Daniel ram=Media/Persia, but say Yavan); a sage answers R. Chaviva bar Surmaki: youngest of the brothers, Tiras=Persia per Rav Yosef.",
+  "L34-37: Rabba bar bar Chana / R. Yochanan / R. Yehuda b. R. Ilai: kal vachomer from the two Temples, Rome falls to Persia.",
+  "L37-41: Rav: Persia falls to Rome; Rav Kahana and Rav Assi: builders into destroyers' hands? Rav: yes, King's decree; alt version: they too destroy synagogues. Baraita supports with both reasons; 'for Rav Yehuda said Rav said' son of David not before Rome spreads over the whole world nine months (Micah 5:2).",
+  "L41-48: Baraita: no Temple chamber had a mezuza except Parhedrin (residence for HP); R. Yehuda: other chambers had residences without mezuza (Rashi: for Temple guards); Parhedrin's was a decree (Rashi: explained later, lest they say HP is imprisoned). Rava: R. Yehuda holds a house not made for summer and winter is not a house (Rashi: mezuza needs significant house). Abaye: Amos 3:15 winter/summer house; answer: called so with qualifier, not plain house. Abaye: festival sukkah, R. Yehuda obligates in eruv, mezuza, maaser; eruv and mezuza could be rabbinic, maaser? 'Dilma' - amud ends."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 1-28, s02 28-41, s03 41-48 match the topic transitions; shared lines 28 and 41 are correctly split by segment start (l28, l41). All sourceRefs resolve to the owning segment (validate_source_refs 22/22 OK).",
+ "dafSummaryVerdict": "VERIFIED (one advisory)",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-010a-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[0].display.shortSummary",
+     "checklistItem": 8,
+     "current": "Rav Yosef also taught that Savtah, Raamah and Savtecha are inner and outer Sakistan",
+     "source": "L10-11: סבתה ורעמה וסבתכא תני רב יוסף סקיסתן גוייתא וסקיסתן ברייתא; Hebrew Rashi 3: אסבתה וסבתכא קאי ששמן שוה (the two Sakistans refer to Savtah and Savtecha, not Raamah)",
+     "correction": "On 'Savtah and Raamah and Savtecha', Rav Yosef taught: inner Sakistan and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa"
+    },
+    {
+     "path": "sugyot[0].argumentFlow[3].text (step-04)",
+     "checklistItem": 8,
+     "current": "Rav Yosef taught that Savtah, Raamah and Savtecha are inner and outer Sakistan",
+     "source": "L10-11 and Hebrew Rashi 3, as above",
+     "correction": "On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: referring to Savtah and Savtecha, whose names are alike)"
+    },
+    {
+     "path": "sugyot[0].learning.ahaMoment",
+     "checklistItem": 4,
+     "current": "and that identification is disputed until Rav Yosef's teaching is cited.",
+     "source": "L7-9: פליגי בה ר' סימאי ורבנן ... חד אמר זו בית תרייקי וחד אמר זו פרס תני רב יוסף תירס זו פרס - the Gemara cites Rav Yosef's teaching after the dispute but never says the dispute is ended",
+     "correction": "and that identification is disputed between R. Simai (or R. Simon) and the Rabbis, with Rav Yosef's teaching stating that Tiras is Persia."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-6 with types and sourceRefs, topicTags, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling, prerequisiteKnowledge, sefariaRefs, lineRange."
+  },
+  {
+   "sugyaId": "yoma-010a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-7 with types and sourceRefs, topicTags, requiresUnderstanding (yoma-010a-s01 resolves), misconceptions, visualizableElements, quizSeeds, finalRuling, prerequisiteKnowledge, sefariaRefs, lineRange."
+  },
+  {
+   "sugyaId": "yoma-010a-s03",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[2].learning.reasoningPattern.notes",
+     "checklistItem": 1,
+     "current": "Having derived a sage's underlying principle (Rava on R. Yehuda), the Gemara systematically tests it against that same sage's other stated rulings (the sukkah baraita) to see if it holds up consistently.",
+     "source": "L45-48: Abaye raises two objections, one from a verse (Amos 3:15) and one from a single ruling of R. Yehuda (festival sukkah); nothing says 'systematically' or plural rulings, and the challenger is Abaye, not the anonymous Gemara (also item 6)",
+     "correction": "After Rava explains R. Yehuda's view, Abaye challenges it from a verse (Amos 3:15, answered) and from R. Yehuda's own ruling obligating the festival sukkah in eruv, mezuza and maaser (still open when the amud ends)."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-5 with types and sourceRefs, topicTags, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling, prerequisiteKnowledge, sefariaRefs, lineRange."
+  }
+ ],
+ "advisories": [
+  "Daf summary lists 'Sakistan' among 'further names from the same chapter'; Sakistan is the identification Rav Yosef gives, not a name in the chapter. Consider 'Savtah and Savtecha (Sakistan), Bavel, ...'.",
+  "s02 misconceptions[0] is generic ('merely unsupported forecasts'), and its correction adds framing ('imperial outcomes', 'moral conduct'); consider a specific learner error instead.",
+  "s02 learning.learnerQuestion calls Rav's position a 'counter-argument'; Rav states a contrary view and gives reasons only when challenged.",
+  "s02 coreTension: 'Rav Kahana and Rav Assi therefore challenge him' - acceptable connective, but the page ties their objection only to builders/destroyers, not to the preceding proofs."
+ ]
+}

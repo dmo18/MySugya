@@ -1,0 +1,49 @@
+{
+ "reviewId": "rv3-second1-7b",
+ "reviewerContextId": "rv3-ctx-second1-7b-9efd90d8b2f04ee8",
+ "daf": "7b",
+ "sourceFirst": true,
+ "method": "Read all 18 Hebrew Gemara lines of 7b, the Hebrew Rashi column of 7b, and the tail of 7a (baraita 'v'nasa Aharon et avon hakodashim' beginning at 7a L27-30) plus 6b L14-21 to confirm Rav Nachman (hutra) / Rav Sheshet (dchuya). Wrote own flow and boundary map before reading the enrichment. Then checked daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts, checked argumentFlow types against shared/argument_step_taxonomy.json, takeaway types against shared/schema_map.js, requiresUnderstanding/relatedSugyot ids against 7a/8a files, and ran validate_source_refs.py --daf 7b (15/15 sound). Special scrutiny for any statement of the 8a outcome.",
+ "independentSourceFlow": [
+  "L1-2: end of the baraita (begun 7a): 'ha' - the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. Gemara: difficult for Rav Sheshet. (Rashi: 'ha' = from now; leniency because tumah was permitted for the community; the baraita says hutra, so it is a permission.)",
+  "L2-3: Answer: tannai hi.",
+  "L3-6: Baraita: R. Shimon - tzitz effects acceptance whether or not on his forehead; R. Yehuda - while still on his forehead it effects acceptance, otherwise not. (Rashi: forehead of the Kohen Gadol at the time tumah befell the offering.)",
+  "L6-8: R. Shimon: the Kohen Gadol on Yom Kippur will prove it - not on his forehead and it effects acceptance (Rashi: during the inner service, not entered in golden garments).",
+  "L8-10: R. Yehuda: leave the KG on YK, for tumah was permitted to him in the community (Rashi: all a communal offering, needs no tzitz). Gemara: by inference R. Shimon holds tumah is dchuya in the community (Rashi: and the tzitz appeases for it; this is the tannaitic dispute).",
+  "L11-13: Abaye: broken tzitz - all agree no acceptance; dispute when it hangs on a peg (Rashi: sichta = yated; Abaye's statement stands by itself to explain their dispute). R. Yehuda holds 'al metzach ... v'nasa' (Rashi: Ex 28:38); R. Shimon holds 'tamid l'ratzon lifnei Hashem'.",
+  "L14-15: What is 'tamid'? If always on his forehead - possible? Must he not go to the restroom and sleep? Rather it always effects acceptance.",
+  "L15-17: And for R. Yehuda too 'tamid' is written? That 'tamid' = that he not divert his mind from it, as Rabba bar Rav Huna: a person must touch his tefillin every hour, kal vachomer from the tzitz.",
+  "L18: 'u'mah' - the kal vachomer begins and the amud ends; it continues on 8a."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-10 (difficulty, tannai hi, baraita, YK proof and rebuttal, dchuya inference); s02 = L11-18 (Abaye's independent localization, tamid analysis, Rabba bar Rav Huna, break at 'u'mah'). Rashi marks Abaye as 'milta b'apei nafshei'. sourceRefs resolve correctly (validator 15/15 sound).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type+text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-05 (types objection/citation/proof/rejection/inference, speakers, text, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (resolves), prerequisiteKnowledge (background-only 7a item permitted: sugya starts L1 and continues the 7a baraita)."
+  },
+  {
+   "sugyaId": "yoma-007b-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[1].learning.coreMove",
+     "checklistItem": 7,
+     "current": "R. Yehuda reads 'al mitzcho v'nasa' as requiring the tzitz to actually be on the forehead",
+     "source": "L13: רבי יהודה סבר על מצח ונשא (al metzach v'nasa; Rashi: והיה על מצח אהרן ונשא אהרן). 'al mitzcho' (on his forehead) is the wording of the other clause, והיה על מצחו תמיד, which is R. Shimon's side.",
+     "correction": "R. Yehuda reads 'al metzach v'nasa' ('on the forehead ... and he shall bear') as requiring the tzitz to actually be on the forehead"
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields), argumentFlow steps 01-06 (types distinction/question/answer/challenge/answer/transition, speakers, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot (8a reason states only continuation), finalRuling (empty), requiresUnderstanding, prerequisiteKnowledge. No field states the 8a content or outcome of the kal vachomer."
+  }
+ ],
+ "advisories": [
+  "s02 argumentFlow step-03 cites vilnaLine 14 for 'Rather, it always effects acceptance', whose words physically sit on Vilna L15; L15 resolves to segment l15, so vilnaLine 14 / l13 is the correct segment-consistent choice. No change.",
+  "s02 step-01 speaker 'Abaye' covers the verse attributions on L13 ('R. Yehuda savar ... R. Shimon savar'); the source does not mark a speaker change, so this is a defensible reading, not a defect.",
+  "Protected rashiTranslations entry vilnaLine 18 ('One' ... premise opening the kal v'chomer ... continues on 8a) describes 8a content; the Hebrew Rashi 'אחד' there is the column catchword for the next amud. Not an enrichment field under review and must not be edited here; flag for the coordinator.",
+  "conceptRefs values 'YK-service' and \"kal-v'chomer\" are not slug-shaped; conceptRefs is a reserved field outside the topicTags contract, so not a rejection."
+ ]
+}

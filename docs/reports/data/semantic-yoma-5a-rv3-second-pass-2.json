@@ -1,0 +1,32 @@
+{"reviewId": "rv3-second2-5a", "reviewerContextId": "rv3-ctx-second2-5a-c87ee085b243f1e3", "daf": "5a", "sourceFirst": true,
+ "method": "Read all 40 Vilna lines of the 5a Hebrew Gemara, the full Hebrew Rashi column of 5a, and the tail of 4b (R. Yochanan / R. Chanina dispute on milu'im, 'tistayem' identification, 'mai beinayhu amar'). Wrote own flow and boundary map, then read the candidate enrichment (5a.learning.json = packet currentEnrichment) and checked summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 5a (19/19 OK), validate_enrichment_contracts.py --targets both sugyot (clean), validate_argument_taxonomy.py (OK). Confirmed requiresUnderstanding/relatedSugyot ids resolve (yoma-004b-s04, yoma-005b-s01 exist).",
+ "independentSourceFlow": [
+  "L1-3: Rav Yosef answers the 4b question 'mai beinayhu': semikha. For 'all written in them holds back', semikha holds back; for 'what does not hold back for generations does not hold back in them', it does not.",
+  "L4-9: For generations, from where? Baraita: 'vesamakh... venirtzah' - does semikha atone? Atonement is only through blood ('ki hadam hu banefesh yekhaper'). Why stated? If he made semikha shirei mitzva, Scripture regards him as though he did not atone, and he atoned. Rashi: shirei mitzva = did not bother to count it a mitzva and did not lean; not atoned = not in the choicest way; atoned = main atonement is blood.",
+  "L10-18: Rav Nachman bar Yitzchak: tenufah; parallel baraita 'litnufah lekhaper' in identical form.",
+  "L18-23: Rav Pappa: prishat shiv'a; for generations from the teaching saying 'matkinin' not 'mafrishin'. Rashi: though the second was not separated, if a disqualification befalls the first, the second serves.",
+  "L23-27: Ravina: ribui shiv'a and meshicha shiv'a. Rashi: seven consecutive days in eight garments; oil on head and between eyelashes seven consecutive days; anointing seven from juxtaposition.",
+  "L27-34: Baraita on 'vekhiper hakohen asher yimshach oto va'asher yemale et yado': why stated? From 'shiv'at yamim yilbasham' I know only increased 7 and anointed 7; increased 7 anointed 1 day, or increased 1 day anointed 7 - from 'asher yimshach... va'asher yemale' - in any case.",
+  "L34-37: We found ribui 7 lekhatchila; meshicha 7 lekhatchila from where? (a) since a verse was needed to exclude it (i.e., to teach that less than seven anointing does not disqualify); (b) hekesh from 'uvigdei hakodesh... lemashcha vahem ulemale vam et yadam': as ribui is seven, anointing is seven.",
+  "L38-40: Reason of 'all written holds back': R. Yitzchak bar Bisna, 've'asita le'aharon ulevanav kakhah' - kakhah is indispensability. 'Tinach kol milta' - continues on 5b."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = Vilna 1-22 (Rav Yosef, Rav Nachman bar Yitzchak, Rav Pappa; segment l22 text runs onto the start of Vilna 23, which by convention belongs to l23 where Ravina begins). s02 = Vilna 23-40 (Ravina, baraita, lekhatchila source, R. Yitzchak bar Bisna, open 'tinach kol milta'). A split at 38 would also be defensible but the current map is sound. sourceRefs 19/19 resolve correctly.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {"sugyaId": "yoma-005a-s01", "verdict": "CONFIRMED", "defects": [],
+   "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type+text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-06 (types, speakers, text, sourceRefs); conceptRefs; requiresUnderstanding; prerequisiteKnowledge (background-only, sugya starts at line 1 and continues 4b's question, content matches 4b tail); misconceptions; relatedSugyot; visualizableElements; quizSeeds with sourceRefs; finalRuling empty; difficulty; alternateAngles; topicTags. Rashi-derived detail is attributed to Rashi throughout."},
+  {"sugyaId": "yoma-005a-s02", "verdict": "REJECTED",
+   "defects": [
+    {"path": "sugyot[1].learning.coreMove", "checklistItem": 8,
+     "current": "Two alternative answers: since a verse was needed to exclude it (the one-day case), anointing seven is required ab initio; ...",
+     "source": "Vilna 35 'מדאיצטריך קרא למעוטה' - 'it' is the seven-day anointing requirement that the verse removes as indispensable; Vilna 32-34 the same verse INCLUDES the one-anointed-one-day case ('נתרבה שבעה ונמשח יום אחד... מכל מקום'). The parenthetical identifies the excluded thing as the one-day case, the opposite referent.",
+     "correction": "Replace the parenthetical: 'since a verse ('who shall be anointed and who shall be consecrated' - in any case) was needed to exclude it, so that one anointed one day is included, anointing seven is required ab initio; ...' or simply drop '(the one-day case)'."}
+   ],
+   "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type+text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-06 (types, speakers, text, sourceRefs incl. l38@39 and l40@40); conceptRefs; requiresUnderstanding; misconceptions; relatedSugyot; visualizableElements; quizSeeds with sourceRefs; finalRuling empty; difficulty; alternateAngles; topicTags. Amud-end handled correctly (no 5b outcome stated)."}
+ ],
+ "advisories": [
+  "s01 learning.resolution 'Since he atoned even without semikha' relies on Rashi's reading of shirei mitzva (did not lean); acceptable since the Gemara itself uses the baraita to show semikha does not hold back, but wording 'even if he made semikha remnants of a mitzva' would track the page more literally.",
+  "s02 learning.reasoningPattern.id 'scope_of_kachah' hints at the scope discussion that only begins with 'tinach kol milta' and unfolds on 5b; notes text itself stays within 5a. Consider 'kachah_indispensability'.",
+  "s02 reasoningPattern.notes calls 'tinach kol milta' 'a response'; it is the opening of a challenge (step-06 correctly types it 'challenge').",
+  "s02 has no prerequisiteKnowledge field; not required."
+ ]}

@@ -1,0 +1,72 @@
+{
+ "reviewId": "rv3-second3-4b",
+ "reviewerContextId": "rv3-ctx-second3-4b-2f2545c67262ef6a",
+ "daf": "4b",
+ "sourceFirst": true,
+ "method": "Read the full Hebrew amud (talmuddev 4b lines 1-47 and the segment texts in learning_data.js), the full Hebrew Rashi (61 column lines), and the tail of 4a; wrote an independent flow and boundary map; then checked summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 4b (27/27 OK), validate_enrichment_contracts.py --targets for all four sugyot (clean), and checked every argumentFlow type against shared/argument_step_taxonomy.json (all registered). English helper translations not used as evidence.",
+ "independentSourceFlow": [
+  "L1-3: end of the baraita begun on 4a (R. Akiva's clause): 'and the cloud covered it' - the mountain; 'He called to Moses' - Moses and all Israel standing, the verse comes only to give honor to Moses. Rashi: the mountain, not Moses, since in those six days he went up and down early; the verse does not mean Moses alone was called but to give him honor.",
+  "L3-5: R. Natan: the verse comes only to purge food and drink in his innards, to make him like the ministering angels. Rashi: he holds like R. Yosi HaGalili that the separation was for Moses; not a model for others entering the camp of the Shechina.",
+  "L5-8: R. Matya ben Charash: to put awe on him, so the Torah is given with awe, trembling and quaking, citing Ps 2:11. Rashi: he too holds like R. Yosi HaGalili; set apart so awe would fall on him.",
+  "L9-10: what is 'rejoice with trembling'? Rav Adda bar Mattana citing Rav: in the place of joy, there shall be trembling (Rashi: the giving of the Torah of the tablets, Ps 19). Text is inside segment l05.",
+  "L10-16: what do R. Yosi HaGalili and R. Akiva dispute? The tannaim of a baraita: Torah given on the sixth; R. Yosi: the seventh. Then an explanatory clause (Rashi: brought incidentally, an explanation that was in the books): on the sixth view given on 6 and ascended on 7; on the seventh view given on 7 and ascended on 7.",
+  "L16-21: R. Yosi HaGalili follows the first tanna, so the six days of cloud were after the Ten Commandments, the cloud covered Moses, the seventh-day call was for the rest of the Torah; otherwise the Ten Commandments were already received on the sixth and the cloud had left on the sixth.",
+  "L21-27: R. Akiva follows R. Yosi (the seventh). Granted for R. Akiva: 24 Sivan + 16 Tammuz = 40, on 17 Tammuz he came down and broke the tablets. For R. Yosi HaGalili, six of separation plus forty would reach 23 Tammuz; answer: the forty include the six.",
+  "L27-29: 'amar mar' - the baraita's 'Moses and all Israel standing' supports R. Elazar, who says the same and that the verse came only to give honor to Moses.",
+  "L29-31: objection from 'kol lo / kol elav' - Moses heard, Israel did not; answers: Sinai vs Tent of Meeting, or alternatively calling vs speaking. Rashi: Num 7:89, the voice drawn to him alone, in the Tent of Meeting once the Mishkan stood.",
+  "L31-34: R. Zerika (or R. Elazar) contrasts Ex 40:35 with Ex 24:18: the Holy One took hold of Moses and brought him into the cloud. L34-36: school of R. Yishmael: 'betokh' as at the sea - a path.",
+  "L36-39: calling before speaking teaches derekh eretz; supports R. Chanina. L39-41: 'lemor' - Rabba (printed text adds a parenthetical chain of names): one told something is under 'bal yomar' until told 'go, say'. Rashi: lo emor unless permission is given.",
+  "L41-47: by inference both (per Rashi: Reish Lakish and R. Yochanan, referring back to RL's 'ei ma milu'im' which RY conceded) hold all written in the milu'im is indispensable. Unattributed dispute R. Yochanan / R. Chanina; conclude R. Yochanan holds all-written, since he gave no answer to Reish Lakish. What is between them? 'Amar' - continues on 5a."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 1-9 (segments l01,l05; Rav's explanation physically on Vilna 10 is inside segment l05), s02 10-28, s03 27-40 with the accepted fixed overlap on 27-28 (segment l27 in s02's lines), s04 41-47 ending at the amud's last word. Topic transitions match the source.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-4 with types and sourceRefs, conceptRefs, requiresUnderstanding (yoma-004a-s02 resolves), prerequisiteKnowledge, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags."
+  },
+  {
+   "sugyaId": "yoma-004b-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "argumentFlow[step-02].speaker and .text",
+     "checklistItem": 6,
+     "current": "speaker: \"Baraita\"; text: \"On the sixth of the month the Torah was given to Israel; R. Yosi says on the seventh. According to the one who says the sixth, it was given on the sixth and Moses went up on the seventh; according to the one who says the seventh, it was given on the seventh and he went up on the seventh, as it is written...\"",
+     "source": "Vilna 12-16: the baraita (דתניא) is only 'בששה בחודש ניתנה תורה לישראל רבי יוסי אומר בשבעה בו'. The following 'מאן דאמר בששה ... ובשבעה עלה ... מאן דאמר בשבעה ...' is an explanatory clause, which Rashi (Rashi lines 25-28: 'מ\"ד בששה כו'. כדי נסבא הכא ופירוש היה בספרים') calls an explanation brought here incidentally, not part of the baraita.",
+     "correction": "Set speaker to \"Baraita, then Gemara\" (or split into two steps) and word the text: \"The baraita: on the sixth of the month the Torah was given to Israel; R. Yosi says on the seventh. The text then explains (Rashi: an explanation brought here incidentally): according to the one who says the sixth, it was given on the sixth and Moses went up on the seventh; according to the one who says the seventh, it was given on the seventh and he went up on the seventh, as it is written 'and He called to Moses on the seventh day.'\" Keep type \"dispute\" and the sourceRef (l10, vilna 12)."
+    },
+    {
+     "path": "display.shortSummary (first sentence)",
+     "checklistItem": 6,
+     "current": "\"...ties it to a baraita: the first tanna says the Torah was given on the sixth of the month and Moses went up on the seventh; R. Yosi says it was given on the seventh and he went up on the seventh.\"",
+     "source": "Vilna 12-13: the tannaim in the baraita state only the date; the ascension days are the explanatory clause on Vilna 13-16 (Rashi lines 25-28).",
+     "correction": "\"...ties it to a baraita: the first tanna says the Torah was given on the sixth of the month, R. Yosi says on the seventh; the text explains that on the first view Moses went up on the seventh, and on R. Yosi's view the Torah was given and Moses went up on the seventh.\""
+    }
+   ],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields), argumentFlow steps 1-7 with types and sourceRefs, conceptRefs, requiresUnderstanding (yoma-004b-s01), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. Only the two defects above were found."
+  },
+  {
+   "sugyaId": "yoma-004b-s03",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields), argumentFlow steps 1-8 with types and sourceRefs (l27 at vilna 27/28 resolves correctly), conceptRefs, requiresUnderstanding (yoma-004b-s01), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. Mapping of the two answers (Sinai/Tent; calling/speaking) checked against Vilna 29-31 and Rashi lines 43-51."
+  },
+  {
+   "sugyaId": "yoma-004b-s04",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields), argumentFlow steps 1-4 with types and sourceRefs (vilna 46 resolves to l46 per the new-segment rule), conceptRefs, requiresUnderstanding (yoma-003b-s04, where Reish Lakish's 'ei ma milu'im' appears at 3b Vilna 46), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. Rashi lines 55-60 support the 'both of them' referent and the 'general dispute' wording. The amud end is respected: no answer to 'mai beinaihu' is stated."
+  }
+ ],
+ "advisories": [
+  "s01 (title, oneLine, argumentFlow step-01 speaker, etc.) names R. Akiva as the speaker of Vilna 1-3. The name itself is on 4a; within 4b it is confirmed only by Vilna 11 and 19-21 (s02 range) and Rashi line 37. Not rejected: speaker identity of a clause continuing mid-baraita is supplied by the background-only prerequisiteKnowledge item and corroborated on the same amud. Coordinator may decide whether the stricter reading of item 9 should apply.",
+  "s01: Rav's explanation 'במקום גילה שם תהא רעדה' physically sits on Vilna 10 (inside s02's lineRange) but within segment l05, which is in s01's lines; s01 treating it as its own content is consistent with the segment structure.",
+  "s01 whats: 'Rashi explains ... that the verse said He called to Moses alone only to give him honor' is an acceptable but slightly compressed rendering of Rashi's 'the verse does not come to say He called Moses alone, but to give him honor'.",
+  "s04 learning.learnerQuestion calls the all-written view 'the strict opinion'; 'strict' is not on the page, though it is a plain comparative. Optional rewording: 'which of R. Yochanan and R. Chanina holds which view'.",
+  "s03 takeaway.type 'legal_principle' covers an etiquette teaching (derekh eretz) plus the 'bal yomar' norm; acceptable, noted only."
+ ]
+}

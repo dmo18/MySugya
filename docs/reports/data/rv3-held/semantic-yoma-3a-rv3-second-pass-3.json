@@ -1,0 +1,55 @@
+{
+ "reviewId": "rv3-second3-3a",
+ "reviewerContextId": "rv3-ctx-second3-3a-b3d86121a62b52a6",
+ "daf": "3a",
+ "sourceFirst": true,
+ "method": "Read all 20 Hebrew Vilna lines of 3a, the full Hebrew Rashi column of 3a (38 lines), and the tail of 2b (Gemara and Rashi) for context before opening the candidate. Built an independent flow and boundary map, then checked the daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Checked argumentFlow types against shared/argument_step_taxonomy.json, takeaway types against shared/schema_map.js, and ran modules/yoma/scripts/validate_source_refs.py --daf 3a (9 refs, 0 defects). English rashiTranslations and Sefaria English were not used as evidence.",
+ "independentSourceFlow": [
+  "L1 (seg l01a): end of the statement begun on 2b (Rav Ashi continuing: even for the view that Shemini is a regel by itself, that applies to) paze\"r kashe\"v. Rashi R1-19: payis (no lottery for Sukkot bulls since the watches rotate; for the Shemini bull a lottery is held from the start), zeman (shehecheyanu), regel (the name Chag HaSukkot is not on it), korban (one bull, one ram, seven lambs vs many bulls, two rams, fourteen lambs), shir (Sukkot days' songs listed in Sukkah; Shemini's song not specified), berakha (blessing for the king's life, Tosefta, I Kings 8).",
+  "L1-4 (seg l01b): but for tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole regel and the last Yom Tov of the Chag. Rashi R19-20: evidently it is subordinate (tafel) to it.",
+  "L4-7 (seg l04): and say Atzeret, which is separation of seven for one day? R. Abba: we derive one bull and one ram from one bull and one ram, excluding Atzeret, which is two rams. Rashi R21-25: Yom Kippur mussaf service one bull one ram; eighth day of milu'im one bull one ram (Lev 9, kach lecha egel).",
+  "L7-13 (seg l07): fine for the view Yom Kippur has one ram; for the two-ram view what is there to say? Baraita: Rebbi - one ram, the one stated here is the one in Chumash HaPekudim; R. Eliezer b. R. Shimon - two rams, one here and one in Chumash HaPekudim. Rashi R26-29: here = Acharei Mot communal ram, Pinchas = mussaf.",
+  "L13-16 (seg l13): even per R. Eliezer b. R. Shimon, there one is for the day's obligation and one for the mussafin; excluding Atzeret, both of whose are the day's obligation. Rashi R29-35: the Acharei Mot ram is chovat hayom, not called mussaf, no 'besides the morning olah'; Atzeret's two rams are with the two loaves; in the milu'im the day's obligation was one ram.",
+  "L16-19 (seg l16): and say Rosh Hashana, separation of seven for one day? R. Abahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, which are communal. Rashi R35-37: milu'im from his own (kach lecha egel); Yom Kippur too his own (bezot yavo Aharon ... befar). Then: 'this works well for the one who says kach lecha - from yours,'",
+  "L20 (seg l20): 'and make' - sentence runs onto the next amud; no outcome on this page."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-4 (l01a, l01b), s02 = L4-16 (l04, l07, l13), s03 = L16-19 (l16); L20 (l20, the single word 've'aseh') is the final raw line owned by no lineRange, per accepted convention. Boundaries match the topic transitions (tashlumin close of 2b statement; Atzeret candidate; Rosh Hashana candidate). sourceRefs all resolve correctly (validate_source_refs.py: 9/9 sound; line 7 and line 13 correctly assigned to the segment starting on them).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-003a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway + type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow (2 steps: types, speakers, text, sourceRefs), misconceptions, relatedSugyot, requiresUnderstanding, prerequisiteKnowledge, visualizableElements, quizSeeds (2) with sourceRefs, finalRuling (empty, correct), topicTags, difficulty. Rashi expansion of paze\"r kashe\"v and 'tafel' are attributed to Rashi and match the Hebrew Rashi R1-20; tashlumin and Mishnah wording match L1-4; previous-amud background confined to a background-only prerequisiteKnowledge item on a line-1 sugya."
+  },
+  {
+   "sugyaId": "yoma-003a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields including takeaway type derivation_principle and reasoningPattern), argumentFlow (4 steps: proposal, resolution, challenge, resolution; sourceRefs l04/6, l07/7, l13/13 verified), misconceptions, relatedSugyot, requiresUnderstanding, visualizableElements (item only, no role/priority), quizSeeds (2), finalRuling (empty), topicTags, difficulty. Derivation direction correct (Yom Kippur from the milu'im per Rashi); Rebbi vs R. Eliezer b. R. Shimon positions and the chovat hayom / mussafin answer match L7-16; Rashi identifications (Acharei Mot, Pinchas) attributed to Rashi; memoryAnchor correctly notes Atzeret's bull count is not stated."
+  },
+  {
+   "sugyaId": "yoma-003a-s03",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[2].learning.learningBlocker",
+     "checklistItem": 9,
+     "current": "It may not be clear why the 'kach lecha' view matters. Rashi cites 'take for yourself a calf' as the verse showing the inauguration bull was his own, so R. Abahu's match depends on reading 'kach lecha' as from your own.",
+     "source": "L19: הניחא למ\"ד קח לך משלך / L20: ועשה - the page says only that R. Abahu's comparison 'works well' for the view that kach lecha means from yours; the sentence breaks off at the end of the amud. Whether the comparison fails, or is rescued, for any other view is not on this amud (it is the next amud's business). 'depends on' states that unresolved outcome as settled (also item 10).",
+     "correction": "It may not be clear why the 'kach lecha' view is mentioned. Rashi cites 'take for yourself a calf' as showing the inauguration bull was his own, and the Gemara notes that R. Abahu's comparison works well for the view that 'kach lecha' means from your own; the amud ends mid-sentence before saying anything about another view."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway + type open_question, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow (3 steps: proposal, rejection, qualification; sourceRefs l16 at 16/17/19 verified), misconceptions (empty), relatedSugyot, requiresUnderstanding (yoma-003a-s02 resolves), visualizableElements (item only), quizSeeds (2), finalRuling (empty), topicTags, difficulty. Only the learningBlocker defect found."
+  }
+ ],
+ "advisories": [
+  "s03 learning.takeaway.text ends 'the amud ends before the other view is addressed'; the 'haneecha le-man de-amar' wording implies a contrasting view exists, so this is tolerable, but 'the amud ends mid-sentence' would avoid any hint about the next amud's content.",
+  "s03 learning.reasoningPattern.notes says the ownership criterion 'is added to the analogy requirements'; the page does not say whether R. Abahu adds to or replaces R. Abba's criterion. Consider 'R. Abahu answers with a different criterion: personal vs. communal ownership.'",
+  "glossary[0].en opens 'Acronym for the matters in which Shemini Atzeret is a festival by itself'; on this amud the link of the acronym to Shemini Atzeret comes only from Rashi ('X le-atzmo'), and the phrase 'festival by itself' is 2b's wording. Consider 'Acronym that Rashi expands as the matters in which Shemini Atzeret has its own ...'.",
+  "s01 argumentFlow speaker 'Rav Ashi' rests on 2b (recorded in the background-only prerequisiteKnowledge item); acceptable, noted for consistency.",
+  "Spelling inconsistency in s03: 'Abahu' and 'Abbahu' both used (style only).",
+  "s03 'lines' lists vilnaLine 20 with an empty sefariaRef while lineRange ends at 19; coordinate metadata, not a semantic defect, not reviewer-editable."
+ ]
+}

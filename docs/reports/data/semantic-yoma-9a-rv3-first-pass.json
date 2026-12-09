@@ -1,0 +1,455 @@
+{
+ "reviewId": "rv3-first-9a",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "9a",
+ "sourceFirst": true,
+ "reviewerContextId": "rv3-ctx-first-9a-43ebeddd98210d29",
+ "method": "Read all 22 Vilna Gemara lines of 9a in Hebrew, the full Hebrew Rashi column, and the last 12 lines of 8b for context; wrote an independent clause-by-clause flow (/tmp/rv3/9a/flow-notes.txt) before opening the enrichment; then checked the daf summary, both glossary entries and every field of all three sugyot sentence by sentence against the 12-item checklist and the field contracts; checked lineRange against the source and sourceRefs against segment intervals (l01 [1,2), l02 [2,5), l05 [5,8), l08 [8,13), l13 [13,17), l17 [17,22), l22 [22]).",
+ "independentSourceFlow": [
+  {
+   "lines": "1-2",
+   "speaker": "Baraita (begun on 8b)",
+   "move": "Because he sent throughout the borders of Israel and saw that people separate only terumah gedolah. Rashi: Yochanan the High Priest, who decreed concerning dema'i (Sotah 48a)."
+  },
+  {
+   "lines": "2-4",
+   "speaker": "Anonymous Gemara",
+   "move": "Maaser rishon and maaser ani also not: one who extracts from his fellow bears the burden of proof. Rashi: only doubtful theft from Levites/poor remains; terumat maaser must go to a kohen (death penalty); buyer tells Levite/poor to bring proof the am ha'aretz did not tithe."
+  },
+  {
+   "lines": "4-5",
+   "speaker": "Anonymous Gemara",
+   "move": "Challenge: but maaser sheni, let them separate it, take it up and eat it in Jerusalem. Rashi: prohibition of eating within your gates; they lose nothing."
+  },
+  {
+   "lines": "5-8",
+   "speaker": "Ulla",
+   "move": "Since these parhedrin beat them all twelve months and say 'sell cheaply, sell cheaply', the Rabbis did not burden them. Rashi: them = the bakers; yearly-renewed officials seek pretexts to collect money; Rabbis relied on most amei ha'aretz tithing."
+  },
+  {
+   "lines": "8",
+   "speaker": "Anonymous Gemara",
+   "move": "What are parhedrin? Pursei (Rashi: officers of the king)."
+  },
+  {
+   "lines": "8-17",
+   "speaker": "Rabbah bar bar Chana citing R. Yochanan",
+   "move": "Prov 10:27: fear of the Lord adds days = First Temple, 410 years, only 18 High Priests; years of the wicked shortened = Second Temple, 420 years, more than 300 High Priests. Remove 40 (Shimon HaTzaddik), 80 (Yochanan the High Priest), 10 (Yishmael ben Pavi), and some say 11 (R. Elazar ben Charsom); from then on each did not complete his year. No Rashi on these lines."
+  },
+  {
+   "lines": "17-18",
+   "speaker": "R. Yochanan ben Torta",
+   "move": "Why was Shiloh destroyed? Two things: gilui arayot and bizayon kodashim."
+  },
+  {
+   "lines": "18-20",
+   "speaker": "Gemara (elaboration)",
+   "move": "Gilui arayot: 1 Sam 2:22, Eli very old heard what his sons did and that they lay with the women assembled at the entrance of the Tent of Meeting."
+  },
+  {
+   "lines": "20-22",
+   "speaker": "Gemara citing R. Shmuel bar Nachmani in R. Yochanan's name",
+   "move": "And even though R. Shmuel bar Nachmani said in R. Yochanan's name: whoever says Eli's sons sinned is only mistaken - since they delayed [amud ends mid-sentence]. Bizayon kodashim not yet sourced on 9a."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-8 (baraita end, Gemara, Ulla, definition of parhedrin ending on line 8), s02 8-17 (Rabbah bar bar Chana starts mid-line 8, ends mid-line 17), s03 17-22 (R. Yochanan ben Torta starts mid-line 17 through end). Shared lines match the source. No lineRange changed. sourceRefs corrected: s02 step-02 now line 14 (subtraction starts there, l13); s01 parhedrin definition on line 8 resolves to l08 per the new-segment rule; s03 verse ref moved to line 19 (l17) from line 22.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "dafLevelDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "1",
+   "checklistItem": "6",
+   "current": "Yochanan High Priest found that only terumah gedolah was universally separated",
+   "source": "Gemara says only 'he sent ... and saw'; the name is Rashi's; no 'universally'",
+   "correction": "Attribute the name to Rashi; drop 'universally' (also item 1)"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "4-5",
+   "checklistItem": "6",
+   "current": "although dema'i maaser sheni is ordinarily separated and eaten in Jerusalem",
+   "source": "Line 4-5 is the anonymous Gemara's challenge, not a stated general rule",
+   "correction": "Present as the Gemara's challenge (also item 3)"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "20-22",
+   "checklistItem": "1",
+   "current": "R. Shmuel bar Nachmani rejects the claim that Eli's sons literally sinned",
+   "source": "Text: whoever says Eli's sons sinned is only mistaken, cited in R. Yochanan's name inside the Gemara's 'even though' clause",
+   "correction": "Remove 'literally'; add R. Yochanan and the 'even though' framing; note bizayon kodashim not reached"
+  },
+  {
+   "fields": [
+    "glossary[0].en"
+   ],
+   "lines": "1",
+   "checklistItem": "1",
+   "current": "decreed the dema'i rules after finding that most people only separated trumah gedolah reliably",
+   "source": "Rashi: Yochanan who decreed concerning dema'i; Gemara: saw they separated only terumah gedolah. 'most', 'reliably', causal 'after finding' not stated (item 2)",
+   "correction": "Reworded with Rashi attribution"
+  },
+  {
+   "fields": [
+    "glossary[1].en"
+   ],
+   "lines": "2-4",
+   "checklistItem": "6",
+   "current": "Applied here: the Levi or poor person must prove that the am ha'aretz seller ... had not tithed",
+   "source": "This application is Rashi's",
+   "correction": "Worded as Rashi's explanation"
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-009a-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.title",
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "argumentFlow[0]",
+      "visualizableElements[0]",
+      "quizSeeds[0]",
+      "learning.learningBlocker",
+      "learning.memoryAnchor"
+     ],
+     "lines": "1",
+     "checklistItem": "6",
+     "current": "Yochanan High Priest's dema'i decree / survey; 'universally separated'",
+     "source": "Gemara: 'he sent and saw'; name and dema'i decree are Rashi's; no 'universally'",
+     "correction": "Attribute to Rashi; remove 'universally' and 'decree' as Gemara content"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "learning.learnerQuestion",
+      "learning.coreTension",
+      "argumentFlow[0].text",
+      "visualizableElements[1]",
+      "misconceptions[0]"
+     ],
+     "lines": "4-5",
+     "checklistItem": "6",
+     "current": "the general dema'i rule for maaser sheni is to separate, bring up, and eat it in Jerusalem; bakers exempted 'entirely'",
+     "source": "Lines 4-5 are the anonymous Gemara's challenge; argumentFlow step-01 also folded Gemara content into the Baraita speaker",
+     "correction": "Restated as the Gemara's challenge; split argumentFlow into baraita / burden of proof / challenge / Ulla / definition steps (also item 3, item 1 'entirely')"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow[1].text",
+      "learning.resolution",
+      "finalRuling"
+     ],
+     "lines": "2-4",
+     "checklistItem": "6",
+     "current": "the Levi and the poor man would have to prove the grain was untithed; no longer tevel; am ha'aretz seller",
+     "source": "These details are Rashi's explanation",
+     "correction": "Worded as Rashi's"
+    },
+    {
+     "fields": [
+      "display.shortSummary"
+     ],
+     "lines": "1",
+     "checklistItem": "9",
+     "current": "explaining why bakers need not separate it themselves, per 8b's rule",
+     "source": "8b content",
+     "correction": "Removed; 8b background moved to a background-only prerequisiteKnowledge item"
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "learning.reasoningPattern"
+     ],
+     "lines": "5-8",
+     "checklistItem": "3",
+     "current": "sociological factor... when government pressure makes a community economically precarious... deliberate welfare consideration; structural economic oppression as a factor in halachic ruling",
+     "source": "Ulla states one case: the parhedrin beat them, so the Rabbis did not burden them",
+     "correction": "Restated narrowly; reasoningPattern id changed to separate-reason-for-each-gift (also items 2, 5, 11)"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment"
+     ],
+     "lines": "1",
+     "checklistItem": "5",
+     "current": "remarkable; instead of assuming compliance he investigated; most of Israel doing the minimum; dema'i system is his pragmatic response: require separation without verification",
+     "source": "None of this is on the page or in Rashi (items 1, 2, 6, 9)",
+     "correction": "Replaced with a source-bound observation using Rashi on maaser sheni"
+    },
+    {
+     "fields": [
+      "learning.takeaway.text"
+     ],
+     "lines": "2-8",
+     "checklistItem": "3",
+     "current": "distinguishes two kinds of reasoning: monetary claims depend on proof",
+     "source": "Single-case reasons",
+     "correction": "Restated what this sugya says"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "2-8",
+     "checklistItem": "4",
+     "current": "Non-empty ruling text",
+     "source": "9a lines give reasons for a rule stated in the Mishnah quoted on 8b; no decision is stated on these lines",
+     "correction": "Set to empty string"
+    },
+    {
+     "fields": [
+      "quizSeeds[0].answer"
+     ],
+     "lines": "1-2",
+     "checklistItem": "1",
+     "current": "Maaser rishon, maaser ani, and maaser sheni were not being properly separated by the general population",
+     "source": "Line says only that people separated only terumah gedolah",
+     "correction": "Reworded"
+    },
+    {
+     "fields": [
+      "display.hint"
+     ],
+     "lines": "5-8",
+     "checklistItem": "6",
+     "current": "Ulla's account of the bakers' treatment",
+     "source": "Ulla says 'them'; bakers is Rashi's identification",
+     "correction": "Reworded"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009a-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine"
+     ],
+     "lines": "8-13",
+     "checklistItem": "5",
+     "current": "the irony that the righteous First Temple ... 18 stable High Priests ... religiously lax Second Temple",
+     "source": "Not on the page (also item 1); speaker is Rabbah bar bar Chana citing R. Yochanan",
+     "correction": "Rewritten"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.coreTension",
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "8-17",
+     "checklistItem": "1",
+     "current": "theological point; mostly corrupt; invert the verse; quality not quantity; spiritually impoverished; spiritual bankruptcy; not antiquarian interest",
+     "source": "Page only maps the verse halves onto the Temples and counts High Priests (also items 2, 3, 5)",
+     "correction": "Rewritten"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.resolution"
+     ],
+     "lines": "17",
+     "checklistItem": "9",
+     "current": "The Gemara then turns to ... Shiloh, taken up in the next sugya; institutional longevity and leadership stability are distinct measures",
+     "source": "Next sugya's content; generalized claim (item 3)",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment",
+      "learning.learningBlocker",
+      "visualizableElements[1]"
+     ],
+     "lines": "15-16",
+     "checklistItem": "1",
+     "current": "either calculation leaves the remaining priests serving less than a year; depending on the textual tradition; do not combine",
+     "source": "Page says 'and some say' 11 for R. Elazar ben Charsom and does not compute each version",
+     "correction": "Reworded to the page's 'some say' framing"
+    },
+    {
+     "fields": [
+      "argumentFlow[1].speaker",
+      "argumentFlow[1].sourceRefs"
+     ],
+     "lines": "14-17",
+     "checklistItem": "6",
+     "current": "speaker Gemara; vilnaLine 13",
+     "source": "Subtraction continues the R. Yochanan statement without a break and begins on line 14",
+     "correction": "Speaker set to continuation of the statement; ref vilnaLine 14 (l13)"
+    },
+    {
+     "fields": [
+      "quizSeeds[0].answer"
+     ],
+     "lines": "9-14",
+     "checklistItem": "5",
+     "current": "quality/stability; rapid turnover",
+     "source": "Not on the page",
+     "correction": "Reworded"
+    },
+    {
+     "fields": [
+      "relatedSugyot[1].reason"
+     ],
+     "lines": "-",
+     "checklistItem": "1",
+     "current": "introduced Second Temple corruption; this section quantifies it",
+     "source": "Not stated",
+     "correction": "Neutral reason"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "Contract: empty string",
+     "correction": "Set to \"\""
+    },
+    {
+     "fields": [
+      "learning.learnerQuestion"
+     ],
+     "lines": "8",
+     "checklistItem": "6",
+     "current": "Why does the Gemara contrast",
+     "source": "Speaker is R. Yochanan via Rabbah bar bar Chana",
+     "correction": "Named the speaker"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009a-s03",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.title",
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "learning.coreTension",
+      "learning.memoryAnchor",
+      "quizSeeds[1]",
+      "misconceptions[0]",
+      "visualizableElements[0]"
+     ],
+     "lines": "20-22",
+     "checklistItem": "1",
+     "current": "Eli's sons rehabilitated; 'literally' sinned; 'rather, because they delayed'; literal adultery charge",
+     "source": "Page: 'and even though R. Shmuel bar Nachmani said in R. Yochanan's name: whoever says Eli's sons sinned is only mistaken, since they delayed'; no 'literally', no 'rather' (item 7), cited by the Gemara inside a concessive clause (item 6)",
+     "correction": "Rewritten to the page's wording and framing"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.reasoningPattern.notes",
+      "quizSeeds[1].answer",
+      "argumentFlow[1].text"
+     ],
+     "lines": "22",
+     "checklistItem": "6",
+     "current": "Rashi's own comment is just 'that they delayed' and adds nothing",
+     "source": "The Rashi column on 9a ends with the bare word ששהו; characterizing it as a Rashi comment that adds nothing is unsupported",
+     "correction": "Removed Rashi claims"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "learning.coreTension",
+      "learning.learningBlocker",
+      "relatedSugyot[0].reason",
+      "display.whats"
+     ],
+     "lines": "22",
+     "checklistItem": "9",
+     "current": "why that is treated as equivalent to the verse's language; 9b explains why the verse treats that delay so severely",
+     "source": "Outcome of the next amud",
+     "correction": "Replaced with 'continues on the next amud'"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment"
+     ],
+     "lines": "20-21",
+     "checklistItem": "5",
+     "current": "bold rehabilitation of a biblical figure described in harsh terms",
+     "source": "Not on the page (also item 8: sons, plural)",
+     "correction": "Rewritten"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "17-22",
+     "checklistItem": "3",
+     "current": "the Gemara sometimes names its conclusion before explaining",
+     "source": "Generalization about how the Talmud works",
+     "correction": "Restated what the sugya says; type changed to open_question (item 11) since the sugya is unfinished"
+    },
+    {
+     "fields": [
+      "argumentFlow[1].type",
+      "argumentFlow[1].sourceRefs"
+     ],
+     "lines": "18-22",
+     "checklistItem": "11",
+     "current": "type 'stub'; verse ref on line 22",
+     "source": "Step contains a verse proof (lines 18-20) and an unfinished qualification (20-22)",
+     "correction": "Split into proof step (line 19, l17) and qualification step (lines 20 l17, 22 l22)"
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "17",
+     "checklistItem": "11",
+     "current": "temple-destruction",
+     "source": "Shiloh, not a Temple, is the subject",
+     "correction": "Replaced by destruction-of-shiloh"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "Contract: empty string",
+     "correction": "Set to \"\""
+    }
+   ]
+  }
+ ],
+ "repairs": {
+  "lineRangeChanged": false,
+  "summaryChanged": true,
+  "glossaryChanged": true,
+  "protectedFieldsUntouched": "rashiTranslations, lines arrays, lineRange, sefariaRefs verified identical to HEAD"
+ },
+ "advisories": [
+  "The Rashi column ends with a bare line ששהו (rendered in rashiTranslations as 'That they delayed', linked to l22); it is likely a catchword or the start of a Rashi completed on 9b. Flag only; source not edited.",
+  "Speaker of 'tzei meihem' (lines 14-17) and of 'gilui arayot dikhtiv' (lines 18-20) is not explicitly marked in the text; recorded as continuation/elaboration."
+ ],
+ "allFieldsChecked": "Every semantic field on the amud was checked, including those that looked fine and were kept: daf summary, both glossary entries, and for each of the three sugyot display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type and text)/reasoningPattern(id, category, notes)/ahaMoment/learningBlocker/memoryAnchor, every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot reasons, finalRuling, requiresUnderstanding, difficulty, alternateAngles, prerequisiteKnowledge. The removed concepts field was not touched."
+}

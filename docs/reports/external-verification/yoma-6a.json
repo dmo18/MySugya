@@ -1,0 +1,755 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "6a",
+ "generatedAt": "2026-12-09T03:24:39+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-006.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:30+00:00",
+   "sha256": "04986e67fc8d0667"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.6a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:30+00:00",
+   "sha256": "6a87e9f898bc9358"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:29+00:00",
+   "sha256": "190f030c5a408c1c"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:30+00:00",
+   "sha256": "d9ee77b0355d4dcb"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:29+00:00",
+   "sha256": "67dd839955b935ee"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:29+00:00",
+   "sha256": "93a4fcba164b5b99"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 247,
+   "theirWords": 245,
+   "matchedWords": 245,
+   "agreement": 0.9919,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 202,
+     "ours": "ג",
+     "theirs": "",
+     "context": "כל חייבי טבילות"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 246,
+     "ours": "אלא",
+     "theirs": "",
+     "context": "שבעה כתיב ביה"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 247,
+   "theirWords": 251,
+   "matchedWords": 235,
+   "agreement": 0.9514,
+   "coverageOfTheirs": 0.9363,
+   "hunkCount": 12,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 17,
+     "ours": "ואחכ",
+     "theirs": "ואחר כך",
+     "context": "ולמאן דאמר אהרן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 26,
+     "ours": "קמל",
+     "theirs": "קא משמע לן",
+     "context": "אמר לך ההוא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 46,
+     "ours": "ואחכ",
+     "theirs": "ואחר כך",
+     "context": "שמע מינה אהרן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 64,
+     "ours": "כדקאמרי",
+     "theirs": "כדקאמרינן",
+     "context": "מפרישין למה מפרישין"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 66,
+     "ours": "לר",
+     "theirs": "לרבי",
+     "context": "מפרישין כדקאמרי אי"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 81,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "למה פירש תניא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 133,
+     "ours": "עכ",
+     "theirs": "עד כאן",
+     "context": "אפילו תימרו רבנן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 138,
+     "ours": "דרע",
+     "theirs": "דרבי עקיבא",
+     "context": "פליגי רבנן עליה"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 148,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "מודו ליה אמר"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 186,
+     "ours": "אפי",
+     "theirs": "אפילו",
+     "context": "שימי מנהרדעא אמר"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 202,
+     "ours": "ג",
+     "theirs": "",
+     "context": "כל חייבי טבילות"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 246,
+     "ours": "אלא",
+     "theirs": "",
+     "context": "שבעה כתיב ביה"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 247,
+   "theirWords": 245,
+   "matchedWords": 245,
+   "agreement": 0.9919,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 202,
+     "ours": "ג",
+     "theirs": "",
+     "context": "כל חייבי טבילות",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 246,
+     "ours": "אלא",
+     "theirs": "",
+     "context": "שבעה כתיב ביה",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 247,
+   "theirWords": 263,
+   "matchedWords": 246,
+   "agreement": 0.996,
+   "coverageOfTheirs": 0.9354,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "ולמאן דאמר אהרן ובניו בבת אחת הכתיב ויחגור אותו באבנט והדר כתיב ויחגור אותם אבנט",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 202,
+     "ours": "ג",
+     "theirs": "",
+     "context": "כל חייבי טבילות",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 247,
+     "ours": "",
+     "theirs": "לאו לטבילתן",
+     "context": "כתיב ביה אלא",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 252,
+  "theirWords": 251,
+  "matchedWords": 251,
+  "agreement": 0.996,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 251,
+    "ours": "אלא",
+    "theirs": "",
+    "context": "שבעה כתיב ביה"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 16,
+  "segmentsSefaria": 15,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": [
+   {
+    "line": "yoma-006a-l35",
+    "text": "Rather, it not to their immersion,"
+   }
+  ]
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 643,
+   "theirWords": 641,
+   "matchedWords": 641,
+   "agreement": 0.9969,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 441,
+     "ours": "א",
+     "theirs": "",
+     "context": "מטמאה את בועלה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 642,
+     "ours": "שמטמא",
+     "theirs": "",
+     "context": "וטמא שבעת ימים"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 202,
+   "ours": "ג",
+   "theirs": "",
+   "context": "כל חייבי טבילות"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 246,
+   "ours": "אלא",
+   "theirs": "",
+   "context": "שבעה כתיב ביה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 17,
+   "ours": "ואחכ",
+   "theirs": "ואחר כך",
+   "context": "ולמאן דאמר אהרן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 26,
+   "ours": "קמל",
+   "theirs": "קא משמע לן",
+   "context": "אמר לך ההוא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 46,
+   "ours": "ואחכ",
+   "theirs": "ואחר כך",
+   "context": "שמע מינה אהרן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 64,
+   "ours": "כדקאמרי",
+   "theirs": "כדקאמרינן",
+   "context": "מפרישין למה מפרישין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 66,
+   "ours": "לר",
+   "theirs": "לרבי",
+   "context": "מפרישין כדקאמרי אי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 81,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "למה פירש תניא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 133,
+   "ours": "עכ",
+   "theirs": "עד כאן",
+   "context": "אפילו תימרו רבנן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 138,
+   "ours": "דרע",
+   "theirs": "דרבי עקיבא",
+   "context": "פליגי רבנן עליה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 148,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "מודו ליה אמר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 186,
+   "ours": "אפי",
+   "theirs": "אפילו",
+   "context": "שימי מנהרדעא אמר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 202,
+   "ours": "ג",
+   "theirs": "",
+   "context": "כל חייבי טבילות"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 246,
+   "ours": "אלא",
+   "theirs": "",
+   "context": "שבעה כתיב ביה"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 251,
+   "ours": "אלא",
+   "theirs": "",
+   "context": "שבעה כתיב ביה"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 441,
+   "ours": "א",
+   "theirs": "",
+   "context": "מטמאה את בועלה"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 642,
+   "ours": "שמטמא",
+   "theirs": "",
+   "context": "וטמא שבעת ימים"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 202,
+   "ours": "ג",
+   "theirs": "",
+   "context": "כל חייבי טבילות",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 246,
+   "ours": "אלא",
+   "theirs": "",
+   "context": "שבעה כתיב ביה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "ולמאן דאמר אהרן ובניו בבת אחת הכתיב ויחגור אותו באבנט והדר כתיב ויחגור אותם אבנט",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 247,
+   "ours": "",
+   "theirs": "לאו לטבילתן",
+   "context": "כתיב ביה אלא",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "literal-english",
+   "against": "sefariaWdEnglishBold",
+   "severity": "FLAG",
+   "kind": "TEXT",
+   "line": "yoma-006a-l35",
+   "text": "Rather, it not to their immersion,"
+  }
+ ],
+ "flagCount": 3,
+ "benignCount": 9,
+ "variantCount": 10,
+ "reviewerChecks": {
+  "daf": "6a",
+  "reader": "ext-reader-6a-31b9",
+  "translation": [
+   {
+    "where": "yoma-006a-l28",
+    "ours": "all those obligated in immersions, their immersion is during the day... menstruating woman and a woman after childbirth... at night",
+    "sefaria": "same as ours",
+    "thirdParty": "All those who are obliged to take the ritual bath must take the bath at night. A menstruant and a woman after confinement immerse during the day.",
+    "verdict": "THIRD_PARTY_WRONG",
+    "note": "Hebrew: טבילתן ביום ... נדה ויולדת טבילתן בלילה. Soncino body text swaps day and night (its own note 17 has it right). Ours is correct."
+   },
+   {
+    "where": "yoma-006a-l35",
+    "ours": "en: empty; en_lit: Rather, it not to their immersion,",
+    "sefaria": "same as ours",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "The line's Hebrew is only אלא. en_lit carries words from the 6b continuation (not to their immersion) that are not on this line. Minor; matches the mechanical literal-english FLAG."
+   },
+   {
+    "where": "yoma-006a-l31/l33",
+    "ours": "No, the baraita is merely comparing the duration of their impurity",
+    "sefaria": "same as ours",
+    "thirdParty": "No, it is concerning [the conditions of] their uncleanness",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew says only לטומאתן. Rashi adds degree (av hatumah vs rishon) besides duration; Sefaria narrows to duration, which l33 then supports. Not a meaning error."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "6a summary and all three sugyot",
+    "ours": "flow: belts; why separate from house; Rav Chisda; R. Zeira; Rav Shimi; two baraita objections; ends at ela",
+    "sefaria": "",
+    "thirdParty": "Kollel outline 1(a)-(h), 2(a)-(k) and Soncino follow the same order",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "No contradiction found. Speakers, conclusions, and the open ending at ela agree with the Hebrew. Outline 2(d)2 paraphrases Rav Chisda as 'discovered immediately', consistent with ours. No nothing-beyond-the-page item violated in learner fields reviewed."
+   },
+   {
+    "where": "rashiTranslations vilnaLine 63 (displayed Rashi helper English, linked to l35)",
+    "ours": "the comment continues on 6b, explaining that a bo'el niddah renders a bed or seat impure like any other father of impurity",
+    "sefaria": "שמטמא",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Checklist item 9 (out of range): the helper English for a one-word catchword asserts the content and outcome of the 6b continuation, which is not on this page."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-006a-048",
+    "ours": "upon cleaning herself right after sunset, they are certainly impure",
+    "sefaria": "שקנחה בפרישת יציאת השמש מיד טמאים ודאי",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "השמש here is the euphemism for the male member (cf. משמשות); the phrase means she wiped immediately at his withdrawal. Nothing about sunset. Meaning-changing."
+   },
+   {
+    "where": "rashi-yoma-006a-057",
+    "ours": "came to a niddah on the day of his separation, at night of the eve of Yom Kippur",
+    "sefaria": "זה אם בא על נדה ביום פרישתו בלילה דיוה\"כ",
+    "thirdParty": "Soncino n.15: he would ritually be impure at the night of the Day of Atonement",
+    "verdict": "OURS_WRONG",
+    "note": "Rashi answers 'when would he immerse': on the night of Yom Kippur itself (בלילה דיוה\"כ), not the night of the eve. Ours shifts the immersion a day and attaches it to the relations."
+   },
+   {
+    "where": "rashi-yoma-006a-058",
+    "ours": "performs the service the next day, which is the eve of Yom Kippur itself, his sun having set",
+    "sefaria": "ועביד למחר של ערב יוה\"כ הערב שמשו",
+    "thirdParty": "Soncino n.16: be fit to officiate on the Day of Atonement",
+    "verdict": "OURS_WRONG",
+    "note": "למחר של ערב יוה\"כ is the morrow of the eve, i.e. Yom Kippur. Ours says he serves on the eve itself, which contradicts Rashi and the sugya."
+   },
+   {
+    "where": "rashi-yoma-006a-031/032",
+    "ours": "for surely he was compelled to, since the Parhedrin chamber was not sacred",
+    "sefaria": "שהרי על כרחך לשכת פרהדרין לא היתה קדושה",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "על כרחך means 'you must say' (the chamber perforce was not sanctified); ours makes the High Priest the one compelled. Small but changes the referent."
+   },
+   {
+    "where": "rashi-yoma-006a-052",
+    "ours": "longer than the 'delay' whose time is called 'at once,'",
+    "sefaria": "ששהתה יותר מאחר זמן שהזמן אותיום ואחר זמן לאחר אותיום",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Rashi: 'the time' (זמן) is otiyom and 'after time' is after otiyom. Ours labels the delay itself as 'at once', blurring the three stages. Low severity; the rest of the line is correct."
+   },
+   {
+    "where": "rashi-yoma-006a-063",
+    "ours": "the comment continues on 6b, explaining that a bo'el niddah renders a bed or seat impure...",
+    "sefaria": "שמטמא",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Helper English invents a full explanation for a one-word fragment; content is not on this amud (see writeups)."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara he, before טבילתן ביום (l28)",
+    "ours": "ג (raw daftext/talmuddev: חייבי טבילות [ג] טבילתן)",
+    "sefaria": "absent",
+    "thirdParty": "Mechon Mamre absent",
+    "verdict": "tool artifact, fine",
+    "note": "Vilna marginal-note marker [ג] in the raw daftext; the displayed vocalized he of l28 does not carry it. Not a text difference."
+   },
+   {
+    "where": "rashi he, rashi-yoma-006a-053",
+    "ours": "ואח\"כ מטמאה את בועלה א] מעת לעת",
+    "sefaria": "ואח\"כ מטמאה את בועלה מעת לעת",
+    "thirdParty": "",
+    "verdict": "FLAG_FOR_OWNER",
+    "note": "Edition note marker א] (Hagahot reference) left inside displayed Rashi Hebrew with a lone bracket. Not a reading variant, but a visible stray marker."
+   },
+   {
+    "where": "gemara he, l02/l06/l08/l18",
+    "ours": "ואחכ, קמל, כדקאמרי, עכ, דרע (abbreviations)",
+    "sefaria": "ואחר כך, קא משמע לן, כדקאמרינן, עד כאן, דרבי עקיבא",
+    "thirdParty": "Mechon Mamre uses the same abbreviations as ours",
+    "verdict": "edition variant, fine",
+    "note": "Abbreviation versus expansion only; the displayed vocalized he is already expanded. No meaning difference."
+   },
+   {
+    "where": "dafyomiOutlineQuotes insert at start and after אלא",
+    "ours": "(not present)",
+    "sefaria": "(not present)",
+    "thirdParty": "outline quotes from 5b and 6b",
+    "verdict": "tool artifact, fine",
+    "note": "The outline quotes lines from 5b and 6b; they belong to the neighbouring amudim."
+   }
+  ],
+  "summary": "The Gemara Hebrew matches Mechon Mamre and Sefaria apart from abbreviations and a Vilna note marker. The Gemara English and the write-ups (daf summary, three sugyot, argumentFlow, glossary) follow the Hebrew and agree with Soncino and the Kollel outline on speakers, order, and the open ending at ela. The faults are in the Rashi helper English: line 48 renders the euphemism שמש as sunset, lines 57-58 move Rav Shimi's and Rabbi Zeira's timing by a day (service 'on the eve of Yom Kippur'), line 31-32 misreads על כרחך, and line 63 invents a 6b explanation for a one-word catchword. Soncino's own body text swaps day and night in the l28 baraita; ours is right. A stray א] marker sits in Rashi Hebrew line 53, and the l35 en_lit carries 6b words."
+ }
+}

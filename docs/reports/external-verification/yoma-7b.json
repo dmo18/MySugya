@@ -1,0 +1,583 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "7b",
+ "generatedAt": "2026-12-09T03:24:41+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-007.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:33+00:00",
+   "sha256": "c2789798f0c4f5c0"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.7b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:34+00:00",
+   "sha256": "e5d1916f51a4ab5a"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:34+00:00",
+   "sha256": "6ee84e24cc94e991"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:34+00:00",
+   "sha256": "418f4fb5b104c300"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:34+00:00",
+   "sha256": "5f1dce4226844de3"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:34+00:00",
+   "sha256": "b35692884c422a54"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 152,
+   "theirWords": 151,
+   "matchedWords": 151,
+   "agreement": 0.9934,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "ומה",
+     "theirs": "",
+     "context": "ושעה קו מציץ"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 152,
+   "theirWords": 157,
+   "matchedWords": 143,
+   "agreement": 0.9408,
+   "coverageOfTheirs": 0.9108,
+   "hunkCount": 9,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 28,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "דברי רבי שמעון"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 43,
+     "ours": "רש",
+     "theirs": "רבי שמעון",
+     "context": "מרצה אמר לו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 46,
+     "ours": "ביוהכ",
+     "theirs": "ביום הכפורים",
+     "context": "רש כהן גדול"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 55,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "ומרצה אמר לו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 60,
+     "ours": "ביוהכ",
+     "theirs": "ביום הכפורים",
+     "context": "הנח לכהן גדול"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 66,
+     "ours": "דרש",
+     "theirs": "דרבי שמעון",
+     "context": "לו בציבור מכלל"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 76,
+     "ours": "דכע",
+     "theirs": "דכולי עלמא",
+     "context": "אביי בנשבר הציץ"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 149,
+     "ours": "קו",
+     "theirs": "קל וחומר",
+     "context": "בכל שעה ושעה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "ומה",
+     "theirs": "",
+     "context": "ושעה קו מציץ"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 152,
+   "theirWords": 151,
+   "matchedWords": 150,
+   "agreement": 0.9868,
+   "coverageOfTheirs": 0.9934,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 55,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "ומרצה אמר לו",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "ומה",
+     "theirs": "",
+     "context": "ושעה קו מציץ",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 152,
+   "theirWords": 187,
+   "matchedWords": 151,
+   "agreement": 0.9934,
+   "coverageOfTheirs": 0.8075,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 55,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "ומרצה אמר לו",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 152,
+     "ours": "",
+     "theirs": "ציץ שאין בו אלא אזכרה אחת אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "קו מציץ ומה",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 158,
+  "theirWords": 157,
+  "matchedWords": 157,
+  "agreement": 0.9937,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 157,
+    "ours": "ומה",
+    "theirs": "",
+    "context": "קל וחומר מציץ"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 7,
+  "segmentsSefaria": 6,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 122,
+   "theirWords": 121,
+   "matchedWords": 120,
+   "agreement": 0.9836,
+   "coverageOfTheirs": 0.9917,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 50,
+     "ours": "היא",
+     "theirs": "הוא",
+     "context": "בצבור אלמא היתר"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 121,
+     "ours": "אחד",
+     "theirs": "",
+     "context": "את עון הקדשים"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "ומה",
+   "theirs": "",
+   "context": "ושעה קו מציץ"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 28,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "דברי רבי שמעון"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 43,
+   "ours": "רש",
+   "theirs": "רבי שמעון",
+   "context": "מרצה אמר לו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 46,
+   "ours": "ביוהכ",
+   "theirs": "ביום הכפורים",
+   "context": "רש כהן גדול"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 55,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "ומרצה אמר לו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 60,
+   "ours": "ביוהכ",
+   "theirs": "ביום הכפורים",
+   "context": "הנח לכהן גדול"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 66,
+   "ours": "דרש",
+   "theirs": "דרבי שמעון",
+   "context": "לו בציבור מכלל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 76,
+   "ours": "דכע",
+   "theirs": "דכולי עלמא",
+   "context": "אביי בנשבר הציץ"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 149,
+   "ours": "קו",
+   "theirs": "קל וחומר",
+   "context": "בכל שעה ושעה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "ומה",
+   "theirs": "",
+   "context": "ושעה קו מציץ"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 157,
+   "ours": "ומה",
+   "theirs": "",
+   "context": "קל וחומר מציץ"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 50,
+   "ours": "היא",
+   "theirs": "הוא",
+   "context": "בצבור אלמא היתר"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 121,
+   "ours": "אחד",
+   "theirs": "",
+   "context": "את עון הקדשים"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 55,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "ומרצה אמר לו",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "ומה",
+   "theirs": "",
+   "context": "ושעה קו מציץ",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 55,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "ומרצה אמר לו",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 152,
+   "ours": "",
+   "theirs": "ציץ שאין בו אלא אזכרה אחת אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "קו מציץ ומה",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 0,
+ "benignCount": 10,
+ "variantCount": 7,
+ "reviewerChecks": {
+  "daf": "7b",
+  "reader": "rv3-ctx-ext-7b-8f64fd7c42c4c407",
+  "translation": [],
+  "writeups": [],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-007b-018",
+    "ours": "'One' - the word is cut off here; the tzitz bears only a single inscribed mention of God's name, the premise opening the kal v'chomer...",
+    "sefaria": "Hebrew here is only the single word: אחד (Sefaria Rashi on 7b has no matching comment)",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Helper English supplies content the Hebrew line does not contain: the single-azkara premise and the kal vachomer continuation come from 8a. Item 9 (out of range) style issue in the Rashi layer. Suggest limiting to: the word is cut off and continues on 8a."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "yoma-007b-l04 (oursAt 43) and yoma-007b-l08 (oursAt 66)",
+    "ours": "ר\"ש / דר\"ש (vocalized text spells out רַבִּי שִׁמְעוֹן)",
+    "sefaria": "רבי שמעון / דרבי שמעון",
+    "thirdParty": "Mechon Mamre: ר\"ש, דר\"ש",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation versus expansion only; same reading. Fine."
+   },
+   {
+    "where": "yoma-007b-l04 (oursAt 46) and yoma-007b-l08 (oursAt 60)",
+    "ours": "ביוה\"כ",
+    "sefaria": "ביום הכפורים",
+    "thirdParty": "Mechon Mamre: ביוה\"כ",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation only; our displayed he already reads בְּיוֹם הַכִּפּוּרִים. Fine."
+   },
+   {
+    "where": "yoma-007b-l11 (oursAt 76)",
+    "ours": "דכ\"ע",
+    "sefaria": "דכולי עלמא",
+    "thirdParty": "Mechon Mamre: דכ\"ע",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation only; our he reads דְּכוּלֵּי עָלְמָא. Fine."
+   },
+   {
+    "where": "yoma-007b-l15 (oursAt 149)",
+    "ours": "ק\"ו",
+    "sefaria": "קל וחומר",
+    "thirdParty": "Mechon Mamre: ק\"ו",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation only; our he reads קַל וָחוֹמֶר. Fine."
+   },
+   {
+    "where": "yoma-007b-l18 (oursAt 152)",
+    "ours": "ומה (amud ends)",
+    "sefaria": "Sefaria sides with ours",
+    "thirdParty": "Outline text continues with the 8a kal vachomer plus website navigation text",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "The insert is the continuation on 8a and scraped page chrome, not a textual variant. Ours fine."
+   }
+  ],
+  "summary": "Our Gemara Hebrew matches Mechon Mamre and Sefaria in substance; all VARIANT flags are abbreviation expansions or a scraped outline continuation, none a real textual difference. Our English (en) agrees with Soncino on every speaker, the Yom Kippur proof and rebuttal, the dchuya inference about R. Shimon, Abaye's broken-tzitz versus peg distinction, both readings of tamid, and Rabba bar Rav Huna's tefillin teaching; en_lit is fragmentary by design but not wrong. The daf summary and both sugya write-ups follow the Hebrew and the Kollel outline step for step, attribute Rashi detail to Rashi, and stop the kal vachomer at u'mah without stating its 8a content. The only finding is the helper English on Rashi line 18 (just the word אחד), which imports the 8a single-azkara premise that the Hebrew line does not state."
+ }
+}

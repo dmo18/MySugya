@@ -1,0 +1,45 @@
+{
+  "reviewId": "rv3-second1-3b",
+  "reviewerContextId": "rv3-ctx-second1-3b-42da7ea23889ff62",
+  "daf": "3b",
+  "round": 1,
+  "sourceFirst": true,
+  "method": "Read all 54 Hebrew Gemara lines of 3b (talmuddev lines), all 49 Hebrew Rashi column lines, and the full 3a amud for context; wrote an independent flow and boundary map; only then read the candidate enrichment (3b.learning.json, identical semantic content to the packet currentEnrichment) and checked the daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Segment ownership checked in learning_data.js; ran validate_source_refs.py --daf 3b (22/22 OK) and checked quizSeed refs by hand; checked requiresUnderstanding/relatedSugyot ids resolve; checked argumentFlow types against shared/argument_step_taxonomy.json and takeaway types against shared/schema_map.js. Sefaria English consulted only as a rendering reference.",
+  "independentSourceFlow": [
+    "L1-2 (continuing 3a L17-20, R. Abahu's 'his bull and ram' and 'this works for the one who says kach lecha / aseh lecha mean from your own'): but according to the one who says communal, what is there to say?",
+    "L2-7 baraita: R. Yoshiya: kach lecha and aseh lecha = yours, v'yikchu elecha = communal. R. Yonatan: both kach lecha and v'yikchu elecha = communal; kach lecha means, kivyachol, I want from yours more than from theirs. (Rashi L1-5: aseh lecha like the trumpets; explanation of kivyachol.)",
+    "L7-12 Abba Chanan in the name of R. Elazar: 've'asita lecha aron etz' vs 've'asu aron atzei shittim': when Israel do the will of the Makom vs when they do not. (Rashi: when they do His will the work is called by their name.)",
+    "L12-19 Answer (Rashi: tiruzta): they dispute only general takings (kach lecha samim) and makings (aseh lecha two silver trumpets); these cases specify 'yours': milu'im - to Israel 'take a goat', to Aaron 'take for yourself a calf', why needed? kach lecha = yours. (Rashi: the verse changed its wording from how it began.)",
+    "L20-25 Yom Kippur: 'with this Aaron shall come ... bull for a sin-offering' and 'from the congregation ... two goats', why 'the bull of the sin-offering which is his'? lo = his own.",
+    "L25-28 Rav Ashi: derive bull for sin-offering and ram for burnt-offering from the same, excluding Rosh Hashana and Atzeret where both are burnt-offerings. (Rashi: YK HP individual bull/ram; eighth day of milu'im calf/ram.)",
+    "L28-30 Ravina: HP service from HP service, excluding all our difficulties. (Rashi: milu'im, 'and Aaron drew near to the altar'.)",
+    "L30-35 Some say Ravina: first service from first service. What is first? If first by HP, that is the first version; rather first in a place. (Rashi: first YK inside the innermost place; eighth day first on outer altar; Moses' week in a white robe not counted.)",
+    "L35-40 Rav Dimi: R. Yochanan teaches one ('la'asot lechaper' = YK acts); RYBL two ('la'asot' = parah, 'lechaper' = YK). (Rashi: R. Yochanan expounds only one separation from 'ka'asher asa bayom hazeh'.)",
+    "L40-41 Challenge: mishna seven days before YK and before burning the parah. Answer: maalah be'alma. (Rashi: because of the leniency of deliberately rendering the burning priest impure, many stringencies.)",
+    "L41-45 Challenge: R. Minyomi bar Chilkiya - R. Machseya bar Idi - R. Yochanan teaches two. Answer: that is his teacher's; Ravin: R. Yochanan in the name of R. Yishmael.",
+    "L45-50 Reish Lakish to R. Yochanan: from milu'im? Then all written there indispensable here too; if so, mishna says 'matkinin lo kohen acher', not 'mafrishin'; if matkinin = mafrishin, let it say one verb for both. (Rashi: replacement serves without separation; ref to 5a.)",
+    "L50-53 'Then from where do you?' Reish Lakish: Sinai, cloud six days, called Moses on the seventh; what is six days? binyan av: whoever enters the camp of the Shechinah needs six days' separation. (Rashi: Moses separated before entering; the cloud covered Moses.)",
+    "L53-54 But we learned seven! Our mishna is R. Yehuda ben Beteira who is concerned for 'tum'at' ... - cut off at the end of the amud."
+  ],
+  "boundaryVerdict": "VERIFIED. s01 L1-19 (continuation of 3a question, baraita, Abba Chanan, answer through the milu'im inference), s02 L20-34 (YK 'lo', Rav Ashi, Ravina two versions), s03 L35-44 (Rav Dimi, two challenges to R. Yochanan), s04 L45-54 (Reish Lakish, Sinai, mishna = R. Yehuda ben Beteira, cut off). Lines 20, 35, 41, 45, 47, 50, 53 each start a new segment and are correctly owned by it per the accepted convention. See advisory on the answer spanning s01/s02.",
+  "dafSummaryVerdict": "VERIFIED",
+  "dafLevelDefects": [],
+  "perSugya": [
+    {"sugyaId": "yoma-003b-s01", "verdict": "CONFIRMED", "defects": [],
+     "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway+type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor, alternateAngles), argumentFlow steps 1-5 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-003a-s03 resolves), prerequisiteKnowledge (background-only, sugya starts at L1 and continues 3a L17-20; accurate to 3a), misconceptions, relatedSugyot, visualizableElements, quizSeeds (refs l02/v2, l12/v16 correct), finalRuling empty, topicTags."},
+    {"sugyaId": "yoma-003b-s02", "verdict": "CONFIRMED", "defects": [],
+     "fieldsChecked": "Every field checked: display, learning (all subfields incl. takeaway type and reasoningPattern), argumentFlow steps 1-6 (types question/resolution/proposal/proof valid; sourceRefs l20/v20, l25/v25, l28/v28, l30/v30,32,34 correct), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements (Rashi-attributed), quizSeeds (l25/v25, l30/v33), finalRuling empty, topicTags. Rashi attributions (individual HP offering, 'and Aaron drew near', innermost place vs outer altar, Moses in white robe) match Hebrew Rashi L10-33."},
+    {"sugyaId": "yoma-003b-s03", "verdict": "CONFIRMED", "defects": [],
+     "fieldsChecked": "Every field checked: display, learning (all subfields), argumentFlow steps 1-5 (sourceRefs l35/v35, l40/v40, l41/v41,42,44; v41 resolves to l41 per convention), conceptRefs, requiresUnderstanding (yoma-002a-s02, yoma-002a-s06 resolve), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling empty, topicTags. Rashi on maalah be'alma and on R. Yochanan's single separation match Hebrew Rashi L33-38."},
+    {"sugyaId": "yoma-003b-s04", "verdict": "CONFIRMED", "defects": [],
+     "fieldsChecked": "Every field checked: display, learning (all subfields), argumentFlow steps 1-6 (sourceRefs l45/v45, l47/v48, l50/v50,52, l53/v53), conceptRefs, requiresUnderstanding, misconceptions (incl. physical end of amud handled correctly: no outcome of R. Yehuda ben Beteira's reason stated), relatedSugyot, visualizableElements, quizSeeds, finalRuling empty, topicTags. 'Prepare another priest in his place' is the accepted rendering of 'matkinin lo kohen acher' (Sefaria: 'in his stead'), not a loose quotation. Rashi (replacement serves without separation; cloud covered Moses) matches Hebrew Rashi L42-47."}
+  ],
+  "advisories": [
+    "s03 display.title 'one case or two derived from the inauguration?': lines 35-44 do not say 'inauguration'; the identification rests on the quoted verse 'ka'asher asa bayom hazeh' (the milu'im verse) and on L46 in s04. Treated as identification of a quoted verse, not an added claim; a repairer could prefer 'one case or two from to do, to atone?'.",
+    "s02 display.oneLine / learning.coreTension / takeaway name the inauguration as Rav Ashi's and Ravina's comparand at the Gemara layer; on the page it is implicit and made explicit by Rashi (L12-16, L20-22). Supported by Rashi on the sugya's own lines and by the passage frame; not rejected.",
+    "s03 takeaway.type 'legal_principle': the text is mainly about what is derived from 'to do, to atone' and to whom a tradition belongs; 'derivation_principle' would fit slightly better. Not a clear mismatch since it also classifies the heifer's seven days as a stringency.",
+    "s03 reasoningPattern.id 'rabbinic_vs_torah' covers only the first answer (maalah be'alma, supported by Rashi 'asu bah maalot'); the second answer (his teacher's) is an attribution move. Notes describe both correctly.",
+    "s04 step-02 speaker 'Reish Lakish' for the 'v'chi teima' continuation and step-05/06 speaker 'Gemara' are standard readings of an unmarked stretch; either attribution is defensible from the page.",
+    "Boundary: the single answer 'hanach perushei ka meparesh' covers both milu'im (L16-19, s01) and Yom Kippur (L20-25, s02); the split follows segment l20 and s02 explicitly says 'Continuing its answer', so no misattribution results."
+  ]
+}

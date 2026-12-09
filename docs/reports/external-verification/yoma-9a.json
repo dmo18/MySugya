@@ -1,0 +1,760 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "9a",
+ "generatedAt": "2026-12-09T03:24:43+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-009.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:40+00:00",
+   "sha256": "fed5e1df6199e196"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.9a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:39+00:00",
+   "sha256": "bf22e966b6f7c772"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:39+00:00",
+   "sha256": "afaa9de92316ac96"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:39+00:00",
+   "sha256": "0dfa541411be7fae"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:39+00:00",
+   "sha256": "4eb8c76eb10a8e0c"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:38+00:00",
+   "sha256": "109cef62755780d6"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 196,
+   "theirWords": 199,
+   "matchedWords": 195,
+   "agreement": 0.9949,
+   "coverageOfTheirs": 0.9799,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 158,
+     "ours": "",
+     "theirs": "שמואל א ב כב",
+     "context": "גלוי עריות דכתיב"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 195,
+     "ours": "ששהו",
+     "theirs": "",
+     "context": "אלא טועה מתוך"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 196,
+   "theirWords": 203,
+   "matchedWords": 183,
+   "agreement": 0.9337,
+   "coverageOfTheirs": 0.9015,
+   "hunkCount": 13,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 28,
+     "ours": "בירושלם",
+     "theirs": "בירושלים",
+     "context": "נפרשו ונסקו וניכלוהו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 37,
+     "ours": "יב",
+     "theirs": "שנים עשר",
+     "context": "חובטין אותן כל"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 56,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "בר בר חנה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 83,
+     "ours": "יח",
+     "theirs": "שמונה עשר",
+     "context": "שמשו בו אלא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 93,
+     "ours": "ד",
+     "theirs": "ארבע",
+     "context": "מקדש שני שעמד"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 105,
+     "ours": "מ",
+     "theirs": "ארבעים",
+     "context": "כהנים צא מהם"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 122,
+     "ours": "יא",
+     "theirs": "אחת עשרה",
+     "context": "פאבי ואמרי לה"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 124,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "לה יא ששמש"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 138,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "לא הוציא שנתו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 178,
+     "ours": "ואעג",
+     "theirs": "ואף על גב",
+     "context": "פתח אהל מועד"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 180,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "מועד ואעג דאמר"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 184,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "שמואל בר נחמני"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 195,
+     "ours": "ששהו",
+     "theirs": "",
+     "context": "אלא טועה מתוך"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 196,
+   "theirWords": 196,
+   "matchedWords": 193,
+   "agreement": 0.9847,
+   "coverageOfTheirs": 0.9847,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 28,
+     "ours": "בירושלם",
+     "theirs": "בירושלים",
+     "context": "נפרשו ונסקו וניכלוהו",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 56,
+     "ours": "אר",
+     "theirs": "אמר ר",
+     "context": "בר בר חנה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 195,
+     "ours": "ששהו",
+     "theirs": "",
+     "context": "אלא טועה מתוך",
+     "sefariaSidesWithOurs": false
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 196,
+   "theirWords": 213,
+   "matchedWords": 193,
+   "agreement": 0.9847,
+   "coverageOfTheirs": 0.9061,
+   "hunkCount": 4,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "תנן התם הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה בשלמא תרומה גדולה לא דתניא",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 28,
+     "ours": "בירושלם",
+     "theirs": "בירושלים",
+     "context": "נפרשו ונסקו וניכלוהו",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 56,
+     "ours": "אר",
+     "theirs": "אמר ר",
+     "context": "בר בר חנה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 195,
+     "ours": "ששהו",
+     "theirs": "",
+     "context": "אלא טועה מתוך",
+     "sefariaSidesWithOurs": false
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 204,
+  "theirWords": 203,
+  "matchedWords": 203,
+  "agreement": 0.9951,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "TEXT",
+    "oursAt": 203,
+    "ours": "ששהו",
+    "theirs": "",
+    "context": "אלא טועה מתוך"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 7,
+  "segmentsSefaria": 6,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 110,
+   "theirWords": 109,
+   "matchedWords": 109,
+   "agreement": 0.9909,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 109,
+     "ours": "ששהו",
+     "theirs": "",
+     "context": "פורסי פקידי המלך"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 158,
+   "ours": "",
+   "theirs": "שמואל א ב כב",
+   "context": "גלוי עריות דכתיב"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 195,
+   "ours": "ששהו",
+   "theirs": "",
+   "context": "אלא טועה מתוך"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 28,
+   "ours": "בירושלם",
+   "theirs": "בירושלים",
+   "context": "נפרשו ונסקו וניכלוהו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 37,
+   "ours": "יב",
+   "theirs": "שנים עשר",
+   "context": "חובטין אותן כל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 56,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "בר בר חנה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 83,
+   "ours": "יח",
+   "theirs": "שמונה עשר",
+   "context": "שמשו בו אלא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 93,
+   "ours": "ד",
+   "theirs": "ארבע",
+   "context": "מקדש שני שעמד"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 105,
+   "ours": "מ",
+   "theirs": "ארבעים",
+   "context": "כהנים צא מהם"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 122,
+   "ours": "יא",
+   "theirs": "אחת עשרה",
+   "context": "פאבי ואמרי לה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 124,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "לה יא ששמש"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 138,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "לא הוציא שנתו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 178,
+   "ours": "ואעג",
+   "theirs": "ואף על גב",
+   "context": "פתח אהל מועד"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 180,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "מועד ואעג דאמר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 184,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "שמואל בר נחמני"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 195,
+   "ours": "ששהו",
+   "theirs": "",
+   "context": "אלא טועה מתוך"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 203,
+   "ours": "ששהו",
+   "theirs": "",
+   "context": "אלא טועה מתוך"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 109,
+   "ours": "ששהו",
+   "theirs": "",
+   "context": "פורסי פקידי המלך"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 28,
+   "ours": "בירושלם",
+   "theirs": "בירושלים",
+   "context": "נפרשו ונסקו וניכלוהו",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 56,
+   "ours": "אר",
+   "theirs": "אמר ר",
+   "context": "בר בר חנה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 195,
+   "ours": "ששהו",
+   "theirs": "",
+   "context": "אלא טועה מתוך",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "תנן התם הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה בשלמא תרומה גדולה לא דתניא",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 28,
+   "ours": "בירושלם",
+   "theirs": "בירושלים",
+   "context": "נפרשו ונסקו וניכלוהו",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 56,
+   "ours": "אר",
+   "theirs": "אמר ר",
+   "context": "בר בר חנה",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 3,
+ "benignCount": 6,
+ "variantCount": 14,
+ "reviewerChecks": {
+  "daf": "9a",
+  "reader": "rv3-ctx-ext-9a-1b4ebb86203b3d42",
+  "translation": [
+   {
+    "where": "yoma-009a-l13",
+    "ours": "and some say eleven ... After deducting those 130 or 141 years",
+    "sefaria": "same as ours",
+    "thirdParty": "ten, which Ishmael b. Fabi served, or, as some say, the eleven years of R. Eleazar b. Harsum",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew ואמרי לה is ambiguous: an added fourth tenure (our 141) or an alternate to the ten (Soncino 'or'). en_lit and write-up stay neutral; no meaning error."
+   },
+   {
+    "where": "yoma-009a-l08",
+    "ours": "Rabba bar bar Hana said that Rabbi Yohanan said",
+    "sefaria": "same as ours",
+    "thirdParty": "Rabbah b. Bar Hana said:",
+    "verdict": "THIRD_PARTY_WRONG",
+    "note": "Hebrew (ours, Sefaria, Mechon Mamre) has אמר רבי יוחנן; Soncino drops R. Yochanan."
+   },
+   {
+    "where": "yoma-009a-l17",
+    "ours": "Anyone who says that the sons of Eli sinned by engaging in forbidden sexual relations is ... mistaken",
+    "sefaria": "same as ours",
+    "thirdParty": "Whosoever says, The sons of Eli sinned is but mistaken",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "'by engaging in forbidden sexual relations' is a Steinsaltz explanatory addition, correct in context; en_lit is literal."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-009a-s01 argumentFlow step-05 sourceRefs",
+    "ours": "lineId yoma-009a-l08, vilnaLine 8 for 'What are parhedrin? Pursei'",
+    "sefaria": "מאי פרהדרין? פורסי is the end of line block l05",
+    "thirdParty": "Outline 1(f) places the definition with Ulla's answer",
+    "verdict": "OURS_WRONG",
+    "note": "Checklist item 9 (out of range): l08 is s02's Rabbah bar bar Chana line. vilnaLine 8 is right (shared physical line) but lineId should be yoma-009a-l05. Coordinate defect only; the step text is correct."
+   },
+   {
+    "where": "yoma-009a-s01 learning.ahaMoment",
+    "ours": "Rashi explains why: maaser sheni goes to no Levite or poor man, since its owners eat it themselves",
+    "sefaria": "Rashi: הואיל ולא פסדי ביה מידי דהא אינהו נפשייהו הדר קא אכלי ליה",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Advisory, near item 2: Rashi says they lose nothing because they eat it themselves; he does not explicitly frame it as why burden of proof fails. Inference is sound."
+   },
+   {
+    "where": "yoma-009a-s03 (summary, oneLine, step-03, l22 sourceRef)",
+    "ours": "'since they delayed' - last words of the amud",
+    "sefaria": "Sefaria and Mechon Mamre end 9a at מתוך; ששהו begins 9b",
+    "thirdParty": "Soncino ends 9a at 'it is'",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "ששהו is the Vilna bottom-of-page catchword. Calling it 9a's last words follows the printed page, not the canonical amud split. No meaning error; owner may want wording 'the amud ends at mitokh, with the catchword sheshihu'."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-009a-018",
+    "ours": "That they delayed",
+    "sefaria": "ששהו (catchword; absent from Sefaria Vilna Rashi)",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Page catchword for next amud, not a Rashi comment on 9a. Translation correct; all other Rashi English (001-017) matches the Hebrew in meaning."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew vs sefariaWikisource @158",
+    "ours": "(nothing)",
+    "sefaria": "שמואל א ב כב",
+    "thirdParty": "Mechon Mamre has (שמואל א ב) in parentheses",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Tool artifact: verse citation marker in the witness, not Talmud text. Ours fine."
+   },
+   {
+    "where": "gemara-hebrew/vocalized vs Wikisource, WdAramaic, WdVocalized, Mechon Mamre @195/203",
+    "ours": "ששהו (line l22)",
+    "sefaria": "absent; 9a ends at מתוך",
+    "thirdParty": "Mechon Mamre ends at מתוך",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Edition layout: Vilna page catchword, the first word of 9b. Not a text error; ours fine, but it duplicates 9b's opening word on 9a."
+   },
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic @37,83,93,105,122",
+    "ours": "יב, יח, ד, מ, יא",
+    "sefaria": "שנים עשר, שמונה עשר, ארבע, ארבעים, אחת עשרה",
+    "thirdParty": "Mechon Mamre: י\"ב, י\"ח, ד', מ', י\"א",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Edition variant: Vilna numeral abbreviations vs spelled-out WD. Our vocalized he spells them out; same numbers. Ours fine."
+   },
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic/mechonMamre @56,138,178,184",
+    "ours": "אר, ואעג",
+    "sefaria": "אמר רבי, ואף על גב",
+    "thirdParty": "Mechon Mamre: אמר ר', א\"ר, ואע\"ג",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Tool artifact: abbreviation expansion with punctuation stripped. Identical text. Ours fine."
+   },
+   {
+    "where": "gemara-hebrew vs dafyomiOutlineQuotes @0",
+    "ours": "(nothing)",
+    "sefaria": "תנן התם הנחתומין לא חייבו אותן חכמים ...",
+    "thirdParty": "outline quotes material from 8b",
+    "verdict": "THIRD_PARTY_WRONG",
+    "note": "Tool artifact: outline covers the whole daf 9 including the 8b Mishnah quote. Ours fine."
+   }
+  ],
+  "summary": "Our Hebrew, English, and literal English for 9a match Soncino, the Kollel Iyun Hadaf outline, and Mechon Mamre in substance: the bakers and tithes (burden of proof, Ulla on parhedrin = pursei), Rabbah bar bar Chana in R. Yochanan's name on 18 vs over 300 High Priests, and R. Yochanan ben Torta on Shiloh, breaking off at the Eli's sons statement. No meaning-changing translation errors were found; the 130 vs 141 year reading of 'some say' is ambiguous and both renderings are defensible. One real write-up defect: s01 argumentFlow step-05 cites lineId yoma-009a-l08 for the parhedrin definition, which is in l05 (checklist item 9). The trailing ששהו is the Vilna page catchword (first word of 9b); our record treats it as 9a's last words, which is defensible but not the canonical split. All mechanical Hebrew flags are abbreviation, numeral, citation, or catchword artifacts; none requires an owner correction."
+ }
+}

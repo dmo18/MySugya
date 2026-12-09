@@ -1,0 +1,1212 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "9b",
+ "generatedAt": "2026-12-09T03:24:44+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-009.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:40+00:00",
+   "sha256": "fed5e1df6199e196"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.9b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:41+00:00",
+   "sha256": "e8cf53448b2e9d19"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:40+00:00",
+   "sha256": "bd57d6d58610321d"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:41+00:00",
+   "sha256": "50699afea1cb04a5"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:41+00:00",
+   "sha256": "71a26675c941910b"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.9b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:40+00:00",
+   "sha256": "d78ebbfcab2eb9a8"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 594,
+   "theirWords": 605,
+   "matchedWords": 592,
+   "agreement": 0.9966,
+   "coverageOfTheirs": 0.9785,
+   "hunkCount": 5,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "שהו",
+     "theirs": "ששהו",
+     "context": ""
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 12,
+     "ours": "",
+     "theirs": "שמואל א ב טו",
+     "context": "בזיון קדשים דכתיב"
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 207,
+     "ours": "",
+     "theirs": "מלכים ב כא טז",
+     "context": "שפיכות דמים דכתיב"
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 451,
+     "ours": "",
+     "theirs": "שיר השירים ח ט",
+     "context": "סנינא לכו דכתיב"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 593,
+     "ours": "אף",
+     "theirs": "",
+     "context": "וישכן באהלי שם"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 594,
+   "theirWords": 616,
+   "matchedWords": 568,
+   "agreement": 0.9562,
+   "coverageOfTheirs": 0.9221,
+   "hunkCount": 25,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "שהו",
+     "theirs": "ששהו",
+     "context": ""
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 14,
+     "ours": "יקטירון",
+     "theirs": "יקטרון",
+     "context": "דכתיב גם בטרם"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 76,
+     "ours": "ג",
+     "theirs": "שלשה",
+     "context": "מה חרב מפני"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 80,
+     "ours": "עז",
+     "theirs": "עבודה זרה",
+     "context": "דברים שהיו בו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 85,
+     "ours": "עז",
+     "theirs": "עבודה זרה",
+     "context": "עריות ושפיכות דמים"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 95,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "קצר המצע מהשתרע"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 108,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "והמסכה צרה כהתכנס"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 184,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "גודל וברגליהן תעכסנה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 201,
+     "ours": "יצהר",
+     "theirs": "יצר הרע",
+     "context": "עליהן ומכניסין בהן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 245,
+     "ours": "עז",
+     "theirs": "עבודה זרה",
+     "context": "כנגד שלש עבירות"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 255,
+     "ours": "בהקבה",
+     "theirs": "בהקדוש ברוך הוא",
+     "context": "אלא שתלו בטחונם"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 283,
+     "ours": "הקבה ג",
+     "theirs": "הקדוש ברוך הוא שלש",
+     "context": "לפיכך הביא עליהן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 287,
+     "ours": "ג",
+     "theirs": "שלש",
+     "context": "ג גזרות כנגד"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 321,
+     "ours": "ואר",
+     "theirs": "ואמר רבי",
+     "context": "ספוק אל ירך"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 362,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "בכל נשיאי ישראל"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 364,
+     "ours": "ורא",
+     "theirs": "ורבי אלעזר",
+     "context": "ישראל ר יוחנן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 389,
+     "ours": "אל",
+     "theirs": "אמר ליה",
+     "context": "מכריסו של אחרונים"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 446,
+     "ours": "אל",
+     "theirs": "אמר ליה",
+     "context": "יהב ליה ידא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 533,
+     "ours": "רל",
+     "theirs": "ריש לקיש",
+     "context": "ולא הוה משתעי"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 537,
+     "ours": "רל",
+     "theirs": "ריש לקיש",
+     "context": "בהדיה דמאן דמשתעי"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 546,
+     "ours": "רבבח",
+     "theirs": "רבה בר בר חנה",
+     "context": "בלא סהדי בהדי"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 565,
+     "ours": "ורא",
+     "theirs": "ורבי אלעזר",
+     "context": "בר חנה הוה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 571,
+     "ours": "אל",
+     "theirs": "אמר ליה",
+     "context": "לקמיה דרבי יוחנן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 575,
+     "ours": "אנ",
+     "theirs": "אי נמי",
+     "context": "לאו היינו טעמא"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 593,
+     "ours": "אף",
+     "theirs": "",
+     "context": "וישכן באהלי שם"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 594,
+   "theirWords": 595,
+   "matchedWords": 591,
+   "agreement": 0.9949,
+   "coverageOfTheirs": 0.9933,
+   "hunkCount": 5,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "שהו",
+     "theirs": "ששהו",
+     "context": "",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 322,
+     "ours": "",
+     "theirs": "אלעזר",
+     "context": "אל ירך ואר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 508,
+     "ours": "הקדש",
+     "theirs": "הקודש",
+     "context": "ומלאכי נסתלקה רוח",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 526,
+     "ours": "",
+     "theirs": "אלעזר",
+     "context": "חנה ומה רבי",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 593,
+     "ours": "אף",
+     "theirs": "",
+     "context": "וישכן באהלי שם",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 594,
+   "theirWords": 579,
+   "matchedWords": 564,
+   "agreement": 0.9495,
+   "coverageOfTheirs": 0.9741,
+   "hunkCount": 5,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "שהו",
+     "theirs": "ששהו",
+     "context": "",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 322,
+     "ours": "",
+     "theirs": "אלעזר",
+     "context": "אל ירך ואר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 508,
+     "ours": "הקדש",
+     "theirs": "הקודש",
+     "context": "ומלאכי נסתלקה רוח",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 526,
+     "ours": "",
+     "theirs": "אלעזר",
+     "context": "חנה ומה רבי",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 566,
+     "ours": "כי אתא לקמיה דרבי יוחנן אל לאו היינו טעמא אנ סליקו כולהו בימי עזרא לא הוה שריא שכינה במקדש שני דכתיב יפת אלהים ליפת וישכן באהלי שם אף",
+     "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "חנה הוה ורא",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 617,
+  "theirWords": 616,
+  "matchedWords": 616,
+  "agreement": 0.9984,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 616,
+    "ours": "אף",
+    "theirs": "",
+    "context": "וישכן באהלי שם"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 19,
+  "segmentsSefaria": 18,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 272,
+   "theirWords": 271,
+   "matchedWords": 265,
+   "agreement": 0.9743,
+   "coverageOfTheirs": 0.9779,
+   "hunkCount": 5,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "ORDER",
+     "oursAt": 60,
+     "ours": "",
+     "theirs": "ועליהם אמקדש ראשון קאי",
+     "context": "לא תקח לצרור"
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 63,
+     "ours": "סיפיה",
+     "theirs": "סיפה",
+     "context": "ראשיה בשוחד ישפוטו"
+    },
+    {
+     "op": "delete",
+     "kind": "ORDER",
+     "oursAt": 73,
+     "ours": "ועליהם אמקדש ראשון קאי",
+     "theirs": "",
+     "context": "ה בקרבנו וגו"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 263,
+     "ours": "דרבי",
+     "theirs": "דר",
+     "context": "בן לקיש לקמיה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 271,
+     "ours": "אעפי",
+     "theirs": "",
+     "context": "אמרתי לו לפלוני"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "שהו",
+   "theirs": "ששהו",
+   "context": ""
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 12,
+   "ours": "",
+   "theirs": "שמואל א ב טו",
+   "context": "בזיון קדשים דכתיב"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 207,
+   "ours": "",
+   "theirs": "מלכים ב כא טז",
+   "context": "שפיכות דמים דכתיב"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 451,
+   "ours": "",
+   "theirs": "שיר השירים ח ט",
+   "context": "סנינא לכו דכתיב"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 593,
+   "ours": "אף",
+   "theirs": "",
+   "context": "וישכן באהלי שם"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "שהו",
+   "theirs": "ששהו",
+   "context": ""
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 14,
+   "ours": "יקטירון",
+   "theirs": "יקטרון",
+   "context": "דכתיב גם בטרם"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 76,
+   "ours": "ג",
+   "theirs": "שלשה",
+   "context": "מה חרב מפני"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 80,
+   "ours": "עז",
+   "theirs": "עבודה זרה",
+   "context": "דברים שהיו בו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 85,
+   "ours": "עז",
+   "theirs": "עבודה זרה",
+   "context": "עריות ושפיכות דמים"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 95,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "קצר המצע מהשתרע"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 108,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "והמסכה צרה כהתכנס"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 184,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "גודל וברגליהן תעכסנה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 201,
+   "ours": "יצהר",
+   "theirs": "יצר הרע",
+   "context": "עליהן ומכניסין בהן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 245,
+   "ours": "עז",
+   "theirs": "עבודה זרה",
+   "context": "כנגד שלש עבירות"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 255,
+   "ours": "בהקבה",
+   "theirs": "בהקדוש ברוך הוא",
+   "context": "אלא שתלו בטחונם"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 283,
+   "ours": "הקבה ג",
+   "theirs": "הקדוש ברוך הוא שלש",
+   "context": "לפיכך הביא עליהן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 287,
+   "ours": "ג",
+   "theirs": "שלש",
+   "context": "ג גזרות כנגד"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 321,
+   "ours": "ואר",
+   "theirs": "ואמר רבי",
+   "context": "ספוק אל ירך"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 362,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "בכל נשיאי ישראל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 364,
+   "ours": "ורא",
+   "theirs": "ורבי אלעזר",
+   "context": "ישראל ר יוחנן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 389,
+   "ours": "אל",
+   "theirs": "אמר ליה",
+   "context": "מכריסו של אחרונים"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 446,
+   "ours": "אל",
+   "theirs": "אמר ליה",
+   "context": "יהב ליה ידא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 533,
+   "ours": "רל",
+   "theirs": "ריש לקיש",
+   "context": "ולא הוה משתעי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 537,
+   "ours": "רל",
+   "theirs": "ריש לקיש",
+   "context": "בהדיה דמאן דמשתעי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 546,
+   "ours": "רבבח",
+   "theirs": "רבה בר בר חנה",
+   "context": "בלא סהדי בהדי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 565,
+   "ours": "ורא",
+   "theirs": "ורבי אלעזר",
+   "context": "בר חנה הוה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 571,
+   "ours": "אל",
+   "theirs": "אמר ליה",
+   "context": "לקמיה דרבי יוחנן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 575,
+   "ours": "אנ",
+   "theirs": "אי נמי",
+   "context": "לאו היינו טעמא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 593,
+   "ours": "אף",
+   "theirs": "",
+   "context": "וישכן באהלי שם"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 616,
+   "ours": "אף",
+   "theirs": "",
+   "context": "וישכן באהלי שם"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "insert",
+   "kind": "ORDER",
+   "oursAt": 60,
+   "ours": "",
+   "theirs": "ועליהם אמקדש ראשון קאי",
+   "context": "לא תקח לצרור"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 63,
+   "ours": "סיפיה",
+   "theirs": "סיפה",
+   "context": "ראשיה בשוחד ישפוטו"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "ORDER",
+   "oursAt": 73,
+   "ours": "ועליהם אמקדש ראשון קאי",
+   "theirs": "",
+   "context": "ה בקרבנו וגו"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 263,
+   "ours": "דרבי",
+   "theirs": "דר",
+   "context": "בן לקיש לקמיה"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 271,
+   "ours": "אעפי",
+   "theirs": "",
+   "context": "אמרתי לו לפלוני"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "שהו",
+   "theirs": "ששהו",
+   "context": "",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 322,
+   "ours": "",
+   "theirs": "אלעזר",
+   "context": "אל ירך ואר",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 508,
+   "ours": "הקדש",
+   "theirs": "הקודש",
+   "context": "ומלאכי נסתלקה רוח",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 526,
+   "ours": "",
+   "theirs": "אלעזר",
+   "context": "חנה ומה רבי",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 593,
+   "ours": "אף",
+   "theirs": "",
+   "context": "וישכן באהלי שם",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "שהו",
+   "theirs": "ששהו",
+   "context": "",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 322,
+   "ours": "",
+   "theirs": "אלעזר",
+   "context": "אל ירך ואר",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 508,
+   "ours": "הקדש",
+   "theirs": "הקודש",
+   "context": "ומלאכי נסתלקה רוח",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 526,
+   "ours": "",
+   "theirs": "אלעזר",
+   "context": "חנה ומה רבי",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 566,
+   "ours": "כי אתא לקמיה דרבי יוחנן אל לאו היינו טעמא אנ סליקו כולהו בימי עזרא לא הוה שריא שכינה במקדש שני דכתיב יפת אלהים ליפת וישכן באהלי שם אף",
+   "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "חנה הוה ורא",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 4,
+ "benignCount": 13,
+ "variantCount": 29,
+ "reviewerChecks": {
+  "daf": "9b",
+  "reader": "rv3-ctx-ext-9b-76223aa466d827e7",
+  "translation": [
+   {
+    "where": "yoma-009b-l32 en",
+    "ours": "Rabbi Eliezer interpreted this verse",
+    "sefaria": "Rabbi Eliezer interpreted this verse",
+    "thirdParty": "and R. Eleazar said",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Vilna prints (אליעזר) in parentheses, i.e. marked for correction; Mechon Mamre reads [אלעזר]. Our en follows the parenthesized name while our writeups (s04) say R. Elazar. en is verbatim Sefaria; owner may want the writeup/en mismatch noted, no meaning error in the writeups."
+   },
+   {
+    "where": "yoma-009b-l47 en",
+    "ours": "or it was Rabba bar bar Hana who was in the river and Rabbi Elazar extended a hand",
+    "sefaria": "same as ours",
+    "thirdParty": "Rabbah b. Bar Hana offered the hand and R. Eleazar was the swimmer (Rashi)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew names only the pair. Our en reverses Rashi's roles; Soncino follows Rashi but cites Hyman for our en's reading. Conflicts with our own s06 misconception entry."
+   },
+   {
+    "where": "yoma-009b-l47 en",
+    "ours": "when the Sage who heard what Reish Lakish said came before Rabbi Yohanan",
+    "sefaria": "same as ours",
+    "thirdParty": "When he [Resh Lakish] came before R. Johanan",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew כי אתא has no explicit subject; Rashi says Reish Lakish himself came and reported. Steinsaltz addition, not contradicted by the Hebrew."
+   },
+   {
+    "where": "yoma-009b-l15 en",
+    "ours": "and would walk in the marketplaces of Jerusalem",
+    "sefaria": "same as ours",
+    "thirdParty": "Bah interpolates: walking around in the streets of Jerusalem (note 8)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Clause is not in our Hebrew; it comes from the Bach emendation. Explanatory addition, does not change meaning."
+   },
+   {
+    "where": "yoma-009b-l01 en_lit",
+    "ours": "that they deferred their nevertheless, the verse ascribes to them as if they lay them.",
+    "sefaria": "n/a (en_lit)",
+    "thirdParty": "because they delayed offering up their sacrificial birds ... as if they had lain with them",
+    "verdict": "OURS_WRONG",
+    "note": "Bold-extraction drops the object (קיניהן, bird-offerings) and 'with', leaving the referent missing. Mechanical extraction defect, low severity."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-009b-s06 misconceptions[1]",
+    "ours": "Misconception: second pairing is Rabbah bar bar Chana bathing, R. Elazar giving the hand. Correction: per Rashi it is the reverse.",
+    "sefaria": "Hebrew: או רבה בר בר חנה הוה ורבי אלעזר (pair only)",
+    "thirdParty": "Soncino gives Rashi's reading and cites Hyman for the reverse",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Advisory, checklist item 4 (Decided dispute) at most. The correction is correctly attributed to Rashi and notes the Gemara names only the pair, but labeling the other reading a misconception clashes with our own displayed en for l47, which gives exactly that reading."
+   },
+   {
+    "where": "daf summary and all six sugyot",
+    "ours": "flow: Eli's sons, three First Temple sins, Second Temple sinat chinam, trust in God and three decrees, princes answer, revealed sin/end, R. Yochanan vs Reish Lakish, R. Elazar, Jordan incident, sasmagor, Rav Papa, R. Yochanan rejects",
+    "sefaria": "matches Hebrew order",
+    "thirdParty": "Outline and Soncino agree (Soncino reorders 'wicked yet trusted' per Bach)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "No speaker, conclusion, or amud-placement error found. Our order follows the Vilna Hebrew; the cut-off at אף continuing on 10a is stated correctly without supplying its outcome."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-009b-015",
+    "ours": "'Set your eyes on the Temple' - the building of the Temple is a witness for you",
+    "sefaria": "עידיכם בירה. בנין הבית עד לכם",
+    "thirdParty": "The Sanctuary is your witness",
+    "verdict": "OURS_WRONG",
+    "note": "The lemma is עידיכם בירה, 'your witness is the Temple' (the איכא דאמרי version), not תנו עיניכם בבירה. Gloss body is right; only the lemma label is misrendered, attaching the comment to the wrong version."
+   },
+   {
+    "where": "rashi-yoma-009b-001..041 (rest)",
+    "ours": "helper English",
+    "sefaria": "Vilna Rashi",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Remaining entries render the Hebrew faithfully, including the Rav Papa roles (034-038) and כי אתא = Reish Lakish (038-040). No other meaning change found."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew oursAt 0 (vs Wikisource FLAG, WD VARIANT, Mechon Mamre)",
+    "ours": "שהו",
+    "sefaria": "ששהו",
+    "thirdParty": "ששהו",
+    "verdict": "FINE",
+    "note": "Our vocalized he for l01 reads שֶׁשִּׁהוּ, matching all witnesses. The compared layer drops the first letter; tool artifact or a split in the comparison layer. Owner may confirm the daftext starts ששהו."
+   },
+   {
+    "where": "gemara-hebrew oursAt 12, 207, 451 (vs Wikisource FLAG)",
+    "ours": "(no citation)",
+    "sefaria": "שמואל א ב טו / מלכים ב כא טז / שיר השירים ח ט",
+    "thirdParty": "Mechon Mamre also inserts verse references",
+    "verdict": "FINE",
+    "note": "Tool artifact: inserted parenthetical verse citations, not Talmud text."
+   },
+   {
+    "where": "gemara-hebrew abbreviations vs WD (ג, עז, אר, יצהר, בהקבה, ואר, ורא, אל, רל, רבבח, אנ)",
+    "ours": "abbreviated forms",
+    "sefaria": "expanded forms",
+    "thirdParty": "Mechon Mamre has the same abbreviations (ג', ע\"ז, א\"ר, יצה\"ר, הקב\"ה, ר\"ל, רבב\"ח, א\"נ)",
+    "verdict": "FINE",
+    "note": "Edition orthography; abbreviations normalized by the tool. Same words, no textual difference."
+   },
+   {
+    "where": "gemara-hebrew oursAt 322 and 526 (vs Mechon Mamre)",
+    "ours": "רבי (אליעזר)",
+    "sefaria": "sides with ours",
+    "thirdParty": "<אליעזר> [אלעזר]",
+    "verdict": "FINE",
+    "note": "Edition variant: Vilna prints the name in parentheses as a correction marker; Mechon Mamre supplies אלעזר. Ours faithfully reproduces Vilna. Note l32 en says Eliezer, l45 en and writeups say Elazar."
+   },
+   {
+    "where": "gemara-hebrew oursAt 566 (vs dafyomiOutlineQuotes)",
+    "ours": "כי אתא ... וישכן באהלי שם אף",
+    "sefaria": "site navigation text",
+    "thirdParty": "",
+    "verdict": "FINE",
+    "note": "Tool artifact: the outline scrape ended in web page menu text."
+   }
+  ],
+  "summary": "The Hebrew matches Mechon Mamre and Vilna. Every flagged variant is a tool artifact, an abbreviation difference, or the Vilna parenthesized (אליעזר) correction marker. The daf summary and all six sugya write-ups follow the Hebrew flow correctly, with the right speakers and conclusions, and the 10a cut-off is handled without stating its outcome. One Rashi helper English lemma is wrong: rashi-yoma-009b-015 labels עידיכם בירה as 'Set your eyes on the Temple'. The en_lit for l01 drops the bird-offerings object. Our en for l47 reverses Rashi's bather and hand-giver roles, which clashes with the s06 misconception entry, and l32 en names R. Eliezer where the writeups say R. Elazar. All three are defensible readings and are advisory only."
+ }
+}

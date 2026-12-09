@@ -1,0 +1,41 @@
+{
+ "reviewId": "rv3-second4-4a",
+ "reviewerContextId": "rv3-ctx-second4-4a-7229c5a38b98d675",
+ "daf": "4a",
+ "sourceFirst": true,
+ "method": "Read all 42 Hebrew Gemara lines of 4a, the 56 Vilna lines of Hebrew Rashi (talmuddev/4a.json), and the tail of 3b for context; mapped segments (l01a, l01b, l06, l09, l15, l18, l24, l28, l31, l35, l40, l42) from learning_data.js; reconstructed flow and boundaries; then checked the daf summary, glossary, and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 4a (16/16 sound, 0 defects) and validate_argument_taxonomy.py (all types valid).",
+ "independentSourceFlow": [
+  "L1: 'letumat beito' closes the 3b clause (R. Yehuda ben Beteira worries about the impurity of his house). Rashi: lest his wife see blood during relations and he become impure seven days like one who has relations with a niddah and be unable to serve on Yom Kippur.",
+  "L1-5: R. Yochanan to Reish Lakish: for me (deriving from the milu'im) the baraita 'this one and that one are sprinkled upon all seven days from all the chata'ot that were there' fits, since there was sprinkling at the milu'im; for you (deriving from Sinai), was there sprinkling at Sinai? Rashi: Yom Kippur priest and parah priest; ash kept from every parah.",
+  "L6-8: Reish Lakish: by your reasoning, is it fine? Milu'im was blood, here water. Answer: no difficulty, R. Chiyya taught water entered in place of blood. Repeated: for you, was there sprinkling at Sinai?",
+  "L9: Reish Lakish: merely a ma'alah. Rashi: for the parah as said, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
+  "L9-11: A baraita accords with R. Yochanan, a baraita accords with Reish Lakish.",
+  "L11-18: Baraita for R. Yochanan: 'bezot Aaron shall come into the holy' - with what is stated in the milu'im section: Aaron separated seven and served one, Moses instructed him all seven to train him; so for generations, the High Priest separates seven and serves one, and two Torah scholars of Moses' disciples (excluding Sadducees) instruct him all seven. Rashi: Sadducees altered the Yom Kippur incense service.",
+  "L18-28: From here they said: seven days before Yom Kippur the High Priest is separated to the Parhedrin chamber, and likewise the parah priest to the chamber facing the bira northeast; both sprinkled all seven days; if you object blood vs water - water entered in place of blood; and it says 'as he did this day...to do...to atone': to do = acts of parah, to atone = acts of Yom Kippur. Rashi: the parah priest's separation is not from a verse, merely a ma'alah.",
+  "L28-31: Gemara: bezot is needed for itself (bull for chatat, ram for olah). Answer: for the offering alone it would say bezeh or be'eleh; bezot teaches two. Rashi: bezot is feminine, bull and ram are not.",
+  "L31-35: Gemara: what is 'and it says' for? Lest one say only the first Yom Kippur needs separation as at the milu'im, or only the first High Priest (Rashi: Aaron); come hear 'as he did'.",
+  "L35-42: Baraita for Reish Lakish: Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity, as it says 'the glory of the Lord dwelt on Mount Sinai'; this was after the Ten Commandments, at the beginning of the forty days - R. Yose HaGelili. R. Akiva: 'the glory of the Lord dwelt' from Rosh Chodesh; 'vayechasehu' - continues on 4b. Rashi: for R. Akiva it was before the Ten Commandments."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = lines 1-9 (segments l01a, l01b, l06; Reish Lakish's answer ends on line 9 inside l06). s02 = lines 9-41 (l09 through l40); line 42 (l42, 'vayechasehu') is the final raw line owned by no lineRange, per the accepted convention. One topic transition only (two-sided dialogue -> supporting baraitot), matching the split.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: lineRange, lines, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-003b-s04 resolves), prerequisiteKnowledge (background-only, sugya starts at line 1 and continues 3b; content matches 3b tail), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. Rashi-derived details are attributed to Rashi."
+  },
+  {
+   "sugyaId": "yoma-004a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: lineRange, lines, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker incl. line numbers, memoryAnchor), argumentFlow steps 01-09 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-004a-s01), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. R. Akiva's statement is left open at the amud end; no 4b outcome stated."
+  }
+ ],
+ "advisories": [
+  "s02 display.hint and quizSeeds[0].question render 'mitalmidav shel Moshe' as 'students of Moses' while the rest of the record says 'disciples of Moses'; quizSeeds[0] also says 'Kohen Gadol' where the record otherwise says 'High Priest'. Faithful renderings, style consistency only.",
+  "s02 whats/step-08 'Rashi explains that these were the six days of the cloud': Rashi speaks of 'these six days' and 'vayechasehu'; acceptable paraphrase, could be tightened to 'these six days'.",
+  "s01 step-06 sourceRefs vilnaLine 8 for an answer physically on line 9: correct, since vilnaLine 9 would resolve to l09 under the segment-start rule."
+ ]
+}

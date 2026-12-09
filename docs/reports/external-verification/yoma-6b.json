@@ -1,0 +1,448 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "6b",
+ "generatedAt": "2026-12-09T03:24:40+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-006.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:30+00:00",
+   "sha256": "04986e67fc8d0667"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.6b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:31+00:00",
+   "sha256": "c597ff5a429237e5"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:31+00:00",
+   "sha256": "f8ce47d0454dfc47"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:31+00:00",
+   "sha256": "de773c137c653d23"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:31+00:00",
+   "sha256": "749b6c7143f67c9e"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.6b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:31+00:00",
+   "sha256": "63dcde8486390126"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 152,
+   "theirWords": 151,
+   "matchedWords": 151,
+   "agreement": 0.9934,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "דכל",
+     "theirs": "",
+     "context": "עבדי נמי טמאין"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 152,
+   "theirWords": 152,
+   "matchedWords": 149,
+   "agreement": 0.9803,
+   "coverageOfTheirs": 0.9803,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 22,
+     "ours": "תש",
+     "theirs": "תא שמע",
+     "context": "לטמא אוכלין ומשקין"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 136,
+     "ours": "אפי",
+     "theirs": "אפילו",
+     "context": "ומהדרינן איכא דאמרי"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "דכל",
+     "theirs": "",
+     "context": "עבדי נמי טמאין"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 152,
+   "theirWords": 151,
+   "matchedWords": 151,
+   "agreement": 0.9934,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 151,
+     "ours": "דכל",
+     "theirs": "",
+     "context": "עבדי נמי טמאין",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 152,
+   "theirWords": 165,
+   "matchedWords": 149,
+   "agreement": 0.9803,
+   "coverageOfTheirs": 0.903,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "אלא לאו לטבילתן",
+     "theirs": "",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 152,
+     "ours": "",
+     "theirs": "טומאת מת בציבור רחמנא שרייה טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "נמי טמאין דכל",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 153,
+  "theirWords": 152,
+  "matchedWords": 152,
+  "agreement": 0.9935,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 152,
+    "ours": "דכל",
+    "theirs": "",
+    "context": "עבדי נמי טמאין"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 10,
+  "segmentsSefaria": 9,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": [
+   {
+    "line": "yoma-006b-l24",
+    "text": "as all of impurity by corpses the public, the Merciful One permits"
+   }
+  ]
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 179,
+   "theirWords": 178,
+   "matchedWords": 178,
+   "agreement": 0.9944,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 178,
+     "ours": "כל",
+     "theirs": "",
+     "context": "שקרבן ציבור הן"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "דכל",
+   "theirs": "",
+   "context": "עבדי נמי טמאין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 22,
+   "ours": "תש",
+   "theirs": "תא שמע",
+   "context": "לטמא אוכלין ומשקין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 136,
+   "ours": "אפי",
+   "theirs": "אפילו",
+   "context": "ומהדרינן איכא דאמרי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "דכל",
+   "theirs": "",
+   "context": "עבדי נמי טמאין"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 152,
+   "ours": "דכל",
+   "theirs": "",
+   "context": "עבדי נמי טמאין"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 178,
+   "ours": "כל",
+   "theirs": "",
+   "context": "שקרבן ציבור הן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 151,
+   "ours": "דכל",
+   "theirs": "",
+   "context": "עבדי נמי טמאין",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 152,
+   "ours": "",
+   "theirs": "טומאת מת בציבור רחמנא שרייה טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "נמי טמאין דכל",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "literal-english",
+   "against": "sefariaWdEnglishBold",
+   "severity": "FLAG",
+   "kind": "TEXT",
+   "line": "yoma-006b-l24",
+   "text": "as all of impurity by corpses the public, the Merciful One permits"
+  }
+ ],
+ "flagCount": 1,
+ "benignCount": 6,
+ "variantCount": 2,
+ "reviewerChecks": {
+  "daf": "6b",
+  "reader": "rv3-ctx-ext-6b-eb119487ddffa3c1",
+  "translation": [
+   {
+    "where": "yoma-006b-l22",
+    "ours": "Rav Nahman disagreed with Rav Sheshet and said that the priests serve even when they are impure",
+    "sefaria": "same as ours",
+    "thirdParty": "R. Nahman insists that even the unclean ones may officiate",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew 'avdi nami teme'in' = the impure ones also serve. Ours is slightly vaguer (could read as the same priests) but does not change meaning."
+   },
+   {
+    "where": "yoma-006b-l24",
+    "ours": "en empty; en_lit: as all of impurity by corpses the public, the Merciful One permits",
+    "sefaria": "WD segment Yoma 7a.1",
+    "thirdParty": "Soncino page ends at 'may officiate'",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "The Hebrew line is only the catchword 'de-khol'. en_lit renders the whole 7a clause (tumat met be-tzibbur Rachmana sharyeh). Not a misrendering, but en_lit carries content beyond this amud while en is empty; owner may want consistency."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-006b-s01 display.whats (Rashi on hutra)",
+    "ours": "even his own offering overrides tumah because its time is fixed and the communal offering depends on it",
+    "sefaria": "shehare zemano kavua ve-korbano taluy bo",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Reading 'korbano taluy bo' as the communal service depending on his bull is a defensible gloss; Rashi's wording is ambiguous. No checklist violation asserted; advisory only."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-006b-029",
+    "ours": "'Every' - the daf ends mid-word here; the comment continues on 7a, resuming the discussion of Rav Nachman's own further version of the dispute.",
+    "sefaria": "Sefaria Vilna Rashi for 6b ends with the bet av comment; 'kol' is only a catchword",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Minor. 'Kol' is a whole-word catchword, not a word cut mid-word, and the description of what the 7a comment says rests on the next amud (checklist item 9, out of range). No effect on any Gemara meaning."
+   },
+   {
+    "where": "rashi-yoma-006b-020 to 022",
+    "ours": "since its time is fixed and his offering depends upon him",
+    "sefaria": "shehare zemano kavua ve-korbano taluy bo",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Literal rendering; the referents are ambiguous in the Hebrew. Compatible with the write-up's gloss."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew offset 22 vs sefariaWdAramaic",
+    "ours": "ת\"ש (unvocalized layer)",
+    "sefaria": "תא שמע",
+    "thirdParty": "Mechon Mamre: ת\"ש",
+    "verdict": "EDITION_VARIANT_FINE",
+    "note": "Abbreviation only; our vocalized line l04 has the full 'ta shema'. Not a textual difference."
+   },
+   {
+    "where": "gemara-hebrew end vs dafyomiOutlineQuotes",
+    "ours": "(none)",
+    "sefaria": "Sefaria sides with ours",
+    "thirdParty": "inserted 7a continuation plus website navigation text",
+    "verdict": "TOOL_ARTIFACT_FINE",
+    "note": "Scraped page navigation text and next-amud words; not a real variant."
+   },
+   {
+    "where": "literal-english yoma-006b-l24 (FLAG)",
+    "ours": "as all of impurity by corpses the public, the Merciful One permits",
+    "sefaria": "WD bold for Yoma 7a.1",
+    "thirdParty": "",
+    "verdict": "TOOL_ARTIFACT_FINE",
+    "note": "Segment spans the amud break; translation is correct for the 7a clause but exceeds the catchword on this line. Advisory: owner may trim or leave per segmentation convention."
+   }
+  ],
+  "summary": "Our Gemara Hebrew matches Mechon Mamre and Sefaria apart from the catchword and abbreviations. The en and en_lit translations agree with Soncino on every speaker, negation and conclusion: comparison is about tumah, Rabbi Chiyya's baraita is a teyuvta, Rava via Rav Tachlifa says hutra, Ravina says even if dechuya it is uncommon, and the Rav Nachman/Rav Sheshet dispute with both versions. The daf summary and both sugya write-ups match the Kollel Iyun Hadaf outline and Soncino with no wrong speaker, conclusion or out-of-range outcome. Only small items: Rashi English 029 calls the catchword 'mid-word' and describes 7a content, and en_lit on the catchword line l24 renders the full 7a clause while en is empty."
+ }
+}

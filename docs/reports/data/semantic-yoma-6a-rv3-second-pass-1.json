@@ -1,0 +1,82 @@
+{
+ "reviewId": "rv3-second1-6a",
+ "reviewerContextId": "rv3-ctx-second1-6a-80829eb22443c96e",
+ "daf": "6a",
+ "sourceFirst": true,
+ "method": "Read all 35 authoritative Hebrew Gemara lines of 6a, the full Hebrew Rashi column (talmuddev 6a.json key rashi, 63 lines), and the tail of 5b for context, and wrote an independent flow and boundary map before opening the candidate. Then checked the daf summary, glossary, and every field of all three sugyot sentence by sentence against the 12-item checklist and the field contracts. Ran validate_source_refs.py --daf 6a (22 refs, 0 defects) and validate_enrichment_contracts.py --targets for the three sugyot (target-clean). Checked argumentFlow types against shared/argument_step_taxonomy.json and takeaway types against shared/schema_map.js. English rashiTranslations and Sefaria en were used only as reference, never as evidence.",
+ "independentSourceFlow": [
+  "L1-2 (l01): Continuing 5b's challenge to the at-once view: 'he would say to you: that one [teaches] the High Priest's belt is not the ordinary priest's belt'. Rashi: the command verse means literally at once; the making passage that splits them teaches the belts differ; the High Priest's belt (Ex 39) is shesh, techelet, argaman, i.e. kilaim (shesh = linen, techelet = wool); the sons' belt material is unstated; this one kilaim, that one butz.",
+  "L2-5 (l02): Challenge to the Aaron-then-sons view: is it not written 'and you shall gird them with a belt'? He would say: it teaches the High Priest's belt is the ordinary priest's belt. Rashi: both kilaim.",
+  "L6-8 (l06): 'He girded him with a belt', 'he girded them' - why needed? Learn from it: Aaron and then his sons. And at once - can you find it? (Rashi: Moses alone girding five people at once.) Not needed, where he did it in advance (Rashi: one after another in one order with no other garment between; Aaron fully dressed except the belt, sons dressed in trousers, tunic, turban, then belts for Aaron, then sons; all agree Aaron first).",
+  "L8-11 (l08): Mishna citation 'they separate the High Priest etc.' Gemara: why separate? Why separate?! As said, per Rabbi Yochanan as he holds, per Reish Lakish as he holds (Rashi: inauguration; Sinai).",
+  "L11-13 (l11): This is what it means: from his house why does he separate? (Rashi: let his wife come with him, the Parhedrin chamber was not holy.) Baraita, Rabbi Yehuda ben Beteira: lest his wife be found a doubtful niddah and he come upon her.",
+  "L13-15 (l13): Are we dealing with wicked people? Rather: lest he come upon his wife and she be found a doubtful niddah. (Rashi: blood found on the cloth, unknown whether during relations; bo'el niddah impure seven days, barred from the Temple on Yom Kippur.)",
+  "L15-18 (l15): Rabbanan before Rav Chisda: like whom? Rabbi Akiva, who says a niddah renders her bo'el impure; for the Rabbis say she does not. (Rashi: retroactively, me'et le'et; Niddah 14a mishna.)",
+  "L18-21 (l18): Rav Chisda: even the Rabbis disagree only in achar achar; in a single achar they agree. (Rashi: single achar = within the time to get down and wash.)",
+  "L21-26 (l21, l22): Rabbi Zeira: learn from it bo'el niddah is not like a niddah and immerses by day; otherwise he immerses at night and next day needs ha'arev shemesh before serving.",
+  "L26-28 (l26): Rav Shimi of Nehardea: even if like a niddah, we separate him one hour before sunset (Rashi: eight days before; the small part not counted).",
+  "L28-31 (l28, l30): Objection: all immersions by day, niddah and yoledet at night; niddah yes, bo'el no. Answer: niddah and all that come from its inclusion.",
+  "L31-34 (l31, l33): Objection: ba'al keri like sheretz contact, bo'el niddah like tamei met; is it not for immersion? No, for their impurity. Their impurity is explicit: this one has seven-day impurity written, and that one has seven-day impurity written.",
+  "L35 (l35): 'ela' - the answer continues on 6b."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = l01-l06 (lines 1-8, belt discussion closing 5b's dispute); s02 = l08-l13 (lines 8-15, mishna question reread and Rabbi Yehuda ben Beteira's baraita reworded); s03 = l15-l35 (lines 15-35, Rav Chisda, Rabbi Zeira, Rav Shimi, two objections, ends at 'ela'). Topic transitions match my independent map; validate_source_refs.py 22/22 OK.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 6 argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-005b-s02 resolves and is the 5b belt dispute), misconceptions, visualizableElements (no role/priority), quizSeeds with distractors, finalRuling empty, difficulty, topicTags, prerequisiteKnowledge (background-only item allowed: sugya starts at line 1 and continues 5b). Identification of 'ההוא' with the making-passage girding verses is supported by Hebrew Rashi on line 1-2 ('ובעשייה דפלגינהו ללמדנו בא שאין האבנטים שוין'); belt materials are worded as Rashi."
+  },
+  {
+   "sugyaId": "yoma-006a-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "yoma-006a-s02.display.oneLine",
+     "checklistItem": 6,
+     "current": "The mishna's question 'why do they separate him?' is reread as 'why does he separate from his house?', ...",
+     "source": "L8-9: 'מפרישין כהן גדול וכו': למה מפרישין' - the mishna is only quoted ('they separate the High Priest etc.'); the question 'why do they separate' is the Gemara's own, and 'הכי קאמר' rereads the Gemara's question. The mishna contains no question.",
+     "correction": "The Gemara's question on the mishna, 'why do they separate him?', is reread as 'why does he separate from his house?', and Rabbi Yehuda ben Beteira's answer, lest his wife be found a doubtful niddah, is reworded so that it does not assume wicked people."
+    },
+    {
+     "path": "yoma-006a-s02.learning.coreTension",
+     "checklistItem": 6,
+     "current": "The reason for separating the High Priest was already given according to Rabbi Yochanan and Reish Lakish, so the mishna's question seems unnecessary.",
+     "source": "L9-11: 'למה מפרישין?! כדקאמרינן ... הכי קאמר' - the question is the Gemara's.",
+     "correction": "The reason for separating the High Priest was already given according to Rabbi Yochanan and Reish Lakish, so the Gemara's question 'why do they separate him?' seems unnecessary. (Keep the second sentence unchanged.)"
+    },
+    {
+     "path": "yoma-006a-s02.learning.reasoningPattern.notes",
+     "checklistItem": 6,
+     "current": "The Gemara first rereads the mishna's question ('why do they separate him' becomes 'why does he separate from his house') ...",
+     "source": "L8-11: the Gemara quotes the mishna's statement and asks its own question, then rereads it.",
+     "correction": "The Gemara first rereads its own question on the mishna ('why do they separate him' becomes 'why does he separate from his house') and then rewords the baraita's answer, because its plain wording would assume wicked people."
+    },
+    {
+     "path": "yoma-006a-s02.misconceptions[1].misconception",
+     "checklistItem": 6,
+     "current": "The mishna's question 'why do they separate him?' asks again for the source of the separation.",
+     "source": "L8-9: the question is the Gemara's, not the mishna's.",
+     "correction": "The Gemara's question on the mishna, 'why do they separate him?', asks again for the source of the separation."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), all learning fields, all 6 argumentFlow steps and sourceRefs, conceptRefs, requiresUnderstanding (empty), misconceptions, visualizableElements, quizSeeds, finalRuling empty, difficulty, topicTags, prerequisiteKnowledge. All other content (Rashi on the Parhedrin chamber, the wicked-people rewording, Rashi's blood-on-the-cloth scenario and seven-day impurity) matches the Hebrew source. shortSummary and whats correctly say 'Quoting the mishna, the Gemara asks'; only the four listed fields misattribute the question to the mishna."
+  },
+  {
+   "sugyaId": "yoma-006a-s03",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway open_question, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 10 argumentFlow steps (types, speakers, texts, sourceRefs), conceptRefs, requiresUnderstanding (empty), 3 misconceptions, 3 visualizableElements (no role/priority), 3 quizSeeds with distractors, finalRuling empty, difficulty, topicTags, prerequisiteKnowledge. Rashi details (me'et le'et retroactivity, single achar within time to get down and wash, Rabbi Zeira's inference from the seven-day separation, Rav Shimi's eight days with the small part not counted, rishon le-tumah vs av ha-tumah, Lev 15:24 citation) all match the Hebrew Rashi and are worded as Rashi. End of amud respected: the 'ela' answer is said to continue on 6b without stating it."
+  }
+ ],
+ "advisories": [
+  "s03 learning.learningBlocker says 'the baraitot brought afterward are still being argued when the amud ends'; the first baraita (L28-31) is answered on the amud ('niddah and whoever comes from an inclusion'), only the second is open. Consider 'the second baraita brought afterward is still being argued'.",
+  "s03 argumentFlow step-04 type 'proof' (category support) for Rabbi Zeira's reductio ('if like a niddah, when would he immerse...'); 'inference' (category reasoning) may fit more exactly. Not rejected: the step does support his position.",
+  "s03 argumentFlow step-05 type 'counter_objection' for Rav Shimi rebutting Rabbi Zeira's inference rather than a stated objection; defensible since Rabbi Zeira's step-04 argues against the like-a-niddah view.",
+  "s01 learning.takeaway.text opens 'The same belt verses are read two ways' while each view then reads a different verse; 'The belt verses are read two ways' would be more exact.",
+  "s02 prerequisiteKnowledge[0] says the separation is 'before Yom Kippur'; the quoted mishna words on this amud end at 'וכו''. Supported indirectly by Hebrew Rashi on L13 (barred from the Temple on Yom Kippur), so not rejected.",
+  "Daf summary opens 'carried over from 5b'; a structural note only, no 5b content asserted."
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "reviewId": "rv3-second5-3a",
+ "reviewerContextId": "rv3-ctx-second5-3a-9ccbece571a00188",
+ "daf": "3a",
+ "sourceFirst": true,
+ "method": "Read authoritative Hebrew lines 1-20 of 3a, the full Hebrew Rashi column from talmuddev/3a.json, and the tail of 2b; wrote an independent flow and boundary map; then checked the daf summary, glossary, and every field of all three sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 3a (9 refs OK), validate_enrichment_contracts.py --targets for the three sugyot (target-clean), and confirmed all argumentFlow types exist in shared/argument_step_taxonomy.json.",
+ "independentSourceFlow": [
+  "Lines 1-4 (to 'של חג'): completion of Rav Ashi's statement from 2b: even for the view that Shemini is a festival by itself, that holds for paze\"r kashe\"v, but regarding tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not celebrate on the first Yom Tov of the Chag celebrates the whole festival and the last Yom Tov of the Chag. Rashi expands paze\"r kashe\"v (lottery, time/shehecheyanu, festival name, offering 1 bull 1 ram 7 lambs, song unspecified, blessing for the king's life) and says 'evidently it is subordinate to it'.",
+  "Lines 4-7: Challenge: say Atzeret, which is separation of seven for one day. R. Abba: we derive one bull and one ram from one bull and one ram, excluding Atzeret which has two rams. Rashi: Yom Kippur mussaf one bull one ram; eighth day of milu'im one bull one ram (Lev 9).",
+  "Lines 7-13: That works for the view that Yom Kippur has one ram; for the view of two rams? Baraita: Rebbi - one ram, the one stated here is the one stated in Chumash HaPekudim; R. Eliezer b. R. Shimon - two rams, one here and one in Pekudim. Rashi: here = Acharei Mot communal ram; Pekudim = Pinchas mussaf.",
+  "Lines 13-16: Even per R. Eliezer b. R. Shimon, there one is for the day's obligation and one for mussafin, excluding Atzeret where both are the day's obligation (Rashi: Lev 23 two rams with the bread).",
+  "Lines 16-19: Say Rosh Hashana, separation of seven for one day. R. Abahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana which are communal (Rashi: milu'im 'kach lecha'; Yom Kippur 'bezot yavo Aharon'). That works for the view that 'kach lecha' means from your own...",
+  "Line 20: 've'aseh' - sentence continues on 3b; unowned final line per accepted convention."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = lines 1-4 (segments l01a, l01b), s02 = lines 4-16 (l04, l07, l13), s03 = lines 16-19 (l16); line 20 (l20) unowned under the accepted final-line convention. Matches the independent map.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {"sugyaId": "yoma-003a-s01", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-2 with sourceRefs, misconceptions, quizSeeds, relatedSugyot, requiresUnderstanding, visualizableElements, topicTags, finalRuling, prerequisiteKnowledge, difficulty all checked against lines 1-4 and Hebrew Rashi."},
+  {"sugyaId": "yoma-003a-s02", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "every display, learning, argumentFlow (steps 1-4 with sourceRefs), misconceptions, quizSeeds, relatedSugyot, requiresUnderstanding, visualizableElements, topicTags, finalRuling, difficulty field checked against lines 4-16 and Hebrew Rashi."},
+  {"sugyaId": "yoma-003a-s03", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "every display, learning, argumentFlow (steps 1-3 with sourceRefs), misconceptions, quizSeeds, relatedSugyot, requiresUnderstanding (yoma-003a-s02 resolves), visualizableElements, topicTags, finalRuling, difficulty field checked against lines 16-19 and Hebrew Rashi; nothing from 3b is stated."}
+ ],
+ "advisories": [
+  "s01 argumentFlow speaker 'Rav Ashi' and shortSummary 'completes a statement begun on the previous amud' rest on 2b; this is consistent with the background-only prerequisiteKnowledge item (sugya starts at line 1 and genuinely continues Rav Ashi's statement), so not rejected.",
+  "Spelling inconsistency in s03: 'Rabbi Abahu' (display, learning, quiz 1) vs 'Rabbi Abbahu' / 'R. Abbahu' (resolution, step-02 speaker and label, quiz 2). Unify.",
+  "s03 quizSeeds[1].answer opens 'The Gemara asks:' but line 19 is the start of a 'hanicha' statement, not yet a question on this amud; 'The Gemara notes' would match the rest of the record.",
+  "s02 step-02 is typed 'resolution' while the parallel s03 step-02 is 'rejection'; both are defensible, consistency optional.",
+  "s03 oneLine says 'the priest's own bull and ram'; the Gemara says only 'his own' (shelo); the identification with Aharon/the High Priest is Rashi's. Acceptable translation of the referent, could be worded 'his own'."
+ ]
+}

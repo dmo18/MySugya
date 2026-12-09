@@ -1,0 +1,482 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "7a",
+ "generatedAt": "2026-12-09T03:24:41+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-007.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:33+00:00",
+   "sha256": "c2789798f0c4f5c0"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.7a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:33+00:00",
+   "sha256": "0e19878ef3c48098"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:32+00:00",
+   "sha256": "261b82bf495176e7"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:33+00:00",
+   "sha256": "a1b094b017d0f9cf"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:32+00:00",
+   "sha256": "536ae04e362ee128"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.7a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:32+00:00",
+   "sha256": "2d3aded097df8ec6"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 209,
+   "theirWords": 208,
+   "matchedWords": 208,
+   "agreement": 0.9952,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 208,
+     "ours": "הא",
+     "theirs": "",
+     "context": "נאמר לא יחשב"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 209,
+   "theirWords": 213,
+   "matchedWords": 201,
+   "agreement": 0.9617,
+   "coverageOfTheirs": 0.9437,
+   "hunkCount": 7,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 84,
+     "ours": "עז",
+     "theirs": "עבודה זרה",
+     "context": "לא פרים פר"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 100,
+     "ours": "דאעג",
+     "theirs": "דאף על גב",
+     "context": "באילו של אהרן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 129,
+     "ours": "תש",
+     "theirs": "תא שמע",
+     "context": "תניא ההיא דיחיד"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 154,
+     "ours": "סד טומא",
+     "theirs": "סלקא דעתך טומאה",
+     "context": "בין בציבור ואי"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 162,
+     "ours": "אמ",
+     "theirs": "אמר",
+     "context": "למה לי לרצויי"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 173,
+     "ours": "אפי",
+     "theirs": "אפילו",
+     "context": "אדיחיד ואיבעית אימא"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 208,
+     "ours": "הא",
+     "theirs": "",
+     "context": "נאמר לא יחשב"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 209,
+   "theirWords": 208,
+   "matchedWords": 208,
+   "agreement": 0.9952,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 208,
+     "ours": "הא",
+     "theirs": "",
+     "context": "נאמר לא יחשב",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 209,
+   "theirWords": 202,
+   "matchedWords": 202,
+   "agreement": 0.9665,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "דכל טומאת מת בציבור רחמנא שרייה",
+     "theirs": "",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 208,
+     "ours": "הא",
+     "theirs": "",
+     "context": "נאמר לא יחשב",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 214,
+  "theirWords": 213,
+  "matchedWords": 213,
+  "agreement": 0.9953,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 213,
+    "ours": "הא",
+    "theirs": "",
+    "context": "נאמר לא יחשב"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 11,
+  "segmentsSefaria": 10,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 370,
+   "theirWords": 369,
+   "matchedWords": 369,
+   "agreement": 0.9973,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 369,
+     "ours": "הא",
+     "theirs": "",
+     "context": "במחשבת חוץ לזמנו"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 208,
+   "ours": "הא",
+   "theirs": "",
+   "context": "נאמר לא יחשב"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 84,
+   "ours": "עז",
+   "theirs": "עבודה זרה",
+   "context": "לא פרים פר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 100,
+   "ours": "דאעג",
+   "theirs": "דאף על גב",
+   "context": "באילו של אהרן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 129,
+   "ours": "תש",
+   "theirs": "תא שמע",
+   "context": "תניא ההיא דיחיד"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 154,
+   "ours": "סד טומא",
+   "theirs": "סלקא דעתך טומאה",
+   "context": "בין בציבור ואי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 162,
+   "ours": "אמ",
+   "theirs": "אמר",
+   "context": "למה לי לרצויי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 173,
+   "ours": "אפי",
+   "theirs": "אפילו",
+   "context": "אדיחיד ואיבעית אימא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 208,
+   "ours": "הא",
+   "theirs": "",
+   "context": "נאמר לא יחשב"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 213,
+   "ours": "הא",
+   "theirs": "",
+   "context": "נאמר לא יחשב"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 369,
+   "ours": "הא",
+   "theirs": "",
+   "context": "במחשבת חוץ לזמנו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 208,
+   "ours": "הא",
+   "theirs": "",
+   "context": "נאמר לא יחשב",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 0,
+ "benignCount": 7,
+ "variantCount": 4,
+ "reviewerChecks": {
+  "daf": "7a",
+  "reader": "rv3-ctx-ext-7a-56c5a916cd3de7fc",
+  "translation": [
+   {
+    "where": "yoma-007a-l26",
+    "ours": "piggul, an offering disqualified by the intention to sacrifice or eat it after the permitted time ... notar, meat of an offering left after the permitted time",
+    "sefaria": "same as ours",
+    "thirdParty": "piggul [a sacrifice rejectable because of the intended disposal beyond the legal limits of space]",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew only says עון פיגול / עון נותר. Our explanatory glosses give generic definitions, but Rashi here reads piggul as intent outside its place and notar as intent at slaughter to eat outside its time; Soncino follows Rashi. Not a mistranslation of the Hebrew, but the gloss conflicts with the Rashi shown beside it and with our own learning record."
+   }
+  ],
+  "writeups": [],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-007a-014",
+    "ours": "which shows it is deferred-but-permitted for a community",
+    "sefaria": "אלמא דחוייה היא בצבור",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Dechuyah here means impurity is only overridden (suspended), the opposite of heter. Rendering it 'deferred-but-permitted' brings in 'permitted', the very term the sugya contrasts with. Suggest 'overridden (not permitted)'."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew oursAt 84",
+    "ours": "עז",
+    "sefaria": "עבודה זרה",
+    "thirdParty": "ע\"ז (Mechon Mamre)",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation versus expansion only; our vocalized line reads עבודה זרה in full. Fine."
+   },
+   {
+    "where": "gemara-hebrew oursAt 100",
+    "ours": "דאעג",
+    "sefaria": "דאף על גב",
+    "thirdParty": "דאע\"ג (Mechon Mamre)",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation only. Fine."
+   },
+   {
+    "where": "gemara-hebrew oursAt 129",
+    "ours": "תש",
+    "sefaria": "תא שמע",
+    "thirdParty": "ת\"ש (Mechon Mamre)",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation only. Fine."
+   },
+   {
+    "where": "gemara-hebrew oursAt 154",
+    "ours": "סד טומא",
+    "sefaria": "סלקא דעתך טומאה",
+    "thirdParty": "ס\"ד טומא' (Mechon Mamre)",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviations ס\"ד and טומא' only. Fine."
+   }
+  ],
+  "summary": "Our Gemara English, literal layer, daf summary and sugya write-up match the Hebrew, Soncino and the Kollel Iyun Hadaf outline in speakers, sequence and conclusions: Rav Sheshet's omer proof, Rav Nachman's concession about remnants for eating, the three-way reading of bulls, rams and lambs, the individual answer to the blood baraita, the two answers to the tzitz baraita, and the unfinished objection from 'And Aaron shall bear' all line up. The write-up correctly leaves the target of the final objection unstated, which is consistent with the outline (it continues on 7b). One Gemara English gloss on line 26 defines piggul and notar generically, while Rashi here reads them as intent outside place and intent outside time; Soncino agrees with Rashi. One Rashi English line renders dechuyah as 'deferred-but-permitted', which brings in 'permitted', the opposite concept. All four VARIANT flags are abbreviation artifacts, and the catchword הא is benign."
+ }
+}

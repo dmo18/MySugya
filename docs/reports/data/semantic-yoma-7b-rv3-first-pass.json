@@ -1,0 +1,352 @@
+{
+ "reviewId": "rv3-first-7b",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "7b",
+ "sourceFirst": true,
+ "reviewerContextId": "rv3-ctx-first-7b-307cddd8a23ec4e8",
+ "method": "Read all 18 authoritative Hebrew lines of 7b, the Hebrew Rashi column for 7b, and the last 12 lines of 7a (context only); wrote the flow below before opening 7b.learning.json; then checked daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts; checked lineRanges and sourceRefs against learning_data.js segment ids (l01=1-3, l04=4-7, l08=8-10, l11=11-12, l13=13-14, l15=15-17, l18=18).",
+ "independentSourceFlow": [
+  {
+   "lines": "1-2",
+   "speaker": "Baraita (begun on 7a)",
+   "move": "Ending: the tzitz bears only the sin of tumah that was permitted from its general prohibition in the community."
+  },
+  {
+   "lines": "2",
+   "speaker": "Gemara",
+   "move": "This is difficult for Rav Sheshet (dchuya)."
+  },
+  {
+   "lines": "2-5",
+   "speaker": "Gemara citing baraita",
+   "move": "Tannai hi: R. Shimon - tzitz effects acceptance whether or not on the forehead; R. Yehuda - only while still on the forehead."
+  },
+  {
+   "lines": "6-8",
+   "speaker": "R. Shimon",
+   "move": "Kohen Gadol on Yom Kippur proves it: not on his forehead and effects acceptance (Rashi: inner service, not entered in golden garments)."
+  },
+  {
+   "lines": "8-10",
+   "speaker": "R. Yehuda",
+   "move": "Leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community (Rashi: all communal offering, no tzitz appeasement needed)."
+  },
+  {
+   "lines": "10-11",
+   "speaker": "Gemara",
+   "move": "Mikhlal: R. Shimon holds tumah is dchuya in the community (Rashi: tzitz appeases for it; this is the tannaitic dispute)."
+  },
+  {
+   "lines": "11-13",
+   "speaker": "Abaye",
+   "move": "Broken tzitz: all agree no acceptance; dispute when hanging on a peg (Rashi: sichta = yated). R. Yehuda: 'al metzach... v'nasa'; R. Shimon: 'tamid l'ratzon lifnei Hashem'."
+  },
+  {
+   "lines": "14-15",
+   "speaker": "Gemara",
+   "move": "What is tamid? Always on the forehead is impossible (restroom, sleep); rather it always effects acceptance."
+  },
+  {
+   "lines": "15-17",
+   "speaker": "Gemara",
+   "move": "For R. Yehuda too tamid is written? It means not diverting attention, as Rabba bar Rav Huna: touch tefillin every hour, kal vachomer from the tzitz."
+  },
+  {
+   "lines": "18",
+   "speaker": "Rabba bar Rav Huna / Gemara",
+   "move": "'U'mah' - the kal vachomer begins and the amud ends mid-sentence."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-10 and s02 11-18 match the source: Abaye's statement (line 11, which Rashi calls a separate statement explaining the dispute) opens s02 after the mikhlal on line 10-11. No lineRange change. sourceRefs repaired: s01 R. Yehuda ref moved from vilna 4 to 5 and R. Shimon's proof from 6 to 7 (same segment l04); s01 step-01 split ref added for line 2; s02 steps re-pointed to the lines actually carrying each move.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007b-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "learning.learningBlocker",
+      "argumentFlow.step-03",
+      "argumentFlow.step-04",
+      "quizSeeds",
+      "misconceptions"
+     ],
+     "lines": "6-10",
+     "checklistItem": 6,
+     "current": "White linen / no golden garments / tzitz plays no role on YK stated as Gemara or R. Yehuda",
+     "source": "Gemara says only 'not on his forehead and effects acceptance' and 'tumah was permitted for him in the community'; inner service, golden garments, and no need for tzitz are Rashi",
+     "correction": "Worded as Rashi's explanation"
+    },
+    {
+     "fields": [
+      "visualizableElements",
+      "argumentFlow.step-03"
+     ],
+     "lines": "6-7",
+     "checklistItem": 1,
+     "current": "white linen garments; outer service contrast",
+     "source": "Not on the page; Rashi says only that he does not enter in golden garments",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "learning.coreTension"
+     ],
+     "lines": "7",
+     "checklistItem": 7,
+     "current": "the YK kohein gadol's service is valid",
+     "source": "ומרצה - it effects acceptance",
+     "correction": "Reworded"
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "learning.takeaway"
+     ],
+     "lines": "1-10",
+     "checklistItem": 3,
+     "current": "General rules about how proofs work",
+     "source": "Single exchange",
+     "correction": "Restated what the sugya says; takeaway type logical_principle -> conceptual (item 11)"
+    },
+    {
+     "fields": [
+      "learning.resolution"
+     ],
+     "lines": "11+",
+     "checklistItem": 9,
+     "current": "Abaye will clarify this in the next sugya; R. Yehuda 'must be on forehead when worn'",
+     "source": "Outside range / not stated",
+     "correction": "Removed; resolution limited to mikhlal plus Rashi"
+    },
+    {
+     "fields": [
+      "learning.reasoningPattern"
+     ],
+     "lines": "6-10",
+     "checklistItem": 5,
+     "current": "proof-by-wrong-example; 'instructive'",
+     "source": "No evaluation on page",
+     "correction": "inference-from-rebuttal, neutral notes"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment",
+      "quizSeeds[1]",
+      "argumentFlow.step-05"
+     ],
+     "lines": "10",
+     "checklistItem": 2,
+     "current": "R. Shimon cited YK as an ordinary illustration / treats tzitz as ordinarily necessary; R. Yehuda's tzitz 'need only be evaluated when worn'",
+     "source": "Gemara gives only the mikhlal; Rashi: tzitz appeases for it",
+     "correction": "Rewritten from the lines and Rashi"
+    },
+    {
+     "fields": [
+      "learning.memoryAnchor"
+     ],
+     "lines": "8-10",
+     "checklistItem": 1,
+     "current": "forehead only matters when the tzitz is actually worn",
+     "source": "Not stated",
+     "correction": "Rewritten"
+    },
+    {
+     "fields": [
+      "display.oneLine"
+     ],
+     "lines": "10",
+     "checklistItem": 10,
+     "current": "inference establishes",
+     "source": "מכלל",
+     "correction": "the Gemara infers"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-02"
+     ],
+     "lines": "3-5",
+     "checklistItem": 11,
+     "current": "type proof for a baraita citation; R. Yehuda ref vilna 4",
+     "source": "citation; R. Yehuda on line 5",
+     "correction": "type citation, vilna 5"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision",
+     "correction": "empty string"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "1",
+     "checklistItem": 9,
+     "current": "7a background not marked background-only",
+     "source": "Sugya starts line 1 continuing 7a baraita",
+     "correction": "Marked background only, from 7a"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-007b-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "argumentFlow.step-04",
+      "quizSeeds[1]"
+     ],
+     "lines": "18",
+     "checklistItem": 9,
+     "current": "The comparison (how many times God's name appears on the tzitz versus tefillin) is given on 8a",
+     "source": "Amud ends at 'ומה'",
+     "correction": "Says only that the argument continues on the next amud"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.coreTension",
+      "learning.reasoningPattern",
+      "learning.memoryAnchor",
+      "visualizableElements",
+      "quizSeeds[0]"
+     ],
+     "lines": "11-13",
+     "checklistItem": 9,
+     "current": "On the forehead = both agree, attributed to Abaye",
+     "source": "Abaye states only broken tzitz agreed and peg disputed",
+     "correction": "Removed the on-forehead unanimity from s02"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.coreTension",
+      "learning.ahaMoment"
+     ],
+     "lines": "11-17",
+     "checklistItem": 5,
+     "current": "bonus application; Temple-law principles migrate to everyday practice; not about forehead physics / empirical questions",
+     "source": "Not on page",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "11-17",
+     "checklistItem": 3,
+     "current": "Localizing a dispute is as valuable as resolving it",
+     "source": "Single statement",
+     "correction": "Restated sugya content; type derivation_principle"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03",
+      "learning.resolution",
+      "display.shortSummary"
+     ],
+     "lines": "16-18",
+     "checklistItem": 6,
+     "current": "Rabba bar Rav Huna cites this as basis; 'the Gemara's own comparison'",
+     "source": "Gemara cites Rabba bar Rav Huna (כדרבה בר רב הונא); 'ומה' continues his kal vachomer",
+     "correction": "Reattributed neutrally"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01"
+     ],
+     "lines": "13",
+     "checklistItem": 1,
+     "current": "a different clause of the same verse",
+     "source": "Not stated on page",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-02",
+      "argumentFlow.step-03"
+     ],
+     "lines": "14-17",
+     "checklistItem": 11,
+     "current": "type proof for question/answer moves; note claiming Abaye's statement ends before line 14",
+     "source": "Question, answer, challenge, answer",
+     "correction": "Split into question/answer/challenge/answer steps; unsupported note removed"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "12",
+     "checklistItem": 1,
+     "current": "'in Temple service'",
+     "source": "Rashi: sichta = yated",
+     "correction": "Worded as Rashi"
+    },
+    {
+     "fields": [
+      "relatedSugyot[1].reason"
+     ],
+     "lines": "18",
+     "checklistItem": 9,
+     "current": "tracing R. Yehuda and R. Shimon's derivations on 8a",
+     "source": "Only continuation is allowed",
+     "correction": "The a fortiori argument continues on 8a"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision",
+     "correction": "empty string"
+    }
+   ]
+  }
+ ],
+ "dafLevelDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "checklistItem": 6,
+   "current": "inner service / tzitz plays no role / Abaye says on-forehead always atones / Gemara's own comparison",
+   "correction": "Rashi detail worded as Rashi; Abaye limited to broken and peg; neutral continuation"
+  },
+  {
+   "fields": [
+    "glossary[0].en"
+   ],
+   "checklistItem": 1,
+   "current": "bearing the words 'Holy to God'",
+   "correction": "Removed"
+  },
+  {
+   "fields": [
+    "glossary[1].en",
+    "glossary[2].en"
+   ],
+   "checklistItem": 1,
+   "current": "conceptual glosses not on page",
+   "correction": "Tied to R. Yehuda's words, the mikhlal, and Rashi"
+  }
+ ],
+ "sourceFlags": [
+  "English helper rashiTranslations vilnaLine 18 (Hebrew 'אחד', a column catchword) describes the next amud's content (one mention of God's name on the tzitz); not evidence, protected, not edited. rashiTranslations vilnaLine 15 adds '[where the tzitz hangs when removed]'. No suspected error in Hebrew Gemara or Hebrew Rashi."
+ ],
+ "allFieldsChecked": "Every semantic field on 7b was checked: daf summary, all three glossary entries, and for both sugyot title, oneLine, shortSummary, whats, hint, learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor, every argumentFlow step and sourceRef, topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling, requiresUnderstanding, prerequisiteKnowledge, lineRange. Titles, hint of s02, topicTags, conceptRefs, requiresUnderstanding and s02 coreMove were found acceptable and kept."
+}

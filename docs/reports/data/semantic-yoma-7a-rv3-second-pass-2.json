@@ -1,0 +1,62 @@
+{
+ "reviewId": "rv3-second2-7a",
+ "reviewerContextId": "rv3-ctx-second2-7a-245dfc67b5fa6d72",
+ "daf": "7a",
+ "sourceFirst": true,
+ "method": "Read the 30 Hebrew Gemara lines of 7a (talmuddev lines), all 53 Hebrew Rashi lines, and the tail of 6b, and wrote an independent flow and boundary map before opening the candidate. Then checked daf summary, glossary, and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts, with particular attention to anything stating a target or outcome only revealed on 7b. Ran validate_source_refs.py --daf 7a (12/12 OK) and checked argumentFlow types against shared/argument_step_taxonomy.json.",
+ "independentSourceFlow": [
+  "L1: end of Rav Nachman's (ika d'amrei) statement from 6b: all corpse impurity in the community the Torah permitted. Rashi: Pesach Sheni verse; individual deferred, community not; bodily impurities not permitted.",
+  "L2-6: Rav Sheshet: from where do I say it (dechuya) - baraita: offering the omer meal-offering and it became impure in his hand, he says so and another is brought; if only that one, 'be clever and keep silent'. Inference: it teaches 'he says and another is brought'.",
+  "L7-8: Rav Nachman: I concede where there are remnants for eating. Rashi: communal offering brought in impurity is not eaten in impurity; for a meal-offering from which a handful is taken one seeks purity so remnants are eaten.",
+  "L8-12: Objection: meal-offering of bulls, rams and lambs became impure - same rule; are these not of the festival? (Rashi: communal, fixed time, libation mincha overrides impurity, so dechuya.)",
+  "L12-17: Rav Nachman would tell you: bulls = bull for idolatry (communal, no fixed time, we seek); rams = Aaron's ram (fixed time but individual); lambs = lamb with the omer (remnants for eating). Rashi: Aaron's ram of Yom Kippur; mincha meant is the omer itself, not libation mincha which is wholly burned.",
+  "L17-19: Objection: impure blood sprinkled unwittingly accepted, deliberately not. Answer: that is about an individual. Rashi: Sages penalized; we learn it is not heter.",
+  "L19-26: Come and hear: tzitz effects acceptance on impure blood, flesh, fat, unwittingly/deliberately, duress/willingly, individual/community; if heter in community, why needed? Rav Nachman would tell you: refers to individual; or even community, for those with no fixed time.",
+  "L26-30: Objection: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? Not piggul ('lo yeratzeh'), not notar ('lo yechashev'); breaks off at 'הא'. Rashi: which sin the tzitz atones so the offering is valid; piggul = machshevet chutz limkomo, notar = intention at slaughter to eat it outside its time. Outcome and target not on this amud."
+ ],
+ "boundaryVerdict": "VERIFIED - one sugya, lines 1-30, continuing the 6b hutrah/dechuya dispute from line 1 and ending mid-objection at line 30. No internal topic break warrants a split. sourceRefs 12/12 resolve correctly (line 7 -> l06, line 18 -> l17).",
+ "dafLevelDefects": [
+  {
+   "path": "glossary[2].en (Piggul)",
+   "checklistItem": 1,
+   "current": "Rashi here: the intention to eat it outside its place.",
+   "source": "Hebrew Rashi line 48: אם עון מחשבת חוץ למקומו הקרויה פיגול. Rashi does not specify eating for piggul; he specifies eating only for notar (line 51: על מנת לאוכלו חוץ לזמנו).",
+   "correction": "Rashi here: an intention of 'outside its place' (מחשבת חוץ למקומו)."
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007a-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "(daf-level) glossary[2].en",
+     "checklistItem": 1,
+     "current": "the intention to eat it outside its place",
+     "source": "Rashi line 48: מחשבת חוץ למקומו הקרויה פיגול",
+     "correction": "an intention of 'outside its place'"
+    },
+    {
+     "path": "argumentFlow[8].text (step-09)",
+     "checklistItem": 1,
+     "current": "Rashi explains piggul here as the intention to eat it outside its place and notar as the intention to eat it outside its time.",
+     "source": "Rashi line 48 (piggul: מחשבת חוץ למקומו, no 'eat'); line 51 (notar: שחישב בשחיטה על מנת לאוכלו חוץ לזמנו)",
+     "correction": "Rashi explains piggul here as an intention of 'outside its place' and notar as an intention, at slaughter, to eat it outside its time."
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "checklistItem": 1,
+     "current": "Rashi explains these as the intention to eat it outside its place and outside its time.",
+     "source": "Rashi lines 48, 51 as above",
+     "correction": "Rashi explains piggul as an intention of 'outside its place' and notar as an intention at slaughter to eat it outside its time."
+    }
+   ],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-9 with types and sourceRefs, conceptRefs, requiresUnderstanding (yoma-006b-s02 resolves), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge, plus daf summary and glossary. No field states the 7b target or outcome of the final objection; all say it continues on the next amud."
+  }
+ ],
+ "advisories": [
+  "summary and shortSummary say the Gemara answers 'in Rav Nachman's name'; the page has אמר לך רב נחמן (Rav Nachman would tell you), i.e. on his behalf. The parenthetical quote makes the meaning clear and learningBlocker states it precisely; consider 'on Rav Nachman's behalf' for consistency.",
+  "step-02 type 'distinction' for Rav Nachman's concession is acceptable (he distinguishes cases with remnants for eating); 'qualification' would also fit.",
+  "Linking the omer baraita to the concession about remnants (coreMove, takeaway, visualizableElements[0]) rests on placement and on Rashi's 'במנחה הנקמצת מודינא'; the Gemara does not say so explicitly. Not rejected."
+ ]
+}

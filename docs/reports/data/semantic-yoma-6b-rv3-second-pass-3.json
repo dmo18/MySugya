@@ -1,0 +1,40 @@
+{
+ "reviewId": "rv3-second3-6b",
+ "reviewerContextId": "rv3-ctx-second3-6b-a44590d6e5300f7d",
+ "daf": "6b",
+ "sourceFirst": true,
+ "method": "Read the full Hebrew of 6b (talmuddev lines 1-24), the full Hebrew Rashi column (29 lines) and the tail of 6a (lines 8-35) first, and wrote the flow and boundary map below before opening the candidate. Mapped Rashi to segments via linkedGemaraLineIds (l01b: Rashi 1-13; l07: 13-22; l11: 22-26; l16: 26-28; l24: 29). Then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts; checked argumentFlow types against shared/schema_map.js and shared/argument_step_taxonomy.json; ran modules/yoma/scripts/validate_source_refs.py --daf 6b (11 refs, 0 defects); confirmed requiresUnderstanding ids resolve (yoma-006a-s03 lines 15-35, yoma-006b-s01).",
+ "independentSourceFlow": [
+  "L1-4 (seg l01b, continuing 6a L28-35 challenge against Rav Shimi): 'Rather, is it not about their immersion?' No, about their tumah; the latter clause was needed: except that the bo'el niddah is more stringent, defiling mishkav and moshav with a light tumah, to defile foods and liquids. Rashi: even ten mattresses; a tamei met defiles only by contact; light tumah = foods and liquids, not people and vessels, unlike zav/zavah/niddah/metzora whose mishkav is av hatumah; derivation from Lev 15:24 (ve-chol ha-mishkav... / va-tehi niddatah alav).",
+  "L4-7 (seg l04): Ta shema, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah, tamei met immerse by day; niddah and yoledet at night. Teyuvta.",
+  "L7-11 (seg l07): New question: before you separate him from the tumah of his house, separate him from tumat hamet! Rashi: others come and go near him, lest someone die there. Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur. Rashi: 'ish' nidcheh ve-ein tzibbur nidchin; on Yom Kippur all is communal and even his own offering overrides tumah since its time is fixed and the offering depends on him.",
+  "L11-13 (seg l11): Ravina: even if dechuya in the tzibbur, tumat hamet is uncommon, tumat beito is common. Rashi: dechuya = permitted with difficulty, not a full heter; whatever can be sought is sought so the service is in purity.",
+  "L14-16 (seg l14): Itmar: tumat hamet, Rav Nachman: hutra in the tzibbur; Rav Sheshet: dechuya.",
+  "L16-20 (seg l16): Where there are tamei and tahor in that beit av, all agree pure serve, impure do not (Rashi: the beit av serving that day; the pure perform that day's tamidim though they are communal). Dispute: to seek and bring pure from another beit av.",
+  "L20-22 (seg l20): Rav Nachman: heter, we do not seek; Rav Sheshet: dechuya, we seek.",
+  "L22-24 (seg l22, l24): Ika de-amrei: even with pure and impure in that beit av, Rav Nachman disagrees and says the impure also serve, 'de-khol...' - reason continues on 7a."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-13 (end of the 6a bo'el niddah chain plus the tumat hamet separation question with Rav Tachlifa and Ravina); s02 = L14-24 (itmar dispute Rav Nachman / Rav Sheshet and its scope, running into 7a). The topic shift at 'itmar' (L14) is the natural boundary. sourceRefs all resolve to the correct segments (validator 11/11 OK).",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, topicTags, prerequisiteKnowledge (previous-amud items are background-only on a line-1 sugya that continues 6a). Rashi-derived details are attributed to Rashi and come from Rashi linked to l01b/l07/l11. Counts (six by day, two at night) and speakers correct; the amud does not name the High Priest and the record does not either."
+  },
+  {
+   "sugyaId": "yoma-006b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-05 (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling (empty, correct: dispute undecided), difficulty, topicTags, prerequisiteKnowledge. Rashi on the tamidim is from Rashi 26-28 linked to l16. The end of the amud is handled correctly: only that Rav Nachman's reason begins with 'de-khol' and continues; no 7a content stated."
+  }
+ ],
+ "advisories": [
+  "Glossary hutra/dechuya says Rashi grounds hutra 'in the verse wording a man is pushed aside, but the community is not pushed aside'. Rashi writes 'kedichtiv ish nidcheh ve-ein tzibbur nidchin', so the phrasing follows Rashi's own framing, but strictly the verse word is 'ish' and the rest is the inference; a future edit could say 'from the verse's word ish (a man): a man is pushed aside, but the community is not'. Not rejected (faithful to Rashi's wording).",
+  "s02 oneLine, coreMove and visualizableElements[1] say 'the serving beit av' without Rashi attribution. The Gemara's own contrast with 'beit av acherina' from which priests would be brought implies 'that beit av' is the one serving, and shortSummary/prerequisiteKnowledge attribute the 'that day' detail to Rashi, so not rejected.",
+  "s01 argumentFlow step-06 type counter_objection: Ravina offers an alternative answer that undercuts Rav Tachlifa's inference; 'answer' would also fit. Acceptable as is.",
+  "s01 conceptRefs 'teyvuta' is a misspelling of the glossary's 'teyuvta' (reserved field, not a checklist defect).",
+  "Transliteration is inconsistent (tamei met vs tamei meit in quizSeeds; hutra vs hutrah, dechuya vs dchuya in titles/tags). Style only."
+ ]
+}

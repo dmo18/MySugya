@@ -1,0 +1,41 @@
+{
+ "reviewId": "rv3-second2-6b",
+ "reviewerContextId": "rv3-ctx-second2-6b-5f9e9173964eadfd",
+ "daf": "6b",
+ "sourceFirst": true,
+ "method": "Read all 24 Hebrew Gemara lines of 6b (talmuddev lines), all 29 Hebrew Rashi column lines, and the tail of 6a (lines 8-35) before opening the candidate. Wrote an independent flow and boundary map, then checked the daf summary, glossary, and every field of both sugyot sentence by sentence against the 12-item checklist and the field contracts. Ran validate_source_refs.py --daf 6b --strict (11 refs sound, 0 defects) and validate_enrichment_contracts.py with --targets for both sugyot (target-clean). Checked argumentFlow types against shared/schema_map.js argumentStepType semantics.",
+ "independentSourceFlow": [
+  "L1 (end of the 6a mitivei: bo'el niddah like tamei met): 'Rather, is it not about their immersion?' No, really about their tumah; the latter clause was needed: except that he is more stringent than it (tamei met), that a bo'el niddah defiles mishkav and moshav with a light tumah, to defile foods and liquids (L1-4). Rashi L1-13: even ten mattresses; tamei met defiles only by his contact; only food and drink, not people and vessels, unlike zav/zavah/niddah/metzora whose mishkav is av hatumah; Lev 15:24 severed him from the severe tumah.",
+  "L4-7: Come hear, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet immerse at night. Teyuvta.",
+  "L7-8: And before you separate him from the tumah of his house, separate him from tumat hamet! Rashi L13-17: others come and go near him; separate him so people do not come and go, lest someone die upon him.",
+  "L9-11: Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur. Rashi L17-22: as written, an individual is pushed off and the community is not; on YK all is a communal offering, and even his own offering overrides tumah since its time is fixed and its offering depends on him.",
+  "L11-14: Ravina: even if you say tumat hamet is dechuya in the tzibbur, tumat hamet is not common, tumat beito is common.",
+  "L14-16: Itmar: tumat hamet: Rav Nachman hutra in tzibbur, Rav Sheshet dechuya in tzibbur. Rashi L22-26: dechuya = even though the communal offering overrides it, permitted with difficulty, whatever can be sought is sought so it is done in purity.",
+  "L16-22: Where there are impure and pure in that beit av, all agree pure serve, impure do not (Rashi L26-28: the beit av serving that day; pure perform that day's tamidim though communal). They dispute bringing pure from another beit av: RN heter, we do not seek; RS dechuya, we seek.",
+  "L22-24: Some say: even where there are pure and impure in that beit av RN disagrees and says the impure also serve, 'de-khol' - continues on 7a (Rashi L29 'kol' also continues)."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-13 (end of the 6a tumah/immersion argument, teyuvta, tumat hamet question with Rav Tachlifa and Ravina); s02 = L14-24 (itmar Rav Nachman / Rav Sheshet and the ika de-amrei). The new segment yoma-006b-l14 starts on Vilna line 14, so L14 belongs to s02 under the stated convention. sourceRefs resolve correctly (validator strict OK).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 6 argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-006a-s03 resolves and is the 6a sugya this one continues), misconceptions, visualizableElements (no role/priority), quizSeeds, finalRuling (empty, correct), difficulty, topicTags, prerequisiteKnowledge (6a items are labeled background-only on a sugya starting at line 1 that continues the 6a argument)."
+  },
+  {
+   "sugyaId": "yoma-006b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 5 argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling (empty, correct: undecided dispute), alternateAngles, difficulty, topicTags, prerequisiteKnowledge. Amud end handled correctly: 'de-khol' stated to continue on the next amud, no outcome given."
+  }
+ ],
+ "advisories": [
+  "Rashi ownership ambiguity (no checklist item): the Hebrew Rashi headers 'hutra hi b-tzibbur' and 'dechuya hi b-tzibbur' match both L11-12 (s01) and L15-16 (s02). The project links both to s01 segments (l07, l11), yet s02 (whats, step-04 text, alternateAngles) uses Rashi's dechuya explanation and s02 alternateAngles uses the hutra explanation. Content-wise the dechuya comment ('whatever can be sought is sought') paraphrases Rav Sheshet's 'u-mehadrinan' in s02, so the s02 usage is defensible; not rejected because the Hebrew Rashi itself does not settle the line.",
+  "s01 display.whats renders Rashi 've-korbano talui bo' as 'the communal offering depends on it'. The project's own helper translation reads 'his offering depends upon him' (the High Priest). The Hebrew admits both parses; consider 'and the offering [of the day] depends on him' if a later pass touches this field.",
+  "s02 prerequisiteKnowledge[1] 'per Rashi, the priestly family group serving on that day': Rashi supplies only 'the one serving that day'; 'priestly family group' is a standard term gloss, not Rashi. Could be reworded 'a priestly family group; per Rashi, the one serving on that day'.",
+  "Glossary mishkav u-moshav opens with a generic definition ('when an impure person lies or sits on them'); the following sentences correctly narrow it per Rashi. Style only.",
+  "s01 step-06 type counter_objection is acceptable (Ravina deflects Rav Tachlifa's inference); 'answer' would also fit."
+ ]
+}

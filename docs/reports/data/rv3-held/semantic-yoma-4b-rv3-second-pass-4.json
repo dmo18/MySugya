@@ -1,0 +1,68 @@
+{
+ "reviewId": "rv3-second4-4b",
+ "reviewerContextId": "rv3-ctx-second4-4b-fced678df2ce4277",
+ "daf": "4b",
+ "sourceFirst": true,
+ "method": "Read all 47 Hebrew Gemara lines of 4b, the full Hebrew Rashi (61 Vilna column lines) and the tail of 4a, and wrote my own flow and boundary map before opening the candidate. Then checked the daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and the field contracts. Ran validate_source_refs.py --daf 4b (27/27 OK) and validate_argument_taxonomy.py (OK). Checked segment ownership in learning_data.js (l05 covers Vilna 5-10 up to before 'bemai'; l36 covers 36-41 up to before 'mikelal').",
+ "independentSourceFlow": [
+  "L1-3: end of the 4a baraita, R. Akiva: 'and the cloud covered it' = the mountain; 'He called to Moses' while Moses and all Israel stood, only to give Moses honor (Rashi: not Moses, since he went up and down each morning of the six days).",
+  "L3-5: R. Natan: the verse comes only to purge the food and drink in his innards, to make him like the ministering angels (Rashi: holds like R. Yosi HaGalili; not a rule for others).",
+  "L5-8: R. Matya ben Charash: to put awe on him so the Torah is given with awe, dread and trembling; proof 'Serve the Lord with fear and rejoice with trembling'.",
+  "L9-10: What is 'rejoice with trembling'? Rav Adda bar Mattana said in the name of Rav (line 10): in the place of joy, there shall be trembling (Rashi: giving of the Torah of the tablets).",
+  "L10-27: What do R. Yosi HaGalili and R. Akiva dispute? The tannaitic dispute: 6th (tanna kamma) vs 7th (R. Yosi). R. Yosi HaGalili = tanna kamma, so the six days of cloud were after the Ten Commandments and the seventh-day call was for the rest of the Torah; R. Akiva = R. Yosi. Granted R. Akiva: 24 Sivan + 16 Tammuz = 40, broke tablets 17 Tammuz; R. Yosi HaGalili: 6 + 40 reaches 23 Tammuz; answer: the forty include the six.",
+  "L27-31: Amar Mar: Moses and all Israel standing supports R. Elazar; objection 'a voice to him, a voice unto him'; answered Sinai vs Tent of Meeting, or calling vs speaking.",
+  "L31-36: R. Zerika/R. Elazar contradiction (could not enter Tent / came into the cloud): the Holy One took hold of Moses; school of R. Yishmael: 'betoch' = a path, as in the sea.",
+  "L36-41: calling before speaking teaches derekh eretz, supports R. Chanina; Rabba (with a parenthetical alternative chain on line 39): one told something is under 'bal yomar' until told 'go, say it', from the verse 'And the Lord spoke to him from the Tent of Meeting lemor', which stands on line 41.",
+  "L41-47: by implication both (Rashi: Reish Lakish and R. Yochanan, from the 3b challenge he accepted) hold everything written in the milu'im is indispensable; R. Yochanan/R. Chanina dispute, unattributed; conclusion that R. Yochanan holds 'everything written', since he did not answer Reish Lakish; 'what is between them?'; amud ends at 'amar'."
+ ],
+ "boundaryVerdict": "VERIFIED as to topic boundaries (1 / 10 / 27 / 41). The declared lineRange of s01 (end 9) and s03 (end 40) stop one line short of the content each sugya teaches (Rav's statement on line 10; Rabba's proof verse on line 41); see the item 9 defects. The s02/s03 overlap (27-28) is accepted as instructed.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004b-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "yoma-004b-s01 lineRange.endVilnaLine (affects display.oneLine, display.shortSummary, display.whats, learning.resolution, learning.takeaway.text, learning.learningBlocker, learning.memoryAnchor, argumentFlow[step-04].text, misconceptions[0].correction, visualizableElements[1].item, quizSeeds[1].answer, topicTags 'joy-and-trembling')",
+     "checklistItem": 9,
+     "current": "lineRange 1-9 while the record teaches Rav's explanation: 'in the place of joy, there shall be trembling'",
+     "source": "Line 9 ends 'amar Rav Adda bar Mattana'; the statement itself, 'amar Rav bimkom gila sham tehe re'ada', is on Vilna line 10, outside 1-9.",
+     "correction": "Set lineRange.endVilnaLine to 10 (overlapping s02's start at 10, as s02/s03 already overlap; the lines array is unchanged and l05 already contains this text). Alternatively drop every statement of Rav's explanation, which would gut the sugya; extending the range is the correct fix."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields), argumentFlow steps 1-4 and sourceRefs, conceptRefs, requiresUnderstanding, prerequisiteKnowledge (valid background-only, sugya starts at line 1 and continues the 4a baraita), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags. All Rashi attributions match the Hebrew Rashi. The only defect is the line 10 range issue."
+  },
+  {
+   "sugyaId": "yoma-004b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked against lines 10-26 and Rashi (R22-R42): dating dispute, tanna attributions, 'halakhach' chain, the 24+16 count, the 23 Tammuz challenge and the six-within-forty answer; argumentFlow types and sourceRefs; takeaway; hint is a question; finalRuling empty; topicTags slugs valid; no content beyond the range."
+  },
+  {
+   "sugyaId": "yoma-004b-s03",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "yoma-004b-s03 lineRange.endVilnaLine (affects display.whats, argumentFlow[step-08].text, glossary is daf-level and fine)",
+     "checklistItem": 9,
+     "current": "lineRange 27-40 while display.whats and argumentFlow step-08 quote the proof verse: \"As it is said, 'And the Lord spoke to him from the Tent of Meeting, lemor.'\"",
+     "source": "Line 40 ends 'shene'emar'; the verse 'vaydaber H' elav me'ohel mo'ed lemor' is on Vilna line 41, outside 27-40.",
+     "correction": "Set lineRange.endVilnaLine to 41 (overlapping s04's start at 41, same convention as s02/s03; the l36 segment already contains this text). Alternatively remove the quoted verse wording from display.whats and step-08 and say only that Rabba derives it from 'lemor' (line 39)."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (all), learning (all subfields), argumentFlow steps 1-8 and sourceRefs, conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags. Speakers, alternative answers, Rashi on 'kol lo kol elav' and 'lemor' all match. The only defect is the line 41 range issue."
+  },
+  {
+   "sugyaId": "yoma-004b-s04",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked against lines 41-47 and Rashi R55-R60: 'both' per Rashi = Reish Lakish and R. Yochanan (Rashi 've'odei leih'), unattributed dispute, identification from no answer, R. Chanina by elimination, open question with amud ending at 'amar' and no next-amud outcome; requiresUnderstanding yoma-003b-s04 resolves and holds the challenge; finalRuling empty; types and tags valid."
+  }
+ ],
+ "advisories": [
+  "Daf summary: 'by inference both hold...' precedes the mention of R. Yochanan and R. Chanina, so a reader may take 'both' as those two; adding '(per Rashi, Reish Lakish and R. Yochanan)' would help. Faithful to the Gemara's wording, so not a defect.",
+  "s01 reasoningPattern.id 'multi_layer_preparation' fits R. Natan and R. Matya (per Rashi) but not R. Akiva's honor reading; not a field covered by item 11.",
+  "s03 takeaway.type 'legal_principle' for a teaching the Gemara itself calls derekh eretz; defensible because Rabba's 'bal yomar' is a prohibition.",
+  "s02 misconceptions[0].correction 'the one-day difference determines...' compresses the Gemara's chain (date -> six days of separation after the giving -> count); acceptable but could name the separation explicitly."
+ ]
+}

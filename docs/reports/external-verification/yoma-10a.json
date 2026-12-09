@@ -1,0 +1,743 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "10a",
+ "generatedAt": "2026-12-09T03:24:44+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-010.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:43+00:00",
+   "sha256": "5c3091f93bcab9d3"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.10a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:42+00:00",
+   "sha256": "51846f352bbeeae1"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:42+00:00",
+   "sha256": "b94c104739d924a0"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:42+00:00",
+   "sha256": "4fcec3cab78327bb"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:42+00:00",
+   "sha256": "8a1cb49127acca21"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:42+00:00",
+   "sha256": "685e2f209b15d67b"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 548,
+   "theirWords": 547,
+   "matchedWords": 547,
+   "agreement": 0.9982,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 547,
+     "ours": "דילמא",
+     "theirs": "",
+     "context": "איכא למימר מדרבנן"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 548,
+   "theirWords": 550,
+   "matchedWords": 538,
+   "agreement": 0.9818,
+   "coverageOfTheirs": 0.9782,
+   "hunkCount": 9,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 48,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "תירס פליגי בה"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 319,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "רבי יוחנן משום"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 439,
+     "ours": "תר",
+     "theirs": "תנו רבנן",
+     "context": "על בני ישראל"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 458,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "לכהן גדול אמר"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 478,
+     "ours": "מט דר",
+     "theirs": "מאי טעמא דרבי",
+     "context": "פרהדרין גזירה היתה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 504,
+     "ours": "אל",
+     "theirs": "אמר ליה",
+     "context": "על בית הקיץ"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 519,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "סוכת החג בחג"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 526,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "פוטרין ותני עלה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 547,
+     "ours": "דילמא",
+     "theirs": "",
+     "context": "איכא למימר מדרבנן"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 548,
+   "theirWords": 551,
+   "matchedWords": 547,
+   "agreement": 0.9982,
+   "coverageOfTheirs": 0.9927,
+   "hunkCount": 5,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 235,
+     "ours": "",
+     "theirs": "אל",
+     "context": "ה אשר יעץ",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 239,
+     "ours": "",
+     "theirs": "אל",
+     "context": "ומחשבותיו אשר חשב",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 380,
+     "ours": "",
+     "theirs": "להו",
+     "context": "איכא דאמרי אמר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 482,
+     "ours": "",
+     "theirs": "רבה",
+     "context": "דר יהודה אמר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 547,
+     "ours": "דילמא",
+     "theirs": "",
+     "context": "איכא למימר מדרבנן",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 548,
+   "theirWords": 566,
+   "matchedWords": 535,
+   "agreement": 0.9763,
+   "coverageOfTheirs": 0.9452,
+   "hunkCount": 6,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "כי אתא לקמיה דרבי יוחנן אל לאו היינו טעמא אנ סליקו כולהו בימי עזרא לא הוה שריא שכינה במקדש שני דכתיב יפת אלהים ליפת וישכן באהלי שם",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 235,
+     "ours": "",
+     "theirs": "אל",
+     "context": "ה אשר יעץ",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 239,
+     "ours": "",
+     "theirs": "אל",
+     "context": "ומחשבותיו אשר חשב",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 380,
+     "ours": "",
+     "theirs": "להו",
+     "context": "איכא דאמרי אמר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 482,
+     "ours": "",
+     "theirs": "רבה",
+     "context": "דר יהודה אמר",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 535,
+     "ours": "בשלמא עירוב ומזוזה איכא למימר מדרבנן אלא מעשר מי איכא למימר מדרבנן דילמא",
+     "theirs": "",
+     "context": "וכי תימא מדרבנן",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 551,
+  "theirWords": 550,
+  "matchedWords": 550,
+  "agreement": 0.9982,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 550,
+    "ours": "דילמא",
+    "theirs": "",
+    "context": "איכא למימר מדרבנן"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 18,
+  "segmentsSefaria": 17,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 203,
+   "theirWords": 202,
+   "matchedWords": 201,
+   "agreement": 0.9901,
+   "coverageOfTheirs": 0.995,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 101,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "בחלון הרקיע אמר"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 202,
+     "ours": "אלא",
+     "theirs": "",
+     "context": "החמה ולימות הגשמים"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 547,
+   "ours": "דילמא",
+   "theirs": "",
+   "context": "איכא למימר מדרבנן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 48,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "תירס פליגי בה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 319,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "רבי יוחנן משום"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 439,
+   "ours": "תר",
+   "theirs": "תנו רבנן",
+   "context": "על בני ישראל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 458,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "לכהן גדול אמר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 478,
+   "ours": "מט דר",
+   "theirs": "מאי טעמא דרבי",
+   "context": "פרהדרין גזירה היתה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 504,
+   "ours": "אל",
+   "theirs": "אמר ליה",
+   "context": "על בית הקיץ"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 519,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "סוכת החג בחג"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 526,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "פוטרין ותני עלה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 547,
+   "ours": "דילמא",
+   "theirs": "",
+   "context": "איכא למימר מדרבנן"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 550,
+   "ours": "דילמא",
+   "theirs": "",
+   "context": "איכא למימר מדרבנן"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 101,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "בחלון הרקיע אמר"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 202,
+   "ours": "אלא",
+   "theirs": "",
+   "context": "החמה ולימות הגשמים"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 235,
+   "ours": "",
+   "theirs": "אל",
+   "context": "ה אשר יעץ",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 239,
+   "ours": "",
+   "theirs": "אל",
+   "context": "ומחשבותיו אשר חשב",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 380,
+   "ours": "",
+   "theirs": "להו",
+   "context": "איכא דאמרי אמר",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 482,
+   "ours": "",
+   "theirs": "רבה",
+   "context": "דר יהודה אמר",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 547,
+   "ours": "דילמא",
+   "theirs": "",
+   "context": "איכא למימר מדרבנן",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "כי אתא לקמיה דרבי יוחנן אל לאו היינו טעמא אנ סליקו כולהו בימי עזרא לא הוה שריא שכינה במקדש שני דכתיב יפת אלהים ליפת וישכן באהלי שם",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 235,
+   "ours": "",
+   "theirs": "אל",
+   "context": "ה אשר יעץ",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 239,
+   "ours": "",
+   "theirs": "אל",
+   "context": "ומחשבותיו אשר חשב",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 380,
+   "ours": "",
+   "theirs": "להו",
+   "context": "איכא דאמרי אמר",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 482,
+   "ours": "",
+   "theirs": "רבה",
+   "context": "דר יהודה אמר",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 0,
+ "benignCount": 11,
+ "variantCount": 12,
+ "reviewerChecks": {
+  "daf": "10a",
+  "reader": "rv3-ctx-ext-10a-a3efbca35ee6da58",
+  "translation": [
+   {
+    "where": "yoma-010a-l44",
+    "ours": "Rava said that Rabbi Yehuda holds... Rava said to him",
+    "sefaria": "Rava said that Rabbi Yehuda holds",
+    "thirdParty": "Soncino: Rabbah said, R. Judah is of the opinion",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Our Hebrew prints the name as (רבא) in Vilna deletion parentheses; Mechon Mamre and Soncino read Rabbah, which fits Abaye objecting to his teacher. Speaker name only; argument unchanged. Owner may wish to note the variant."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-010a-s03 (summary, oneLine, coreMove, argumentFlow step-03/04, quiz, daf summary)",
+    "ours": "Rava explains that R. Yehuda holds a house not made for summer and winter is not a house",
+    "sefaria": "Rava",
+    "thirdParty": "Soncino: Rabbah; Kollel outline: Rava",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Follows the same Rava/Rabbah edition variant as l44. Consistent with Sefaria; not a flow error. Speaker-identity checklist item only if the owner adopts the Rabbah reading."
+   },
+   {
+    "where": "yoma-010a-s01 argumentFlow step-01",
+    "ours": "speaker: Gemara",
+    "sefaria": "",
+    "thirdParty": "Outline: R. Yochanan told Resh Lakish",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Line 1 completes R. Yochanan's statement begun on 9b (the record's prerequisiteKnowledge says so). Labeling the speaker 'Gemara' is loose; text correctly calls it the end of a statement."
+   },
+   {
+    "where": "yoma-010a-s01 shortSummary and step-04",
+    "ours": "...a thousand parsa; Asshur is Silek. Bavel is as it sounds, Erech is Orichut...",
+    "sefaria": "Bavel, Erech, Akkad, Calneh precede Asshur (l12 then l15)",
+    "thirdParty": "Soncino: Babel... Calneh, then Ashur i.e. Silok",
+    "verdict": "OURS_WRONG",
+    "note": "Minor sequence slip: Asshur is placed before Bavel group, though the Hebrew gives it after Calneh. No claim becomes false; order of steps only. Daf summary lists the order correctly."
+   }
+  ],
+  "rashiEnglish": [],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic @439, 478, 504",
+    "ours": "תר / מט דר / אל",
+    "sefaria": "תנו רבנן / מאי טעמא דרבי / אמר ליה",
+    "thirdParty": "",
+    "verdict": "fine",
+    "note": "Tool artifact: our unvocalized layer keeps standard abbreviations; vocalized text has the full words."
+   },
+   {
+    "where": "gemara-hebrew vs mechonMamre @235, 239 (Jeremiah 49:20)",
+    "ours": "(על) אדום ... (על) יושבי תימן",
+    "sefaria": "same as ours",
+    "thirdParty": "Mechon Mamre: אל",
+    "verdict": "fine",
+    "note": "Edition variant: Vilna parenthesizes the Gemara's על; the Masoretic verse reads אל. Ours matches Sefaria."
+   },
+   {
+    "where": "gemara-hebrew vs mechonMamre @380 (l37)",
+    "ours": "אמר (ליה)",
+    "sefaria": "same as ours",
+    "thirdParty": "Mechon Mamre: אמר להו",
+    "verdict": "fine",
+    "note": "Edition variant; Vilna parentheses mark ליה for deletion. Our English 'said this to them' matches the corrected reading."
+   },
+   {
+    "where": "gemara-hebrew vs mechonMamre @482 (l44)",
+    "ours": "אמר (רבא)",
+    "sefaria": "same as ours",
+    "thirdParty": "Mechon Mamre: רבה; Soncino: Rabbah",
+    "verdict": "FLAG_FOR_OWNER",
+    "note": "Real edition variant affecting the speaker name. Ours follows Sefaria/Vilna print; the parentheses suggest the corrected reading is Rabbah. Not a text error, but English and write-ups say Rava."
+   },
+   {
+    "where": "gemara-hebrew vs dafyomiOutlineQuotes @0",
+    "ours": "",
+    "sefaria": "",
+    "thirdParty": "כי אתא לקמיה דרבי יוחנן ... וישכן באהלי שם",
+    "verdict": "fine",
+    "note": "Tool artifact: outline quotes the 9b portion of R. Yochanan's statement; it belongs on the previous amud."
+   }
+  ],
+  "summary": "Our Hebrew, English and en_lit for 10a agree with Soncino in substance throughout: the Yefet/Persia identifications, the Rome/Persia passage, Rav's two answers and the baraita, and the Parhedrin mezuza discussion. The only meaningful divergence is the speaker at l44: our text and English follow the Vilna/Sefaria Rava (printed in deletion parentheses), while Mechon Mamre and Soncino read Rabbah; flagged for owner awareness. Rashi helper English matches the Hebrew Rashi with no meaning changes. Write-ups match the outline and Soncino; minor issues are the s01 shortSummary placing Asshur before the Bavel group and step-01 labeling R. Yochanan's closing words as 'Gemara'. Other mechanical flags are abbreviation or cross-amud tool artifacts or Vilna parenthesis variants where ours is fine."
+ }
+}

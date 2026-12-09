@@ -1,0 +1,748 @@
+{
+ "reviewId": "rv3-first-9b",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "9b",
+ "sourceFirst": true,
+ "reviewerContextId": "rv3-ctx-first-9b-730acb312102e0ad",
+ "method": "Read all 50 authoritative Hebrew lines of 9b, the full Hebrew Rashi column (41 lines), and the last 10 lines of 9a before opening the enrichment; wrote the flow below; then checked the summary, glossary, and every field of all six sugyot sentence by sentence against the 12-item checklist and the field contracts; checked lineRange against segment starts from learning_data.js and every sourceRef lineId/vilnaLine; repaired in one pass and re-swept.",
+ "independentSourceFlow": [
+  {
+   "lines": "1-2",
+   "speaker": "Gemara (continuing 9a, R. Yochanan ben Torta's Shiloh account)",
+   "move": "Because Eli's sons delayed the women's kinim, scripture regards them as if they lay with them (Rashi: post-childbirth offerings; women waited and were kept from husbands)."
+  },
+  {
+   "lines": "2-10",
+   "speaker": "Gemara",
+   "move": "Bizayon kodashim from 1 Sam 2:15-17: priest's servant demands raw meat before the fat is burned, threatens force; the verse ends on line 10."
+  },
+  {
+   "lines": "10-11",
+   "speaker": "Gemara (baraita/Tosefta)",
+   "move": "First Temple destroyed for three things: idolatry, sexual immorality, bloodshed."
+  },
+  {
+   "lines": "11-15",
+   "speaker": "R. Yonatan; R. Shmuel bar Nachmani",
+   "move": "Idolatry from Isa 28:20: bed too short for two companions to rule over it (Rashi: Manasseh's idol in the Heichal); R. Yonatan wept: a molten image became a rival to the One who gathers the sea."
+  },
+  {
+   "lines": "15-22",
+   "speaker": "Gemara; R. Yitzchak",
+   "move": "Sexual immorality from Isa 3:16 expounded phrase by phrase; R. Yitzchak: myrrh and balsam in shoes kicked onto young men, injecting the evil inclination like venom."
+  },
+  {
+   "lines": "22-24",
+   "speaker": "Gemara",
+   "move": "Bloodshed: Manasseh shed very much innocent blood (2 Kings 21:16)."
+  },
+  {
+   "lines": "24-27",
+   "speaker": "Gemara",
+   "move": "Second Temple, engaged in Torah, mitzvot, kindness, destroyed for sinat chinam; teaches it equals the three sins."
+  },
+  {
+   "lines": "27-32",
+   "speaker": "Gemara",
+   "move": "'Wicked but trusted in God' refers to the First Temple (Micah 3:11); three decrees for three sins (Micah 3:12)."
+  },
+  {
+   "lines": "32-35",
+   "speaker": "Gemara; R. Elazar (printed '(אליעזר)'); baraita",
+   "move": "Challenge: First Temple had sinat chinam (Ezek 21:17 as R. Elazar expounds: eat and drink together, stab with tongues). Answer (line 34): among the princes of Israel. Baraita (line 35): 'hi' = all the princes of Israel."
+  },
+  {
+   "lines": "35-36",
+   "speaker": "R. Yochanan and R. Elazar",
+   "move": "Earlier ones, sin revealed, end revealed; later ones, sin not revealed, end not revealed (Rashi: 70 years of Babylon; Second Temple wicked in secret)."
+  },
+  {
+   "lines": "36-39",
+   "speaker": "R. Yochanan; Reish Lakish",
+   "move": "Fingernail of earlier better than belly of later; Reish Lakish: later better, engage in Torah under subjugation; R. Yochanan: the Bira returned to the earlier and not to the later."
+  },
+  {
+   "lines": "39-40",
+   "speaker": "R. Elazar",
+   "move": "Asked which is greater: 'set your eyes on the Bira'; some say 'your witness is the Bira'."
+  },
+  {
+   "lines": "40-45",
+   "speaker": "Reish Lakish; Ulla; R. Abba; baraita",
+   "move": "Reish Lakish bathing in the Jordan, Rabbah bar bar Chana gives hand; 'God, I hate you'; Song 8:9 wall/silver vs door/cedar applied to not all going up in Ezra's days; cedar = sasmagor (Ulla); sasmagor = bat kol (R. Abba), with baraita on the departure of the holy spirit."
+  },
+  {
+   "lines": "45-48",
+   "speaker": "Gemara; Rav Papa",
+   "move": "Would Reish Lakish speak with Rabbah bar bar Chana, when he would not even speak with R. Elazar? Rav Papa: replace one man - Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi assigns the roles)."
+  },
+  {
+   "lines": "48-50",
+   "speaker": "R. Yochanan",
+   "move": "(Rashi: Reish Lakish reported to R. Yochanan.) 'That is not the reason': even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple; Gen 9:27 cited; line 50 'אף' begins the exposition, cut off."
+  }
+ ],
+ "dafEndState": "MID_ARGUMENT",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "Segment starts (learning_data.js): l01=1, l02=2, l10=10, l12, l13, l15, l22, l24, l27, l32, l34, l35, l36, l39, l40, l43, l45, l47, l50. lineRanges 1-9, 10-23, 24-31, 32-34, 35-39, 40-50 follow the convention that the Vilna line on which a new segment starts belongs to the new segment. Consequences handled in content rather than by moving boundaries: the end of the 1 Sam verse (line 10), Manasseh verse end (line 24), Micah 3:12 end (line 32), the baraita on 'cry and wail' (line 35, in s05, not s04), and R. Elazar's 'on the Bira' (line 40, in s06). No lineRange changed.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "10-11",
+   "checklistItem": "5",
+   "current": "three cardinal sins",
+   "source": "ג' דברים",
+   "correction": "three sins"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "35-36",
+   "checklistItem": "6",
+   "current": "revealed end to exile",
+   "source": "קצם; 'exile' is Rashi's 70 years of Babylon",
+   "correction": "their end revealed, without 'exile'"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "47-48",
+   "checklistItem": "10",
+   "current": "the reported participants are corrected",
+   "source": "Rav Papa proposes replacing one man (או...או)",
+   "correction": "questioned; Rav Papa proposes replacing one participant"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "49-50",
+   "checklistItem": "7",
+   "current": "His proof begins but is cut off",
+   "source": "the verse is cited in full; only the exposition after it ('אף') is cut",
+   "correction": "verse cited; following exposition cut off, continues on 10a"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "1-2",
+   "checklistItem": "advisory",
+   "current": "delayed kinim omitted",
+   "source": "line 1",
+   "correction": "added for completeness"
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "fields": [
+    "glossary[Sinat chinam].en"
+   ],
+   "lines": "24-27",
+   "checklistItem": "9",
+   "current": "the sin that caused the destruction of the Second Temple and the longer exile",
+   "source": "no 'longer exile' on the amud",
+   "correction": "equal to the three sins together; reason for Second Temple destruction"
+  },
+  {
+   "fields": [
+    "glossary[Bizayon kodashim].en"
+   ],
+   "lines": "2-9",
+   "checklistItem": "2",
+   "current": "treating sacred service as an opportunity for personal benefit",
+   "source": "verse gives no such motive",
+   "correction": "describe the verse's demand and threat only"
+  },
+  {
+   "fields": [
+    "glossary[Bat kol].en"
+   ],
+   "lines": "44-45",
+   "checklistItem": "1",
+   "current": "diminished form ... that replaced direct prophecy",
+   "source": "baraita: holy spirit departed, they still used a bat kol",
+   "correction": "state the baraita"
+  },
+  {
+   "fields": [
+    "glossary[Sasmagor].en"
+   ],
+   "lines": "43",
+   "checklistItem": "6",
+   "current": "A cedar-destroying rot",
+   "source": "Ulla names sasmagor; 'worm grating the cedar' is Rashi",
+   "correction": "Ulla's identification; Rashi: a worm"
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-009b-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "learning.coreTension",
+      "learning.coreMove",
+      "learning.takeaway.text",
+      "learning.memoryAnchor",
+      "argumentFlow[0].text",
+      "quizSeeds[0].answer",
+      "misconceptions[0].correction"
+     ],
+     "lines": "1-2",
+     "checklistItem": "6",
+     "current": "delay kept women at the Tabernacle/Shiloh, away from husbands; could not achieve purity (stated as Gemara/scripture)",
+     "source": "Gemara: only 'שהו את קיניהן ... כאילו שכבום'; the women waiting, purity after childbirth, and separation from husbands are Rashi",
+     "correction": "worded as Rashi's explanation"
+    },
+    {
+     "fields": [
+      "display.hint",
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "3-9",
+     "checklistItem": "2",
+     "current": "why sequencing makes it desecration rather than rude request; 'Gemara explains why scripture uses the language'",
+     "source": "no reason given on the page",
+     "correction": "hint asks what the page states; notes describe attribution"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "quizSeeds[1].answer"
+     ],
+     "lines": "2-9",
+     "checklistItem": "2",
+     "current": "showed contempt for the sacrificial order; treated sacred meat as personal property",
+     "source": "not stated in lines 1-9 (נאצו is on line 10, s02)",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment",
+      "display.shortSummary"
+     ],
+     "lines": "3-9",
+     "checklistItem": "5",
+     "current": "Temple service turned extortion - a shocking portrait of institutional corruption; brazen",
+     "source": "evaluative; Shiloh not Temple (also item 8)",
+     "correction": "quote the servant's words"
+    },
+    {
+     "fields": [
+      "argumentFlow[0].type"
+     ],
+     "lines": "1",
+     "checklistItem": "11",
+     "current": "explanation",
+     "source": "Gemara states scripture's attribution",
+     "correction": "statement"
+    },
+    {
+     "fields": [
+      "argumentFlow[1].type"
+     ],
+     "lines": "2-9",
+     "checklistItem": "11",
+     "current": "explanation",
+     "source": "verse cited as source",
+     "correction": "proof"
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "1-9",
+     "checklistItem": "11",
+     "current": "temple-sin",
+     "source": "Shiloh, not a Temple",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "1",
+     "checklistItem": "3",
+     "current": "The distinction between literal and attributed sin in Talmudic reading",
+     "source": "generalized 'how the Talmud works'",
+     "correction": "background-only 9a item"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "no decision",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009b-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "argumentFlow[1].text"
+     ],
+     "lines": "12-13",
+     "checklistItem": "6",
+     "current": "R. Yonatan reads it as the Sanctuary too narrow once an idol shared it with God; Manasseh's idol is the referent",
+     "source": "R. Yonatan: 'too short for two re'im to rule over it'; Sanctuary/Manasseh's idol is Rashi",
+     "correction": "attributed to Rashi"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.coreMove",
+      "argumentFlow[1].text"
+     ],
+     "lines": "12-15",
+     "checklistItem": "7",
+     "current": "'too narrow to hold two'; wept upon reaching this teaching; 'a space built for one'",
+     "source": "'מהשתרר עליו שני רעים כאחד'; wept at this verse and said a molten image became a rival to the One who gathers the sea",
+     "correction": "quoted faithfully; R. Shmuel bar Nachmani content added with sourceRef l13/14"
+    },
+    {
+     "fields": [
+      "display.title",
+      "display.oneLine",
+      "argumentFlow[0].label",
+      "argumentFlow[0].sourceRefs[0].note"
+     ],
+     "lines": "10-11",
+     "checklistItem": "5",
+     "current": "three cardinal sins; each independently proven",
+     "source": "ג' דברים",
+     "correction": "three sins, each with its own verse"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009b-s03",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "learning.learningBlocker",
+      "misconceptions[0].correction"
+     ],
+     "lines": "24-25",
+     "checklistItem": "1",
+     "current": "their failure was internal (hatred of each other), not external",
+     "source": "page: engaged in Torah, mitzvot, kindness; destroyed for sinat chinam",
+     "correction": "state only that; no internal/external framing"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "learning.resolution",
+      "learning.reasoningPattern.notes",
+      "visualizableElements[0].label",
+      "relatedSugyot[0].reason",
+      "learning.memoryAnchor",
+      "learning.learnerQuestion",
+      "quizSeeds[0].answer"
+     ],
+     "lines": "24-27",
+     "checklistItem": "5",
+     "current": "three cardinal sins",
+     "source": "ג' עבירות",
+     "correction": "three sins"
+    },
+    {
+     "fields": [
+      "argumentFlow[1].type"
+     ],
+     "lines": "27-29",
+     "checklistItem": "11",
+     "current": "digression",
+     "source": "'אתאן למקדש ראשון' identifies the referent; not a digression",
+     "correction": "statement"
+    },
+    {
+     "fields": [
+      "learning.coreTension"
+     ],
+     "lines": "27",
+     "checklistItem": "5",
+     "current": "surprising reliance",
+     "source": "no such label",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009b-s04",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "argumentFlow[1]",
+      "quizSeeds",
+      "misconceptions[0].correction"
+     ],
+     "lines": "32-34",
+     "checklistItem": "8",
+     "current": "R. Eliezer 'answers' the challenge / identifies the First Temple's sinat chinam",
+     "source": "R. Elazar's statement is part of the challenge ('והכתיב ... וא\"ר'); the answer is the anonymous 'ההיא בנשיאי ישראל הואי' on line 34",
+     "correction": "R. Elazar's exposition placed in the challenge; answer attributed to the Gemara"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "learning.coreMove",
+      "argumentFlow[2]",
+      "quizSeeds[1]",
+      "learning.memoryAnchor"
+     ],
+     "lines": "35",
+     "checklistItem": "9",
+     "current": "a baraita confirms ... confined to the nesi'im",
+     "source": "baraita 'ותניא ... היא בכל נשיאי ישראל' is on line 35, owned by s05",
+     "correction": "scoping attributed to line 34's answer; baraita noted as continuing in next sugya"
+    },
+    {
+     "fields": [
+      "learning.takeaway.text"
+     ],
+     "lines": "32-34",
+     "checklistItem": "3",
+     "current": "A sweeping claim ... survives a direct challenge by being scoped rather than abandoned",
+     "source": "generalized",
+     "correction": "restates this sugya"
+    },
+    {
+     "fields": [
+      "learning.coreTension",
+      "learning.learningBlocker"
+     ],
+     "lines": "32-34",
+     "checklistItem": "9",
+     "current": "both Temple eras had sinat chinam; exile-endpoint framing",
+     "source": "not on lines 32-34",
+     "correction": "rewritten"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment",
+      "topicTags"
+     ],
+     "lines": "33",
+     "checklistItem": "7",
+     "current": "slander; sinat chinam requires only two-faced sociability; tag 'slander'",
+     "source": "'דוקרין זה את זה בחרבות שבלשונם'",
+     "correction": "swords of their tongues; tag 'speech'"
+    },
+    {
+     "fields": [
+      "*"
+     ],
+     "lines": "33",
+     "checklistItem": "advisory",
+     "current": "R. Eliezer",
+     "source": "printed 'א\"ר (אליעזר)'; s06 rendered the same parenthetical at line 46 as R. Elazar",
+     "correction": "harmonized to R. Elazar (Sefaria reading); see source flag"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009b-s05",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine",
+      "learning.coreTension",
+      "learning.takeaway.text",
+      "argumentFlow[1].text",
+      "visualizableElements[0].item",
+      "quizSeeds[0].answer"
+     ],
+     "lines": "35-36",
+     "checklistItem": "6",
+     "current": "end to its exile; [the 70 years of Jeremiah 29] unattributed",
+     "source": "'נתגלה קצם'; 70 years and Second Temple 'wicked in secret' are Rashi",
+     "correction": "attributed to Rashi"
+    },
+    {
+     "fields": [
+      "visualizableElements[0].item",
+      "quizSeeds[0].answer"
+     ],
+     "lines": "35-36",
+     "checklistItem": "9",
+     "current": "hidden sin = Second Temple's sinat chinam",
+     "source": "not connected on lines 35-39",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "visualizableElements[0].label"
+     ],
+     "lines": "35-36",
+     "checklistItem": "11",
+     "current": "mechanism of exile-end",
+     "source": "no mechanism stated",
+     "correction": "Revealed sin vs. unrevealed sin"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow[5].text"
+     ],
+     "lines": "39",
+     "checklistItem": "1",
+     "current": "Students then asked",
+     "source": "'שאלו' (they asked)",
+     "correction": "They asked"
+    },
+    {
+     "fields": [
+      "display.hint",
+      "learning.learnerQuestion"
+     ],
+     "lines": "35-36",
+     "checklistItem": "2",
+     "current": "Why would a revealed sin get a clearer end to its punishment",
+     "source": "page gives no reason",
+     "correction": "asks what the page states"
+    },
+    {
+     "fields": [
+      "learning.coreMove"
+     ],
+     "lines": "38",
+     "checklistItem": "5",
+     "current": "appeals to an external, verifiable fact",
+     "source": "no such label",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.learningBlocker",
+      "quizSeeds[1].answer",
+      "misconceptions[0]"
+     ],
+     "lines": "40",
+     "checklistItem": "9",
+     "current": "names line 40's content ('Temple building') as R. Elazar's completion",
+     "source": "line 40 is in s06",
+     "correction": "refers to completion in next sugya without stating it"
+    },
+    {
+     "fields": [
+      "argumentFlow[5].type"
+     ],
+     "lines": "39",
+     "checklistItem": "11",
+     "current": "closing",
+     "source": "step asks a question; answer cut at boundary",
+     "correction": "question"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009b-s06",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "learning.takeaway.text"
+     ],
+     "lines": "40-50",
+     "checklistItem": "3",
+     "current": "Historical rebuke in the Talmud can rest on ... dual-layered imagery ... transmission treated with critical scrutiny",
+     "source": "generalized",
+     "correction": "restates this sugya"
+    },
+    {
+     "fields": [
+      "learning.reasoningPattern"
+     ],
+     "lines": "49-50",
+     "checklistItem": "9",
+     "current": "same daf-boundary pattern seen elsewhere in this campaign",
+     "source": "off-page reference",
+     "correction": "rewritten to this sugya's moves"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "argumentFlow[4].text",
+      "visualizableElements[1].item",
+      "quizSeeds[1].answer",
+      "misconceptions[1].correction"
+     ],
+     "lines": "47-48",
+     "checklistItem": "6",
+     "current": "Rav Papa assigns swimmer/hand-giver roles; 'matching Rashi's own gloss' while presenting as Gemara",
+     "source": "Gemara: 'או ריש לקיש הוה וזעירי או רבה בר בר חנה הוה ור\"א'; role assignment is Rashi",
+     "correction": "attributed to Rashi"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow[5].text"
+     ],
+     "lines": "48",
+     "checklistItem": "6",
+     "current": "Reish Lakish reported his teaching to R. Yochanan",
+     "source": "'כי אתא' subject is supplied by Rashi",
+     "correction": "attributed to Rashi"
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "quizSeeds[0].answer",
+      "argumentFlow[2].text",
+      "argumentFlow[1].text",
+      "argumentFlow[0].text"
+     ],
+     "lines": "41-44",
+     "checklistItem": "6",
+     "current": "worm hollowing cedar; partial return; Babylonians",
+     "source": "Rashi's glosses",
+     "correction": "attributed to Rashi"
+    },
+    {
+     "fields": [
+      "argumentFlow[3].text"
+     ],
+     "lines": "45-47",
+     "checklistItem": "5",
+     "current": "famously selective",
+     "source": "no label on page",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment"
+     ],
+     "lines": "45-47",
+     "checklistItem": "9",
+     "current": "what is independently known about Reish Lakish's selectiveness",
+     "source": "stated on lines 45-47 themselves",
+     "correction": "rewritten"
+    },
+    {
+     "fields": [
+      "misconceptions[0].correction",
+      "display.oneLine",
+      "learning.learningBlocker"
+     ],
+     "lines": "49-50",
+     "checklistItem": "7",
+     "current": "ends mid-citation",
+     "source": "the verse is complete; only the exposition 'אף' is cut",
+     "correction": "verse cited, exposition cut"
+    },
+    {
+     "fields": [
+      "argumentFlow[5].type"
+     ],
+     "lines": "48-50",
+     "checklistItem": "11",
+     "current": "stub",
+     "source": "R. Yochanan rejects Reish Lakish's reason",
+     "correction": "rejection; separated from Rav Papa's step"
+    },
+    {
+     "fields": [
+      "argumentFlow[4].type",
+      "argumentFlow[3].type",
+      "argumentFlow[1].type"
+     ],
+     "lines": "42-48",
+     "checklistItem": "11",
+     "current": "resolution; question; clarification",
+     "source": "Rav Papa answers; Gemara challenges the story; Reish Lakish expounds the verse",
+     "correction": "answer; challenge; exposition"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "",
+     "correction": "empty string"
+    }
+   ]
+  }
+ ],
+ "sourceFlags": [
+  "Line 33 and line 46 print 'א\"ר (אליעזר)' / 'רבי (אליעזר)' with the parenthetical deletion mark and no bracketed replacement; Sefaria reads R. Elazar. Possible missing '[אלעזר]' in the raw source. Not edited.",
+  "9a tail (previous amud) reads 'ר' שמואל בר נחמני א\"ר יוחנן'; the standard parallel reads R. Yonatan. Flag only; avoided naming in s01 prerequisiteKnowledge."
+ ],
+ "lineRangeChanged": false,
+ "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence: summary, all 4 glossary entries, and for each of the 6 sugyot display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot reasons, finalRuling, requiresUnderstanding, prerequisiteKnowledge, including fields that looked fine. conceptRefs ids left unchanged. rashiTranslations and lines untouched."
+}

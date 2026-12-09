@@ -1,0 +1,264 @@
+{
+ "reviewId": "rv3-first-7a",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "7a",
+ "sourceFirst": true,
+ "reviewerContextId": "rv3-ctx-first-7a-129ea9f7784f70a6",
+ "method": "Read talmuddev 7a lines 1-30 and Hebrew Rashi 1-53 and the tail of 6b before opening enrichment; reconstructed flow clause by clause; mapped segment ids from learning_data.js (l01 v1, l02 v2-5, l06 v6-7, l08 v8-10, l11 v11, l12 v12-16, l17 v17-18, l19 v19-22, l23 v23-25, l26 v26-29, l30 v30); then checked daf summary, glossary and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts; repaired holistically; ran validate_source_refs.py, validate_argument_taxonomy.py and validate_enrichment_contracts.py --targets yoma-007a-s01 (all OK).",
+ "independentSourceFlow": [
+  {
+   "lines": "1",
+   "speaker": "Rav Nachman (continuing 6b)",
+   "move": "End of his statement: for all corpse impurity in the community the Torah permitted it."
+  },
+  {
+   "lines": "2-6",
+   "speaker": "Rav Sheshet",
+   "move": "Source for his view: baraita - omer meal-offering became impure in his hand: he says so and another is brought; if only that one, 'be clever and keep silent'. Inference (קתני מיהת): another is brought in its place."
+  },
+  {
+   "lines": "7-8",
+   "speaker": "Rav Nachman",
+   "move": "I concede where there are remnants for eating (Rashi: communal offering in impurity is not eaten in impurity; for a kemitzah meal-offering we seek purity so remnants are eaten)."
+  },
+  {
+   "lines": "8-12",
+   "speaker": "Anonymous (מיתיבי)",
+   "move": "Baraita: meal-offering of bulls, rams, lambs became impure - another is brought; are these not those of the festival (communal, fixed time; Rashi: so dechuya)?"
+  },
+  {
+   "lines": "12-17",
+   "speaker": "Anonymous, 'Rav Nachman would tell you'",
+   "move": "Bulls = bull for idolatry (communal, no fixed time); rams = Aaron's ram (fixed time, individual; Rashi: Yom Kippur); lambs = lamb with the omer (remnants for eating; Rashi: the omer meal-offering itself, not the wholly burned libation)."
+  },
+  {
+   "lines": "17-19",
+   "speaker": "Anonymous (מיתיבי) / anonymous answer",
+   "move": "Impure blood sprinkled unwittingly accepted, deliberately not (Rashi: rabbinic penalty; shows not heter). Answer: that baraita is about an individual."
+  },
+  {
+   "lines": "19-23",
+   "speaker": "Anonymous (ת״ש)",
+   "move": "Tzitz effects acceptance for impure blood, flesh, fat, shogeg/mezid, ones/ratzon, individual/community; if impurity is heter in the community why need acceptance?"
+  },
+  {
+   "lines": "23-26",
+   "speaker": "Anonymous, 'Rav Nachman would tell you'; then איבעית אימא",
+   "move": "Tzitz clause refers to the individual (Rashi: community clause teaches validity by heter, not via tzitz); alternatively, community but offerings with no fixed time (Rashi: impurity not overridden there)."
+  },
+  {
+   "lines": "26-30",
+   "speaker": "Anonymous (מיתיבי)",
+   "move": "'And Aaron shall bear the iniquity of the holy things': which iniquity? If piggul - already 'it shall not be accepted'; if notar - already 'it shall not be reckoned'; 'הא' - breaks off (Rashi: piggul = intent outside its place, notar = intent outside its time)."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "Single sugya 1-30 is correct: line 1 completes Rav Nachman's 6b statement and the whole amud is one continuous challenge sequence; line 30 is the single word 'הא' opening the next clause. lineRange unchanged. sourceRefs re-checked against segment map; added refs l06 v6, l11 v11, l30 v30 (merged former step-10 into step-09).",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007a-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "summary",
+      "display.shortSummary",
+      "learning.resolution",
+      "misconceptions[2]",
+      "quizSeeds[2]",
+      "glossary.Tzitz",
+      "argumentFlow.step-10"
+     ],
+     "lines": "30",
+     "checklistItem": "1/6",
+     "current": "Rashi notes the comment is completed on 7b",
+     "source": "Hebrew Rashi line 53 is only the heading word 'הא'; Rashi says nothing about completion on 7b",
+     "correction": "Removed; state only that the text breaks off at 'הא' and the objection continues on the next amud."
+    },
+    {
+     "fields": [
+      "learning.resolution",
+      "argumentFlow.step-10",
+      "reasoningPattern.notes"
+     ],
+     "lines": "26-30",
+     "checklistItem": "9",
+     "current": "By elimination the candidate/only sin left is tumah; questions left open into 7b",
+     "source": "Lines 26-29 exclude piggul and notar only; nothing names tumah on 7a",
+     "correction": "Removed tumah conclusion and next-amud framing."
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "display.whats",
+      "summary",
+      "learning.learnerQuestion",
+      "argumentFlow.step-04",
+      "argumentFlow.step-08",
+      "quizSeeds[1]",
+      "memoryAnchor",
+      "glossary.Par avodah zarah"
+     ],
+     "lines": "12, 23",
+     "checklistItem": "6",
+     "current": "Rav Nachman answers / three times by Rav Nachman himself, once by the anonymous Gemara",
+     "source": "Only line 7 is אמר רב נחמן; lines 12 and 23 are אמר לך רב נחמן (Gemara on his behalf); line 18-19 unattributed; line 24 איבעית אימא",
+     "correction": "Attributed answers as given in Rav Nachman's name by the Gemara."
+    },
+    {
+     "fields": [
+      "summary",
+      "display.shortSummary",
+      "argumentFlow.step-02",
+      "argumentFlow.step-04",
+      "argumentFlow.step-05",
+      "argumentFlow.step-08",
+      "quizSeeds[0]",
+      "quizSeeds[1]"
+     ],
+     "lines": "7, 12-17, 17-18, 23-26",
+     "checklistItem": "6",
+     "current": "Remnants must be eaten in purity; Yom Kippur ram; libation minchah wholly burned; communal needs no tzitz since heter; 'if hutrah why the distinction'",
+     "source": "These are Rashi's explanations, not Gemara statements",
+     "correction": "Worded as Rashi's explanation."
+    },
+    {
+     "fields": [
+      "summary",
+      "display.whats",
+      "misconceptions[0]",
+      "memoryAnchor",
+      "learningBlocker"
+     ],
+     "lines": "1-30",
+     "checklistItem": "9",
+     "current": "framed on 6b / per the dispute stated on 6b / (from 6b); hutrah/dchuya as stated on the page",
+     "source": "Only line 1 (Torah permitted) and line 23 (heter) and Rashi line 14 (dechuya) are on 7a",
+     "correction": "Sugya fields rest on 7a lines and Rashi; 6b background moved to one background-only prerequisiteKnowledge item."
+    },
+    {
+     "fields": [
+      "learning.coreTension",
+      "learning.takeaway",
+      "alternateAngles",
+      "display.hint",
+      "learning.learningBlocker",
+      "misconceptions[0]"
+     ],
+     "lines": "1-30",
+     "checklistItem": "1/2/4",
+     "current": "amounts in practice to dchuya; stacking reclassifications is evidence worth weighing; tamid and festival musafim sit inside the class; each answer is a successful defense keeping hutrah intact; every objection is answered",
+     "source": "Page gives no evaluation; tamid/musafim not mentioned; last objection unanswered on 7a; line 7 is literally 'I concede'",
+     "correction": "Rewritten as restatements of what the lines say; hint premise corrected."
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.ahaMoment",
+      "argumentFlow.step-07 note",
+      "glossary"
+     ],
+     "lines": "12-26",
+     "checklistItem": "5",
+     "current": "most direct challenge; strongest challenge; most instructive; not evasion, precise taxonomic work",
+     "source": "Evaluative labels absent from page",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "learning.takeaway"
+     ],
+     "lines": "1-30",
+     "checklistItem": "3",
+     "current": "hutrah applies only to true communal fixed-time offerings without remnants (general rule)",
+     "source": "Page answers each baraita individually",
+     "correction": "Restated per case."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01"
+     ],
+     "lines": "2-6",
+     "checklistItem": "10",
+     "current": "proving dchuya",
+     "source": "Rav Sheshet's proof is immediately answered on line 7",
+     "correction": "Reworded as 'cites ... for his view' with his own inference."
+    },
+    {
+     "fields": [
+      "glossary.Hevei pikeach ushtok",
+      "misconceptions[1]"
+     ],
+     "lines": "5-6",
+     "checklistItem": "2/7",
+     "current": "Rav Sheshet cites the existence of this instruction as proof; 'without announcing'",
+     "source": "Line 6: קתני מיהת אומר ומביאין אחרת תחתיה - he cites the replacement clause",
+     "correction": "Corrected."
+    },
+    {
+     "fields": [
+      "glossary.Par avodah zarah",
+      "glossary.Tzitz",
+      "glossary.Notar",
+      "argumentFlow.step-09",
+      "visualizableElements[2]"
+     ],
+     "lines": "12-16, 26-29",
+     "checklistItem": "1",
+     "current": "Numbers 15:22-26; distinct from par he'elem davar / Horayot; golden, inscribed with divine name; notar = meat left after time; Exodus 28:38",
+     "source": "Not on 7a; Rashi here defines notar as intention to eat outside its time and par as communal olah with libations",
+     "correction": "Removed added facts; used Rashi's definitions."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03"
+     ],
+     "lines": "8-12",
+     "checklistItem": "1/9",
+     "current": "omits the מאי לאו ... דחג premise",
+     "source": "Line 11-12 asks whether these are the festival offerings",
+     "correction": "Added with l11 ref."
+    },
+    {
+     "fields": [
+      "argumentFlow types step-02,03,04,05,06,07,08,10",
+      "learning.takeaway.type"
+     ],
+     "lines": "7-30",
+     "checklistItem": "11",
+     "current": "rejection for answers/concession; proof for anonymous objections; question for the cutoff; takeaway logical_principle",
+     "source": "Line 7 is a concession-distinction; 8,17,26 are objections; 12,18,23 answers; amud ends open",
+     "correction": "Types set to distinction/objection/answer; step-10 merged into step-09; takeaway type open_question."
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "1-30",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision stated",
+     "correction": "Set to empty string."
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge[2]"
+     ],
+     "lines": "26-29",
+     "checklistItem": "9",
+     "current": "elimination: if not X and not Y then Z",
+     "source": "Implies a conclusion not on 7a",
+     "correction": "Replaced."
+    }
+   ]
+  }
+ ],
+ "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence, including ones that looked fine: daf summary, all 5 glossary entries, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all argumentFlow steps and sourceRefs, conceptRefs, requiresUnderstanding (yoma-006b-s02 kept, resolves), misconceptions, relatedSugyot, visualizableElements (no role/priority), quizSeeds, finalRuling, difficulty, alternateAngles, topicTags (kept), prerequisiteKnowledge. lineRange and rashiTranslations/lines untouched.",
+ "sourceTextFlags": "None in the Gemara. Rashi line 45 carries a ה\"ג version note for lines 28-29; consistent with the Gemara text."
+}

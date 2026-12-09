@@ -1,0 +1,54 @@
+{
+  "reviewId": "rv3-second2-8a",
+  "reviewerContextId": "rv3-ctx-second2-8a-93e74f68296e1d21",
+  "daf": "8a",
+  "sourceFirst": true,
+  "method": "Read all 41 Hebrew Gemara lines of 8a (packet authoritativeHebrewLines = talmuddev 8a lines), the full Hebrew Rashi column of 8a, and the tail of 7b for context only; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts; checked argumentFlow types against shared/argument_step_taxonomy.json; ran validate_source_refs.py --daf 8a (27/27 OK) and checked every sourceRef lineId against the segment map in learning_data.js.",
+  "independentSourceFlow": [
+    "L1-4: end of the a-fortiori argument: the tzitz has only one azkara, and the Torah said 'al mitzcho tamid' that he not divert his attention from it; tefillin with many azkarot, all the more so (sentence begins on the previous amud).",
+    "L4-6: Question for R. Shimon, who says 'tamid' = it atones: but it is written 'al mitzcho v'nasa'! Answer: that verse comes to fix its place.",
+    "L6-8: R. Yehuda, where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'. Indeed so (ein hachi nami).",
+    "L8-11: Then what does R. Shimon do with 'al mitzcho v'nasa'? He would tell you: fit for the forehead atones, not fit for the forehead does not atone - excluding a broken tzitz, which does not atone.",
+    "L11-13: R. Yehuda, a broken tzitz, from where? From 'metzach mitzcho'. R. Shimon does not find 'metzach mitzcho' implying it.",
+    "L14-21: New unit. Shall we say these tannaim are like those tannaim: baraita - this one and that one (Rashi: of Yom Kippur and of the parah) are sprinkled all seven days from all the chataot there (R. Meir); R. Yosei: only third and seventh; R. Chanina Segan HaKohanim: the parah priest all seven, the Yom Kippur High Priest third and seventh.",
+    "L21-26: Proposal: R. Meir dechuya, R. Yosei hutra (Rashi: dechuya requires full purity and sprinkling at its time, each day may be the third or seventh; hutra is only an extra measure learned from the milu'im). Rejected: if hutra, why sprinkling at all? Rather all hold dechuya.",
+    "L26-28: Second proposal: R. Meir holds immersion at its time is a mitzva, R. Yosei does not (Rashi: from 'vechit'o bayom hashevi'i ... verachatz'; sprinkling compared to immersion, so sprinkled daily lest today be its time).",
+    "L28-34: Challenge: baraita of one with the Name written on his flesh (may not bathe, anoint, stand in a filthy place; mitzva immersion - wraps a reed and immerses; R. Yosei - goes down and immerses normally provided he does not rub), and we maintain (Rashi: Shabbat 120b) that they dispute immersion at its time: tanna kamma no, R. Yosei yes.",
+    "L34-36: Rather all hold immersion at its time is a mitzva; R. Meir compares sprinkling to immersion, R. Yosei does not (Rashi: sprinkling at its time is not a mitzva; third and seventh is only so that he not shorten the four days between sprinklings).",
+    "L36-39: R. Chanina Segan: if he compares, even the Yom Kippur priest; if not, not even the parah priest. Answer: he does not compare, and the parah priest is a mere maalah.",
+    "L39-41: Whose view does the baraita follow: 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one' - amud ends mid-sentence."
+  ],
+  "boundaryVerdict": "VERIFIED - s01 = L1-13 (tzitz/tefillin and tzitz verse derivations), s02 = L14-41 (sprinkling baraita and its analysis, through the cut-off baraita). Topic shift at L14 ('nima hani tanai') matches. sourceRefs 27/27 resolve correctly.",
+  "dafSummaryVerdict": "VERIFIED",
+  "dafLevelDefects": [],
+  "perSugya": [
+    {
+      "sugyaId": "yoma-008a-s01",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "sugyot[0].argumentFlow[0].speaker (step-01)",
+          "checklistItem": 9,
+          "current": "Gemara (completing Rabbah bar Rav Huna's statement from 7b)",
+          "source": "8a L1-4 name no speaker; Rabbah bar Rav Huna appears only on 7b. Per the brief, previous-amud background may appear only as a background-only prerequisiteKnowledge item; naming the 7b speaker in an argumentFlow field rests on another daf.",
+          "correction": "Change speaker to a placement-only statement, e.g. \"Continuation of the statement begun on the previous amud\" (or \"Gemara\"), without naming the 7b speaker. If the attribution is wanted, it may go only into prerequisiteKnowledge as background (e.g. extend the existing item 'The tzitz verse and both tanaim's positions from 7b')."
+        }
+      ],
+      "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type+text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-08 (type, label, speaker, text, sourceRefs); topicTags; conceptRefs; visualizableElements; quizSeeds; misconceptions; relatedSugyot; finalRuling (empty, correct); requiresUnderstanding (ids resolve); difficulty; alternateAngles; prerequisiteKnowledge; lineRange/lines/sefariaRefs. Only the defect above was found."
+    },
+    {
+      "sugyaId": "yoma-008a-s02",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type+text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-09 (type, label, speaker, text, sourceRefs incl. L25->l23, L27->l26, L29->l28, L34->l32, L37->l36, L39->l39, L41->l41); topicTags; conceptRefs; visualizableElements; quizSeeds; misconceptions; relatedSugyot; finalRuling (empty, correct); requiresUnderstanding (empty); difficulty; alternateAngles; prerequisiteKnowledge; lineRange/lines/sefariaRefs. Rashi-derived content (Rashi on dechuya, the Bamidbar 19 derivation, Shabbat 120b, the reed concern, the four-day gap) is worded as Rashi's and matches the Hebrew Rashi."
+    }
+  ],
+  "advisories": [
+    "s01 learning.ahaMoment and visualizableElements[0] say R. Shimon 'concedes' / 'after the concession'; the 'ein hachi nami' is the anonymous Gemara answering on R. Shimon's behalf. Accepted idiom; consider 'Once the Gemara grants that R. Shimon too learns the place from al mitzcho'.",
+    "s02 display.whats says 'another baraita shows R. Yosei holds it'; strictly, the baraita plus the Gemara's 'vekayma lan' reading shows it (other fields word this precisely).",
+    "s01 argumentFlow step-04 is typed 'question' but its text includes the answer ('From al mitzcho'); acceptable but could be split into question + answer.",
+    "Daf summary and s02 do not mention that the sprinkling baraita is introduced as a possible parallel to the R. Yehuda/R. Shimon dispute ('nima hani tanai kehani tanai'); omission only, s02 step-01 alludes to it.",
+    "s01 conceptRefs contains \"kal-v'chomer\" with an apostrophe; conceptRefs is not under the topicTags slug contract, noted only.",
+    "s02 relatedSugyot to yoma-006a-s02 describes 6a content; navigation metadata, not a semantic claim about 8a."
+  ]
+}

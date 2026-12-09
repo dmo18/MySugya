@@ -1,0 +1,685 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "4a",
+ "generatedAt": "2026-12-09T03:24:37+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-004.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:24+00:00",
+   "sha256": "697e8cc37027857a"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.4a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:23+00:00",
+   "sha256": "3965db3010b03a52"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.4a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:23+00:00",
+   "sha256": "5eaa6e0878869aef"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.4a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:23+00:00",
+   "sha256": "7af8f2fab7058e36"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.4a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:23+00:00",
+   "sha256": "9edcd95f4c3ef42c"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.4a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:22+00:00",
+   "sha256": "a69cdbaf3f608eb1"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 299,
+   "theirWords": 298,
+   "matchedWords": 298,
+   "agreement": 0.9967,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 298,
+     "ours": "ויכסהו",
+     "theirs": "",
+     "context": "ה מראש חודש"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 299,
+   "theirWords": 307,
+   "matchedWords": 286,
+   "agreement": 0.9565,
+   "coverageOfTheirs": 0.9316,
+   "hunkCount": 13,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 4,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "ביתו אמר ליה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 66,
+     "ours": "כוותי",
+     "theirs": "כוותיה",
+     "context": "מעלה בעלמא תניא"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 75,
+     "ours": "דר",
+     "theirs": "דרבי",
+     "context": "לקיש תניא כוותיה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 136,
+     "ours": "יוהכ",
+     "theirs": "יום הכפורים",
+     "context": "שבעת ימים קודם"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 145,
+     "ours": "כג",
+     "theirs": "כהן גדול",
+     "context": "פרהדרין וכשם שמפרישין"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 198,
+     "ours": "יוהכ",
+     "theirs": "יום הכפורים",
+     "context": "לכפר אלו מעשה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 228,
+     "ours": "יוהכ",
+     "theirs": "יום הכפורים",
+     "context": "ואומר וכי תימא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 236,
+     "ours": "ביוהכ",
+     "theirs": "ביום הכפורים",
+     "context": "כדאשכחן במלואים אבל"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 241,
+     "ours": "כג",
+     "theirs": "כהן גדול",
+     "context": "לא אי נמי"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 247,
+     "ours": "כג",
+     "theirs": "כהן גדול",
+     "context": "דבעי פרישה אבל"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 250,
+     "ours": "תש",
+     "theirs": "תא שמע",
+     "context": "כג בעלמא לא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 291,
+     "ours": "רע",
+     "theirs": "רבי עקיבא",
+     "context": "רבי יוסי הגלילי"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 298,
+     "ours": "ויכסהו",
+     "theirs": "",
+     "context": "ה מראש חודש"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 299,
+   "theirWords": 298,
+   "matchedWords": 297,
+   "agreement": 0.9933,
+   "coverageOfTheirs": 0.9966,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 75,
+     "ours": "דר",
+     "theirs": "דרבי",
+     "context": "לקיש תניא כוותיה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 298,
+     "ours": "ויכסהו",
+     "theirs": "",
+     "context": "ה מראש חודש",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 299,
+   "theirWords": 296,
+   "matchedWords": 295,
+   "agreement": 0.9866,
+   "coverageOfTheirs": 0.9966,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "לטומאת ביתו",
+     "theirs": "",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 75,
+     "ours": "דר",
+     "theirs": "דרבי",
+     "context": "לקיש תניא כוותיה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 298,
+     "ours": "ויכסהו",
+     "theirs": "",
+     "context": "ה מראש חודש",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 308,
+  "theirWords": 307,
+  "matchedWords": 307,
+  "agreement": 0.9968,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 307,
+    "ours": "ויכסהו",
+    "theirs": "",
+    "context": "ה מראש חודש"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 12,
+  "segmentsSefaria": 11,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 346,
+   "theirWords": 345,
+   "matchedWords": 343,
+   "agreement": 0.9913,
+   "coverageOfTheirs": 0.9942,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "ORDER",
+     "oursAt": 172,
+     "ours": "",
+     "theirs": "לחנכו ללמדו",
+     "context": "ואחר כך מכניסים"
+    },
+    {
+     "op": "delete",
+     "kind": "ORDER",
+     "oursAt": 181,
+     "ours": "לחנכו ללמדו",
+     "theirs": "",
+     "context": "אלא מעלה בעלמא"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 345,
+     "ours": "ויכסהו",
+     "theirs": "",
+     "context": "שם פרישה כלל"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 298,
+   "ours": "ויכסהו",
+   "theirs": "",
+   "context": "ה מראש חודש"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 4,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "ביתו אמר ליה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 66,
+   "ours": "כוותי",
+   "theirs": "כוותיה",
+   "context": "מעלה בעלמא תניא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 75,
+   "ours": "דר",
+   "theirs": "דרבי",
+   "context": "לקיש תניא כוותיה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 136,
+   "ours": "יוהכ",
+   "theirs": "יום הכפורים",
+   "context": "שבעת ימים קודם"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 145,
+   "ours": "כג",
+   "theirs": "כהן גדול",
+   "context": "פרהדרין וכשם שמפרישין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 198,
+   "ours": "יוהכ",
+   "theirs": "יום הכפורים",
+   "context": "לכפר אלו מעשה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 228,
+   "ours": "יוהכ",
+   "theirs": "יום הכפורים",
+   "context": "ואומר וכי תימא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 236,
+   "ours": "ביוהכ",
+   "theirs": "ביום הכפורים",
+   "context": "כדאשכחן במלואים אבל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 241,
+   "ours": "כג",
+   "theirs": "כהן גדול",
+   "context": "לא אי נמי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 247,
+   "ours": "כג",
+   "theirs": "כהן גדול",
+   "context": "דבעי פרישה אבל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 250,
+   "ours": "תש",
+   "theirs": "תא שמע",
+   "context": "כג בעלמא לא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 291,
+   "ours": "רע",
+   "theirs": "רבי עקיבא",
+   "context": "רבי יוסי הגלילי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 298,
+   "ours": "ויכסהו",
+   "theirs": "",
+   "context": "ה מראש חודש"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 307,
+   "ours": "ויכסהו",
+   "theirs": "",
+   "context": "ה מראש חודש"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "insert",
+   "kind": "ORDER",
+   "oursAt": 172,
+   "ours": "",
+   "theirs": "לחנכו ללמדו",
+   "context": "ואחר כך מכניסים"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "ORDER",
+   "oursAt": 181,
+   "ours": "לחנכו ללמדו",
+   "theirs": "",
+   "context": "אלא מעלה בעלמא"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 345,
+   "ours": "ויכסהו",
+   "theirs": "",
+   "context": "שם פרישה כלל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 75,
+   "ours": "דר",
+   "theirs": "דרבי",
+   "context": "לקיש תניא כוותיה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 298,
+   "ours": "ויכסהו",
+   "theirs": "",
+   "context": "ה מראש חודש",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 75,
+   "ours": "דר",
+   "theirs": "דרבי",
+   "context": "לקיש תניא כוותיה",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 0,
+ "benignCount": 11,
+ "variantCount": 10,
+ "reviewerChecks": {
+  "daf": "4a",
+  "reader": "rv3-ctx-ext-4a-5dd7af8f6ce67977",
+  "translation": [
+   {
+    "where": "yoma-004a-l09",
+    "ours": "It was stated with regard to the inauguration: \"With this Aaron will come into the Sanctuary...\" (Leviticus 16:3)",
+    "sefaria": "Same as ours (Sefaria-derived en)",
+    "thirdParty": "Scripture reads: Herewith [bezoth] shall Aaron come into the holy place",
+    "verdict": "OURS_WRONG",
+    "note": "Leviticus 16:3 is stated in the Yom Kippur passage, not the inauguration. The Hebrew only cites the verse; the baraita then says bezot points to the inauguration section. The added framing misidentifies the verse's context. Small explanatory error, but it inverts the derivation's direction."
+   },
+   {
+    "where": "yoma-004a-l35",
+    "ours": "these six days were the beginning of the forty days",
+    "sefaria": "Same as ours",
+    "thirdParty": "after the Ten Commandments, which were at the beginning of the forty days",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew shehayu techilah le'arba'im yom is ambiguous; Rashi (bitchilat arba'im yom) supports ours. No change needed."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-004a-s02 lineRange",
+    "ours": "endLineId yoma-004a-l42, endVilnaLine 41",
+    "sefaria": "l42 (vayechasehu) sits on vilnaLine 42",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Structural only: endVilnaLine 41 does not match the end line id on Vilna line 42. Not a meaning error; owner may want it aligned. No content contradiction found in summary, oneLine, shortSummary, whats, argumentFlow, quiz, misconceptions or glossary; speakers and flow (R. Yochanan question, RL counter, R. Chiyya, maalah; baraita for RY, bezot analysis, second verse, baraita for RL, R. Yose HaGelili vs R. Akiva) match Hebrew, Soncino and the Kollel outline."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-004a-044",
+    "ours": "and this command of the boundary - you cannot say this,",
+    "sefaria": "ומצות הגבלה זאת לא תאמר לפי שזה מעשה היה אחר עשרת הדברות",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew parses as: (to warn them) and about the boundary command. This [claim] you cannot say. Ours attaches 'this' to the command; awkward but the 'you cannot say' sense survives. Optional wording fix."
+   },
+   {
+    "where": "rashi-yoma-004a-034",
+    "ours": "regarding the inauguration and sequestering, the feminine term is the point",
+    "sefaria": "בענין מלואים ופרישה לשון נקבה",
+    "thirdParty": "Soncino n19: zoth is feminine... something else is implied",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Loose but meaning preserved: the feminine form points to the inauguration and separation matter."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic, offsets 66,136,145,198,228,236,241,247,250,291",
+    "ours": "כוותי' / יוה\"כ / כ\"ג / ת\"ש / ר\"ע",
+    "sefaria": "כוותיה / יום הכפורים / כהן גדול / תא שמע / רבי עקיבא",
+    "thirdParty": "Mechon Mamre has the same abbreviations as ours",
+    "verdict": "fine",
+    "note": "Tool artifact: abbreviations with stripped geresh/gershayim classified as TEXT instead of ABBREVIATION. Our vocalized lines carry the full forms. No textual difference."
+   },
+   {
+    "where": "ויכסהו catchword (gemara and rashi, offset 298/307/345)",
+    "ours": "ויכסהו",
+    "sefaria": "",
+    "thirdParty": "Mechon Mamre ends at מראש חודש",
+    "verdict": "fine",
+    "note": "Vilna page catchword; BENIGN, already handled as end-of-amud truncation."
+   }
+  ],
+  "summary": "Our Hebrew matches Mechon Mamre and Sefaria; all VARIANT flags are abbreviation artifacts. The English (en, en_lit) agrees with Soncino on speakers, negations and the flow, with one Sefaria-inherited explanatory slip on l09 calling Leviticus 16:3 an inauguration verse. The daf summary and both sugya write-ups match the Hebrew, Soncino and the Kollel Iyun Hadaf outline step by step, with no wrong speaker or conclusion. Rashi helper English is faithful; two lines (034, 044) are loosely worded but keep the meaning. One structural mismatch: s02 endVilnaLine 41 versus end line id on Vilna line 42."
+ }
+}

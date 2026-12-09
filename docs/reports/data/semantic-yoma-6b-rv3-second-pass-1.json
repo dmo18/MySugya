@@ -1,0 +1,60 @@
+{
+ "reviewId": "rv3-second1-6b",
+ "reviewerContextId": "rv3-ctx-second1-6b-6ca91e10674e0719",
+ "daf": "6b",
+ "sourceFirst": true,
+ "method": "Read all 24 Hebrew Gemara lines of 6b, the full Hebrew Rashi column (29 lines) from talmuddev/6b.json, and the tail of 6a (lines 14-35) for context; wrote my own flow and boundary map; only then read the candidate enrichment and checked the summary, glossary, and every field of both sugyot sentence by sentence against the 12-item checklist and the field contracts. Ran validate_source_refs.py --daf 6b (11/11 OK), the enrichment-contract gate with --targets yoma-006b-s01 (clean), and checked argumentFlow types against shared/schema_map.js controlledValues.",
+ "independentSourceFlow": [
+  "L1: Continuation of the 6a challenge (bo'el niddah compared with tamei met): 'Rather, is it not about their immersion?' Answer: no, about their tumah.",
+  "L2-4: The latter clause was needed: 'except that a bo'el niddah is more stringent than him, in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids.' Rashi: even ten mattresses; a tamei met defiles only by contact; light tumah = foods and liquids, not people and vessels, unlike zav/zavah/niddah/metzora whose tumah is av hatumah; derived from Lev 15:24.",
+  "L4-7: Ta shema, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah, tamei met immerse by day; niddah and yoledet at night. Teyuvta.",
+  "L7-8: New question on the separation of the High Priest: before you separate him from the tumah of his house, separate him from tumat hamet! (Rashi: people come and go near him; lest someone die near him.)",
+  "L9-11: Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur. (Rashi on hutra: ish nidcheh v'ein tzibbur nidchin; on Yom Kippur all is communal and even his own offering overrides.)",
+  "L11-13: Ravina: even if dechuya, tumat hamet is not common, tumah of his house is common.",
+  "L14-16: Itmar: tumat hamet, Rav Nachman hutra in tzibbur, Rav Sheshet dechuya.",
+  "L16-20: Where a beit av has impure and pure, all agree the pure serve and the impure do not; they dispute seeking and bringing pure priests from another beit av. (Rashi: that beit av = the one serving that day; pure do that day's tamid offerings though communal.)",
+  "L20-22: Rav Nachman: heter, we do not seek. Rav Sheshet: dechuya, we seek. (Rashi on dechuya: permitted with difficulty, whatever can be sought is sought so the service is in purity.)",
+  "L22-24: Ika de-amrei: even with pure and impure in that beit av Rav Nachman disagrees and says the impure also serve, 'de-khol' (reason begins, continues on 7a)."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-13 (segments l01a, l01b, l04, l07, l11); s02 = L14-24 (l14, l16, l20, l22, l24). Break at L14 'itmar' matches the source. sourceRefs all resolve (validate_source_refs.py 11/11 OK).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006b-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[0].display.whats",
+     "checklistItem": 9,
+     "current": "Second, lines 7-14 ask why he is separated from the tumah of his house but not from tumat hamet.",
+     "source": "Ravina's statement ends on line 13 ('טומאת ביתו שכיחא'); line 14 begins 'איתמר', which is s02 (lineRange 14-24). s01 lineRange is 1-13.",
+     "correction": "Second, lines 7-13 ask why he is separated from the tumah of his house but not from tumat hamet."
+    },
+    {
+     "path": "sugyot[0].learning.resolution",
+     "checklistItem": 9,
+     "current": "The hutra or dechuya question itself is then stated as a dispute between Rav Nachman and Rav Sheshet.",
+     "source": "The Rav Nachman / Rav Sheshet itmar is on lines 14-16, owned by yoma-006b-s02, outside s01's lineRange 1-13.",
+     "correction": "Delete that sentence. Resolution becomes: 'The sugya leaves two explanations side by side: Rav Tachlifa (hutra) and Ravina (even if dechuya, tumat hamet is not common).'"
+    }
+   ],
+   "fieldsChecked": "Every field of this sugya was checked: lineRange, lines, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling, difficulty, alternateAngles, topicTags, prerequisiteKnowledge."
+  },
+  {
+   "sugyaId": "yoma-006b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field of this sugya was checked: lineRange, lines, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-05 (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling, difficulty, alternateAngles, topicTags, prerequisiteKnowledge."
+  }
+ ],
+ "advisories": [
+  "Glossary hutra/dechuya entry, s02 alternateAngles: 'the verse wording' for Rashi's 'כדכתיב איש נדחה ואין ציבור נדחין'. Rashi introduces it with 'as it is written', but the words are a principle drawn from the verse, not its literal wording. 'Rashi grounds hutra in what is written: an individual is pushed aside, the community is not' would be more exact. Not rejected: it follows Rashi's own framing.",
+  "s01 display.whats: Rashi's 'וקרבנו תלוי בו' is rendered 'the communal offering depends on it'; the antecedent of 'קרבנו' is ambiguous (his offering / our offering). Consider a neutral rendering such as 'and the offering depends on him'.",
+  "Rashi's dibburim 'הותרה היא בציבור' and 'דחויה היא בציבור' can attach to either L11-12 (s01) or L15-16/L20-21 (s02), since the same words appear in both; the dechuya comment ('מהדרינן') matches s02 content. Using them in both sugyot is defensible.",
+  "s01 requiresUnderstanding points to yoma-006a-s03 (previous amud). It resolves and s01 starts at line 1 and genuinely continues 6a-s03, but the brief channels previous-amud background through prerequisiteKnowledge; the coordinator may want a policy decision on cross-amud requiresUnderstanding ids.",
+  "s02 oneLine/coreMove/quiz distractor say 'the serving beit av' without attribution; Rashi says 'שעובד באותו יום', but the Gemara's contrast with 'another beit av' already implies it, so not treated as an item 6 defect.",
+  "s02 argumentFlow step-04 (Rav Sheshet) sourceRef vilnaLine 20; Rav Sheshet's words begin on line 21 (same segment l20). Validator passes; vilnaLine 21 would be more precise.",
+  "Transliteration inconsistency: glossary 'Teyvuta' / conceptRef 'teyvuta' vs summary 'teyuvta'; 'Hutrah / Dchuya' vs 'hutra'/'dechuya' elsewhere. Style only."
+ ]
+}

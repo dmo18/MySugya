@@ -1,0 +1,67 @@
+{
+ "reviewId": "rv3-second1-5b",
+ "reviewerContextId": "rv3-ctx-second1-5b-35baacfe06cbf24b",
+ "daf": "5b",
+ "sourceFirst": true,
+ "method": "Read the full Hebrew amud (talmuddev 5b lines 1-34), the full Hebrew Rashi (68 Vilna lines), and the tail of 5a before opening the candidate. Wrote an independent flow and boundary map, then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and the field contracts. Verified segment ownership from learning_data.js line ids, ran validate_source_refs.py --daf 5b (16/16 sound), validate_argument_taxonomy.py (all step types registered), and validate_enrichment_contracts.py --targets for both sugyot (target-clean). English rashiTranslations not used as evidence.",
+ "independentSourceFlow": [
+  "L1-2: continuation of the 5a question (5a tail: R. Yitzchak bar Bisna, 'kachah' is indispensability; 'tinach kol' ...): a matter written in this section [is indispensable]; a matter not written in this section, from where? Rashi: this section = command passage of the milu'im (Ve'ata tetzaveh); not written = e.g. placing Urim and Tumim in the breastplate, absent from the milu'im passage there but written in the performance in Tzav; Ex 28 mention is in the garments-making section, where kachah is not written.",
+  "L2-3: Rav Nachman bar Yitzchak: learns 'petach' - 'petach' (Rashi: 'petach ohel moed' extra in command and also in performance).",
+  "L3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' - indispensability (Rashi: written in the performance passage itself, no gezerah shavah needed).",
+  "L4-5: Rav Ashi: 'ki chen tzuveiti' - indispensability.",
+  "L5-9: Baraita: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said to them; 'ka'asher tziva Hashem' - and not of my own accord do I say it. Rashi: cited here because 'ki chen tzuveiti' was just expounded for the milu'im; these verses are of the eighth day (mincha while onenim over Nadav and Avihu; burned Rosh Chodesh goat; thigh and breast).",
+  "L9-12: R. Yosei bar Chanina: trousers not written in the passage; 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes trousers and the tenth of the ephah.",
+  "L12-15: Gemara: granted trousers, written in the matter of the garments; tenth of the ephah, from where? 'zeh' - 'zeh' from 'zeh korban Aharon uvanav asher yakrivu laShem asirit ha'eifah'.",
+  "L15-18: R. Yochanan in the name of R. Shimon ben Yochai: even reading of the passage is indispensable, 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
+  "L19-22: New topic: how did he dress them? What was, was. Future? Moses will be with them. Rather, to understand the verses (Rashi: so they do not contradict).",
+  "L22-25: Sons of R. Chiya and R. Yochanan: Aaron then sons vs. Aaron and sons at once.",
+  "L25-28: Abaye: tunic and mitre all agree Aaron first, since in command and performance Aaron precedes; dispute is the belt.",
+  "L28-31: Aaron-first: 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; at-once: 'vechagarta otam'.",
+  "L31-34: Challenge to at-once view from 'vayachgor oto ... vayachgor otam'; amud ends on 'amar' before the answer."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = lines 1-18 (indispensability sources, baraita, trousers/tenth of ephah, reading of passage); s02 = lines 19-34 (how he dressed them). The break at line 19 matches the topic change and segment l19. sourceRefs: all 16 resolve to the owning segment (validate_source_refs.py OK 16/16).",
+ "dafLevelDefects": [
+  {
+   "path": "glossary[2].en (Aninus)",
+   "checklistItem": 1,
+   "current": "The state of an onen, a mourner before burial.",
+   "source": "Neither the Gemara (line 7: 'באנינות יאכלוה') nor the Hebrew Rashi on 5b (Rashi lines 40-45: 'אוננין. על נדב ואביהוא וקדשים אסורין לאונן מקל וחומר ממעשר ... לא אכלתי באוני ממנו') states anything about burial or the time limit of aninut.",
+   "correction": "Drop 'before burial': 'The state of an onen, a mourner.' Keep the rest of the entry (baraita gloss and Rashi on Nadav and Avihu, kal vachomer from ma'aser, the mincha) unchanged."
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-005b-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "glossary[2].en (daf-level)",
+     "checklistItem": 1,
+     "current": "a mourner before burial",
+     "source": "Not stated on 5b Gemara or Hebrew Rashi.",
+     "correction": "See dafLevelDefects[0]. No defect found in this sugya's own fields."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type,text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-09 (type, speaker, text, sourceRefs); conceptRefs; requiresUnderstanding (yoma-005a-s02 resolves and is the R. Yitzchak bar Bisna 'kachah' sugya); misconceptions 1-3; visualizableElements (no role/priority); quizSeeds 1-4; finalRuling empty; topicTags; prerequisiteKnowledge (5a item is background-only, sugya starts at line 1 and continues 5a). Own fields are source-faithful; rejected only because of the daf-level glossary defect."
+  },
+  {
+   "sugyaId": "yoma-005b-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "glossary[2].en (daf-level)",
+     "checklistItem": 1,
+     "current": "a mourner before burial",
+     "source": "Not stated on 5b Gemara or Hebrew Rashi.",
+     "correction": "See dafLevelDefects[0]. No defect found in this sugya's own fields."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display.title/oneLine/shortSummary/whats/hint; learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(open_question)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor; argumentFlow steps 01-07 (types question/objection/answer/dispute/distinction/proof/challenge all match; step-07 states the amud ends before the answer without giving 6a's outcome); conceptRefs; requiresUnderstanding empty; misconceptions 1-2; visualizableElements (no role/priority); quizSeeds 1-2; finalRuling empty (dispute undecided); topicTags; prerequisiteKnowledge. Own fields are source-faithful; rejected only because of the daf-level glossary defect."
+  }
+ ],
+ "advisories": [
+  "summary, s01 display.shortSummary/whats, learning.coreTension, argumentFlow step-01, quizSeeds[0].answer: the Rashi gloss says the Urim and Tumim are 'written only in the performance passage'. Hebrew Rashi (lines 6-10) notes it is also stated in Ve'ata tetzaveh, in the making-of-the-garments section where 'kachah' is not written. Reading 'only' as relative to the two milu'im passages is defensible; a repairer touching the glossary may optionally sharpen to 'not written in the milu'im command passage but written in the performance passage (Tzav)'.",
+  "summary and s01 learning.coreTension use 'granted' for the written matter; the word 'tinach' is on 5a, but the 5b line itself implies the contrast ('a matter written ...; a matter not written ..., from where?'), so this is not treated as out of range.",
+  "Line 34 ('amar') is owned by s02 and correctly described as the start of an answer that continues on 6a; no 6a outcome is stated anywhere in the record."
+ ]
+}
