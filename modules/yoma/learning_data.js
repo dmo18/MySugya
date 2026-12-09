@@ -23065,7 +23065,7 @@ const DAF_CONTENT = {
         daf: "10b",
         vilnaLine: 21,
         he: "כל",
-        en: "This ('all') is the catchword anticipating 11a's opening comment.",
+        en: "'All' - the comment breaks off here at the end of the amud and continues on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
