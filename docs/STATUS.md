@@ -129,13 +129,13 @@ record converged.
 
 See "Known issues and risks" in `docs/TAKEOVER.md`.
 
-Source check against live Sefaria on 2026-11-19:
+Source check against live Sefaria, re-run 2026-12-09:
 
-- 24b Hebrew: one line differs at character 230 (a comma). The
-  maintainer guide calls this a known harmless difference. Not
-  trusted until re-checked when the run reaches 24b.
-- 54b English: one line differs from Sefaria (89% overlap). New
-  finding. Raw source is never edited without owner approval.
+- Fixed at 15.607 (owner approved 2026-12-09): 24b Gemara Hebrew
+  line l26 had an extra comma after "וְהַמְמַצֶּה" that no Sefaria
+  version has; 54b English line l13 was missing "i.e., from Zion the
+  beauty of the world was perfected" after Psalms 50:2 (literal
+  layer refreshed too). Both daf now match Sefaria exactly.
 - 2a English Rashi helper text (protected layer) overstates the
   Hebrew Rashi in places ("signals to all", "formally"). Reported
   by a reviewer; not changed.
@@ -149,8 +149,6 @@ Source check against live Sefaria on 2026-11-19:
   is a function body, not a standalone file.
 - PR #663 (old 18b attempt) closed 2026-12-08 by owner decision; 18b
   will be redone fresh in order.
-- 24b Hebrew and 54b English could not be re-checked on 2026-12-08:
-  this cloud environment cannot reach sefaria.org.
 - Fixed 2026-12-08: a pull request's checks could cancel a GitHub
   Pages publish already running from `main`. Pull request runs now
   have their own concurrency group.
