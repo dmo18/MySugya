@@ -328,7 +328,25 @@ function DafHead({ daf, perek, summary, isBookmarked, onBookmark, isCompleted, o
 // =============================================================================
 // LINE — Hebrew + elucidated English (literal portions bolded per WD convention)
 // =============================================================================
-function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive }) {
+// Some Vilna lines have no English in the William Davidson translation:
+// the chapter-closing Hadran formula and the printed catchword at the foot
+// of an amud that points to the next amud's opening. Say what they are
+// instead of showing an empty English line. Returns null for every other
+// line, so nothing is ever added to a line that has its own translation.
+function untranslatedLineNote(line, isLastLineOfDaf) {
+  if (stripHtml(line.en).trim()) return null;
+  const words = stripNekudot(stripHtml(line.he)).replace(/[^\u05D0-\u05EA\s]/g, " ").trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return null;
+  if (words[0] === "הדרן") {
+    return "Hadran: the traditional formula said on finishing a chapter, \"we will return to you\". Not translated in the source edition.";
+  }
+  if (isLastLineOfDaf && words.length === 1) {
+    return "Catchword: the printed page repeats the opening of the next amud here. Not translated in the source edition.";
+  }
+  return null;
+}
+
+function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive, note }) {
   const tag = LINE_TAGS[line.kind] || LINE_TAGS.aside;
   const heRaw = stripHtml(line.he);
   const heText = showNekudot ? heRaw : stripNekudot(heRaw);
@@ -356,7 +374,9 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
       )}
       {showEnglish !== false && (
         <p className="line-en">
-          <span dangerouslySetInnerHTML={{__html: boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>
+          {note
+            ? <span className="line-note">{note}</span>
+            : <span dangerouslySetInnerHTML={{__html: boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
           {line.flag && (
             <span className="src-flag" title={line.flag}>
               ⚠ Sources differ
@@ -704,7 +724,7 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
 // =============================================================================
 // SUGYA
 // =============================================================================
-function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
+function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
   const [nusachOpen, setNusachOpen] = useState(false);
   const [learnOpen, setLearnOpen]   = useState(false);
   const [storiesOpen, setStoriesOpen] = useState(false);
@@ -777,6 +797,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
                   hasRashi={hasRashi}
                   onRashiToggle={() => setActiveRashiLine(activeRashiLine === toggleKey ? null : toggleKey)}
                   rashiActive={activeRashiLine === toggleKey}
+                  note={untranslatedLineNote(line, !!lastLineId && line.id === lastLineId)}
                 />
                 {linkedRashiEntries && activeRashiLine === line.id && (
                   <div className="rashi-inline">
@@ -1404,12 +1425,18 @@ function App() {
     return groupRashiByLinkedId(content?.rashiLines);
   }, [content?.rashiLines]);
 
+  const lastLineId = useMemo(() => {
+    const sugyot = content?.sugyot || [];
+    const last = sugyot.length ? (sugyot[sugyot.length - 1].lines || []).filter(Boolean) : [];
+    return last.length ? last[last.length - 1].id : null;
+  }, [content?.sugyot]);
+
   const renderedSugyot = useMemo(() => {
     if (!content?.sugyot) return null;
     return content.sugyot.map((s, i) => (
-      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap}/>
+      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap} lastLineId={lastLineId}/>
     ));
-  }, [content?.sugyot, linkedRashiMap, tweaks]);
+  }, [content?.sugyot, linkedRashiMap, tweaks, lastLineId]);
 
   return (
     <div className="app">
