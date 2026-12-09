@@ -7581,7 +7581,7 @@ const DAF_CONTENT = {
   "4b": {
     canonicalRef: "Yoma 4b",
     daf: "4b",
-    summary: "4b opens with three tannaitic explanations of what Moses's six-day cloud period at Sinai accomplished: R. Akiva says the cloud covered the mountain (not Moses), and the public calling honored Moses; R. Natan says the cloud purged Moses's food and drink from his system so he could endure 40 days without eating like a ministering angel; R. Matya ben Charash says the cloud intimidated Moses so Torah would be received with awe and trembling, citing a verse that Rav Adda bar Mattana then reads as also teaching that joy and trembling coexist in divine service. The daf then works through the calendar arithmetic: a baraita records a dispute between an anonymous first view (Torah given 6 Sivan) and Rabbi Yosi (7 Sivan); the Gemara reports that R. Yosi HaGalili sides with the anonymous view and R. Akiva with Rabbi Yosi's. R. Akiva's resulting count reaches exactly 40 days ending on 17 Tammuz directly, while R. Yosi HaGalili's reaches the same date only by folding the six days of separation into the 40 rather than adding them beforehand. The sugya then addresses the contradiction between the voice being public at Sinai and private at the Tent of Meeting, resolves how Moses entered the cloud when he could not enter the Tent, and derives two practical rules: call someone's attention before speaking to them, and the word 'lemor' signals that what one is told may not be repeated until the teller gives explicit permission. The page closes with R. Yochanan being identified as the strict opinion on inauguration invalidation, and leaves open the question of practical differences between him and R. Chanina.",
+    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends at the first word of the answer, which continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004b-s01",
@@ -7592,32 +7592,32 @@ const DAF_CONTENT = {
           startLineId: "yoma-004b-l01",
           endLineId: "yoma-004b-l05",
           startVilnaLine: 1,
-          endVilnaLine: 9
+          endVilnaLine: 10
         },
         display: {
-          title: "Three readings of the six-day cloud: purification, intimidation, and public honor",
-          oneLine: "R. Akiva: the cloud covered the mountain, not Moses - the public calling was to honor Moses. R. Natan: the cloud purged Moses's system to render him angelic for 40 days. R. Matya ben Charash: the cloud intimidated Moses so Torah would be received with awe. Rav Adda: joy and trembling are meant to coexist.",
-          shortSummary: "Three tannaitic readings address why Moses waited six days in the cloud before God called him. R. Akiva says the cloud covered the mountain so the public could witness the call - an honor to Moses. R. Natan focuses on Moses's body: the cloud cleansed food and drink from his system so he could function for 40 days without eating, like a ministering angel. R. Matya ben Charash focuses on Moses's spirit: the cloud created awe and trembling so Torah would be received in fear, citing a Psalm verse. Rav Adda bar Mattana explains that verse: joy and trembling must coexist in divine encounter.",
-          whats: "The page opens continuing from 4a's debate over what the six-day cloud period accomplished. R. Akiva (whose view was mentioned on 4a) holds the cloud covered the mountain, not Moses - the purpose was public visibility, so Israel saw the call and it honored Moses. R. Natan disagrees: Moses himself was covered. The purpose was physical - to purge the food and drink from his digestive system so he could ascend the mountain and go 40 days without eating, 'like the ministering angels.' R. Matya ben Charash adds a spiritual reading: the cloud was meant to intimidate Moses, filling him with awe and trembling so he would receive Torah with the proper reverence, and he cites a Psalm verse for this ('serve God with awe and rejoice with trembling'). The Gemara then asks what 'rejoice with trembling' in that same verse means, and Rav Adda bar Mattana, citing Rav, answers: where there is joy, there must also be trembling - the two are not opposites but are meant to coexist in the divine encounter.",
-          hint: "Three sages read the same six days through three different lenses: honor, physiology, and psychology. Which reading do you find most compelling, and what does each say about what Torah-receiving requires?"
+          title: "R. Akiva, R. Natan and R. Matya ben Charash on the cloud and the call to Moses",
+          oneLine: "R. Akiva: the cloud covered the mountain, and 'He called to Moses' was said while Moses and all Israel stood, only to give Moses honor. R. Natan: the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash: it comes only to put awe on him, so the Torah would be given with awe, dread and trembling. Rav Adda bar Mattana, in the name of Rav: in the place of joy, there shall be trembling.",
+          shortSummary: "Continuing a baraita, three tannaim explain the verses of the cloud and the call to Moses. R. Akiva reads 'and the cloud covered it' as the mountain, and says Moses was called while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards and make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on Moses so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling.' Asked what 'rejoice with trembling' means, Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling.",
+          whats: "The amud opens in the middle of a baraita that began on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and 'and He called to Moses' as said while Moses and all Israel were standing: the verse came only to give honor to Moses. Rashi explains that the cloud covered the mountain and not Moses, since throughout those six days Moses went up and came down early each morning, and that the verse said 'He called to Moses' alone only to give him honor. R. Natan says the verse came only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it came only to put awe on him, so that the Torah would be given with awe, dread and trembling, as it says 'Serve the Lord with fear and rejoice with trembling.' Rashi explains that both R. Natan and R. Matya hold like R. Yosi HaGalili that the separation was for Moses: for R. Natan, during those six days the food in his innards was purged so he would be like the ministering angels (Rashi adds that this is not a model for others entering the camp of the Shechina); for R. Matya, Moses was set apart from people so that awe would fall on him and, being alone, he would set his heart to enter the camp of the Shechina with awe. The Gemara then asks what 'rejoice with trembling' means, and Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling. Rashi identifies the place of joy as the giving of the Torah of the tablets, citing 'The precepts of the Lord are upright, rejoicing the heart.'",
+          hint: "What does each of R. Akiva, R. Natan and R. Matya ben Charash say the verse came to do?"
         },
         learning: {
-          learnerQuestion: "Why does the Torah record that Moses waited six days before God called him? What was happening during those days?",
-          coreTension: "The cloud-period before God's call seems like a delay - but the Gemara insists it served a purpose. Three different purposes are proposed, each reflecting a different view of what Moses needed to be ready.",
-          coreMove: "Each tanna identifies a different dimension of preparation: R. Akiva focuses on honor (public witness), R. Natan on physical transformation (like an angel), R. Matya on spiritual preparation (awe). The Gemara presents them side by side without adjudicating between them here. Rashi identifies R. Natan's and R. Matya's readings as following R. Yosi HaGalili's view that there was a real six-day separation before Sinai, and R. Akiva's reading as following his own, opposing view (no separation) - the same dating dispute the next sugya works out explicitly.",
-          resolution: "The three readings are presented together rather than one being chosen. Moses needed public recognition (R. Akiva), physical purification (R. Natan), or psychological awe (R. Matya). Per Rashi, R. Natan and R. Matya's readings track R. Yosi HaGalili's chronology while R. Akiva's tracks his own opposing chronology. Rav Adda's addition, answering a follow-up question on R. Matya's own proof-verse, adds that joy and trembling coexist as the emotional tone of divine encounter.",
+          learnerQuestion: "What do R. Akiva, R. Natan and R. Matya ben Charash each say the verses of the cloud and the call to Moses came to teach?",
+          coreTension: "The baraita gives three different completions of 'the verse came only to...': to give honor to Moses (R. Akiva), to purge the food and drink in his innards (R. Natan), or to put awe on him (R. Matya ben Charash).",
+          coreMove: "Each tanna states what the verse came for. R. Akiva reads the cloud as covering the mountain and the call as given while all Israel stood, for Moses's honor. R. Natan and R. Matya ben Charash each give a purpose concerning Moses himself; Rashi explains that both hold like R. Yosi HaGalili that the separation was for Moses. The Gemara then explains a phrase of R. Matya's proof verse.",
+          resolution: "The three positions stand side by side; these lines do not decide between them. Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling' from R. Matya's verse: in the place of joy, there shall be trembling.",
           takeaway: {
             type: "conceptual",
-            text: "Preparation for encountering the Divine involves multiple dimensions: public legitimacy, physical readiness, and interior awe. The Psalm adds that joy and trembling are not opposites - they must coexist in genuine religious experience."
+            text: "R. Akiva says the verse came to give Moses honor while all Israel stood; R. Natan says it came to purge the food and drink in his innards and make him like the ministering angels; R. Matya ben Charash says it came to put awe on him so the Torah would be given with awe and trembling. Rav, through Rav Adda bar Mattana, reads 'rejoice with trembling' as: in the place of joy, there shall be trembling."
           },
           reasoningPattern: {
             id: "multi_layer_preparation",
             category: "interpretive",
-            notes: "Three tannaim read the same cloud-period through honor, physiology, and psychology. R. Natan and R. Matya's readings are tied by Rashi to R. Yosi HaGalili's chronology (a real six-day separation), while R. Akiva's reading is tied to his own, opposing chronology (no separation) - so the three views are not freely interchangeable regardless of dating, even though the Gemara presents them side by side without adjudicating here."
+            notes: "Three tannaim each complete 'the verse came only to...' with a different purpose. Rashi explains R. Akiva's reading of the cloud covering the mountain by Moses going up and down during the six days, and links R. Natan's and R. Matya's readings to R. Yosi HaGalili's view that the separation was for Moses."
           },
-          ahaMoment: "R. Natan's reading is strikingly physical: the cloud didn't just cover Moses, it transformed his body. Six days of cloud-immersion cleansed him so thoroughly he could go 40 days without food - literally becoming angelic. This is preparation at the cellular level, not just spiritual.",
-          learningBlocker: "Students may expect one reading to 'win,' or may assume all three are freely combinable regardless of dating. The Gemara presents all three without adjudicating here, but R. Natan's and R. Matya's readings presuppose R. Yosi HaGalili's chronology while R. Akiva's presupposes his own opposing chronology - a tension the next sugya's calendar dispute makes explicit.",
-          memoryAnchor: "Three preps, three layers: (1) public call = honor; (2) cloud cleanses food = angel-body; (3) cloud intimidates = awe. Plus: joy and trembling belong together."
+          ahaMoment: "R. Natan's purpose is bodily: the verse came to purge the food and drink in Moses's innards, to make him like the ministering angels.",
+          learningBlocker: "A learner may expect the Gemara to choose one of the three readings; these lines present them side by side and do not decide. A learner may also miss that 'rejoice with trembling' is a phrase from R. Matya's own proof verse, which the Gemara explains through Rav Adda bar Mattana's statement in the name of Rav.",
+          memoryAnchor: "Akiva: honor before all Israel. Natan: purge, like the angels. Matya: awe, dread and trembling. Rav: where there is joy, there trembling."
         },
         lines: [
           { id: "yoma-004b-l01", kind: "gemara", he: "״וַיְכַסֵּהוּ הֶעָנָן״, לָהָר. ״וַיִּקְרָא אֶל מֹשֶׁה״ — [מֹשֶׁה]\nוְכׇל יִשְׂרָאֵל עוֹמְדִין, וְלֹא בָּא הַכָּתוּב אֶלָּא\nלַחְלֹק כָּבוֹד לְמֹשֶׁה. רַבִּי נָתָן אוֹמֵר: לֹא בָּא\nהַכָּתוּב אֶלָּא לְמָרֵק אֲכִילָה וּשְׁתִיָּה שֶׁבְּמֵעָיו,\nלְשׂוּמוֹ כְּמַלְאֲכֵי הַשָּׁרֵת.",
@@ -7630,61 +7630,61 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "case",
-            label: "R. Akiva: cloud covered the mountain, calling was public honor",
+            type: "interpretation",
+            label: "R. Akiva: the cloud covered the mountain; the call was to give Moses honor",
             speaker: "R. Akiva",
-            text: "The cloud covered the mountain, not Moses. Moses ascended and descended throughout those six days. The public calling on the seventh day was so Israel would see God calling Moses - a public act of honor.",
+            text: "'And the cloud covered it' means the mountain. 'And He called to Moses': Moses and all Israel were standing, and the verse came only to give honor to Moses. Rashi explains that the cloud was not on Moses, since throughout those six days he went up and came down early each morning.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l01",
                 vilnaLine: 1,
-                note: "R. Akiva's reading: cloud covers mountain, calling honors Moses"
+                note: "R. Akiva: the mountain; the call gives honor to Moses"
               }
             ]
           },
           {
             id: "step-02",
-            type: "case",
-            label: "R. Natan: cloud purged Moses's system to render him angelic",
+            type: "interpretation",
+            label: "R. Natan: the verse came to purge Moses's food and drink, like the ministering angels",
             speaker: "R. Natan",
-            text: "The cloud covered Moses himself. Its purpose was to purge the food and drink in his system over six days, transforming him so he could go 40 days on the mountain without eating - becoming like the ministering angels.",
+            text: "The verse came only to purge the food and drink in Moses's innards, to make him like the ministering angels. Rashi explains that R. Natan holds like R. Yosi HaGalili that the separation was for Moses, and that during those six days the food in his innards was purged.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l01",
-                vilnaLine: 1,
-                note: "R. Natan: physical purification to angelic state"
+                vilnaLine: 3,
+                note: "R. Natan: to purge food and drink, like the ministering angels"
               }
             ]
           },
           {
             id: "step-03",
-            type: "case",
-            label: "R. Matya ben Charash: cloud intimidated Moses for awe-filled Torah reception",
+            type: "interpretation",
+            label: "R. Matya ben Charash: the verse came to put awe on Moses",
             speaker: "R. Matya ben Charash",
-            text: "The cloud's purpose was to fill Moses with awe and trembling - so that when he received the Torah he would receive it with fear and reverence, not familiarity.",
+            text: "The verse came only to put awe on Moses, so that the Torah would be given with awe, dread and trembling, as it says 'Serve the Lord with fear and rejoice with trembling.' Rashi explains that he too holds like R. Yosi HaGalili, and that Moses was set apart so that awe would fall on him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l05",
                 vilnaLine: 5,
-                note: "R. Matya: psychological preparation through intimidation"
+                note: "R. Matya ben Charash: awe, dread and trembling"
               }
             ]
           },
           {
             id: "step-04",
             type: "answer",
-            label: "Rav Adda answers what 'rejoice with trembling' means in R. Matya's own verse",
+            label: "The Gemara asks what 'rejoice with trembling' means; Rav Adda bar Mattana answers in the name of Rav",
             speaker: "Rav Adda bar Mattana citing Rav",
-            text: "R. Matya already cited the verse 'serve God with awe and rejoice with trembling' as his proof-text. The Gemara asks what 'rejoice with trembling' itself means, and Rav Adda bar Mattana, citing Rav, answers: where there is joy, there must also be trembling. These are not opposing states - genuine divine encounter combines both.",
+            text: "The Gemara asks what 'and rejoice with trembling' in R. Matya's verse means. Rav Adda bar Mattana says in the name of Rav: in the place of joy, there shall be trembling. Rashi identifies the place of joy as the giving of the Torah of the tablets.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l05",
                 vilnaLine: 9,
-                note: "Rav Adda answers a clarifying question on R. Matya's already-cited verse"
+                note: "Rav Adda bar Mattana explains a phrase of R. Matya's verse"
               }
             ]
           }
@@ -7707,18 +7707,21 @@ const DAF_CONTENT = {
           },
           {
             id: "concept.preparation_for_divine_encounter",
-            label: "Preparation required before entering the Divine Presence",
+            label: "Separation of Moses before receiving the Torah (per Rashi)",
             scope: "tractate"
           }
         ],
         requiresUnderstanding: [
-          "yoma-003b-s04"
+          "yoma-004a-s02"
+        ],
+        prerequisiteKnowledge: [
+          "Background only (previous amud): the baraita begins on 4a, where R. Yosi HaGalili places 'the glory of the Lord abode on Mount Sinai' after the Ten Commandments and R. Akiva begins it from Rosh Chodesh."
         ],
         misconceptions: [
           {
-            misconception: "The three readings about the cloud's purpose are freely combinable regardless of dating.",
-            correction: "The Gemara presents all three side by side without choosing between them here, but they are not simply interchangeable: Rashi ties R. Natan's and R. Matya's readings to R. Yosi HaGalili's chronology (a real separation period), while R. Akiva's reading is tied to his own opposing chronology (no separation period) - the same dating dispute the next sugya works out explicitly.",
-            correctedByStepId: "step-03"
+            misconception: "The Gemara here decides which of the three readings is correct.",
+            correction: "The three tannaitic readings are presented side by side, and these lines do not decide between them. The Gemara's only addition is Rav Adda bar Mattana's explanation, in the name of Rav, of 'rejoice with trembling' from R. Matya's verse.",
+            correctedByStepId: "step-04"
           }
         ],
         relatedSugyot: [
@@ -7727,31 +7730,27 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Three-panel diagram of the cloud's purpose: (1) Moses ascending/descending publicly while cloud covers mountain - honor; (2) Cloud surrounding Moses's body with food being cleansed out - angelic transformation; (3) Moses kneeling in awe beneath the cloud - intimidation and trembling",
-            role: "anchor",
-            priority: 1
+            item: "Three-column chart: R. Akiva - the cloud covered the mountain, the call before all Israel gives Moses honor; R. Natan - the verse purges food and drink from Moses's innards, like the ministering angels; R. Matya ben Charash - the verse puts awe on Moses so the Torah is given with awe, dread and trembling"
           },
           {
-            item: "Psalm verse banner: 'Serve God with awe / Rejoice with trembling' - showing the two emotions side by side rather than opposed",
-            role: "aha",
-            priority: 2
+            item: "Verse card: 'Serve the Lord with fear and rejoice with trembling', with Rav's explanation: in the place of joy, there shall be trembling"
           }
         ],
         quizSeeds: [
           {
-            question: "What does R. Natan say the six-day cloud accomplished for Moses?",
-            answer: "It physically purged the food and drink from Moses's system over six days, transforming him so he could function for 40 days on the mountain without eating - like a ministering angel who does not need food.",
+            question: "What does R. Natan say the verse came to do?",
+            answer: "To purge the food and drink in Moses's innards, to make him like the ministering angels.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l01",
-                vilnaLine: 1
+                vilnaLine: 3
               }
             ]
           },
           {
-            question: "What does Rav Adda bar Mattana add to the discussion of joy and trembling?",
-            answer: "R. Matya ben Charash had cited the verse 'serve God with awe and rejoice with trembling.' Rav Adda explains its phrase 'rejoice with trembling': where there is joy in divine service, there must also be trembling. They are not opposites but simultaneous.",
+            question: "How does Rav Adda bar Mattana, in the name of Rav, explain 'rejoice with trembling'?",
+            answer: "In the place of joy, there shall be trembling. Rashi identifies the place of joy as the giving of the Torah of the tablets.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -7764,7 +7763,7 @@ const DAF_CONTENT = {
         finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [
-          "R. Natan's view that the cloud physically transformed Moses into an angelic state raises an interesting question about what it means to receive Torah. If Moses had to become temporarily non-human to receive it, what does that say about the nature of the revelation?"
+          "Rashi reads both R. Natan and R. Matya ben Charash as holding like R. Yosi HaGalili that the separation was for Moses, and notes that R. Natan's purging is not a requirement for others entering the camp of the Shechina."
         ],
         topicTags: [
           "cloud-purpose",
@@ -7789,32 +7788,32 @@ const DAF_CONTENT = {
           startLineId: "yoma-004b-l10",
           endLineId: "yoma-004b-l27",
           startVilnaLine: 10,
-          endVilnaLine: 27
+          endVilnaLine: 28
         },
         display: {
-          title: "Calendar arithmetic: 6th vs. 7th Sivan and the 17 Tammuz check",
-          oneLine: "R. Yosi HaGalili says Torah was given on 6 Sivan; R. Akiva says 7 Sivan. R. Akiva's count reaches exactly 40 days ending on 17 Tammuz directly; R. Yosi HaGalili's reaches the same date only by folding the six sequestering days into the 40 rather than counting them beforehand.",
-          shortSummary: "A baraita records two views on when Torah was given (an anonymous view: 6 Sivan; Rabbi Yosi: 7 Sivan); the Gemara reports R. Yosi HaGalili sides with the first and R. Akiva with Rabbi Yosi's. This has an arithmetic consequence: R. Akiva's reckoning yields exactly 40 full days ending on 17 Tammuz, the traditional date the tablets were shattered, directly. R. Yosi HaGalili reaches 17 Tammuz too, but only by counting the six preparatory days as part of the 40 rather than in addition to them. The sugya then cites the verse's phrasing, together with Israel's presence, in 'vayikra el Moshe, Moshe... ve-chol Yisrael omdin' as support for R. Elazar's reading that the public call was meant to honor Moses.",
-          whats: "The Gemara asks which position - R. Yosi HaGalili's 6th Sivan or R. Akiva's 7th Sivan - is consistent with the tradition that Moses shattered the tablets on 17 Tammuz. A baraita first states two unattributed views: an anonymous first view holds Torah was given on the 6th of Sivan; Rabbi Yosi (a different sage from Rabbi Yosi HaGalili) holds the 7th. The Gemara then reports that R. Yosi HaGalili sides with the anonymous view and R. Akiva sides with Rabbi Yosi's. R. Akiva's resulting count: Torah given on 7 Sivan. Six days of Sivan had already passed, and Moses ascended on the 7th. Remaining days in Sivan: 24 (days 7-30, counting the 7th itself as the first of the forty). Plus 16 days in Tammuz (1-16) = 40 days. He descends into the 17th = 17 Tammuz. This works perfectly. R. Yosi HaGalili's count: Torah given on 6 Sivan, then Moses sequestered for 6 more days, ascending later in Sivan. Counted straightforwardly, his sequence would not reach the tablets' breaking until 23 Tammuz - past the 40-day mark relative to 17 Tammuz. R. Yosi HaGalili resolves this by folding the six sequestering days into the 40 (rather than adding them beforehand), which brings his count to 17 Tammuz as well. The sugya then cites the verse's phrasing and 'all Israel were standing' as support for R. Elazar's reading that the public call was meant to honor Moses - not that all Israel heard the voice itself.",
-          hint: "The calendar arithmetic is not just a puzzle - it shows how each position reaches the fixed date of 17 Tammuz. How does R. Akiva's count work directly, and how are R. Yosi HaGalili's six preparation days counted?"
+          title: "Sixth or seventh of the month and the forty days to 17 Tammuz",
+          oneLine: "R. Yosi HaGalili follows the first tanna (the Torah was given on the sixth of the month) and R. Akiva follows R. Yosi (the seventh). R. Akiva's count reaches the breaking of the tablets on 17 Tammuz; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty on the mountain include the six.",
+          shortSummary: "The Gemara asks what R. Yosi HaGalili and R. Akiva disagree about and ties it to a baraita: the first tanna says the Torah was given on the sixth of the month; R. Yosi says on the seventh. The text then explains the ascent on each view: on the sixth view Moses went up on the seventh; on the seventh view, given on the seventh and he went up on the seventh. R. Yosi HaGalili follows the first tanna, so the six days of cloud covered Moses after the Ten Commandments and the seventh-day call was to receive the rest of the Torah; had the passage begun from Rosh Chodesh, the seventh-day call could not be for the Ten Commandments, which were received on the sixth. R. Akiva follows R. Yosi. For R. Akiva, 24 days of Sivan and 16 of Tammuz complete the forty days, and on 17 Tammuz Moses came down and broke the tablets. For R. Yosi HaGalili, six days of separation and forty on the mountain would leave the tablets unbroken until 23 Tammuz; he answers that the forty include the six.",
+          whats: "The Gemara asks: about what do R. Yosi HaGalili and R. Akiva disagree? About the dispute of the tannaim in a baraita: the first tanna says the Torah was given to Israel on the sixth of the month; R. Yosi says on the seventh. The one who says the sixth holds it was given on the sixth and Moses went up on the seventh; the one who says the seventh holds it was given on the seventh and he went up on the seventh, as it is written 'and He called to Moses on the seventh day.' R. Yosi HaGalili holds like the first tanna, therefore the passage 'the glory of the Lord abode on Mount Sinai and the cloud covered him six days' was an event after the Ten Commandments: the cloud covered Moses, and 'He called to Moses on the seventh day' was to receive the rest of the Torah. For if 'the glory abode' were from Rosh Chodesh, with the cloud covering the mountain and the seventh-day call being to receive the Ten Commandments, they had already received them on the sixth, and the cloud had departed from the sixth. R. Akiva holds like R. Yosi that the Torah was given on the seventh of the month; Rashi explains that the seventh day is therefore the seventh of the month. Granted according to R. Akiva, it works out that the tablets were broken on 17 Tammuz: 24 days of Sivan and 16 of Tammuz complete the forty days he was on the mountain, and on 17 Tammuz he came down and broke the tablets (Rashi: six days of Sivan had passed and he went up on the seventh). But according to R. Yosi HaGalili, who says six days of separation and forty of the mountain, the tablets would not have been broken until 23 Tammuz. R. Yosi HaGalili can answer: the forty of the mountain are together with the six of separation.",
+          hint: "How does each dating of the giving of the Torah account for the tablets being broken on 17 Tammuz?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara use the 17 Tammuz tablet-shattering date as a test for the Sinai calendar dispute?",
-          coreTension: "R. Yosi HaGalili and R. Akiva disagree by one day on when Torah was given. The dispute seems trivial - until you realize the 40-day count on the mountain must end on 17 Tammuz. That external fixed point turns the calendar dispute into a testable claim.",
-          coreMove: "Use the 17 Tammuz tradition (when the tablets were shattered - a fixed and well-known date) as a calendar check. Count backward 40 days. Whichever opinion produces 40 days ending exactly on 17 Tammuz wins the arithmetic argument.",
-          resolution: "R. Akiva's count works: 7 Sivan + 24 days remaining in Sivan + 16 days of Tammuz = exactly 40 days, arriving at 17 Tammuz. R. Yosi HaGalili's count only works if the 6 preparation days are included within the 40.",
+          learnerQuestion: "How does the date of 17 Tammuz, when the tablets were broken, bear on the dispute over whether the Torah was given on the sixth or the seventh of the month?",
+          coreTension: "R. Yosi HaGalili and R. Akiva follow the two sides of a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month. The Gemara checks each against the tablets being broken on 17 Tammuz after forty days on the mountain.",
+          coreMove: "The Gemara ties each tanna to one side of the baraita, then counts: for R. Akiva, 24 days of Sivan and 16 of Tammuz complete forty, and the tablets were broken on 17 Tammuz. For R. Yosi HaGalili, adding six days of separation before the forty would reach 23 Tammuz, so the Gemara answers on his behalf that the forty include the six.",
+          resolution: "R. Akiva's dating reaches 17 Tammuz directly. R. Yosi HaGalili's dating reaches it once the forty days on the mountain are counted together with the six days of separation.",
           takeaway: {
-            type: "derivation_principle",
-            text: "A tannaitic dispute can be tested against a fixed historical date. If only one opinion is arithmetically consistent with a known tradition (17 Tammuz), that is evidence - though not proof - in its favor. The losing opinion must then account for the discrepancy."
+            type: "logical_principle",
+            text: "For R. Akiva, 24 days of Sivan and 16 of Tammuz complete the forty days on the mountain, ending with the tablets broken on 17 Tammuz; for R. Yosi HaGalili, the forty days on the mountain include the six days of separation, since otherwise the tablets would not have been broken until 23 Tammuz."
           },
           reasoningPattern: {
             id: "calendar_arithmetic_proof",
             category: "logical",
-            notes: "Use a fixed external date as a constraint on an otherwise underdetermined dispute. One count reaches it directly, while the other is reconciled by specifying which days belong within the forty."
+            notes: "The Gemara checks each dating against the date the tablets were broken, 17 Tammuz. One count reaches it directly; the other is reconciled by stating that the six days of separation fall within the forty."
           },
-          ahaMoment: "The 40-day count is not just a nice round number - it is a constraint that the calendar must satisfy. R. Akiva's 7 Sivan starting point produces 24 + 16 = 40 exactly. R. Yosi HaGalili's 6 Sivan starting point overshoots or undershoots unless he folds the preparation days into the count.",
-          learningBlocker: "Students may not see why the 17 Tammuz date matters. It functions like carbon dating: an external fixed point against which competing chronologies are tested.",
-          memoryAnchor: "R. Akiva's math: 7 Sivan up + 24 days left in Sivan + 16 in Tammuz = 40 on the dot, landing on 17 Tammuz when the tablets broke. R. Yosi HaGalili's math only works if he borrows from the preparation days."
+          ahaMoment: "The arithmetic is spelled out on the page: 24 days of Sivan plus 16 of Tammuz make forty, and Moses came down on 17 Tammuz. Put six days of separation before the forty and the breaking moves to 23 Tammuz, which is why the answer for R. Yosi HaGalili counts the six within the forty.",
+          learningBlocker: "A learner may not see why 17 Tammuz matters. The Gemara takes it as the day Moses came down and broke the tablets after forty days on the mountain, so each dating has to reach it.",
+          memoryAnchor: "R. Akiva: up on 7 Sivan, 24 days of Sivan + 16 of Tammuz = 40, down and the tablets broken on 17 Tammuz. R. Yosi HaGalili: 6 + 40 would be 23 Tammuz, so the 6 are inside the 40."
         },
         lines: [
           { id: "yoma-004b-l10", kind: "gemara", he: "בְּמַאי\nקָא מִיפַּלְגִי רַבִּי יוֹסֵי הַגְּלִילִי וְרַבִּי עֲקִיבָא? בִּפְלוּגְתָּא\nדְּהָנֵי תַּנָּאֵי, דְּתַנְיָא: בְּשִׁשָּׁה בַּחוֹדֶשׁ נִיתְּנָה\nתּוֹרָה לְיִשְׂרָאֵל, רַבִּי יוֹסֵי אוֹמֵר: בְּשִׁבְעָה בּוֹ. מַאן דְּאָמַר בְּשִׁשָּׁה: בְּשִׁשָּׁה\nנִיתְּנָה, וּבְשִׁבְעָה עָלָה (דִּכְתִיב: ״וַיִּקְרָא אֶל מֹשֶׁה בַּיּוֹם הַשְּׁבִיעִי״). מַאן דְּאָמַר\nבְּשִׁבְעָה: בְּשִׁבְעָה נִיתְּנָה, וּבְשִׁבְעָה עָלָה, [דִּכְתִיב: ״וַיִּקְרָא אֶל מֹשֶׁה בַּיּוֹם\nהַשְּׁבִיעִי״].",
@@ -7839,73 +7838,103 @@ const DAF_CONTENT = {
             type: "question",
             label: "What do R. Yosi HaGalili and R. Akiva disagree about?",
             speaker: "Gemara",
-            text: "The Gemara asks what R. Yosi HaGalili and R. Akiva actually disagree about: a baraita states two views - an anonymous first view holds Torah was given on the 6th of Sivan; Rabbi Yosi (a different sage from Rabbi Yosi HaGalili) holds the 7th. The Gemara then reports that Rabbi Yosi HaGalili sides with the anonymous view (6th) and Rabbi Akiva sides with Rabbi Yosi's view (7th). The sugya will test this one-day difference against the fixed tradition that the tablets were shattered on 17 Tammuz, 40 days later.",
+            text: "The Gemara asks what R. Yosi HaGalili and R. Akiva disagree about, and answers that they disagree in the dispute of these tannaim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l10",
                 vilnaLine: 10,
-                note: "Introduces the 6th-vs-7th-Sivan dispute that the 17 Tammuz check will test"
+                note: "The question and the link to the tannaitic dispute"
               }
             ]
           },
           {
             id: "step-02",
-            type: "proof",
-            label: "R. Akiva's count works: 24 + 16 = 40",
-            speaker: "Gemara",
-            text: "According to R. Akiva: Torah given on 7 Sivan; six days of Sivan had already passed, and Moses ascended on the 7th. 24 days remain in Sivan (days 7-30, counting the 7th itself as the first of the forty). 16 days of Tammuz (1-16). Total: 40 full days. He descends on 17 Tammuz. This matches the tradition perfectly.",
+            type: "dispute",
+            label: "Baraita: the Torah was given on the sixth of the month, or on the seventh",
+            speaker: "Baraita, then Gemara",
+            text: "Baraita: on the sixth of the month the Torah was given to Israel; R. Yosi says on the seventh. The text then explains the day Moses went up on each view: according to the one who says the sixth, it was given on the sixth and Moses went up on the seventh; according to the one who says the seventh, it was given on the seventh and he went up on the seventh, as it is written 'and He called to Moses on the seventh day.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l21",
-                vilnaLine: 22,
-                note: "R. Akiva's arithmetic: 24 + 16 = 40, ending 17 Tammuz"
+                lineId: "yoma-004b-l10",
+                vilnaLine: 12,
+                note: "The baraita's dispute: sixth or seventh"
               }
             ]
           },
           {
             id: "step-03",
-            type: "challenge",
-            label: "R. Yosi HaGalili's count doesn't reach 17 Tammuz",
+            type: "explanation",
+            label: "R. Yosi HaGalili follows the first tanna: the six days of cloud came after the Ten Commandments",
             speaker: "Gemara",
-            text: "According to R. Yosi HaGalili: Torah was given on 6 Sivan. Moses sequestered 6 more days, ascending on 13 Sivan. Counted straightforwardly, this reaches only 23 Tammuz for the 40th day - not 17 Tammuz - unless the 6 preparation days are folded into the count.",
+            text: "R. Yosi HaGalili holds like the first tanna, who says the Torah was given on the sixth; therefore 'the glory of the Lord abode... and the cloud covered him six days' was after the Ten Commandments: the cloud covered Moses, and the seventh-day call was to receive the rest of the Torah. For if 'the glory abode' were from Rosh Chodesh and the seventh-day call were to receive the Ten Commandments, they had already received them on the sixth, and the cloud had departed from the sixth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l25",
-                vilnaLine: 25,
-                note: "R. Yosi HaGalili's arithmetic problem"
+                lineId: "yoma-004b-l16",
+                vilnaLine: 16,
+                note: "R. Yosi HaGalili follows the first tanna"
               }
             ]
           },
           {
             id: "step-04",
-            type: "resolution",
-            label: "R. Yosi HaGalili includes the preparation days within the 40",
+            type: "position",
+            label: "R. Akiva follows R. Yosi: the seventh of the month",
             speaker: "Gemara",
-            text: "R. Yosi HaGalili's count only works if the 6 sequestering days are included within the 40 days Moses spent on the mountain - they are not prior to the 40 but part of them.",
+            text: "R. Akiva holds like R. Yosi, who says the Torah was given to Israel on the seventh of the month. Rashi explains that the seventh day is therefore the seventh of the month.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l25",
-                vilnaLine: 25,
-                note: "R. Yosi HaGalili's resolution: sequestering days are inside the 40"
+                lineId: "yoma-004b-l21",
+                vilnaLine: 21,
+                note: "R. Akiva follows R. Yosi"
               }
             ]
           },
           {
             id: "step-05",
             type: "proof",
-            label: "Public calling honored Moses - R. Elazar's view confirmed",
+            label: "R. Akiva's count: 24 days of Sivan + 16 of Tammuz = 40, tablets broken on 17 Tammuz",
             speaker: "Gemara",
-            text: "The master recalls: 'Vayikra el Moshe, Moshe, ve-chol Yisrael omdin' - the verse's phrasing, together with Israel's presence nearby. This supports R. Elazar's reading: the context of a public calling before Israel shows the verse's purpose was only to give Moses public honor, not that Israel heard the content of what was said.",
+            text: "Granted according to R. Akiva, it works out that the tablets were broken on 17 Tammuz: 24 days of Sivan and 16 of Tammuz complete the forty days that he was on the mountain, and on 17 Tammuz he came down and broke the tablets. Rashi explains the 24 days: six days of Sivan had passed, and he went up on the seventh.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l27",
-                vilnaLine: 27,
-                note: "Public call as honor to Moses"
+                lineId: "yoma-004b-l21",
+                vilnaLine: 22,
+                note: "R. Akiva's arithmetic: 24 + 16 = 40, 17 Tammuz"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "challenge",
+            label: "For R. Yosi HaGalili, six plus forty would reach 23 Tammuz",
+            speaker: "Gemara",
+            text: "But according to R. Yosi HaGalili, who says six days of separation and forty of the mountain, the tablets would not have been broken until 23 Tammuz.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004b-l25",
+                vilnaLine: 25,
+                note: "R. Yosi HaGalili's count reaches 23 Tammuz"
+              }
+            ]
+          },
+          {
+            id: "step-07",
+            type: "resolution",
+            label: "The forty days on the mountain include the six days of separation",
+            speaker: "Gemara (answering for R. Yosi HaGalili)",
+            text: "R. Yosi HaGalili can say to you: the forty of the mountain are together with the six of separation.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004b-l25",
+                vilnaLine: 26,
+                note: "The six are within the forty"
               }
             ]
           }
@@ -7927,9 +7956,9 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The 6th vs. 7th Sivan dispute is a minor detail with no consequences.",
-            correction: "The one-day difference determines whether a 40-day count lands on 17 Tammuz (when tablets were shattered) directly or only by folding the six preparation days into the count. R. Akiva's 7 Sivan count reaches 17 Tammuz directly; R. Yosi HaGalili's 6 Sivan count only reaches it once those days are counted as part of the 40. The dispute has a testable arithmetic consequence either way.",
-            correctedByStepId: "step-02"
+            misconception: "The sixth-or-seventh dispute is a minor detail with no consequences.",
+            correction: "The one-day difference determines whether the forty-day count reaches 17 Tammuz directly or only when the six days of separation are counted within the forty. R. Akiva's seventh-of-Sivan count reaches 17 Tammuz directly; for R. Yosi HaGalili, six plus forty would reach 23 Tammuz, so the Gemara answers that the forty include the six.",
+            correctedByStepId: "step-07"
           }
         ],
         relatedSugyot: [
@@ -7938,20 +7967,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Calendar timeline: Sivan 1-30 and Tammuz 1-17, with R. Akiva's count marked (day 7 start, 24 remaining, +16 = 40, hits 17 Tammuz) vs. R. Yosi HaGalili's count (day 6 start, different endpoint)",
-            role: "anchor",
-            priority: 1
+            item: "Calendar timeline of Sivan and Tammuz: R. Akiva's count (from the seventh of Sivan, 24 days of Sivan plus 16 of Tammuz = 40, Moses comes down on 17 Tammuz) beside R. Yosi HaGalili's count (six days of separation plus forty would reach 23 Tammuz; answered by counting the six within the forty)"
           },
           {
-            item: "Shattered tablets icon on 17 Tammuz as the fixed anchor point from which the arithmetic works backward",
-            role: "sequence",
-            priority: 2
+            item: "Broken-tablets marker on 17 Tammuz as the date each count must reach"
           }
         ],
         quizSeeds: [
           {
-            question: "How does R. Akiva's calendar work out to 40 complete days ending on 17 Tammuz?",
-            answer: "Torah was given on 7 Sivan; six days of Sivan had already passed, and Moses ascended the same day. 24 days remained in Sivan (days 7-30, counting the 7th itself as the first of the forty). Plus 16 days in Tammuz (1-16) = 40 full days. Moses descended on 17 Tammuz - the day the tablets were shattered.",
+            question: "How does R. Akiva's dating reach the breaking of the tablets on 17 Tammuz?",
+            answer: "The Torah was given on the seventh of the month and Moses went up that day. 24 days of Sivan and 16 of Tammuz complete the forty days on the mountain, and on 17 Tammuz he came down and broke the tablets. Rashi explains the 24 days: six days of Sivan had passed and he went up on the seventh.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -7961,13 +7986,13 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How does R. Yosi HaGalili reconcile his position with the 17 Tammuz tradition?",
-            answer: "He must include the 6 sequestering days within the 40-day count. The preparation days are not prior to the 40 - they are part of it. Only by counting from the beginning of the preparation period does his arithmetic reach 17 Tammuz.",
+            question: "How does R. Yosi HaGalili reconcile his position with the tablets being broken on 17 Tammuz?",
+            answer: "The Gemara answers for him that the forty days on the mountain are counted together with the six days of separation. Counted separately, six plus forty would leave the tablets unbroken until 23 Tammuz.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l25",
-                vilnaLine: 25
+                vilnaLine: 26
               }
             ]
           }
@@ -7979,8 +8004,7 @@ const DAF_CONTENT = {
           "matan-torah-date",
           "17-tammuz-luchot",
           "calendar-arithmetic",
-          "sixth-vs-seventh-sivan",
-          "public-calling"
+          "sixth-vs-seventh-sivan"
         ],
         review: {
           learning: "ai_generated",
@@ -7997,33 +8021,33 @@ const DAF_CONTENT = {
         lineRange: {
           startLineId: "yoma-004b-l29",
           endLineId: "yoma-004b-l36",
-          startVilnaLine: 29,
-          endVilnaLine: 40
+          startVilnaLine: 27,
+          endVilnaLine: 41
         },
         display: {
-          title: "Public vs. private voice; Moses enters the cloud; calling before speaking; 'lemor' as confidentiality",
-          oneLine: "Two independent answers resolve Sinai's public voice vs. the Tent's private voice: either the difference is Sinai vs. the Tent (location), or between the call and the speech itself (content) - not a single combined answer. Moses entered the cloud either because God pulled him in (R. Elazar) or, per a gezerah shavah from the sea-parting, by walking through an opening. The verse 'vayikra vayedaber' teaches: always announce yourself before speaking. The word 'lemor' teaches that what you are told may not be repeated until you are given permission.",
-          shortSummary: "A contradiction between Sinai (public voice) and the Tent of Meeting (private voice only Moses heard) is resolved two independent ways: either the difference is Sinai vs. the Tent, or the difference is between the call and the speech itself. A second contradiction asks how Moses entered the cloud when Exodus says he could not enter the Tent because the cloud rested on it. Two answers are given: R. Elazar says God grabbed him into the cloud; the school of R. Yishmael derives via a gezerah shavah from the sea-parting that 'betoch' means passage through, not immersion. Two practical rules follow from the opening verse: 'vayikra el Moshe vayedaber' teaches you should always call before speaking; the word 'lemor' teaches that what is told to you may not be repeated until the teller gives permission.",
-          whats: "The Gemara faces a textual contradiction: at Sinai the call was public, but at the Tent of Meeting the verse says the voice was heard 'by him alone' (kol lo, Moses heard but Israel did not). The Gemara gives two independent resolutions, either of which removes the contradiction: (1) the difference is between the two settings - at Sinai it was public, at the Tent it was private; or (2) if you prefer, the difference is between the call and the speech - the calling itself, not just the content, is what differs. A second problem contrasts Exodus 40, where Moses could not enter the Tent of Meeting because the cloud rested on it, with Exodus 24, where Moses entered the cloud. How could he enter the cloud? Two answers are given: R. Elazar (via R. Zerika) says God reached out and brought Moses into the cloud. The school of R. Yishmael instead derives from a gezerah shavah with the sea crossing - 'betoch' means a path through (as Israel walked betoch the sea, through a dry channel), not literal immersion - that Moses likewise walked through an opening in the cloud. The verse 'vayikra el Moshe vayedaber Hashem' teaches derekh eretz: one should always call someone to attention before speaking to them. Finally, the word 'lemor' at the end of this communication is read to mean that a person who tells you something puts you under a prohibition to repeat it until they explicitly tell you 'go and say it.'",
-          hint: "The Gemara resolves the same contradiction two independent ways rather than picking one - what does that tell you about how the sugya treats 'lo kashya, ha... ha...' answers? And the 'lemor' derivation yields a real behavioral norm from what looks like a technical closing word - what does that say about the relationship between a verse's plain sense and its legal derivation?"
+          title: "Moses and all Israel standing, yet a voice to him alone; Moses brought into the cloud; calling before speaking; 'lemor'",
+          oneLine: "The baraita's 'He called to Moses' - Moses and all Israel were standing - supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection: 'a voice to him, a voice unto him' - Moses heard and all Israel did not. Answer: one is at Sinai and one at the Tent of Meeting, or alternatively, one is the calling and one is the speaking. A contradiction between verses (Moses could not enter the Tent because the cloud dwelt on it, yet Moses came into the cloud) teaches that the Holy One took hold of Moses and brought him into the cloud; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. 'He called... and spoke' teaches that a person should not say something to another unless he calls him, supporting R. Chanina. From 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until told 'go, say it.'",
+          shortSummary: "The Master's statement in the baraita, that when He called to Moses, Moses and all Israel were standing, supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection is raised from 'a voice to him, a voice unto him': Moses heard and all Israel did not hear. Two answers are given: the standing of all Israel refers to Sinai and the voice to him alone to the Tent of Meeting, or the standing of all Israel refers to the calling and the voice to him alone to the speaking. Next, R. Zerika raised a contradiction between verses before R. Elazar (some say R. Zerika reported that R. Elazar raised it): it is written 'Moses could not come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'Moses came into the midst of the cloud.' This teaches that the Holy One took hold of Moses and brought him into the cloud. The school of R. Yishmael taught that 'into the midst' here matches 'the children of Israel came into the midst of the sea,' where there was a path, as the water was a wall for them; so here too there was a path. From 'He called to Moses and spoke,' the Torah teaches etiquette: a person should not say something to another unless he calls him, which supports R. Chanina. Finally Rabba (the printed text adds a parenthetical alternative chain of names) derives from 'lemor' that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'",
+          whats: "The Master said in the baraita: 'And He called to Moses' - Moses and all Israel were standing. This supports R. Elazar, who said: 'And He called to Moses' - Moses and all Israel were standing, and the verse came only to give honor to Moses. An objection is raised: 'a voice to him, a voice unto him' - Moses heard and all Israel did not hear. Rashi explains that this refers to the verse about Moses coming into the Tent of Meeting and hearing the voice speaking unto him: the verse says 'unto him' to teach that the voice was drawn to him alone, and once the Mishkan was erected the voice was not heard by Israel. The Gemara answers: no difficulty, this (all Israel standing) is at Sinai and this (Moses alone hearing) is at the Tent of Meeting; and if you wish, say: no difficulty, this is the calling and this is the speaking. These are two alternative answers. R. Zerika raised a contradiction between verses before R. Elazar, and some say R. Zerika said that R. Elazar raised it: it is written 'And Moses was not able to come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'And Moses came into the midst of the cloud.' This teaches that the Holy One, blessed be He, took hold of Moses and brought him into the cloud. The school of R. Yishmael taught: 'into the midst' is stated here, and 'into the midst' is stated there, 'and the children of Israel came into the midst of the sea'; just as there it was a path, as it is written 'and the water was a wall for them,' so here too it was a path. 'And He called to Moses and spoke': why does the verse put calling before speaking? The Torah teaches etiquette, that a person should not say something to another unless he calls him. This supports R. Chanina, who said the same. On 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said, 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains: 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
+          hint: "How do the two answers reconcile 'Moses and all Israel were standing' with 'Moses heard and all Israel did not hear,' and what is derived from 'He called... and spoke' and from 'lemor'?"
         },
         learning: {
-          learnerQuestion: "How can the same voice be both public (at Sinai) and private (at the Tent)? Weren't both cases God speaking to Moses?",
-          coreTension: "The Torah says the voice at the Tent was heard only by Moses - but at Sinai the call was public. Both involve God speaking to Moses. How can the same divine communication function differently?",
-          coreMove: "The Gemara offers two independent, alternative resolutions rather than one combined answer: either the difference is the setting (Sinai vs. the Tent), or the difference is which part of the communication is meant (the call vs. the speech). Either alone removes the contradiction.",
-          resolution: "Two independent answers are given. First: Sinai required public witness to honor Moses, while the ongoing Tent of Meeting communications were private by design - a setting-based distinction. Second (an alternative, not an addition): the calling itself differed in publicity from the speaking that followed - a content-based distinction. The Gemara does not combine these into one claim.",
+          learnerQuestion: "How can the baraita say that Moses and all Israel were standing when He called to Moses, if 'a voice to him, a voice unto him' shows that only Moses heard, and how could Moses come into the cloud?",
+          coreTension: "The baraita and R. Elazar say Moses and all Israel were standing when He called to Moses; the objection from 'a voice to him, a voice unto him' says Moses heard and all Israel did not. A second contradiction: one verse says Moses could not come into the Tent of Meeting because the cloud dwelt on it, and another says Moses came into the midst of the cloud.",
+          coreMove: "The Gemara offers two alternative answers to the objection: either all Israel standing was at Sinai and the voice to Moses alone was at the Tent of Meeting, or all Israel standing was at the calling and the voice to Moses alone was at the speaking. The cloud contradiction is resolved by the Holy One taking hold of Moses and bringing him in, and the school of R. Yishmael reads 'into the midst' as a path.",
+          resolution: "The support for R. Elazar stands with two alternative answers to the objection: all Israel stood at Sinai and the voice to Moses alone was at the Tent of Meeting, or all Israel stood at the calling and the voice to Moses alone was at the speaking. Moses came into the cloud because the Holy One took hold of him and brought him in; the school of R. Yishmael taught that there was a path, as in the sea. The sugya then derives calling before speaking, and from 'lemor' that repeating what one was told requires permission.",
           takeaway: {
             type: "legal_principle",
-            text: "Two practical norms are derived from the Leviticus verse: (1) always call someone's attention before speaking to them (derekh eretz, from 'vayikra vayedaber'); (2) a person who tells you something puts you under a prohibition to repeat it until they explicitly permit it (from the word 'lemor')."
+            text: "From 'He called to Moses and spoke' the Torah teaches etiquette: a person should not say something to another unless he calls him, as R. Chanina also said. From 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'"
           },
           reasoningPattern: {
             id: "distinction_and_derivation",
             category: "hermeneutical",
-            notes: "The sugya resolves a contradiction with two independent 'lo kashya' answers (setting-based and content-based), then separately derives two independent behavioral norms from close reading of the same verse."
+            notes: "The sugya notes a support for R. Elazar, answers an objection to it with two alternative 'no difficulty' distinctions, resolves a contradiction between verses, and derives two norms from the wording 'He called to Moses and spoke... lemor.'"
           },
-          ahaMoment: "The 'lemor' derivation flips the word's apparent function: rather than a plain instruction to transmit the message, the Gemara reads it as establishing that transmission requires explicit permission first. This transforms a routine closing word into a principle of information ethics - you are the temporary custodian of what you hear, not its owner.",
-          learningBlocker: "Students may read 'lemor' as simply 'say it' (its plain sense) and miss that the Gemara derives a permission-based restriction from it, or may assume the Gemara's two answers to the public/private contradiction combine into one claim when they are independent alternatives.",
-          memoryAnchor: "Vayikra then vayedaber: call first, speak second. Always announce yourself. And 'lemor': what you heard belongs to the teller until they say 'go and say it.'"
+          ahaMoment: "Rashi reads 'lemor' as 'lo emor', 'do not say': the word that introduces a message is read as withholding permission to repeat it until the speaker grants it.",
+          learningBlocker: "A learner may read 'lemor' only as 'saying' and miss that Rabba (the printed text adds a parenthetical alternative chain of names) derives from it that repeating requires permission. A learner may also merge the two answers to the objection into one claim, when the Gemara offers them as alternatives ('and if you wish, say').",
+          memoryAnchor: "Vayikra, then vayedaber: call first, then speak. 'Lemor' - Rashi: lo emor, do not say, until told 'go, say it.'"
         },
         lines: [
           { id: "yoma-004b-l29", kind: "gemara", he: "מֵיתִיבִי: ״קוֹל לוֹ״, ״קוֹל אֵלָיו״ — מֹשֶׁה\nשָׁמַע וְכׇל יִשְׂרָאֵל לֹא שָׁמְעוּ! לָא קַשְׁיָא: הָא — בְּסִינַי, הָא — בְּאֹהֶל מוֹעֵד. וְאִי בָּעֵית\nאֵימָא, לָא קַשְׁיָא: הָא — בִּקְרִיאָה, הָא — בְּדִבּוּר.",
@@ -8042,91 +8066,127 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "challenge",
-            label: "Contradiction: public at Sinai, private at the Tent",
+            type: "support",
+            label: "The baraita's 'Moses and all Israel were standing' supports R. Elazar",
             speaker: "Gemara",
-            text: "'Vayikra el Moshe, Moshe, ve-khol Yisrael omdin' - Moses was called publicly at Sinai while all Israel stood present. But at the Tent the verse says 'kol lo' - the voice went to him alone, not heard by Israel. How can the same divine voice be public in one place and private in another?",
+            text: "The Master said in the baraita: 'And He called to Moses' - Moses and all Israel were standing. This supports R. Elazar, who said: 'And He called to Moses' - Moses and all Israel were standing, and the verse came only to give honor to Moses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l29",
-                vilnaLine: 29,
-                note: "Contradiction between public Sinai call and private Tent voice"
+                lineId: "yoma-004b-l27",
+                vilnaLine: 27,
+                note: "Amar Mar: the baraita's statement"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004b-l27",
+                vilnaLine: 28,
+                note: "Support for R. Elazar"
               }
             ]
           },
           {
             id: "step-02",
-            type: "resolution",
-            label: "Two independent resolutions: setting-based, or call-vs-speech-based",
+            type: "objection",
+            label: "Objection: 'a voice to him, a voice unto him' - Moses heard, all Israel did not",
             speaker: "Gemara",
-            text: "The Gemara gives two independent answers, either of which removes the contradiction on its own. First: this (private) is at the Tent, this (public) is at Sinai - a setting-based distinction. Alternatively (the Gemara's own 've-i ba'it eima'): this is about the calling (kria), this is about the speaking (dibbur) - at Sinai the call itself was public even though speech content could still be private. These are two separate ways to resolve the difficulty, not two parts of one combined claim.",
+            text: "An objection is raised against this: 'a voice to him, a voice unto him' - Moses heard and all Israel did not hear. Rashi explains that this refers to the verse about Moses in the Tent of Meeting hearing the voice speaking unto him: 'unto him' teaches that the voice was drawn to him alone.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l29",
-                vilnaLine: 30,
-                note: "Two independent 'lo kashya' resolutions: location-based and call/speech-based"
+                vilnaLine: 29,
+                note: "The objection: Moses heard, Israel did not"
               }
             ]
           },
           {
             id: "step-03",
-            type: "question",
-            label: "How could Moses enter the cloud when the cloud blocked entry to the Tent?",
+            type: "resolution",
+            label: "Two alternative answers: Sinai vs. the Tent of Meeting, or calling vs. speaking",
             speaker: "Gemara",
-            text: "Exodus 40 says Moses could not enter the Tent because the cloud rested on it, while Exodus 24 says Moses entered the cloud. How could he enter the cloud?",
+            text: "No difficulty: this (Moses and all Israel standing) is at Sinai and this (Moses heard and all Israel did not) is at the Tent of Meeting. And if you wish, say: no difficulty, this is the calling and this is the speaking. These are two separate ways to resolve the difficulty, not two parts of one claim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l31",
-                vilnaLine: 31,
-                note: "Contradiction: Moses blocked from Tent yet speaks with God there"
+                lineId: "yoma-004b-l29",
+                vilnaLine: 30,
+                note: "Two alternative 'no difficulty' answers"
               }
             ]
           },
           {
             id: "step-04",
-            type: "answer",
-            label: "Two independent answers: R. Elazar's forcible entry vs. the school of R. Yishmael's gezerah shavah",
-            speaker: "R. Elazar / School of R. Yishmael",
-            text: "Two independent answers are given. R. Elazar (via R. Zerika): God brought Moses into the cloud. Separately, the school of R. Yishmael derives via a gezerah shavah: just as Israel walked 'betoch' the sea through a dry path (not submerged in water), 'betoch' the cloud means Moses walked through an opening in it, not immersed within it.",
+            type: "contradiction",
+            label: "Contradiction: Moses could not come into the Tent because of the cloud, yet came into the cloud",
+            speaker: "R. Zerika / R. Elazar",
+            text: "R. Zerika raised a contradiction between verses before R. Elazar, and some say R. Zerika said that R. Elazar raised it: it is written 'And Moses was not able to come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'And Moses came into the midst of the cloud.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l34",
-                vilnaLine: 34,
-                note: "Two answers to Moses entering the cloud"
+                lineId: "yoma-004b-l31",
+                vilnaLine: 31,
+                note: "The contradiction between the two verses"
               }
             ]
           },
           {
             id: "step-05",
-            type: "derivation",
-            label: "Call before speaking: derekh eretz from 'vayikra vayedaber'",
-            speaker: "Gemara",
-            text: "The verse says 'vayikra el Moshe' (He called to Moses) and then 'vayedaber' (He spoke). Why mention calling before speaking? To teach that one should always call someone's attention - address them by name or signal - before speaking to them. This is proper etiquette (derekh eretz).",
+            type: "answer",
+            label: "The Holy One took hold of Moses and brought him into the cloud",
+            speaker: "R. Zerika / R. Elazar",
+            text: "This teaches that the Holy One, blessed be He, took hold of Moses and brought him into the cloud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l36",
-                vilnaLine: 36,
-                note: "Calling before speaking as a behavioral norm"
+                lineId: "yoma-004b-l31",
+                vilnaLine: 33,
+                note: "Answer to the contradiction"
               }
             ]
           },
           {
             id: "step-06",
             type: "derivation",
-            label: "'Lemor' teaches: a hearer may not repeat what he was told until given explicit permission",
+            label: "School of R. Yishmael: 'into the midst' means a path, as in the sea",
+            speaker: "School of R. Yishmael",
+            text: "'Into the midst' is stated here, and 'into the midst' is stated there: 'and the children of Israel came into the midst of the sea.' Just as there it was a path, as it is written 'and the water was a wall for them,' so here too it was a path.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004b-l34",
+                vilnaLine: 34,
+                note: "Verbal analogy with the sea"
+              }
+            ]
+          },
+          {
+            id: "step-07",
+            type: "derivation",
+            label: "Calling before speaking: etiquette from 'He called... and spoke'",
             speaker: "Gemara",
-            text: "Rabba (the source's bracketed text gives an alternate, textually uncertain attribution) asks: from where do we know that someone who tells another something puts him under a prohibition to repeat it, until he is told 'go and say it'? From the verse: 'And God spoke to him from the Tent of Meeting, lemor' - the word 'lemor' here is read to establish that permission to transmit is required, not assumed.",
+            text: "'And He called to Moses and spoke': why does the verse put calling before speaking? The Torah teaches etiquette: a person should not say something to another unless he calls him. This supports R. Chanina, who said: a person should not say something to another unless he calls him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004b-l36",
+                vilnaLine: 36,
+                note: "Calling before speaking; support for R. Chanina"
+              }
+            ]
+          },
+          {
+            id: "step-08",
+            type: "derivation",
+            label: "'Lemor': one who is told something may not repeat it until told 'go, say it'",
+            speaker: "Rabba",
+            text: "Rabba (the printed text adds a parenthetical alternative chain of names) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said: 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l36",
                 vilnaLine: 39,
-                note: "The source's bracketed alternate attribution and the 'lemor' confidentiality norm"
+                note: "The 'lemor' derivation"
               }
             ]
           }
@@ -8139,51 +8199,48 @@ const DAF_CONTENT = {
           },
           {
             id: "concept.confidentiality_lemor",
-            label: "Lemor as lo emor - information is confidential until permission is granted",
+            label: "Lemor read as lo emor (Rashi): do not repeat until given permission",
             scope: "global"
           }
         ],
         requiresUnderstanding: [
-          "yoma-004b-s02"
+          "yoma-004b-s01"
         ],
         misconceptions: [
           {
-            misconception: "'Lemor' simply means 'say it' - a command to transmit the message to Israel.",
-            correction: "The Gemara derives from the word 'lemor' in this verse that a person who is told something is under a prohibition to repeat it until he is explicitly told 'go and say it.' What you hear from another is theirs to share, not yours, until they give permission.",
-            correctedByStepId: "step-06"
+            misconception: "'Lemor' simply means 'say it' - a command to transmit the message.",
+            correction: "Rabba (the printed text adds a parenthetical alternative chain of names) derives from 'lemor' in this verse that one who is told something is under 'do not say' until he is told 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say the matter unless permission is given.",
+            correctedByStepId: "step-08"
           }
         ],
         relatedSugyot: [
+          "yoma-004b-s01",
           "yoma-004b-s02",
           "yoma-004b-s04"
         ],
         visualizableElements: [
           {
-            item: "Two-path diagram: the same public/private contradiction resolved two independent ways - path A (Sinai vs. Tent, setting-based) and path B (calling vs. speaking, content-based) - shown as alternatives, not combined",
-            role: "contrast",
-            priority: 1
+            item: "Two-path diagram: the baraita's 'Moses and all Israel were standing' against the objection 'Moses heard and all Israel did not hear', answered two alternative ways - path A (Sinai vs. the Tent of Meeting) and path B (the calling vs. the speaking)"
           },
           {
-            item: "Word study: the closing word 'lemor' with an arrow to the derived rule 'do not repeat what you were told until given explicit permission' - showing how the derivation works from the word's role in the verse",
-            role: "aha",
-            priority: 2
+            item: "Word study: 'lemor' with Rashi's reading 'lo emor' and the rule of Rabba (the printed text adds a parenthetical alternative chain of names): do not repeat what you were told until told 'go, say it'"
           }
         ],
         quizSeeds: [
           {
-            question: "How does the Gemara resolve the contradiction between the voice being public at Sinai and private at the Tent of Meeting?",
-            answer: "It gives two independent answers. First: the difference is the setting - at Sinai it was public, at the Tent it was private. Alternatively: the difference is between the kria (call) and the dibbur (speech) - the calling itself, not just the content, is what differed. These are two separate resolutions, not one combined claim.",
+            question: "How does the Gemara answer the objection from 'a voice to him, a voice unto him' (Moses heard and all Israel did not) against the statement that Moses and all Israel were standing?",
+            answer: "With two alternative answers: all Israel standing was at Sinai and the voice to Moses alone was at the Tent of Meeting; or, all Israel standing was at the calling and the voice to Moses alone was at the speaking.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l29",
-                vilnaLine: 29
+                vilnaLine: 30
               }
             ]
           },
           {
-            question: "What behavioral principle is derived from 'lemor' in God's communications with Moses?",
-            answer: "From the word 'lemor,' the Gemara derives that a person who tells you something puts you under a prohibition to repeat it until they explicitly tell you 'go and say it.' Information someone shares with you is not yours to transmit until they give permission.",
+            question: "What is derived from the word 'lemor'?",
+            answer: "Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say it unless permission is given.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8196,13 +8253,14 @@ const DAF_CONTENT = {
         finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [
-          "The two practical norms derived here (call before speaking; lemor = confidentiality) are unusual in that they are derived from divine communication patterns and applied to ordinary human interaction. This treats God's speech acts as models for human etiquette - Torah as a manual for interpersonal behavior, not just law."
+          "The calling-before-speaking teaching appears twice on the page: as what the Torah teaches from 'He called... and spoke', and as R. Chanina's own statement, which the Gemara says it supports."
         ],
         topicTags: [
+          "support-for-rabbi-elazar",
           "calling-before-speaking",
           "lemor-confidentiality",
           "moshe-enters-cloud",
-          "public-vs-private-voice",
+          "voice-to-moses-alone",
           "derekh-eretz"
         ],
         review: {
@@ -8224,29 +8282,29 @@ const DAF_CONTENT = {
           endVilnaLine: 47
         },
         display: {
-          title: "R. Yochanan identified as the strict position on inauguration invalidation",
-          oneLine: "An earlier exchange between Reish Lakish and R. Yochanan (unrefuted, so treated as conceded) established that inauguration requirements can invalidate. The Gemara then cites a separately-transmitted R. Yochanan/R. Chanina dispute over the scope of that rule, and uses the earlier exchange to identify R. Yochanan as the strict opinion - so, by elimination, R. Chanina holds the narrower one. The page closes with an open question about their practical differences.",
-          shortSummary: "The Gemara recalls that an earlier exchange - Reish Lakish's challenge to R. Yochanan, which R. Yochanan did not refute - already established that inauguration requirements can invalidate the service. Separately, a dispute is cited between R. Yochanan and R. Chanina: one holds all written inauguration requirements invalidate; the other holds only requirements that also invalidate ongoing service invalidate. Because R. Yochanan's earlier silence matches the strict view, the Gemara concludes he holds it - and, by elimination, R. Chanina holds the narrower one. The sugya closes by asking what their practical disagreements actually are - a question left open, continuing into 5a.",
-          whats: "The Gemara opens by recalling that 'it follows that both of them' - Reish Lakish and R. Yochanan, from an earlier exchange - hold that the inauguration passage's written requirements can invalidate the service; this follows because Reish Lakish's challenge assumed it and R. Yochanan did not object. Separately, the Gemara cites a transmitted dispute: R. Yochanan and R. Chanina disagreed about this same question - one held that everything written concerning the inauguration invalidates; the other held that only something that also invalidates ongoing service in later generations invalidates the inauguration. The two positions are not yet attributed by name. The Gemara then concludes: it must be R. Yochanan who holds the strict view, since that is exactly the position Reish Lakish assumed he held earlier, and R. Yochanan did not respond to challenge it at all. By elimination, R. Chanina holds the narrower position. The page ends with the question: in concrete cases, what exactly do they disagree about? - left open, continuing to 5a.",
-          hint: "The word 'both of them' at the start of this passage refers back to an earlier exchange - not to R. Yochanan and R. Chanina. Once you separate that recap from the actual R. Yochanan/R. Chanina dispute, how does the Gemara use the first to solve the second?"
+          title: "R. Yochanan identified as holding that everything written in the inauguration is indispensable",
+          oneLine: "By implication, both hold that in the inauguration everything written is indispensable. A dispute is cited between R. Yochanan and R. Chanina: one says everything written in the inauguration is indispensable, the other that only what is indispensable for later generations is indispensable there. The Gemara concludes it is R. Yochanan who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable...' and he gave no answer. It then asks what the difference between them is; the answer continues on the next amud.",
+          shortSummary: "The Gemara infers that both hold that in the inauguration everything written is indispensable; Rashi explains that this refers back to Reish Lakish's challenge to R. Yochanan, 'if just as the inauguration...', which R. Yochanan accepted. A dispute is then cited between R. Yochanan and R. Chanina without saying who holds which view: one says everything written in the inauguration is indispensable; the other says that what is indispensable for later generations is indispensable in the inauguration, and what is not indispensable for later generations is not. The Gemara concludes that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable' and R. Yochanan gave no answer at all; the other view is therefore R. Chanina's. The Gemara then asks what the difference between them is; the amud ends at the first word of the answer ('said'), which continues on the next amud.",
+          whats: "The Gemara says: by implication, both of them hold that in the inauguration everything written is indispensable. Rashi explains that this refers back to Reish Lakish's words to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', which R. Yochanan accepted, so both hold it. As it was stated: concerning the inauguration, R. Yochanan and R. Chanina disagree. One says everything written in it is indispensable; the other says that what is indispensable for later generations is indispensable in it, and what is not indispensable for later generations is not indispensable in it. The statement does not say which sage holds which view. The Gemara proposes: let it be concluded that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to R. Yochanan 'if just as the inauguration, everything written in it is indispensable', and he gave him no answer at all. It is concluded. Rashi explains that the R. Yochanan/R. Chanina dispute is a general one, and from here it is concluded that R. Yochanan is the one who holds that everything written is indispensable. The other view is therefore R. Chanina's. The Gemara then asks: what is the difference between them? The amud ends with the first word of the answer, 'said', and the answer continues on the next amud.",
+          hint: "How does Reish Lakish's unanswered challenge to R. Yochanan show which side of the dispute with R. Chanina R. Yochanan holds?"
         },
         learning: {
           learnerQuestion: "How do we know which of R. Yochanan and R. Chanina is the strict opinion, when the dispute itself doesn't say which sage held which side?",
           coreTension: "A transmitted dispute states two positions on inauguration invalidation without saying which sage holds which. The Gemara must infer who holds which view from an earlier, separate exchange and from a silence in it.",
-          coreMove: "An earlier exchange already established (via Reish Lakish's unrefuted challenge to R. Yochanan) that the strict view - all written inauguration requirements invalidate - is out there and unrefuted. When the Gemara cites the actual R. Yochanan/R. Chanina dispute, it matches that earlier, already-established strict view to R. Yochanan, and assigns R. Chanina the remaining, narrower position by elimination.",
-          resolution: "R. Yochanan is identified as the strict position: all written inauguration requirements invalidate. R. Chanina, by elimination, holds the narrower position: only requirements shared with ongoing service invalidate. The identification rests on matching an earlier unrefuted assumption to one side of a separately-cited dispute.",
+          coreMove: "Reish Lakish's challenge to R. Yochanan assumed that in the inauguration everything written is indispensable, and R. Yochanan gave no answer. The Gemara matches that to one side of the separately cited R. Yochanan/R. Chanina dispute and concludes that R. Yochanan holds it; the other side remains for R. Chanina.",
+          resolution: "R. Yochanan is identified as the one who says everything written in the inauguration is indispensable. R. Chanina therefore holds that only what is indispensable for later generations is indispensable in the inauguration. The Gemara then asks what the difference between them is, and the answer continues on the next amud.",
           takeaway: {
-            type: "derivation_principle",
-            text: "In Talmudic debate, silence in the face of an accusation or characterization is treated as concession. When R. Yochanan did not refute Reish Lakish's assumption about his position, the Gemara takes that as confirmation of the strict reading."
+            type: "logical_principle",
+            text: "Because R. Yochanan gave no answer to Reish Lakish's challenge, which assumed that everything written in the inauguration is indispensable, the Gemara concludes that R. Yochanan is the one in his dispute with R. Chanina who holds that view."
           },
           reasoningPattern: {
             id: "silence_as_concession",
             category: "logical",
-            notes: "The Gemara reads R. Yochanan's earlier non-refutation of Reish Lakish's challenge as an implicit acceptance of that characterization, then uses that already-settled fact to resolve which side of a separately-cited dispute he is on. This is a standard Talmudic inference pattern."
+            notes: "The Gemara reads R. Yochanan's lack of response to Reish Lakish's challenge as acceptance of its premise, then uses it to determine which side of a separately cited dispute he holds."
           },
-          ahaMoment: "The Gemara is doing detective work: a transmitted dispute doesn't say who holds which view. It solves this not from anything in the dispute itself, but by reaching back to an earlier, separate exchange where R. Yochanan's silence in the face of an accusation already revealed his position.",
-          learningBlocker: "Students may assume 'both of them' at the start refers to R. Yochanan and R. Chanina - it actually refers back to Reish Lakish and R. Yochanan from an earlier exchange. Keeping that recap separate from the actual R. Yochanan/R. Chanina dispute is essential to following the identification.",
-          memoryAnchor: "First: Reish Lakish accused R. Yochanan of holding the strict view, and R. Yochanan said nothing - nothing = yes. Then: a separate, unattributed dispute between R. Yochanan and R. Chanina is cited. Matching the two: R. Yochanan is the strict one; R. Chanina, by elimination, is the narrower one."
+          ahaMoment: "The cited dispute does not say who holds which view. The Gemara settles it from something R. Yochanan did not do: he gave no answer when Reish Lakish's challenge assumed that everything written in the inauguration is indispensable.",
+          learningBlocker: "A learner may assume 'both of them' at the start refers to R. Yochanan and R. Chanina. Rashi explains that it refers back to Reish Lakish's challenge to R. Yochanan, which R. Yochanan accepted. Keeping that inference separate from the R. Yochanan/R. Chanina dispute is needed to follow the identification.",
+          memoryAnchor: "Reish Lakish: 'if just as the inauguration...' - R. Yochanan: no answer. So R. Yochanan = everything written is indispensable; R. Chanina = only what is indispensable for later generations."
         },
         lines: [
           { id: "yoma-004b-l41", kind: "gemara", he: "מִכְלָל דְּתַרְוַויְיהוּ סְבִירָא לְהוּ מִלּוּאִים כׇּל\nהַכָּתוּב בָּהֶן מְעַכֵּב בָּהֶן. דְּאִיתְּמַר: מִלּוּאִים, רַבִּי יוֹחָנָן וְרַבִּי חֲנִינָא, חַד אָמַר: כׇּל\nהַכָּתוּב בָּהֶן מְעַכֵּב בָּהֶן, וְחַד אָמַר: דָּבָר הַמְעַכֵּב לְדוֹרוֹת — מְעַכֵּב בָּהֶן, שֶׁאֵין\nמְעַכֵּב לְדוֹרוֹת — אֵין מְעַכֵּב בָּהֶן.",
@@ -8265,79 +8323,79 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "case",
-            label: "Recap: an earlier exchange already established that 'both of them' hold inauguration requirements can invalidate",
+            type: "inference",
+            label: "Inference: both hold that in the inauguration everything written is indispensable",
             speaker: "Gemara",
-            text: "'It follows that both of them hold...' - this refers back to an earlier exchange between Reish Lakish and R. Yochanan (not to R. Yochanan and R. Chanina): Reish Lakish's challenge assumed that, just as with the inauguration, everything written concerning it invalidates, and R. Yochanan conceded. From this it follows that both Reish Lakish and R. Yochanan hold that inauguration requirements can invalidate the service.",
+            text: "By implication, both of them hold that in the inauguration everything written is indispensable. Rashi explains that this refers back to Reish Lakish's words to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', which R. Yochanan accepted, so both Reish Lakish and R. Yochanan hold it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l41",
                 vilnaLine: 41,
-                note: "Recap of an earlier Reish Lakish / R. Yochanan exchange, not a R. Yochanan/R. Chanina statement"
+                note: "Per Rashi, refers back to Reish Lakish's challenge to R. Yochanan"
               }
             ]
           },
           {
             id: "step-02",
-            type: "case",
-            label: "A separate, unattributed dispute: R. Yochanan and R. Chanina on the scope of invalidation",
+            type: "dispute",
+            label: "A dispute without names attached: R. Yochanan and R. Chanina on what is indispensable in the inauguration",
             speaker: "Gemara",
-            text: "As it was stated: regarding the inauguration, R. Yochanan and R. Chanina disagreed. One said: everything written concerning them invalidates. The other said: something that invalidates for future generations [i.e. also applies to ongoing service] invalidates here; something that does not invalidate for future generations does not invalidate here. At this point neither position is yet attributed by name to either sage.",
+            text: "As it was stated: concerning the inauguration, R. Yochanan and R. Chanina disagree. One says: everything written in it is indispensable. The other says: what is indispensable for later generations is indispensable in it; what is not indispensable for later generations is not indispensable in it. The statement does not say which sage holds which view.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l41",
                 vilnaLine: 42,
-                note: "Introduces the actual R. Yochanan/R. Chanina dispute, unattributed"
+                note: "The R. Yochanan/R. Chanina dispute, unattributed"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-004b-l44",
-                vilnaLine: 44,
-                note: "The narrower position's wording continues into this segment"
+                lineId: "yoma-004b-l41",
+                vilnaLine: 43,
+                note: "The second view: indispensable for later generations"
               }
             ]
           },
           {
             id: "step-03",
             type: "identification",
-            label: "R. Yochanan is the strict opinion by inference from his earlier silence; R. Chanina holds the narrower view by elimination",
+            label: "R. Yochanan holds that everything written is indispensable; R. Chanina holds the other view",
             speaker: "Gemara",
-            text: "Let it be concluded that R. Yochanan is the one who holds the strict view: Reish Lakish had said to R. Yochanan, 'if so, just as with the inauguration, everything written concerning them [invalidates] ...' and R. Yochanan did not respond to challenge it at all. Since that earlier, unrefuted assumption matches the strict side of the dispute just cited, R. Yochanan is identified as holding it - and, by elimination, R. Chanina holds the narrower position (only requirements shared with ongoing service invalidate).",
+            text: "Let it be concluded that R. Yochanan is the one who says everything written in it is indispensable, since Reish Lakish said to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', and he gave him no answer at all. It is concluded. The other view, that only what is indispensable for later generations is indispensable in the inauguration, is therefore R. Chanina's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l44",
                 vilnaLine: 44,
-                note: "The silence-based identification of R. Yochanan as the strict opinion"
+                note: "Identification from R. Yochanan's lack of response"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l46",
                 vilnaLine: 46,
-                note: "Identification concludes just before the open question"
+                note: "'It is concluded', just before the question"
               }
             ]
           },
           {
             id: "step-04",
             type: "question",
-            label: "What practical differences follow?",
+            label: "What is the difference between them?",
             speaker: "Gemara",
-            text: "Given these two positions, what are the concrete cases where R. Yochanan and R. Chanina would rule differently? The question is posed, and the daf cuts off mid-word at the start of the answer, continuing into 5a.",
+            text: "The Gemara asks: what is the difference between them? The amud ends with the first word of the answer, 'said'; the answer continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l46",
                 vilnaLine: 46,
-                note: "Open question: practical differences between R. Yochanan and R. Chanina"
+                note: "The question"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l47",
                 vilnaLine: 47,
-                note: "Daf cuts off mid-word at the start of the answer (continues on 5a)"
+                note: "The amud ends with 'amar' (said); the answer continues on the next amud"
               }
             ]
           }
@@ -8359,8 +8417,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "'It follows that both of them...' at the start of this passage refers to R. Yochanan and R. Chanina.",
-            correction: "It actually refers back to an earlier, separate exchange between Reish Lakish and R. Yochanan. The Gemara only later cites the actual R. Yochanan/R. Chanina dispute, and uses that earlier exchange to determine which side of it R. Yochanan is on.",
+            misconception: "'By implication, both of them...' at the start of this passage refers to R. Yochanan and R. Chanina.",
+            correction: "Rashi explains that it refers back to Reish Lakish's challenge to R. Yochanan, which R. Yochanan accepted. The R. Yochanan/R. Chanina dispute is cited only afterward, and Reish Lakish's unanswered challenge is used to determine which side R. Yochanan holds.",
             correctedByStepId: "step-01"
           }
         ],
@@ -8370,20 +8428,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two-panel flow: panel 1 shows the earlier Reish Lakish/R. Yochanan exchange (challenge + silence) as background; panel 2 shows the separately-cited, unattributed R. Yochanan/R. Chanina dispute, with an arrow from panel 1 matching R. Yochanan to the strict side",
-            role: "sequence",
-            priority: 1
+            item: "Two-panel flow: panel 1 shows Reish Lakish's challenge to R. Yochanan ('if just as the inauguration...') with no answer; panel 2 shows the unattributed R. Yochanan/R. Chanina dispute, with an arrow from panel 1 matching R. Yochanan to 'everything written is indispensable'"
           },
           {
-            item: "Dialogue reconstruction: Reish Lakish's challenge arrow pointing at R. Yochanan with an empty response bubble - the silence that became evidence used later to solve a different, unattributed dispute",
-            role: "aha",
-            priority: 2
+            item: "Dialogue: Reish Lakish's challenge to R. Yochanan with an empty response bubble"
           }
         ],
         quizSeeds: [
           {
-            question: "How does the Gemara determine that R. Yochanan holds the strict position on inauguration invalidation, given that the dispute itself doesn't name who holds which side?",
-            answer: "A separate, earlier exchange already showed that Reish Lakish's challenge to R. Yochanan assumed he holds that all written inauguration requirements invalidate, and R. Yochanan did not refute it. The Gemara matches that earlier, unrefuted assumption to the strict side of the newly-cited dispute, identifying it as R. Yochanan's.",
+            question: "How does the Gemara determine that R. Yochanan is the one who says everything written in the inauguration is indispensable, given that the dispute does not name who holds which side?",
+            answer: "Reish Lakish said to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', and R. Yochanan gave no answer. The Gemara concludes that R. Yochanan is the one who holds that everything written in the inauguration is indispensable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8393,8 +8447,8 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How does the Gemara determine R. Chanina's position, since he is never named as holding the narrower view?",
-            answer: "By elimination: once R. Yochanan is identified as holding the strict view (everything written invalidates), the remaining, narrower position in the same dispute - only requirements shared with ongoing service invalidate - must be R. Chanina's.",
+            question: "How is R. Chanina's position determined, since he is never named with either view?",
+            answer: "By elimination: once R. Yochanan is identified as holding that everything written is indispensable, the other view in the same dispute, that only what is indispensable for later generations is indispensable in the inauguration, is R. Chanina's.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8431,22 +8485,22 @@ const DAF_CONTENT = {
       {
         he: "מַלְאֲכֵי הַשָּׁרֵת",
         translit: "Malakhei HaSharet",
-        en: "Ministering angels. R. Natan's reading: the six-day cloud period physically transformed Moses so he would not need food or drink during his forty days on the mountain - literally angelic status."
+        en: "Ministering angels. R. Natan says the verse came to purge the food and drink in Moses's innards, to make him like the ministering angels."
       },
       {
         he: "לוּחוֹת",
         translit: "Luchot",
-        en: "The stone tablets. The Gemara uses the 17 Tammuz tradition (when Moses shattered the tablets) as a calendar check on the Sinai debate - which opinion gives the mathematically consistent account of the 40 days on the mountain?"
+        en: "The tablets. The Gemara checks the sixth-or-seventh-of-the-month dispute against the tablets being broken on 17 Tammuz, after forty days on the mountain."
       },
       {
         he: "לֵאמֹר",
         translit: "Lemor",
-        en: "Literally 'to say.' From this closing word in 'and God spoke to him from the Tent of Meeting, lemor,' the Gemara derives a principle of information confidentiality: a person who tells you something puts you under a prohibition to repeat it until they explicitly tell you 'go and say it.'"
+        en: "Literally 'saying.' From 'and the Lord spoke to him from the Tent of Meeting, lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until the speaker tells him 'go, say it'; Rashi reads it as 'lo emor', do not say."
       },
       {
         he: "עִכּוּב",
         translit: "Ikkuv",
-        en: "Invalidation. If a requirement 'me'akkev,' omitting it invalidates the entire service. The dispute between R. Yochanan and R. Chanina about the inauguration is precisely which requirements rise to this level of indispensability."
+        en: "Indispensability: a requirement that is 'me'akkev' invalidates when it is not done. R. Yochanan and R. Chanina disagree whether everything written in the inauguration is indispensable there, or only what is indispensable for later generations."
       }
     ],
     rashiLines: [
