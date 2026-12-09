@@ -89,7 +89,8 @@ const LEARNING_SCHEMA_MAP = {
     sourceEdition:   { type: "string",    status: "canonical", required: true,  purpose: "Human-readable source provenance.", notes: "e.g. \"Vilna / Sefaria / talmud.dev\"." },
     dafRange:        { type: "object",    status: "canonical", required: true,  purpose: "{ first, last } daf covered.", notes: "" },
     totalDaf:        { type: "number",    status: "canonical", required: true,  purpose: "Count of daf entries.", notes: "" },
-    fullyStructured: { type: "string[]",  status: "derived",   required: true,  purpose: "Daf ids that carry the full learning + rashi layer.", notes: "Mirrors ENRICHED in build_learning_data.py. Maintained by the generator; do not edit by hand." }
+    fullyStructured: { type: "string[]",  status: "derived",   required: true,  purpose: "Daf ids that carry the full learning + rashi layer.", notes: "Mirrors ENRICHED in build_learning_data.py. Maintained by the generator; do not edit by hand." },
+    enCorrections:   { type: "object",    status: "derived",   required: false, purpose: "Owner-approved corrections to Sefaria English for single Gemara lines, keyed by line id: { sefariaEn, en, reason }.", notes: "Built from modules/<id>/assets/en_corrections.json by build_learning_data.py, which fails if sefariaEn no longer matches the line. Line en stays verbatim Sefaria; the app shows en with a Corrected marker." }
   },
 
   // ---- one entry of DAF_CONTENT, keyed by daf id ("2a") ----

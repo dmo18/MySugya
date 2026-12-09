@@ -377,6 +377,14 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
           {note
             ? <span className="line-note">{note}</span>
             : <span dangerouslySetInnerHTML={{__html: boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
+          {line.enCorrection && (
+            <span
+              className="src-flag en-corrected"
+              title={"Corrected by MySugya. " + line.enCorrection.reason + " Sefaria's English reads: " + stripHtml(line.enCorrection.sefariaEn)}
+            >
+              ✎ Corrected
+            </span>
+          )}
           {line.flag && (
             <span className="src-flag" title={line.flag}>
               ⚠ Sources differ
@@ -471,6 +479,28 @@ function linkifyEn(raw) {
 
 function escHtml(s) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+// Owner-approved corrections to Sefaria's English for single Gemara lines
+// (TRACTATE_META.enCorrections, built from modules/<id>/assets/en_corrections.json).
+// Applied once at load, before initEnCache, so every view shows the corrected
+// English. The line keeps Sefaria's wording in enCorrection for the marker.
+// A correction applies only while the line still carries the exact Sefaria
+// text it was written against.
+function applyEnCorrections() {
+  const corr = TRACTATE_META && TRACTATE_META.enCorrections;
+  if (!corr || typeof corr !== "object") return;
+  for (const daf of Object.values(DAF_CONTENT)) {
+    for (const sugya of (daf.sugyot || [])) {
+      for (const line of (sugya.lines || [])) {
+        const c = line && Object.prototype.hasOwnProperty.call(corr, line.id) ? corr[line.id] : null;
+        if (c && typeof c.en === "string" && line.en === c.sefariaEn) {
+          line.enCorrection = { sefariaEn: c.sefariaEn, reason: c.reason || "" };
+          line.en = c.en;
+        }
+      }
+    }
+  }
 }
 
 // Pre-process all en: fields once at startup into a Map<raw, linkedHtml>
@@ -2790,6 +2820,7 @@ function LandingPage() {
       showRootError("Module \"" + mod.id + "\" has malformed TRACTATE_META. Check " + mod.dataScript + ".");
       return;
     }
+    applyEnCorrections();
     initEnCache();
     initPerekByN();
     const rootEl = ReactDOM.createRoot(document.getElementById("root"));

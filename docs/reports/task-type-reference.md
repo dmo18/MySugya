@@ -94,6 +94,25 @@ Docs, scripts, CI, hooks, and pipeline changes. No module data. bounded-implemen
   - any existing gate would be weakened
   - workflow permission changes would be needed
 
+## english-correction
+
+Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. One daf per PR. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- REQUIRED authorization: ownerApprovedEnglishCorrection (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/assets/en_corrections.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/english-correction-*.md, package.json, package-lock.json, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:en:yoma, validate:offline:yoma
+- stop conditions:
+  - fewer than 2 blind outside sources confirm the correction
+  - the correction would change line boundaries, segment mapping, Hebrew, or any sugya field
+  - any file outside the allowed set would need to change
+
 ## enrichment-schema-migration
 
 Deterministic enrichment contract migrations with no semantic rewriting: requiresUnderstanding prose to prerequisiteKnowledge (genuine ids stay), visualizableElements key/shape normalization preserving wording, and difficulty introductory to intro. Any other transformation must be added here and covered by tests before use.
@@ -114,6 +133,27 @@ Deterministic enrichment contract migrations with no semantic rewriting: require
   - a value would be invented rather than moved or normalized
   - before/after transformation report is incomplete
   - a transformation not listed in the manifest is required
+
+## gemara-layout-repair
+
+Owner-approved correction of a proven error in one Gemara line of the raw Vilna page layout (modules/<module>/assets/talmuddev/<daf>.json key "lines" and the matching modules/<module>/assets/daftexts/<daf>.txt line), confirmed by the live Sefaria Hebrew and at least 2 further blind outside sources. Because rawHebrew is part of each sugya's source fingerprint, the PR must also carry a fresh two-pass source-first certificate (independent second pass plus final whole-record audit, recorded only with scripts/semantic_review_state.py) for every sugya whose lineRange covers the corrected line, so the certification ratchet stays green. One daf per PR. Never changes learning content, Rashi, source_store.js or the literal layer.
+
+- worker role: bounded-implementation-worker; independent review required before merge, in a genuinely distinct reviewer context
+- escalation role: project-lead
+- review policy: independent
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- REQUIRED authorization: ownerApprovedSourceCorrection (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/<module>-semantic-certifications.json, docs/reports/gemara-layout-repair-*.md, .worker-manifest.json
+- mutable JSON paths: lines[*]
+- allowlist policy: not-applicable; structure policy: not-applicable
+- required validators: validate:daftext:yoma, validate:offline:yoma
+- stop conditions:
+  - fewer than 2 blind outside sources beyond Sefaria confirm the reading
+  - the correction would change the number of lines, line boundaries, or any sugya lineRange
+  - a covering sugya cannot be freshly re-certified in the same PR
+  - any file outside the allowed set would need to change
 
 ## gemara-learning
 
