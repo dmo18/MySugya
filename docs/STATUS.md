@@ -13,20 +13,51 @@ Updated: 2026-12-09. Version: 15.606.
   topics carry fresh `rv3-` certificates. The old certificates on 2a
   were not reliable: the fresh first pass found 61 defects, 32 of
   them wrong meaning.
+- Daf 2b re-validated from the Hebrew (PR #674, merged). All 5
+  topics carry fresh `rv3-` certificates. Evidence:
+  `docs/reports/data/semantic-yoma-2b-rv3-*.json`.
 - Owner standard recorded:
   `docs/reports/semantic-nothing-beyond-the-page.md`.
 
 ## In progress
 
-- Paused by owner decision after 2a, for a cost report.
+- Paused after 2b for the owner's go-ahead on 3a onward.
 
 ## Next (needs owner decision)
 
-- Daf 2b. A fresh first pass is already done and found all 5 topics
-  need repair (54 defects). Findings are saved, not applied:
-  `docs/reports/data/semantic-yoma-2b-rv3-first-pass-findings.json`.
-- Then 3a onward. 89 other certificates predate this run and are
-  not trusted; 397 topics have no certificate.
+- 3a onward. 84 other certificates predate this run and are not
+  trusted; 397 topics have no certificate.
+
+## Measured cost of daf 2b (delegated tokens, same unit as 2a)
+
+| Step | Tokens |
+|---|---|
+| First pass (2026-11-19) | not recorded (lost in a restart) |
+| Repair and checklist sweep | main session, not delegated |
+| Second passes (2 whole-daf rounds, 2 rounds on topic 1) | 362k |
+| Final audits (whole daf, then topic 1 again) | 252k |
+| Total recorded | 614k |
+
+2b took about 40% of 2a's recorded total. What helped: the reviewers
+had the checklist from the start, and the repair swept every field
+against it, not only the flagged ones. What cost extra: topic 1 went
+round twice more, once for a background note that mixed 2a context
+with a claim about 2b, and once for a line-segment suggestion that
+conflicts with the source-refs gate (rejected; reviewers are now told
+the convention).
+
+What 2b's reviews enforced, for the next daf:
+
+- A topic may name the milu'im or the red heifer only where its own
+  lines or the Rashi on them do. 2a background goes in a
+  background-only `prerequisiteKnowledge` item, on a topic that
+  starts at line 1.
+- Keep source and target straight: Yom Kippur is derived from the
+  milu'im; the offerings, Festivals and Shemini Atzeret are proposed
+  targets, not sources.
+- A `sourceRefs` `lineId` is the segment the source-refs gate
+  resolves the line to; a line where a segment starts belongs to the
+  new segment.
 
 ## Measured cost of daf 2a (delegated tokens)
 

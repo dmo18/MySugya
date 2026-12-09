@@ -1,0 +1,49 @@
+{
+  "reviewId": "rv3-second4-2b",
+  "daf": "2b",
+  "sourceFirst": true,
+  "method": "Read the binding standard (semantic-nothing-beyond-the-page.md), runbook Absolute rules and Independent second pass, and the Narrow continuation-context rule. Read all 30 authoritativeHebrewLines of 2b, the Hebrew Rashi of 2b (talmuddev/2b.json key rashi), and the final Gemara lines and Rashi of 2a (talmuddev/2a.json) before opening any enrichment. Wrote an independent reconstruction, then checked every semantic field of yoma-002b-s01 against lines 1-6 and its Hebrew Rashi using the 12-item checklist and the CLAUDE.md enrichment contracts. No first-pass evidence, certification registry, semantic-* report data, git history, repair manifest, or STATUS file was read.",
+  "independentSourceFlow": {
+    "continuationFrom2a": "2a ends with R' Yochanan's source for seven-day separation: 'ka'asher asah bayom hazeh tzivah H' la'asot' (la'asot = acts of the parah, lechaper = acts of Yom Kippur). Challenged that the whole verse could be about Yom Kippur, the Gemara answers that he learns tzivah-tzivah: here 'tzivah H' la'asot' and there 'zot chukat haTorah asher tzivah H'' (parah); as there parah so here parah, as here separation so there separation. 2a ends on the word 've'eima'. Rashi on 2a identifies 'ka'asher asah' as the milu'im (seven-day separation) and glosses 'dilifnei asiyah' as before fulfilment of the mitzvah.",
+    "s01_lines_1_6": "L1-2: 'And say [the] tzivah of Yom Kippur, as written: vaya'as ka'asher tzivah H' et Moshe' (an alternative partner for the gezerah shavah). L2-4: answer: we derive a tzivah that is before the doing from a tzivah that is before the doing, and do not derive a tzivah after the doing from a tzivah before the doing (the Yom Kippur tzivah, 'he did as commanded', is implicitly the after-the-doing one). L4-6: 'And say the tzivah of the offerings, as written: beyom tzavoto et bnei Yisrael'; answer: we derive tzivah from tzivah and do not derive tzavoto from tzivah. Pronouns: subject of the derivation is the tzivah pairing from 2a; 'tzavoto' is the verse's verb form. The lines do NOT state what the offerings derivation would require, do not cite verse locations, and do not resolve anything beyond rejecting these two candidates. Only Rashi says that the offerings alternative would require every kohen serving in the Mikdash to separate for the communal offerings.",
+    "restOfDaf": "L7-11 (s02 range): 'what difference', challenge from the school of R' Yishmael (shivah/bi'ah), answered: only where there is nothing more similar. L11 onward: lechaper = Yom Kippur acts; alternatives of kaparah of offerings (which kohen? whole beit av could separate; fixed time excludes daily offerings), Festivals (once a year), a single Festival (Pesach/Sukkot; seven for one), Shemini (no sanctity before it), kal va-chomer answered by Rav Mesharshiya (keze) and Rav Ashi; daf ends mid-sentence ('le'inyan')."
+  },
+  "perSugya": [
+    {
+      "sugyaId": "yoma-002b-s01",
+      "verdict": "CONFIRMED",
+      "fieldsChecked": [
+        "display.title", "display.oneLine", "display.shortSummary", "display.whats", "display.hint",
+        "learning.learnerQuestion", "learning.coreTension", "learning.coreMove", "learning.resolution",
+        "learning.takeaway.type", "learning.takeaway.text", "learning.reasoningPattern.id", "learning.reasoningPattern.category", "learning.reasoningPattern.notes",
+        "learning.ahaMoment", "learning.learningBlocker", "learning.memoryAnchor",
+        "argumentFlow[step-01..step-04].type/label/speaker/text/sourceRefs",
+        "quizSeeds[0..1].question/answer/sourceRefs",
+        "misconceptions[0]", "topicTags", "requiresUnderstanding", "prerequisiteKnowledge", "relatedSugyot",
+        "visualizableElements", "finalRuling", "difficulty", "alternateAngles", "conceptRefs", "lineRange"
+      ],
+      "evidence": [
+        "Boundary: lines 1-6 contain exactly the two alternative-partner challenges and their answers; line 7 'u-mai nafka minah' opens the R' Yishmael challenge (next sugya). Boundary verified.",
+        "step-01/display/whats: 'And say the tzivah of Yom Kippur ... vaya'as ka'asher tzivah H' et Moshe' matches L1-2.",
+        "step-02/resolution/takeaway/ahaMoment/memoryAnchor/quiz 1: 'danin tzivah dilifnei asiyah mitzivah dilifnei asiyah ve'ein danin tzivah dil'achar asiyah' matches L2-4; identifying the Yom Kippur tzivah as the after-the-act one is the page's own implied contrast (answer to that challenge). 'Yom Kippur service' in quiz 1 answer is fixed by 'dYom haKippurim' plus 'asiyah'.",
+        "step-03: proposal matches L4-6; the added consequence is explicitly labeled 'Rashi:' and faithfully renders Hebrew Rashi 'lehatzrich kol kohen ha'oved bamikdash perishah lekorbanot tzibur' (item 6 satisfied).",
+        "step-04/quiz 2: 'danin tzivah mitzivah ve'ein danin tzavoto mitzivah' matches L6.",
+        "reasoningPattern.notes: both answers have the form 'derive X from X, not Y from X' (L2-4, L6). Accurate.",
+        "coreMove describes only this sugya's two rejections; no 'proves/must/establishes'; no generalized halachic rule (items 3, 10 not violated).",
+        "misconception states the learner error and corrects it only with this sugya's case.",
+        "finalRuling empty (no halachic decision on lines 1-6). takeaway.type derivation_principle and step types proposal/rejection match what the lines do (item 11).",
+        "prerequisiteKnowledge: single background-only item matching 2a's last lines ('yalif tzivah tzivah ... zot chukat haTorah asher tzivah') and Rashi 2a's milu'im identification, worded as Rashi; it makes no claim about this sugya (continuation rule respected in content).",
+        "sourceRefs: vilnaLine values are exact; lineIds follow the validator resolution (lines 1-3 -> l01, lines 4-6 -> l04).",
+        "Contracts: hint is a complete question; topicTags are lowercase hyphenated ASCII without duplicates; requiresUnderstanding empty; no visual elements so no role/priority; no concepts field."
+      ],
+      "defects": []
+    }
+  ],
+  "advisories": [
+    "display.whats cites 'Leviticus 16:34', a verse location not printed on the page; accurate and fixed by 'dYom haKippurim', fits no checklist item.",
+    "argumentFlow step-03 includes Rashi's explanation but carries no rashi sourceRef; worded as Rashi, so not item 6.",
+    "topicTags 'gezera-shavah' and 'verbal-analogy' are near-synonyms, and the spelling 'gezera' differs from 'gezerah' used in reasoningPattern.id and prose; style only.",
+    "finalAudit.continuity (required by the narrow continuation-context rule for the cross-amud prerequisiteKnowledge item) is not visible in the packet; its presence is for the validator/final auditor to confirm."
+  ],
+  "completeness": "Whole daf 2b (lines 1-30) and the end of 2a (Gemara and Hebrew Rashi) were read before enrichment. Every semantic field of yoma-002b-s01 was checked against lines 1-6 and the Hebrew Rashi on them. Verdict scope is s01 only. No forbidden material (first-pass evidence, semantic-* report data, certification registry, git history/diff, repair manifest, docs/STATUS.md, other /tmp/w directories) was read."
+}
