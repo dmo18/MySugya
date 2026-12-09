@@ -115,7 +115,7 @@ Owner-approved correction of the Sefaria English shown for single Gemara lines, 
 
 ## enrichment-schema-migration
 
-Deterministic enrichment contract migrations with no semantic rewriting: requiresUnderstanding prose to prerequisiteKnowledge (genuine ids stay), visualizableElements key/shape normalization preserving wording, and difficulty introductory to intro. Any other transformation must be added here and covered by tests before use.
+Deterministic enrichment contract migrations with no semantic rewriting: requiresUnderstanding prose to prerequisiteKnowledge (genuine ids stay), visualizableElements key/shape normalization preserving wording, difficulty introductory to intro, and legacy relatedSugyot id strings to {daf, sugyaId} objects. Any other transformation must be added here and covered by tests before use.
 
 - worker role: bounded-implementation-worker
 - escalation role: project-lead
@@ -125,7 +125,7 @@ Deterministic enrichment contract migrations with no semantic rewriting: require
 - max batch: 1
 - REQUIRED authorization: authorizeMigration (operator-issued; preflight fails without it)
 - allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, docs/reports/data/<module>-semantic-certifications.json, .worker-manifest.json
-- mutable JSON paths: sugyot[*].requiresUnderstanding[*], sugyot[*].prerequisiteKnowledge, sugyot[*].prerequisiteKnowledge[*], sugyot[*].visualizableElements[*], sugyot[*].difficulty
+- mutable JSON paths: sugyot[*].requiresUnderstanding[*], sugyot[*].prerequisiteKnowledge, sugyot[*].prerequisiteKnowledge[*], sugyot[*].visualizableElements[*], sugyot[*].difficulty, sugyot[*].relatedSugyot[*]
 - allowlist policy: must-not-grow; structure policy: requires-authorization
 - required validators: validate:offline:yoma, validate:enrichment-contracts:yoma
 - stop conditions:

@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import re
 import json
 import subprocess
 import sys
@@ -44,7 +45,23 @@ from semantic_certification import (
 )
 
 CERT_REGISTRY_REL = "docs/reports/data/{module}-semantic-certifications.json"
-SCHEMA_MIGRATION_KINDS = {"requires-understanding", "visualizable-elements", "difficulty"}
+SCHEMA_MIGRATION_KINDS = {"requires-understanding", "visualizable-elements", "difficulty", "related-sugyot"}
+
+_SUGYA_ID_DAF = re.compile(r"^[a-z0-9]+-(\d+)([ab])-s\d+$")
+
+
+def _daf_of_sugya_id(sid: str) -> str | None:
+    """The daf a canonical sugya id names (yoma-008a-s02 -> 8a)."""
+    m = _SUGYA_ID_DAF.match(sid) if isinstance(sid, str) else None
+    return f"{int(m.group(1))}{m.group(2)}" if m else None
+
+
+def _canonical_related(value: Any, known_ids: set[str]) -> Any:
+    """Legacy bare id string -> canonical { daf, sugyaId } object. Only a
+    resolving id is converted; anything else is left exactly as it is."""
+    if isinstance(value, str) and value in known_ids and _daf_of_sugya_id(value):
+        return {"daf": _daf_of_sugya_id(value), "sugyaId": value}
+    return value
 
 
 def _worker_manifest_at(ref: str | None) -> Any:
@@ -117,6 +134,8 @@ def migration_semantic_payload(daf_doc: Dict[str, Any], sugya: Dict[str, Any],
         authored["visualizableElements"] = [_canonical_visual(v) for v in authored["visualizableElements"]]
     if "difficulty" in kinds and authored.get("difficulty") == "introductory":
         authored["difficulty"] = "intro"
+    if "related-sugyot" in kinds and isinstance(authored.get("relatedSugyot"), list):
+        authored["relatedSugyot"] = [_canonical_related(v, known_ids) for v in authored["relatedSugyot"]]
     return payload
 
 
@@ -127,8 +146,19 @@ def schema_migration_equivalent(old_doc: Dict[str, Any], old_sugya: Dict[str, An
         migration_semantic_payload(new_doc, new_sugya, known_ids, kinds))
 
 
-def _migration_path_map(old_sugya: Dict[str, Any], known_ids: set[str], kinds: set[str]) -> Dict[str, str]:
-    out: Dict[str, str] = {}
+def _migration_path_map(old_sugya: Dict[str, Any], known_ids: set[str], kinds: set[str]) -> Dict[str, Any]:
+    """Old audit path -> new path, or -> a list of new paths when one legacy
+    leaf becomes several canonical leaves (a bare related-sugya id becomes
+    its .daf and .sugyaId pointers, both STRUCTURAL, carrying the same
+    reviewed verdict: the daf is derived from the id, never new content)."""
+    out: Dict[str, Any] = {}
+    if "related-sugyot" in kinds:
+        related = old_sugya.get("relatedSugyot")
+        if isinstance(related, list):
+            for i, value in enumerate(related):
+                if _canonical_related(value, known_ids) is not value:
+                    base = f"relatedSugyot[{i}]"
+                    out[base] = [base + ".daf", base + ".sugyaId"]
     if "requires-understanding" in kinds:
         old_req = old_sugya.get("requiresUnderstanding")
         old_pk = old_sugya.get("prerequisiteKnowledge", [])
@@ -178,10 +208,23 @@ def expected_schema_migration_registry(module: str, base: str, kinds: set[str]) 
             if isinstance(value, dict):
                 rebound = {k: rebind(v) for k, v in value.items()}
                 if isinstance(rebound.get("path"), str):
-                    rebound["path"] = path_map.get(rebound["path"], rebound["path"])
+                    target = path_map.get(rebound["path"], rebound["path"])
+                    if isinstance(target, str):
+                        rebound["path"] = target
                 return rebound
             if isinstance(value, list):
-                return [rebind(v) for v in value]
+                out_list = []
+                for v in value:
+                    target = path_map.get(v.get("path")) if isinstance(v, dict) and isinstance(v.get("path"), str) else None
+                    if isinstance(target, list):
+                        # One legacy entry becomes one entry per new path.
+                        for new_path in target:
+                            clone = rebind(v)
+                            clone["path"] = new_path
+                            out_list.append(clone)
+                    else:
+                        out_list.append(rebind(v))
+                return out_list
             return new_fp if value == old_fp else value
 
         expected["records"][sid] = rebind(record)

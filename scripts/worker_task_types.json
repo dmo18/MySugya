@@ -1711,7 +1711,7 @@
       ]
     },
     "enrichment-schema-migration": {
-      "description": "Deterministic enrichment contract migrations with no semantic rewriting: requiresUnderstanding prose to prerequisiteKnowledge (genuine ids stay), visualizableElements key/shape normalization preserving wording, and difficulty introductory to intro. Any other transformation must be added here and covered by tests before use.",
+      "description": "Deterministic enrichment contract migrations with no semantic rewriting: requiresUnderstanding prose to prerequisiteKnowledge (genuine ids stay), visualizableElements key/shape normalization preserving wording, difficulty introductory to intro, and legacy relatedSugyot id strings to {daf, sugyaId} objects. Any other transformation must be added here and covered by tests before use.",
       "workerRole": "bounded-implementation-worker",
       "escalationRole": "project-lead",
       "lifecycle": "pr",
@@ -1740,7 +1740,8 @@
         "sugyot[*].prerequisiteKnowledge",
         "sugyot[*].prerequisiteKnowledge[*]",
         "sugyot[*].visualizableElements[*]",
-        "sugyot[*].difficulty"
+        "sugyot[*].difficulty",
+        "sugyot[*].relatedSugyot[*]"
       ],
       "jsonScope": {
         "mutable": [
@@ -1748,7 +1749,8 @@
           "sugyot[*].prerequisiteKnowledge",
           "sugyot[*].prerequisiteKnowledge[*]",
           "sugyot[*].visualizableElements[*]",
-          "sugyot[*].difficulty"
+          "sugyot[*].difficulty",
+          "sugyot[*].relatedSugyot[*]"
         ],
         "flagMutable": {},
         "structureFlag": "allowStructure"

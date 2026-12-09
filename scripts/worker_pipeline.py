@@ -350,7 +350,8 @@ def audit_affected_fields(ids):
 # Each kind owns an explicit, disjoint subset of enrichment-schema-
 # migration's full jsonScope.mutable path set; a manifest may only touch
 # the paths its declared kinds own.
-MIGRATION_KINDS = ("requires-understanding", "visualizable-elements", "difficulty")
+MIGRATION_KINDS = ("requires-understanding", "visualizable-elements", "difficulty",
+                   "related-sugyot")
 MIGRATION_KIND_PATHS = {
     # prerequisiteKnowledge is included BOTH bare (matches the whole-array
     # JSON pointer, e.g. when the array is created from scratch on a sugya
@@ -365,6 +366,8 @@ MIGRATION_KIND_PATHS = {
                                "sugyot[*].prerequisiteKnowledge[*]"],
     "visualizable-elements": ["sugyot[*].visualizableElements[*]"],
     "difficulty": ["sugyot[*].difficulty"],
+    # Legacy bare-string relatedSugyot ids become {daf, sugyaId} objects.
+    "related-sugyot": ["sugyot[*].relatedSugyot[*]"],
 }
 # The enrichment-contract rule ids each migration kind is responsible for
 # clearing (see cmd_verify's task-specific rule-scoped target-clean call).
@@ -382,6 +385,12 @@ MIGRATION_KIND_RULES = {
         "visualizableElements_priority_not_numeric",
     ],
     "difficulty": ["difficulty_invalid_enum"],
+    "related-sugyot": [
+        "relatedSugyot_not_list", "relatedSugyot_legacy_string_id",
+        "relatedSugyot_bad_shape", "relatedSugyot_unresolved_id",
+        "relatedSugyot_daf_mismatch", "relatedSugyot_self_reference",
+        "relatedSugyot_duplicate",
+    ],
 }
 
 
@@ -3323,7 +3332,8 @@ def main():
                         f"authorization flag.")
     p.add_argument("--migration-kind", action="append", default=None,
                    help="required for --type enrichment-schema-migration, repeatable: "
-                        "one of requires-understanding, visualizable-elements, difficulty. "
+                        "one of requires-understanding, visualizable-elements, difficulty, "
+                        "related-sugyot. "
                         "Real manifest data (stored as migrationKinds), never an "
                         "authorization flag.")
 

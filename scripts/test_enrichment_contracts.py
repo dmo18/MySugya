@@ -125,6 +125,27 @@ for rule, over in cases:
     got = rules(content(sugya("yoma-002a-s01", **over)))
     check("2.%s fires (%r)" % (rule, over), rule in got, "got %s" % sorted(got))
 
+# ---- 2r. relatedSugyot canonical object contract -----------------------------
+def related_rules(rel):
+    return rules(content(sugya("yoma-002a-s01", relatedSugyot=rel), sugya("yoma-002a-s02")))
+
+check("2r1. canonical related objects are clean",
+      not {r for r in related_rules([{"daf": "2a", "sugyaId": "yoma-002a-s02", "reason": "Same case."}])
+           if r.startswith("relatedSugyot")})
+for rule, rel in [
+    ("relatedSugyot_not_list", "yoma-002a-s02"),
+    ("relatedSugyot_legacy_string_id", ["yoma-002a-s02"]),
+    ("relatedSugyot_bad_shape", [{"id": "yoma-002a-s02"}]),
+    ("relatedSugyot_bad_shape", [{"daf": "2a", "sugyaId": "yoma-002a-s02", "reason": ""}]),
+    ("relatedSugyot_unresolved_id", [{"daf": "99a", "sugyaId": "yoma-099a-s09"}]),
+    ("relatedSugyot_daf_mismatch", [{"daf": "2b", "sugyaId": "yoma-002a-s02"}]),
+    ("relatedSugyot_self_reference", [{"daf": "2a", "sugyaId": "yoma-002a-s01"}]),
+    ("relatedSugyot_duplicate", [{"daf": "2a", "sugyaId": "yoma-002a-s02"},
+                                 {"daf": "2a", "sugyaId": "yoma-002a-s02"}]),
+]:
+    got = related_rules(rel)
+    check("2r.%s fires (%r)" % (rule, rel), rule in got, "got %s" % sorted(got))
+
 # ---- 2a. exact-equal finalRuling triggers equals_hint, not prefix_of_hint ---
 equal_got = rules(content(sugya(
     "yoma-002a-s01",

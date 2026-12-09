@@ -23,6 +23,11 @@ docs/reports/yoma-enrichment-contract-decision.md:
                           validator does NOT check; only shape (list of
                           nonblank strings), duplicates, and sugya-id leakage
                           are mechanically enforceable.
+  relatedSugyot           canonical { daf, sugyaId, reason? } objects: sugyaId
+                          resolves to a real sugya, daf is that sugya's daf,
+                          reason (when present) is nonblank prose, never the
+                          sugya itself, no duplicate targets. A bare id string
+                          is the legacy form (relatedSugyot_legacy_string_id).
   topicTags               lowercase hyphen-separated ascii slugs, no duplicates
   visualizableElements    canonical { item, type?, label?, role?, priority? }
   concepts                removed legacy field: KEY PRESENCE is the
@@ -123,6 +128,8 @@ SUGYA_ID = re.compile(r"^[a-z0-9]+-\d+[ab]-s\d+$")
 SENTENCE_END = re.compile(r"[.!?][\"'”\)\]]?$")
 CANONICAL_VE_KEYS = {"item", "type", "label", "role", "priority"}
 LEGACY_VE_KEYS = {"name", "description", "desc"}
+RELATED_KEYS = {"daf", "sugyaId", "reason"}
+SUGYA_ID_DAF = re.compile(r"^[a-z0-9]+-(\d+)([ab])-s\d+$")
 
 # The complete registry of every enrichment-contract rule id. Every entry
 # here is guaranteed a key in collect_violations()'s return value, even with
@@ -146,6 +153,13 @@ RULES = (
     "prerequisiteKnowledge_blank",
     "prerequisiteKnowledge_contains_sugya_id",
     "prerequisiteKnowledge_duplicate",
+    "relatedSugyot_not_list",
+    "relatedSugyot_legacy_string_id",
+    "relatedSugyot_bad_shape",
+    "relatedSugyot_unresolved_id",
+    "relatedSugyot_daf_mismatch",
+    "relatedSugyot_self_reference",
+    "relatedSugyot_duplicate",
     "topicTags_not_list",
     "topicTags_invalid_slug",
     "topicTags_duplicate",
@@ -340,6 +354,38 @@ def collect_violations(daf_content):
                         flag("prerequisiteKnowledge_duplicate", sid, path, i, item,
                              repr(item[:40]))
                     seen.add(item.strip())
+
+        # ---- relatedSugyot -----------------------------------------------
+        rel = s.get("relatedSugyot")
+        if rel is not None and not isinstance(rel, list):
+            flag("relatedSugyot_not_list", sid, "relatedSugyot", None, rel, type(rel).__name__)
+        elif isinstance(rel, list):
+            seen_targets = set()
+            for i, item in enumerate(rel):
+                path = "relatedSugyot[%d]" % i
+                if isinstance(item, str):
+                    flag("relatedSugyot_legacy_string_id", sid, path, i, item, item)
+                    target = item
+                elif (not isinstance(item, dict) or not isinstance(item.get("sugyaId"), str)
+                      or not isinstance(item.get("daf"), str)
+                      or set(item) - RELATED_KEYS
+                      or ("reason" in item and (not isinstance(item["reason"], str)
+                                                or not item["reason"].strip()))):
+                    flag("relatedSugyot_bad_shape", sid, path, i, item, repr(item)[:60])
+                    continue
+                else:
+                    target = item["sugyaId"]
+                    m = SUGYA_ID_DAF.match(target)
+                    if target in all_ids and (not m or item["daf"] != "%d%s" % (int(m.group(1)), m.group(2))):
+                        flag("relatedSugyot_daf_mismatch", sid, path, i, item,
+                             "%s on %s" % (target, item["daf"]))
+                if target not in all_ids:
+                    flag("relatedSugyot_unresolved_id", sid, path, i, target, target)
+                elif target == sid:
+                    flag("relatedSugyot_self_reference", sid, path, i, target, target)
+                if target in seen_targets:
+                    flag("relatedSugyot_duplicate", sid, path, i, target, target)
+                seen_targets.add(target)
 
         # ---- topicTags -------------------------------------------------
         tags = s.get("topicTags")

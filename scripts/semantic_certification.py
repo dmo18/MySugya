@@ -214,6 +214,34 @@ def _looks_like_slug(value: Any) -> bool:
 
 
 @functools.lru_cache(maxsize=None)
+def _known_sugya_dafs(module: str) -> Dict[str, str]:
+    """Every real sugya id in the live corpus mapped to the daf it lives on,
+    cached per process. Used to tell whether a relatedSugyot object's
+    sugyaId/daf pair is a genuine pointer (see _reference_object_structural_keys)."""
+    return {sid: daf for sid, (daf, _doc, _sugya) in load_corpus(module).items()}
+
+
+# A relatedSugyot element in the canonical object form
+# { sugyaId, daf, reason? }. Its sugyaId and daf are pointers, exactly like
+# a bare resolving id string in the legacy form, so they are STRUCTURAL
+# only when they actually resolve: sugyaId to a real sugya, and daf to the
+# daf that sugya lives on. `reason` is authored prose and stays SEMANTIC.
+_RELATED_SUGYA_OBJECT_PATH = re.compile(r"^relatedSugyot\[[^\]]+\]$")
+
+
+def _reference_object_structural_keys(prefix: str, obj: Dict[str, Any], known_sugya_dafs: Any) -> set:
+    if not _RELATED_SUGYA_OBJECT_PATH.match(prefix) or not isinstance(known_sugya_dafs, dict):
+        return set()
+    target = obj.get("sugyaId")
+    if not isinstance(target, str) or target not in known_sugya_dafs:
+        return set()
+    keys = {"sugyaId"}
+    if obj.get("daf") == known_sugya_dafs[target]:
+        keys.add("daf")
+    return keys
+
+
+@functools.lru_cache(maxsize=None)
 def _known_sugya_ids(module: str) -> frozenset:
     """The full set of real sugya ids in the live corpus, cached per process
     (the corpus does not change mid-run). Used only to test whether a
@@ -515,7 +543,7 @@ def _classify_scalar_array_element(container_key: str, value: Any, known_sugya_i
     return "SEMANTIC"
 
 
-def _walk_semantic_value(value: Any, prefix: str, container_key: str, out: List[Tuple[str, str]], known_sugya_ids: frozenset) -> None:
+def _walk_semantic_value(value: Any, prefix: str, container_key: str, out: List[Tuple[str, str]], known_sugya_ids: Any) -> None:
     """Recursively enumerate leaf paths under `value`, classifying each as
     SEMANTIC, STRUCTURAL, or METADATA. See the classification constants
     above and _classify_leaf/_classify_scalar_array_element.
@@ -527,9 +555,13 @@ def _walk_semantic_value(value: Any, prefix: str, container_key: str, out: List[
     field "inherit" a structural classification from an enclosing container.
     """
     if isinstance(value, dict):
+        pointer_keys = _reference_object_structural_keys(prefix, value, known_sugya_ids)
         for k in sorted(value.keys()):
             v = value[k]
             child_prefix = f"{prefix}.{k}" if prefix else k
+            if k in pointer_keys:
+                out.append((child_prefix, "STRUCTURAL"))
+                continue
             _walk_semantic_value(v, child_prefix, k, out, known_sugya_ids)
         return
     if isinstance(value, list):
@@ -571,7 +603,9 @@ def enumerate_semantic_paths(module: str, daf_doc: Dict[str, Any], sugya: Dict[s
     identity/order is already part of the semantic fingerprint, so a
     reordering invalidates any prior audit regardless of path naming.
     """
-    known_sugya_ids = _known_sugya_ids(module)
+    # A {sugyaId: daf} mapping: membership tests behave exactly like the
+    # id set, and relatedSugyot objects can check their daf pointer too.
+    known_sugya_ids = _known_sugya_dafs(module)
     out: List[Tuple[str, str]] = []
     # Boundary/source-ownership fields: excluded from the semantic
     # fingerprint (they belong to sourceFingerprint) but explicitly required

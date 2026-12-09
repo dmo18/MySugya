@@ -571,6 +571,31 @@ def test_enrichment_schema_equivalence_is_lossless_and_narrow():
     )
 
 
+def test_related_sugyot_migration_is_representation_only():
+    known = {"yoma-002a-s01", "yoma-002a-s02", "yoma-003b-s01"}
+    kinds = {"related-sugyot"}
+    old_sugya = {"id": "yoma-002a-s01",
+                 "relatedSugyot": ["yoma-003b-s01", {"daf": "2a", "sugyaId": "yoma-002a-s02", "reason": "Same case."}]}
+    new_sugya = {"id": "yoma-002a-s01",
+                 "relatedSugyot": [{"daf": "3b", "sugyaId": "yoma-003b-s01"},
+                                   {"daf": "2a", "sugyaId": "yoma-002a-s02", "reason": "Same case."}]}
+    old_doc, new_doc = {"sugyot": [old_sugya]}, {"sugyot": [new_sugya]}
+    assert schema_migration_equivalent(old_doc, old_sugya, new_doc, new_sugya, known, kinds)
+    paths = _migration_path_map(old_sugya, known, kinds)
+    assert sorted(paths["relatedSugyot[0]"]) == ["relatedSugyot[0].daf", "relatedSugyot[0].sugyaId"]
+    for mutate in (
+        lambda s: s["relatedSugyot"][0].__setitem__("sugyaId", "yoma-002a-s02"),
+        lambda s: s["relatedSugyot"][0].__setitem__("reason", "Invented reason."),
+        lambda s: s["relatedSugyot"].pop(),
+    ):
+        tampered = copy.deepcopy(new_sugya)
+        mutate(tampered)
+        assert not schema_migration_equivalent(
+            old_doc, old_sugya, {"sugyot": [tampered]}, tampered, known, kinds)
+    # Undeclared kind is never silently normalized.
+    assert not schema_migration_equivalent(old_doc, old_sugya, new_doc, new_sugya, known, {"difficulty"})
+
+
 def _git(args, cwd):
     return subprocess.run(["git", *args], cwd=str(cwd), capture_output=True, text=True)
 
