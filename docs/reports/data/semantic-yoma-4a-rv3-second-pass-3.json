@@ -1,0 +1,61 @@
+{
+ "reviewId": "rv3-second3-4a",
+ "reviewerContextId": "rv3-ctx-second3-4a-b2e2bcc3c8ecabe0",
+ "daf": "4a",
+ "sourceFirst": true,
+ "method": "Read all 42 authoritative Hebrew lines of 4a, the full Hebrew Rashi column (56 lines), and the tail of 3b before opening the candidate enrichment; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and the field contracts; ran validate_source_refs.py --daf 4a (16 refs sound, 0 defects) and checked segment ownership in learning_data.js.",
+ "independentSourceFlow": [
+  "L1: 'letumat beito' completes the 3b clause (mishna is R. Yehuda ben Beteira who worries about impurity of his house). Rashi: lest his wife see blood during relations and he be impure seven days and unable to serve on Yom Kippur.",
+  "L1-6: R. Yochanan to Reish Lakish: for me (from milu'im) the baraita 'zeh vazeh mazin alav kol shiv'a mikol chata'ot she-hayu sham' fits, since there was sprinkling at milu'im; for you (from Sinai) was there sprinkling at Sinai?",
+  "L6-9: RL: is it fine for you? milu'im blood, here water. RY: no difficulty, R. Chiyya taught water entered in place of blood; but for you, sprinkling at Sinai? RL: ma'alah b'alma.",
+  "L9-11: a baraita for RY, a baraita for RL.",
+  "L11-28: baraita for RY: bezot = what is stated in the milu'im section; Aaron separated seven and served one, Moses trained him; for generations HP separates seven, two scholars of Moses' disciples (excluding Sadducees) train him; from here: HP to Parhedrin, parah priest to chamber facing the bira northeast, both sprinkled seven days; water in place of blood; ve'omer 'ka'asher asah... la'asot... lechaper' = acts of parah / acts of Yom Kippur.",
+  "L28-31: Gemara: bezot needed for the offerings; answer: would say bezeh or be'eleh, learn two.",
+  "L31-35: Gemara: why ve'omer - lest only first Yom Kippur or first HP need separation; come hear 'ka'asher asah'.",
+  "L35-40: baraita for RL: Moses went up, covered, sanctified in the cloud to receive Torah in sanctity, as it says 'vayishkon kevod H' al har Sinai'; this was an event after the Ten Commandments, at the beginning of the forty days - R. Yose HaGelili. (The words 'six days' are not on this amud; Rashi supplies 'sheshet yamim halalu'.)",
+  "L40-42: R. Akiva: 'vayishkon kevod H'' - from Rosh Chodesh; 'vaykhasehu' - continues on 4b."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 L1-9 (ends with ma'alah b'alma on L9, owned by segment l06), s02 L9-41; L42 'vaykhasehu' is the final raw line (accepted convention). All sourceRefs resolve to the correct segment.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway and type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding (resolves), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags, prerequisiteKnowledge (background-only, sugya starts at L1 and continues 3b; matches 3b text) were all checked."
+  },
+  {
+   "sugyaId": "yoma-004a-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[1].display.whats",
+     "checklistItem": 6,
+     "current": "This was after the Ten Commandments, and these six days were at the beginning of the forty days, in the words of R. Yose HaGelili.",
+     "source": "L38-40: zeh hayah ma'aseh achar aseret hadibrot she-hayu techilah le-arba'im yom divrei R. Yose HaGelili. No 'six days' on the amud; the verse quoted is only 'vayishkon kevod H' al har Sinai'. Rashi (col. L45-49) supplies 'sheshet yamim halalu'.",
+     "correction": "This was an event after the Ten Commandments, at the beginning of the forty days, in the words of R. Yose HaGelili. Rashi explains that these were the six days (of the cloud), after the Ten Commandments at the start of the forty days."
+    },
+    {
+     "path": "sugyot[1].misconceptions[1].correction",
+     "checklistItem": 6,
+     "current": "R. Yose HaGelili says it was after the Ten Commandments, and that these six days were at the beginning of the forty days.",
+     "source": "L38-40 as above; 'six days' is Rashi's, not R. Yose HaGelili's wording (item 7 also: loose quotation).",
+     "correction": "R. Yose HaGelili says it was an event after the Ten Commandments, at the beginning of the forty days (Rashi: these six days)."
+    },
+    {
+     "path": "sugyot[1].argumentFlow[7].text (step-08)",
+     "checklistItem": 7,
+     "current": "This was an event after the Ten Commandments, and these six days were at the beginning of the forty days (Rashi: the six days of the cloud) - the words of R. Yose HaGelili.",
+     "source": "L38-40: she-hayu techilah le-arba'im yom; the baraita says nothing of 'six days'.",
+     "correction": "This was an event after the Ten Commandments, at the beginning of the forty days - the words of R. Yose HaGelili. Rashi explains these as the six days of the cloud."
+    }
+   ],
+   "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (all subfields, takeaway type), argumentFlow steps 01-09 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags were all checked; no prerequisiteKnowledge present (correct, sugya does not start at L1)."
+  }
+ ],
+ "advisories": [
+  "s02 display.hint asks why the scholars must be Moses' disciples; the page gives no reason (only Rashi on the Sadducees). The quizSeed answer handles this honestly; consider a hint centered on bezot. Style only.",
+  "s01 learning.resolution 'he does not withdraw his Sinai derivation' is a negative inference from silence; acceptable but could be trimmed.",
+  "Daf summary and glossary checked and found consistent with L1-42 and Hebrew Rashi; no daf-level defect."
+ ]
+}

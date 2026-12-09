@@ -1,0 +1,43 @@
+{
+  "reviewId": "rv3-second4-8a",
+  "reviewerContextId": "rv3-ctx-second4-8a-e6280f9d2d30c8a7",
+  "daf": "8a",
+  "round": 4,
+  "sourceFirst": true,
+  "method": "Read all 41 Hebrew Gemara lines of 8a, the Hebrew Rashi column for 8a, and the tail of 7b before opening the enrichment. Built an independent flow and boundary map, then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 8a (27/27 refs sound) and confirmed relatedSugyot / requiresUnderstanding ids resolve.",
+  "independentSourceFlow": [
+    "L1-4a: completion of the kal v'chomer begun at end of 7b: tzitz has one azkara and the Torah says 'al mitzcho tamid' that he not divert attention; tefillin with many azkarot all the more so.",
+    "L4b-6a: For R. Shimon (tamid = it atones), what of 'al mitzcho v'nasa'? It fixes the tzitz's place.",
+    "L6b-8a: R. Yehuda learns the place from 'al mitzcho'; let R. Shimon too learn it from there - indeed so.",
+    "L8b-11a: Then what does R. Shimon do with 'al mitzcho v'nasa'? Fit for the forehead atones, not fit does not - excludes a broken tzitz.",
+    "L11b-13: R. Yehuda learns broken tzitz from 'metzach mitzcho'; R. Shimon does not read that implication.",
+    "L14-21a: 'Shall we say these tannaim are like those tannaim': baraita - this one and that one (Rashi: YK High Priest and parah priest) sprinkled all seven days from all the chataot (R. Meir); R. Yosei third and seventh only; R. Chanina Segan: parah priest all seven, YK High Priest third and seventh.",
+    "L21b-26a: Proposal dechuya (R. Meir) vs hutra (R. Yosei); rejected - if hutra why sprinkle at all; all hold dechuya.",
+    "L26b-34a: Proposal: dispute is tevila bizmana mitzva (R. Meir yes, R. Yosei no); challenged from baraita of the Name written on the flesh where it is established R. Yosei holds it is a mitzva.",
+    "L34b-36a: All hold tevila bizmana mitzva; dispute is whether hazaah is compared to tevila (R. Meir yes, R. Yosei no). Rashi: without the hekesh, third/seventh only sets the four-day interval.",
+    "L36b-39a: R. Chanina Segan: either way problem; answer: he does not compare, parah priest is merely a maalah.",
+    "L39b-41: Whose view is the baraita 'no difference between the parah priest and YK High Priest except that this one...' - amud ends mid-sentence."
+  ],
+  "boundaryVerdict": "VERIFIED. s01 = lines 1-13 (tzitz/tefillin and verse derivations), s02 = lines 14-41 (hazaah dispute through the cut-off question). The transition at line 14 ('נימא הני תנאי') is the natural break; line 41 ends mid-sentence and is owned by s02.",
+  "dafSummaryVerdict": "VERIFIED",
+  "dafLevelDefects": [],
+  "perSugya": [
+    {
+      "sugyaId": "yoma-008a-s01",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway and type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 8 argumentFlow steps (types, speakers, texts, sourceRefs vs segment ownership), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (ids resolve), prerequisiteKnowledge (7b background marked as background, sugya starts at line 1 and continues 7b), difficulty."
+    },
+    {
+      "sugyaId": "yoma-008a-s02",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove incl. Rashi on lo makshinan, resolution, takeaway and type, reasoningPattern, ahaMoment incl. Rashi on Shabbat 120b, learningBlocker, memoryAnchor), all 9 argumentFlow steps (types, speakers, texts, Rashi attributions, sourceRefs vs segment ownership), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot (8b continuation stated without outcome; 6a s02 description accurate), finalRuling (empty, correct), requiresUnderstanding (empty), prerequisiteKnowledge, difficulty. Ending states only that the amud ends mid-sentence."
+    }
+  ],
+  "advisories": [
+    "s01 argumentFlow step-01 speaker 'Rabbah bar Rav Huna (statement begun on 7b)': the speaker name is identifiable only from 7b. It is accurate and explicitly flagged as a continuation, and any other speaker label would misattribute, so not rejected; a coordinator may prefer it to match the background-only convention.",
+    "s01 argumentFlow step-04 is typed 'question' though its text also includes the answer ('From al mitzcho'); acceptable as a combined Q/A step.",
+    "s02 whats says the second baraita 'shows' R. Yosei holds tevila bizmana mitzva; strictly it is the 'וקיימא לן' that establishes this, as other fields correctly state."
+  ]
+}

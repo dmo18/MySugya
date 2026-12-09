@@ -1,6 +1,6 @@
 # Status
 
-Updated: 2026-12-09. Version: 15.610.
+Updated: 2026-12-09. Version: 15.627.
 
 ## Done
 
@@ -18,15 +18,41 @@ Updated: 2026-12-09. Version: 15.610.
   `docs/reports/data/semantic-yoma-2b-rv3-*.json`.
 - Owner standard recorded:
   `docs/reports/semantic-nothing-beyond-the-page.md`.
+- Overnight run 2026-12-09: external verification tool
+  `scripts/external_source_check.py` (PR #681; method in
+  `docs/external-verification.md`). Reports for 2a to 10b, with an
+  isolated reader's verdicts against Sefaria, Mechon Mamre, the
+  Kollel Iyun Hadaf outlines and Soncino:
+  `docs/reports/external-verification/yoma-<daf>.md`.
+- rv3 re-certified and merged one PR each (PRs #682 to #695): 3b,
+  4a, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 10a, 10b (31 topics; 4a
+  topic 2 re-certified again after an outside reader found a wrong
+  referent). Evidence: `docs/reports/data/semantic-yoma-<daf>-rv3-*.json`.
 
 ## In progress
 
-- Paused after 2b for the owner's go-ahead on 3a onward.
+- Held at the 4-repair limit for the owner's decision on one more
+  round (main still carries their old, untrusted certificates):
+  - 3a: topics 1 and 2 passed; topic 3 needs one word in a quiz
+    answer ("asks" to "notes").
+  - 4b: all topics passed, but a later reviewer found topics 1 and 3
+    use one line past their ranges (lines 10 and 41); fix is to widen
+    the ranges.
+  - 9b: the daf summary names Shiloh, which is only on 9a; fixing it
+    sends all six topics back through review.
+  Their review files are in `docs/reports/data/rv3-held/`.
 
 ## Next (needs owner decision)
 
-- 3a onward. 84 other certificates predate this run and are not
-  trusted; 397 topics have no certificate.
+- The extra repair round for 3a, 4b and 9b, then 11a onward. 53
+  certificates outside 2a to 10b predate this run and are not trusted;
+  397 topics have no certificate.
+- Source flags from the outside check (not changed): 9b line 1 reads
+  שהו where Sefaria has ששהו; 10a line 44 (רבא) versus Rabbah;
+  stray markers on 6a (line 29 [ג], Rashi 053 א]); Sefaria-derived
+  English errors on 2a, 3a, 3b, 4a, 5b, 8b; literal English carrying
+  next-amud text on 6a, 10b; and Rashi helper English errors on most
+  amudim. Full list in the external reports.
 
 ## Measured cost of daf 2b (delegated tokens, same unit as 2a)
 

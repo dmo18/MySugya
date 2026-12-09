@@ -1,0 +1,48 @@
+{
+ "reviewId": "rv3-second1-5a",
+ "reviewerContextId": "rv3-ctx-second1-5a-3057b7cea809df79",
+ "daf": "5a",
+ "sourceFirst": true,
+ "method": "Read all 40 Vilna Hebrew lines of 5a, the 40 Hebrew Rashi column lines (talmuddev 5a.json rashi), and the tail of 4b (R. Yochanan / R. Chanina dispute on the milu'im, 'tistayem', 'mai beinayhu amar'). Wrote an independent flow and boundary map before opening the enrichment. Then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran modules/yoma/scripts/validate_source_refs.py --daf 5a (19/19 OK), scripts/validate_enrichment_contracts.py --targets for both sugyot (target-clean), and validate_argument_taxonomy.py (valid). Segment ownership taken from learning_data.js DAF_CONTENT['5a'].",
+ "independentSourceFlow": [
+  "L1-4 (segment l01): Rav Yosef: semikha is the difference. For the one who says everything written in the milu'im holds back, semikha holds back; for the one who says what does not hold back for generations does not hold back in them, semikha does not.",
+  "L4-9 (l04, l07): For generations, how do we know it does not hold back? Baraita: 'vesamach venirtzah' - does semikha atone? Atonement is only through blood ('ki hadam hu banefesh yechaper'). Why then is it stated? If he made semikha shirei mitzva, Scripture considers him as though he did not atone, and he atoned. Rashi: shirei mitzva = did not bother to count it a mitzva and did not lean; 'as though he did not atone' = not in the choicest way; 'and he atoned' = the main atonement is blood (citing Zevachim 6a).",
+  "L10-18 (l10, l13): Rav Nachman bar Yitzchak: tenufah is the difference; same structure, baraita 'litnufah lechaper' in identical form.",
+  "L18-23 (l18, l22): Rav Pappa: separation of seven (perishat shiv'ah) is the difference; for generations not indispensable since 'it teaches matkinin and does not teach mafrishin'. Rashi: though not separated, if a disqualification befalls the first, this second serves; so separation does not hold back the service.",
+  "L23-27 (l23): Ravina: ribui seven and anointing seven is the difference. Rashi: ribui seven = serving as High Priest seven consecutive days when appointed, in eight garments (ribui = multiplied garments, eight vs. ordinary priest's four); anointing seven = oil on head and between eyelashes seven consecutive days.",
+  "L27-34 (l27, l30): For generations: baraita on 'vechiper hakohen asher yimshach oto va'asher yemale et yado lechahen tachat aviv' - why stated? Since it says 'shiv'at yamim yilbasham hakohen tachtav mibanav', I know only increased seven and anointed seven; increased seven/anointed one day, increased one day/anointed seven, from where? 'asher yimshach... va'asher yemale' - in any case. Rashi: verse is in Acharei Mot about Yom Kippur; the whole passage already says Aaron; 'I know only' = fit to enter on Yom Kippur; 'even one hour' is not read.",
+  "L34-37 (l34, l35): We found ribui seven ab initio; anointing seven ab initio from where? Either since a verse was needed to exclude it, or from the hekesh in 'uvigdei hakodesh asher le'aharon... lemoshchah vahem ulemale vam et yadam': as ribui seven, so anointing seven.",
+  "L38-40 (l38, l40): What is the reason of the one who says everything written holds back? R. Yitzchak bar Bisna: 've'asita le'aharon ulevanav kachah' - kachah denotes indispensability. 'Tinach kol milta' - the amud ends mid-sentence; continues on 5b."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = Vilna 1-22 (segments l01-l22; l22 carries the 'matkinin / mafrishin' words physically on Vilna 23, which per the accepted convention belongs to the segment starting on 22, while Vilna 23 is owned by s02 because l23 starts there). s02 = Vilna 23-40 including the final line. Split at Ravina is a natural break (three answers proved by baraita/wording vs. Ravina's answer with its own sub-question and the reason of the first position). Grouping the reason (L38-40) with Ravina is acceptable. sourceRefs 19/19 resolve correctly.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-005a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway (type and text), reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; all 6 argumentFlow steps (type, label, speaker, text, sourceRefs); conceptRefs; requiresUnderstanding (yoma-004b-s04 resolves); prerequisiteKnowledge (background-only, sugya starts at line 1 and continues the 4b question; matches 4b tail); misconceptions; relatedSugyot; visualizableElements (no role/priority); quizSeeds and their sourceRefs; finalRuling empty; difficulty; alternateAngles; topicTags."
+  },
+  {
+   "sugyaId": "yoma-005a-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[1].topicTags[2]",
+     "checklistItem": 11,
+     "current": "any-combination-valid",
+     "source": "Vilna 31-34: the baraita includes only 'nitrabeh shiv'ah venimshach yom echad' and 'nitrabeh yom echad venimshach shiv'ah' via 'mikol makom'; Rashi (column line 39) rejects the reading 'afilu sha'ah achat'. The record's own misconception 2 says the baraita does not include one who had neither seven. The page does not say any combination is valid (also item 3, generalized rule).",
+     "correction": "Replace with a slug that names only what the baraita includes, e.g. \"one-day-combinations-included\" (or \"seven-and-one-day-combinations\")."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway (type and text), reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; all 6 argumentFlow steps (types answer/proof/question/answer/answer/challenge, labels, speakers, text, sourceRefs); conceptRefs; requiresUnderstanding (yoma-005a-s01 resolves); misconceptions; relatedSugyot; visualizableElements (no role/priority); quizSeeds and sourceRefs; finalRuling empty; difficulty; alternateAngles; topicTags."
+  }
+ ],
+ "advisories": [
+  "Daf summary and s01.display.whats open with 'the answer to the question what differs' / 'opens by answering'. The question itself is on 4b; line 1's 'ika beinayhu' formula makes this acceptable connective wording, not a defect.",
+  "Glossary shiyarei mitzva: 'Rashi explains it as not bothering to count the act as a mitzva and not doing it'. Rashi's words are 've-lo samach' (did not lean), said of semikha only; consider 'and did not lean' to keep Rashi's wording exact rather than extending it to tenufah.",
+  "s01 'they prepare / they separate' content sits physically on Vilna 23 but inside segment l22 (owned by s01); accepted segment convention, noted for transparency.",
+  "s02.learning.reasoningPattern.id 'scope_of_kachah' leans toward the 5b continuation (the scope objection after 'tinach'); notes stay on-page, so advisory only. A neutral id such as 'kachah_indispensability' would avoid the hint.",
+  "s02.learning.coreTension frames the Gemara's question against the baraita's one-day cases; the page's own trigger is that only ribui seven is written ('ashkechan ribui shiv'ah'), per Rashi's 'mishichah shiv'ah heicha ketiva'. Not a false claim; advisory."
+ ]
+}

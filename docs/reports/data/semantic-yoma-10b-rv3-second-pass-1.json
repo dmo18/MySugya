@@ -1,0 +1,56 @@
+{
+ "reviewId": "rv3-second1-10b",
+ "reviewerContextId": "rv3-ctx-second1-10b-bdfbe0c75b4c95bb",
+ "daf": "10b",
+ "sourceFirst": true,
+ "method": "Read all 19 Hebrew Gemara lines of 10b (packet authoritativeHebrewLines = talmuddev lines), all 21 Hebrew Rashi lines (talmuddev 10b rashi), and the tail of 10a (talmuddev 10a lines) for context; wrote own flow and boundary map; then checked daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Checked segment ownership in learning_data.js (segment l13 holds the word ha-asurin physically on Vilna line 18; segment l18 is only 'man tana le-ha de-tanu rabbanan'). Ran validate_source_refs.py --daf 10b (22 refs OK, 0 defects), validate_argument_taxonomy.py (OK), validate_enrichment_contracts.py --targets both sugyot (target-clean OK). English rashiTranslations not used as evidence.",
+ "independentSourceFlow": [
+  "L1-2a: end of the objection begun on 10a (Abaye's challenge to Rava from the festival sukka teaching; 'granted eruv and mezuza could be rabbinic, but ma'aser?'): perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated.",
+  "L2b-6a: 'Rather, Abaye said': in the seven (Rashi: days of separation) all agree it is obligated (Rashi: Rabbi Yehuda does not dispute, like the sukka); the dispute is the rest of the year: the Rabbis decree the rest of the year on account of the seven, Rabbi Yehuda does not decree (Rashi: rather the chamber had a mezuza the rest of the year so it be held a real dwelling, so people not say the priest is imprisoned in the seven days).",
+  "L6b-7a: Rava objects: but it teaches 'the festival sukka during the festival' (Rashi: and the Rabbis exempt; so in the seven too there is one who exempts).",
+  "L7b-9: 'Rather, Rava said': rest of the year all agree exempt; dispute is in the seven (Rashi: both chamber and sukka; each side exempts in one and obligates in the other); the sukka has its own reason and the chamber its own reason.",
+  "L10-13a: sukka: Rabbi Yehuda follows his view that a sukka requires a permanent dwelling, and it is obligated in mezuza; the Rabbis follow their view that it requires a temporary dwelling, and it is not obligated (Rashi: Sukka 7b, he validates a sukka over twenty amot, which needs permanent walls, so it counts as a house for mezuza).",
+  "L13b-18a: chamber: the Rabbis hold a dwelling against one's will is called a dwelling; Rabbi Yehuda holds it is not, and rabbinically they instituted it so that people not say the High Priest is imprisoned in a prison house (bevet / ha-asurin spans L17-18).",
+  "L18b-19: new question: who is the tanna of that which the Rabbis taught: 'All' - amud ends; continues on 11a."
+ ],
+ "boundaryVerdict": "VERIFIED: s01 = Vilna 1-17 (segments l01, l02, l06, l07, l10, l13; l13 runs physically into the first word of Vilna 18), s02 = Vilna 18-19 (segments l18, l19). Topic shift at 'man tana' is correctly placed.",
+ "dafLevelDefects": [],
+ "dafSummaryVerdict": "VERIFIED",
+ "perSugya": [
+  {
+   "sugyaId": "yoma-010b-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[0].misconceptions[0].correction",
+     "checklistItem": 6,
+     "current": "The sukka distinction is about structural permanence - whether the sukka must be built as a permanent or temporary dwelling.",
+     "source": "Gemara L10-13 says only 'sukka dirat keva be'inan' / 'dirat ar'ai be'inan' (a sukka requires a permanent / temporary dwelling). The structural reading (permanent partition, sukka above twenty amot) is Rashi's explanation (Rashi lines 16-20), here stated unattributed as the Gemara's meaning (also item 1, added circumstance 'structural', 'built').",
+     "correction": "The sukka question is whether a sukka must be a permanent dwelling (Rabbi Yehuda) or a temporary dwelling (the Rabbis). Whether a dwelling occupied against one's will is called a dwelling is the separate question for the chamber, not for the sukka."
+    }
+   ],
+   "fieldsChecked": "Every field of yoma-010b-s01 was checked: lineRange, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all six argumentFlow steps (type, label, speaker, text, every sourceRef), topicTags, conceptRefs, requiresUnderstanding, both misconceptions, relatedSugyot, visualizableElements, both quizSeeds, finalRuling, difficulty, alternateAngles, both prerequisiteKnowledge items (verified against 10a tail; sugya starts at line 1 and continues 10a's argument)."
+  },
+  {
+   "sugyaId": "yoma-010b-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[1].prerequisiteKnowledge[0]",
+     "checklistItem": 3,
+     "current": "The convention of a 'who is the tanna' question used to attribute an anonymous baraita to a specific authority",
+     "source": "L18 says only 'man tana le-ha de-tanu rabbanan' (who is the tanna of that which the Rabbis taught). The item states a general convention of how the Talmud works, not what this line says.",
+     "correction": "Remove the item (prerequisiteKnowledge: []), or restate it as this line only: \"At line 18 the Gemara asks 'who is the tanna' of a teaching introduced with 'the Rabbis taught'.\""
+    }
+   ],
+   "fieldsChecked": "Every field of yoma-010b-s02 was checked: lineRange, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type open_question and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), both argumentFlow steps (type, label, speaker, text, every sourceRef), topicTags, conceptRefs, requiresUnderstanding, both misconceptions, relatedSugyot, visualizableElements, both quizSeeds, finalRuling, difficulty, alternateAngles, prerequisiteKnowledge. Nothing states 11a's content; 'continues on 11a' is permitted."
+  }
+ ],
+ "advisories": [
+  "s02 display.title 'attributing an unquoted baraita' is imprecise: the baraita's first word 'All' is quoted on L19 (as the sugya itself says). Suggest 'attributing a baraita cut off after its first word'.",
+  "s02 shortSummary, argumentFlow step-01 (text and first sourceRef note) and quizSeeds[1] describe the word ha-asurin that physically opens Vilna line 18, but in the segment data that word belongs to segment yoma-010b-l13 (s01), and the sourceRef points it at yoma-010b-l18, whose text is only 'man tana le-ha de-tanu rabbanan'. quizSeeds[1] answer 'finishing a prison house with the prisoners' also muddles the split (L17 ends 'bevet', L18 opens 'ha-asurin'; together 'in a prison house'). Recommend dropping the line-18 word discussion and quizSeeds[1] from s02 in the same repair; it teaches layout, not content.",
+  "s01 takeaway.type 'legal_principle' is defensible (states what each side's mezuza obligation depends on), but 'conceptual' may fit better since the dispute is undecided. Not rejected.",
+  "s01 argumentFlow step-01 speaker 'Gemara': the objection on L1-2 continues Abaye's challenge from 10a ('eitivei Abaye'); the 'vechi teima / bishlama ... dilma' elaboration may be read as stam, so 'Gemara' is acceptable.",
+  "Both sugyot have finalRuling null rather than empty string; contract gate accepts it."
+ ]
+}

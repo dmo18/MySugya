@@ -1,0 +1,80 @@
+{
+ "reviewId": "rv3-second1-4b",
+ "reviewerContextId": "rv3-ctx-second1-4b-6e4e4944095c66c2",
+ "daf": "4b",
+ "sourceFirst": true,
+ "method": "Read all 47 authoritative Hebrew lines, the full Hebrew Rashi column of 4b (talmuddev rashi), and the tail of 4a (from 'tanya kevateh d'Reish Lakish' onward) before opening the candidate. Wrote the flow and boundary map below. Then checked the daf summary, glossary and every field of all four sugyot sentence by sentence against the 12-item checklist and field contracts, mapped segment ownership from learning_data.js (l01 v1-4, l05 v5-9 incl. Rav on v10, l10, l16, l21, l25 v25-26, l27 v27-28, l29, l31, l34, l36 v36-40, l41, l44, l46, l47), and ran validate_source_refs.py --daf 4b (27/27 OK), validate_argument_taxonomy.py (OK) and validate_enrichment_contracts.py --targets for the four sugyot (target-clean). English helper Rashi not used as evidence.",
+ "independentSourceFlow": [
+  "L1-3: continuation of R. Akiva's words in the 4a baraita: 'and the cloud covered it' = the mountain; 'and He called to Moses' - Moses and all Israel standing; the verse came only to give honor to Moses (Rashi: the cloud was on the mountain not Moses, since he went up and down during the six days; the verse said 'to Moses' alone only for honor).",
+  "L3-5: R. Natan: the verse came only to purge food and drink in his innards, to make him like the ministering angels (Rashi: holds like R. Yosi HaGalili that the separation was for Moses; not a source for others entering the camp of the Shechina).",
+  "L5-8: R. Matya ben Charash: only to put awe on him, so Torah be given with awe, dread and trembling, 'Serve the Lord with fear and rejoice with trembling' (Rashi: he too holds like R. Yosi HaGalili).",
+  "L9-10: What is 'rejoice with trembling'? Rav Adda bar Mattana in the name of Rav: in the place of joy there shall be trembling (Rashi: place of joy = giving of the Torah of the tablets, Ps 19).",
+  "L10-21: In what do R. Yosi HaGalili and R. Akiva disagree? In the tannaitic dispute: Torah given on the sixth of the month; R. Yosi: the seventh. Sixth view: given on the sixth, went up on the seventh; seventh view: given and went up on the seventh ('He called to Moses on the seventh day'). R. Yosi HaGalili follows the first tanna, hence the six cloud days covered Moses after the Ten Commandments and the seventh-day call was for the rest of the Torah; otherwise the Ten Commandments were already received on the sixth and the cloud had departed.",
+  "L21-27: R. Akiva follows R. Yosi (seventh). Granted for R. Akiva: 24 of Sivan + 16 of Tammuz = 40, down and broke tablets on 17 Tammuz. For R. Yosi HaGalili, 6 of separation + 40 of the mountain -> not broken until 23 Tammuz. Answer: the forty include the six.",
+  "L27-31: Amar Mar: 'He called to Moses' - Moses and all Israel standing; supports R. Elazar (same words, verse only to give honor to Moses). Meitivei: 'a voice to him / unto him' - Moses heard, Israel did not. Answers: Sinai vs Tent of Meeting; or calling vs speaking (Rashi: Num 7:89, voice drawn to him alone in the Tent).",
+  "L31-36: R. Zerika / R. Elazar contradiction: Moses could not enter the Tent because of the cloud vs Moses came into the cloud: the Holy One grasped him and brought him in. School of R. Yishmael: 'betoch' / 'betoch' of the sea: a path.",
+  "L36-41: 'He called... and spoke': calling before speaking teaches derech eretz; supports R. Chanina. 'Lemor': (textually uncertain speaker chain) one told something is under 'bal yomar' until told 'go say' (Rashi: lemor = lo emor without permission).",
+  "L41-47: By inference both hold milu'im: everything written is indispensable (Rashi: refers back to Reish Lakish's challenge, which R. Yochanan conceded). R. Yochanan / R. Chanina dispute (one: all written indispensable; other: only what is indispensable for generations). Conclude R. Yochanan holds 'all written', since he gave no answer to Reish Lakish. What is between them? 'Amar' - continues on next amud."
+ ],
+ "boundaryVerdict": "REPAIR_REQUIRED. s01 (1-9) and s04 (41-47) are correct. The s02/s03 boundary is misplaced: segment yoma-004b-l27 (Vilna 27-28, 'amar Mar... mesayea leh l'R. Elazar') is the target of the meitivei that opens s03 (yoma-004b-l29) and of both 'la kashya' answers; split from it, s03 cannot state its own tension without resting on lines outside its range, and s02 ends with a topic unrelated to the date dispute. Correction: s02 lineRange 10-26 (segments l10, l16, l21, l25); s03 lineRange 27-40 (segments l27, l29, l31, l34, l36). The Vilna 27 start follows the same convention already used at the s01/s02 split on line 10.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway (type and text), reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; argumentFlow steps 01-04 (types, speakers, text, sourceRefs); conceptRefs; requiresUnderstanding (yoma-004a-s02 resolves); prerequisiteKnowledge (background-only, sugya starts at line 1 and continues the 4a baraita, content matches 4a tail); misconceptions; relatedSugyot; visualizableElements (no role/priority); quizSeeds; finalRuling empty; difficulty; alternateAngles; topicTags. Rashi claims verified against Hebrew Rashi lines 1-20."
+  },
+  {
+   "sugyaId": "yoma-004b-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "lineRange / argumentFlow.step-08 / display.title / display.oneLine / display.shortSummary / display.whats (final sentence) / learning.resolution (final sentence) / topicTags 'public-calling'",
+     "checklistItem": 9,
+     "current": "lineRange 10-28 includes segment yoma-004b-l27; step-08 'The baraita's \"Moses and all Israel were standing\" supports R. Elazar'; title '... and support for R. Elazar'; resolution 'The baraita's \"Moses and all Israel were standing\" is then said to support R. Elazar.'",
+     "source": "Vilna 27-29: 'amar Mar vayikra el Moshe Moshe vechol Yisrael omdin mesayea leh l'R. Elazar ... ela lachlok lo kavod l'Moshe. meitivei kol lo kol elav...' The support for R. Elazar is the statement attacked by the meitivei and defended by the two la kashya answers in s03.",
+     "correction": "Set s02 lineRange to 10-26. Remove the R. Elazar material from s02: delete step-08, drop '... and support for R. Elazar' from the title, delete the R. Elazar sentence from oneLine, shortSummary, whats and resolution, and replace topicTag 'public-calling' with a tag about the dates (or drop it). Move that content to s03."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; argumentFlow steps 01-08 with sourceRefs; conceptRefs; requiresUnderstanding (yoma-004b-s01); misconceptions; relatedSugyot; visualizableElements; quizSeeds; finalRuling empty; difficulty; alternateAngles; topicTags. All date arithmetic (24+16=40, 17 Tammuz, 6+40 -> 23 Tammuz, forty include six) and Rashi attributions (seventh = 7th of month; six days of Sivan passed) verified. Only the boundary defect found."
+  },
+  {
+   "sugyaId": "yoma-004b-s03",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "lineRange (and coreTension, coreMove, resolution, step-01, step-02, quizSeeds[0])",
+     "checklistItem": 9,
+     "current": "lineRange 29-40; coreTension 'The objection states that Moses heard the voice and all Israel did not.'; coreMove 'either one source refers to Sinai and the other to the Tent of Meeting'",
+     "source": "The meitivei on Vilna 29 objects to the statement on Vilna 27-29 (Moses and all Israel standing, supporting R. Elazar); 'ha beSinai' refers to that statement. With the current range the objection's target and 'the other source' lie outside s03.",
+     "correction": "Set s03 lineRange to 27-40 (add segment yoma-004b-l27). Add a first step (type support): the Master said in the baraita 'He called to Moses' - Moses and all Israel standing; this supports R. Elazar, who said the same and that the verse came only to give honor to Moses (sourceRefs l27 v27, v28). Rewrite coreTension: 'The baraita and R. Elazar say Moses and all Israel were standing when He called to Moses; the objection from \"a voice to him, a voice unto him\" says Moses heard and all Israel did not.' Name in coreMove/resolution/step-02/quiz answer that the Sinai case is the calling where all Israel stood. Add the support to title, oneLine, shortSummary, whats."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "checklistItem": 8,
+     "current": "How can it be said that Moses heard and all Israel did not hear, and how could Moses come into the cloud?",
+     "source": "Vilna 29-31: the Gemara does not question that Moses alone heard; that is the objection's own premise. What is questioned and defended is the statement that Moses and all Israel were standing at the call.",
+     "correction": "How can the baraita say that Moses and all Israel were standing when He called to Moses, if 'a voice to him, a voice unto him' shows that only Moses heard, and how could Moses come into the cloud?"
+    }
+   ],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; argumentFlow steps 01-07 with sourceRefs; conceptRefs; requiresUnderstanding; misconceptions; relatedSugyot; visualizableElements; quizSeeds; finalRuling empty; difficulty; alternateAngles; topicTags. Rashi on 'kol lo kol elav' (Num 7:89, voice drawn to him alone, Tent after the Mishkan) and on lemor ('lo emor... unless he gives permission') verified."
+  },
+  {
+   "sugyaId": "yoma-004b-s04",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor; argumentFlow steps 01-04 with sourceRefs (l41 v41-43, l44 v44, l46 v46, l47 v47); conceptRefs; requiresUnderstanding (yoma-003b-s04 resolves); misconceptions; relatedSugyot; visualizableElements; quizSeeds; finalRuling empty; difficulty; alternateAngles; topicTags. Amud-end handling correct: the answer to 'mai beinaihu' is not stated. Rashi 'mehadar le'eil... ve'odi leh' correctly attributed."
+  }
+ ],
+ "advisories": [
+  "Daf summary, glossary 'Lemor', s03 display/argumentFlow step-07/quiz name the lemor speaker 'Rabba'. The printed text reads 'amar R. (Musya bar bereih d'R. Masya mishmeih d'R. Musya) Rabba'; whats and step-07 hedge this, but the summary, glossary, takeaway and quiz state 'Rabba' flatly. Consider uniform wording such as 'the speaker (printed as Rabba, with a bracketed alternative chain)'. Not rejected: the emended text supports Rabba.",
+  "Speaker 'R. Akiva' for lines 1-3 is known from 4a; within 4b it is supported by lines 11 and 19-21 and s01 carries the 4a background in prerequisiteKnowledge. Acceptable.",
+  "s04 whats: Rashi's 'dif'ligi b'ha milta b'alma' is rendered 'the dispute is a general one'; 'stated independently / elsewhere' would be closer.",
+  "s04 learnerQuestion calls one view 'the strict opinion'; the page does not use that label. Neutral wording would be safer.",
+  "s04 step-03 second sourceRef (l46, v46, note \"'It is concluded'\"): tistayem is physically on Vilna 46 but textually belongs to segment l44; the ref is resolver-correct but l44 v44 already covers it.",
+  "s03 takeaway.type 'legal_principle' for a derech eretz teaching plus a verse derivation; 'derivation_principle' may fit better.",
+  "s01 reasoningPattern id 'multi_layer_preparation' describes Rashi's framing more than the Gemara's three readings.",
+  "Glossary headword 'ikkuv' does not appear on the page (the page uses 'me'akkev')."
+ ]
+}

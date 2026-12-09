@@ -1,0 +1,664 @@
+{
+  "reviewId": "rv3-first-4b",
+  "reviewMode": "FIRST_PASS",
+  "module": "yoma",
+  "daf": "4b",
+  "sourceFirst": true,
+  "reviewerContextId": "rv3-ctx-first-4b-863babe310ba3d59",
+  "method": "Read all 47 authoritative Hebrew lines of 4b, the full Hebrew Rashi column, and 4a lines 32-42 (context) before opening the enrichment; wrote the flow below; then checked the daf summary, all 4 glossary entries and every field of all 4 sugyot sentence by sentence against the 12-item checklist and the field contracts; checked lineRange against the segment map in learning_data.js and every sourceRef against the segment its vilnaLine resolves to. Helper English translations were not used as evidence.",
+  "independentSourceFlow": [
+    {
+      "lines": "1-3",
+      "speaker": "R. Akiva (baraita continued from 4a)",
+      "move": "'And the cloud covered it' = the mountain; 'He called to Moses' - Moses and all Israel standing; the verse came only to give honor to Moses. Rashi: cloud not on Moses since he went up and down each morning of the six days."
+    },
+    {
+      "lines": "3-5",
+      "speaker": "R. Natan",
+      "move": "The verse came only to purge the food and drink in his innards, to make him like the ministering angels. Rashi: holds like R. Yosi HaGalili that the separation was for Moses; not a model for others."
+    },
+    {
+      "lines": "5-8",
+      "speaker": "R. Matya ben Charash",
+      "move": "Only to put awe on him so the Torah is given with awe, dread, trembling; verse 'Serve the Lord with fear and rejoice with trembling'. Rashi: also like R. Yosi HaGalili."
+    },
+    {
+      "lines": "9-10",
+      "speaker": "Gemara; Rav Adda bar Mattana citing Rav",
+      "move": "What is 'rejoice with trembling'? In the place of joy there shall be trembling. Rashi: place of joy = giving of the Torah of the tablets."
+    },
+    {
+      "lines": "10-16",
+      "speaker": "Gemara; baraita",
+      "move": "What do R. Yosi HaGalili and R. Akiva disagree about? The baraita: Torah given on 6th (went up 7th) vs R. Yosi: 7th (went up 7th)."
+    },
+    {
+      "lines": "16-21",
+      "speaker": "Gemara",
+      "move": "R. Yosi HaGalili follows the first tanna: vayishkon passage is after the Ten Commandments, six days cover Moses, 7th-day call for the rest of the Torah; from Rosh Chodesh would be impossible since they received them on the 6th and the cloud departed on the 6th. R. Akiva follows R. Yosi (7th)."
+    },
+    {
+      "lines": "22-27",
+      "speaker": "Gemara",
+      "move": "Granted for R. Akiva: 24 Sivan + 16 Tammuz = 40, tablets broken 17 Tammuz. For R. Yosi HaGalili, 6 + 40 reaches 23 Tammuz. Answer: the 40 include the 6."
+    },
+    {
+      "lines": "27-28",
+      "speaker": "Gemara (Amar Mar)",
+      "move": "The baraita's 'Moses and all Israel standing' supports R. Elazar (who says the same and that the verse came only to honor Moses)."
+    },
+    {
+      "lines": "29-31",
+      "speaker": "Gemara",
+      "move": "Objection: 'a voice to him, a voice unto him' - Moses heard, Israel did not. Answers: Sinai vs Tent of Meeting; or calling vs speaking (alternatives)."
+    },
+    {
+      "lines": "31-34",
+      "speaker": "R. Zerika / R. Elazar (attribution in two versions)",
+      "move": "Contradiction: Moses could not enter the Tent because of the cloud vs Moses came into the cloud. Teaches God took hold of Moses and brought him in."
+    },
+    {
+      "lines": "34-36",
+      "speaker": "School of R. Yishmael",
+      "move": "'Betoch' here and 'betoch' of the sea: just as there a path, here a path."
+    },
+    {
+      "lines": "36-39",
+      "speaker": "Gemara; R. Chanina",
+      "move": "Why calling before speaking? Torah teaches etiquette: do not say something to another without calling him; supports R. Chanina."
+    },
+    {
+      "lines": "39-41",
+      "speaker": "Rabba (parenthetical chain of names in text)",
+      "move": "From 'lemor': one told something is under 'bal yomar' until told 'go, say'. Rashi: lemor = lo emor."
+    },
+    {
+      "lines": "41-44",
+      "speaker": "Gemara",
+      "move": "By implication both hold that in the inauguration everything written is indispensable (Rashi: refers back to Reish Lakish's challenge to R. Yochanan, which he accepted). Cited dispute R. Yochanan/R. Chanina, unattributed: all written vs only what is indispensable for generations."
+    },
+    {
+      "lines": "44-46",
+      "speaker": "Gemara",
+      "move": "Conclude R. Yochanan holds 'all written', since he did not answer Reish Lakish's 'if just as the inauguration...'. Tistayem."
+    },
+    {
+      "lines": "46-47",
+      "speaker": "Gemara",
+      "move": "What is the difference between them? 'Amar' - answer begins; amud ends mid-argument."
+    }
+  ],
+  "dafEndState": "MID_ARGUMENT",
+  "boundaryVerdict": "REPAIR_REQUIRED",
+  "boundaryNotes": "Topic transitions at 10 (bemai ka mipalgi), 27 (amar mar), 29 (meitivi), 41 (mikelal) match segment starts. Defect: s02 lineRange ended at 27 while its own segment yoma-004b-l27 (in s02's lines array) runs through line 28 and s03 starts at 29, so line 28 (the R. Elazar support) was owned by no sugya. Repaired: s02 endVilnaLine 27 -> 28. No lines array changed. Advisory for coordinator: thematically the amar-mar segment (27-28) is the setup that s03's objection attacks; moving it to s03 would require a lines-array change, which this role may not make. s03 therefore references it only via requiresUnderstanding yoma-004b-s02. Line 47 ('amar') is owned by s04; amud ends mid-argument.",
+  "dafSummaryVerdict": "REPAIR_REQUIRED",
+  "dafSummaryDefects": [
+    {
+      "fields": [
+        "summary"
+      ],
+      "lines": "3-5",
+      "checklistItem": 1,
+      "current": "so he could endure 40 days without eating",
+      "source": "R. Natan: to purge food and drink, to make him like ministering angels; no 40 days",
+      "correction": "Removed added circumstance"
+    },
+    {
+      "fields": [
+        "summary"
+      ],
+      "lines": "9-10",
+      "checklistItem": 3,
+      "current": "joy and trembling coexist in divine service",
+      "source": "In the place of joy there shall be trembling (Rav Adda citing Rav)",
+      "correction": "Quoted statement with speaker chain"
+    },
+    {
+      "fields": [
+        "summary"
+      ],
+      "lines": "9-10",
+      "checklistItem": 6,
+      "current": "Rav Adda bar Mattana then reads",
+      "source": "Rav Adda bar Mattana in the name of Rav",
+      "correction": "Added Rav"
+    },
+    {
+      "fields": [
+        "summary"
+      ],
+      "lines": "46-47",
+      "checklistItem": 9,
+      "current": "leaves open the question of practical differences",
+      "source": "Question asked; answer begins 'amar' and continues on next amud",
+      "correction": "Reworded as continuing"
+    }
+  ],
+  "glossaryVerdict": "REPAIR_REQUIRED",
+  "glossaryDefects": [
+    {
+      "fields": [
+        "glossary.Malakhei HaSharet"
+      ],
+      "lines": "3-5",
+      "checklistItem": 1,
+      "current": "would not need food or drink during his forty days on the mountain - literally angelic status",
+      "source": "purge food and drink, like ministering angels",
+      "correction": "Restated R. Natan only"
+    },
+    {
+      "fields": [
+        "glossary.Luchot"
+      ],
+      "lines": "22-27",
+      "checklistItem": 5,
+      "current": "which opinion gives the mathematically consistent account",
+      "source": "both opinions reach 17 Tammuz",
+      "correction": "Neutral description"
+    },
+    {
+      "fields": [
+        "glossary.Ikkuv"
+      ],
+      "lines": "41-44",
+      "checklistItem": 1,
+      "current": "omitting it invalidates the entire service",
+      "source": "indispensable in the inauguration",
+      "correction": "Restated to the page's terms"
+    }
+  ],
+  "perSugya": [
+    {
+      "sugyaId": "yoma-004b-s01",
+      "verdict": "REPAIR_REQUIRED",
+      "defects": [
+        {
+          "fields": [
+            "display.oneLine",
+            "display.shortSummary",
+            "display.whats",
+            "learning.ahaMoment",
+            "argumentFlow.step-02",
+            "quizSeeds[0]"
+          ],
+          "lines": "3-5",
+          "checklistItem": 1,
+          "current": "40 days without eating; cellular level; function for 40 days",
+          "source": "R. Natan: purge food and drink, like ministering angels",
+          "correction": "Removed 40 days and added physiology"
+        },
+        {
+          "fields": [
+            "display.shortSummary",
+            "display.whats",
+            "learning.coreMove",
+            "learning.resolution",
+            "argumentFlow.step-01"
+          ],
+          "lines": "1-3",
+          "checklistItem": 2,
+          "current": "cloud covered the mountain so the public could witness the call / so Israel saw",
+          "source": "Cloud = mountain; the call while all Israel stood came to give honor to Moses",
+          "correction": "Removed invented reason"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-01",
+            "display.whats"
+          ],
+          "lines": "1",
+          "checklistItem": 6,
+          "current": "Moses ascended and descended throughout those six days (as Gemara / R. Akiva)",
+          "source": "That is Rashi's explanation",
+          "correction": "Worded as Rashi"
+        },
+        {
+          "fields": [
+            "display.whats",
+            "argumentFlow.step-02"
+          ],
+          "lines": "3",
+          "checklistItem": 6,
+          "current": "R. Natan disagrees: Moses himself was covered",
+          "source": "Not in R. Natan's words; Rashi says separation was for Moses",
+          "correction": "Worded as Rashi"
+        },
+        {
+          "fields": [
+            "learning.takeaway",
+            "display.oneLine",
+            "display.shortSummary",
+            "display.whats",
+            "argumentFlow.step-04",
+            "quizSeeds[1]",
+            "learning.memoryAnchor"
+          ],
+          "lines": "9-10",
+          "checklistItem": 3,
+          "current": "joy and trembling must coexist in genuine religious experience / divine encounter",
+          "source": "In the place of joy there shall be trembling",
+          "correction": "Restated as said"
+        },
+        {
+          "fields": [
+            "learning.coreMove",
+            "learning.reasoningPattern.notes",
+            "learning.learningBlocker",
+            "misconceptions"
+          ],
+          "lines": "1-9",
+          "checklistItem": 9,
+          "current": "Rashi ties R. Akiva to no-separation chronology; the next sugya's calendar dispute",
+          "source": "That Rashi is on line 22 (s02); next sugya is out of range",
+          "correction": "Removed; kept Rashi on lines 1-9 only"
+        },
+        {
+          "fields": [
+            "learning.coreMove"
+          ],
+          "lines": "3-8",
+          "checklistItem": 1,
+          "current": "a real six-day separation before Sinai",
+          "source": "Per 4a R. Yosi HaGalili places it after the Ten Commandments; Rashi says only 'separation was for Moses'",
+          "correction": "Removed 'before Sinai'"
+        },
+        {
+          "fields": [
+            "learning.coreTension"
+          ],
+          "lines": "1-8",
+          "checklistItem": 6,
+          "current": "the Gemara insists it served a purpose",
+          "source": "These are tannaitic statements in a baraita",
+          "correction": "Reworded"
+        },
+        {
+          "fields": [
+            "display.title",
+            "learning.coreTension"
+          ],
+          "lines": "1-3",
+          "checklistItem": 8,
+          "current": "three readings of the six-day cloud / three purposes of the cloud period",
+          "source": "R. Akiva explains the call, not a purpose for the cloud period",
+          "correction": "Retitled to the cloud and the call"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-02",
+            "quizSeeds[0]"
+          ],
+          "lines": "3",
+          "checklistItem": "contract",
+          "current": "sourceRef vilnaLine 1 for R. Natan",
+          "source": "R. Natan begins on line 3 (segment l01)",
+          "correction": "vilnaLine 3"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-01..03"
+          ],
+          "lines": "1-8",
+          "checklistItem": 11,
+          "current": "type case",
+          "source": "Each step is an interpretation of a verse",
+          "correction": "type interpretation"
+        },
+        {
+          "fields": [
+            "visualizableElements"
+          ],
+          "lines": "1-9",
+          "checklistItem": 12,
+          "current": "role/priority; 'Moses kneeling'",
+          "source": "Not supported",
+          "correction": "Removed role/priority and invented image"
+        },
+        {
+          "fields": [
+            "alternateAngles"
+          ],
+          "lines": "3-5",
+          "checklistItem": 1,
+          "current": "Moses became temporarily non-human",
+          "source": "Not on page",
+          "correction": "Replaced with Rashi-grounded angle"
+        },
+        {
+          "fields": [
+            "requiresUnderstanding",
+            "prerequisiteKnowledge"
+          ],
+          "lines": "1",
+          "checklistItem": 9,
+          "current": "requiresUnderstanding yoma-003b-s04 only; previous-amud background unstated",
+          "source": "Sugya starts at line 1 continuing the 4a baraita (yoma-004a-s02)",
+          "correction": "requiresUnderstanding yoma-004a-s02; background-only prerequisiteKnowledge added"
+        },
+        {
+          "fields": [
+            "display.hint"
+          ],
+          "lines": "1-10",
+          "checklistItem": 5,
+          "current": "which reading do you find most compelling... honor, physiology, psychology",
+          "source": "Labels not on page",
+          "correction": "Source-bound question"
+        }
+      ]
+    },
+    {
+      "sugyaId": "yoma-004b-s02",
+      "verdict": "REPAIR_REQUIRED",
+      "defects": [
+        {
+          "fields": [
+            "lineRange"
+          ],
+          "lines": "27-28",
+          "checklistItem": "contract",
+          "current": "endVilnaLine 27",
+          "source": "Segment l27 (owned by s02) runs through line 28; line 28 unowned",
+          "correction": "endVilnaLine 28"
+        },
+        {
+          "fields": [
+            "display.whats"
+          ],
+          "lines": "10",
+          "checklistItem": 7,
+          "current": "The Gemara asks which position is consistent with 17 Tammuz",
+          "source": "Gemara asks what R. Yosi HaGalili and R. Akiva disagree about",
+          "correction": "Restated"
+        },
+        {
+          "fields": [
+            "learning.coreMove"
+          ],
+          "lines": "22-27",
+          "checklistItem": 10,
+          "current": "whichever opinion... wins the arithmetic argument",
+          "source": "R. Yosi HaGalili answers; no winner",
+          "correction": "Rewritten"
+        },
+        {
+          "fields": [
+            "learning.takeaway"
+          ],
+          "lines": "22-27",
+          "checklistItem": "3,4",
+          "current": "A tannaitic dispute can be tested...; the losing opinion",
+          "source": "Specific count, both reconciled",
+          "correction": "Restated the case; type logical_principle"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-05",
+            "display.whats"
+          ],
+          "lines": "27-28",
+          "checklistItem": "1,10",
+          "current": "label 'R. Elazar's view confirmed'; 'not that Israel heard the content'",
+          "source": "Only 'supports R. Elazar'; challenged immediately in s03",
+          "correction": "Reworded as support; type support"
+        },
+        {
+          "fields": [
+            "argumentFlow"
+          ],
+          "lines": "12-21",
+          "checklistItem": 9,
+          "current": "No step for the baraita detail or R. Yosi HaGalili's reasoning; step-03 '13 Sivan' computed",
+          "source": "Lines 12-21 give it",
+          "correction": "Added steps; removed computed date"
+        },
+        {
+          "fields": [
+            "learning.ahaMoment"
+          ],
+          "lines": "25-27",
+          "checklistItem": 1,
+          "current": "overshoots or undershoots",
+          "source": "Text: until 23 Tammuz",
+          "correction": "Corrected"
+        },
+        {
+          "fields": [
+            "visualizableElements"
+          ],
+          "lines": "22-27",
+          "checklistItem": 12,
+          "current": "role/priority; 'works backward'",
+          "source": "Gemara counts forward",
+          "correction": "Removed role/priority, corrected"
+        }
+      ]
+    },
+    {
+      "sugyaId": "yoma-004b-s03",
+      "verdict": "REPAIR_REQUIRED",
+      "defects": [
+        {
+          "fields": [
+            "argumentFlow.step-01",
+            "learning.learnerQuestion"
+          ],
+          "lines": "27-28",
+          "checklistItem": 9,
+          "current": "quotes 'Moses and all Israel standing' as part of the contradiction",
+          "source": "That is in s02's range",
+          "correction": "Objection stated from its own lines; dependency via requiresUnderstanding"
+        },
+        {
+          "fields": [
+            "display.whats",
+            "argumentFlow.step-01",
+            "learning.coreTension"
+          ],
+          "lines": "29-30",
+          "checklistItem": 6,
+          "current": "the verse says at the Tent...",
+          "source": "The objection does not mention the Tent; Rashi identifies the verse",
+          "correction": "Worded as Rashi"
+        },
+        {
+          "fields": [
+            "display.oneLine",
+            "display.shortSummary",
+            "display.whats",
+            "argumentFlow.step-04"
+          ],
+          "lines": "31-34",
+          "checklistItem": 6,
+          "current": "R. Elazar (via R. Zerika) says God grabbed him",
+          "source": "Two versions of who raised the contradiction; answer is 'melamed' in that statement",
+          "correction": "Both versions given"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-03"
+          ],
+          "lines": "31-33",
+          "checklistItem": 7,
+          "current": "note: Moses blocked from Tent yet speaks with God there",
+          "source": "Moses came into the cloud",
+          "correction": "Corrected"
+        },
+        {
+          "fields": [
+            "learning.resolution"
+          ],
+          "lines": "29-31",
+          "checklistItem": 2,
+          "current": "Sinai required public witness to honor Moses; Tent private by design",
+          "source": "No reason given",
+          "correction": "Removed"
+        },
+        {
+          "fields": [
+            "learning.ahaMoment",
+            "learning.memoryAnchor",
+            "misconceptions",
+            "alternateAngles"
+          ],
+          "lines": "39-41",
+          "checklistItem": "1,3,5",
+          "current": "information ethics; custodian not owner; Torah as a manual for interpersonal behavior",
+          "source": "Rabba's rule and Rashi lo emor only",
+          "correction": "Rewritten"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-05"
+          ],
+          "lines": "36-39",
+          "checklistItem": 1,
+          "current": "address them by name or signal",
+          "source": "Text: unless he calls him",
+          "correction": "Removed; added R. Chanina support"
+        },
+        {
+          "fields": [
+            "display.hint"
+          ],
+          "lines": "29-41",
+          "checklistItem": 3,
+          "current": "what does that tell you about how the sugya treats lo kashya answers / plain sense vs derivation",
+          "source": "Generalizing",
+          "correction": "Source-bound question"
+        },
+        {
+          "fields": [
+            "display.whats",
+            "quizSeeds[0]"
+          ],
+          "lines": "30-31",
+          "checklistItem": 7,
+          "current": "the calling itself, not just the content, is what differs",
+          "source": "ha bi-keriah ha be-dibbur",
+          "correction": "Restated"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-01",
+            "argumentFlow.step-03"
+          ],
+          "lines": "29-33",
+          "checklistItem": 11,
+          "current": "challenge/question",
+          "source": "objection; contradiction",
+          "correction": "Types corrected"
+        },
+        {
+          "fields": [
+            "visualizableElements"
+          ],
+          "lines": "29-41",
+          "checklistItem": 12,
+          "current": "role/priority",
+          "source": "unsupported",
+          "correction": "Removed"
+        }
+      ]
+    },
+    {
+      "sugyaId": "yoma-004b-s04",
+      "verdict": "REPAIR_REQUIRED",
+      "defects": [
+        {
+          "fields": [
+            "display.oneLine",
+            "display.shortSummary",
+            "display.whats",
+            "argumentFlow.step-01",
+            "learning.learningBlocker",
+            "misconceptions",
+            "display.hint"
+          ],
+          "lines": "41",
+          "checklistItem": 6,
+          "current": "'both of them' = Reish Lakish and R. Yochanan; R. Yochanan conceded, stated as Gemara",
+          "source": "Rashi's explanation",
+          "correction": "Worded as Rashi"
+        },
+        {
+          "fields": [
+            "display.oneLine",
+            "display.shortSummary"
+          ],
+          "lines": "41-43",
+          "checklistItem": 7,
+          "current": "inauguration requirements can invalidate the service",
+          "source": "everything written in them is indispensable in them",
+          "correction": "Page wording"
+        },
+        {
+          "fields": [
+            "learning.takeaway",
+            "learning.reasoningPattern.notes"
+          ],
+          "lines": "44-46",
+          "checklistItem": "3,5",
+          "current": "In Talmudic debate silence is treated as concession; standard Talmudic inference pattern",
+          "source": "Only this case",
+          "correction": "Restated; type logical_principle"
+        },
+        {
+          "fields": [
+            "learning.ahaMoment",
+            "learning.memoryAnchor"
+          ],
+          "lines": "45-46",
+          "checklistItem": 1,
+          "current": "accusation / accused",
+          "source": "a challenge ('if just as...')",
+          "correction": "Reworded"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-04"
+          ],
+          "lines": "47",
+          "checklistItem": 1,
+          "current": "daf cuts off mid-word",
+          "source": "'amar' is a whole word; answer continues next amud",
+          "correction": "Corrected"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-02"
+          ],
+          "lines": "43",
+          "checklistItem": "contract",
+          "current": "sourceRef l44 vilna 44 'narrower position continues into this segment'",
+          "source": "Narrower view ends inside segment l41 (line 43-44)",
+          "correction": "l41 vilna 43"
+        },
+        {
+          "fields": [
+            "argumentFlow.step-01",
+            "step-02"
+          ],
+          "lines": "41-44",
+          "checklistItem": 11,
+          "current": "type case",
+          "source": "inference; dispute",
+          "correction": "Types corrected"
+        },
+        {
+          "fields": [
+            "visualizableElements"
+          ],
+          "lines": "41-46",
+          "checklistItem": 12,
+          "current": "role/priority",
+          "source": "unsupported",
+          "correction": "Removed"
+        }
+      ]
+    }
+  ],
+  "repairScope": "summary, glossary (3 entries), all 4 sugyot: display, learning, argumentFlow, misconceptions, visualizableElements, quizSeeds, alternateAngles (s01,s03), conceptRefs labels (s01,s03), requiresUnderstanding+prerequisiteKnowledge (s01), lineRange (s02 end 27->28). rashiTranslations and lines arrays untouched.",
+  "suspectedSourceErrors": "None. Line 39 contains a parenthetical chain of names '(מוסיא בר בריה דרבי מסיא משמיה דר' מוסיא)' before 'רבה'; this is the printed text's own bracketing, treated as textually uncertain, not edited.",
+  "allFieldsChecked": "Every semantic field on the amud was checked, including ones that looked fine: daf summary; all 4 glossary entries; for each of the 4 sugyot the lineRange, display.title/oneLine/shortSummary/whats/hint, every learning field (learnerQuestion, coreTension, coreMove, resolution, takeaway type and text, reasoningPattern id/category/notes, ahaMoment, learningBlocker, memoryAnchor), every argumentFlow step (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, prerequisiteKnowledge, misconceptions, relatedSugyot, visualizableElements, quizSeeds and their sourceRefs, finalRuling (empty in all four, correct), difficulty, alternateAngles, topicTags (all four sets judged accurate and kept)."
+}

@@ -1,0 +1,39 @@
+{
+ "reviewId": "rv3-second3-5a",
+ "reviewerContextId": "rv3-ctx-second3-5a-5f0bdfb21c70d196",
+ "daf": "5a",
+ "sourceFirst": true,
+ "method": "Read the full Hebrew Gemara of 5a (talmuddev lines 1-40), the Hebrew Rashi (40 Vilna column lines) and the tail of 4b, and wrote an independent flow and boundary map before opening the candidate. Then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Mapped segment ids from learning_data.js (l01 1-3, l04 4-6, l07 7-9, l10 10-12, l13 13-17, l18 18-21, l22 22, l23 23-26, l27 27-29, l30 30-33, l34 34, l35 35-37, l38 38-39, l40 40). Ran validate_source_refs.py --daf 5a --strict (19 refs sound, 0 defects), validate_argument_taxonomy.py (OK) and validate_enrichment_contracts.py --targets for both sugyot (target clean). No repository file changed.",
+ "independentSourceFlow": [
+  "L1-4 Rav Yosef: semikha is the difference between the two positions on 'them' (Rashi L17-18: the seven days of filling, milu'im): under 'everything written in them holds back' semikha holds back; under 'what does not hold back for generations does not hold back in them' it does not.",
+  "L4-9 Gemara: for generations, how do we know it does not hold back? Baraita on 'and he shall lean... and it shall be accepted': does semikha atone? Atonement is only through blood ('for the blood atones by the soul'). Why stated? If he made semikha remnants of a mitzva, Scripture considers him as though he did not atone, and he atoned. Rashi: did not count it a mitzva and did not lean; not atoned in the choicest way; atoned because the main atonement is blood.",
+  "L10-18 Rav Nachman bar Yitzchak: tenufah is the difference; same structure, baraita on 'for waving, to atone'.",
+  "L18-23 Rav Pappa: separation of seven is the difference; for generations, from the teaching saying 'they prepare' and not 'they separate'. Rashi: though not separated, if the first becomes disqualified the second serves, so separation does not hold back.",
+  "L23-34 Ravina: ribui seven and anointing seven. Rashi: seven consecutive days in eight garments when appointed; oil on head and between eyelashes seven consecutive days. For generations: baraita on 'and the priest who shall be anointed and who shall be consecrated': why stated? From 'seven days... shall wear them' I know only increased 7 and anointed 7; increased 7 anointed 1 day, increased 1 day anointed 7, from where? The verse says ... in any case.",
+  "L34-37 Gemara: ribui seven ab initio is found; anointing seven ab initio from where? Either since a verse was needed to exclude it, or the juxtaposition in 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them': as ribui is seven, anointing is seven.",
+  "L38-40 What is the reason of the one who says everything written holds back? R. Yitzchak bar Bisna: 'and so shall you do to Aaron and his sons, thus' - 'thus' is indispensability. 'Tinach kol milta' begins and the amud ends mid-sentence."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = Vilna 1-22 (Rav Yosef, Rav Nachman bar Yitzchak, Rav Pappa); s02 = Vilna 23-40 (Ravina, the ab initio question, R. Yitzchak bar Bisna, 'tinach kol milta'). Vilna 23 carries the tail of Rav Pappa's proof but segment l23 (Ravina) starts there, so by convention it belongs to s02; l22 is correctly anchored at 22. sourceRefs all resolve (validator strict: 0 defects).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-005a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (types, speakers, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-004b-s04 resolves; it is the 4b sugya ending at the 'mai beinayhu' question), prerequisiteKnowledge (background-only, sugya starts at line 1 and continues 4b; matches 4b L41-47), misconceptions, relatedSugyot, visualizableElements (no role/priority), quizSeeds and their sourceRefs, finalRuling (empty), difficulty, alternateAngles, topicTags. Rashi-derived details are attributed to Rashi."
+  },
+  {
+   "sugyaId": "yoma-005a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-06 (types, speakers, text, sourceRefs incl. l38@39 and l40@40), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds and sourceRefs, finalRuling (empty), difficulty, alternateAngles, topicTags. The amud end is respected: 'tinach kol milta' is reported as continuing on the next amud with no outcome stated."
+  }
+ ],
+ "advisories": [
+  "Daf summary and s01 refer to the 'milu'im' and to 'the question what differs'; the word and the question are on 4b, but Rashi on 5a (L17-18, 'seven days he shall fill') identifies 'them' as the milu'im and 'ikka beinayhu' on 5a implies the question, so not counted as out of range.",
+  "s02 learning.reasoningPattern.id 'scope_of_kachah' leans toward the scope discussion that unfolds on 5b; on 5a only 'tinach kol milta' (every matter) begins it. Acceptable, but a future edit could prefer an id about 'kachah denotes indispensability'.",
+  "s02 learning.coreTension frames the inclusion of one-day cases as the trigger for the ab initio question; on the page the question arises because only ribui seven has a stated ab initio source. No causal claim is made, so advisory only.",
+  "Boundary choice: Ravina is the fourth answer in the same series as s01; grouping him with s02 is an acceptable editorial split, not a defect."
+ ]
+}

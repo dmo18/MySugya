@@ -1,0 +1,493 @@
+{
+ "reviewId": "rv3-first-8b",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "8b",
+ "sourceFirst": true,
+ "method": "Read all 32 Hebrew Gemara lines of 8b, all 50 Hebrew Rashi lines, and the last 10 lines of 8a (context only); wrote the flow below before opening the enrichment; then checked daf summary, glossary and every field of all 3 sugyot sentence by sentence against the 12-item checklist and field contracts; checked lineRange and every sourceRef against segment starts in learning_data.js; repaired in one pass; ran validate_source_refs.py, validate_argument_taxonomy.py and validate_enrichment_contracts.py --targets.",
+ "independentSourceFlow": [
+  {
+   "lines": "1-3a",
+   "speaker": "Cited teaching (begun on 8a)",
+   "move": "Concludes: this one's separation is for holiness and fellow priests touch him; that one's for purity and fellow priests do not touch him. Rashi: first = enters the camp of the Shechina; second = kept strictly pure because they make him impure that day and immerse him, against the Sadducees."
+  },
+  {
+   "lines": "3-4a",
+   "speaker": "Gemara",
+   "move": "Kman: R. Meir or R. Yosei; for R. Chanina Segan there is also this difference (Rashi: one sprinkled all seven days, the other not)."
+  },
+  {
+   "lines": "4-10a",
+   "speaker": "R. Yosei b'R. Chanina",
+   "move": "Challenge: granted day 1, 2, 3 (perhaps third) and 5, 6, 7 (perhaps seventh); why sprinkle on the fourth at all, no doubt of third or seventh. Rashi: no corpse impurity after separation; if fourth were seventh, third fell before separation unsprinkled, seventh without third is nothing."
+  },
+  {
+   "lines": "10-14a",
+   "speaker": "Gemara",
+   "move": "Answer: by your reasoning is there sprinkling all seven? Hazaah is shvut, does not override Shabbat; so seven apart from Shabbat; here too seven apart from the fourth."
+  },
+  {
+   "lines": "14-21a",
+   "speaker": "Rava",
+   "move": "Therefore YK kohen gadol (depends on fixing of the month) separated on 3 Tishrei whenever it falls (Rashi: sprinkling void two days when fourth not Shabbat); parah priest (depends on us) separated on the fourth day of the week so his fourth day falls on Shabbat (Rashi: interrupted only one day)."
+  },
+  {
+   "lines": "21-28",
+   "speaker": "Mishnah quote; baraita, R. Yehuda",
+   "move": "'To the Chamber of Parhedrin': was it not the Chamber of Balvati? At first called Balvati; since money given for priesthood and changed every 12 months like parhedrin, called Parhedrin. Rashi: parhedrin = king's officials; at first = days of Shimon HaTzaddik; priests bought office from Hasmonean kings, were wicked, did not finish their year, each rebuilt the chamber to bear his name."
+  },
+  {
+   "lines": "29-30",
+   "speaker": "Mishnah (tenan hatam)",
+   "move": "Bakers: Sages obligated them to separate only terumat maaser and challah. Rashi: bakers buying from am haaretz; leniency concerns second tithe of demai for a chaver baker who sells at every hour; others bring up second tithe of demai; first tithe and poor tithe separated not given."
+  },
+  {
+   "lines": "31-32",
+   "speaker": "Gemara",
+   "move": "'Granted, terumah gedolah not, as it was taught: lefi' - cut off mid-citation; continues on 9a."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-21, s02 21-28, s03 29-32 match the source: Rava ends and the Mishnah quote begins on line 21 (segment l21 starts there); the bakers' Mishnah starts line 29. All sourceRef lineIds resolve to the segment owning the vilnaLine (l01 for 1 and 3, l04 for 4, l08 for 8, l10, l14, l21, l24, l29, l31, l32). No lineRange changed.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "10-14",
+   "checklistItem": "7",
+   "current": "day-4 sprinkling ... is still performed because the schedule runs all seven days except Shabbat",
+   "source": "Gemara: seven apart from Shabbat, here too seven apart from the fourth (day 4 not sprinkled)",
+   "correction": "Rewritten to the Gemara's actual answer"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "4-10",
+   "checklistItem": "6",
+   "current": "no new tumah can arise once separation has begun; seventh without third accomplishes nothing (as Gemara)",
+   "source": "Rashi's explanation, not the Gemara's words",
+   "correction": "Attributed to Rashi"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "4-10",
+   "checklistItem": "8",
+   "current": "challenges the Mishnah's day-4 sprinkling",
+   "source": "No Mishnah on this amud schedules day-4 sprinkling; the challenge is generic",
+   "correction": "Removed 'the Mishnah'"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "21-28",
+   "checklistItem": "1",
+   "current": "Chamber of Persian Governors; Persian parhedrin",
+   "source": "Rashi: king's officials; nothing Persian",
+   "correction": "Removed 'Persian'"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "29-32",
+   "checklistItem": "6",
+   "current": "a baraita rules that bakers who are chaverim give ...",
+   "source": "tenan hatam = Mishnah; chaver is Rashi; Mishnah says 'separate'",
+   "correction": "Mishnah, 'separate', Rashi attribution"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "29-32",
+   "checklistItem": "9",
+   "current": "tier-by-tier justification; cut off after the single word 'because'",
+   "source": "Only 'granted terumah gedolah not, as it was taught: lefi'; no tiers stated",
+   "correction": "Rewritten to the page"
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "fields": [
+    "glossary.Parhedrin"
+   ],
+   "lines": "21-28",
+   "checklistItem": "1",
+   "current": "Persian governors ... corrupt Second Temple High Priests replaced annually",
+   "source": "Rashi: king's officials; baraita: changed every 12 months",
+   "correction": "Rewritten"
+  },
+  {
+   "fields": [
+    "glossary.Dema'i"
+   ],
+   "lines": "29-32",
+   "checklistItem": "9",
+   "current": "terumah gedolah assumed already taken; maaser sheni must be redeemed; Yoma 8b-9a",
+   "source": "Not on the amud (9a content and outside halachic background)",
+   "correction": "Rewritten to Rashi's usage only"
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-008b-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "summary-like fields: display.oneLine",
+      "display.shortSummary",
+      "display.hint",
+      "learning.coreTension",
+      "learning.learningBlocker",
+      "learning.ahaMoment",
+      "argumentFlow.step-04",
+      "argumentFlow.step-05",
+      "misconceptions",
+      "quizSeeds",
+      "visualizableElements"
+     ],
+     "lines": "10-21",
+     "checklistItem": "7",
+     "current": "Day 4 is still sprinkled on weekdays as part of 'all seven except Shabbat'; YK kohen gadol sometimes performs a pointless sprinkling",
+     "source": "'shiv'a levar mi-revi'i': seven apart from the fourth; Rashi: kohen gadol's sprinkling void two days",
+     "correction": "Rewritten throughout"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-03",
+      "quizSeeds[0]"
+     ],
+     "lines": "4-10",
+     "checklistItem": "8",
+     "current": "challenge framed as about the YK kohen gadol's sprinkling on days 1-7",
+     "source": "Gemara does not name whose sprinkling; Rashi says one of the two is sprinkled all seven",
+     "correction": "Made generic"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03",
+      "coreTension",
+      "quizSeeds",
+      "misconceptions"
+     ],
+     "lines": "4-10",
+     "checklistItem": "6",
+     "current": "no new tumah since separation; seventh without third void stated as Gemara",
+     "source": "Rashi lines 14-21",
+     "correction": "Attributed to Rashi"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01",
+      "argumentFlow.step-02"
+     ],
+     "lines": "1-3",
+     "checklistItem": "9",
+     "current": "'only one difference', 'single difference'",
+     "source": "'ein bein ... ela' is on 8a",
+     "correction": "Removed; background moved to prerequisiteKnowledge"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-02"
+     ],
+     "lines": "3",
+     "checklistItem": "11",
+     "current": "type clarification",
+     "source": "Gemara identifies the author (kman)",
+     "correction": "type identification"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "14-21",
+     "checklistItem": "3",
+     "current": "Halachic problems can sometimes be solved through scheduling...",
+     "source": "Rava's specific ruling only",
+     "correction": "Restated Rava's ruling"
+    },
+    {
+     "fields": [
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "14-21",
+     "checklistItem": "5",
+     "current": "A recurring Talmudic move ... clean example",
+     "source": "Not on page",
+     "correction": "Restricted to Rava's distinction"
+    },
+    {
+     "fields": [
+      "learning.coreMove"
+     ],
+     "lines": "14-21",
+     "checklistItem": "1",
+     "current": "This is a scheduling solution, not a halachic change",
+     "source": "Unstated",
+     "correction": "Replaced with the Gemara's answer"
+    },
+    {
+     "fields": [
+      "learning.memoryAnchor"
+     ],
+     "lines": "14-21",
+     "checklistItem": "1",
+     "current": "Shvut saves the day - literally",
+     "source": "Unstated evaluative add-on",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "1",
+     "checklistItem": "9",
+     "current": "(no background-only flag for 8a material)",
+     "source": "8a background",
+     "correction": "Added background-only item"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008b-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.title",
+      "oneLine",
+      "shortSummary",
+      "quizSeeds",
+      "misconceptions",
+      "visualizableElements",
+      "argumentFlow.step-01"
+     ],
+     "lines": "21-28",
+     "checklistItem": "1",
+     "current": "Persian governors/parhedrin, Persian bureaucrats",
+     "source": "Rashi: king's officials",
+     "correction": "Removed 'Persian'"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "shortSummary",
+      "whats",
+      "coreMove",
+      "resolution",
+      "takeaway",
+      "argumentFlow.step-02"
+     ],
+     "lines": "24-28",
+     "checklistItem": "6",
+     "current": "purchased office, corrupt occupants not surviving the year, demolished and rebuilt chamber stated as baraita",
+     "source": "Baraita: money given, changed every 12 months; rest is Rashi",
+     "correction": "Attributed to Rashi"
+    },
+    {
+     "fields": [
+      "display.hint",
+      "misconceptions[0]",
+      "visualizableElements[1]",
+      "coreTension"
+     ],
+     "lines": "21-28",
+     "checklistItem": "5",
+     "current": "criticism, moral critique, embedded social criticism, critical not honorific",
+     "source": "Page uses no evaluative label",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "learning.takeaway",
+      "reasoningPattern.notes"
+     ],
+     "lines": "21-28",
+     "checklistItem": "3",
+     "current": "Temple institutions encode historical memory; Talmudic discussions of place names often double as commentary",
+     "source": "Single case",
+     "correction": "Restated the baraita"
+    },
+    {
+     "fields": [
+      "learning.learningBlocker"
+     ],
+     "lines": "21-23",
+     "checklistItem": "2",
+     "current": "His question is rhetorical - he knows the name changed",
+     "source": "Unstated",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "quizSeeds[1]"
+     ],
+     "lines": "24",
+     "checklistItem": "1",
+     "current": "High Priesthood still held with integrity",
+     "source": "Rashi: Shimon HaTzaddik lived long",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "relatedSugyot[9a-s02]"
+     ],
+     "lines": "-",
+     "checklistItem": "9",
+     "current": "300+ kohanim gedolim calculation",
+     "source": "9a content",
+     "correction": "Entry removed"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision stated",
+     "correction": "Empty string"
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "-",
+     "checklistItem": "11",
+     "current": "corruption",
+     "source": "Page: money given for the priesthood",
+     "correction": "priesthood-for-money"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "-",
+     "checklistItem": "1",
+     "current": "Shimon HaTzaddik as a defining early era",
+     "source": "Rashi only names him",
+     "correction": "Neutral item"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008b-s03",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "argumentFlow.step-01",
+      "oneLine",
+      "shortSummary"
+     ],
+     "lines": "29",
+     "checklistItem": "6",
+     "current": "baraita; speaker Baraita",
+     "source": "tenan hatam = Mishnah",
+     "correction": "Mishnah"
+    },
+    {
+     "fields": [
+      "oneLine",
+      "shortSummary",
+      "coreTension",
+      "resolution",
+      "takeaway",
+      "memoryAnchor",
+      "quizSeeds",
+      "misconceptions",
+      "finalRuling",
+      "visualizableElements",
+      "argumentFlow.step-02"
+     ],
+     "lines": "29-30",
+     "checklistItem": "8",
+     "current": "bakers still separate (not give) maaser rishon and maaser ani",
+     "source": "Rashi states that of 'every other person' / general demai, not of bakers",
+     "correction": "Rewritten to what Rashi says"
+    },
+    {
+     "fields": [
+      "shortSummary",
+      "argumentFlow.step-03",
+      "reasoningPattern.notes"
+     ],
+     "lines": "32",
+     "checklistItem": "6",
+     "current": "Rashi notes that it is completed on 9a",
+     "source": "Hebrew Rashi line 50 is only 'lefi'; the note is in the helper translation only",
+     "correction": "Removed"
+    },
+    {
+     "fields": [
+      "shortSummary",
+      "whats",
+      "coreTension",
+      "coreMove",
+      "takeaway",
+      "finalRuling",
+      "memoryAnchor"
+     ],
+     "lines": "31-32",
+     "checklistItem": "9",
+     "current": "tier-by-tier justification beginning with terumah gedolah",
+     "source": "Only 'granted terumah gedolah not, as it was taught: lefi'",
+     "correction": "Removed tiers"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "29-32",
+     "checklistItem": "3",
+     "current": "A baraita's conclusion can be recorded before its justification; the Gemara sometimes builds proofs spanning a daf",
+     "source": "General statement",
+     "correction": "Restated Mishnah and Rashi"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03"
+     ],
+     "lines": "31-32",
+     "checklistItem": "11",
+     "current": "type stub",
+     "source": "Gemara begins a citation",
+     "correction": "type citation; added l31 ref"
+    },
+    {
+     "fields": [
+      "relatedSugyot[9a-s01].reason"
+     ],
+     "lines": "-",
+     "checklistItem": "9",
+     "current": "explains maaser sheni exemption via Yochanan High Priest and Ulla",
+     "source": "9a content",
+     "correction": "Neutral continuation reason"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "29-30",
+     "checklistItem": "1",
+     "current": "bakers who are chaverim and buy from amei ha'aretz ... separate maaser rishon",
+     "source": "Mishnah only says TM and challah",
+     "correction": "Mishnah wording only"
+    }
+   ]
+  }
+ ],
+ "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence, including ones that looked fine: daf summary, all 3 glossary entries, and for each of the 3 sugyot display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type,text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor, every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling, requiresUnderstanding, prerequisiteKnowledge, difficulty, lineRange. conceptRefs (reserved) and rashiTranslations/lines were not edited.",
+ "sourceFlags": "Advisory, no edit: rashiTranslations vilnaLine 50 English says 'the comment is completed on 9a' but the Hebrew Rashi line 50 is only the catchword 'lefi'; the helper translation adds an unsupported note."
+}

@@ -1,0 +1,38 @@
+{
+ "reviewId": "rv3-second4-3a",
+ "reviewerContextId": "rv3-ctx-second4-3a-cc435d2550868e14",
+ "daf": "3a",
+ "sourceFirst": true,
+ "method": "Read all 20 Vilna lines of the 3a Gemara Hebrew (talmuddev 3a.json lines, matching packet authoritativeHebrewLines), all 38 lines of Hebrew Rashi, and the tail of 2b for context, and wrote the flow and boundary map below before opening currentEnrichment. Then checked the daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Segment ids and vilna_line values taken from learning_data.js (l01a=1, l01b=1, l04=4, l07=7, l13=13, l16=16, l20=20). Ran modules/yoma/scripts/validate_source_refs.py --daf 3a: 9 refs, 0 defects. Checked argumentFlow types against shared/argument_step_taxonomy.json. Confirmed Rav Ashi attribution of the line-1 statement from 2b lines (context only).",
+ "independentSourceFlow": [
+  "L1 (seg l01a): end of the statement from 2b (Rav Ashi: even for the view that Shemini is a festival by itself, that is only for) paze\"r kashe\"v. Rashi: payis - no lottery among the watches for the Sukkot bulls, but for the eighth-day bull a lottery from the start; zeman - shehecheyanu; regel - the name Chag HaSukkot is not on it; korban - one bull, one ram, seven lambs vs many bulls, two rams, 14 lambs; shir - its song differs, not specified for us; berakha - blessing for the king's life (Tosefta Sukkah, 'on the eighth day he sent the people away and they blessed the king').",
+  "L1-4 (seg l01b): but for tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not celebrate (chag) on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag. Rashi: so it is subordinate (tafel) to it.",
+  "L4-7 (seg l04): challenge - and say Atzeret, which is separation of seven for one day. R. Abba: we derive one bull and one ram from one bull and one ram, excluding Atzeret, which is two rams. Rashi: Yom Kippur (musaf) service one bull one ram; eighth day of milu'im one bull one ram ('kach lecha egel'). Direction: Yom Kippur derived from the milu'im.",
+  "L7-13 (seg l07): that works for the view that Yom Kippur is one ram; for the view of two rams, what is there to say? Baraita: Rebbi - the one ram stated here is the one stated in Chumash HaPekudim; R. Eliezer b. R. Shimon - two rams, one here and one in Chumash HaPekudim. Rashi: the communal ram of Acharei Mot is the Pinchas mussaf ram.",
+  "L13-16 (seg l13): even R. Eliezer b. R. Shimon - there, one for the day's obligation and one for the mussafin, excluding Atzeret where both are the day's obligation. Rashi: Acharei Mot ram is not called mussaf and lacks 'besides the morning olah'; Atzeret's two rams are with the two loaves.",
+  "L16-19 (seg l16): and say Rosh Hashana, separation of seven for one day. R. Abahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, which are communal. Rashi: milu'im his own ('kach lecha egel'); Yom Kippur too his own ('bezot yavo Aharon ... befar').",
+  "L19-20 (seg l16 end, l20): that works for the view that 'kach lecha' is from your own, 'and make' - the sentence and the challenge continue on 3b."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 1-4 (l01a,l01b), s02 4-16 (l04,l07,l13), s03 16-19 (l16); line 20 (l20, 've'aseh') unowned under the accepted final-line convention. Shared start lines 4 and 16 follow segment starts. All sourceRefs resolve (validate_source_refs 9/9 OK).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {"sugyaId": "yoma-003a-s01", "verdict": "CONFIRMED", "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-2 with types, speakers and sourceRefs, misconceptions, quizSeeds, finalRuling (empty), requiresUnderstanding, relatedSugyot, visualizableElements, topicTags, prerequisiteKnowledge (background-only 2b item on a line-1 continuing sugya), difficulty. Rashi detail is worded as Rashi's."},
+  {"sugyaId": "yoma-003a-s02", "verdict": "CONFIRMED", "defects": [],
+   "fieldsChecked": "Every field checked: display, all learning fields, argumentFlow steps 1-4 (proposal/resolution/challenge/resolution) with sourceRefs, misconception, both quizSeeds, finalRuling (empty), visualizableElements (item only), topicTags, relatedSugyot, difficulty. Derivation direction (Yom Kippur from milu'im; Atzeret as proposed target) is correct; Rashi attributions match Hebrew Rashi lines 21-34."},
+  {"sugyaId": "yoma-003a-s03", "verdict": "REJECTED",
+   "defects": [
+    {"path": "sugyot[2].learning.reasoningPattern.notes", "checklistItem": 1,
+     "current": "A new criterion - personal vs. communal property source - is added to the analogy requirements.",
+     "source": "Lines 17-19: 'א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו'. The page gives R. Abahu's ownership criterion as his own answer, which itself excludes both Atzeret and Rosh Hashana; nothing on the page (or in Rashi) says it is cumulative with, or added to, R. Abba's offering-count criterion. The record's own coreTension ('ownership ... rather than their number') and ahaMoment ('with one criterion') read it as a standalone answer, so the note asserts an unstated relation between the two Amoraim.",
+     "correction": "Rabbi Abahu matches by ownership: his own bull and ram from his own bull and ram, a criterion that excludes both Atzeret and Rosh Hashana because they are communal."}
+   ],
+   "fieldsChecked": "Every field checked: display, all learning fields, argumentFlow steps 1-3 with types and sourceRefs, both quizSeeds, finalRuling (empty), requiresUnderstanding ([yoma-003a-s02], resolves), misconceptions (empty), visualizableElements (item only), topicTags, relatedSugyot, difficulty. Only the reasoningPattern.notes defect found; amud-end handling states only that the discussion continues on 3b."}
+ ],
+ "advisories": [
+  "s03 transliterates the Amora as both 'Rabbi Abahu' (display, learning, quiz 1) and 'Rabbi Abbahu'/'R. Abbahu' (resolution, argumentFlow step-02 speaker and label, quiz 2). Suggest one spelling (Abahu, matching the summary and glossary).",
+  "s03 quizSeeds[1].answer opens 'The Gemara asks:' while only the haniha clause is on this amud; 'The Gemara says:' would avoid implying the question content. s03 quizSeeds[1].question phrase 'Yom Kippur and Rosh Hashana/Shavuot offerings differ by ownership' leans on Rashi for Yom Kippur being his own; acceptable but could add '(per Rashi)'.",
+  "s03 takeaway 'before the other view is addressed' presumes the contrasting view from the haniha formula; acceptable as a statement that the discussion continues, but 'before the Gemara continues on 3b' is safer."
+ ]
+}

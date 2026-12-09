@@ -1,0 +1,425 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "2b",
+ "generatedAt": "2026-12-09T03:24:36+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-002.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:18+00:00",
+   "sha256": "2db24347f756cd7c"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.2b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:20+00:00",
+   "sha256": "5c533099db28d37b"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:19+00:00",
+   "sha256": "f202c22af621960b"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:20+00:00",
+   "sha256": "1e10c6a59e7e9758"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:20+00:00",
+   "sha256": "34975e9e14e504b9"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:19+00:00",
+   "sha256": "a3e8cc75a9f792ab"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 254,
+   "theirWords": 253,
+   "matchedWords": 253,
+   "agreement": 0.9961,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 253,
+     "ours": "פזר",
+     "theirs": "",
+     "context": "הני מילי לענין"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 254,
+   "theirWords": 253,
+   "matchedWords": 253,
+   "agreement": 0.9961,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 253,
+     "ours": "פזר",
+     "theirs": "",
+     "context": "הני מילי לענין"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 254,
+   "theirWords": 253,
+   "matchedWords": 253,
+   "agreement": 0.9961,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 253,
+     "ours": "פזר",
+     "theirs": "",
+     "context": "הני מילי לענין",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 254,
+   "theirWords": 292,
+   "matchedWords": 254,
+   "agreement": 1.0,
+   "coverageOfTheirs": 0.8699,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 254,
+     "ours": "",
+     "theirs": "קשב אבל לענין תשלומין תשלומין דראשון הוא דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "מילי לענין פזר",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 253,
+  "theirWords": 253,
+  "matchedWords": 253,
+  "agreement": 1.0,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 0,
+  "hunks": [],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 12,
+  "segmentsSefaria": 12,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 183,
+   "theirWords": 186,
+   "matchedWords": 180,
+   "agreement": 0.9836,
+   "coverageOfTheirs": 0.9677,
+   "hunkCount": 4,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "דלפני עשייה קיום המצוה",
+     "context": ""
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 109,
+     "ours": "המלואים",
+     "theirs": "המילואים",
+     "context": "הקבוע לו זמן"
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 126,
+     "ours": "מלואים",
+     "theirs": "מילואים",
+     "context": "פעם אחת בשנה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 182,
+     "ours": "לענין",
+     "theirs": "",
+     "context": "פרישה אלא לדוגמתו"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 253,
+   "ours": "פזר",
+   "theirs": "",
+   "context": "הני מילי לענין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 253,
+   "ours": "פזר",
+   "theirs": "",
+   "context": "הני מילי לענין"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "דלפני עשייה קיום המצוה",
+   "context": ""
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 109,
+   "ours": "המלואים",
+   "theirs": "המילואים",
+   "context": "הקבוע לו זמן"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 126,
+   "ours": "מלואים",
+   "theirs": "מילואים",
+   "context": "פעם אחת בשנה"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 182,
+   "ours": "לענין",
+   "theirs": "",
+   "context": "פרישה אלא לדוגמתו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 253,
+   "ours": "פזר",
+   "theirs": "",
+   "context": "הני מילי לענין",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 254,
+   "ours": "",
+   "theirs": "קשב אבל לענין תשלומין תשלומין דראשון הוא דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "מילי לענין פזר",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 1,
+ "benignCount": 6,
+ "variantCount": 1,
+ "reviewerChecks": {
+  "daf": "2b",
+  "reader": "rv3-ctx-ext-2b-8654e5bf5ba6acc9",
+  "translation": [
+   {
+    "where": "yoma-002b-l19",
+    "ours": "since its mitzva is to bring numerous offerings, many more than the number brought on the other Festivals",
+    "sefaria": "since its mitzva is to bring numerous offerings",
+    "thirdParty": "because a great number of commandments apply to it (booths, citron, palm-branch, willow, libation)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew umerubah mitzvato does not say offerings. Rashi and Soncino read many commandments (sukkah, lulav, willow, water libation). Our en is the Sefaria Steinsaltz gloss; our write-ups correctly follow Rashi. Advisory only."
+   },
+   {
+    "where": "yoma-002b-l26 (en_lit)",
+    "ours": "Rav Mesharshiyya said No, this is written like this",
+    "sefaria": "Rav Mesharshiyya said: No, as the verse ... is written to emphasize specifically a day like this day",
+    "thirdParty": "Scripture expressly states this day, that means on a day like this",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew: lo, hazeh ketiv: kazeh. The en_lit drops the quotation contrast ('this' is written, read 'like this'), so it reads flatly, but no meaning is reversed. The full en is correct."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-002b-s04 display.shortSummary / whats; daf summary",
+    "ours": "If one objects that we would not know which - Passover ... or Sukkot ... - the Gemara answers rather",
+    "sefaria": "vechi teima la yadinan hei minayhu, i chag hamatzot ... i chag hasukkot ...",
+    "thirdParty": "Outline: q.1 we would not know which; 2. Pesach first; 3. Sukkot most mitzvos. Soncino: either Passover ... or Sukkoth",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "The Pesach/Sukkot reasons are the questioner's own rebuttal (either has a claim), not part of the objection. Our phrasing blurs this slightly but the flow and the 'ela' answer are correct. Advisory, no checklist item."
+   },
+   {
+    "where": "yoma-002b-s05 (Rav Ashi as answer to the kal va-chomer)",
+    "ours": "Rav Ashi answers that the primary Festival needs no separation, so what is secondary to it cannot",
+    "sefaria": "rav ashi amar: mi ika midi de-ikar regel la baei perishah, tafel dideih baei perishah",
+    "thirdParty": "Soncino n.36: countering the suggestion that the reference is to Shemini Atzeret; outline: Answer #2 to the kal va-chomer",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Outline treats Rav Ashi as a second answer, matching ours. Speaker, order and the mid-sentence break onto 3a are correctly stated; no outcome from 3a is asserted."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-002b-005/006",
+    "ours": "Do we know which one falls to him - but did they not serve by lottery",
+    "sefaria": "מי ידעינן הי מתרמי - והלא ע\"י פייס היו עובדין",
+    "thirdParty": "The priests were assigned their service by means of a lot (Soncino n.18)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "'which one falls to him' is awkward (the Gemara asks which kohen happens to serve), but the lottery point is rendered correctly. Style-level."
+   },
+   {
+    "where": "rashi-yoma-002b-029",
+    "ours": "Regarding - the daf ends mid-word here; the comment (identifying the mnemonic PZR KSHB ...) continues on 3a",
+    "sefaria": "(no entry; catchword not in Sefaria Rashi)",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Our Hebrew 'לענין' is a page-bottom catchword. The helper note describes 3a content; accurate, but it is beyond-the-page description in a helper field. Advisory."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "rashi-hebrew, start of 2b Rashi (sefariaVilna insert, FLAG)",
+    "ours": "(absent on 2b)",
+    "sefaria": "דלפני עשייה - קיום המצוה",
+    "thirdParty": "",
+    "verdict": "FLAG_FOR_OWNER",
+    "note": "Real difference in placement: Sefaria lists this Rashi on 2b; our 2b Rashi starts at ואימא צוואה דקרבנות. Probably printed at the foot of the 2a Rashi column in Vilna (layout variant). Owner should confirm it exists in our 2a Rashi; if not, it is missing."
+   },
+   {
+    "where": "gemara-hebrew end of l28 (dafyomiOutlineQuotes, VARIANT)",
+    "ours": "הני מילי לענין פזר",
+    "sefaria": "same as ours",
+    "thirdParty": "קשב אבל לענין תשלומין ... טבלאות בעברית יוסף דעת חידונים",
+    "verdict": "fine",
+    "note": "Tool artifact: the outline quote runs into the 3a continuation and website navigation text. Not a textual difference on 2b."
+   }
+  ],
+  "summary": "The Hebrew Gemara matches Mechon Mamre and Sefaria apart from the benign page-bottom catchword. Our English (en and en_lit) carries the flow correctly on every line; the only notable gloss is l19's 'numerous offerings' for Sukkot, which comes from Sefaria and differs from Rashi and Soncino (many commandments), while our write-ups follow Rashi. The daf summary and all five sugya write-ups match the Kollel outline and Soncino in order, speakers and conclusions, including Rav Ashi's statement breaking off onto 3a without asserting its outcome. Rashi helper English is faithful. One item for the owner: Sefaria's first 2b Rashi (דלפני עשייה - קיום המצוה) is absent from our 2b Rashi and should be confirmed present on 2a."
+ }
+}

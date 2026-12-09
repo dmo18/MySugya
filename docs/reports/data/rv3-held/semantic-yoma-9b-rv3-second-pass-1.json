@@ -1,0 +1,154 @@
+{
+  "reviewId": "rv3-second1-9b",
+  "reviewerContextId": "rv3-ctx-second1-9b-2cc03bf6b9c802f6",
+  "daf": "9b",
+  "sourceFirst": true,
+  "method": "Read all 50 authoritative Hebrew lines of 9b, the 41 Vilna lines of Hebrew Rashi, and the tail of 9a (lines 17-22) first; wrote an independent flow and boundary map; then read DAF_CONTENT['9b'] segment texts (ids, vilna_line, he) to fix which segment owns each piece of text; only then checked the candidate daf summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Ran modules/yoma/scripts/validate_source_refs.py --daf 9b (25/25 OK), validate_argument_taxonomy.py (OK) and validate_enrichment_contracts.py --targets for all six sugyot (target-clean). Checked 9a sugya ids for cross-references.",
+  "independentSourceFlow": [
+    "L1-10a (segments l01, l02; s01): end of the Shiloh discussion. Eli's sons delayed the women's bird-offerings, and scripture regards them as if they lay with them. Bizayon kodashim: 1 Sam 2:15-17, the priest's servant demands raw meat to roast before the fat is burned; the man asks that the fat be burned first; the servant: give it now or I take it by force; the sin of the young men was very great, for the men despised the Lord's offering (verse ends on L10, inside segment l02). Rashi: the women brought them at the end of the days of childbirth to be purified to eat kodashim; the sons were arrogant and lax; the women waited and were kept from their husbands and from procreation.",
+    "L10b-24a (segments l10, l12, l13, l15, l22; s02): First Temple destroyed for three things: avodah zarah, giluy arayot, shefichut damim. AZ: Isa 28:20 'the bed is too short for stretching' - R. Yonatan: too short for two companions to rule over it together; 'the cover is narrow for gathering' - R. Shmuel bar Nachmani: when R. Yonatan reached this verse he wept: He of whom it is written 'gathers the waters of the sea as a heap', the molten image became a rival to Him? (Rashi: the two companions = the image Manasseh set in the Heichal; tzarah = rival-wife). GA: Isa 3:16 expounded phrase by phrase (tall beside short, upright stature, eyes filled with kohl, heel beside toe); R. Yitzchak: myrrh and balsam in their shoes, kicking and spraying at the young men, injecting the yetzer like viper venom. SD: 2 Kings 21:16, Manasseh shed much innocent blood until he filled Jerusalem from end to end (the full verse, through 'peh lapeh' on L24, is inside segment l22).",
+    "L24b-32a (segments l24, l27; s03): Second Temple, engaged in Torah, mitzvot and gemilut chasadim, destroyed for sinat chinam, teaching that sinat chinam is weighed against the three sins. First Temple people were wicked but trusted in God (Micah 3:11: heads judge for bribes, priests teach for a price, prophets divine for money, yet lean on God saying 'is not the Lord among us'); therefore God brought three decrees corresponding to their three sins (Micah 3:12). Rashi: the three decrees are field, heaps, forest high places.",
+    "L32-34 (+ start of L35) (segments l32, l34; s04): Challenge: did the First Temple have no sinat chinam? Ezek 21:17 and R. Elazar: people who eat and drink together and stab each other with the swords of their tongues. Answer: that was among the princes of Israel, Ezek 21:17 'cry and wail, son of man, for it is upon My people', and a baraita: might it be all? the verse says 'it is upon all the princes of Israel' (the verse end and the whole baraita are inside segment l34).",
+    "L35-40a (segments l35, l36, l39; s05): R. Yochanan and R. Elazar: earlier ones whose sin was revealed had their end revealed; later ones whose sin was not revealed did not (Rashi: did not conceal their sins; end = seventy years for Babylon, Jer 29; Second Temple people wicked in secret). R. Yochanan: the fingernail of the earlier is better than the belly of the later. Reish Lakish: on the contrary, the later are better, engaging in Torah despite subjugation to kingdoms. R. Yochanan: the Temple proves it, it returned to the earlier and not to the later. They asked R. Elazar: he said, set your eyes on the Temple; some say: your witness is the Temple (the whole answer, through 'eideichem birah' on L40, is inside segment l39).",
+    "L40-50 (segments l40, l43, l45, l47, l50; s06): Reish Lakish bathing in the Jordan; Rabbah bar bar Chana gave him a hand; 'By God, I hate you' (Rashi: all Babylonians who did not go up in Ezra's days), Song 8:9 wall/silver vs door/cedar: had you all gone up like a wall in Ezra's days you would be silver, which rot does not affect; now that you went up like doors, cedar, which rot affects. Ulla: cedar = sasmagor (Rashi: a worm). R. Abba: sasmagor = bat kol, as taught: after Chaggai, Zechariah and Malachi died the holy spirit departed but they still used a bat kol. Gemara: would Reish Lakish converse with RBBC, when he did not converse even with R. Elazar, master of the land of Israel, and anyone he spoke with in the market was given a loan without witnesses? Rav Papa: replace a man - either RL and Ze'iri or RBBC and R. Elazar. When he came before R. Yochanan (Rashi: Reish Lakish), R. Yochanan said: that is not the reason; even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple, Gen 9:27. L50 'af' begins an exposition that continues on 10a."
+  ],
+  "boundaryVerdict": "VERIFIED. Sugya lineRanges 1-9, 10-23, 24-31, 32-34, 35-39, 40-50 start exactly on the Vilna lines where segments l10, l24, l32, l35 and l40 begin, and sourceRefs resolve (25/25). However, segments l22, l34 and l39 each run onto the next sugya's first Vilna line, so the text 'ad asher milei et Yerushalayim peh lapeh' (L24), 'beami ... vetanya ... bechol nesiei Yisrael' (L35) and 'babirah ... eideichem birah' (L40) is owned by the EARLIER sugya. The enrichment repeatedly states the opposite; those are per-sugya defects below, not boundary changes.",
+  "dafLevelDefects": [],
+  "perSugya": [
+    {
+      "sugyaId": "yoma-009b-s01",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "relatedSugyot[0]",
+          "checklistItem": 8,
+          "current": "{\"daf\": \"9a\", \"sugyaId\": \"yoma-009a-s02\", \"reason\": \"9a introduced Shiloh's destruction and the discussion of Eli's sons\"}",
+          "source": "9a L17-22: R. Yochanan ben Torta's Shiloh statement and the verse about Eli's sons are in yoma-009a-s03 (lines 17-22, 'Shiloh destroyed for two sins'); yoma-009a-s02 (lines 8-17) is the 18 vs 300+ High Priests passage.",
+          "correction": "Change sugyaId to yoma-009a-s03 (matching this sugya's own requiresUnderstanding), keeping the reason."
+        }
+      ],
+      "fieldsChecked": "Every field checked: lineRange, display (title, oneLine, shortSummary, whats, hint), all learning fields, both argumentFlow steps with types and sourceRefs, topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (resolves), difficulty, prerequisiteKnowledge (background-only, sugya starts at L1 and continues 9a; content matches 9a L17-21). All other content matches L1-10a and Hebrew Rashi, with Rashi detail labelled as Rashi."
+    },
+    {
+      "sugyaId": "yoma-009b-s02",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "display.shortSummary (last sentence)",
+          "checklistItem": 9,
+          "current": "Bloodshed: the cited verse says Manasseh shed very much innocent blood; the verse continues into the next sugya.",
+          "source": "Segment yoma-009b-l22 (owned by this sugya) contains the whole verse: 'וגם דם נקי שפך מנשה הרבה מאד עד אשר מלא את ירושלם פה לפה' (L22-24).",
+          "correction": "Bloodshed: the cited verse says Manasseh shed very much innocent blood, until he filled Jerusalem from end to end."
+        },
+        {
+          "path": "learning.resolution (last sentence)",
+          "checklistItem": 9,
+          "current": "The verse's sentence continues into the next sugya.",
+          "source": "Same: segment l22 contains the full verse.",
+          "correction": "Delete the sentence, or say the verse states that Manasseh filled Jerusalem with innocent blood from end to end."
+        },
+        {
+          "path": "argumentFlow[4].text",
+          "checklistItem": 9,
+          "current": "The verse in II Kings states that Manasseh shed very much innocent blood. Its sentence continues beyond this sugya's final line.",
+          "source": "Same: segment l22 contains the full verse.",
+          "correction": "The verse in II Kings states that Manasseh shed very much innocent blood, until he had filled Jerusalem from end to end."
+        }
+      ],
+      "fieldsChecked": "Every field checked: display (all five), learning (all fields incl. takeaway type, reasoningPattern), all five argumentFlow steps (types statement/proof valid, speakers, sourceRefs l10/l12/l13/l15/l15/l22 resolve), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions (empty), relatedSugyot, finalRuling empty, requiresUnderstanding empty, prerequisiteKnowledge empty. R. Yonatan / R. Shmuel bar Nachmani attributions, Rashi on the idol of Manasseh, and R. Yitzchak's exposition are correctly placed."
+    },
+    {
+      "sugyaId": "yoma-009b-s03",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "display.hint",
+          "checklistItem": 2,
+          "current": "How can a generation of Torah scholars and practitioners of kindness be destroyed for the same reason as a generation charged with idolatry, sexual immorality, and bloodshed?",
+          "source": "L24-27: the Second Temple was destroyed 'מפני שהיתה בו שנאת חנם', which is 'שקולה ... כנגד שלש עבירות'; the First Temple's reason (L10-11) was the three sins themselves. The page gives different reasons and weighs one against the other; it does not say 'the same reason'. 'Torah scholars' also overstates 'עוסקין בתורה'.",
+          "correction": "A generation engaged in Torah, mitzvot, and acts of kindness still lost its Temple - for what, and how does the Gemara weigh that sin against the First Temple's three sins?"
+        }
+      ],
+      "fieldsChecked": "Every field checked: display (all five), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), three argumentFlow steps (contrast/statement/proof valid, sourceRefs l24/l27/l27 resolve), topicTags, conceptRefs, both visualizableElements, quizSeeds, both misconceptions, relatedSugyot, finalRuling empty, requiresUnderstanding (yoma-009b-s02 resolves), prerequisiteKnowledge empty. First Temple attribution of 'רשעים היו ... שתלו בטחונם' matches the Gemara's 'אתאן למקדש ראשון' and Rashi."
+    },
+    {
+      "sugyaId": "yoma-009b-s04",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "display.shortSummary (last clause)",
+          "checklistItem": 9,
+          "current": "...'Cry and wail, son of man, for it is upon My people'; the verse and its supporting baraita continue into the next sugya.",
+          "source": "Segment yoma-009b-l34 (owned by this sugya) contains the full verse and the baraita: 'ותניא זעק והילל בן אדם יכול לכל תלמוד לומר היא בכל נשיאי ישראל' (L34-35).",
+          "correction": "...'Cry and wail, son of man, for it is upon My people'; and a baraita says: one might think this applies to all, so the verse says 'it is upon all the princes of Israel.'"
+        },
+        {
+          "path": "learning.resolution",
+          "checklistItem": 9,
+          "current": "The supporting baraita follows at the start of the next sugya.",
+          "source": "Same: the baraita is in segment l34.",
+          "correction": "Replace with: A baraita supports this: one might think the verse applies to all, but it says 'upon all the princes of Israel.'"
+        },
+        {
+          "path": "argumentFlow[1].text",
+          "checklistItem": 9,
+          "current": "The verse and its supporting baraita continue at the start of the next sugya.",
+          "source": "Same: the baraita is in segment l34.",
+          "correction": "Replace with the baraita itself: 'And it was taught: Cry and wail, son of man - might it be all? The verse says: it is upon all the princes of Israel.' (sourceRef lineId yoma-009b-l34, vilnaLine 34)."
+        }
+      ],
+      "fieldsChecked": "Every field checked: display (all five), learning (all fields), two argumentFlow steps (challenge/answer, sourceRefs l32/l34), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling empty, requiresUnderstanding (yoma-009b-s03 resolves), prerequisiteKnowledge empty. R. Elazar's exposition is correctly placed in the challenge. relatedSugyot[1] reason ('the baraita on Cry and wail') should also drop the baraita once it is moved here."
+    },
+    {
+      "sugyaId": "yoma-009b-s05",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "display.oneLine; display.shortSummary (first sentence); argumentFlow[0] (whole step); relatedSugyot[0].reason",
+          "checklistItem": 9,
+          "current": "oneLine: 'After a baraita places 'cry and wail' on the princes of Israel, ...'; shortSummary: 'A baraita: 'Cry and wail, son of man' - one might think it refers to everyone; the verse says 'it,' meaning all the princes of Israel.'; argumentFlow step-01 (Baraita, sourceRef l35); relatedSugyot[0]: 'The nesi'im-scoped sinat chinam that this passage's opening baraita completes'",
+          "source": "The baraita is in segment yoma-009b-l34 (sugya s04). Segment l35 begins 'ר' יוחנן ור\"א דאמרי תרווייהו' and contains no baraita, so step-01's sourceRef l35 points to text that is not there.",
+          "correction": "Remove argumentFlow step-01 and renumber; remove the baraita from oneLine and shortSummary (start with R. Yochanan and R. Elazar); relatedSugyot[0] reason: 'The preceding challenge about sinat chinam in the First Temple, answered as among the princes of Israel.'"
+        },
+        {
+          "path": "display.shortSummary (last sentence); display.whats (last sentence); learning.resolution (last sentence); learning.ahaMoment (last sentence); learning.learningBlocker; learning.memoryAnchor (last sentence); argumentFlow[5]; visualizableElements[1].item; quizSeeds[1]; misconceptions[0]",
+          "checklistItem": 9,
+          "current": "e.g. 'his answer begins 'set your eyes...' on this sugya's last line and is completed at the start of the next sugya'; 'line 39 says only 'set your eyes,' and the rest of his answer is on line 40, in the next sugya'; misconception 'R. Elazar's whole answer appears within this sugya's lines 35-39' corrected as false.",
+          "source": "Segment yoma-009b-l39 (this sugya) contains R. Elazar's entire answer: 'אמר להם תנו עיניכם בבירה איכא דאמרי אמר להם עידיכם בירה' (L39-40). Segment l40 (s06) begins 'ריש לקיש הוי סחי'.",
+          "correction": "Everywhere state the full answer inside this sugya: R. Elazar said 'set your eyes on the Temple'; some say he said 'your witness is the Temple.' Delete every claim that the answer is split or completed in the next sugya. argumentFlow step-06: type 'answer', text 'They asked R. Elazar: are the earlier ones greater or the later ones? He said: set your eyes on the Temple; some say: your witness is the Temple.' Replace quizSeeds[1] second half with a question on R. Elazar's answer; replace misconceptions[0] (e.g. misconception that R. Elazar sided with Reish Lakish; correction: he too pointed to the Temple). Rewrite ahaMoment without the page-division sentence."
+        }
+      ],
+      "fieldsChecked": "Every field checked: display (all five), learning (all fields), six argumentFlow steps (types, speakers, sourceRefs l35/l35/l36/l36/l36/l39), topicTags, conceptRefs, both visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling empty, requiresUnderstanding (yoma-009b-s04 resolves). The revealed-sin statement, Rashi on seventy years and secret wickedness, R. Yochanan / Reish Lakish exchange are otherwise accurate."
+    },
+    {
+      "sugyaId": "yoma-009b-s06",
+      "verdict": "REJECTED",
+      "defects": [
+        {
+          "path": "display.shortSummary (first sentence); argumentFlow[0].text (first sentence) and argumentFlow[0].sourceRefs[0].note",
+          "checklistItem": 9,
+          "current": "\"R. Elazar's answer is completed: 'on the Temple'; some say he told them, 'your witness is the Temple.'\" / note: \"R. Elazar's answer completes; Reish Lakish's Jordan River rebuke begins\"",
+          "source": "That text is in segment yoma-009b-l39 (sugya s05). Segment l40 begins 'ריש לקיש הוי סחי בירדנא'.",
+          "correction": "Delete the R. Elazar sentence from shortSummary and step-01; step-01 starts 'Reish Lakish was bathing in the Jordan...'; note: 'Reish Lakish's Jordan River rebuke'."
+        },
+        {
+          "path": "relatedSugyot[0].reason",
+          "checklistItem": 9,
+          "current": "R. Elazar's answer that is completed at the opening of this passage, and the generational-merit context",
+          "source": "Same: R. Elazar's whole answer is in s05 (segment l39).",
+          "correction": "The preceding dispute over whether the earlier or later generations were greater."
+        }
+      ],
+      "fieldsChecked": "Every field checked: display (all five), learning (all fields), six argumentFlow steps (types incident/exposition/clarification/challenge/answer/rejection all valid; sourceRefs l40/l40/l43/l45/l47/l47), topicTags, conceptRefs, both visualizableElements, quizSeeds, misconceptions (Rashi's bather/hand assignment correctly stated), relatedSugyot, finalRuling empty, requiresUnderstanding (yoma-009b-s05 resolves). End of amud handled correctly: only 'continues on 10a', no outcome."
+    }
+  ],
+  "advisories": [
+    "s06: shortSummary and quizSeeds[0].answer say 'R. Abba ... citing a baraita'. On the page 'כדתניא' follows R. Abba's statement and may be the anonymous Gemara's support (checklist item 6 risk). Neutral wording such as 'R. Abba said: the bat kol, as a baraita teaches...' (as step-03 already does) is safer.",
+    "s06 relatedSugyot[1] (9a-s02) reason 'Second Temple corruption statistics': 9a speaks of wicked years shortened and High Priests not completing their year, not 'corruption'; the link to the Jordan incident is weak. Consider 'The First and Second Temple High Priest counts on 9a'.",
+    "s01 topicTags 'shiloh': Shiloh is not named on 9b L1-10; acceptable only because the sugya continues 9a's Shiloh question.",
+    "s02 display.hint and learning.coreTension use 'grave sins' and 'A blanket charge ... needs textual support'; mild evaluative framing not on the page.",
+    "s03 learning.resolution ends by previewing the next sugya's question ('The next sugya asks whether the First Temple was truly free of sinat chinam'); not an outcome, but better kept to relatedSugyot.",
+    "s03 takeaway 'Torah, mitzvot, and kindness did not prevent destruction when sinat chinam was present' reads slightly as a general rule; restating it as 'the Second Temple generation, though engaged in Torah, mitzvot and kindness, lost the Temple for sinat chinam' is closer to the page.",
+    "Coordinate note: segments l22, l34 and l39 each extend onto the first Vilna line of the following sugya's lineRange. Repairers should describe text by segment ownership, not by physical Vilna line, to avoid the split-content claims rejected above."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "reviewId": "rv3-second1-7a",
+ "reviewerContextId": "rv3-ctx-second1-7a-983828d2378a688c",
+ "daf": "7a",
+ "sourceFirst": true,
+ "method": "Read all 30 Hebrew Gemara lines of 7a, all 53 Hebrew Rashi lines, and the tail of 6b, and wrote an independent flow and boundary map before opening the candidate. Then checked the daf summary, glossary, and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 7a (12 refs, 0 defects). Looked at the first lines of 7b only to test whether any 7a field anticipates or contradicts the next amud's outcome; nothing from 7b is used as a source for a correction except to say the 7a text leaves the target unstated.",
+ "independentSourceFlow": [
+  "L1: end of Rav Nachman's statement begun on 6b: the Torah permitted all corpse impurity in the community (Rashi: from 'ish' in Pesach Sheni; body-issued impurities not permitted).",
+  "L2-6: Rav Sheshet's source: baraita on the omer meal-offering that became impure in the priest's hand: he says so and another is brought; if only it exists, 'be clever and keep silent'. Inference (L6): it teaches another is brought.",
+  "L7-8: Rav Nachman: I concede where there are remnants for eating (Rashi: communal offering brought in impurity is not eaten in impurity).",
+  "L8-12: Meitivei: same rule for the meal-offering of bulls, rams, lambs; are these not the festival's? (Rashi: communal, fixed time, so dechuya).",
+  "L12-17: 'Rav Nachman would tell you': bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, individual; Rashi: Yom Kippur), lamb with the omer (remnants for eating).",
+  "L17-19: Meitivei: impure blood sprinkled unwittingly accepted, deliberately not. Unattributed answer: that is an individual.",
+  "L19-23: Ta shema: tzitz effects acceptance for impure blood, flesh, fat ... individual or community; if heter in community why needed?",
+  "L23-26: 'Rav Nachman would tell you': the tzitz clause refers to the individual; or even community, offerings with no fixed time.",
+  "L26-30: Meitivei: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? Not piggul ('lo yeratzeh'), not notar ('lo yechashev'); breaks off at 'הא'. The 7a text does not state whom this objection targets or what it concludes (Rashi reads the question as which sin the tzitz effects acceptance for)."
+ ],
+ "boundaryVerdict": "VERIFIED. One sugya, lines 1-30, continuing the 6b dispute from line 1 and breaking off at line 30. sourceRefs resolve correctly (validate_source_refs: 12 sound, 0 defects).",
+ "dafLevelDefects": [
+  {
+   "path": "glossary[2].en (piggul) and glossary[3].en (notar)",
+   "checklistItem": 6,
+   "current": "The objection on lines 26-29 excludes it as the iniquity the tzitz bears",
+   "source": "Gemara L26-27: 'ונשא אהרן את עון הקדשים וכי איזה עון הוא נושא' - the Gemara asks which iniquity Aaron (he) bears; the tzitz is not named on L26-30. Only Hebrew Rashi (Rashi L47) reads it as 'איזה עון ... שיהא הציץ מרצה עליו'.",
+   "correction": "The objection on lines 26-29 excludes it as the iniquity Aaron bears ('which iniquity does he bear'; Rashi: which sin the tzitz effects acceptance for), since it is already said ..."
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007a-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "learning.takeaway.text",
+     "checklistItem": 8,
+     "current": "each baraita cited against Rav Nachman except the last is answered ... The objection from 'And Aaron shall bear the iniquity of the holy things' is still open when the amud ends.",
+     "source": "L26: 'מיתיבי ונשא אהרן...' - the 7a lines do not say against whom this objection is raised (and 7b L2 in fact states 'וקשיא לרב ששת'). 'except the last' classes it as a baraita cited against Rav Nachman.",
+     "correction": "On this amud each baraita cited against Rav Nachman is answered by naming a feature of its case: [list unchanged]. A further objection from 'And Aaron shall bear the iniquity of the holy things' excludes piggul and notar and breaks off at 'הא'; its target and outcome are not stated on this amud."
+    },
+    {
+     "path": "display.whats",
+     "checklistItem": 8,
+     "current": "The amud is a series of challenges to the view ... that corpse impurity in the community is permitted. ... A final objection from 'And Aaron shall bear the iniquity of the holy things' asks which iniquity is meant",
+     "source": "L26-30: the objection's target is not stated on 7a; it is not shown to be a challenge to Rav Nachman's view.",
+     "correction": "Replace 'A final objection from' with 'A further objection, whose target the amud does not state, cites'; and 'The amud is a series of challenges' may stay only if limited to the omer, meal-offering, blood, and tzitz baraitot."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "checklistItem": 8,
+     "current": "Each challenge to Rav Nachman is met by identifying ... The amud ends before the last objection is answered.",
+     "source": "L26-30: the last objection is not shown on 7a to be a challenge to Rav Nachman, and nothing on 7a says it will be 'answered' (item 9: outcome belongs to 7b).",
+     "correction": "... The amud ends while a further objection, from 'And Aaron shall bear the iniquity of the holy things', is still in progress; its target and outcome are not on this amud."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "checklistItem": 6,
+     "current": "while the later answers are introduced as 'Rav Nachman would tell you' (אמר לך רב נחמן), the Gemara answering on his behalf",
+     "source": "L18-19: the answer to the blood baraita, 'כי תניא ההיא דיחיד', is unattributed; only L12 and L23 use 'אמר לך רב נחמן'.",
+     "correction": "while the answers to the meal-offering and tzitz baraitot are introduced as 'Rav Nachman would tell you' (אמר לך רב נחמן), the Gemara answering on his behalf, and the answer to the blood baraita is unattributed."
+    },
+    {
+     "path": "misconceptions[2].misconception / correction",
+     "checklistItem": 6,
+     "current": "The amud concludes which iniquity the tzitz bears.",
+     "source": "L27: 'וכי איזה עון הוא נושא' - Aaron bears; the tzitz reading is Rashi's (Rashi L47).",
+     "correction": "The amud concludes which iniquity Aaron bears in 'And Aaron shall bear the iniquity of the holy things'. (Correction text may add: Rashi reads this as the sin for which the tzitz effects acceptance.)"
+    },
+    {
+     "path": "glossary (daf-level)",
+     "checklistItem": 6,
+     "current": "see dafLevelDefects",
+     "source": "see dafLevelDefects",
+     "correction": "see dafLevelDefects"
+    }
+   ],
+   "fieldsChecked": "Every field of yoma-007a-s01 was checked: lineRange, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 9 argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding (yoma-006b-s02 resolves to the 6b hutrah/dchuya dispute), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge (item 1 is a valid background-only previous-amud item on a line-1 continuing sugya)."
+  }
+ ],
+ "dafSummaryVerdict": "VERIFIED for the summary text itself (neutral 'A further objection', no 7b outcome); daf-level REPAIR_REQUIRED because of glossary piggul/notar entries.",
+ "advisories": [
+  "display.title 'the objections to Rav Nachman's view' reads as covering the unfinished L26 objection too; consider 'objections raised against Rav Nachman's view' plus 'and an unfinished objection from And Aaron shall bear' when repairing the takeaway/whats.",
+  "display.oneLine and shortSummary say 'a final objection' / 'Final objection'; it is only the last on this amud. Consider 'a further objection'.",
+  "learning.learnerQuestion: 'which objection is still open' follows 'Each baraita cited against Rav Nachman'; keep it neutral about the target when repairing.",
+  "alternateAngles[0]: 'The Gemara's own answers do not argue with those inferences' is interpretive; Rashi L42-43 says the community clause teaches fitness because impurity is heter for it, which does contest the inference. Consider removing that sentence.",
+  "glossary piggul 'An offering disqualified by improper intention' is a generic definition beyond Rashi's 'outside its place' gloss; acceptable as a glossary definition but could be tied to Rashi only."
+ ]
+}

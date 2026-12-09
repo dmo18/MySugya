@@ -1,0 +1,81 @@
+{
+ "reviewId": "rv3-second1-4a",
+ "reviewerContextId": "rv3-ctx-second1-4a-6d818a0a52befc88",
+ "daf": "4a",
+ "sourceFirst": true,
+ "method": "Read all 42 Vilna lines of the 4a Gemara Hebrew (talmuddev 4a.json lines / packet authoritativeHebrewLines), all 56 Hebrew Rashi lines, and the tail of 3b for context only; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 4a --strict (16/16 OK), validate_argument_taxonomy.py (OK), validate_enrichment_contracts.py --targets for both sugyot (target-clean). Checked argumentFlow types against shared/argument_step_taxonomy.json category definitions.",
+ "independentSourceFlow": [
+  "L1: 'לטומאת ביתו' closes the previous amud's sentence (R. Yehuda ben Beteira, who is concerned for the impurity of his house). Rashi: lest he have relations with his wife and she see blood, making him impure seven days like a bo'el niddah, unable to serve on Yom Kippur.",
+  "L1-5: R. Yochanan to Reish Lakish: for me, deriving from the milu'im, that is why it is taught 'this one and that one are sprinkled upon all seven from all the chata'ot that were there', since there was sprinkling at the milu'im; but for you, deriving from Sinai, was there sprinkling at Sinai? (Rashi: this and that = YK priest and parah priest; ash kept from every parah; milu'im sprinkling Lev 8.)",
+  "L6-7: Reish Lakish: and by your reasoning is it fine? Milu'im was blood, here water. Reply: not difficult, R. Chiyya taught water entered in place of blood.",
+  "L8-9: But for you, was there sprinkling at Sinai? RL: merely a ma'alah (Rashi: for the parah as stated, on YK for honor of entering the camp of the Shechina).",
+  "L9-10: Header: a baraita accords with R. Yochanan, a baraita accords with Reish Lakish.",
+  "L10-18: Baraita for RY: 'bezot Aaron shall come into the holy' - with what is stated in the matter, the milu'im: Aaron separated seven and served one day, Moses 'masar lo' all seven to train him in the service; so too for the generations the HG separates seven and serves one, and two Torah scholars of Moses' disciples, excluding Sadducees, train him all seven (Rashi: Sadducees altered the YK incense service).",
+  "L18-28: From here they said: seven days before YK the HG is separated from his house to lishkat parhedrin, and so the parah-burning priest to the chamber facing the bira, northeast; both sprinkled all seven from all chata'ot there; if you say milu'im blood, here water - water entered in place of blood; and it says 'as he did this day... to do... to atone': to do = parah acts, to atone = YK acts. (Rashi: parah priest's separation is not from a verse but merely a ma'alah.)",
+  "L28-31: Gemara: bezot is needed for itself (bull for chatat, ram for olah). Answer: for the offering alone say bezeh or be'eleh; why bezot - learn two. (Rashi: bezot feminine, bull and ram not; milu'im and perisha feminine.)",
+  "L31-35: What is 've'omer'? Lest you say only the first YK needs separation as found at milu'im, or only the first HG (Rashi: Aaron) - come hear 'as he did'.",
+  "L35-40: Baraita for RL: Moses went up, was covered, was sanctified in the cloud to receive Torah for Israel in sanctity, as it says 'vayishkon kevod Hashem al har Sinai'; this was after the Ten Commandments, which were the start of the forty days - R. Yose HaGelili.",
+  "L40-42: R. Akiva: 'vayishkon kevod Hashem' - from Rosh Chodesh; 'ויכסהו' - continues on the next amud (Rashi: for R. Akiva, before the Ten Commandments)."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = lines 1-9 (RY/RL exchange ending with 'maalah b'alma' on line 9); s02 = lines 9-41 (from 'tanya kevatei' mid-line 9 through R. Akiva). Shared line 9 follows the corpus convention (39 of 319 adjacent pairs share an edge line); line 42 unowned per accepted final-line convention. sourceRefs 16/16 resolve correctly.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-004a-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[0].argumentFlow[1].type (step-02)",
+     "checklistItem": 11,
+     "current": "\"question\" (category inquiry), for R. Yochanan's 'for you, who derive from Sinai, was there sprinkling at Sinai?'",
+     "source": "Lines 1-6: בשלמא לדידי ... אלא לדידך דילפת מסיני הזאה בסיני מי הואי - a direct difficulty against Reish Lakish's already-stated Sinai derivation. The taxonomy excludes such a step from inquiry ('Not a challenge to a specific already-stated position (see challenge)'), and the record itself types the identical repeated question in step-05 as \"challenge\".",
+     "correction": "Set step-02 type to \"challenge\"."
+    }
+   ],
+   "fieldsChecked": "Every field of yoma-004a-s01 was checked: display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type,text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor, all six argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds (incl. sourceRefs), finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge (background-only, valid: sugya starts at line 1 and continues 3b; 3b tail confirms R. Yehuda ben Beteira attribution)."
+  },
+  {
+   "sugyaId": "yoma-004a-s02",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[1].argumentFlow[2].label (step-03)",
+     "checklistItem": 1,
+     "current": "Two Torah scholars (not Sadducees) transmit to the KG annually",
+     "source": "Lines 15-18: ואף לדורות כהן גדול פורש שבעה ... ושני תלמידי חכמים מתלמידיו של משה לאפוקי צדוקין מוסרין לו כל שבעה כדי לחנכו בעבודה - the baraita says 'for the generations'; 'annually' is not stated.",
+     "correction": "Two Torah scholars from Moses' disciples (not Sadducees) train the High Priest for the generations"
+    },
+    {
+     "path": "sugyot[1].argumentFlow[4].type (step-05)",
+     "checklistItem": 11,
+     "current": "\"question\" (category inquiry), while the step's own label and text call it an objection",
+     "source": "Lines 28-29: והאי בזאת מיבעי ליה לגופיה בפר בן בקר לחטאת ואיל לעולה - a declarative difficulty against the baraita's already-stated reading of bezot; taxonomy excludes this from inquiry.",
+     "correction": "Set step-05 type to \"challenge\" (or \"objection\")."
+    },
+    {
+     "path": "sugyot[1].argumentFlow[8].type (step-09)",
+     "checklistItem": 11,
+     "current": "\"dispute\" for a step that states only R. Akiva's view",
+     "source": "Lines 40-41: ר\"ע אומר וישכון כבוד ה' מראש חודש. The taxonomy defines dispute as one step naming two or more positions together and assigns 'a single authority's own view stated alone' to position; R. Yose HaGelili's view is in step-08, not here.",
+     "correction": "Set step-09 type to \"position\" (keeping the text), or rewrite step-09 so it states both R. Yose HaGelili's and R. Akiva's views together and keep \"dispute\"."
+    },
+    {
+     "path": "sugyot[1].argumentFlow[1].text (step-02)",
+     "checklistItem": 7,
+     "current": "and Moses transmitted the service to him all seven days to train him.",
+     "source": "Line 14: ומשה מסר לו כל שבעה כדי לחנכו בעבודה - 'the service' is the purpose (to train him in the service), not the object of masar; the same record elsewhere renders it 'instructed him'/'trained him' (display.whats, display.shortSummary, summary).",
+     "correction": "and Moses instructed him all seven days to train him in the service."
+    }
+   ],
+   "fieldsChecked": "Every field of yoma-004a-s02 was checked: display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway(type,text)/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor, all nine argumentFlow steps (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds (incl. sourceRefs and Rashi attribution), finalRuling (empty, correct), difficulty, alternateAngles, topicTags; prerequisiteKnowledge absent (correct, no previous-amud background needed)."
+  }
+ ],
+ "advisories": [
+  "s01 display.whats says 'Rashi explains that if the High Priest had relations with his wife'; Hebrew Rashi (lines 1-2) says only 'אם יזקק לאשתו ... ולא יכול לעבוד ביום הכפורים' without naming the High Priest. Contextually implied by 'serve on Yom Kippur'; consider 'if he had relations'.",
+  "s01 argumentFlow step-06 and quizSeeds[1] cite vilnaLine 8 for 'maalah b'alma', which physically sits on line 9; line 9 resolves to yoma-004a-l09, so line 8 is the nearest line resolving to the correct segment (yoma-004a-l06). The note discloses this. Not a validator defect.",
+  "s01 visualizableElements[0] places the label 'merely a ma'alah' beside Sinai; on the page Reish Lakish calls the sprinkling a ma'alah, not Sinai. Clearer: label the sprinkling of the separated priests.",
+  "s02 relatedSugyot includes yoma-004b-s01 (next amud). It is an id link, not a claim, so not rejected.",
+  "conceptRefs spell 'R. Yosi HaGalili' while prose uses 'R. Yose HaGelili'; style only."
+ ]
+}

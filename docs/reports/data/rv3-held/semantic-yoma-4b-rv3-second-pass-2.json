@@ -1,0 +1,53 @@
+{
+  "reviewId": "rv3-second2-4b",
+  "reviewerContextId": "rv3-ctx-second2-4b-3696b11ff5e5bf4e",
+  "daf": "4b",
+  "sourceFirst": true,
+  "method": "Read all 47 Vilna Gemara lines of 4b (packet authoritativeHebrewLines, same as talmuddev 4b lines) and all 61 Hebrew Rashi lines, plus the 4a tail and 3b lines 41-54 for context only; reconstructed flow and boundaries before opening the candidate. Then checked daf summary, glossary and every field of all four sugyot sentence by sentence against the 12-item checklist and field contracts, using the Hebrew Rashi only (English rashiTranslations not used as evidence). Ran validate_source_refs.py --daf 4b (27/27 OK), validate_argument_taxonomy.py (OK), validate_enrichment_contracts.py --targets for each sugya (OK). Checked segment ids and Hebrew of l01, l05, l27, l29, l36, l41, l44, l46, l47 in learning_data.js. Accepted the fixed structure: s02 10-28 and s03 27-40 share lines 27-28.",
+  "independentSourceFlow": [
+    "L1-5 (seg l01): continuation of the baraita begun on 4a: 'and the cloud covered it' = the mountain; 'He called to Moses' - Moses and all Israel standing, the verse comes only to give honor to Moses. R. Natan: the verse comes only to purge food and drink in his innards, to make him like the ministering angels. (The speaker of the opening words is R. Akiva per 4a line 12-13; on 4b itself lines 19-21 tie the 'from Rosh Chodesh / cloud covered the mountain' reading to R. Akiva.) Rashi: cloud on the mountain, not Moses, since he went up and down in the morning during those six days; R. Natan holds like R. Yosi HaGalili that the separation was for Moses, not a model for others.",
+    "L5-10 (seg l05): R. Matya ben Charash: to put awe on him so Torah is given with awe, trembling, quaking; Ps 2:11. What is 'rejoice with trembling'? Rav Adda bar Mattana in the name of Rav: in the place of joy there shall be trembling. Rashi: R. Matya also like R. Yosi HaGalili; place of joy = giving of the Torah of the tablets (Ps 19).",
+    "L10-26 (segs l10, l16, l21, l25): In what do R. Yosi HaGalili and R. Akiva differ? In the tannaitic dispute: Torah given on 6th of month (tanna kamma) vs 7th (R. Yosi). R. Yosi HaGalili = tanna kamma: six days of cloud on Moses after the Ten Commandments, seventh-day call for the rest of the Torah; otherwise they had received the Commandments on the 6th and the cloud had left. R. Akiva = R. Yosi (7th). Granted R. Akiva: 24 of Sivan + 16 of Tammuz = 40, came down 17 Tammuz and broke the tablets. For R. Yosi HaGalili, 6 of separation + 40 would reach 23 Tammuz; answer: the forty include the six.",
+    "L27-31 (segs l27, l29): Amar Mar: Moses and all Israel standing supports R. Elazar (same words, verse only to honor Moses). Objection: 'kol lo / kol elav' - Moses heard, Israel did not. Answers: Sinai vs Tent of Meeting; or calling vs speaking. Rashi: Num 7:89 'unto him' = drawn to him alone; at the Tent once the Mishkan stood the voice was not heard by Israel.",
+    "L31-36 (segs l31, l34): R. Zerika before R. Elazar (or R. Elazar per R. Zerika): Ex 40:35 vs 24:18; the Holy One took hold of Moses and brought him into the cloud. School of R. Yishmael: 'betoch' here and at the sea; as there a path, so here a path.",
+    "L36-41 (seg l36): Why calling before speaking? Torah teaches derech eretz: do not say something to another unless you call him; supports R. Chanina. 'Lemor': Rabba (Vilna parenthesis marks the chain of names as deleted) - one told something is under bal yomar until told 'go say', from Lev 1:1 'lemor' (verse words fall on line 41 inside seg l36). Rashi: lemor = lo amor, unless given permission.",
+    "L41-47 (segs l41, l44, l46, l47): By implication both hold milu'im: everything written is indispensable (Rashi: refers back to Reish Lakish's challenge to R. Yochanan, which he conceded). R. Yochanan and R. Chanina dispute (unattributed): all written indispensable vs only what is indispensable for generations. Conclude R. Yochanan holds all-written, since he did not answer Reish Lakish's 'if just as milu'im all written is indispensable'; concluded. What is between them? 'amar' - continues on 5a."
+  ],
+  "boundaryVerdict": "VERIFIED. s01 1-9, s02 10-28, s03 27-40 (fixed overlap 27-28 with s02), s04 41-47 match the topic transitions given the fixed segment structure. s01's last segment l05 runs physically onto line 10 and s03's last segment l36 runs onto line 41; under the coordinate convention that the Vilna line where a new segment starts belongs to the new segment, this is consistent and the content in each sugya stays within its own segments.",
+  "dafLevelDefects": [],
+  "dafSummaryVerdict": "VERIFIED",
+  "perSugya": [
+    {
+      "sugyaId": "yoma-004b-s01",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-04 with types and sourceRefs, conceptRefs, requiresUnderstanding (yoma-004a-s02 resolves and is the baraita this sugya continues), prerequisiteKnowledge (background-only, sugya starts at line 1, matches 4a lines 10-13), misconceptions, relatedSugyot, visualizableElements (no role/priority), quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags - all checked."
+    },
+    {
+      "sugyaId": "yoma-004b-s02",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (all subfields incl. takeaway type logical_principle and reasoningPattern), argumentFlow steps 01-07 with types and sourceRefs (l10/10,12; l16/16; l21/21,22; l25/25,26 all validator-correct), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags - all checked. Rashi attributions (seventh = seventh of month; six days of Sivan had passed) match Hebrew Rashi lines 35-40."
+    },
+    {
+      "sugyaId": "yoma-004b-s03",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (all subfields incl. takeaway type legal_principle), argumentFlow steps 01-08 with types and sourceRefs (l27/27,28 within lineRange 27-40; l29/29,30; l31/31,33; l34/34; l36/36,39), conceptRefs, requiresUnderstanding, misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags - all checked. Rashi on 'kol elav', Tent of Meeting, and 'lemor' worded as Rashi and matches Hebrew Rashi lines 43-54. Reading 'Rabba' with the parenthetical chain treated as a printed alternative matches the Vilna parenthesis convention."
+    },
+    {
+      "sugyaId": "yoma-004b-s04",
+      "verdict": "CONFIRMED",
+      "defects": [],
+      "fieldsChecked": "display (title, oneLine, shortSummary, whats, hint), learning (all subfields incl. takeaway type logical_principle and reasoningPattern silence_as_concession), argumentFlow steps 01-04 with types and sourceRefs (l41/41,42,43; l44/44; l46/46; l47/47), conceptRefs, requiresUnderstanding (yoma-003b-s04 resolves and holds Reish Lakish's challenge at 3b lines 45-47), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty), difficulty, alternateAngles, topicTags - all checked. Amud end handled correctly: only the question and the word 'amar' are stated; no 5a outcome."
+    }
+  ],
+  "advisories": [
+    "s01 display/learning/argumentFlow name R. Akiva as the speaker of lines 1-3. Lines 1-9 do not name him; the identification rests on the 4a opening of his statement (given as background in prerequisiteKnowledge) and on 4b lines 19-21. Treated as speaker identification of a continuing statement, not an added claim.",
+    "Daf summary first sentence and s01 display.whats say the baraita began on the previous amud. This is a structural continuation statement, not a 4a outcome; not treated as a defect.",
+    "s01 step-02 sourceRef note and the s04 step-03 sourceRef at l46/vilnaLine 46 ('It is concluded') point at text physically on line 46 that belongs to segment l44; the lineId follows the validator convention, so it is correct as coded.",
+    "s04 learning.learnerQuestion calls R. Yochanan's view 'the strict opinion'. The page does not use that word, though it is descriptively accurate (more requirements invalidate). Could be reworded to 'which view' if desired.",
+    "s01 reasoningPattern id 'multi_layer_preparation' and s03 conceptRef label 'derived from Torah behavior' are loose descriptors; neither is an argumentFlow/takeaway type or topicTag, so not rejected.",
+    "s02 lineRange includes lines 27-28 (Amar Mar / R. Elazar support) but s02 fields do not discuss them; s03 covers them under the fixed overlap. Omission, not a defect."
+  ]
+}

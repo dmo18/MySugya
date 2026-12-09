@@ -369,19 +369,16 @@ def soncino_amud(module: str, daf: str, cache: Path, sources: dict) -> str | Non
     if not txt.exists():
         pdf.write_bytes(raw)
         subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
-    pages = txt.read_text(encoding="utf-8", errors="replace").split("\f")
+    lines = txt.read_text(encoding="utf-8", errors="replace").replace("\f", "\n").splitlines()
     title = SEFARIA_TITLE[module]
-    keep = []
-    for i, pg in enumerate(pages):
-        head = pg.strip().splitlines()[0] if pg.strip() else ""
-        m = re.search(rf"Mas\. {title} (\d+[ab])", head)
-        if m and m.group(1) == daf:
-            keep.append(i)
-    if not keep:
-        return None
-    # The amud's own pages, plus the previous page tail where the amud may begin.
-    first = max(0, keep[0] - 1)
-    return "\n".join(pages[first:keep[-1] + 1])
+    marks = [(i, m.group(1)) for i, ln in enumerate(lines)
+             for m in [re.search(rf"Talmud - Mas\. {title} (\d+[ab])\s*$", ln.strip())] if m]
+    for k, (i, d) in enumerate(marks):
+        if d == daf:
+            end = marks[k + 1][0] if k + 1 < len(marks) else len(lines)
+            # Soncino's folio headers are approximate, so keep a little context before.
+            return "\n".join(lines[max(0, i - 40):end])
+    return None
 
 
 # ----------------------------------------------------------------- report

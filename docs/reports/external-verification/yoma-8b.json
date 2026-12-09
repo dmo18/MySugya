@@ -1,0 +1,553 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "8b",
+ "generatedAt": "2026-12-09T03:24:42+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-008.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:36+00:00",
+   "sha256": "9ebaf96e7de10326"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.8b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:38+00:00",
+   "sha256": "3209ea9764eee5d0"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.8b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:37+00:00",
+   "sha256": "58102d850cd42835"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.8b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:38+00:00",
+   "sha256": "36127c46f1c17096"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.8b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:38+00:00",
+   "sha256": "9438e1cab0fd5ebb"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.8b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:37+00:00",
+   "sha256": "90eb37d0d8fc12cc"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 206,
+   "theirWords": 205,
+   "matchedWords": 205,
+   "agreement": 0.9951,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 205,
+     "ours": "לפי",
+     "theirs": "",
+     "context": "גדולה לא דתניא"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 206,
+   "theirWords": 205,
+   "matchedWords": 202,
+   "agreement": 0.9806,
+   "coverageOfTheirs": 0.9854,
+   "hunkCount": 4,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 17,
+     "ours": "רמ",
+     "theirs": "רבי מאיר",
+     "context": "בו כמאן או"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 22,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "רבי יוסי דאי"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 144,
+     "ours": "וכו",
+     "theirs": "",
+     "context": "בשבת ללשכת פרהדרין"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 205,
+     "ours": "לפי",
+     "theirs": "",
+     "context": "גדולה לא דתניא"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 206,
+   "theirWords": 205,
+   "matchedWords": 204,
+   "agreement": 0.9903,
+   "coverageOfTheirs": 0.9951,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 49,
+     "ours": "ששי",
+     "theirs": "שישי",
+     "context": "חמישי שמא שביעי",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 205,
+     "ours": "לפי",
+     "theirs": "",
+     "context": "גדולה לא דתניא",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 206,
+   "theirWords": 215,
+   "matchedWords": 187,
+   "agreement": 0.9078,
+   "coverageOfTheirs": 0.8698,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "כמאן אזלא הא דתנו רבנן אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 49,
+     "ours": "ששי",
+     "theirs": "שישי",
+     "context": "חמישי שמא שביעי",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 188,
+     "ours": "תנן התם הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה בשלמא תרומה גדולה לא דתניא לפי",
+     "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "אותה לשכת פרהדרין",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 206,
+  "theirWords": 205,
+  "matchedWords": 205,
+  "agreement": 0.9951,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 205,
+    "ours": "לפי",
+    "theirs": "",
+    "context": "גדולה לא דתניא"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 10,
+  "segmentsSefaria": 9,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 328,
+   "theirWords": 326,
+   "matchedWords": 325,
+   "agreement": 0.9909,
+   "coverageOfTheirs": 0.9969,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 39,
+     "ours": "לכך",
+     "theirs": "לכן",
+     "context": "מלבן של צדוקים"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 325,
+     "ours": "או",
+     "theirs": "",
+     "context": "דמאי לעלות לירושלים"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 327,
+     "ours": "לפי",
+     "theirs": "",
+     "context": "לירושלים או לפדות"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 205,
+   "ours": "לפי",
+   "theirs": "",
+   "context": "גדולה לא דתניא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 17,
+   "ours": "רמ",
+   "theirs": "רבי מאיר",
+   "context": "בו כמאן או"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 22,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "רבי יוסי דאי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 144,
+   "ours": "וכו",
+   "theirs": "",
+   "context": "בשבת ללשכת פרהדרין"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 205,
+   "ours": "לפי",
+   "theirs": "",
+   "context": "גדולה לא דתניא"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 205,
+   "ours": "לפי",
+   "theirs": "",
+   "context": "גדולה לא דתניא"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "FLAG",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 39,
+   "ours": "לכך",
+   "theirs": "לכן",
+   "context": "מלבן של צדוקים"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 325,
+   "ours": "או",
+   "theirs": "",
+   "context": "דמאי לעלות לירושלים"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 327,
+   "ours": "לפי",
+   "theirs": "",
+   "context": "לירושלים או לפדות"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 49,
+   "ours": "ששי",
+   "theirs": "שישי",
+   "context": "חמישי שמא שביעי",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 205,
+   "ours": "לפי",
+   "theirs": "",
+   "context": "גדולה לא דתניא",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "כמאן אזלא הא דתנו רבנן אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 49,
+   "ours": "ששי",
+   "theirs": "שישי",
+   "context": "חמישי שמא שביעי",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 188,
+   "ours": "תנן התם הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה בשלמא תרומה גדולה לא דתניא לפי",
+   "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "אותה לשכת פרהדרין",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 2,
+ "benignCount": 8,
+ "variantCount": 4,
+ "reviewerChecks": {
+  "daf": "8b",
+  "reader": "ext-reader-8b-0e47",
+  "translation": [
+   {
+    "where": "yoma-008b-l14 (en)",
+    "ours": "whenever the third of Tishrei occurs on a weekday, we remove him",
+    "sefaria": "same as ours",
+    "thirdParty": "on whatever day the third of Tishri falls, we would remove him",
+    "verdict": "OURS_WRONG",
+    "note": "Hebrew is only כל אימת דמתרמי תלתא בתשרי, whenever it falls. The added 'on a weekday' narrows it; Rashi says he is separated even when his fourth day misses Shabbat, i.e. on any day. Minor, inherited from Sefaria; en_lit is fine."
+   },
+   {
+    "where": "yoma-008b-l14 (speaker)",
+    "ours": "Rava said",
+    "sefaria": "Rava said (Hebrew אמר רבא)",
+    "thirdParty": "Rabah said",
+    "verdict": "THIRD_PARTY_WRONG",
+    "note": "Our Hebrew and Mechon Mamre both read רבא; Soncino's Rabah reflects its base edition. No change needed."
+   }
+  ],
+  "writeups": [],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-008b-003",
+    "ours": "because of the lightheadedness they practice with him: to render him impure",
+    "sefaria": "מפני קל שעושין בו לטמאו בו ביום להטבילו",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "קל here is the leniency (kula) done with him, deliberately making him impure and immersing him that day; it is not lightheadedness or frivolity. Should read 'because of the leniency they practice with him'. The write-ups already render the sense correctly."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew @17 vs sefariaWdAramaic",
+    "ours": "ר\"מ",
+    "sefaria": "רבי מאיר",
+    "thirdParty": "Mechon Mamre: ר\"מ",
+    "verdict": "FINE",
+    "note": "Abbreviation only; tool artifact. Same reading."
+   },
+   {
+    "where": "gemara-hebrew @144 vs sefariaWdAramaic",
+    "ours": "ללשכת פרהדרין וכו'",
+    "sefaria": "ללשכת פרהדרין (no וכו')",
+    "thirdParty": "Mechon Mamre: וכו'",
+    "verdict": "FINE",
+    "note": "Mishnah-citation marker present in Vilna-style text and Mechon Mamre; edition/format variant, no content difference."
+   },
+   {
+    "where": "rashi-yoma-008b-004 @39 vs sefariaVilna",
+    "ours": "לכך החמירו בטהרתו",
+    "sefaria": "לכן החמירו בטהרתו",
+    "thirdParty": "",
+    "verdict": "FLAG_FOR_OWNER",
+    "note": "Real one-word difference, synonymous, meaning unchanged. Low priority: owner may confirm which reading the Vilna page prints."
+   },
+   {
+    "where": "rashi-yoma-008b-049 @325 vs sefariaVilna",
+    "ours": "לעלות לירושלים [או] לפדות",
+    "sefaria": "לעלות לירושלים לפדות",
+    "thirdParty": "",
+    "verdict": "FINE",
+    "note": "Bracketed editorial gloss (or); clarifies the sense (bring up or redeem) without changing it. Edition/editorial variant; owner may confirm the brackets come from the print."
+   },
+   {
+    "where": "gemara-hebrew @0 vs dafyomiOutlineQuotes",
+    "ours": "",
+    "sefaria": "",
+    "thirdParty": "כמאן אזלא הא דתנו רבנן אין בין כהן השורף...",
+    "verdict": "FINE",
+    "note": "Tool artifact: the outline quotes the baraita's opening, which is on 8a. Sefaria sides with ours."
+   },
+   {
+    "where": "gemara-hebrew @188 vs dafyomiOutlineQuotes",
+    "ours": "תנן התם הנחתומין ... דתניא לפי",
+    "sefaria": "same as ours",
+    "thirdParty": "website navigation text",
+    "verdict": "FINE",
+    "note": "Tool artifact: diff matched scraped site menu text, not Talmud text."
+   }
+  ],
+  "summary": "The Hebrew of 8b matches Mechon Mamre and Sefaria apart from abbreviation, catchword, and citation-marker artifacts. Our English and en_lit agree with Soncino on every step; the only meaning-level translation issue is the Sefaria-inherited gloss 'on a weekday' in Rava's statement (l14), which the Hebrew does not say. The daf summary and all three sugya write-ups follow the Hebrew flow correctly (speakers, the fourth-day objection, the Shabbat answer, Rava's conclusion, the Balvati/Parhedrin baraita, the bakers' Mishnah cut off at lefi) and keep Rashi material labeled as Rashi; no nothing-beyond-the-page defect found. One Rashi helper-English error: rashi-003 renders קל as 'lightheadedness' instead of 'leniency'. Two small Rashi Hebrew differences from Sefaria Vilna (לכך vs לכן; bracketed או) are meaning-neutral, the first flagged for owner confirmation."
+ }
+}

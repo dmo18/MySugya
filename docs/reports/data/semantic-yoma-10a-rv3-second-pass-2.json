@@ -1,0 +1,41 @@
+{
+ "reviewId": "rv3-second2-10a",
+ "reviewerContextId": "rv3-ctx-second2-10a-206233bedf899390",
+ "daf": "10a",
+ "round": 2,
+ "sourceFirst": true,
+ "method": "Read all 48 Hebrew Gemara lines (packet authoritativeHebrewLines = talmuddev 10a lines), the 35 Hebrew Rashi lines, and the 9b tail; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of all three sugyot sentence by sentence against the 12-item checklist and field contracts; checked segment ownership in learning_data.js, ran validate_source_refs.py --daf 10a (22 refs sound, 0 defects) and checked argumentFlow types against shared/argument_step_taxonomy.json.",
+ "independentSourceFlow": [
+  "L1-2: end of R. Yochanan's 9b statement (9b tail): even though 'God enlarges Yefet', the Shechina rests only in the tents of Shem (Rashi: Persians built the Second Temple, but the Shechina rested only in the First Temple, built by Shlomo of Shem's seed).",
+  "L2-9: How do we know Persians come from Yefet? Verse of Yefet's sons; Gomer=Germamia, Magog=Kandia, Madai=Macedonia, Yavan literal, Tuval=Beit Unyaki, Meshech=Mysia; Tiras disputed (R. Simai or R. Simon vs Rabbanan): Beit Trayki or Persia; Rav Yosef taught Tiras is Persia.",
+  "L10-12: Savtah, Raamah, Savtecha: Rav Yosef, inner and outer Sakistan, 100 parsa apart, circumference 1000 parsa (Rashi: Savtah and Savtecha).",
+  "L12-15: Bavel literal, Erech=Urichut, Akkad=Baskar, Kalneh=Nufar Ninfi.",
+  "L15-25: Asshur=Silak (Rav Yosef); Nineveh literal, Rechovot Ir=Perat deMeishan, Kalach=Perat deBorsif, Resen=Aktisfon; 'the great city' is Nineveh, from Jonah's 'great city to God, three days' walk'.",
+  "L25-28: Achiman, Sheshai, Talmai: most skilled; makes land like pits; makes furrows; (davar acher, Rashi deletes) built Anat, Alush, Talbush; ilidei ha-anak: necklace the sun with their height. Rashi: cited because the tanna was expounding names.",
+  "L28-30: R. Yehoshua ben Levi in Rabbi's name: Rome will fall to Persia, Jeremiah's 'youngest of the flock'.",
+  "L30-32: Rabba bar Ulla: why Persia (ram = Media and Persia)? Say Greece (goat = king of Greece).",
+  "L32-34: Rav Chaviva bar Surmaki told a sage, who answered: youngest of his brothers, Tiras = Persia (Rav Yosef).",
+  "L34-37: Rabbah bar bar Chana / R. Yochanan / R. Yehuda b. R. Ilai: kal vachomer from the two Temples: Rome falls to Persia.",
+  "L37-38: Rav: Persia falls to Rome; Rav Kahana and Rav Assi: builders to destroyers? King's decree; alt: they too destroy synagogues.",
+  "L39-41: Baraita likewise, both reasons; Rav Yehuda in Rav's name: son of David not until Rome spreads over the world nine months (Micah verse).",
+  "L41-43: Baraita: no chamber had a mezuza except Parhedrin, with a residence for the High Priest; R. Yehuda: other chambers had residences without mezuza (Rashi: for the guards); Parhedrin was a decree (Rashi: explained later, lest they say the High Priest is imprisoned).",
+  "L44-46: Rava: R. Yehuda holds a house not made for summer and winter is not a house (Rashi: mezuza needs a significant house). Abaye: Amos winter house / summer house; answer: called so, not plain 'house'.",
+  "L46-48: Abaye: festival sukkah, R. Yehuda obligates in eruv, mezuza, maaser; eruv and mezuza could be rabbinic, maaser? 'Perhaps' - amud ends mid-response."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 1-28 (segments l01-l25), s02 28-41 (l28-l39), s03 41-48 (l41-l48). Shared lines 28 and 41 follow segment starts; topic transitions match the source. All sourceRefs resolve (validate_source_refs.py: 22 sound, 0 defects).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {"sugyaId": "yoma-010a-s01", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-6 with types and sourceRefs, topicTags, requiresUnderstanding, prerequisiteKnowledge (background-only 9b item, verified against 9b tail: R. Yochanan's statement), misconceptions, visualizableElements, quizSeeds, finalRuling (empty)."},
+  {"sugyaId": "yoma-010a-s02", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "Every field checked: display, all learning fields, argumentFlow steps 1-7 with types and sourceRefs, topicTags, requiresUnderstanding (yoma-010a-s01 resolves), prerequisiteKnowledge (empty), misconceptions, visualizableElements, quizSeeds, finalRuling (empty)."},
+  {"sugyaId": "yoma-010a-s03", "verdict": "CONFIRMED", "defects": [], "fieldsChecked": "Every field checked: display, all learning fields (resolution and takeaway correctly leave Abaye's second challenge open at 'perhaps'), argumentFlow steps 1-5 with types and sourceRefs, topicTags, requiresUnderstanding, prerequisiteKnowledge, misconceptions, visualizableElements, quizSeeds (Rashi-derived seasonal note attributed to Rashi), finalRuling (empty)."}
+ ],
+ "advisories": [
+  "s01 display.shortSummary and argumentFlow step-04 place 'Asshur is Silek' before Bavel/Erech/Akkad/Kalneh, out of source order (L16 after L12-15); not a false claim.",
+  "Daf summary lists 'Sakistan' among 'names from the same chapter'; strictly Savtah and Savtecha are the chapter's names and Sakistan their identification.",
+  "s02 misconceptions[0] is fairly generic ('merely unsupported forecasts'; 'moral conduct' as a gloss for destroying synagogues); accurate but weak as a learner error.",
+  "s02 argumentFlow step-03 'he said this objection' follows Rashi's gloss (L18-19) of 'amrah'; the Gemara's own context supports it.",
+  "s03 reasoningPattern.id 'principle-tested-against-own-rulings' fits only the second challenge (first is from a verse); notes describe both correctly.",
+  "s02 speaker spelling 'beRabi' vs 'beRabbi' inconsistent."
+ ]
+}

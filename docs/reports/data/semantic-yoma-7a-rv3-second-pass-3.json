@@ -1,0 +1,34 @@
+{
+ "reviewId": "rv3-second3-7a",
+ "reviewerContextId": "rv3-ctx-second3-7a-0497e3c3a3262207",
+ "daf": "7a",
+ "round": 3,
+ "sourceFirst": true,
+ "method": "Read all 30 authoritative Hebrew Gemara lines of 7a, the full Hebrew Rashi column (53 lines) from talmuddev/7a.json, and the tail of 6b for context; reconstructed flow and boundaries; then checked the daf summary, glossary, and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 7a (12/12 OK), validate_argument_taxonomy.py (OK), validate_enrichment_contracts.py --targets yoma-007a-s01 (target clean). Confirmed requiresUnderstanding id yoma-006b-s02 resolves.",
+ "independentSourceFlow": [
+  "L1: tail of the 6b statement (ika d'amri): 'for all corpse impurity in the community the Merciful One permitted' (Rashi: individual deferred to Pesach Sheni, community not; zav etc. not permitted).",
+  "L2-6: Rav Sheshet 'from where do I say it': baraita - omer meal-offering became impure in his hand: he says so and another is brought; if only it, 'be clever and keep silent'. Inference: 'in any case it teaches another is brought'.",
+  "L7-8: Rav Nachman: I concede where there are remnants for eating (Rashi: communal offering brought in impurity is not eaten in impurity; with a minchah nikmetzet we return to purity so remnants are eaten).",
+  "L8-12: Meitivei: meal-offering of bulls, rams, lambs - same rule; 'are these not of the festival?' (Rashi: communal, fixed time, libation minchah overrides impurity; so dechuya).",
+  "L12-17: 'Rav Nachman would tell you': bull of idolatry (communal, no fixed time), Aaron's ram (fixed time, individual; Rashi: Yom Kippur), lamb with the omer (remnants for eating; Rashi: the omer minchah itself, not the wholly burned libation minchah).",
+  "L17-19: Meitivei: impure blood sprinkled unwittingly accepted, deliberately not; answer (unattributed): that is of an individual (Rashi: Sages' penalty, meat not eaten, owners atoned; shows not heter).",
+  "L19-23: Ta shma: tzitz effects acceptance for impure blood, flesh, fat ... whether individual or community; if heter in the community, why need acceptance?",
+  "L23-26: 'Rav Nachman would tell you': 'tzitz effects acceptance' refers to the individual; or even community, for offerings with no fixed time.",
+  "L26-30: Meitivei: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? Not piggul ('lo yeratzeh'), not notar ('lo yechashev'); breaks off at 'הא'."
+ ],
+ "boundaryVerdict": "VERIFIED - one continuous sugya, lines 1-30, continuing the 6b hutrah/dechuya dispute and running off the end of the amud mid-objection.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 9 argumentFlow steps with types, speakers and sourceRefs, conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge, plus daf summary and glossary. Rashi attributions verified against Hebrew Rashi lines 4-9, 10-14, 15-23, 23-28, 28-45, 45-52."
+  }
+ ],
+ "advisories": [
+  "Summary, memoryAnchor and misconception wording identify line 1 as Rav Nachman's statement; the speaker label itself is on 6b, but the view is identifiable on this amud as the position Rav Nachman defends (lines 7, 12, 22-24) and the background item in prerequisiteKnowledge covers it. Not treated as a defect.",
+  "'Answers in Rav Nachman's name' (summary) paraphrases 'אמר לך רב נחמן'; the quoted Hebrew/English is given alongside, so no misattribution."
+ ]
+}

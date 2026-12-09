@@ -1,0 +1,789 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "2a",
+ "generatedAt": "2026-12-09T03:24:35+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-002.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:18+00:00",
+   "sha256": "2db24347f756cd7c"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.2a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:18+00:00",
+   "sha256": "872fab11f6373401"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:17+00:00",
+   "sha256": "1f4e00de5d53cac3"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:18+00:00",
+   "sha256": "96b7682fdd3dd5d1"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:17+00:00",
+   "sha256": "62f15e53a1def713"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.2a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:17+00:00",
+   "sha256": "08c2ec12b40ff866"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 267,
+   "theirWords": 272,
+   "matchedWords": 266,
+   "agreement": 0.9963,
+   "coverageOfTheirs": 0.9779,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "LABEL",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "מתני",
+     "context": ""
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 180,
+     "ours": "",
+     "theirs": "דברי הימים א כט יט",
+     "context": "קרוי בירה שנאמר"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 266,
+     "ours": "ואימא",
+     "theirs": "",
+     "context": "אף להלן פרישה"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 267,
+   "theirWords": 271,
+   "matchedWords": 260,
+   "agreement": 0.9738,
+   "coverageOfTheirs": 0.9594,
+   "hunkCount": 7,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 20,
+     "ours": "ר",
+     "theirs": "רבי",
+     "context": "יארע בו פסול"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 164,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "בר בר חנה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 172,
+     "ours": "ורל",
+     "theirs": "וריש לקיש",
+     "context": "הבית ובירה שמו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 186,
+     "ours": "אר",
+     "theirs": "אמר רב",
+     "context": "מנא הני מילי"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 190,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "מניומי בר חלקיה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 194,
+     "ours": "אר",
+     "theirs": "אמר רבי",
+     "context": "מחסיא בר אידי"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 266,
+     "ours": "ואימא",
+     "theirs": "",
+     "context": "אף להלן פרישה"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 267,
+   "theirWords": 269,
+   "matchedWords": 262,
+   "agreement": 0.9813,
+   "coverageOfTheirs": 0.974,
+   "hunkCount": 6,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "LABEL",
+     "oursAt": 46,
+     "ours": "גמ",
+     "theirs": "",
+     "context": "אין לדבר סוף",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 180,
+     "ours": "",
+     "theirs": "דברי הימים א כט",
+     "context": "קרוי בירה שנאמר",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 204,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "הזה צוה ה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 207,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "לעשות לכפר עליכם",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 244,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "הכא צוה ה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 266,
+     "ours": "ואימא",
+     "theirs": "",
+     "context": "אף להלן פרישה",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 267,
+   "theirWords": 269,
+   "matchedWords": 262,
+   "agreement": 0.9813,
+   "coverageOfTheirs": 0.974,
+   "hunkCount": 6,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "LABEL",
+     "oursAt": 46,
+     "ours": "גמ",
+     "theirs": "",
+     "context": "אין לדבר סוף",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 180,
+     "ours": "",
+     "theirs": "דברי הימים א כט",
+     "context": "קרוי בירה שנאמר",
+     "sefariaSidesWithOurs": false
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 204,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "הזה צוה ה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 207,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "לעשות לכפר עליכם",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 244,
+     "ours": "לעשות",
+     "theirs": "לעשת",
+     "context": "הכא צוה ה",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 266,
+     "ours": "ואימא",
+     "theirs": "",
+     "context": "אף להלן פרישה",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 272,
+  "theirWords": 271,
+  "matchedWords": 271,
+  "agreement": 0.9963,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 271,
+    "ours": "ואימא",
+    "theirs": "",
+    "context": "אף להלן פרישה"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 11,
+  "segmentsSefaria": 10,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": [
+   {
+    "line": "yoma-002a-l01",
+    "text": "MISHNA: Seven days prior to Yom Kippur remove the High Priest, from his house to the Chamber of Parhedrin, And they would designate another priest in his stead "
+   },
+   {
+    "line": "yoma-002a-l08",
+    "text": "GEMARA: we learned there, Seven days prior to the burning of the heifer, would remove the priest who burns the heifer from his house to the chamber that was bef"
+   }
+  ]
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 312,
+   "theirWords": 308,
+   "matchedWords": 306,
+   "agreement": 0.9808,
+   "coverageOfTheirs": 0.9935,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "LABEL",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "מתני",
+     "context": ""
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 41,
+     "ours": "ומזמינין",
+     "theirs": "ומזמנין",
+     "context": "כן ומתקינין לו"
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 307,
+     "ours": "דלפני עשייה קיום המצוה ואימא",
+     "theirs": "",
+     "context": "עבודת יום אחד"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "insert",
+   "kind": "LABEL",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "מתני",
+   "context": ""
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "FLAG",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 180,
+   "ours": "",
+   "theirs": "דברי הימים א כט יט",
+   "context": "קרוי בירה שנאמר"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 266,
+   "ours": "ואימא",
+   "theirs": "",
+   "context": "אף להלן פרישה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 20,
+   "ours": "ר",
+   "theirs": "רבי",
+   "context": "יארע בו פסול"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 164,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "בר בר חנה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 172,
+   "ours": "ורל",
+   "theirs": "וריש לקיש",
+   "context": "הבית ובירה שמו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 186,
+   "ours": "אר",
+   "theirs": "אמר רב",
+   "context": "מנא הני מילי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 190,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "מניומי בר חלקיה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 194,
+   "ours": "אר",
+   "theirs": "אמר רבי",
+   "context": "מחסיא בר אידי"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 266,
+   "ours": "ואימא",
+   "theirs": "",
+   "context": "אף להלן פרישה"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 271,
+   "ours": "ואימא",
+   "theirs": "",
+   "context": "אף להלן פרישה"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "insert",
+   "kind": "LABEL",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "מתני",
+   "context": ""
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 41,
+   "ours": "ומזמינין",
+   "theirs": "ומזמנין",
+   "context": "כן ומתקינין לו"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "FLAG",
+   "op": "delete",
+   "kind": "TEXT",
+   "oursAt": 307,
+   "ours": "דלפני עשייה קיום המצוה ואימא",
+   "theirs": "",
+   "context": "עבודת יום אחד"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "LABEL",
+   "oursAt": 46,
+   "ours": "גמ",
+   "theirs": "",
+   "context": "אין לדבר סוף",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 180,
+   "ours": "",
+   "theirs": "דברי הימים א כט",
+   "context": "קרוי בירה שנאמר",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 204,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "הזה צוה ה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 207,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "לעשות לכפר עליכם",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 244,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "הכא צוה ה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 266,
+   "ours": "ואימא",
+   "theirs": "",
+   "context": "אף להלן פרישה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 180,
+   "ours": "",
+   "theirs": "דברי הימים א כט",
+   "context": "קרוי בירה שנאמר",
+   "sefariaSidesWithOurs": false
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 204,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "הזה צוה ה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 207,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "לעשות לכפר עליכם",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 244,
+   "ours": "לעשות",
+   "theirs": "לעשת",
+   "context": "הכא צוה ה",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "literal-english",
+   "against": "sefariaWdEnglishBold",
+   "severity": "FLAG",
+   "kind": "TEXT",
+   "line": "yoma-002a-l01",
+   "text": "MISHNA: Seven days prior to Yom Kippur remove the High Priest, from his house to the Chamber of Parhedrin, And they would designate another priest in his stead "
+  },
+  {
+   "layer": "literal-english",
+   "against": "sefariaWdEnglishBold",
+   "severity": "FLAG",
+   "kind": "TEXT",
+   "line": "yoma-002a-l08",
+   "text": "GEMARA: we learned there, Seven days prior to the burning of the heifer, would remove the priest who burns the heifer from his house to the chamber that was bef"
+  }
+ ],
+ "flagCount": 4,
+ "benignCount": 15,
+ "variantCount": 7,
+ "reviewerChecks": {
+  "daf": "2a",
+  "reader": "rv3-ctx-ext-2a-ae03c1edd08e2021",
+  "translation": [
+   {
+    "where": "yoma-002a-l18",
+    "ours": "That mishna continues: Since they would intentionally render the priest ... the Sages in turn instituted",
+    "sefaria": "same as ours",
+    "thirdParty": "the Rabbis ordained that only vessels made of cobble-stones, stone, or earthenware ... should be used",
+    "verdict": "OURS_WRONG",
+    "note": "Aramaic takkinu lah rabbanan is the Gemara completing its answer to mai taama, not a continuation of the cited Parah mishna. The lead-in misattributes the layer; the rest of the line is correct."
+   },
+   {
+    "where": "yoma-002a-l01 en_lit",
+    "ours": "Seven days prior to Yom Kippur remove the High Priest",
+    "sefaria": "Seven days prior to Yom Kippur the Sages would remove the High Priest",
+    "thirdParty": "THE HIGH PRIEST WAS REMOVED FROM HIS HOUSE",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Literal extraction drops the subject so it reads as an imperative. Meaning is recoverable; cosmetic only."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-002a-s06 argumentFlow step-02 speaker",
+    "ours": "Rabbi Yochanan (via Rabbi Manyomi bar Chilkiya, citing Rabbi Machsiya bar Idi)",
+    "sefaria": "amar Rav Minyomi bar Chilkiya amar Rabbi Machseya bar Idi",
+    "thirdParty": "R. Minyumi b. Hilkiah (Soncino abbreviation, ambiguous)",
+    "verdict": "OURS_WRONG",
+    "note": "Vocalized Hebrew and WD Aramaic both read Rav Minyomi, not Rabbi. Minor title error in a speaker field. Checklist item 7 (loose quotation)."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-002a-054",
+    "ours": "The separation of seven days is required before the one-day service of Yom Kippur",
+    "sefaria": "צוה לעשות לדורות לפרוש ז' לפני עבודת יום אחד",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Rashi says generically: for generations, separate seven days before a one-day service. Ours narrows it to Yom Kippur, whereas the derivation covers the parah too. Minor narrowing."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew vs sefariaWikisource, mechonMamre, dafyomiOutlineQuotes at offset 180",
+    "ours": "",
+    "sefaria": "דברי הימים א כט יט",
+    "thirdParty": "Mechon Mamre: (דברי הימים א כט)",
+    "verdict": "fine",
+    "note": "Tool artifact: a parenthetical verse citation inserted by the witness editions, not Talmud text."
+   },
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic at offsets 164, 172, 186, 190, 194",
+    "ours": "אר / ורל",
+    "sefaria": "אמר רבי / וריש לקיש / אמר רב",
+    "thirdParty": "Mechon Mamre: א\"ר / ור\"ל",
+    "verdict": "fine",
+    "note": "Tool artifact: abbreviation vs expansion after punctuation stripping. Our vocalized lines spell out the same words, including Rav Minyomi."
+   },
+   {
+    "where": "rashi-hebrew vs sefariaVilna at offset 307 (rashi-yoma-002a-055, 056)",
+    "ours": "דלפני עשייה. קיום המצוה: ואימא",
+    "sefaria": "absent from Sefaria's 2a Rashi",
+    "thirdParty": "",
+    "verdict": "fine",
+    "note": "Edition segmentation: this dibur and catchword sit on the physical Vilna 2a page but comment on text that continues on 2b, so Sefaria files them under 2b. Not a corruption. The owner may want to confirm linkage on the next amud."
+   },
+   {
+    "where": "literal-english vs sefariaWdEnglishBold, yoma-002a-l01 and l08",
+    "ours": "fragmentary en_lit extraction",
+    "sefaria": "WD bold segments",
+    "thirdParty": "",
+    "verdict": "fine",
+    "note": "Extraction or alignment artifact in the literal layer. No meaning change found against the Hebrew."
+   }
+  ],
+  "summary": "The Hebrew Gemara and Mishnah match Mechon Mamre and the Sefaria witnesses apart from citation and abbreviation artifacts. Our English, the daf summary and all six sugya write-ups agree in flow, speakers and conclusions with Soncino and the Kollel Iyun Hadaf outline: the Mishnah, the Parah parallel, the tevul yom and vessels reason, northeast as heikher, the Bira dispute, the Lev 8:34 derivation and the tzivah gezerah shavah, with the amud ending at ve'eima. One English line (l18) wrongly says the cited mishna continues where the Gemara itself is speaking. One speaker field calls Rav Minyomi Rabbi. One Rashi helper line (054) narrows Rashi's generic one-day service to Yom Kippur. The extra Rashi text at the end of the amud is a page-segmentation difference, not an error."
+ }
+}

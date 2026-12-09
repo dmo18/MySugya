@@ -1,0 +1,470 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "10b",
+ "generatedAt": "2026-12-09T03:24:45+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-010.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:43+00:00",
+   "sha256": "5c3091f93bcab9d3"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.10b?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:44+00:00",
+   "sha256": "141547842bb23201"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:43+00:00",
+   "sha256": "3aeb07c1cdc6d9e8"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10b?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:44+00:00",
+   "sha256": "352306d5a187fe8a"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10b?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:43+00:00",
+   "sha256": "340c1caa27a7fee7"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.10b?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:43+00:00",
+   "sha256": "d26272e9169a7fca"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 123,
+   "theirWords": 122,
+   "matchedWords": 122,
+   "agreement": 0.9919,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 122,
+     "ours": "כל",
+     "theirs": "",
+     "context": "להא דתנו רבנן"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 123,
+   "theirWords": 124,
+   "matchedWords": 119,
+   "agreement": 0.9675,
+   "coverageOfTheirs": 0.9597,
+   "hunkCount": 4,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 33,
+     "ours": "ור",
+     "theirs": "ורבי",
+     "context": "השנה אטו שבעה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 38,
+     "ours": "אל",
+     "theirs": "אמר ליה",
+     "context": "סבר לא גזרינן"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 51,
+     "ours": "כע",
+     "theirs": "כולי עלמא",
+     "context": "בשאר ימות השנה"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 122,
+     "ours": "כל",
+     "theirs": "",
+     "context": "להא דתנו רבנן"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 123,
+   "theirWords": 122,
+   "matchedWords": 122,
+   "agreement": 0.9919,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 122,
+     "ours": "כל",
+     "theirs": "",
+     "context": "להא דתנו רבנן",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 123,
+   "theirWords": 140,
+   "matchedWords": 117,
+   "agreement": 0.9512,
+   "coverageOfTheirs": 0.8357,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "בשלמא עירוב ומזוזה איכא למימר מדרבנן אלא מעשר מי איכא למימר מדרבנן",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 117,
+     "ours": "מאן תנא להא דתנו רבנן כל",
+     "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+     "context": "חבוש בבית האסורין",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 125,
+  "theirWords": 124,
+  "matchedWords": 124,
+  "agreement": 0.992,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 124,
+    "ours": "כל",
+    "theirs": "",
+    "context": "להא דתנו רבנן"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 8,
+  "segmentsSefaria": 7,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": [
+   {
+    "line": "yoma-010b-l19",
+    "text": "All the gates that were there did not have a mezuza except for the Gate of Nicanor, as inside the Chamber of Parhedrin,"
+   }
+  ]
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 117,
+   "theirWords": 116,
+   "matchedWords": 116,
+   "agreement": 0.9915,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 116,
+     "ours": "כל",
+     "theirs": "",
+     "context": "נמי לענין מזוזה"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 122,
+   "ours": "כל",
+   "theirs": "",
+   "context": "להא דתנו רבנן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 33,
+   "ours": "ור",
+   "theirs": "ורבי",
+   "context": "השנה אטו שבעה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 38,
+   "ours": "אל",
+   "theirs": "אמר ליה",
+   "context": "סבר לא גזרינן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 51,
+   "ours": "כע",
+   "theirs": "כולי עלמא",
+   "context": "בשאר ימות השנה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 122,
+   "ours": "כל",
+   "theirs": "",
+   "context": "להא דתנו רבנן"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 124,
+   "ours": "כל",
+   "theirs": "",
+   "context": "להא דתנו רבנן"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 116,
+   "ours": "כל",
+   "theirs": "",
+   "context": "נמי לענין מזוזה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 122,
+   "ours": "כל",
+   "theirs": "",
+   "context": "להא דתנו רבנן",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "בשלמא עירוב ומזוזה איכא למימר מדרבנן אלא מעשר מי איכא למימר מדרבנן",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 117,
+   "ours": "מאן תנא להא דתנו רבנן כל",
+   "theirs": "טבלאות בעברית יוסף דעת חידונים על הדף גלי מסכתא חומר בעברית",
+   "context": "חבוש בבית האסורין",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "literal-english",
+   "against": "sefariaWdEnglishBold",
+   "severity": "FLAG",
+   "kind": "TEXT",
+   "line": "yoma-010b-l19",
+   "text": "All the gates that were there did not have a mezuza except for the Gate of Nicanor, as inside the Chamber of Parhedrin,"
+  }
+ ],
+ "flagCount": 1,
+ "benignCount": 6,
+ "variantCount": 4,
+ "reviewerChecks": {
+  "daf": "10b",
+  "reader": "rv3-ctx-ext-10b-02f72d7cdff15488",
+  "translation": [
+   {
+    "where": "yoma-010b-l19 en_lit",
+    "ours": "All the gates that were there did not have a mezuza except for the Gate of Nicanor...",
+    "sefaria": "(en empty; Hebrew on 10b is only the catchword kol)",
+    "thirdParty": "Soncino 10b ends: Who has taught the following which our Rabbis have taught:",
+    "verdict": "OURS_WRONG",
+    "note": "The Hebrew on 10b is only the catchword 'All'. en_lit carries the rest of the baraita from 11a, so a 10b line displays content beyond the page. en (empty) is fine."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-010b-s01 argumentFlow step-03 sourceRefs (l07, vilna 7)",
+    "ours": "note: 'The cited wording completes the objection'",
+    "sefaria": "l06: amar leih Rava, veha sukkat hechag bechag katani? (objection complete on l06)",
+    "thirdParty": "Soncino: Raba said to him: But the teaching reads... Therefore says Raba:",
+    "verdict": "OURS_WRONG",
+    "note": "Minor anchor error (checklist 9, out of range). l07 opens Rava's own answer (ela amar Rava), not the objection's cited wording. The step text itself is correct."
+   }
+  ],
+  "rashiEnglish": [],
+  "hebrewVariants": [
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic, offset 38",
+    "ours": "אל",
+    "sefaria": "אמר ליה",
+    "thirdParty": "Mechon Mamre: א\"ל",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation a\"l with the gershayim stripped by the diff tool; our vocalized text has the full amar leih. Fine."
+   },
+   {
+    "where": "gemara-hebrew vs sefariaWdAramaic, offset 51",
+    "ours": "כע",
+    "sefaria": "כולי עלמא",
+    "thirdParty": "Mechon Mamre: כ\"ע",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Abbreviation k\"a stripped of gershayim; our vocalized line has kulei alma in full. Fine."
+   },
+   {
+    "where": "gemara-hebrew vs dafyomiOutlineQuotes, insert at 0",
+    "ours": "",
+    "sefaria": "(Sefaria sides with ours)",
+    "thirdParty": "בשלמא עירוב ומזוזה איכא למימר מדרבנן...",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "The outline quote belongs to the end of 10a. Not a 10b omission. Fine."
+   },
+   {
+    "where": "gemara-hebrew vs dafyomiOutlineQuotes, offset 117",
+    "ours": "מאן תנא להא דתנו רבנן כל",
+    "sefaria": "(Sefaria sides with ours)",
+    "thirdParty": "website navigation text",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "The third-party side is page boilerplate, not Talmud text. Fine."
+   },
+   {
+    "where": "literal-english yoma-010b-l19 (FLAG)",
+    "ours": "All the gates that were there did not have a mezuza except for the Gate of Nicanor...",
+    "sefaria": "Hebrew on 10b: כל only",
+    "thirdParty": "Soncino 10b ends before the baraita text",
+    "verdict": "FLAG_FOR_OWNER",
+    "note": "Real layer problem, not a Hebrew variant: the en_lit for the catchword line holds 11a's baraita text. Hebrew is fine."
+   }
+  ],
+  "summary": "The Hebrew agrees with Mechon Mamre and Sefaria. The only flagged Hebrew differences are abbreviation artifacts or outline-scrape noise. Our en and en_lit for l01 through l18 match the Hebrew and agree with Soncino on every step: the separating-tithes concern, Abaye's seven-days answer, Rava's objection, and Rava's two separate reasons, including the rabbinic mezuza so people will not say the High Priest is imprisoned. The Rashi helper English matches the Sefaria Vilna Rashi with no change in meaning. The daf summary and both sugya write-ups agree with the Hebrew, the Kollel Iyun outline and Soncino. One thing needs the owner: the en_lit on the catchword line l19 carries 11a's baraita text. There is also one minor sourceRef note in s01 step-03 that mislabels l07 as part of Rava's objection."
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "reviewId": "rv3-first-10a",
+ "reviewerContextId": "rv3-ctx-first-10a-deae40e9355f9b3f",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "10a",
+ "sourceFirst": true,
+ "method": "Read all 48 Vilna lines of the Gemara Hebrew, the full Hebrew Rashi column for 10a, and the last 10 lines of 9b (context only); wrote an independent clause-by-clause reconstruction; only then read 10a.learning.json and checked summary, glossary and every field of every sugya sentence by sentence against the 12-item checklist and field contracts; checked lineRange against segment starts in learning_data.js and sourceRefs via validate_source_refs.py.",
+ "independentSourceFlow": [
+  {
+   "lines": "1-2",
+   "speaker": "Gemara (end of statement begun on 9b)",
+   "move": "Even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi: though the Persians merited to build the Second Temple, the Shechina rests only in the First Temple built by Shlomo, of Shem's seed."
+  },
+  {
+   "lines": "2-4",
+   "speaker": "Gemara",
+   "move": "Question: how do we know the Persians come from Yefet? Verse: sons of Yefet Gomer, Magog, Madai, Yavan, Tuval, Meshech, Tiras."
+  },
+  {
+   "lines": "4-9",
+   "speaker": "Gemara / R. Simai (or R. Simon) and Rabbanan / Rav Yosef",
+   "move": "Identifications: Gomer Germamia, Magog Kandia, Madai Macedonia, Yavan as it sounds, Tuval Beit Unyaki, Meshech Mysia; Tiras disputed (Beit Trayki vs Persia); Rav Yosef taught Tiras is Persia."
+  },
+  {
+   "lines": "10-12",
+   "speaker": "Rav Yosef",
+   "move": "Savtah, Raamah, Savtecha = inner and outer Sakistan, 100 parsa apart, circumference 1000 parsa (Rashi explains geometry)."
+  },
+  {
+   "lines": "12-15",
+   "speaker": "Gemara",
+   "move": "Bavel as it sounds, Erech Orichut, Akkad Baskar, Kalneh Nufar Ninfi."
+  },
+  {
+   "lines": "15-25",
+   "speaker": "Rav Yosef / Gemara",
+   "move": "Asshur is Silek (Rashi: left so as not to join the generation of the Dispersion); Nineveh as it sounds, Rechovot Ir Perat of Meishan, Kalach Perat of Borsif, Resen Ktesifon; 'the great city' is Nineveh, from 'and Nineveh was a great city to God, a walk of three days'."
+  },
+  {
+   "lines": "25-28",
+   "speaker": "Tanna",
+   "move": "Achiman, Sheshai, Talmai, children of the Anak: most skilled of brothers / makes land pits / furrows; built Anat, Alush, Talbush (Rashi: 'davar acher' not read); wore the sun as a necklace. Rashi: cited since the tanna was expounding names."
+  },
+  {
+   "lines": "28-30",
+   "speaker": "R. Yehoshua ben Levi in Rabbi's name",
+   "move": "Rome will fall to Persia, from Jer 49:20 'surely the youngest of the flock shall drag them'."
+  },
+  {
+   "lines": "30-32",
+   "speaker": "Rabba bar Ulla",
+   "move": "Objection: why Persia (Daniel's ram = Media and Persia)? Say Greece (the goat = king of Greece)."
+  },
+  {
+   "lines": "32-34",
+   "speaker": "Rav Chaviva bar Surmaki before a certain sage",
+   "move": "Sage: one who cannot explain verses refutes Rabbi! Youngest = youngest of his brothers, as Rav Yosef taught Tiras is Persia."
+  },
+  {
+   "lines": "34-37",
+   "speaker": "Rabbah bar bar Chana / R. Yochanan / R. Yehuda beRabbi Ilai",
+   "move": "Kal vachomer from the two Temples: Rome will fall to Persia."
+  },
+  {
+   "lines": "37-38",
+   "speaker": "Rav; Rav Kahana and Rav Assi",
+   "move": "Rav: Persia will fall to Rome. Objection: builders into destroyers? Rav: yes, King's decree; some say: they too destroy synagogues."
+  },
+  {
+   "lines": "39-41",
+   "speaker": "Baraita; Gemara citing Rav Yehuda in Rav's name",
+   "move": "Baraita: Persia falls to Rome, they destroy synagogues and it is the King's decree. Gemara: son of David comes only after Rome spreads over the whole world nine months (Micah 5:2)."
+  },
+  {
+   "lines": "41-43",
+   "speaker": "Baraita; R. Yehuda",
+   "move": "No Temple chamber had a mezuza except Parhedrin, which had a residence for the High Priest. R. Yehuda: other chambers had residences (Rashi: for guards) without mezuza; it was a decree (Rashi: explained later)."
+  },
+  {
+   "lines": "44-46",
+   "speaker": "Gemara; Rava; Abaye",
+   "move": "R. Yehuda's reason (Rava): a house not made for summer and winter is not a house. Abaye: Amos 3:15 winter house / summer house. Rava: those are called so, not plain 'house'."
+  },
+  {
+   "lines": "46-48",
+   "speaker": "Abaye; Gemara",
+   "move": "Festival sukkah: R. Yehuda obligates, Sages exempt; R. Yehuda obligates it in eruv, mezuza, maaser. Eruv and mezuza could be rabbinic, but maaser? 'Perhaps' - amud ends."
+  }
+ ],
+ "dafEndState": "MID_ARGUMENT",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-28, s02 28-41, s03 41-48 match the topic transitions; lines 28 and 41 are shared lines where the new segment (l28, l41) starts mid-line, following the segment-start convention. No lineRange changed. sourceRefs all resolve (validate_source_refs: 0 defects).",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "25-28",
+   "checklistItem": 1,
+   "current": "the names of the giants the spies saw",
+   "source": "verse cited without any mention of spies",
+   "correction": "names Achiman, Sheshai and Talmai, the children of the Anak"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "28-41",
+   "checklistItem": 8,
+   "current": "debates whether Rome or Persia falls first",
+   "source": "the dispute is who falls into whose hands",
+   "correction": "who will fall to whom"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "39-41",
+   "checklistItem": 6,
+   "current": "A baraita ... connects it to Mashiach's arrival",
+   "source": "Rav Yehuda's statement is cited by the Gemara (amoraic, not part of the baraita)",
+   "correction": "the Gemara cites Rav Yehuda in Rav's name"
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "42-44",
+   "checklistItem": 6,
+   "current": "R. Yehuda holds it was a special decree ... since his own principle would otherwise exempt it",
+   "source": "R. Yehuda's stated reason is the other chambers; the summer/winter principle is Rava's explanation",
+   "correction": "separated R. Yehuda's objection from Rava's explanation"
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "fields": [
+    "glossary[0].en"
+   ],
+   "lines": "42",
+   "checklistItem": 9,
+   "current": "resided for the week before Yom Kippur; may derive from Greek proedria",
+   "source": "amud only says it had a residence for the High Priest",
+   "correction": "restricted to amud content"
+  },
+  {
+   "fields": [
+    "glossary[1].en"
+   ],
+   "lines": "41-46",
+   "checklistItem": 9,
+   "current": "Shema passages, required on entrances to Jewish dwellings",
+   "source": "not on the amud",
+   "correction": "amud-based definition with Rashi's significant-house note"
+  },
+  {
+   "fields": [
+    "glossary[2].en"
+   ],
+   "lines": "29",
+   "checklistItem": 9,
+   "current": "code name for Rome and later for Christian civilization",
+   "source": "only the verse use on line 29",
+   "correction": "tied to the verse cited as source that Rome falls to Persia"
+  },
+  {
+   "fields": [
+    "glossary[3].en"
+   ],
+   "lines": "2-9",
+   "checklistItem": 1,
+   "current": "son of Noah",
+   "source": "not stated on the amud",
+   "correction": "removed; listed his sons from the verse"
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-010a-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary"
+     ],
+     "lines": "25-28",
+     "checklistItem": 1,
+     "current": "giants seen by the spies / the giants the spies saw",
+     "source": "no mention of spies",
+     "correction": "children of the Anak"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-01.text"
+     ],
+     "lines": "1",
+     "checklistItem": 6,
+     "current": "the Persians merited building the Second Temple, but the Shechina rested fully only in the First Temple (unattributed)",
+     "source": "this is Rashi; Gemara says only Shechina rests in tents of Shem; 'fully' is added",
+     "correction": "worded as Rashi; 'fully' removed"
+    },
+    {
+     "fields": [
+      "display.shortSummary"
+     ],
+     "lines": "7-9",
+     "checklistItem": 4,
+     "current": "Tiras is Persia (also taught by Rav Yosef)",
+     "source": "Tiras disputed: Beit Trayki vs Persia; Rav Yosef taught Persia",
+     "correction": "dispute stated"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.coreTension",
+      "learning.coreMove",
+      "learning.resolution",
+      "learning.takeaway",
+      "learning.reasoningPattern.notes",
+      "learning.ahaMoment",
+      "learning.learningBlocker",
+      "learning.memoryAnchor",
+      "misconceptions[0]",
+      "visualizableElements[0].item",
+      "display.hint",
+      "learning.learnerQuestion"
+     ],
+     "lines": "1-28",
+     "checklistItem": 9,
+     "current": "Tiras-Persia as groundwork/linchpin for the Rome-Persia eschatological discussion that follows",
+     "source": "that discussion is in s02 (28-41)",
+     "correction": "rewritten to rest on the Yefet-Persia question of lines 2-9"
+    },
+    {
+     "fields": [
+      "learning.coreTension"
+     ],
+     "lines": "1",
+     "checklistItem": 7,
+     "current": "Genesis 9:27 says '... and he will dwell in Shem's tents' ... why does the Shechina dwell in Shem's tents rather than Yefet's? The Gemara resolves this first",
+     "source": "line 1 is the end of a statement, no question is posed",
+     "correction": "rewritten"
+    },
+    {
+     "fields": [
+      "learning.resolution"
+     ],
+     "lines": "4-9",
+     "checklistItem": 1,
+     "current": "identifications are accepted as received tradition",
+     "source": "not stated",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01.type"
+     ],
+     "lines": "1",
+     "checklistItem": 11,
+     "current": "answer",
+     "source": "a statement concluding a previous-amud teaching",
+     "correction": "statement"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-05.text"
+     ],
+     "lines": "2-9",
+     "checklistItem": 10,
+     "current": "Persia falls under the Yefet prophecy",
+     "source": "the Gemara answers only lineage, implicitly",
+     "correction": "stated as the implicit answer to the lineage question"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-06.text",
+      "learning.resolution"
+     ],
+     "lines": "26-27",
+     "checklistItem": 6,
+     "current": "alternatively, names of cities they built (unqualified)",
+     "source": "Rashi: 'davar acher' is not read",
+     "correction": "noted Rashi's reading"
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "1-28",
+     "checklistItem": 11,
+     "current": "eschatology, spies",
+     "source": "neither on these lines",
+     "correction": "replaced with persia"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "1",
+     "checklistItem": 9,
+     "current": "Table of Nations; Rome as Esau/Edom; biblical prophecy",
+     "source": "outside lines; only background-only previous-amud item allowed",
+     "correction": "single background-only 9b item (R. Yochanan's statement completed on line 1)"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "1-28",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "no decision",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-010a-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine"
+     ],
+     "lines": "37-38",
+     "checklistItem": 6,
+     "current": "Rav dissents ... since Persia destroys synagogues",
+     "source": "Rav's answer is King's decree; synagogue reason is 'some say'",
+     "correction": "both versions stated"
+    },
+    {
+     "fields": [
+      "display.oneLine",
+      "display.shortSummary",
+      "learning.resolution",
+      "learning.memoryAnchor",
+      "argumentFlow.step-06"
+     ],
+     "lines": "40-41",
+     "checklistItem": 6,
+     "current": "baraita ties/closes with Rav Yehuda's teaching / further reason tied to Mashiach",
+     "source": "Gemara cites Rav Yehuda in Rav's name",
+     "correction": "attributed to Gemara; new step-07 (type support) for it"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-03.text",
+      "quizSeeds[0].answer"
+     ],
+     "lines": "32-34",
+     "checklistItem": 9,
+     "current": "Tiras listed last among Yefet's sons",
+     "source": "s02 only says youngest of his brothers + Rav Yosef Tiras is Persia; list order is in s01 lines",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03.text"
+     ],
+     "lines": "33",
+     "checklistItem": 7,
+     "current": "should not raise objections to Rabbi",
+     "source": "raises a refutation against Rabbi!",
+     "correction": "quoted accurately"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03.speaker"
+     ],
+     "lines": "32-33",
+     "checklistItem": 8,
+     "current": "one of the Rabbis (correcting Rav Chaviva)",
+     "source": "a certain sage before whom Rav Chaviva bar Surmaki stated the objection",
+     "correction": "a certain sage"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-01.text"
+     ],
+     "lines": "28-30",
+     "checklistItem": 10,
+     "current": "proven from Jeremiah 49:20",
+     "source": "derivation is challenged on line 30",
+     "correction": "derived/as the verse says"
+    },
+    {
+     "fields": [
+      "display.whats"
+     ],
+     "lines": "28-41",
+     "checklistItem": 5,
+     "current": "one of the Gemara's most explicit eschatological passages",
+     "source": "no such label",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "37-41",
+     "checklistItem": 3,
+     "current": "A theological decree can override an apparent historical-moral pattern ...",
+     "source": "single case of Persia and Rome",
+     "correction": "restated as Rav's specific view"
+    },
+    {
+     "fields": [
+      "misconceptions[1]"
+     ],
+     "lines": "37",
+     "checklistItem": 1,
+     "current": "majority's ... The students raise",
+     "source": "page names Rav Kahana and Rav Assi, no majority or students",
+     "correction": "named them"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "28-41",
+     "checklistItem": 9,
+     "current": "Rome as Edom/Esau; how Rabbis understood prophecy",
+     "source": "not on lines",
+     "correction": "emptied"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "28-41",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "no decision",
+     "correction": "empty string"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-010a-s03",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.title",
+      "display.oneLine",
+      "learning.coreTension",
+      "misconceptions[0]",
+      "quizSeeds[0]"
+     ],
+     "lines": "42-44",
+     "checklistItem": 6,
+     "current": "R. Yehuda says it was not a genuine dwelling / a seasonal residence is not a house (as R. Yehuda's own words)",
+     "source": "R. Yehuda's stated reason is the other chambers; the summer/winter rule is Rava's explanation",
+     "correction": "attributed to Rava"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "learning.memoryAnchor",
+      "argumentFlow.step-03.text",
+      "quizSeeds[0].answer"
+     ],
+     "lines": "44",
+     "checklistItem": 1,
+     "current": "the High Priest's weeklong/one-week residence",
+     "source": "no duration on 10a",
+     "correction": "removed"
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "display.whats"
+     ],
+     "lines": "44",
+     "checklistItem": 7,
+     "current": "usable year-round",
+     "source": "'not made for summer and winter'",
+     "correction": "quoted wording"
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "44-48",
+     "checklistItem": 3,
+     "current": "A halachic 'house' can be defined by functional criteria ... a standard way the Gemara checks",
+     "source": "single sugya, still under challenge",
+     "correction": "restated; type legal_principle -> open_question (item 11, principle still open)"
+    },
+    {
+     "fields": [
+      "learning.learningBlocker"
+     ],
+     "lines": "42-43",
+     "checklistItem": 8,
+     "current": "since he is arguing FOR the room having a mezuza",
+     "source": "R. Yehuda disputes the reason, not the mezuza's presence",
+     "correction": "rewritten"
+    },
+    {
+     "fields": [
+      "display.hint",
+      "learning.learnerQuestion"
+     ],
+     "lines": "43",
+     "checklistItem": 7,
+     "current": "'just a decree'",
+     "source": "'gezeira hayeta'",
+     "correction": "'a decree'"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-05.type"
+     ],
+     "lines": "46-48",
+     "checklistItem": 11,
+     "current": "stub",
+     "source": "Abaye's second challenge",
+     "correction": "challenge"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "41-48",
+     "checklistItem": 9,
+     "current": "basic mezuza law; High Priest's pre-Yom Kippur isolation",
+     "source": "not on these lines",
+     "correction": "emptied"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "41-48",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "no decision",
+     "correction": "empty string"
+    }
+   ]
+  }
+ ],
+ "rawSourceFlags": "None. Printed parentheses (על), (ו), (הוא), (רבא), (ליה) are standard Vilna markings; Rashi corrects 'R. Yehoshua ben Levi amar Rabbi' and deletes 'davar acher' on line 27, both reflected as Rashi's reading.",
+ "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence, including ones that looked fine: summary, all 4 glossary entries, and for each of the 3 sugyot display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor, every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling, prerequisiteKnowledge, lineRange and sefariaRefs. Fields kept unchanged after review: all titles except s02/s03, s02 hint/learnerQuestion/coreTension/coreMove/reasoningPattern/ahaMoment/learningBlocker, s03 resolution/reasoningPattern, s02 and s03 topicTags, requiresUnderstanding, quizSeeds not listed above."
+}

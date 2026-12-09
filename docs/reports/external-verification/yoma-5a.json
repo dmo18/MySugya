@@ -1,0 +1,683 @@
+{
+ "schemaVersion": "1.0",
+ "module": "yoma",
+ "daf": "5a",
+ "generatedAt": "2026-12-09T03:24:38+00:00",
+ "tool": "scripts/external_source_check.py",
+ "sources": {
+  "dafyomi:points": {
+   "url": "https://www.dafyomi.co.il/yoma/points/yo-ps-005.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:27+00:00",
+   "sha256": "b2d88a6d7f2faa7f"
+  },
+  "mechonmamre:perek1": {
+   "url": "https://www.mechon-mamre.org/b/l/l2501.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "c7480ab5e7b6753c"
+  },
+  "mechonmamre:perek2": {
+   "url": "https://www.mechon-mamre.org/b/l/l2502.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:26+00:00",
+   "sha256": "bee0ec783663933c"
+  },
+  "mechonmamre:perek3": {
+   "url": "https://www.mechon-mamre.org/b/l/l2503.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "8f39e6a1e2deb6b8"
+  },
+  "mechonmamre:perek4": {
+   "url": "https://www.mechon-mamre.org/b/l/l2504.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "39cccb20dc305300"
+  },
+  "mechonmamre:perek5": {
+   "url": "https://www.mechon-mamre.org/b/l/l2505.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "cc1c8327ed71986f"
+  },
+  "mechonmamre:perek6": {
+   "url": "https://www.mechon-mamre.org/b/l/l2506.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:27+00:00",
+   "sha256": "769a16d465c5a98d"
+  },
+  "mechonmamre:perek7": {
+   "url": "https://www.mechon-mamre.org/b/l/l2507.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "5245db2709d2e8ee"
+  },
+  "mechonmamre:perek8": {
+   "url": "https://www.mechon-mamre.org/b/l/l2508.htm",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:28+00:00",
+   "sha256": "7254cb1cce2f399b"
+  },
+  "sefaria:rashi_vilna": {
+   "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.5a?version=hebrew%7CVilna%20Edition",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:27+00:00",
+   "sha256": "fd628e9fdb34758a"
+  },
+  "sefaria:wd_aramaic": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.5a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:26+00:00",
+   "sha256": "c451f061dae39d4f"
+  },
+  "sefaria:wd_english": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.5a?version=english%7CWilliam%20Davidson%20Edition%20-%20English",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:26+00:00",
+   "sha256": "c3adbc4bbaf39e79"
+  },
+  "sefaria:wd_vocalized": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.5a?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:26+00:00",
+   "sha256": "03ff56e09a79cf66"
+  },
+  "sefaria:wikisource": {
+   "url": "https://www.sefaria.org/api/v3/texts/Yoma.5a?version=hebrew%7CWikisource%20Talmud%20Bavli",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:12:26+00:00",
+   "sha256": "dc5a107fea0a299e"
+  },
+  "soncino:halakhah.com": {
+   "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+   "status": 200,
+   "fetchedAt": "2026-12-09T02:11:31+00:00",
+   "sha256": "e5a14a04ae6b4d51"
+  }
+ },
+ "independentSourcesAvailable": {
+  "mechonMamre": true,
+  "dafyomiOutline": true,
+  "soncinoEnglish": true,
+  "wikisourceDirect": false
+ },
+ "notes": [
+  "he.wikisource.org rate-limits this environment (HTTP 429); its Talmud text is still compared through Sefaria's imported 'Wikisource Talmud Bavli' version.",
+  "Comparison is consonantal and word level: vowels, punctuation, quotation marks and short parenthetical verse references are ignored.",
+  "The dafyomi.co.il outline quotes the Gemara in sections and may skip words, so its coverage figure is the meaningful one, not agreement.",
+  "FLAG: ours differs from Sefaria in the same version family (a possible repository error). VARIANT: another edition reads differently; the 'Sefaria sides with ours' column shows whether Sefaria agrees with us there. BENIGN: an abbreviation written out in full, a plene or defective spelling (yod or vav only), a heading label such as 'matni', a passage in a different order, or the Vilna catchword (the next amud's first word printed at the foot of the page)."
+ ],
+ "gemaraHebrew": {
+  "sefariaWikisource": {
+   "oursWords": 307,
+   "theirWords": 306,
+   "matchedWords": 306,
+   "agreement": 0.9967,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 306,
+     "ours": "מילתא",
+     "theirs": "",
+     "context": "הוא תינח כל"
+    }
+   ],
+   "truncated": false
+  },
+  "sefariaWdAramaic": {
+   "oursWords": 307,
+   "theirWords": 318,
+   "matchedWords": 294,
+   "agreement": 0.9577,
+   "coverageOfTheirs": 0.9245,
+   "hunkCount": 13,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 6,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "סמיכה איכא בינייהו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 14,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "בהן סמיכה מעכבא"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 48,
+     "ours": "תל",
+     "theirs": "תלמוד לומר",
+     "context": "בנפש יכפר ומה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 71,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "תנופה איכא בינייהו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 78,
+     "ours": "ולמד",
+     "theirs": "ולמאן דאמר",
+     "context": "מעכב בהן מעכבא"
+    },
+    {
+     "op": "replace",
+     "kind": "ABBREVIATION",
+     "oursAt": 111,
+     "ours": "תל",
+     "theirs": "תלמוד לומר",
+     "context": "בנפש יכפר ומה"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 133,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "שבעה איכא בינייהו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 140,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "מעכב בהן מעכבא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 169,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "שבעה איכא בינייהו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 176,
+     "ours": "למד",
+     "theirs": "למאן דאמר",
+     "context": "מעכב בהן מעכבא"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 242,
+     "ours": "ממ",
+     "theirs": "מכל מקום",
+     "context": "ימלא את ידו"
+    },
+    {
+     "op": "replace",
+     "kind": "TEXT",
+     "oursAt": 285,
+     "ours": "דמד",
+     "theirs": "דמאן דאמר",
+     "context": "שבעה מאי טעמא"
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 306,
+     "ours": "מילתא",
+     "theirs": "",
+     "context": "הוא תינח כל"
+    }
+   ],
+   "truncated": false
+  },
+  "mechonMamre": {
+   "oursWords": 307,
+   "theirWords": 306,
+   "matchedWords": 305,
+   "agreement": 0.9935,
+   "coverageOfTheirs": 0.9967,
+   "hunkCount": 2,
+   "hunks": [
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 196,
+     "ours": "אותו",
+     "theirs": "אתו",
+     "context": "הכהן אשר ימשח",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 306,
+     "ours": "מילתא",
+     "theirs": "",
+     "context": "הוא תינח כל",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  },
+  "dafyomiOutlineQuotes": {
+   "oursWords": 307,
+   "theirWords": 375,
+   "matchedWords": 303,
+   "agreement": 0.987,
+   "coverageOfTheirs": 0.808,
+   "hunkCount": 3,
+   "hunks": [
+    {
+     "op": "insert",
+     "kind": "TEXT",
+     "oursAt": 0,
+     "ours": "",
+     "theirs": "מכלל דתרווייהו סבירא להו מלואים כל הכתוב בהן מעכב בהן דאיתמר מלואים ר יוחנן ורבי חנינא חד אמר כל הכתוב בהן מעכב בהן וחד אמר דבר המעכב לדורות מעכב בהן שאין מעכב לדורות אין מעכב בהן תסתיים דר יוחנן הוא דאמר כל הכתוב בהן מעכב בהן מדקאמר ליה ר שמעון בן לקיש לר יוחנן אי מה מלואים כל הכתוב בהן מעכב בהן ולא קא מהדר ליה ולא מידי תסתיים מאי בינייהו",
+     "context": "",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "replace",
+     "kind": "SPELLING",
+     "oursAt": 196,
+     "ours": "אותו",
+     "theirs": "אתו",
+     "context": "הכהן אשר ימשח",
+     "sefariaSidesWithOurs": true
+    },
+    {
+     "op": "delete",
+     "kind": "TEXT",
+     "oursAt": 304,
+     "ours": "תינח כל מילתא",
+     "theirs": "",
+     "context": "ככה עיכובא הוא",
+     "sefariaSidesWithOurs": true
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "gemaraVocalized": {
+  "oursWords": 319,
+  "theirWords": 318,
+  "matchedWords": 318,
+  "agreement": 0.9969,
+  "coverageOfTheirs": 1.0,
+  "hunkCount": 1,
+  "hunks": [
+   {
+    "op": "delete",
+    "kind": "CATCHWORD",
+    "oursAt": 318,
+    "ours": "מילתא",
+    "theirs": "",
+    "context": "הוא תינח כל"
+   }
+  ],
+  "truncated": false
+ },
+ "english": {
+  "segmentsOurs": 14,
+  "segmentsSefaria": 13,
+  "sefariaSegmentsNotShown": [],
+  "oursNotInSefaria": [],
+  "enLitNotFromSefariaBold": []
+ },
+ "rashiHebrew": {
+  "sefariaVilna": {
+   "oursWords": 221,
+   "theirWords": 220,
+   "matchedWords": 220,
+   "agreement": 0.9955,
+   "coverageOfTheirs": 1.0,
+   "hunkCount": 1,
+   "hunks": [
+    {
+     "op": "delete",
+     "kind": "CATCHWORD",
+     "oursAt": 220,
+     "ours": "מילתא",
+     "theirs": "",
+     "context": "אחת לא גרסינן"
+    }
+   ],
+   "truncated": false
+  }
+ },
+ "flags": [
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWikisource",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 306,
+   "ours": "מילתא",
+   "theirs": "",
+   "context": "הוא תינח כל"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 6,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "סמיכה איכא בינייהו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 14,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "בהן סמיכה מעכבא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 48,
+   "ours": "תל",
+   "theirs": "תלמוד לומר",
+   "context": "בנפש יכפר ומה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 71,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "תנופה איכא בינייהו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 78,
+   "ours": "ולמד",
+   "theirs": "ולמאן דאמר",
+   "context": "מעכב בהן מעכבא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "ABBREVIATION",
+   "oursAt": 111,
+   "ours": "תל",
+   "theirs": "תלמוד לומר",
+   "context": "בנפש יכפר ומה"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 133,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "שבעה איכא בינייהו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 140,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "מעכב בהן מעכבא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 169,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "שבעה איכא בינייהו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 176,
+   "ours": "למד",
+   "theirs": "למאן דאמר",
+   "context": "מעכב בהן מעכבא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 242,
+   "ours": "ממ",
+   "theirs": "מכל מקום",
+   "context": "ימלא את ידו"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "VARIANT",
+   "op": "replace",
+   "kind": "TEXT",
+   "oursAt": 285,
+   "ours": "דמד",
+   "theirs": "דמאן דאמר",
+   "context": "שבעה מאי טעמא"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "sefariaWdAramaic",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 306,
+   "ours": "מילתא",
+   "theirs": "",
+   "context": "הוא תינח כל"
+  },
+  {
+   "layer": "gemara-vocalized",
+   "against": "sefariaWdVocalized",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 318,
+   "ours": "מילתא",
+   "theirs": "",
+   "context": "הוא תינח כל"
+  },
+  {
+   "layer": "rashi-hebrew",
+   "against": "sefariaVilna",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 220,
+   "ours": "מילתא",
+   "theirs": "",
+   "context": "אחת לא גרסינן"
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 196,
+   "ours": "אותו",
+   "theirs": "אתו",
+   "context": "הכהן אשר ימשח",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "mechonMamre",
+   "severity": "BENIGN",
+   "op": "delete",
+   "kind": "CATCHWORD",
+   "oursAt": 306,
+   "ours": "מילתא",
+   "theirs": "",
+   "context": "הוא תינח כל",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "VARIANT",
+   "op": "insert",
+   "kind": "TEXT",
+   "oursAt": 0,
+   "ours": "",
+   "theirs": "מכלל דתרווייהו סבירא להו מלואים כל הכתוב בהן מעכב בהן דאיתמר מלואים ר יוחנן ורבי חנינא חד אמר כל הכתוב בהן מעכב בהן וחד אמר דבר המעכב לדורות מעכב בהן שאין מעכב לדורות אין מעכב בהן תסתיים דר יוחנן הוא דאמר כל הכתוב בהן מעכב בהן מדקאמר ליה ר שמעון בן לקיש לר יוחנן אי מה מלואים כל הכתוב בהן מעכב בהן ולא קא מהדר ליה ולא מידי תסתיים מאי בינייהו",
+   "context": "",
+   "sefariaSidesWithOurs": true
+  },
+  {
+   "layer": "gemara-hebrew",
+   "against": "dafyomiOutlineQuotes",
+   "severity": "BENIGN",
+   "op": "replace",
+   "kind": "SPELLING",
+   "oursAt": 196,
+   "ours": "אותו",
+   "theirs": "אתו",
+   "context": "הכהן אשר ימשח",
+   "sefariaSidesWithOurs": true
+  }
+ ],
+ "flagCount": 0,
+ "benignCount": 9,
+ "variantCount": 11,
+ "reviewerChecks": {
+  "daf": "5a",
+  "reader": "rv3-ctx-ext-5a-271f37a864789438",
+  "translation": [
+   {
+    "where": "yoma-005a-l35",
+    "ours": "is necessary to exclude requirements derived from other sources, i.e., that both donning multiple garments and anointment must be for seven days",
+    "sefaria": "is necessary to exclude requirements derived from other sources, i.e., that both donning multiple garments and anointment must be for seven days",
+    "thirdParty": "a special statement of the Torah was necessary to exclude it",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Hebrew lemaotah: the verse excludes the seven-day anointing from indispensability. Our gloss is wordy but the inference (so it is otherwise required ab initio) is kept."
+   },
+   {
+    "where": "yoma-005a-l27",
+    "ours": "If it comes to teach that all service must be performed by the High Priest, it is already written...",
+    "sefaria": "same",
+    "thirdParty": "What does the passage come to teach? (n.13: obviously the service was by the high priest)",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Explanatory addition beyond bare 'mah talmud lomar'; matches Rashi and Soncino note. No meaning change."
+   }
+  ],
+  "writeups": [
+   {
+    "where": "yoma-005a-s02 argumentFlow step-06 / visualizableElements; daf summary",
+    "ours": "'Milta' - the amud's last word; 'tinach kol milta' breaking off mid-sentence",
+    "sefaria": "Mechon Mamre and Sefaria end the amud at 'tinach kol'",
+    "thirdParty": "Soncino: 'You may be right with regard to any' then breaks",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Milta is the Vilna catchword repeating the first word of 5b. Calling it 5a's last word is a printing-convention reading, not a meaning error. Advisory only; no checklist item violated."
+   }
+  ],
+  "rashiEnglish": [
+   {
+    "where": "rashi-yoma-005a-040",
+    "ours": "the daf ends mid-word here; Rashi's comment continues on 5b, where the Gemara asks from where we derive that requirements written elsewhere...",
+    "sefaria": "מילתא (no Rashi entry in Sefaria; catchword only)",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "Hebrew is only the catchword. The daf does not end mid-word, and the helper English adds 5b content the Hebrew line does not state."
+   },
+   {
+    "where": "rashi-yoma-005a-004/005",
+    "ours": "but he has not atoned in the choicest manner",
+    "sefaria": "אבל לא כיפר נמי (שלא קיים) מצות קונו מן המובחר",
+    "thirdParty": "Soncino n.5: not attained re-atonement with his creator, whose command he treated slightingly",
+    "verdict": "OURS_WRONG",
+    "note": "Omits the clause 'also (in that he did not fulfil) his Creator's commandment'. Minor omission; core meaning (not choicest atonement) kept."
+   },
+   {
+    "where": "rashi-yoma-005a-023/024",
+    "ours": "'And the priest who is anointed' 'in his place' - this is written regarding Yom Kippur",
+    "sefaria": "וכפר הכהן אשר ימשח אותו - גבי יוה\"כ באחרי מות כתיב",
+    "thirdParty": "",
+    "verdict": "OURS_WRONG",
+    "note": "'in his place' is not in the Rashi lemma (which reads 'oto', him). Trivial; no change to the point that the verse is in Acharei Mot."
+   },
+   {
+    "where": "rashi-yoma-005a-003",
+    "ours": "'And he shall be atoned'",
+    "sefaria": "וכיפר",
+    "thirdParty": "",
+    "verdict": "BOTH_DEFENSIBLE",
+    "note": "Lemma means 'and he atoned' (past, active). Rendering is loose but the comment's meaning is intact."
+   }
+  ],
+  "hebrewVariants": [
+   {
+    "where": "l01, l10, l18, l23, l38 (oursAt 6,14,71,78,133,140,169,176,285)",
+    "ours": "למד / ולמד / דמד",
+    "sefaria": "למאן דאמר / דמאן דאמר",
+    "thirdParty": "Mechon Mamre: למ\"ד / דמ\"ד",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Our text is fully spelled lemaan deamar; the tool compared an abbreviated form after stripping the gershayim. Fine."
+   },
+   {
+    "where": "l30 (oursAt 242)",
+    "ours": "ממ",
+    "sefaria": "מכל מקום",
+    "thirdParty": "Mechon Mamre: מ\"מ",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "Our text reads מִכׇּל מָקוֹם in full. Fine."
+   },
+   {
+    "where": "dafyomiOutlineQuotes insert at 0",
+    "ours": "",
+    "sefaria": "4b text (מכלל דתרווייהו ... מאי בינייהו)",
+    "thirdParty": "Kollel outline section 1-2 covers end of 4b",
+    "verdict": "TOOL_ARTIFACT",
+    "note": "The outline is per daf (5a and 5b) and starts with 4b material; our 5a correctly starts at Rav Yosef. Sefaria sides with ours. Fine."
+   }
+  ],
+  "summary": "Our Gemara English (en, en_lit) matches the Hebrew and Soncino on all four Amoraic answers, the three for-generations proofs, the baraita's one-day cases, the two sources for anointing seven ab initio, and R. Yitzchak bar Bisna's 'kakhah'. No meaning-changing translation errors found; two lines carry Steinsaltz-style glosses that are defensible. The daf summary and both sugya write-ups follow the Hebrew flow, speakers, and amud boundary correctly and agree with the Kollel outline and Soncino. Rashi helper English has small defects: the catchword entry 040 invents content and wrongly says the daf ends mid-word, 004/005 drops 'his Creator's commandment', and 023 adds 'in his place' to the lemma. All VARIANT flags are tool artifacts from abbreviation handling; no Hebrew needs owner attention."
+ }
+}

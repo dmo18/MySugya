@@ -1,0 +1,88 @@
+{
+ "reviewId": "rv3-second2-9b",
+ "reviewerContextId": "rv3-ctx-second2-9b-d06f6da20974c42d",
+ "daf": "9b",
+ "round": 2,
+ "sourceFirst": true,
+ "method": "Read all 50 authoritative Hebrew lines of 9b, the Hebrew Rashi (talmuddev 9b.json rashi) and the tail of 9a before opening the enrichment; wrote an independent flow and boundary map; then checked the daf summary, glossary and every field of all six sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py (0 defects on 9b), the argument-step taxonomy mapping, and validate_enrichment_contracts.py --targets for all six sugyot (target-clean).",
+ "independentSourceFlow": [
+  "L1-9: (continuing 9a) because they delayed their kinim, scripture regards them as if they lay with the women; bizayon kodashim from 1 Sam 2: before the fat was burned the priest's servant demands raw meat to roast, the man says let the fat be burned first, the servant says give now or I take it by force; the sin of the young men was very great (verse ends on L10). Rashi: women brought kinim after childbirth to be purified, the priests were lax, the women waited and were kept from their husbands.",
+  "L10-23 (verse tail on L24): First Temple destroyed for idolatry, arayot, bloodshed. Idolatry: 'the bed is too short' - R. Yonatan: too short for two companions to rule (Rashi: Manasseh's image in the Heikhal); R. Shmuel bar Nachmani: R. Yonatan wept - for Him who gathers the sea as a heap the image became a rival. Arayot: daughters of Zion verse expounded phrase by phrase; R. Yitzchak: myrrh and balsam in their shoes, kicked at young men, injecting desire like viper venom. Bloodshed: Manasseh shed innocent blood until he filled Jerusalem end to end.",
+  "L24-31 (verse tail on L32): Second Temple, engaged in Torah, mitzvot, kindness, destroyed for sinat chinam, to teach it equals the three sins. 'They were wicked but trusted in God' - we have come to the First Temple (Micah 3:11); therefore three decrees against three sins (Micah 3:12).",
+  "L32-34 (baraita tail on L35): challenge - First Temple had no sinat chinam? Ezekiel 'thrust to the sword with My people', R. (Eliezer, parenthetical) : people who eat and drink together and stab with their tongues. Answer: that was among the princes, 'Cry and wail... it is upon My people'; baraita: might it be all? 'upon all the princes of Israel'.",
+  "L35-39: R. Yochanan and R. Elazar: earlier ones, sin revealed, end revealed; later ones neither (Rashi: 70 years of Babylon; Second Temple people wicked in secret). R. Yochanan: fingernail of earlier better than belly of later; Reish Lakish: on the contrary, later study Torah under subjugation; R. Yochanan: the Temple proves it, returned to the earlier and not the later. R. Elazar asked: look to the Temple / your witness is the Temple.",
+  "L40-50: Reish Lakish bathing in the Jordan, Rabbah bar bar Chana gives him a hand; 'I hate you' - wall/door, silver/cedar (Ezra); cedar = sasmagor (Ulla), sasmagor = bat kol (R. Abba, baraita on last prophets). Gemara: would Reish Lakish speak with RBBC, when he did not even speak with R. (Elazar)? Rav Papa: swap a man - Reish Lakish and Zeiri, or RBBC and R. Elazar. When he came before R. Yochanan: that is not the reason; even had all gone up, the Shechina would not rest in the Second Temple - 'May God enlarge Yefet...'; L50 'אף' begins the continuation on 10a."
+ ],
+ "boundaryVerdict": "VERIFIED. Six sugyot 1-9, 10-23, 24-31, 32-34, 35-39, 40-50 match the topic transitions. Verse and baraita tails that share a Vilna line with the next segment's start (L10, L24, L32, L35) are inside the earlier segment's text and are treated under the coordinate convention (see advisories).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-009b-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "topicTags[3]",
+     "checklistItem": 11,
+     "current": "shiloh",
+     "source": "Lines 1-9 never mention Shiloh; Shiloh appears only on 9a and is correctly placed as background in prerequisiteKnowledge.",
+     "correction": "Remove the slug \"shiloh\" from topicTags (keep eli, bizayon-kodashim, bird-offerings, priests)."
+    }
+   ],
+   "fieldsChecked": "Every field of this sugya was checked: display (title, oneLine, shortSummary, whats, hint), all learning fields, argumentFlow steps and sourceRefs, topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling, requiresUnderstanding, prerequisiteKnowledge. All other content matches L1-9 and Rashi."
+  },
+  {
+   "sugyaId": "yoma-009b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field of this sugya was checked, including all five argumentFlow steps, their types and sourceRefs (l12/12, l13/14, l15/15, l15/20, l22/22), the Rashi attribution of the two companions, R. Yonatan's weeping report, and R. Yitzchak's exposition."
+  },
+  {
+   "sugyaId": "yoma-009b-s03",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field of this sugya was checked, including the 'ללמדך' equivalence (not over-explained), the 'we have come to the First Temple' turn, Micah 3:11-12 decrees, argumentFlow types and sourceRefs, quizzes and misconceptions."
+  },
+  {
+   "sugyaId": "yoma-009b-s04",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "learning.coreMove",
+     "checklistItem": 1,
+     "current": "citing the continuation of Ezekiel's passage: 'Cry and wail, son of man, for it is upon My people,'",
+     "source": "L34: ההיא בנשיאי ישראל הואי דכתיב זעק והילל בן אדם כי היא היתה בעמי - the page only says 'as it is written'; it does not call this a continuation (and in the verse these words precede 'מגורי אל חרב').",
+     "correction": "citing the verse 'Cry and wail, son of man, for it is upon My people,'"
+    },
+    {
+     "path": "display.shortSummary",
+     "checklistItem": 1,
+     "current": "as the same passage says, 'Cry and wail, son of man, for it is upon My people'",
+     "source": "L34: דכתיב זעק והילל בן אדם - the page does not say it is the same passage.",
+     "correction": "as it is written, 'Cry and wail, son of man, for it is upon My people'"
+    }
+   ],
+   "fieldsChecked": "Every field of this sugya was checked; all other fields (challenge/answer structure, R. Elazar exposition as part of the challenge, baraita wording, sourceRefs l32/32 and l34/34, tags, visual, quizzes, misconception) match the source."
+  },
+  {
+   "sugyaId": "yoma-009b-s05",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field of this sugya was checked, including Rashi attributions (70 years of Babylon, wicked in secret), the fingernail/belly statement, Reish Lakish's objection, the Temple answer, R. Elazar's two versions, argumentFlow types and sourceRefs (l35/35, l36/36-38, l39/39)."
+  },
+  {
+   "sugyaId": "yoma-009b-s06",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field of this sugya was checked, including the wall/door and silver/cedar exposition, Rashi on doors/rot/sasmagor, the bat kol baraita, the participant question, Rav Papa with Rashi's pairings, R. Yochanan's rejection with Rashi's identification of who came, the end-of-amud handling (no 10a outcome stated), argumentFlow types and sourceRefs."
+  }
+ ],
+ "advisories": [
+  "L33 and L46 print the name as '(אליעזר)' in parentheses; the enrichment (s04 and s06) and the glossary-free summary render R. Elazar, consistent with the Vilna deletion mark and with the explicit R. Elazar in Rav Papa's statement; Sefaria's English for L32 says R. Eliezer. Not rejected, but a future pass may note the variant.",
+  "Verse/baraita tails sit on the first Vilna line of the next sugya (s01 verse end on L10, s02 'ירושלם פה לפה' on L24, s03 'לבמות יער' on L32, s04 baraita on L35). The enrichments quote those tails as part of their own segment text; accepted under the coordinate convention.",
+  "Daf summary and s01 name 'Eli's sons', who are not named on 9b; accepted as the necessary referent of the sentence continuing from 9a.",
+  "s05 learningBlocker infers R. Elazar's meaning 'read beside R. Yochanan's answer'; Rashi on עידיכם בירה states this explicitly, so attributing it to Rashi would be cleaner.",
+  "s06 relatedSugyot link to yoma-009a-s02 (High Priest counts) is only loosely related.",
+  "s05 and s06 have no prerequisiteKnowledge key; contracts gate passes."
+ ]
+}

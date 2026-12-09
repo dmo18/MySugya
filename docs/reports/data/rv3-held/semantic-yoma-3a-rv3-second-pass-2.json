@@ -1,0 +1,51 @@
+{
+ "reviewId": "rv3-second2-3a",
+ "reviewerContextId": "rv3-ctx-second2-3a-c4c4c6ba4d3316b7",
+ "daf": "3a",
+ "sourceFirst": true,
+ "method": "Read the 20 authoritative Hebrew Vilna lines of 3a, the 38 Hebrew Rashi lines of 3a, and the 2b Hebrew tail (lines 22-30) plus 2b Rashi tail; wrote an independent flow and boundary map; only then read the candidate 3a.learning.json (identical to packet currentEnrichment). Checked summary, glossary, and every field of every sugya sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 3a (9/9 OK), validate_enrichment_contracts.py --targets for the three sugyot (target clean), and checked all argumentFlow types against shared/argument_step_taxonomy.json (all registered). Segment ids and Vilna coverage taken from learning_data.js. No repository file changed.",
+ "independentSourceFlow": [
+  "L1-4 (yoma-003a-l01a, l01b): end of the statement begun on 2b (Rav Ashi: even for the view that Shemini is a regel by itself, that is only) 'regarding paze\"r kashe\"v'; but regarding tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not 'chag' on the first Yom Tov of the Chag celebrates the whole regel and the last Yom Tov of the Chag. Rashi expands PZR KSHB (payis: fresh lottery for the Shemini bull; zeman: shehecheyanu; regel: name Sukkot does not apply; korban: 1 bull, 1 ram, 7 lambs; shir: its own song, not specified to us; berakha: blessing for the king, I Kings 8) and on tashlumin: 'thus it is subordinate (tafel) to it'.",
+  "L4-7 (l04): And say Atzeret, which is separation of seven for one day. R. Abba: we derive one bull and one ram from one bull and one ram, excluding Atzeret which is two rams. Rashi: Yom Kippur service one bull one ram; milu'im eighth day one bull one ram (Lev 9 'kach lecha egel').",
+  "L7-13 (l07): This works for the one who says Yom Kippur is one ram; for the one who says two rams, what is there to say? Baraita: Rebbi: one ram, the one stated here is the one stated in Chumash HaPekudim; R. Eliezer b. R. Shimon: two rams, one here and one in Chumash HaPekudim. Rashi: the communal ram of Acharei Mot is the Pinchas mussaf ram.",
+  "L13-16 (l13): Even per R. Eliezer b. R. Shimon: there, one for the day's obligation and one for the mussafin, excluding Atzeret where both are the day's obligation. Rashi: Acharei Mot ram is chovat hayom, not called mussaf, no 'milvad olat haboker'; Atzeret's two rams are for the two loaves (Lev 23); milu'im day's obligation was one ram.",
+  "L16-19 (l16): And say Rosh Hashana, separation of seven for one day. R. Abahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana which are communal. This works for the one who says 'kach lecha' means from yours... Rashi: milu'im from his own ('kach lecha egel'); Yom Kippur too his own ('bezot yavo Aharon ... befar').",
+  "L20 (l20): 've'aseh' - sentence continues on 3b; unowned final line per convention."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = lines 1-4 (l01a, l01b); s02 = lines 4-16 (l04, l07, l13); s03 = lines 16-19 (l16); line 20 (l20) unowned final line per accepted convention. Shared lines 4 and 16 are segment-start lines correctly assigned to the new segment. sourceRefs 9/9 resolve correctly.",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-003a-s01",
+   "verdict": "REJECTED",
+   "defects": [
+    {
+     "path": "sugyot[0].learning.ahaMoment",
+     "checklistItem": 1,
+     "current": "...yet the Mishnah counts it as the last Yom Tov of the Chag for celebrating a missed first-day offering.",
+     "source": "Vilna lines 2-4: mi shelo chag beyom tov harishon shel chag chogeg veholech kol haregel kulo veyom tov ha'acharon shel chag. Neither the line nor the Hebrew Rashi on 3a mentions an offering; every other field of this record renders it as a missed celebration.",
+     "correction": "...yet the Mishnah counts it as the last Yom Tov of the Chag, on which one who did not celebrate on the first Yom Tov may still celebrate."
+    }
+   ],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-2 with types, speakers and sourceRefs, misconceptions, quizSeeds with sourceRefs, finalRuling (empty, correct), requiresUnderstanding, relatedSugyot, visualizableElements, topicTags, prerequisiteKnowledge (background-only 2b item, allowed: sugya starts at line 1 and continues Rav Ashi's 2b statement; attribution matches 2b line 28-30), lineRange and lines."
+  },
+  {
+   "sugyaId": "yoma-003a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type derivation_principle and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-4 with types (proposal, resolution, challenge, resolution), speakers and sourceRefs (l04/4, l04/6, l07/7, l13/13), misconception, quizSeeds, finalRuling (empty), requiresUnderstanding, relatedSugyot, visualizableElements (item only), topicTags, lineRange and lines. Derivation direction (Yom Kippur from the milu'im) correct; Rashi-derived identifications worded as Rashi."
+  },
+  {
+   "sugyaId": "yoma-003a-s03",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type open_question and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-3 with types (proposal, rejection, qualification), speakers and sourceRefs (l16/16, l16/17, l16/19), misconceptions (empty), quizSeeds, finalRuling (empty), requiresUnderstanding (yoma-003a-s02, resolves), relatedSugyot, visualizableElements (item only), topicTags, lineRange and lines. Amud end handled correctly: continuation noted, no 3b outcome stated."
+  }
+ ],
+ "advisories": [
+  "Speaker name spelled both 'Rabbi Abahu' and 'Rabbi Abbahu' within s03 and the summary; consistency only.",
+  "s03 argumentFlow step-03 type 'qualification': the haniha clause on line 19 is the opening of a challenge cut off by the amud end; 'qualification' is defensible for what the page shows, so not rejected.",
+  "s01 display.shortSummary 'Line 1 completes a statement begun on the previous amud' is a structural continuation note, not a claim resting on 2b content; acceptable."
+ ]
+}

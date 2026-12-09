@@ -1,0 +1,421 @@
+{
+ "reviewId": "rv3-first-6b",
+ "reviewerContextId": "rv3-ctx-first-6b-8645dc0cfd3e987a",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "6b",
+ "sourceFirst": true,
+ "method": "Read all 24 Vilna Gemara lines of 6b in Hebrew, the 29 Hebrew Rashi column lines of 6b, and the last 14 lines of 6a (context only) before opening the enrichment. Wrote the flow below independently, then checked the daf summary, every glossary entry, and every field of both sugyot sentence by sentence against the 12-item checklist, plus lineRange and sourceRefs against the segment map in learning_data.js.",
+ "independentSourceFlow": [
+  {
+   "lines": "1",
+   "speaker": "Gemara (stam)",
+   "move": "Closes the challenge carried over from 6a: Rather, is it not about their immersion? Answer: No, it is about their tumah (lit. 'for their tumah')."
+  },
+  {
+   "lines": "2-4",
+   "speaker": "Gemara (stam)",
+   "move": "The baraita needed its latter clause: 'except that bo'el niddah is more stringent than it, in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids.' Rashi: even ten mattresses stacked, while a tamei met defiles only by his contact; light tumah means foods and liquids but not people and vessels, unlike zav, zavah, niddah, metzora whose mishkav is av hatumah; derived from Lev 15 'every bed he lies on shall be tamei', which Scripture detached from the severe mishkav of the niddah herself."
+  },
+  {
+   "lines": "4-7",
+   "speaker": "Gemara citing a baraita taught by Rabbi Chiyya",
+   "move": "Come hear: zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet immerse at night. Verdict: teyuvta (refutation). Whom it refutes is not named on 6b."
+  },
+  {
+   "lines": "7-8",
+   "speaker": "Gemara (stam)",
+   "move": "Question: before you separate him from the tumah of his house, separate him from tumat hamet! Rashi: others come and go near him; separate him so that people do not come and go, lest someone die near him."
+  },
+  {
+   "lines": "9-11",
+   "speaker": "Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava",
+   "move": "'This says' tumat hamet is hutra (permitted) in the tzibbur. Rashi: per 'a man is pushed aside but the community is not', on Yom Kippur all is a communal offering, and even his own offering overrides tumah since its time is fixed and the communal offering depends on him."
+  },
+  {
+   "lines": "11-14",
+   "speaker": "Ravina",
+   "move": "Even if you say tumat hamet is dechuya in the tzibbur: tumat hamet is not common, tumah of his house is common."
+  },
+  {
+   "lines": "14-16",
+   "speaker": "Gemara reports (itmar) Rav Nachman and Rav Sheshet",
+   "move": "Tumat hamet: Rav Nachman says hutra in the tzibbur; Rav Sheshet says dechuya in the tzibbur. Rashi on dechuya: permitted with difficulty, not full permission, and whatever we can seek we seek so it is done in purity."
+  },
+  {
+   "lines": "16-19",
+   "speaker": "Gemara (stam)",
+   "move": "Where there are tamei and tahor in that beit av, all agree the tahor serve and the tamei do not. Rashi: the beit av serving that day; all agree the tahor perform that day's tamid offerings although they are communal offerings. They dispute whether to seek out and bring tahor priests from another beit av."
+  },
+  {
+   "lines": "20-22",
+   "speaker": "Rav Nachman / Rav Sheshet",
+   "move": "Rav Nachman: it is heter in the tzibbur and we do not seek. Rav Sheshet: dechuya in the tzibbur and we seek."
+  },
+  {
+   "lines": "22-24",
+   "speaker": "Ika de-amrei (some say)",
+   "move": "Even where there are tahor and tamei in that beit av Rav Nachman disagrees and says the tamei also serve, because 'de-khol...' - the reason begins on the last word of the amud and continues on 7a."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-13 covers the closing of the 6a challenge, Rabbi Chiyya's baraita and teyuvta, the tumat hamet question, Rav Tachlifa and Ravina (segment l11 ends mid line 14). s02 14-24 starts with the segment l14 (itmar) and runs to the last raw line 24 ('de-khol'), which belongs to segment l22/l24 and the ika de-amrei. Line 14 is shared (Ravina's last words and itmar) but the new segment starts there, so it belongs to s02. No lineRange change.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "checklistItem": 9,
+   "current": "conclusive refutation of Rav Shimi's nighttime reading from 6a",
+   "source": "6b says only teyuvta; Rav Shimi is not named on this amud",
+   "correction": "say the Gemara declares a refutation (teyuvta) without naming previous-amud content"
+  },
+  {
+   "checklistItem": 7,
+   "current": "corpse impurity is rare while niddah impurity is common",
+   "source": "line 13-14: tumat beito shekhicha (the tumah of his house is common); niddah is not named",
+   "correction": "tumah of his house"
+  },
+  {
+   "checklistItem": 1,
+   "current": "must the congregation delay service to summon pure priests from a different beit av in the same mishmar; when the entire on-duty beit av is impure",
+   "source": "line 19: le-ahadurei u-le-atuyei tehorin mi-beit av acharina; no delay, mishmar, or 'entire' stated",
+   "correction": "whether to seek out and bring pure priests from another beit av"
+  },
+  {
+   "checklistItem": 9,
+   "current": "summary omits the ika de-amrei and the mid-sentence end of the amud",
+   "source": "lines 22-24",
+   "correction": "add the second version and say its reason continues on the next amud"
+  },
+  {
+   "checklistItem": 7,
+   "current": "omits lines 1-4 and lists the baraita without metzoraat",
+   "source": "lines 1-7",
+   "correction": "state lines 1-4 and the full list"
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "entry": "Hutrah / Dchuya",
+   "checklistItem": 1,
+   "current": "When public necessity conflicts with a Torah prohibition ... pushed aside by necessity",
+   "source": "Rashi: hutra per 'ish nidcheh ve-ein tzibbur nidchin'; dechuya: permitted with difficulty, not a full permission, and whatever can be sought is sought to be done in purity",
+   "correction": "define from Rashi's wording"
+  },
+  {
+   "entry": "Beit av",
+   "checklistItem": 1,
+   "current": "smallest priestly unit, sub-division of the weekly mishmar; on-duty unit entirely impure",
+   "source": "Rashi: the beit av that serves on that day; mishmar not on page",
+   "correction": "Rashi's definition only"
+  },
+  {
+   "entry": "Teyvuta",
+   "checklistItem": 5,
+   "current": "Not just a difficulty (kushya) but a definitive takedown - leaves no room for reinterpretation",
+   "source": "line 7: teyuvta after the baraita",
+   "correction": "plain gloss: refutation, the Gemara's verdict after Rabbi Chiyya's baraita"
+  },
+  {
+   "entry": "Mishkav u-moshav",
+   "checklistItem": 6,
+   "current": "making surfaces rishon le-tumah; tamei meit does not",
+   "source": "Gemara: light tumah to defile foods and liquids; Rashi: tamei met defiles only by his contact; rishon not stated",
+   "correction": "Gemara wording plus Rashi attribution"
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006b-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "argumentFlow.step-01"
+     ],
+     "lines": "1",
+     "checklistItem": 9,
+     "current": "6a's dangling question; the baal-keri/bo'el-niddah comparison from the second baraita; already explicit in the Torah for both; Rav Shimi's night-reading (from 6a); building toward since 6a",
+     "source": "Line 1 says only: rather is it not for their immersion? No, for their tumah",
+     "correction": "describe only what line 1 says; put the 6a background in prerequisiteKnowledge as background only"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "argumentFlow.step-02",
+      "quizSeeds[1].answer",
+      "visualizableElements[1]"
+     ],
+     "lines": "2-4",
+     "checklistItem": 1,
+     "current": "rishon le-tumah; both have seven-day impurity",
+     "source": "Gemara: tumah kala le-tamei okhalin u-mashkin; no 'rishon', no seven days on this amud",
+     "correction": "light tumah to defile foods and liquids"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-02",
+      "quizSeeds[1].answer",
+      "misconceptions"
+     ],
+     "lines": "2-4",
+     "checklistItem": 6,
+     "current": "tamei meit does not transmit mishkav/moshav (as Gemara)",
+     "source": "Rashi: tamei met defiles only by his contact",
+     "correction": "attribute to Rashi"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "learning.learnerQuestion",
+      "argumentFlow.step-04",
+      "argumentFlow.step-06",
+      "visualizableElements[2]"
+     ],
+     "lines": "7-14",
+     "checklistItem": 1,
+     "current": "visitors might die in his chamber; Parhedrin chamber; niddah from his wife; separate from his wife",
+     "source": "Gemara: tumat beito / tumat hamet only; Rashi: people come and go near him, lest someone die near him",
+     "correction": "use the Gemara's terms and attribute the visitor detail to Rashi"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.learnerQuestion",
+      "learning.coreTension"
+     ],
+     "lines": "7-8",
+     "checklistItem": 1,
+     "current": "arguably more severe; niddah impurity is lighter but receives more regulatory attention",
+     "source": "no severity comparison stated for these lines",
+     "correction": "remove"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "argumentFlow.step-05"
+     ],
+     "lines": "9-11",
+     "checklistItem": 2,
+     "current": "tumas meit simply does not apply; no precaution needed because no prohibition remains",
+     "source": "Rav Tachlifa: zot omeret, tumat hamet hutra hi be-tzibbur; Rashi gives the reason from 'ish nidcheh ve-ein tzibbur nidchin' and the Yom Kippur communal offering",
+     "correction": "state the inference and Rashi's reason as Rashi's"
+    },
+    {
+     "fields": [
+      "display.summary(daf)",
+      "display.hint",
+      "learning.coreMove"
+     ],
+     "lines": "9-11",
+     "checklistItem": 10,
+     "current": "this proves; What does this prove",
+     "source": "zot omeret, immediately offered an alternative by Ravina",
+     "correction": "infers / says"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "display.hint",
+      "learning.reasoningPattern.notes",
+      "learning.ahaMoment"
+     ],
+     "lines": "1-14",
+     "checklistItem": 5,
+     "current": "decisive proof; major amoraic dispute; argument from silence; standard Talmudic move; resolves months of Talmudic debate; deliberate ordering",
+     "source": "none of these labels on page",
+     "correction": "remove"
+    },
+    {
+     "fields": [
+      "learning.resolution",
+      "learning.takeaway",
+      "learning.reasoningPattern.notes",
+      "learning.learningBlocker"
+     ],
+     "lines": "7-14",
+     "checklistItem": 3,
+     "current": "frequency matters in rabbinical ordinances; arguments from legislative omission can support...; hierarchy of impurity is context-dependent",
+     "source": "single case: tumat hamet not common, tumat beito common",
+     "correction": "restate what this sugya says"
+    },
+    {
+     "fields": [
+      "learning.ahaMoment"
+     ],
+     "lines": "4-8",
+     "checklistItem": 8,
+     "current": "if bo'el niddah is daytime like tamei meit, and tamei meit is not guarded against... something must differentiate them",
+     "source": "the question on line 7 is about separating him from tumat hamet, not about the immersion list",
+     "correction": "rewrite to the actual pivot"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01.type",
+      "argumentFlow.step-02.type"
+     ],
+     "lines": "1-4",
+     "checklistItem": 11,
+     "current": "proof",
+     "source": "line 1 is a question and its rejection; lines 2-4 explain the need for the latter clause",
+     "correction": "step-01 question (l01a), step-02 answer (l01b)"
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "1-13",
+     "checklistItem": 11,
+     "current": "kohen-gadol",
+     "source": "the High Priest is not named on lines 1-13 or in Rashi on them",
+     "correction": "remove the slug; background goes to prerequisiteKnowledge"
+    },
+    {
+     "fields": [
+      "visualizableElements[0].type"
+     ],
+     "lines": "4-7",
+     "checklistItem": 11,
+     "current": "sequence for a two-group list",
+     "source": "two groups contrasted (day / night), not a sequence",
+     "correction": "contrast"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "1-13",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "no decision stated",
+     "correction": "empty string"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "1",
+     "checklistItem": 9,
+     "current": "seven-day sequestering, dying visitor for KG, stated as plain facts",
+     "source": "background from 6a",
+     "correction": "mark as background only (previous amud)"
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-006b-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-05",
+      "quizSeeds[1].answer",
+      "learning.resolution",
+      "display.whats"
+     ],
+     "lines": "22-24",
+     "checklistItem": 9,
+     "current": "since tumas meit is completely irrelevant / simply inapplicable for tzibbur service",
+     "source": "line 24 'de-khol' begins Rav Nachman's reason, which is completed on the next amud",
+     "correction": "say the reason begins at the end of the amud and continues on the next amud"
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-02",
+      "argumentFlow.step-03",
+      "quizSeeds[0]",
+      "learning.memoryAnchor",
+      "display.summary(daf)"
+     ],
+     "lines": "16-21",
+     "checklistItem": 1,
+     "current": "the entire beit av is impure; even though that delays service; no obligation to delay; in the same mishmar",
+     "source": "line 19: dispute is about seeking out and bringing tahor priests from another beit av",
+     "correction": "state it as the page does"
+    },
+    {
+     "fields": [
+      "display.whats",
+      "learning.coreTension",
+      "learning.takeaway",
+      "learning.reasoningPattern.notes",
+      "alternateAngles",
+      "learning.learningBlocker"
+     ],
+     "lines": "14-24",
+     "checklistItem": 3,
+     "current": "matzah on Pesach; pikuach nefesh; appears across multiple Talmudic contexts; legislative programs; normative zones; strong positive statement about the structure of the law",
+     "source": "lines only state the two positions on tumat hamet and the beit av consequence",
+     "correction": "restate the sugya; use Rashi's definitions as Rashi's"
+    },
+    {
+     "fields": [
+      "display.hint",
+      "learning.learnerQuestion",
+      "learning.ahaMoment",
+      "alternateAngles"
+     ],
+     "lines": "14-24",
+     "checklistItem": 5,
+     "current": "theological or legal commitment; philosophical distinction; methodologically precise",
+     "source": "not on page",
+     "correction": "remove"
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01.type",
+      "argumentFlow.step-03.type",
+      "argumentFlow.step-04.type"
+     ],
+     "lines": "14-21",
+     "checklistItem": 11,
+     "current": "case; resolution; resolution",
+     "source": "line 14 reports a dispute; lines 20-22 are the two positions, neither settles anything",
+     "correction": "step-01 stays case (base statement of the dispute); step-03 and step-04 become case (each position on the disputed point), since neither resolves anything"
+    },
+    {
+     "fields": [
+      "visualizableElements[1]",
+      "prerequisiteKnowledge"
+     ],
+     "lines": "16-19",
+     "checklistItem": 1,
+     "current": "one weekly watch divided into daily beit avot; mishmar/beit av structure",
+     "source": "Rashi: the beit av serving on that day only",
+     "correction": "Rashi's definition"
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "14-24",
+     "checklistItem": 2,
+     "current": "Why 'overriding' creates a residual minimization obligation",
+     "source": "Rashi on dechuya gives the 'seek out' consequence; no general obligation stated",
+     "correction": "Rashi-based prerequisite pointing to s01"
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "14-24",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "dispute undecided",
+     "correction": "empty string"
+    }
+   ]
+  }
+ ],
+ "sourceRefsNotes": "s01 step-05 (Rav Tachlifa) pointed at vilnaLine 7; the statement begins on line 9 inside segment l07, so the ref is kept on l07 with vilnaLine 9. Step-01 split into l01a question and l01b answer. s02 refs unchanged (l14, l16, l20, l22).",
+ "suspectedSourceErrors": "None. Line 9-10 '(bar Tachlifa)' parenthetical is an edition gloss, reproduced as is.",
+ "allFieldsChecked": "Every semantic field on the amud was checked: daf summary; all 4 glossary entries; for both sugyot display.title, oneLine, shortSummary, whats, hint; learning.learnerQuestion, coreTension, coreMove, resolution, takeaway (type and text), reasoningPattern (id, category, notes), ahaMoment, learningBlocker, memoryAnchor; every argumentFlow step (type, label, speaker, text, sourceRefs); requiresUnderstanding; misconceptions; visualizableElements; quizSeeds (question, answer, distractors); finalRuling; difficulty; alternateAngles; topicTags; prerequisiteKnowledge; lineRange. Fields that looked fine (s01 title, oneLine, memoryAnchor, quizSeeds[0], s02 title, oneLine, topicTags, misconceptions[0]) were also checked against the Hebrew."
+}

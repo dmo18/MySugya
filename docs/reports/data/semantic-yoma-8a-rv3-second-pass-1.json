@@ -1,0 +1,43 @@
+{
+ "reviewId": "rv3-second1-8a",
+ "reviewerContextId": "rv3-ctx-second1-8a-c4ae6b323b3844ba",
+ "daf": "8a",
+ "sourceFirst": true,
+ "method": "Read all 41 Hebrew Vilna lines of 8a, the full Hebrew Rashi column (35 lines) and the tail of 7b before opening the candidate. Wrote an independent flow and boundary map, then checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 8a (27/27 sound) and validate_argument_taxonomy.py (pass); confirmed requiresUnderstanding ids and relatedSugyot ids resolve.",
+ "independentSourceFlow": [
+  "L1-4 (to 'כמה וכמה'): completion of the kal v'chomer begun at the end of 7b: the tzitz has only one azkara and the Torah said 'al mitzcho tamid' that he not divert his mind from it; tefillin with many azkarot, all the more so.",
+  "L4-6: For R. Shimon, who says 'tamid' = it atones, it is written 'al mitzcho v'nasa'! Answer: that comes to fix its place.",
+  "L6-8: R. Yehuda, from where the place? From 'al mitzcho'. Let R. Shimon too derive it from 'al mitzcho'. Indeed so.",
+  "L8-11: Then what does R. Shimon do with 'al mitzcho v'nasa'? Fit for the forehead atones, not fit does not, excluding a broken tzitz.",
+  "L11-13: R. Yehuda learns broken tzitz from 'metzach'/'mitzcho'; R. Shimon does not find that implied.",
+  "L14-21: 'Shall we say these tannaim are like those tannaim': baraita, 'this one and that one' (Rashi: Yom Kippur priest and parah priest) sprinkled all seven days from all chataot there - R. Meir; R. Yosei: only 3rd and 7th; R. Chanina Segan: parah priest all seven, Yom Kippur High Priest 3rd and 7th.",
+  "L21-25: Proposal: R. Meir dechuya, R. Yosei hutra in the public. Rejected: if hutra, why sprinkling at all? So all hold dechuya.",
+  "L26-34: Proposal: R. Meir tevila bizmana mitzva, R. Yosei not. Challenged by the baraita of the Name written on flesh (first tanna: wrap reed; R. Yosei: immerse normally without rubbing), and kayma lan R. Yosei holds it is a mitzva. So all hold it is a mitzva.",
+  "L35-36: They dispute whether hazaah is compared to tevila: R. Meir yes, R. Yosei no.",
+  "L36-39: R. Chanina Segan dilemma; answer: he does not compare, parah priest is mere maalah.",
+  "L39-41: 'Whose view is the baraita: there is no difference between the parah priest and the Yom Kippur High Priest except that this one...' - cut off at the amud's end."
+ ],
+ "boundaryVerdict": "VERIFIED: s01 = L1-13 (tzitz/tefillin and verse derivations), s02 = L14-41 (hazaah baraita and its explanations, ending mid-sentence). Matches the independent map.",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-008a-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway incl. type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 8 argumentFlow steps (type, label, speaker, text, sourceRefs lineId/vilnaLine/note), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (resolve), difficulty, prerequisiteKnowledge (7b background allowed: sugya starts at L1 and continues the 7b kal v'chomer)."
+  },
+  {
+   "sugyaId": "yoma-008a-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), learning (all subfields incl. takeaway type and Rashi-attributed material in coreMove/ahaMoment, verified against Hebrew Rashi lines 1-34), all 9 argumentFlow steps with sourceRefs, topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (empty), difficulty, prerequisiteKnowledge. End of amud stated as continuing, no 8b outcome given."
+  }
+ ],
+ "advisories": [
+  "s01 argumentFlow step-01 sourceRefs note and relatedSugyot[0].reason mention that the kal v'chomer begins at the end of 7b; this is a continuity pointer, not a claim about content, and the sugya starts at L1 continuing 7b. Not rejected.",
+  "s01 conceptRefs contains 'kal-v'chomer' with an apostrophe (reserved field, not under the topicTags slug contract).",
+  "s01 step-04 typed 'question' but its text also includes the answer ('From al mitzcho'); acceptable compression.",
+  "s02 display.whats says the second proposal fails 'because another baraita shows R. Yosei holds it'; strictly the baraita plus the 'וקיימא לן' establishment shows it, which shortSummary and step-05 state precisely.",
+  "Daf summary and s02 omit the framing question 'נימא הני תנאי כהני תנאי' as a parallel to specific earlier tannaim; step-01 mentions it neutrally. Omission only, not a defect."
+ ]
+}

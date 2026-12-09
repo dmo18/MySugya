@@ -1,0 +1,480 @@
+{
+ "reviewId": "rv3-first-8a",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "8a",
+ "sourceFirst": true,
+ "reviewerContextId": "rv3-ctx-first-8a-e9ae11a023f1f6db",
+ "method": "Read authoritativeHebrewLines 1-41, the full Hebrew Rashi column of 8a, and the last 10 lines of 7b (context only); wrote the flow below before opening the enrichment; then checked the daf summary, glossary, and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts; repaired in one pass; ran validate_source_refs.py, validate_argument_taxonomy.py, and validate_enrichment_contracts.py --targets.",
+ "independentSourceFlow": [
+  {
+   "lines": "1-4a",
+   "speaker": "Gemara (end of Rabba bar Rav Huna's kal v'chomer begun on 7b)",
+   "move": "Tzitz has one azkara and the Torah says 'al mitzcho tamid' so he not divert attention; tefillin with many azkarot all the more so."
+  },
+  {
+   "lines": "4-6a",
+   "speaker": "Gemara",
+   "move": "Challenge to R. Shimon (tamid = meratzeh): 'al mitzcho v'nasa' is written. Answer: that fixes the tzitz's place."
+  },
+  {
+   "lines": "6-7",
+   "speaker": "Gemara",
+   "move": "R. Yehuda learns the place from 'al mitzcho'."
+  },
+  {
+   "lines": "7-9a",
+   "speaker": "Gemara",
+   "move": "Let R. Shimon also learn it from 'al mitzcho'. Indeed. Then what does he do with 'al mitzcho v'nasa'?"
+  },
+  {
+   "lines": "9-11a",
+   "speaker": "Gemara for R. Shimon",
+   "move": "Fit for forehead atones, unfit does not: excludes broken tzitz."
+  },
+  {
+   "lines": "11-13",
+   "speaker": "Gemara",
+   "move": "R. Yehuda learns broken tzitz from metzach/mitzcho; R. Shimon does not read metzach/mitzcho so. Topic ends."
+  },
+  {
+   "lines": "14-21a",
+   "speaker": "Gemara citing baraita",
+   "move": "Shall we say these tanaim parallel those tanaim: R. Meir both (Rashi: YK High Priest and parah priest) sprinkled all seven from all chataot; R. Yosei only 3rd and 7th; R. Chanina Segan: parah priest all seven, YK High Priest 3rd and 7th."
+  },
+  {
+   "lines": "21-23a",
+   "speaker": "Gemara",
+   "move": "Proposal: R. Meir dechuya, R. Yosei hutra (Rashi explains R. Meir: doubt each day may be 3rd/7th)."
+  },
+  {
+   "lines": "23-26a",
+   "speaker": "Gemara",
+   "move": "Rejected: if hutra why sprinkle at all; all hold dechuya."
+  },
+  {
+   "lines": "26-28a",
+   "speaker": "Gemara",
+   "move": "Proposal 2: R. Meir tevila bizmana mitzva, R. Yosei not."
+  },
+  {
+   "lines": "28-34a",
+   "speaker": "Gemara citing baraita",
+   "move": "Challenge: Name written on flesh baraita; tanna kamma wraps reed, R. Yosei immerses normally without rubbing; established (Rashi: Shabbat 120b) that R. Yosei holds tevila bizmana mitzva."
+  },
+  {
+   "lines": "34-36a",
+   "speaker": "Gemara",
+   "move": "Rather all hold tevila bizmana mitzva; dispute is hekesh hazaah to tevila: R. Meir yes, R. Yosei no."
+  },
+  {
+   "lines": "36-38a",
+   "speaker": "Gemara",
+   "move": "R. Chanina Segan: if hekesh even YK priest; if not, not even parah priest."
+  },
+  {
+   "lines": "38-39a",
+   "speaker": "Gemara",
+   "move": "He does not compare; parah priest is maalah b'alma."
+  },
+  {
+   "lines": "39-41",
+   "speaker": "Gemara",
+   "move": "Kemaan: baraita 'ein bein kohen hasoref et haparah l'kohen gadol b'YK ela sheze...' breaks off mid-sentence."
+  }
+ ],
+ "dafEndState": "MID_SENTENCE",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-13 (tzitz/tefillin), s02 14-41 (sprinkling baraita and analysis, ending mid-sentence). Topic shift at line 14 confirmed. No lineRange change. All sourceRefs resolve per validate_source_refs.py (lineIds l01,l04,l06,l08,l11,l14,l21,l23,l26,l28,l32,l35,l36,l38,l39,l41).",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "1-13",
+   "checklistItem": "9",
+   "current": "(this is a sourcing exercise for the shared conclusion, not a reopening of 7b's peg-case dispute)",
+   "source": "Daf-level fields may rest only on 8a lines",
+   "correction": "Removed; summary rewritten from 8a lines only, including R. Shimon's first answer (lines 4-6) and concession (7-8) which were missing."
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "14-21",
+   "checklistItem": "6",
+   "current": "baraita subject stated as fact (HP of YK and parah priest)",
+   "source": "'אחד זה ואחד זה' - identification is Rashi's",
+   "correction": "Worded as Rashi's identification."
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "fields": [
+    "glossary.hazaah.en"
+   ],
+   "lines": "14-20",
+   "checklistItem": "1",
+   "current": "water mixed with para aduma ash on someone with corpse-impurity",
+   "source": "Amud says only 'מזין עליו... מכל חטאות שהיו שם'",
+   "correction": "Rewritten to what the amud says."
+  },
+  {
+   "fields": [
+    "glossary.tevila-bizmana.en"
+   ],
+   "lines": "27-28",
+   "checklistItem": "1/6",
+   "current": "carries independent religious significance; (the seventh day) unattributed",
+   "source": "Seventh-day verse is in Rashi only",
+   "correction": "Attributed seventh-day derivation to Rashi, removed added significance."
+  },
+  {
+   "fields": [
+    "glossary.rauy-lametzach.en"
+   ],
+   "lines": "9-11",
+   "checklistItem": "3",
+   "current": "stated as general principle",
+   "source": "R. Shimon's reading of 'al mitzcho v'nasa'",
+   "correction": "Worded as R. Shimon's reading."
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-008a-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow"
+     ],
+     "lines": "4-9",
+     "checklistItem": "9/8",
+     "current": "R. Shimon derives location from al mitzcho...; omits his first answer 'ההוא לקבוע לו מקום' and the concession; flow mis-sequenced",
+     "source": "4-6 R. Shimon first assigns 'al mitzcho v'nasa' to place; 7-8 concedes place from 'al mitzcho'",
+     "correction": "Rewrote shortSummary and argumentFlow in source order (8 steps)."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-02"
+     ],
+     "lines": "4",
+     "checklistItem": "9",
+     "current": "'tamid liratzon' perpetual atonement even off-forehead",
+     "source": "8a says only 'דאמר תמיד מרצה'; off-forehead is 7b",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-03",
+      "visualizableElements",
+      "quizSeeds[1]",
+      "misconceptions"
+     ],
+     "lines": "1-13",
+     "checklistItem": "9/6",
+     "current": "R. Yehuda reads tamid as mindfulness; R. Yehuda leaves v'nasa unused",
+     "source": "Not stated on 8a; line 2 is the anonymous kal v'chomer",
+     "correction": "Removed attributions."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-07"
+     ],
+     "lines": "12",
+     "checklistItem": "2/1",
+     "current": "doubling within one verse, two forms = two requirements; Torah did not need to say forehead twice so tzitz must be whole and actually on forehead; Exodus 28:38",
+     "source": "Page says only 'נפקא ליה ממצח מצחו'",
+     "correction": "Removed reasons and added verse claim."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-06"
+     ],
+     "lines": "11",
+     "checklistItem": "2",
+     "current": "If R. Yehuda reads v'nasa differently",
+     "source": "Not stated",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "display.whats"
+     ],
+     "lines": "1-13",
+     "checklistItem": "5/3/9",
+     "current": "derivational audit; key technical concept/principle 'even if not currently there'; once positions are established in 7b",
+     "source": "Not on page",
+     "correction": "Rewritten."
+    },
+    {
+     "fields": [
+      "display.hint"
+     ],
+     "lines": "1-13",
+     "checklistItem": "1",
+     "current": "what exactly are they disagreeing about (implies a location dispute on 8a)",
+     "source": "On 8a they differ only on sources",
+     "correction": "New question about what R. Shimon learns from 'al mitzcho v'nasa'."
+    },
+    {
+     "fields": [
+      "learning.coreTension"
+     ],
+     "lines": "4-9",
+     "checklistItem": "8/9/5",
+     "current": "Both agree on 'al mitzcho v'nasa'; dispute about off-forehead atonement; reverse-engineering of tannaitic hermeneutics",
+     "source": "R. Yehuda uses 'al mitzcho'; R. Shimon 'al mitzcho v'nasa'",
+     "correction": "Rewritten."
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "learning.memoryAnchor"
+     ],
+     "lines": "8-13",
+     "checklistItem": "1/3/5",
+     "current": "R. Shimon needs no extra derivation / derives it logically / general principle that elegantly explains without an additional verse",
+     "source": "R. Shimon derives it from 'al mitzcho v'nasa' (a verse)",
+     "correction": "Rewritten."
+    },
+    {
+     "fields": [
+      "learning.resolution",
+      "learning.learningBlocker"
+     ],
+     "lines": "1-13",
+     "checklistItem": "9",
+     "current": "references 7b peg-case dispute and 7b agreement",
+     "source": "Out of range",
+     "correction": "Rewritten from 8a."
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "1-13",
+     "checklistItem": "3/11",
+     "current": "general lesson about how tanaim read verses; type logical_principle",
+     "source": "Sugya is a derivation sourcing",
+     "correction": "Restated this sugya; type derivation_principle."
+    },
+    {
+     "fields": [
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "1-13",
+     "checklistItem": "3",
+     "current": "The Gemara often works...",
+     "source": "Generalization",
+     "correction": "Restated for this sugya."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-01.type",
+      "argumentFlow.step-02.type"
+     ],
+     "lines": "1-6",
+     "checklistItem": "11",
+     "current": "application / analysis",
+     "source": "kal v'chomer conclusion; challenge",
+     "correction": "inference; challenge/answer."
+    },
+    {
+     "fields": [
+      "relatedSugyot[0].reason"
+     ],
+     "lines": "1",
+     "checklistItem": "9",
+     "current": "Abaye's framework from 7b is the basis",
+     "source": "claim about 7b",
+     "correction": "Neutral pointer: the kal v'chomer begins at the end of 7b."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008a-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.whats",
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "14-39",
+     "checklistItem": "5",
+     "current": "masterclass; classic Talmudic triple-hypothesis; major point / secondary principle; internally inconsistent",
+     "source": "Labels not on page; second proposal is rejected by a baraita, not inconsistency",
+     "correction": "Rewritten."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-02",
+      "argumentFlow.step-04",
+      "argumentFlow.step-06"
+     ],
+     "lines": "21-36",
+     "checklistItem": "6",
+     "current": "R. Meir sprinkles every possible day because each day may be the proper one; hazaah timing derived from tevila; need real purity",
+     "source": "Rashi's explanation, not Gemara",
+     "correction": "Attributed to Rashi or removed."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "learning.ahaMoment",
+      "argumentFlow.step-05"
+     ],
+     "lines": "28-34",
+     "checklistItem": "6/2",
+     "current": "we know from Shabbat (120b); R. Yosei's refusal to wait for a reed shows he does not want to delay immersion",
+     "source": "Gemara says only 'וקיימא לן'; Shabbat and the reed reason are Rashi",
+     "correction": "Attributed to Rashi."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-04",
+      "argumentFlow.step-06",
+      "argumentFlow.step-07",
+      "quizSeeds[2]"
+     ],
+     "lines": "26-39",
+     "checklistItem": "1",
+     "current": "as the Torah specifies; Torah-required day 3 and 7; Torah's minimum",
+     "source": "Not stated",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "argumentFlow.step-01",
+      "visualizableElements[0]"
+     ],
+     "lines": "14-20",
+     "checklistItem": "6/1",
+     "current": "'of their separation' / '7-day separation' and identification of 'this one and that one' unattributed",
+     "source": "Separation and identification are Rashi",
+     "correction": "Attributed or removed."
+    },
+    {
+     "fields": [
+      "display.shortSummary"
+     ],
+     "lines": "39-41",
+     "checklistItem": "9",
+     "current": "omits closing question and mid-sentence end",
+     "source": "Lines 39-41",
+     "correction": "Added."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-03",
+      "quizSeeds[0]"
+     ],
+     "lines": "23-26",
+     "checklistItem": "10",
+     "current": "proves he holds dchuya",
+     "source": "Gemara: 'אלא דכולי עלמא ... דחויה'",
+     "correction": "Reworded to the Gemara's 'rather all hold dechuya'."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-05.type"
+     ],
+     "lines": "28-34",
+     "checklistItem": "11",
+     "current": "rejection",
+     "source": "Step poses the challenge from the baraita",
+     "correction": "challenge."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-07"
+     ],
+     "lines": "36-39",
+     "checklistItem": "11/9",
+     "current": "analysis merging dilemma and answer",
+     "source": "Dilemma (36-38) then answer (38-39)",
+     "correction": "Split into challenge and answer steps."
+    },
+    {
+     "fields": [
+      "argumentFlow.step-08",
+      "learning.resolution"
+     ],
+     "lines": "39-41",
+     "checklistItem": "9",
+     "current": "list of differences never stated; unresolved",
+     "source": "Amud physically ends; outcome on next amud not to be stated",
+     "correction": "Amud ends mid-sentence; continues on next amud."
+    },
+    {
+     "fields": [
+      "misconceptions[1].correction"
+     ],
+     "lines": "29-30",
+     "checklistItem": "1",
+     "current": "tattooed immersion",
+     "source": "'שם כתוב על בשרו'",
+     "correction": "Name written on his flesh."
+    },
+    {
+     "fields": [
+      "learning.takeaway"
+     ],
+     "lines": "14-39",
+     "checklistItem": "3",
+     "current": "general lesson about how to read rejections",
+     "source": "Must restate this sugya",
+     "correction": "Restated; type conceptual."
+    },
+    {
+     "fields": [
+      "relatedSugyot[0].reason"
+     ],
+     "lines": "39-41",
+     "checklistItem": "9",
+     "current": "8b continues with the practical ruling for the YK kohein gadol separation calendar",
+     "source": "Next amud's outcome",
+     "correction": "The baraita cut off at the end of 8a continues on 8b."
+    },
+    {
+     "fields": [
+      "relatedSugyot[1].reason"
+     ],
+     "lines": "-",
+     "checklistItem": "9",
+     "current": "6a safek-niddah concern motivates the separation discussed here",
+     "source": "8a does not discuss separation reasons",
+     "correction": "Neutral pointer referencing Rashi's 'לפרישתו'."
+    },
+    {
+     "fields": [
+      "display.title",
+      "display.oneLine",
+      "learning.coreMove",
+      "learning.memoryAnchor",
+      "topicTags"
+     ],
+     "lines": "34-36",
+     "checklistItem": "6",
+     "current": "hazaah inherits tevila's timing-mitzva rule / on its designated day",
+     "source": "Gemara: 'מקשינן הזאה לטבילה'; timing explanation is Rashi",
+     "correction": "Worded as hekesh; timing attributed to Rashi; added tag hekesh-hazaah-letevila, renamed tevila-bizmana to tevila-bizmana-mitzva."
+    }
+   ]
+  }
+ ],
+ "allFieldsChecked": "Every semantic field on the amud was checked: daf summary, all three glossary entries, and for both sugyot display.title/oneLine/shortSummary/whats/hint, learning.learnerQuestion/coreTension/coreMove/resolution/takeaway/reasoningPattern/ahaMoment/learningBlocker/memoryAnchor, every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (7b ids resolve), difficulty, prerequisiteKnowledge. Fields that passed unchanged: s01 title, topicTags, finalRuling, requiresUnderstanding, prerequisiteKnowledge (background-only 7b item allowed since s01 starts at line 1 and continues 7b); s02 hint, learnerQuestion, finalRuling, requiresUnderstanding, misconceptions[0].misconception. lineRange, lines, rashiTranslations, sefariaRefs, conceptRefs, review untouched.",
+ "repairNotes": "File was 2-space indented in HEAD (round-trips exactly with indent=2), not 1-space; kept indent=2 to avoid a whole-file reformat.",
+ "sourceFlags": "None found in Hebrew Gemara or Rashi."
+}

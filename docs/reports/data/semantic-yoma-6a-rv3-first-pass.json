@@ -1,0 +1,543 @@
+{
+ "reviewId": "rv3-first-6a",
+ "reviewerContextId": "rv3-ctx-first-6a-f9dbe2a86679a590",
+ "reviewMode": "FIRST_PASS",
+ "module": "yoma",
+ "daf": "6a",
+ "sourceFirst": true,
+ "method": "Read authoritativeHebrewLines 1-35, the full Hebrew Rashi column of 6a and the last 14 lines of 5b before opening the enrichment; reconstructed the flow; then checked the daf summary, all glossary entries and every field of all three sugyot against the 12-item checklist and field contracts; checked lineRange and sourceRefs against the segment map in learning_data.js; repaired holistically and re-ran validate_source_refs, validate_argument_taxonomy and validate_enrichment_contracts (targets clean).",
+ "independentSourceFlow": [
+  {
+   "lines": "1-2",
+   "speaker": "Gemara for the 'together' view (continuing 5b)",
+   "move": "'Vayachgor oto / vayachgor otam' teaches the High Priest's avnet is not the ordinary priest's avnet (Rashi: his is kilaim per Ex 39, theirs butz)."
+  },
+  {
+   "lines": "2-4",
+   "speaker": "Gemara",
+   "move": "Question to the 'Aaron then sons' view: is it not written 'vechagarta otam avnet'?"
+  },
+  {
+   "lines": "4-5",
+   "speaker": "Gemara for the 'Aaron first' view",
+   "move": "That verse teaches the High Priest's avnet is the ordinary priest's avnet (Rashi: both kilaim)."
+  },
+  {
+   "lines": "6-7",
+   "speaker": "Gemara",
+   "move": "Then why 'vayachgor oto' and 'vayachgor otam'? Learn from it Aaron then sons."
+  },
+  {
+   "lines": "7-8",
+   "speaker": "Gemara",
+   "move": "Can 'at once' be found? (Rashi: Moshe girding five at once) Answer: la tzricha d'akdim (Rashi: one after another in one order, no other garment in between)."
+  },
+  {
+   "lines": "8-11",
+   "speaker": "Gemara",
+   "move": "Mishna 'mafrishin kohen gadol'; why separate? Already answered per R. Yochanan / Reish Lakish (Rashi: milu'im / Sinai); reread: why from his house (Rashi: let his wife come; Parhedrin not sanctified)."
+  },
+  {
+   "lines": "11-15",
+   "speaker": "R. Yehuda ben Beteira (baraita); Gemara",
+   "move": "Lest his wife be found safek niddah and he come upon her; are we dealing with wicked people? Rather lest he come upon her and she then be found safek niddah (Rashi: blood on cloth; seven-day impurity bars him from Temple on YK)."
+  },
+  {
+   "lines": "15-18",
+   "speaker": "Sages before Rav Chisda",
+   "move": "This follows R. Akiva, niddah defiles her bo'el; the Rabbis say she does not."
+  },
+  {
+   "lines": "18-21",
+   "speaker": "Rav Chisda",
+   "move": "Even the Rabbis: they dispute only in 'achar achar'; in a single 'achar' they agree."
+  },
+  {
+   "lines": "21-26",
+   "speaker": "R. Zeira",
+   "move": "Learn from it bo'el niddah is not like niddah, immerses by day; otherwise he immerses at night and next day still needs sunset."
+  },
+  {
+   "lines": "26-28",
+   "speaker": "Rav Shimi of Nehardea",
+   "move": "Even if like niddah, we separate him one hour before sunset (Rashi: eight days before, the bit not counted)."
+  },
+  {
+   "lines": "28-31",
+   "speaker": "Gemara (meitivei, baraita)",
+   "move": "All immersions by day, niddah and yoledet at night: niddah yes, bo'el niddah no! Answer: niddah and whoever comes from an inclusion."
+  },
+  {
+   "lines": "31-34",
+   "speaker": "Gemara (meitivei, baraita)",
+   "move": "Baal keri like sheretz-contact, bo'el niddah like tamei met: about immersion? No, their impurity. Objection: their impurity is explicit; seven-day impurity written of each."
+  },
+  {
+   "lines": "35",
+   "speaker": "Gemara",
+   "move": "'Ela' - amud ends mid-argument; answer on 6b."
+  }
+ ],
+ "dafEndState": "MID_ARGUMENT",
+ "boundaryVerdict": "VERIFIED",
+ "boundaryNotes": "s01 1-6 (avnet, segments l01-l06; 'la tzricha d'akdim' on raw line 8 belongs to segment l06), s02 8-13 (mishna question and R. Yehuda ben Beteira, segments l08-l13), s03 15-35 (Rav Chisda through 'ela', segments l15-l35). Ranges follow the segment-start convention; topic transitions match the source. No lineRange changed.",
+ "dafSummaryVerdict": "REPAIR_REQUIRED",
+ "dafSummaryDefects": [
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "18-21",
+   "checklistItem": 2,
+   "current": "Rabbis 'normally exempt safek niddah' and agree 'when blood is found immediately'",
+   "source": "Rav Chisda: they agree in a single 'achar'; Rashi: within the time to get down and wash, not 'immediately'",
+   "correction": "Reworded to 'single afterward' vs 'afterward of afterward'."
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "21-28",
+   "checklistItem": 10,
+   "current": "R. Zeira 'draws a broader legal conclusion ... proven'; Rav Shimi detail (eight days, count still seven) as Gemara",
+   "source": "R. Zeira's inference is answered by Rav Shimi; eight days is Rashi",
+   "correction": "Stated as inference answered by Rav Shimi; Rashi detail removed or attributed."
+  },
+  {
+   "fields": [
+    "summary"
+   ],
+   "lines": "31-35",
+   "checklistItem": 8,
+   "current": "Second baraita 'deflected ... reopens a new question about what it actually teaches'",
+   "source": "The Gemara objects to its own deflection: their impurity is explicitly written",
+   "correction": "Reworded: deflection challenged, amud ends at 'ela'."
+  }
+ ],
+ "glossaryVerdict": "REPAIR_REQUIRED",
+ "glossaryDefects": [
+  {
+   "fields": [
+    "glossary[bo'el niddah].en",
+    "glossary[tevila ba-yom].en"
+   ],
+   "lines": "21-28",
+   "checklistItem": 10,
+   "current": "R. Zeira 'establishes' daytime immersion",
+   "source": "Rav Shimi answers him; undecided on the amud",
+   "correction": "Inference plus Rav Shimi's answer."
+  },
+  {
+   "fields": [
+    "glossary[safek niddah].en"
+   ],
+   "lines": "18-21",
+   "checklistItem": 6,
+   "current": "'chad achar' = immediately",
+   "source": "Rashi: within the time to get down and wash",
+   "correction": "Attributed to Rashi, 'immediately' removed."
+  },
+  {
+   "fields": [
+    "glossary[he'erev hashemesh].en"
+   ],
+   "lines": "22-25",
+   "checklistItem": 1,
+   "current": "tvul yom, minor impurity, second stage of purification",
+   "source": "Page only: he still requires sunset",
+   "correction": "Reduced to page content."
+  },
+  {
+   "fields": [
+    "glossary[kilaim].en"
+   ],
+   "lines": "1-5",
+   "checklistItem": 9,
+   "current": "normally forbidden (sha'atnez); 'disputed question that drives 5b-6a'",
+   "source": "Rashi: High Priest's belt kilaim; sons' belt linen or kilaim per view",
+   "correction": "Rewritten to Rashi on this amud."
+  }
+ ],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-006a-s01",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine"
+     ],
+     "lines": "1-7",
+     "checklistItem": 2,
+     "current": "if belts differ, simultaneous girding is possible; if same, verses prove sequence",
+     "source": "Each view assigns the other's verse to whether the belts are the same; no such conditional reasoning stated",
+     "correction": "Rewritten."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "argumentFlow[step-01].text",
+      "quizSeeds[0].answer",
+      "misconceptions"
+     ],
+     "lines": "1-8",
+     "checklistItem": 6,
+     "current": "kilaim / plain linen, Exodus 39, five people, Moses dressed all garments then returned, presented as Gemara",
+     "source": "These are Rashi's explanations",
+     "correction": "Worded as Rashi."
+    },
+    {
+     "fields": [
+      "display.whats"
+     ],
+     "lines": "1-8",
+     "checklistItem": 9,
+     "current": "'The 5b belt dispute left two open questions ... 6a resolves both'",
+     "source": "Not on the page",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "display.hint"
+     ],
+     "lines": "1-7",
+     "checklistItem": 5,
+     "current": "'Why is this kind of dual-resolution satisfying halakhically?'",
+     "source": "No such evaluation on the page",
+     "correction": "New question on which verse teaches what."
+    },
+    {
+     "fields": [
+      "argumentFlow[step-03]"
+     ],
+     "lines": "6-7",
+     "checklistItem": 8,
+     "current": "'If belts same, what do the two verses add beyond proving Aaron-before-sons?'",
+     "source": "Gemara: why are the two verses needed? learn Aaron then sons",
+     "correction": "Split into proof step-04 and question step-05."
+    },
+    {
+     "fields": [
+      "argumentFlow[step-04].type",
+      "learning.resolution",
+      "learning.coreMove",
+      "learning.ahaMoment",
+      "learning.learningBlocker",
+      "learning.memoryAnchor",
+      "misconceptions[1]"
+     ],
+     "lines": "1-8",
+     "checklistItem": 3,
+     "current": "material and sequence 'logically coupled', 'single clean binary', 'same material = sequential'",
+     "source": "Page only gives each view's reading of the other's verse",
+     "correction": "Rewritten to restate what each view says."
+    },
+    {
+     "fields": [
+      "learning.takeaway.text",
+      "learning.reasoningPattern.notes"
+     ],
+     "lines": "1-8",
+     "checklistItem": 3,
+     "current": "general rule about how conflicting verses are resolved; 'valid until an external tie-breaker'",
+     "source": "Specific to these belt verses",
+     "correction": "Restated for this sugya; notes now Rashi's tzava'ah/asiyah framing."
+    },
+    {
+     "fields": [
+      "visualizableElements[1].item"
+     ],
+     "lines": "7-8",
+     "checklistItem": 1,
+     "current": "tunic, mitre, robe, ephod, choshen",
+     "source": "Rashi: all Aaron's garments except belt; sons trousers, tunic, turban",
+     "correction": "Corrected per Rashi."
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision stated",
+     "correction": "Empty string."
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "1-8",
+     "checklistItem": 11,
+     "current": "'inauguration'",
+     "source": "Not named on these lines",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "-",
+     "checklistItem": 9,
+     "current": "why Torah forbids kilaim but requires it; tsivui-vs-asiyah diverge for didactic reasons",
+     "source": "Not on the page",
+     "correction": "Removed; kept one background-only 5b item (sugya starts at line 1 and continues 5b)."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-006a-s02",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "learning.coreTension"
+     ],
+     "lines": "11",
+     "checklistItem": 8,
+     "current": "'The chamber is already a sacred space with restrictions'",
+     "source": "Rashi: the Parhedrin chamber was NOT sanctified, therefore the wife could come",
+     "correction": "Corrected and attributed to Rashi."
+    },
+    {
+     "fields": [
+      "learning.takeaway",
+      "learning.ahaMoment",
+      "display.whats",
+      "learning.learningBlocker"
+     ],
+     "lines": "11-15",
+     "checklistItem": 3,
+     "current": "'Jewish law responds to legal state, not awareness'; 'standard legal mechanism'",
+     "source": "Page only rewords the baraita to avoid assuming wicked people",
+     "correction": "Restated as this sugya's rewording; takeaway.type legal_principle -> conceptual (item 11)."
+    },
+    {
+     "fields": [
+      "learning.coreMove",
+      "argumentFlow[step-02].text",
+      "learning.memoryAnchor",
+      "learning.resolution"
+     ],
+     "lines": "11-15",
+     "checklistItem": 9,
+     "current": "seven days before Yom Kippur; retroactive seven-day impurity",
+     "source": "Seven-day separation and retroactivity are not on lines 8-14; Rashi on line 14: impure seven days, barred from Temple on YK",
+     "correction": "Removed or attributed to Rashi on these lines."
+    },
+    {
+     "fields": [
+      "learning.reasoningPattern"
+     ],
+     "lines": "8-15",
+     "checklistItem": 1,
+     "current": "'rabbinic institution ... prophylactic'",
+     "source": "Not stated",
+     "correction": "Replaced with the reread-question/reword-baraita pattern."
+    },
+    {
+     "fields": [
+      "argumentFlow"
+     ],
+     "lines": "8-11",
+     "checklistItem": 9,
+     "current": "step-01 cites l11 but omits the l08 move (question and 'as we said per R. Yochanan / Reish Lakish')",
+     "source": "Lines 8-11",
+     "correction": "Added steps for l08."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "misconceptions[1]",
+      "quizSeeds[1]"
+     ],
+     "lines": "8-11",
+     "checklistItem": 6,
+     "current": "inauguration / Sinai stated as Gemara",
+     "source": "Gemara only names R. Yochanan and Reish Lakish; milu'im/Sinai is Rashi",
+     "correction": "Attributed to Rashi."
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "null",
+     "source": "No decision",
+     "correction": "Empty string."
+    },
+    {
+     "fields": [
+      "topicTags"
+     ],
+     "lines": "8-15",
+     "checklistItem": 11,
+     "current": "'prophylactic-separation','retroactive-impurity'",
+     "source": "Not said in these lines",
+     "correction": "Replaced with 'separation-from-home'."
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "-",
+     "checklistItem": 9,
+     "current": "prophylactic separation as rabbinic tool",
+     "source": "Not on the page",
+     "correction": "Removed."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-006a-s03",
+   "verdict": "REPAIR_REQUIRED",
+   "defects": [
+    {
+     "fields": [
+      "display.oneLine",
+      "learning.coreMove",
+      "argumentFlow[step-04].text",
+      "learning.memoryAnchor"
+     ],
+     "lines": "21-28",
+     "checklistItem": 10,
+     "current": "R. Zeira 'proves' / 'establishes' / 'must'",
+     "source": "Rav Shimi answers 'even if you say...'; undecided on amud",
+     "correction": "Worded as inference answered by Rav Shimi."
+    },
+    {
+     "fields": [
+      "learning.learningBlocker",
+      "misconceptions[1]",
+      "learning.takeaway",
+      "learning.reasoningPattern",
+      "learning.ahaMoment",
+      "display.hint"
+     ],
+     "lines": "21-26",
+     "checklistItem": 3,
+     "current": "'universal rule', 'legal ruling', impossibility proofs in Talmudic reasoning",
+     "source": "Page: an inference about bo'el niddah from this case, then challenged",
+     "correction": "Rewritten; takeaway.type derivation_principle -> open_question (item 11)."
+    },
+    {
+     "fields": [
+      "learning.resolution"
+     ],
+     "lines": "21-26",
+     "checklistItem": 6,
+     "current": "R. Zeira's conclusion: bo'el niddah is like tamei met",
+     "source": "R. Zeira says only 'not like niddah, immerses by day'; tamei met is in the later baraita",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "learning.coreMove"
+     ],
+     "lines": "21-26",
+     "checklistItem": 2,
+     "current": "'Since the halakha does allow him to serve'",
+     "source": "Not stated",
+     "correction": "Removed."
+    },
+    {
+     "fields": [
+      "misconceptions[2]"
+     ],
+     "lines": "26-28",
+     "checklistItem": 8,
+     "current": "Rav Shimi 'accepts R. Zeira's analysis'",
+     "source": "Rav Shimi: even if bo'el niddah is like niddah",
+     "correction": "Corrected."
+    },
+    {
+     "fields": [
+      "display.shortSummary",
+      "display.whats",
+      "argumentFlow[step-05]",
+      "visualizableElements[2]",
+      "glossary"
+     ],
+     "lines": "26-28",
+     "checklistItem": 6,
+     "current": "eight days, count still seven, immersing on erev YK afternoon/evening as Gemara",
+     "source": "Gemara: one hour before sunset; Rashi: eight days, immerses the night of erev YK, its end is his sunset",
+     "correction": "Attributed to Rashi; 'afternoon' corrected."
+    },
+    {
+     "fields": [
+      "display.whats",
+      "argumentFlow[step-02]",
+      "quizSeeds[0]",
+      "misconceptions[0]"
+     ],
+     "lines": "18-21",
+     "checklistItem": 6,
+     "current": "chad achar = immediately / within time to wash, as Gemara",
+     "source": "Rashi's explanation; 'immediately' is a different category in Rashi (otyom)",
+     "correction": "Attributed to Rashi, 'immediately' removed."
+    },
+    {
+     "fields": [
+      "argumentFlow[step-07]",
+      "display.whats"
+     ],
+     "lines": "30-31",
+     "checklistItem": 7,
+     "current": "'everyone whose impurity derives from her status'",
+     "source": "'nidda vechol d'atei merivuya' = whoever comes from an inclusion",
+     "correction": "Quoted closer to the page; step type rejection -> answer (item 11)."
+    },
+    {
+     "fields": [
+      "argumentFlow[step-10]",
+      "display.oneLine",
+      "display.shortSummary",
+      "learning.resolution",
+      "finalRuling"
+     ],
+     "lines": "33-35",
+     "checklistItem": 8,
+     "current": "second baraita 'deflected ... reopens a further question about what it teaches'",
+     "source": "Gemara objects to its own deflection ('their impurity is explicitly written'); amud ends at 'ela'",
+     "correction": "Step-10 type question -> objection (item 11); wording fixed."
+    },
+    {
+     "fields": [
+      "argumentFlow[step-03].type"
+     ],
+     "lines": "21",
+     "checklistItem": 11,
+     "current": "type 'takeaway'",
+     "source": "Inference later answered by Rav Shimi",
+     "correction": "Changed to 'proposal'; step-01 'question' -> 'proposal'."
+    },
+    {
+     "fields": [
+      "finalRuling"
+     ],
+     "lines": "-",
+     "checklistItem": "contract",
+     "current": "narrative summary instead of a decision",
+     "source": "No decision stated (undecided, ends mid-argument)",
+     "correction": "Empty string (item 4)."
+    },
+    {
+     "fields": [
+      "prerequisiteKnowledge"
+     ],
+     "lines": "-",
+     "checklistItem": 9,
+     "current": "'Tvul yom', 'Why impossibility proofs establish universal halakhic rules'",
+     "source": "Not on page",
+     "correction": "Replaced with page/Rashi items."
+    }
+   ]
+  }
+ ],
+ "repairSummary": "Single holistic repair of modules/yoma/assets/learning/yoma/6a.learning.json: daf summary, all 5 glossary entries, and display/learning/argumentFlow/misconceptions/visualizableElements/quizSeeds/finalRuling/topicTags/prerequisiteKnowledge of all three sugyot. lineRange, lines, rashiTranslations, conceptRefs, requiresUnderstanding (yoma-005b-s02 kept, resolves), difficulty unchanged.",
+ "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence, including those that looked fine: daf summary, 5 glossary entries, and for each of the 3 sugyot title, oneLine, shortSummary, whats, hint, all 9 learning fields, every argumentFlow step (type, label, speaker, text, sourceRefs), conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds (questions, answers, distractors), finalRuling, difficulty, topicTags, prerequisiteKnowledge, lineRange.",
+ "sourceFlags": "Possible source issue to flag only: line 34 reads 'האי טומאת שבעה כתיב ביה והאי טומאת שבעה כתיב ביה' (seven-day for both); kept as written. Segment yoma-006a-l30 is anchored at vilna_line 30 though its text 'נדה וכל דאתי מרבוייא' sits on raw line 31 (and l28 text runs onto line 31); coordinate drift in the segment map, not edited."
+}

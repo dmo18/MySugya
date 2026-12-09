@@ -1,0 +1,43 @@
+{
+ "reviewId": "rv3-second2-7b",
+ "reviewerContextId": "rv3-ctx-second2-7b-ff2fbfcc48d53ae4",
+ "daf": "7b",
+ "sourceFirst": true,
+ "method": "Read all 18 authoritative Hebrew Vilna lines of 7b, the Hebrew Rashi column (talmuddev 7b.json rashi), and the tail of 7a for context only; wrote an independent flow and boundary map; only then read the candidate enrichment (packet currentEnrichment, identical in semantic fields to 7b.learning.json) and checked the daf summary, glossary and every field of both sugyot sentence by sentence against the 12-item checklist and field contracts, with special attention to any content that belongs only to 8a. Segment ownership checked from learning_data.js segment he; validate_source_refs.py --daf 7b (15/15 sound), validate_argument_taxonomy.py and validate_enrichment_contracts.py --targets (both clean) were run read-only.",
+ "independentSourceFlow": [
+  "L1-2a: last words of the baraita: it bears only the sin of tumah, which was permitted from its general prohibition in the community (Rashi: 'ha' = from now; it is treated leniently since tumah was permitted for the community; the baraita says 'permitted', so it is heter in the community).",
+  "L2b: this is difficult for Rav Sheshet. Answer: it is a tannaitic dispute.",
+  "L3-6: baraita: R. Shimon - tzitz on or off his forehead effects acceptance (Rashi: the Kohen Gadol's forehead when the tumah occurred); R. Yehuda - only while it is on his forehead.",
+  "L6-8: R. Shimon: the Kohen Gadol on Yom Kippur proves it, the tzitz is not on his forehead and it effects acceptance (Rashi: the inner service, not entered in golden garments).",
+  "L8-10: R. Yehuda: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community (Rashi: all a communal offering, needs no ratzui of tzitz). Mikhlal: R. Shimon holds tumah is dchuya in the community (Rashi: and the tzitz effects acceptance for it; this is the tannaim).",
+  "L11-13: Abaye (Rashi: an independent statement explaining their dispute): broken tzitz - all agree no acceptance; dispute when it hangs on a peg (Rashi: sichta = yated). R. Yehuda: 'al metzach ... v'nasa' (Rashi cites Ex. 28:38); R. Shimon: 'tamid lirtzon lifnei H''.",
+  "L14-15: What is 'tamid'? If always on his forehead, is that possible - must he not go to the restroom, must he not sleep? Rather, it always effects acceptance.",
+  "L15-17: For R. Yehuda too 'tamid' is written? That 'tamid' is that he not divert his attention from it, as Rabba bar Rav Huna said: a person must touch his tefillin every hour, kal vachomer from the tzitz.",
+  "L18: 'u'mah' - the kal vachomer begins and the amud ends; its content and any outcome are on 8a."
+ ],
+ "boundaryVerdict": "VERIFIED. s01 = L1-10 (end of baraita, difficulty for Rav Sheshet, tannai hi, R. Shimon/R. Yehuda baraita, inference of dchuya). s02 = L11-18 (Abaye's localization, the 'tamid' analysis, Rabba bar Rav Huna, break-off at 'u'mah'). Rashi marks Abaye as a separate statement, supporting the break at L11. L18 is owned by s02. sourceRefs resolve correctly (15/15).",
+ "dafSummaryVerdict": "VERIFIED",
+ "dafLevelDefects": [],
+ "perSugya": [
+  {
+   "sugyaId": "yoma-007b-s01",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: lineRange, display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway type and text, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 01-05 (types, labels, speakers, text, sourceRefs), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (yoma-007a-s01 resolves), prerequisiteKnowledge (7a background marked background-only; sugya starts at L1 and continues the 7a argument). All Rashi-derived detail is attributed to Rashi; no 8a content."
+  },
+  {
+   "sugyaId": "yoma-007b-s02",
+   "verdict": "CONFIRMED",
+   "defects": [],
+   "fieldsChecked": "Every field checked: lineRange, display (title, oneLine, shortSummary, whats, hint), learning (all subfields incl. takeaway derivation_principle and reasoningPattern dispute-localization), argumentFlow steps 01-06, topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot (8a link says only that the argument continues), finalRuling (empty, correct), requiresUnderstanding (yoma-007b-s01), prerequisiteKnowledge (sichta = yated attributed to Rashi). Every mention of the kal vachomer stops at 'u'mah' and says it continues on the next amud; no field states its content (one azkara etc.) or outcome from 8a."
+  }
+ ],
+ "advisories": [
+  "rashiTranslations[vilnaLine 18] (protected helper field, not editable in this campaign) glosses the catchword 'אחד' with 8a content: 'the tzitz bears only a single inscribed mention of God's name, the premise opening the kal v'chomer argument to tefillin that continues on 8a'. The Hebrew Rashi on 7b is only the single word 'אחד'. This is out-of-range (item 9 analog) in a protected layer; recommend a separate Rashi-translation correction task to reduce it to a cut-off-catchword note.",
+  "Summary, s01 shortSummary and s01 argumentFlow step-01 label say the baraita was 'begun on 7a'. Accepted as a structural continuity statement (the mirror of 'continues on the next amud'), and Rashi on 7b ('קתני מיהא') shows L1 is a baraita; it states no 7a content.",
+  "s01 relatedSugyot[0].reason says Rav Sheshet's dchuya position is discussed on 7a; navigation field, consistent with 7b L2 and the 7a tail.",
+  "s02 argumentFlow step-03 cites vilnaLine 14 / yoma-007b-l13 for 'אלא תמיד מרצה הוא', which physically sits on Vilna line 15; segment l13 owns that clause and Vilna 15 would resolve to l15, so the coordinate is the correct convention. Similarly s02 step-01 R. Yehuda's verse is physically on Vilna 13 but owned by segment l11.",
+  "s02 display.whats calls not diverting attention 'the basis Rabba bar Rav Huna uses' for tefillin; supported by 7b's 'כדרבה בר רב הונא' plus 'קל וחומר מציץ' without needing 8a, so not rejected.",
+  "conceptRefs values 'YK-service' and 'kal-v'chomer' are not lowercase-hyphen slugs; conceptRefs is a reserved field outside the topicTags contract, so not rejected."
+ ]
+}
