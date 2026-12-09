@@ -698,8 +698,8 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
   const titleIsFallback = !display.title;
   const title    = display.title  || deriveFallbackTitle(display, learning);
 
-  // Aggregate narrative quiz questions (stories)
-  const narrativeQuizzes = useMemo(() => {
+  // Review questions (quizSeeds) with an answer the reader reveals.
+  const quizItems = useMemo(() => {
     return (sugya.quizSeeds || []).filter(q => q.question && q.answer);
   }, [sugya.quizSeeds]);
 
@@ -827,21 +827,18 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
               <p>{sugya.nusach[tweaks.nusach]}</p>
             </Chip>
           )}
-          {narrativeQuizzes.length > 0 && (
+          {quizItems.length > 0 && (
             <Chip
               open={storiesOpen}
               onToggle={() => setStoriesOpen(v => !v)}
-              label="Stories" labelHe="סִפּוּרִים"
-              kind="Narrative Questions"
+              label="Quiz" labelHe="חֲזָרָה"
+              kind="Check yourself"
             >
-              <div className="stories-list">
-                {narrativeQuizzes.map((q, i) => (
-                  <div key={i} className="story-item">
-                    <p className="story-q"><strong>Q:</strong> {q.question}</p>
-                    <p className="story-a"><strong>A:</strong> {q.answer}</p>
-                  </div>
+              <ol className="stories-list quiz-list">
+                {quizItems.map((q, i) => (
+                  <QuizItem key={sugya.id + "-q" + i} q={q} />
                 ))}
-              </div>
+              </ol>
             </Chip>
           )}
           {visualScenes.length > 0 && (
@@ -869,6 +866,22 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
   );
 }
 
+
+function QuizItem({ q }) {
+  const [shown, setShown] = useState(false);
+  return (
+    <li className="story-item quiz-item">
+      <p className="story-q"><strong>Q:</strong> {q.question}</p>
+      {shown ? (
+        <p className="story-a"><strong>A:</strong> {q.answer}</p>
+      ) : (
+        <button type="button" className="quiz-reveal" onClick={() => setShown(true)}>
+          Show answer
+        </button>
+      )}
+    </li>
+  );
+}
 
 // =============================================================================
 // GLOSSARY

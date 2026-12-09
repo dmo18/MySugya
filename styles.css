@@ -1205,6 +1205,24 @@ body::before {
   font-weight: 600;
 }
 
+.quiz-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.quiz-reveal {
+  margin-top: 6px;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg-card);
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--accent);
+  cursor: pointer;
+}
+
 .scene-desc {
   margin: 0;
   font-style: italic;

@@ -108,3 +108,21 @@ test.describe('Shared sugya links', () => {
     })).toBe(true);
   });
 });
+
+test.describe('Quiz', () => {
+  test('each sugya quiz lists its questions and reveals answers on request', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    const quiz = await page.evaluate(() => DAF_CONTENT['2a'].sugyot[0].quizSeeds);
+    expect(quiz.length).toBeGreaterThan(0);
+    const sugya = page.locator('article.sugya').first();
+    await sugya.getByRole('button', { name: /quiz/i }).click();
+    await expect(sugya.locator('.quiz-item')).toHaveCount(quiz.length);
+    await expect(sugya.locator('.story-a')).toHaveCount(0);
+    await expect(sugya.locator('.quiz-item .story-q').first()).toContainText(quiz[0].question);
+    await sugya.locator('.quiz-reveal').first().click();
+    await expect(sugya.locator('.quiz-item .story-a').first()).toContainText(quiz[0].answer);
+    await expect(page.getByText('Stories')).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+});
