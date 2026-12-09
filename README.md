@@ -400,6 +400,10 @@ python3 scripts/validate_sefaria.py
 
 ## License and Attribution
 
+Copyright (c) dmo18. All rights reserved. The MySugya application code, tooling, and authored learning content may not be copied, modified, or redistributed without the owner's written permission.
+
+This notice covers only the project's own work. The source texts below keep their own terms.
+
 The Babylonian Talmud, Vilna edition, and Rashi commentary are public domain. The William Davidson English translation is by Koren Publishers and is used via Sefaria's non-commercial educational API for educational use.
 
 See `SOURCES.md` for complete attribution.

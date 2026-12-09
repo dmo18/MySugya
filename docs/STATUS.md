@@ -92,6 +92,7 @@ record converged.
 | 2a topic 6 keeps its line range (ends at line 38) | 136 daf leave trailing lines unowned; a one-daf change would break that convention |
 | Nothing beyond the page | Owner decision, 2026-11-19 |
 | Up to 4 repair rounds per daf while improving | Owner decision, 2026-11-19 |
+| Code license: all rights reserved (notice in README) | Owner decision, 2026-12-09 |
 
 ## Known issues
 
