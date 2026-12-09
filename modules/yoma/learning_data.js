@@ -21206,7 +21206,7 @@ const DAF_CONTENT = {
   "10a": {
     canonicalRef: "Yoma 10a",
     daf: "10a",
-    summary: "10a completes 9b's cutoff (Yefet is enlarged, but the Shechina dwells only in Shem's tents), then identifies the nations of Genesis 10 with contemporary peoples, establishing that Persia (Tiras) descends from Yefet, before homiletically interpreting the names of the giants the spies saw. It then debates whether Rome or Persia falls first: two proofs favor Rome falling to Persia, but Rav dissents that Persia will fall to Rome instead. Rav gives two alternative answers to the objection that builders would fall to destroyers: it is the King's decree, or Persia also destroys synagogues. A baraita confirms Rav's view with both reasons and connects it to Mashiach's arrival after Rome's nine-month global reign. The daf closes with the Parhedrin chamber's exceptional mezuza: R. Yehuda holds it was a special decree, not a genuine dwelling requirement, since his own principle (a 'house' must serve both summer and winter) would otherwise exempt it; Rava explains this principle and Abaye raises two challenges to it. The second remains unresolved as the daf ends with the complete word 'perhaps' in the middle of the argument, continuing on 10b.",
+    summary: "10a opens with the end of a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. The Gemara asks how we know the Persians descend from Yefet and answers with the verse listing Yefet's sons; it identifies each name, records a dispute over Tiras (Beit Trayki or Persia), and cites Rav Yosef's teaching that Tiras is Persia. Further names from the same chapter are identified (Sakistan, Bavel, Erech, Akkad, Kalneh, Asshur, Nineveh, Rechovot Ir, Kalach, Resen), with Nineveh shown to be 'the great city' from the verse 'and Nineveh was a great city', and the names Achiman, Sheshai and Talmai, the children of the Anak, are expounded. The Gemara then turns to who will fall to whom: R. Yehoshua ben Levi in Rabbi's name, and R. Yehuda beRabbi Ilai by a kal vachomer from the two Temples, say Rome will fall to Persia, while Rav says Persia will fall to Rome. To the objection that builders would fall to destroyers Rav answers that it is the King's decree, or, in another version, that they too destroy synagogues; a baraita states both reasons, and the Gemara cites Rav Yehuda in Rav's name that the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months. Finally a baraita says no Temple chamber had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest; R. Yehuda objects that other chambers had residences without a mezuza and says it was a decree. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house; Abaye challenges him from the verse about the winter house and summer house (answered) and from R. Yehuda's ruling on the festival sukkah, and the amud ends on the word 'perhaps' in the middle of the response, continuing on 10b.",
     sugyot: [
       {
         id: "yoma-010a-s01",
@@ -21221,28 +21221,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Identifying the nations of Genesis 10; the giants' names interpreted",
-          oneLine: "The Gemara maps the nations listed in Genesis 10 to known contemporary peoples, establishing that Persia descends from Yefet, then homiletically interprets the names of the giants seen by the spies.",
-          shortSummary: "Completing 9b's cutoff: even though Genesis 9:27 says God will enlarge Yefet, the Divine Presence dwells only in the tents of Shem - the Persians merited building the Second Temple, but the Shechina rested fully only in the First Temple, built by Shlomo of Shem's line. The Gemara then asks how we know the Persians descend from Yefet, and identifies each nation in Genesis 10 with a contemporary counterpart: Gomer is Germania, Magog is Kandia, Madai is Macedonia, Yavan is literally Greece, Tuval is Beit Unyaki, Meshech is Musya, and Tiras is Persia (the last identification is also taught by Rav Yosef). The passage continues with further place names from the Table of Nations; Rav Yosef specifically identifies Sakistan and Asshur as Silek, while the Gemara identifies Bavel, Erech, Akkad, Kalneh, Nineveh, Rechovot Ir, Kalach, and Resen and confirms Nineveh as 'the great city' via the verse in Jonah. Finally, a baraita homiletically interprets the names of the giants the spies saw (Achiman, Sheshai, Talmai) - as descriptions of their destructive/skilled traits, and alternatively as the names of cities they built - and 'yelidei ha'anak' as meaning they were so tall they seemed to embrace the sun.",
-          whats: "The Gemara's nation-identification exercise is applied biblical hermeneutics: matching archaic biblical names to known political entities of the Rabbinic period, preparing the ground for the Rome-Persia eschatological discussion that follows. The giants' names, interpreted at the end of this same name-identification exercise, receive the same homiletical treatment - the tanna, already expounding names, includes this one too (per Rashi).",
-          hint: "Why does it matter that Persia descends from Yefet, and why does the Gemara pause its genealogy to reinterpret the giants' names from the spies' report?"
+          oneLine: "After closing a statement about Yefet and the tents of Shem, the Gemara shows that the Persians descend from Yefet by identifying the names in Yefet's line, cites further identifications from the same chapter, and expounds the names Achiman, Sheshai and Talmai, the children of the Anak.",
+          shortSummary: "Line 1 ends a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi explains: although the Persians merited to build the Second Temple, the Shechina rests only in the First Temple, which Shlomo, from the seed of Shem, built. The Gemara asks how we know the Persians descend from Yefet and cites the verse listing Yefet's sons: Gomer, Magog, Madai, Yavan, Tuval, Meshech and Tiras. Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Mysia. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia; Rav Yosef taught that Tiras is Persia. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa; Asshur is Silek. Bavel is as it sounds, Erech is Orichut, Akkad is Baskar, Kalneh is Nufar Ninfi; Nineveh is as it sounds, Rechovot Ir is Perat of Meishan, Kalach is Perat of Borsif, and Resen is Ktesifon. Whether Nineveh or Resen is 'the great city' is settled by the verse 'and Nineveh was a great city to God, a walk of three days': it is Nineveh. Finally, on 'and there were Achiman, Sheshai and Talmai, the children of the Anak', it was taught: Achiman was the most skilled of the brothers, Sheshai made the land like pits, Talmai made the land into furrows; Achiman built Anat, Sheshai built Alush, Talmai built Talbush (the printed text marks this as 'another explanation', words Rashi says should not be read); 'children of the Anak' means they wore the sun as a necklace with their height. Rashi explains that this verse is cited because the tanna was already expounding names.",
+          whats: "The Gemara answers its question about the Persians' descent from Yefet by matching each name in Yefet's line to a known people or place, and it carries the same treatment through further names in the chapter. Per Rashi, the giants' names are included because the tanna was already expounding names.",
+          hint: "How does the Gemara show that the Persians descend from Yefet, and why, according to Rashi, does it also expound the names Achiman, Sheshai and Talmai?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara need to identify which nations are which, and why does it end with a reinterpretation of the giants' names?",
-          coreTension: "Genesis 9:27 says 'God will enlarge Yefet and he will dwell in Shem's tents' - but if Yefet is enlarged, why does the Shechina dwell in Shem's tents rather than Yefet's? The Gemara resolves this first, then needs to establish which nations actually descend from Yefet, since that lineage will drive the eschatological prophecy about Rome and Persia that follows.",
-          coreMove: "The Gemara uses the nation-list in Genesis 10 as a lookup table, identifying each name with a known nation - Rav Yosef's identification of Tiras with Persia is the linchpin for the eschatological argument that follows. Having established the pattern of decoding archaic names, the Gemara (per Rashi) extends the same method to the giants' names in the spies' report, since the tanna is already in the business of expounding names.",
-          resolution: "The Shechina-in-Shem's-tents point is resolved; the identifications are accepted as received tradition, establishing that Persia descends from Yefet. The giants' names are given two homiletical readings (destructive/skilled traits; cities they built) before the Gemara turns to the Rome-Persia prophecy.",
+          learnerQuestion: "How do the names in Yefet's line show that the Persians descend from Yefet, and why does the passage go on to expound the names of the children of the Anak?",
+          coreTension: "Line 1 says that even though God enlarges Yefet, the Shechina rests only in the tents of Shem, and the Gemara then asks how we know the Persians come from Yefet at all. The verse lists Yefet's sons but does not name Persia, and the identification of Tiras is itself disputed: one view says Beit Trayki, the other says Persia.",
+          coreMove: "The Gemara answers through identification: it cites the verse listing Yefet's sons and identifies each name, and Rav Yosef's teaching that Tiras is Persia places the Persians in Yefet's line. The same method continues through further names in the chapter, and, per Rashi, the tanna includes the names Achiman, Sheshai and Talmai because he was already expounding names.",
+          resolution: "Through Rav Yosef's teaching that Tiras is Persia, the Persians are placed among Yefet's sons, though R. Simai (or R. Simon) and the Rabbis disagree on Tiras. Nineveh is shown from the verse 'and Nineveh was a great city' to be 'the great city'. The giants' names receive expositions of their traits and of the cities they built.",
           takeaway: {
             type: "derivation_principle",
-            text: "Identifying Tiras as Persia supplies the lineage needed for the Rome-Persia teaching that follows; the significance demonstrated here belongs specifically to that identification, not automatically to every name in the list."
+            text: "The Persians are shown to descend from Yefet by the verse listing Yefet's sons together with the identification of Tiras as Persia, which Rav Yosef taught and one side of the dispute over Tiras holds."
           },
           reasoningPattern: {
             id: "biblical-identification",
             category: "aggadic-hermeneutics",
-            notes: "Maps archaic biblical names to contemporary nations; Tiras=Persia specifically supplies the lineage used in the prophecy discussion that follows"
+            notes: "Maps names from the verses to known peoples and places; the Tiras-Persia identification answers the question of how the Persians descend from Yefet."
           },
-          ahaMoment: "The Tiras-Persia identification is not trivia: it supplies the specific lineage used in the Rome-Persia discussion that follows. The giants' names get the same treatment simply because the tanna is already in 'name decoding' mode.",
-          learningBlocker: "Students may not see why ancient nation names matter or why the Gemara spends time on this. The connection to eschatology is the key - this is groundwork for the Rome-Persia debate.",
-          memoryAnchor: "Tiras equals Persia: the identification needed for the ensuing 'youngest brother' proof that Rome falls to Persia. Achiman, Sheshai, Talmai: their names describe either their destructive traits or the cities they built - included here because the tanna was already expounding names."
+          ahaMoment: "The verse never says 'Persia'; the answer to how the Persians come from Yefet rests entirely on the identification of one name, Tiras, and that identification is disputed between R. Simai (or R. Simon) and the Rabbis, with Rav Yosef's teaching stating that Tiras is Persia.",
+          learningBlocker: "Students may read the list as undisputed. On Tiras, the very name that answers the question, R. Simai (or R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia; Rav Yosef taught that it is Persia.",
+          memoryAnchor: "Tiras equals Persia (Rav Yosef), so the Persians are from Yefet. Achiman, Sheshai, Talmai: names expounded as their traits and as the cities they built, included, per Rashi, because the tanna was already expounding names."
         },
         lines: [
           { id: "yoma-010a-l01", kind: "gemara", he: "אַף עַל גַּב דְּ״יַפְתְּ אֱלֹהִים לְיֶפֶת״ — אֵין הַשְּׁכִינָה\nשׁוֹרָה אֶלָּא בְּאׇהֳלֵי שֵׁם.",
@@ -21267,16 +21267,16 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "answer",
-            label: "Yefet is enlarged, but the Shechina dwells only in Shem's tents",
+            type: "statement",
+            label: "Yefet is enlarged, but the Shechina rests only in the tents of Shem",
             speaker: "Gemara",
-            text: "Even though Genesis 9:27 says God will enlarge Yefet, the Divine Presence dwells only in the tents of Shem: though the Persians (Yefet's descendants) merited building the Second Temple, the Shechina rested fully only in the First Temple, built by Shlomo of Shem's line.",
+            text: "The amud opens with the end of a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi explains that although the Persians merited to build the Second Temple, the Shechina rests only in the First Temple, which Shlomo, from the seed of Shem, built.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l01",
                 vilnaLine: 1,
-                note: "Resolving Genesis 9:27: Yefet enlarged, but Shechina in Shem's tents"
+                note: "Yefet enlarged, but the Shechina rests only in the tents of Shem"
               }
             ]
           },
@@ -21285,7 +21285,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "How do we know the Persians descend from Yefet?",
             speaker: "Gemara",
-            text: "The Gemara asks how we know the Persians descend from Yefet, citing Genesis 10:2's list of Yefet's sons: Gomer, Magog, Madai, Yavan, Tuval, Meshech, and Tiras.",
+            text: "The Gemara asks how we know the Persians descend from Yefet, and answers with the verse listing Yefet's sons: Gomer, Magog, Madai, Yavan, Tuval, Meshech, and Tiras.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21300,7 +21300,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Nation identifications: Tiras is Persia",
             speaker: "Gemara, concluding with a teaching of Rav Yosef",
-            text: "The Gemara identifies each name with a contemporary nation: Gomer is Germania, Magog is Kandia, Madai is Macedonia, Yavan is literally Greece, Tuval is Beit Unyaki, Meshech is Musya. Tiras is disputed by R. Simai (or R. Simon) and the Rabbis; Rav Yosef then teaches: Tiras is Persia.",
+            text: "Each name is identified: Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Mysia. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia. Rav Yosef taught: Tiras is Persia.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21315,7 +21315,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Further place-name identifications from the Table of Nations",
             speaker: "Gemara, including teachings of Rav Yosef",
-            text: "The Gemara continues identifying place names from Genesis 10. Rav Yosef teaches the Sakistan identification and Asshur as Silek; the passage also identifies Bavel, Erech, Akkad, Kalneh, Nineveh, Rechovot Ir, Kalach, and Resen. The Gemara confirms via the verse in Jonah that Nineveh, not Resen, is 'the great city.'",
+            text: "The identifications continue through the chapter. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa; Asshur is Silek. Bavel, Erech, Akkad, Kalneh, Nineveh, Rechovot Ir, Kalach and Resen are identified, and the verse 'and Nineveh was a great city to God, a walk of three days' shows that Nineveh, not Resen, is 'the great city'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21340,15 +21340,15 @@ const DAF_CONTENT = {
           {
             id: "step-05",
             type: "conclusion",
-            label: "Persia is from Yefet",
+            label: "The Persians are from Yefet",
             speaker: "Gemara",
-            text: "Since Tiras is Persia and Tiras is a son of Yefet, Persia falls under the Yefet prophecy.",
+            text: "With Rav Yosef's teaching that Tiras is Persia, and Tiras listed among Yefet's sons, the question is answered: the Persians descend from Yefet. The Gemara does not restate this; it follows from the verse and the identification.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l02",
                 vilnaLine: 9,
-                note: "Establishing Persia's lineage from Yefet"
+                note: "Rav Yosef's Tiras-Persia identification answers the question"
               }
             ]
           },
@@ -21357,7 +21357,7 @@ const DAF_CONTENT = {
             type: "exposition",
             label: "The giants' names interpreted homiletically",
             speaker: "Baraita",
-            text: "A baraita takes up the spies' report of the giants (Numbers 13:22: 'and there were Achiman, Sheshai, and Talmai, children of the giant'): Achiman was the most skilled among his brothers, Sheshai made the ground like pits with his steps, Talmai made the ground into furrows. Alternatively: Achiman built [the city] Anat, Sheshai built Alush, Talmai built Talbush. 'Children of the giant' means they seemed tall enough to wear the sun as a necklace.",
+            text: "It was taught on 'and there were Achiman, Sheshai and Talmai, the children of the Anak': Achiman was the most skilled of the brothers, Sheshai made the land like pits, Talmai made the land into furrows. Achiman built Anat, Sheshai built Alush, Talmai built Talbush (the printed text marks this as 'another explanation'; Rashi says those words should not be read). 'Children of the Anak' means they wore the sun as a necklace with their height.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21371,25 +21371,23 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Genesis 9-10 and the Table of Nations",
-          "The association of Rome with Esau/Edom in Rabbinic thought",
-          "How biblical prophecy is understood to apply to contemporary events"
+          "Background only, from the previous amud (9b): R. Yochanan's statement that even if all had gone up in the days of Ezra the Shechina would not have rested in the Second Temple, citing 'God will enlarge Yefet, and he shall dwell in the tents of Shem'; line 1 completes that statement."
         ],
         misconceptions: [
           {
-            misconception: "The Gemara is doing historical geography for its own sake.",
-            correction: "The passage preserves a broader set of received identifications, but the Tiras-Persia identification has the demonstrated immediate role: it sets up the Rome-Persia discussion that follows."
+            misconception: "The Gemara states without dispute that Tiras is Persia.",
+            correction: "R. Simai (some say R. Simon) and the Rabbis disagree about Tiras: one says Beit Trayki and one says Persia. The Gemara then cites Rav Yosef's teaching that Tiras is Persia."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Family tree: Yefet -> Tiras -> Persia, the identification needed for the ensuing 'youngest brother' proof that Rome falls to Persia.",
+            item: "Lineage: Yefet's sons as listed in the verse, with Tiras identified as Persia by Rav Yosef, answering how the Persians descend from Yefet.",
             type: "sequence",
             label: "Yefet-Tiras-Persia lineage"
           },
           {
-            item: "The giants Achiman, Sheshai, and Talmai, each name given a homiletical meaning describing either their destructive traits or the cities they built.",
+            item: "The names Achiman, Sheshai and Talmai, each expounded as a trait (most skilled, making pits, making furrows) and as the city each built (Anat, Alush, Talbush).",
             type: "text",
             label: "The giants' names decoded"
           }
@@ -21410,10 +21408,9 @@ const DAF_CONTENT = {
         topicTags: [
           "aggadah",
           "nations",
-          "eschatology",
+          "persia",
           "genesis-10",
-          "giants",
-          "spies"
+          "giants"
         ],
         review: "ai_generated"
       },
@@ -21429,20 +21426,20 @@ const DAF_CONTENT = {
           endVilnaLine: 41
         },
         display: {
-          title: "Rome and Persia: two proofs for Persia, Rav dissents, and Mashiach’s timeline",
-          oneLine: "Two proofs are offered that Rome will fall to Persia; Rav dissents that Persia will instead fall to Rome, since Persia destroys synagogues, and a baraita confirms this with a further reason tied to Mashiach's arrival.",
-          shortSummary: "R. Yehoshua ben Levi, in the name of Rabbi: Rome is destined to fall to Persia, proven from Jeremiah 49:20 ('the little ones of the flock shall drag them away'). Rabba bar Ulla challenges: how do we know 'tze'irei hatzon' (the little ones of the flock) means Persia rather than Greece (both are candidates per Daniel 8:20-21)? The objection is dismissed by one of the Rabbis: 'tze'irei' means 'youngest brother' - fitting Persia, since Tiras (Persia) is listed last among Yefet's sons. Separately, Rabbah bar bar Chana in R. Yochanan's name, in R. Yehuda beRabi Ilai's name, gives a second proof via kal vachomer: the First Temple, built by Shem's descendants and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple, built by the Persians and destroyed by the Romans, should likewise see the Romans fall to the Persians. Rav dissents: Persia will instead fall to Rome. Rav Kahana and Rav Assi object - would builders fall to destroyers? Rav answers it is a royal decree; some say he answered that Persia too destroys synagogues. A baraita confirms Rav's view with both reasons (Persia destroys synagogues; it is a royal decree that builders fall to destroyers), tying this to Rav Yehuda's teaching in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads through the entire world for nine months, per Micah 5:2.",
-          whats: "This is one of the Gemara's most explicit eschatological passages. Two teachings say Persia defeats Rome, on two independent grounds: a verse and a kal vachomer. Rav states the opposite: Rome defeats Persia. When Rav Kahana and Rav Assi object that this would make the Second Temple's builders fall to its destroyers, Rav gives two alternative answers: it is the King's decree, or Persia also destroys synagogues. A baraita confirms Rav's view and states both reasons.",
+          title: "Rome and Persia: two sources for Persia, Rav dissents, and the son of David",
+          oneLine: "R. Yehoshua ben Levi in Rabbi's name and R. Yehuda beRabbi Ilai say Rome will fall to Persia; Rav says Persia will fall to Rome, answering the builders-and-destroyers objection with the King's decree (or, in another version, that they too destroy synagogues), and a baraita states both reasons.",
+          shortSummary: "R. Yehoshua ben Levi said in the name of Rabbi: Rome will fall to Persia, as the verse says 'surely the youngest of the flock shall drag them' (Jeremiah 49:20). Rabba bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia'? Say instead Greece, as it is written 'and the goat is the king of Greece'. When Rav Chaviva bar Surmaki went up, he said this before a certain sage, who answered: one who does not know how to explain verses raises a refutation against Rabbi! 'The youngest of the flock' means the youngest of his brothers, as Rav Yosef taught: Tiras is Persia. Rabbah bar bar Chana, in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai, says Rome will fall to Persia by a kal vachomer: the First Temple, built by the sons of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple was built by the Persians and destroyed by the Romans, so all the more should the Romans fall to the Persians. Rav says Persia will fall to Rome. Rav Kahana and Rav Assi ask: builders into the hands of destroyers? He answers: yes, it is the King's decree; some say he answered that they too destroy synagogues. A baraita likewise says Persia will fall to Rome, first because they destroy synagogues, and also because it is the King's decree that builders fall to destroyers. The Gemara cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months, as it says 'therefore He will give them up until the time that she who bears has borne; then the rest of his brothers shall return with the children of Israel' (Micah 5:2).",
+          whats: "Two teachings say Persia will defeat Rome, on two separate grounds: a verse and a kal vachomer. Rav states the opposite: Rome will defeat Persia. When Rav Kahana and Rav Assi object that builders would then fall to destroyers, Rav answers that it is the King's decree, or, in another version, that they too destroy synagogues. A baraita agrees with Rav and states both reasons.",
           hint: "Two proofs say Rome falls to Persia; Rav says the opposite. How do Rav's two alternative answers, and the baraita that combines them, answer the objection that builders would fall to destroyers?"
         },
         learning: {
           learnerQuestion: "Two proofs say Rome falls to Persia. What is Rav's counter-argument, and how does the baraita confirm it?",
           coreTension: "The Jeremiah-verse proof (with its own internal challenge and resolution about 'tze'irei hatzon') and R. Yehuda beRabi Ilai's kal vachomer both point to Rome falling to Persia. Rav states the opposite conclusion. Rav Kahana and Rav Assi therefore challenge him: how could Persia, which built the Second Temple, fall to Rome, which destroyed it?",
           coreMove: "Rav answers the challenge in two alternative versions: yes, the builders will fall to the destroyers because it is the King's decree; or the Persians are not simply builders, because they too destroy synagogues. The baraita then confirms Rav's conclusion and presents both reasons together.",
-          resolution: "The Gemara records two teachings that Rome falls to Persia, followed by Rav's contrary teaching that Persia falls to Rome and a baraita confirming Rav. The baraita closes with Rav Yehuda's teaching in Rav's name: the son of David will not come until Rome's wicked kingdom spreads through the whole world for nine months.",
+          resolution: "The Gemara records two teachings that Rome will fall to Persia, followed by Rav's contrary teaching that Persia will fall to Rome and a baraita agreeing with Rav. The Gemara then cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months.",
           takeaway: {
             type: "conceptual",
-            text: "A theological decree can override an apparent historical-moral pattern, while a nation's later conduct can also undermine the premise that it should still be treated only as a builder."
+            text: "Rav holds that Persia, which built the Second Temple, will fall to Rome, which destroyed it: either because it is the King's decree that builders fall to destroyers or, in another version, because the Persians too destroy synagogues; a baraita states both reasons."
           },
           reasoningPattern: {
             id: "builders-fall-to-destroyers",
@@ -21451,7 +21448,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "Rav's two answers are alternatives, not one reapplied principle: either the outcome is simply the King's decree, or Persia's destruction of synagogues defeats the objection's description of Persia as merely a builder.",
           learningBlocker: "Students may merge Rav's two transmitted answers into a single principle. The Gemara presents them as alternatives, while the baraita later states both reasons together.",
-          memoryAnchor: "Two proofs for Rome falling to Persia: Jeremiah's 'tze'irei hatzon' (youngest brother = Tiras = Persia), and R. Yehuda beRabi Ilai's kal vachomer. Rav says Persia falls to Rome; his alternatives are the King's decree or Persia's destruction of synagogues. The baraita gives both and then states Rome's nine-month global reign before Mashiach (Micah 5:2)."
+          memoryAnchor: "Two sources for Rome falling to Persia: 'the youngest of the flock' (the youngest of his brothers, Tiras, which is Persia) and R. Yehuda beRabbi Ilai's kal vachomer from the two Temples. Rav: Persia falls to Rome, by the King's decree or because they too destroy synagogues. The baraita gives both; then Rav Yehuda in Rav's name: Rome spreads over the whole world for nine months before the son of David comes (Micah 5:2)."
         },
         lines: [
           { id: "yoma-010a-l28", kind: "gemara", he: "אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי\nאָמַר רַבִּי: עֲתִידָה רוֹמִי שֶׁתִּפּוֹל בְּיַד פָּרַס, שֶׁנֶּאֱמַר: ״לָכֵן שִׁמְעוּ עֲצַת ה׳ אֲשֶׁר יָעַץ (עַל) אֱדוֹם וּמַחְשְׁבוֹתָיו\nאֲשֶׁר חָשַׁב (עַל) יוֹשְׁבֵי תֵימָן אִם לֹא יִסְחָבוּם צְעִירֵי הַצֹּאן אִם לֹא יַשִּׁים עֲלֵיהֶם נְוֵהֶם״.",
@@ -21477,9 +21474,9 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "proof",
-            label: "First proof: Rome falls to Persia, from Jeremiah's 'tze'irei hatzon'",
+            label: "First source: Rome falls to Persia, from 'the youngest of the flock'",
             speaker: "R. Yehoshua ben Levi in the name of Rabbi",
-            text: "Rome is destined to fall into the hands of Persia, proven from Jeremiah 49:20: 'surely the little ones of the flock (tze'irei hatzon) shall drag them away.'",
+            text: "R. Yehoshua ben Levi says in the name of Rabbi: Rome will fall into the hands of Persia, as the verse says: 'surely the youngest of the flock (tze'irei hatzon) shall drag them' (Jeremiah 49:20).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21494,7 +21491,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Challenge: does 'tze'irei hatzon' mean Persia or Greece?",
             speaker: "Rabba bar Ulla",
-            text: "Rabba bar Ulla challenges: what indicates that 'tze'irei hatzon' means Persia? Daniel 8:20 identifies the two-horned ram as the kings of Media and Persia. But it could mean Greece instead, per Daniel 8:21, which identifies the shaggy goat as the king of Greece.",
+            text: "Rabba bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia' (Daniel 8:20)? Say Greece instead, as it is written 'and the goat is the king of Greece' (Daniel 8:21).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21507,15 +21504,15 @@ const DAF_CONTENT = {
           {
             id: "step-03",
             type: "answer",
-            label: "Resolution: 'tze'irei' means the youngest brother, fitting Tiras/Persia",
-            speaker: "one of the Rabbis (correcting Rav Chaviva bar Surmaki)",
-            text: "When Rav Chaviva bar Surmaki raised this objection before one of the Rabbis, he was told: one who does not know how to interpret verses should not raise objections to Rabbi. 'Tze'irei hatzon' means 'the youngest of his brothers' - fitting Persia, since Rav Yosef's teaching lists Tiras (Persia) last among Yefet's sons.",
+            label: "Answer: 'the youngest' means the youngest of his brothers, Tiras, which is Persia",
+            speaker: "a certain sage, answering Rav Chaviva bar Surmaki",
+            text: "When Rav Chaviva bar Surmaki went up, he said this objection before a certain sage, who answered: one who does not know how to explain verses raises a refutation against Rabbi! 'The youngest of the flock' means the youngest of his brothers, as Rav Yosef taught: Tiras is Persia.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l32",
                 vilnaLine: 32,
-                note: "Resolution: youngest brother reading fits Tiras/Persia"
+                note: "Answer: the youngest of his brothers, per Rav Yosef's Tiras-Persia teaching"
               }
             ]
           },
@@ -21524,7 +21521,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Second proof: kal vachomer from the two Temples",
             speaker: "Rabbah bar bar Chana in R. Yochanan's name, in the name of R. Yehuda beRabi Ilai",
-            text: "Rome is destined to fall to Persia, by a kal vachomer: the First Temple, built by the descendants of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple, built by the Persians and destroyed by the Romans, should likewise see the Romans fall to the Persians.",
+            text: "Rabbah bar bar Chana, in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai: Rome will fall to Persia, by a kal vachomer. The First Temple, built by the sons of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple was built by the Persians and destroyed by the Romans, so all the more should the Romans fall to the Persians.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21552,15 +21549,30 @@ const DAF_CONTENT = {
           {
             id: "step-06",
             type: "proof",
-            label: "Baraita confirms Rav's view; Mashiach's nine-month timeline",
+            label: "Baraita agrees with Rav, giving both reasons",
             speaker: "Baraita",
-            text: "A baraita confirms: Persia is destined to fall to Rome, for two reasons - Persia destroys synagogues, and it is a royal decree that builders fall to destroyers. This ties to Rav Yehuda's teaching in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads through the entire world for nine months, per Micah 5:2.",
+            text: "A baraita likewise teaches: Persia will fall into the hands of Rome, first because they destroy synagogues, and also because it is the King's decree that builders fall into the hands of destroyers.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l39",
                 vilnaLine: 39,
-                note: "Baraita confirms Rav's view with both reasons; Mashiach's nine-month timeline"
+                note: "Baraita agrees with Rav and gives both reasons"
+              }
+            ]
+          },
+          {
+            id: "step-07",
+            type: "support",
+            label: "Rav Yehuda in Rav's name: Rome's nine months before the son of David",
+            speaker: "Rav Yehuda in the name of Rav",
+            text: "The Gemara cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months, as it says: 'therefore He will give them up until the time that she who bears has borne; then the rest of his brothers shall return with the children of Israel' (Micah 5:2).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-010a-l39",
+                vilnaLine: 40,
+                note: "Rav Yehuda in Rav's name: Rome's nine months, Micah 5:2"
               }
             ]
           }
@@ -21569,18 +21581,15 @@ const DAF_CONTENT = {
         requiresUnderstanding: [
           "yoma-010a-s01"
         ],
-        prerequisiteKnowledge: [
-          "The Rabbinic identification of Rome with Edom/Esau",
-          "How the Rabbis understood biblical prophecy as referring to contemporary nations"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
             misconception: "The competing predictions are merely unsupported forecasts.",
             correction: "They are explicit predictions of future imperial outcomes, but each is argued through verses, lineage, kal vachomer, divine decree, or moral conduct rather than asserted without reasoning."
           },
           {
-            misconception: "Rav applies the majority's builders-and-destroyers logic in reverse as a single counter-proof.",
-            correction: "The students raise builders-versus-destroyers as an objection to Rav. Rav gives two alternative answers: the outcome is the King's decree, or Persia also destroys synagogues. The baraita later combines those reasons."
+            misconception: "Rav applies the kal vachomer's builders-and-destroyers logic in reverse as a single counter-proof.",
+            correction: "Rav Kahana and Rav Assi raise builders-versus-destroyers as an objection to Rav. Rav answers that the outcome is the King's decree, or, in another version, that they too destroy synagogues. The baraita later states both reasons."
           }
         ],
         relatedSugyot: [],
@@ -21594,7 +21603,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What two teachings support the position that Rome will fall to Persia?",
-            answer: "(1) Jeremiah 49:20's 'tze'irei hatzon,' resolved to mean the youngest brother - fitting Tiras/Persia, listed last among Yefet's sons. (2) A kal vachomer: the First Temple's destroyers (Chaldeans) fell to Persia; the Second Temple's destroyers (Rome) should likewise fall to Persia, since Persia built it."
+            answer: "(1) R. Yehoshua ben Levi in Rabbi's name, from 'the youngest of the flock' (Jeremiah 49:20), defended as meaning the youngest of his brothers, Tiras, which Rav Yosef taught is Persia. (2) R. Yehuda beRabbi Ilai's kal vachomer: the First Temple's destroyers (the Chaldeans) fell to Persia; the Second Temple was built by Persia and destroyed by Rome, so all the more should Rome fall to Persia."
           },
           {
             question: "What is Rav's dissent, what two alternative answers does he give to the builders-versus-destroyers objection, and how does the baraita support him?",
@@ -21626,29 +21635,29 @@ const DAF_CONTENT = {
           endVilnaLine: 48
         },
         display: {
-          title: "Lishkat Parhedrin's mezuza: R. Yehuda says it was a decree, not a genuine dwelling",
-          oneLine: "A baraita says the Parhedrin chamber alone among Temple chambers had a mezuza because it housed the High Priest; R. Yehuda challenges this reasoning (other chambers had dwellings too, yet no mezuza) and says it was instead a special decree, since a seasonal residence is not a genuine 'house' - Rava explains R. Yehuda's underlying principle, and Abaye raises two challenges to it, the second left unresolved as the daf cuts off.",
-          shortSummary: "A baraita: all the chambers in the Temple lacked a mezuza, except the Chamber of Parhedrin, which had a dwelling for the High Priest. R. Yehuda objects: but several other chambers also had dwellings, yet lacked a mezuza! Rather, Lishkat Parhedrin's mezuza was a special decree whose rationale is not supplied on this daf. Rava explains R. Yehuda's reasoning: he holds that a 'house' not built for both summer and winter is not a genuine house for mezuza purposes - the High Priest's weeklong residence there does not qualify on its own, hence the need for a decree. Abaye challenges this principle twice: first from Amos 3:15 ('I will strike the winter-house with the summer-house'), answered that these qualified compounds do not show that either seasonal residence is called an unmodified 'house'; second from a baraita where R. Yehuda himself obligates a sukkah (a seasonal structure) in eruv, mezuza, and maaser. The Gemara asks whether maaser too could be merely rabbinic, then begins 'perhaps...' and cuts off before answering, continuing on 10b.",
-          whats: "This sugya introduces R. Yehuda's halakhic principle that a 'house' must be usable in both summer and winter to count as a genuine dwelling for mezuza purposes - and shows the Gemara immediately testing that principle against two counterexamples, the second of which is left unresolved when the daf ends.",
-          hint: "R. Yehuda says the Parhedrin chamber's mezuza was 'just a decree' - not because he doubts the room was lived in, but because of what specific requirement he thinks a 'house' must meet. What is that requirement, and does it hold up against Abaye's challenges?"
+          title: "Lishkat Parhedrin's mezuza: R. Yehuda says it was a decree; Rava's reason and Abaye's challenges",
+          oneLine: "A baraita says the Parhedrin chamber alone among Temple chambers had a mezuza because it had a residence for the High Priest; R. Yehuda objects that other chambers had residences without a mezuza and says it was a decree. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house, and Abaye challenges this twice, the second challenge still open as the amud ends.",
+          shortSummary: "A baraita: none of the chambers in the Temple had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest. R. Yehuda objects: were there not several chambers in the Temple that had a residence, yet had no mezuza? Rather, the Chamber of Parhedrin's mezuza was a decree. The reason for the decree is not given on this amud; Rashi says it is explained later (lest people say the High Priest is held in prison). The Gemara asks R. Yehuda's reason, and Rava answers: R. Yehuda holds that any house not made for the summer and the winter is not a house (Rashi: for mezuza a significant house is required). Abaye challenges from the verse 'and I will strike the winter house with the summer house' (Amos 3:15); Rava answers that a winter house and a summer house are called so, but are not called 'house' without qualification. Abaye challenges again: on the festival sukkah during the festival, R. Yehuda obligates and the Sages exempt, and it was taught on this that R. Yehuda obligates it in eruv, mezuza and maaser. If one says this is rabbinic, eruv and mezuza could be rabbinic, but can maaser be called rabbinic? The response begins with 'perhaps' and the amud ends there, continuing on 10b.",
+          whats: "This sugya presents R. Yehuda's view, as Rava explains it, that a house not made for both summer and winter is not a house, which is why the Parhedrin mezuza needs a decree; the Gemara immediately tests that explanation against two challenges, the second still open when the amud ends.",
+          hint: "R. Yehuda says the Parhedrin chamber's mezuza was a decree; according to Rava, what does R. Yehuda require for a structure to count as a house, and how do Abaye's two challenges test that explanation?"
         },
         learning: {
-          learnerQuestion: "Why does R. Yehuda say the Parhedrin chamber's mezuza was 'just a decree' rather than a genuine dwelling requirement, and does that principle survive Abaye's challenges?",
-          coreTension: "The baraita's own stated reason for Parhedrin's mezuza (it had a dwelling for the High Priest) seems to prove too much: other Temple chambers also had dwellings, yet lacked mezuza. R. Yehuda resolves this by denying that Parhedrin's residence counts as a genuine 'house' at all - but then needs a special decree to explain why it has a mezuza anyway.",
-          coreMove: "Rava supplies R. Yehuda's underlying principle: a 'bayit' for mezuza purposes must be usable year-round, in both summer and winter. The High Priest's one-week residence fails this test, so by rights Parhedrin should need no mezuza either - hence R. Yehuda's move to 'it was a decree' instead of 'it was a genuine dwelling.' Abaye then probes whether this principle is really R. Yehuda's, testing it against a verse (Amos) and against R. Yehuda's own ruling on sukkah.",
+          learnerQuestion: "Why does R. Yehuda say the Parhedrin chamber's mezuza was a decree, how does Rava explain his reasoning, and does that explanation survive Abaye's challenges?",
+          coreTension: "The baraita's stated reason for Parhedrin's mezuza is that it had a residence for the High Priest. R. Yehuda objects that several other Temple chambers had residences, yet no mezuza, so the residence cannot be the reason; he says the mezuza was a decree. That leaves the question why, for R. Yehuda, a residence in a Temple chamber does not itself require a mezuza.",
+          coreMove: "Rava supplies R. Yehuda's reasoning: any house not made for the summer and the winter is not a house. Abaye then tests this explanation against a verse that speaks of a 'winter house' and a 'summer house' and against R. Yehuda's own ruling obligating the festival sukkah in eruv, mezuza and maaser.",
           resolution: "Not resolved within 10a. Abaye's first challenge from Amos's 'winter-house' and 'summer-house' is answered: those qualified compounds do not prove that either seasonal residence is called an unmodified 'house.' His second challenge asks whether R. Yehuda's maaser obligation for a sukkah can also be explained as rabbinic; the response is left open as the daf ends after the complete word 'perhaps,' in the middle of the argument.",
           takeaway: {
-            type: "legal_principle",
-            text: "A halachic 'house' can be defined by functional criteria (year-round usability) rather than by the simple fact of residence - and testing that definition against the same authority's other rulings is a standard way the Gemara checks a proposed principle's coherence."
+            type: "open_question",
+            text: "According to Rava, R. Yehuda holds that a house not made for both summer and winter is not a house, so the Parhedrin mezuza was only a decree; Abaye's challenge from R. Yehuda's ruling that the festival sukkah is obligated in maaser is still open when the amud ends."
           },
           reasoningPattern: {
             id: "principle-tested-against-own-rulings",
             category: "halakhic-analysis",
-            notes: "Having derived a sage's underlying principle (Rava on R. Yehuda), the Gemara systematically tests it against that same sage's other stated rulings (the sukkah baraita) to see if it holds up consistently."
+            notes: "After Rava explains R. Yehuda's view, Abaye challenges it from a verse (Amos 3:15, answered) and from R. Yehuda's own ruling obligating the festival sukkah in eruv, mezuza and maaser (still open when the amud ends)."
           },
-          ahaMoment: "R. Yehuda's 'it was a decree' is not a concession that the room wasn't really lived in - it is the consequence of a stricter definition of 'house' that the weeklong residence fails to meet. This daf does not yet supply the decree's rationale.",
-          learningBlocker: "Students may assume 'genuinely qualifies as a residence' is R. Yehuda's position, since he is arguing FOR the room having a mezuza. It is the opposite: R. Yehuda denies it qualifies as a genuine 'bayit' under his own year-round criterion, and needs the decree specifically because the dwelling-based reasoning fails for him.",
-          memoryAnchor: "Baraita's initial reason: Parhedrin has a dwelling, hence mezuza. R. Yehuda's objection: other dwelling-chambers lack mezuza, so that can't be the reason - rather, it was a decree. Rava: R. Yehuda holds a 'bayit' must serve both summer and winter; a one-week residence fails. Abaye's two challenges: Amos's qualified 'winter-house'/'summer-house' terms do not prove an unmodified 'house,' while R. Yehuda's own sukkah-maaser ruling remains unresolved when the daf cuts off."
+          ahaMoment: "R. Yehuda does not deny that the High Priest resided in the Parhedrin chamber; his objection is that a residence alone did not bring a mezuza in other chambers, and Rava traces this to R. Yehuda's view that a house not made for summer and winter is not a house.",
+          learningBlocker: "Students may think R. Yehuda disputes whether the Parhedrin chamber had a mezuza. He agrees it had one; he disputes the reason, saying it was a decree rather than an obligation flowing from the residence, and Rava explains why the residence does not count as a house for him.",
+          memoryAnchor: "Baraita: Parhedrin had a residence, hence a mezuza. R. Yehuda: other chambers had residences and no mezuza, so it was a decree. Rava: for R. Yehuda a house not made for summer and winter is not a house. Abaye: the winter house and summer house of Amos (answered: qualified names only), and R. Yehuda's sukkah obligated in maaser (open when the amud ends)."
         },
         lines: [
           { id: "yoma-010a-l41", kind: "gemara", he: "תָּנוּ רַבָּנַן: כׇּל הַלְּשָׁכוֹת\nשֶׁהָיוּ בְּמִקְדָּשׁ לֹא הָיוּ לָהֶן מְזוּזָה, חוּץ מִלִּשְׁכַּת פַּרְהֶדְרִין, שֶׁהָיָה בָּהּ בֵּית דִּירָה לְכֹהֵן גָּדוֹל.",
@@ -21689,9 +21698,9 @@ const DAF_CONTENT = {
           {
             id: "step-02",
             type: "challenge",
-            label: "R. Yehuda objects: other dwelling-chambers lacked mezuza too - it was a decree",
+            label: "R. Yehuda objects: other chambers with residences had no mezuza - it was a decree",
             speaker: "R. Yehuda",
-            text: "R. Yehuda objects: but weren't there several other chambers in the Temple that also had a dwelling, yet lacked a mezuza? Rather, Lishkat Parhedrin's mezuza was a special decree.",
+            text: "R. Yehuda objects: were there not several chambers in the Temple that had a residence, yet had no mezuza? Rather, the Chamber of Parhedrin's mezuza was a decree. Rashi notes that the reason for the decree is explained later.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21706,7 +21715,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "Rava: R. Yehuda holds a 'bayit' must serve both summer and winter",
             speaker: "Rava",
-            text: "What is R. Yehuda's reasoning? Rava explains: R. Yehuda holds that any 'house' not built for use in both summer and winter is not a genuine 'bayit' for mezuza purposes - the High Priest's one-week residence fails this test, so Parhedrin needed a special decree rather than qualifying on its own.",
+            text: "What is R. Yehuda's reason? Rava explains: R. Yehuda holds that any house not made for the summer and the winter is not a house. Rashi adds that for mezuza a significant house is required.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21733,7 +21742,7 @@ const DAF_CONTENT = {
           },
           {
             id: "step-05",
-            type: "stub",
+            type: "challenge",
             label: "Abaye's second challenge: R. Yehuda's own sukkah ruling - unresolved",
             speaker: "Abaye",
             text: "Abaye challenges again from a dispute in which R. Yehuda obligates a festival sukkah and the Rabbis exempt. A further teaching states that R. Yehuda obligates the sukkah in eruv, mezuza, and maaser. Granted eruv and mezuza could be explained as merely rabbinic obligations - but can maaser be explained as merely rabbinic? The Gemara begins its response with the complete word 'perhaps' and the argument cuts off there; the resolution continues on 10b.",
@@ -21761,14 +21770,11 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [
-          "Basic mezuza law - that it applies to doorposts of dwellings",
-          "The High Priest's pre-Yom Kippur isolation in Lishkat Parhedrin"
-        ],
+        prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "R. Yehuda holds that the Parhedrin chamber genuinely qualifies as a residence for mezuza purposes.",
-            correction: "The opposite: R. Yehuda denies it qualifies as a genuine year-round 'bayit,' which is exactly why he needs to explain its mezuza as a special decree rather than a straightforward dwelling requirement."
+            misconception: "R. Yehuda holds that the Parhedrin chamber's residence obligated it in a mezuza.",
+            correction: "R. Yehuda says its mezuza was a decree, since other chambers with residences had none. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house."
           },
           {
             misconception: "10a resolves whether R. Yehuda's sukkah ruling contradicts his own seasonal-house principle.",
@@ -21785,12 +21791,12 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "What is R. Yehuda's actual position on why the Parhedrin chamber had a mezuza, and why does he need to say this?",
-            answer: "R. Yehuda holds it was a special decree, NOT because the room genuinely qualified as a dwelling. He needs this because his own principle (a 'house' must serve both summer and winter) would otherwise exempt the High Priest's one-week residence from any mezuza requirement at all."
+            question: "What is R. Yehuda's position on why the Parhedrin chamber had a mezuza, and how does Rava explain it?",
+            answer: "R. Yehuda says it was a decree, because several other chambers had residences yet had no mezuza. Rava explains that R. Yehuda holds any house not made for the summer and the winter is not a house."
           },
           {
             question: "What is Abaye's unresolved challenge to Rava's explanation of R. Yehuda's principle?",
-            answer: "A baraita has R. Yehuda obligating a sukkah - itself a seasonal structure - in eruv, mezuza, AND maaser. Eruv and mezuza could be explained as merely rabbinic, but maaser cannot easily be explained that way, seemingly contradicting R. Yehuda's own seasonal-house principle. The daf cuts off before this is resolved."
+            answer: "A teaching has R. Yehuda obligating the festival sukkah (which Rashi notes is not made for summer and winter) in eruv, mezuza, and maaser. Eruv and mezuza could be explained as rabbinic, but maaser apparently cannot, which seems to contradict Rava's explanation. The amud ends on 'perhaps' before this is resolved."
           }
         ],
         finalRuling: "",
@@ -21811,22 +21817,22 @@ const DAF_CONTENT = {
       {
         he: "פַּרְהֶדְרִין",
         translit: "Parhedrin",
-        en: "The official chamber where the High Priest resided for the week before Yom Kippur; the term may derive from Greek (proedria, the seat of honor)."
+        en: "The Chamber of Parhedrin in the Temple; according to the baraita on this amud it had a residence for the High Priest and was the only chamber with a mezuza."
       },
       {
         he: "מְזוּזָה",
         translit: "Mezuza",
-        en: "Doorpost parchment scroll containing Shema passages, required on entrances to Jewish dwellings and certain other spaces."
+        en: "Mezuza; this amud discusses which Temple chambers had one, and Rashi explains that for mezuza a significant house is required."
       },
       {
         he: "אֱדוֹם",
         translit: "Edom",
-        en: "Esau's nation; in Rabbinic literature, the code name for Rome and later for Christian civilization."
+        en: "Edom, named in the verse (Jeremiah 49:20) that R. Yehoshua ben Levi in Rabbi's name cites as the source that Rome will fall to Persia."
       },
       {
         he: "יֶפֶת",
         translit: "Yefet",
-        en: "Japheth, son of Noah; ancestor of nations including Persia (Tiras) and Greece (Yavan) according to the Gemara's identifications."
+        en: "Japheth; the amud lists his sons from the verse (Gomer, Magog, Madai, Yavan, Tuval, Meshech, Tiras) to show that the Persians descend from him, through Rav Yosef's teaching that Tiras is Persia."
       }
     ],
     rashiLines: [
