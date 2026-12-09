@@ -1,8 +1,8 @@
 name: Deploy Cloudways Branch
 
+# Manual only (owner decision 2026-12-09): merges to main no longer
+# publish to Cloudways. Start this workflow by hand from the Actions tab.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # One publish at a time: the last step force-pushes a branch.
