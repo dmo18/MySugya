@@ -22342,7 +22342,7 @@ const DAF_CONTENT = {
         daf: "10a",
         vilnaLine: 35,
         he: "אלא",
-        en: "This ('rather') is the catchword anticipating 10b's opening comment.",
+        en: "'Rather' - the comment breaks off here at the end of the amud and continues on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
