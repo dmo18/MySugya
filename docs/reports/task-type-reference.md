@@ -477,6 +477,26 @@ Rashi translation-quality campaign (Step 4+): apply English-only repairs to Rash
   - a proposed change fails its own second semantic pass
   - any gate failure not fixable by correcting the entry's own English
 
+## source-correction
+
+Owner-approved correction of verbatim Gemara source text (source_store.js he/en) so it matches the live Sefaria text exactly, plus the regenerated learning_data.js and that daf's literal layer. One daf per PR. Requires --authorize ownerApprovedSourceCorrection, issued only after the owner approves the specific correction. Never changes enrichment, Rashi, talmuddev, or daftexts.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 1
+- REQUIRED authorization: ownerApprovedSourceCorrection (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/source_store.js, modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/STATUS.md, .worker-manifest.json
+- mutable JSON paths: <literal_en per-daf JSON>
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:yoma, validate:en:yoma, validate:literal:yoma, validate:offline:yoma
+- stop conditions:
+  - the live Sefaria text is ambiguous between versions or differs from the Vilna daftext
+  - the correction would change line boundaries, segment mapping, or any sugya lineRange
+  - any file outside the allowed set would need to change
+
 ## structural-repair
 
 Structural repairs: argumentFlow steps/ids/labels/sourceRefs, lineRange, lines, sefariaRefs, conceptRefs, ids, sugya add/remove. Always requires --authorize allowStructure; bounded-implementation-worker role only.
