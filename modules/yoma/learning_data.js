@@ -542,7 +542,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s02"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s02"
+          }
         ],
         visualizableElements: [],
         quizSeeds: [
@@ -689,7 +692,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s06"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s06"
+          }
         ],
         visualizableElements: [
           {
@@ -854,7 +860,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s02"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -1014,8 +1023,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s02",
-          "yoma-002a-s03"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s02"
+          },
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -1174,7 +1189,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s04"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -1359,7 +1377,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s02"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -2382,7 +2403,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002b-s02"
+          {
+            daf: "2b",
+            sugyaId: "yoma-002b-s02"
+          }
         ],
         visualizableElements: [],
         quizSeeds: [
@@ -2532,7 +2556,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002b-s01"
+          {
+            daf: "2b",
+            sugyaId: "yoma-002b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -2762,7 +2789,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002b-s04"
+          {
+            daf: "2b",
+            sugyaId: "yoma-002b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -2931,7 +2961,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002b-s05"
+          {
+            daf: "2b",
+            sugyaId: "yoma-002b-s05"
+          }
         ],
         visualizableElements: [
           {
@@ -3720,7 +3753,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003a-s02"
+          {
+            daf: "3a",
+            sugyaId: "yoma-003a-s02"
+          }
         ],
         visualizableElements: [],
         quizSeeds: [
@@ -3880,7 +3916,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003a-s03"
+          {
+            daf: "3a",
+            sugyaId: "yoma-003a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -4797,8 +4836,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003a-s03",
-          "yoma-003b-s02"
+          {
+            daf: "3a",
+            sugyaId: "yoma-003a-s03"
+          },
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -5014,8 +5059,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003b-s01",
-          "yoma-003b-s03"
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s01"
+          },
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -5220,9 +5271,18 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s03",
-          "yoma-002a-s06",
-          "yoma-003b-s04"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s03"
+          },
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s06"
+          },
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -5446,8 +5506,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003b-s03",
-          "yoma-004a-s01"
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s03"
+          },
+          {
+            daf: "4a",
+            sugyaId: "yoma-004a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -6409,8 +6475,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003b-s04",
-          "yoma-004a-s02"
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s04"
+          },
+          {
+            daf: "4a",
+            sugyaId: "yoma-004a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -6722,8 +6794,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-004a-s01",
-          "yoma-004b-s01"
+          {
+            daf: "4a",
+            sugyaId: "yoma-004a-s01"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -7757,8 +7835,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003b-s04",
-          "yoma-004b-s02"
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s04"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -7994,8 +8078,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-004b-s01",
-          "yoma-004b-s03"
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s01"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -8246,9 +8336,18 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-004b-s01",
-          "yoma-004b-s02",
-          "yoma-004b-s04"
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s01"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s02"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -8455,8 +8554,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-003b-s04",
-          "yoma-004b-s03"
+          {
+            daf: "3b",
+            sugyaId: "yoma-003b-s04"
+          },
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -9608,8 +9713,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-004b-s04",
-          "yoma-005a-s02"
+          {
+            daf: "4b",
+            sugyaId: "yoma-004b-s04"
+          },
+          {
+            daf: "5a",
+            sugyaId: "yoma-005a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -9886,8 +9997,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-005a-s01",
-          "yoma-005b-s01"
+          {
+            daf: "5a",
+            sugyaId: "yoma-005a-s01"
+          },
+          {
+            daf: "5b",
+            sugyaId: "yoma-005b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -26934,8 +27051,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-012a-s01",
-          "yoma-012a-s02"
+          {
+            daf: "12a",
+            sugyaId: "yoma-012a-s01"
+          },
+          {
+            daf: "12a",
+            sugyaId: "yoma-012a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -27172,7 +27295,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-007b-s01"
+          {
+            daf: "7b",
+            sugyaId: "yoma-007b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -27319,7 +27445,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13a-s01"
+          {
+            daf: "13a",
+            sugyaId: "yoma-13a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -28397,7 +28526,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-12b-s03"
+          {
+            daf: "12b",
+            sugyaId: "yoma-12b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -28622,7 +28754,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13a-s03"
+          {
+            daf: "13a",
+            sugyaId: "yoma-13a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -28872,8 +29007,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13a-s02",
-          "yoma-13b-s01"
+          {
+            daf: "13a",
+            sugyaId: "yoma-13a-s02"
+          },
+          {
+            daf: "13b",
+            sugyaId: "yoma-13b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -29489,7 +29630,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13a-s03"
+          {
+            daf: "13a",
+            sugyaId: "yoma-13a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -29635,7 +29779,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13b-s01"
+          {
+            daf: "13b",
+            sugyaId: "yoma-13b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -29809,7 +29956,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14a-s01"
+          {
+            daf: "14a",
+            sugyaId: "yoma-14a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -30417,7 +30567,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-13b-s03"
+          {
+            daf: "13b",
+            sugyaId: "yoma-13b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -30800,7 +30953,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14b-s01"
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -31776,7 +31932,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14a-s03"
+          {
+            daf: "14a",
+            sugyaId: "yoma-14a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -31958,7 +32117,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14b-s03"
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -32142,7 +32304,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14b-s02"
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -33190,7 +33355,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14b-s03"
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -33388,8 +33556,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-14b-s02",
-          "yoma-14b-s03"
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s02"
+          },
+          {
+            daf: "14b",
+            sugyaId: "yoma-14b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -33620,7 +33794,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-15b-s01"
+          {
+            daf: "15b",
+            sugyaId: "yoma-15b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -34714,7 +34891,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-15a-s03"
+          {
+            daf: "15a",
+            sugyaId: "yoma-15a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -34901,8 +35081,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-15a-s03",
-          "yoma-15b-s01"
+          {
+            daf: "15a",
+            sugyaId: "yoma-15a-s03"
+          },
+          {
+            daf: "15b",
+            sugyaId: "yoma-15b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -35033,8 +35219,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-15a-s03",
-          "yoma-15b-s02"
+          {
+            daf: "15a",
+            sugyaId: "yoma-15a-s03"
+          },
+          {
+            daf: "15b",
+            sugyaId: "yoma-15b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -35174,7 +35366,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-16a-s01"
+          {
+            daf: "16a",
+            sugyaId: "yoma-16a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -36269,8 +36464,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-15b-s04",
-          "yoma-16a-s02"
+          {
+            daf: "15b",
+            sugyaId: "yoma-15b-s04"
+          },
+          {
+            daf: "16a",
+            sugyaId: "yoma-16a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -36483,7 +36684,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-16a-s01"
+          {
+            daf: "16a",
+            sugyaId: "yoma-16a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -37536,8 +37740,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-16a-s01",
-          "yoma-17a-s01"
+          {
+            daf: "16a",
+            sugyaId: "yoma-16a-s01"
+          },
+          {
+            daf: "17a",
+            sugyaId: "yoma-17a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -38588,8 +38798,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [],
         relatedSugyot: [
-          "yoma-16b-s01",
-          "yoma-17b-s02"
+          {
+            daf: "16b",
+            sugyaId: "yoma-16b-s01"
+          },
+          {
+            daf: "17b",
+            sugyaId: "yoma-17b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -39376,7 +39592,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-17a-s01"
+          {
+            daf: "17a",
+            sugyaId: "yoma-17a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -39535,8 +39754,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-17a-s01",
-          "yoma-18a-s01"
+          {
+            daf: "17a",
+            sugyaId: "yoma-17a-s01"
+          },
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -40169,8 +40394,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [],
         relatedSugyot: [
-          "yoma-17b-s02",
-          "yoma-18a-s02"
+          {
+            daf: "17b",
+            sugyaId: "yoma-17b-s02"
+          },
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -40334,8 +40565,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [],
         relatedSugyot: [
-          "yoma-18a-s01",
-          "yoma-18a-s03"
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s01"
+          },
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -40472,8 +40709,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [],
         relatedSugyot: [
-          "yoma-18a-s02",
-          "yoma-18b-s01"
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s02"
+          },
+          {
+            daf: "18b",
+            sugyaId: "yoma-18b-s01"
+          }
         ],
         visualizableElements: [],
         quizSeeds: [
@@ -41495,8 +41738,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-18a-s03",
-          "yoma-18b-s02"
+          {
+            daf: "18a",
+            sugyaId: "yoma-18a-s03"
+          },
+          {
+            daf: "18b",
+            sugyaId: "yoma-18b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -41621,8 +41870,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-18b-s01",
-          "yoma-19a-s01"
+          {
+            daf: "18b",
+            sugyaId: "yoma-18b-s01"
+          },
+          {
+            daf: "19a",
+            sugyaId: "yoma-19a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -42345,8 +42600,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-18b-s02",
-          "yoma-19a-s02"
+          {
+            daf: "18b",
+            sugyaId: "yoma-18b-s02"
+          },
+          {
+            daf: "19a",
+            sugyaId: "yoma-19a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -42524,8 +42785,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-19a-s01",
-          "yoma-19a-s03"
+          {
+            daf: "19a",
+            sugyaId: "yoma-19a-s01"
+          },
+          {
+            daf: "19a",
+            sugyaId: "yoma-19a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -42624,7 +42891,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-19b-s01"
+          {
+            daf: "19b",
+            sugyaId: "yoma-19b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -43650,8 +43920,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-19a-s03",
-          "yoma-19b-s02"
+          {
+            daf: "19a",
+            sugyaId: "yoma-19a-s03"
+          },
+          {
+            daf: "19b",
+            sugyaId: "yoma-19b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -44021,8 +44297,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-18b-s02",
-          "yoma-19b-s01"
+          {
+            daf: "18b",
+            sugyaId: "yoma-18b-s02"
+          },
+          {
+            daf: "19b",
+            sugyaId: "yoma-19b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -45140,7 +45422,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-002a-s01"
+          {
+            daf: "2a",
+            sugyaId: "yoma-002a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -45232,8 +45517,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020b-s01",
-          "yoma-020b-s02"
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s01"
+          },
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -45352,7 +45643,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020b-s01"
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -46090,7 +46384,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020a-s03"
+          {
+            daf: "20a",
+            sugyaId: "yoma-020a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -46220,7 +46517,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020a-s02"
+          {
+            daf: "20a",
+            sugyaId: "yoma-020a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -46352,8 +46652,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020b-s02",
-          "yoma-021a-s02"
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s02"
+          },
+          {
+            daf: "21a",
+            sugyaId: "yoma-021a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -47384,7 +47690,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-020b-s02"
+          {
+            daf: "20b",
+            sugyaId: "yoma-020b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -47552,8 +47861,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-021b-s02",
-          "yoma-021b-s03"
+          {
+            daf: "21b",
+            sugyaId: "yoma-021b-s02"
+          },
+          {
+            daf: "21b",
+            sugyaId: "yoma-021b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -48578,7 +48893,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-021a-s02"
+          {
+            daf: "21a",
+            sugyaId: "yoma-021a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -48736,8 +49054,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-021a-s02",
-          "yoma-021b-s03"
+          {
+            daf: "21a",
+            sugyaId: "yoma-021a-s02"
+          },
+          {
+            daf: "21b",
+            sugyaId: "yoma-021b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -48890,7 +49214,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-021b-s02"
+          {
+            daf: "21b",
+            sugyaId: "yoma-021b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -49789,8 +50116,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s02",
-          "yoma-023a-s02"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          },
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -49916,8 +50249,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s02",
-          "yoma-023a-s02"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          },
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -50969,8 +51308,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022a-s01",
-          "yoma-022b-s02"
+          {
+            daf: "22a",
+            sugyaId: "yoma-022a-s01"
+          },
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -51115,8 +51460,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022a-s02",
-          "yoma-023a-s02"
+          {
+            daf: "22a",
+            sugyaId: "yoma-022a-s02"
+          },
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -51312,8 +51663,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s04",
-          "yoma-023a-s01"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s04"
+          },
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -51459,7 +51816,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s03"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -52131,7 +52491,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s03"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -52282,8 +52645,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s02",
-          "yoma-022a-s02"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          },
+          {
+            daf: "22a",
+            sugyaId: "yoma-022a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -52439,8 +52808,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022a-s02",
-          "yoma-022b-s02"
+          {
+            daf: "22a",
+            sugyaId: "yoma-022a-s02"
+          },
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -53222,7 +53597,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-023b-s02"
+          {
+            daf: "23b",
+            sugyaId: "yoma-023b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -53449,8 +53827,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-024a-s01",
-          "yoma-024a-s02"
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s01"
+          },
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -54544,7 +54928,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-023b-s02"
+          {
+            daf: "23b",
+            sugyaId: "yoma-023b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -54639,7 +55026,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-023b-s02"
+          {
+            daf: "23b",
+            sugyaId: "yoma-023b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -54772,7 +55162,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-023b-s02"
+          {
+            daf: "23b",
+            sugyaId: "yoma-023b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -55709,9 +56102,18 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-024a-s03",
-          "yoma-024b-s02",
-          "yoma-024a-s01"
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s03"
+          },
+          {
+            daf: "24b",
+            sugyaId: "yoma-024b-s02"
+          },
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -55857,8 +56259,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s02",
-          "yoma-023a-s02"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          },
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -56971,8 +57379,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-023a-s02",
-          "yoma-024a-s03"
+          {
+            daf: "23a",
+            sugyaId: "yoma-023a-s02"
+          },
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -57108,8 +57522,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-022b-s02",
-          "yoma-025b-s03"
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          },
+          {
+            daf: "25b",
+            sugyaId: "yoma-025b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -58148,8 +58568,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-026a-s02",
-          "yoma-022b-s02"
+          {
+            daf: "26a",
+            sugyaId: "yoma-026a-s02"
+          },
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -58289,8 +58715,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025a-s02",
-          "yoma-032b-s02"
+          {
+            daf: "25a",
+            sugyaId: "yoma-025a-s02"
+          },
+          {
+            daf: "32b",
+            sugyaId: "yoma-032b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -58440,8 +58872,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025a-s02",
-          "yoma-026b-s02"
+          {
+            daf: "25a",
+            sugyaId: "yoma-025a-s02"
+          },
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -59444,7 +59882,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025b-s01"
+          {
+            daf: "25b",
+            sugyaId: "yoma-025b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -59580,8 +60021,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025b-s01",
-          "yoma-022b-s02"
+          {
+            daf: "25b",
+            sugyaId: "yoma-025b-s01"
+          },
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -59729,8 +60176,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-026b-s02",
-          "yoma-022b-s02"
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s02"
+          },
+          {
+            daf: "22b",
+            sugyaId: "yoma-022b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -59866,8 +60319,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025a-s02",
-          "yoma-026b-s02"
+          {
+            daf: "25a",
+            sugyaId: "yoma-025a-s02"
+          },
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -60585,7 +61044,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-026a-s04"
+          {
+            daf: "26a",
+            sugyaId: "yoma-026a-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -60766,8 +61228,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-025a-s02",
-          "yoma-026a-s03"
+          {
+            daf: "25a",
+            sugyaId: "yoma-025a-s02"
+          },
+          {
+            daf: "26a",
+            sugyaId: "yoma-026a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -60904,8 +61372,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-026b-s02",
-          "yoma-027a-s01"
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s02"
+          },
+          {
+            daf: "27a",
+            sugyaId: "yoma-027a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -62019,9 +62493,18 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-026b-s03",
-          "yoma-024a-s03",
-          "yoma-027b-s02"
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s03"
+          },
+          {
+            daf: "24a",
+            sugyaId: "yoma-024a-s03"
+          },
+          {
+            daf: "27b",
+            sugyaId: "yoma-027b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -62895,7 +63378,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-027a-s01"
+          {
+            daf: "27a",
+            sugyaId: "yoma-027a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -63054,8 +63540,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-027a-s01",
-          "yoma-028a-s01"
+          {
+            daf: "27a",
+            sugyaId: "yoma-027a-s01"
+          },
+          {
+            daf: "28a",
+            sugyaId: "yoma-028a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -63871,8 +64363,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-027b-s02",
-          "yoma-031a-s02"
+          {
+            daf: "27b",
+            sugyaId: "yoma-027b-s02"
+          },
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -64645,8 +65143,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s03",
-          "yoma-028b-s04"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s03"
+          },
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -64802,8 +65306,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s01",
-          "yoma-028b-s04"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s01"
+          },
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -64924,8 +65434,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s01",
-          "yoma-028b-s04"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s01"
+          },
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -65043,8 +65559,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s01",
-          "yoma-029a-s02"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s01"
+          },
+          {
+            daf: "29a",
+            sugyaId: "yoma-029a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -66354,8 +66876,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s01",
-          "yoma-029a-s02"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s01"
+          },
+          {
+            daf: "29a",
+            sugyaId: "yoma-029a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -66481,8 +67009,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-028b-s04",
-          "yoma-029b-s01"
+          {
+            daf: "28b",
+            sugyaId: "yoma-028b-s04"
+          },
+          {
+            daf: "29b",
+            sugyaId: "yoma-029b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -67462,8 +67996,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-029a-s02",
-          "yoma-030a-s01"
+          {
+            daf: "29a",
+            sugyaId: "yoma-029a-s02"
+          },
+          {
+            daf: "30a",
+            sugyaId: "yoma-030a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -68383,8 +68923,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-029b-s01",
-          "yoma-030a-s02"
+          {
+            daf: "29b",
+            sugyaId: "yoma-029b-s01"
+          },
+          {
+            daf: "30a",
+            sugyaId: "yoma-030a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -68517,8 +69063,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-030b-s01",
-          "yoma-031a-s02"
+          {
+            daf: "30b",
+            sugyaId: "yoma-030b-s01"
+          },
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -69498,8 +70050,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-030a-s02",
-          "yoma-031a-s01"
+          {
+            daf: "30a",
+            sugyaId: "yoma-030a-s02"
+          },
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -70388,8 +70946,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-030b-s01",
-          "yoma-031a-s02"
+          {
+            daf: "30b",
+            sugyaId: "yoma-030b-s01"
+          },
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -70492,8 +71056,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-032a-s02",
-          "yoma-031b-s03"
+          {
+            daf: "32a",
+            sugyaId: "yoma-032a-s02"
+          },
+          {
+            daf: "31b",
+            sugyaId: "yoma-031b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -71141,7 +71711,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031a-s02"
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -71223,7 +71796,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031a-s02"
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -71380,8 +71956,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031a-s02",
-          "yoma-032a-s02"
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          },
+          {
+            daf: "32a",
+            sugyaId: "yoma-032a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -72397,7 +72979,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031b-s03"
+          {
+            daf: "31b",
+            sugyaId: "yoma-031b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -72583,8 +73168,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031a-s02",
-          "yoma-032b-s01"
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          },
+          {
+            daf: "32b",
+            sugyaId: "yoma-032b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -73670,8 +74261,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-032a-s02",
-          "yoma-032b-s02"
+          {
+            daf: "32a",
+            sugyaId: "yoma-032a-s02"
+          },
+          {
+            daf: "32b",
+            sugyaId: "yoma-032b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -73792,8 +74389,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033a-s01",
-          "yoma-025a-s02"
+          {
+            daf: "33a",
+            sugyaId: "yoma-033a-s01"
+          },
+          {
+            daf: "25a",
+            sugyaId: "yoma-025a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -74688,7 +75291,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-032b-s02"
+          {
+            daf: "32b",
+            sugyaId: "yoma-032b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -74893,9 +75499,18 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033b-s01",
-          "yoma-033b-s02",
-          "yoma-034a-s02"
+          {
+            daf: "33b",
+            sugyaId: "yoma-033b-s01"
+          },
+          {
+            daf: "33b",
+            sugyaId: "yoma-033b-s02"
+          },
+          {
+            daf: "34a",
+            sugyaId: "yoma-034a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -75941,8 +76556,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033a-s02",
-          "yoma-033b-s02"
+          {
+            daf: "33a",
+            sugyaId: "yoma-033a-s02"
+          },
+          {
+            daf: "33b",
+            sugyaId: "yoma-033b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -76138,8 +76759,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033a-s02",
-          "yoma-034a-s01"
+          {
+            daf: "33a",
+            sugyaId: "yoma-033a-s02"
+          },
+          {
+            daf: "34a",
+            sugyaId: "yoma-034a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -77179,8 +77806,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033b-s02",
-          "yoma-034a-s02"
+          {
+            daf: "33b",
+            sugyaId: "yoma-033b-s02"
+          },
+          {
+            daf: "34a",
+            sugyaId: "yoma-034a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -77326,8 +77959,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-033b-s02",
-          "yoma-034b-s02"
+          {
+            daf: "33b",
+            sugyaId: "yoma-033b-s02"
+          },
+          {
+            daf: "34b",
+            sugyaId: "yoma-034b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -78133,8 +78772,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-034a-s02",
-          "yoma-026b-s02"
+          {
+            daf: "34a",
+            sugyaId: "yoma-034a-s02"
+          },
+          {
+            daf: "26b",
+            sugyaId: "yoma-026b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -78255,8 +78900,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031a-s02",
-          "yoma-034b-s03"
+          {
+            daf: "31a",
+            sugyaId: "yoma-031a-s02"
+          },
+          {
+            daf: "34b",
+            sugyaId: "yoma-034b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -78371,8 +79022,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031b-s03",
-          "yoma-034b-s02"
+          {
+            daf: "31b",
+            sugyaId: "yoma-031b-s03"
+          },
+          {
+            daf: "34b",
+            sugyaId: "yoma-034b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -79065,7 +79722,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-034b-s03"
+          {
+            daf: "34b",
+            sugyaId: "yoma-034b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -79163,7 +79823,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-031b-s02"
+          {
+            daf: "31b",
+            sugyaId: "yoma-031b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -79265,7 +79928,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-034b-s03"
+          {
+            daf: "34b",
+            sugyaId: "yoma-034b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -79626,7 +80292,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-032a-s02"
+          {
+            daf: "32a",
+            sugyaId: "yoma-032a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -79821,7 +80490,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-029a-s01"
+          {
+            daf: "29a",
+            sugyaId: "yoma-029a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -79930,7 +80602,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-036a-s01"
+          {
+            daf: "36a",
+            sugyaId: "yoma-036a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -80910,7 +81585,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-035b-s03"
+          {
+            daf: "35b",
+            sugyaId: "yoma-035b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -81045,7 +81723,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-035b-s03"
+          {
+            daf: "35b",
+            sugyaId: "yoma-035b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -81955,7 +82636,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-036a-s01"
+          {
+            daf: "36a",
+            sugyaId: "yoma-036a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -82106,7 +82790,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037a-s01"
+          {
+            daf: "37a",
+            sugyaId: "yoma-037a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -82241,7 +82928,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-036b-s02"
+          {
+            daf: "36b",
+            sugyaId: "yoma-036b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -83243,7 +83933,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-036b-s02"
+          {
+            daf: "36b",
+            sugyaId: "yoma-036b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -83330,7 +84023,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-036b-s02"
+          {
+            daf: "36b",
+            sugyaId: "yoma-036b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -83481,7 +84177,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039b-s03"
+          {
+            daf: "39b",
+            sugyaId: "yoma-039b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -83601,7 +84300,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037a-s03"
+          {
+            daf: "37a",
+            sugyaId: "yoma-037a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -83716,7 +84418,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037b-s01"
+          {
+            daf: "37b",
+            sugyaId: "yoma-037b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -83831,7 +84536,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037b-s02"
+          {
+            daf: "37b",
+            sugyaId: "yoma-037b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -84941,7 +85649,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037a-s06"
+          {
+            daf: "37a",
+            sugyaId: "yoma-037a-s06"
+          }
         ],
         visualizableElements: [
           {
@@ -85040,7 +85751,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s02"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -85159,7 +85873,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s01"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -85611,7 +86328,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037b-s03"
+          {
+            daf: "37b",
+            sugyaId: "yoma-037b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -85725,7 +86445,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037b-s02"
+          {
+            daf: "37b",
+            sugyaId: "yoma-037b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -85875,7 +86598,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s04"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -86057,7 +86783,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s03"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -86688,7 +87417,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s04"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -86789,7 +87521,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038a-s03"
+          {
+            daf: "38a",
+            sugyaId: "yoma-038a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -86952,7 +87687,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038b-s04"
+          {
+            daf: "38b",
+            sugyaId: "yoma-038b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -87132,7 +87870,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-038b-s03"
+          {
+            daf: "38b",
+            sugyaId: "yoma-038b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -88135,7 +88876,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039b-s02"
+          {
+            daf: "39b",
+            sugyaId: "yoma-039b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -88254,7 +88998,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039a-s01"
+          {
+            daf: "39a",
+            sugyaId: "yoma-039a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -89203,7 +89950,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039a-s01"
+          {
+            daf: "39a",
+            sugyaId: "yoma-039a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -89386,7 +90136,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039b-s03"
+          {
+            daf: "39b",
+            sugyaId: "yoma-039b-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -89522,7 +90275,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-037a-s03"
+          {
+            daf: "37a",
+            sugyaId: "yoma-037a-s03"
+          }
         ],
         visualizableElements: [
           {
@@ -89706,7 +90462,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-040a-s01"
+          {
+            daf: "40a",
+            sugyaId: "yoma-040a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -90945,7 +91704,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-039b-s04"
+          {
+            daf: "39b",
+            sugyaId: "yoma-039b-s04"
+          }
         ],
         visualizableElements: [
           {
@@ -92143,7 +92905,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-041b-s02"
+          {
+            daf: "41b",
+            sugyaId: "yoma-041b-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -92850,7 +93615,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-040b-s01"
+          {
+            daf: "40b",
+            sugyaId: "yoma-040b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -93146,7 +93914,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-041b-s01"
+          {
+            daf: "41b",
+            sugyaId: "yoma-041b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -94149,7 +94920,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-041a-s02"
+          {
+            daf: "41a",
+            sugyaId: "yoma-041a-s02"
+          }
         ],
         visualizableElements: [
           {
@@ -94445,7 +95219,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-042a-s01"
+          {
+            daf: "42a",
+            sugyaId: "yoma-042a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -95746,7 +96523,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-041b-s01"
+          {
+            daf: "41b",
+            sugyaId: "yoma-041b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -96726,7 +97506,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-042a-s01"
+          {
+            daf: "42a",
+            sugyaId: "yoma-042a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -97818,8 +98601,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-042b-s01",
-          "yoma-039b-s01"
+          {
+            daf: "42b",
+            sugyaId: "yoma-042b-s01"
+          },
+          {
+            daf: "39b",
+            sugyaId: "yoma-039b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -98939,7 +99728,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-043a-s01"
+          {
+            daf: "43a",
+            sugyaId: "yoma-043a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -99111,7 +99903,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-044a-s01"
+          {
+            daf: "44a",
+            sugyaId: "yoma-044a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -100182,8 +100977,14 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-043b-s01",
-          "yoma-044b-s01"
+          {
+            daf: "43b",
+            sugyaId: "yoma-043b-s01"
+          },
+          {
+            daf: "44b",
+            sugyaId: "yoma-044b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -101212,7 +102013,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-044a-s01"
+          {
+            daf: "44a",
+            sugyaId: "yoma-044a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -101304,7 +102108,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-044b-s01"
+          {
+            daf: "44b",
+            sugyaId: "yoma-044b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -102683,7 +103490,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-044b-s01"
+          {
+            daf: "44b",
+            sugyaId: "yoma-044b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -103208,7 +104018,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-045b-s01"
+          {
+            daf: "45b",
+            sugyaId: "yoma-045b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -104038,7 +104851,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-045a-s01"
+          {
+            daf: "45a",
+            sugyaId: "yoma-045a-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -104652,7 +105468,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-045b-s01"
+          {
+            daf: "45b",
+            sugyaId: "yoma-045b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -105649,7 +106468,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-047b-s01"
+          {
+            daf: "47b",
+            sugyaId: "yoma-047b-s01"
+          }
         ],
         visualizableElements: [
           {
@@ -106021,7 +106843,10 @@ const DAF_CONTENT = {
           }
         ],
         relatedSugyot: [
-          "yoma-040b-s01"
+          {
+            daf: "40b",
+            sugyaId: "yoma-040b-s01"
+          }
         ],
         visualizableElements: [
           {
