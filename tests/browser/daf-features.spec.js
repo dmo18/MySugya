@@ -51,3 +51,29 @@ test.describe('Daf header', () => {
     expect(errors).toEqual([]);
   });
 });
+
+test.describe('Sugya position indicators', () => {
+  test('timeline, pip dots and bottom dock label every sugya by its heading', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.addInitScript(() => {
+      localStorage.setItem('mysugya:tweaks', JSON.stringify({ timeline: true, pipDots: true, bottomDock: true, gaugeBar: true }));
+    });
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.sugya').first()).toBeVisible();
+    const titles = await page.evaluate(() => DAF_CONTENT['2a'].sugyot.map(s => s.display.title));
+    expect(titles.length).toBeGreaterThan(1);
+
+    await expect(page.locator('.tl-btn')).toHaveCount(titles.length);
+    await expect(page.locator('.pip-dot')).toHaveCount(titles.length);
+    await expect(page.locator('.dock-btn')).toHaveCount(titles.length);
+    for (let i = 0; i < titles.length; i++) {
+      const short = titles[i].split(':')[0];
+      await expect(page.locator('.tl-btn').nth(i)).toHaveAttribute('title', titles[i]);
+      await expect(page.locator('.tl-btn .tl-label').nth(i)).toHaveText(short);
+      await expect(page.locator('.pip-dot').nth(i)).toHaveAttribute('aria-label', titles[i]);
+      await expect(page.locator('.dock-btn .dock-label').nth(i)).toHaveText(short);
+    }
+    await expect(page.locator('.amud-gauge')).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+});
