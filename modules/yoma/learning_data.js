@@ -4611,7 +4611,7 @@ const DAF_CONTENT = {
   "3b": {
     canonicalRef: "Yoma 3b",
     daf: "3b",
-    summary: "3b completes the 'kach lecha'/'aseh lecha' dispute over personal vs. communal property. R. Yoshiya holds both phrases mean personal property; R. Yonatan holds both are communal but God expresses a preference for Moses's personal contribution. Abba Chanan resolves the Ark contradiction not by grammar but by context - when Israel obeys God, the work is credited to them. The Gemara then shows that regardless of the general rule, the specific inauguration and YK passages contain explicit textual contrasts that prove personal property. Rav Ashi adds an independent exclusion: derive 'bull-chatat + ram-olah' from 'bull-chatat + ram-olah,' excluding RH and Shavuot where both offerings are olot. A teaching of Ravina reaches the Gemara in two alternate transmitted versions ('ika de'amri'): derive High Priest service from High Priest service, or initial service in the place from initial service in the place - only one version is what Ravina actually said. Rav Dimi reports that R. Yochanan derived only one case (YK) from the inauguration, while R. Yehoshua b. Levi derived two (heifer + YK). R. Yochanan treats heifer sequestering as purely rabbinic (a maaleh). Reish Lakish challenges the inauguration derivation - if YK is derived from inauguration, all inauguration details should be binding, yet the mishna uses 'matkin' (designate) not 'mafrishin' (remove) for the backup priest, showing sequestering is not indispensable. Reish Lakish reveals his own source: Sinai - the six days Moses was covered by cloud. The page ends with the obvious challenge: our mishna requires seven days, not six.",
+    summary: "3b opens by asking: according to the one who says these phrases mean communal property, what is there to say? A baraita records the dispute: R. Yoshiya says 'take for yourself' (kach lecha) and 'make for yourself' (aseh lecha) mean from your own property and 'they shall take to you' means communal; R. Yonatan says both 'take for yourself' and 'they shall take to you' mean communal, and 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' Abba Chanan in the name of R. Elazar sets 'and make for yourself an ark of wood' against 'and they shall make an ark of acacia wood': one refers to when Israel do the will of the Omnipresent, the other to when they do not. The Gemara answers that the dispute concerns only takings and makings in general, while these cases specify personal property: at the inauguration Israel are told 'take a goat kid' and Aaron 'take for yourself a calf', and on Yom Kippur 'the bull of the sin-offering which is his' teaches that 'his' means from his own. Rav Ashi derives bull for a sin-offering and ram for a burnt-offering from the same pair, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. Ravina derives service by the High Priest from service by the High Priest; some report that he said first service from first service, which the Gemara explains as first service in a place. When Rav Dimi came he said that R. Yochanan taught one case from 'to do, to atone' (Yom Kippur) and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur). The Gemara answers the mishna's seven days before burning the heifer as a mere added stringency, and a two-case statement in R. Yochanan's name as his teacher's, since Ravin reported R. Yochanan saying it in the name of R. Yishmael. Reish Lakish challenges R. Yochanan: if the separation is derived from the inauguration, all that is written there should be indispensable, yet the mishna says they prepare another priest and not that they separate him. Asked for his own source, Reish Lakish cites Sinai: the cloud covered six days and He called to Moses on the seventh, a binyan av that whoever enters the camp of the Shechinah requires six days of separation. Challenged that the mishna says seven, the answer begins that the mishna is R. Yehuda ben Beteira, who is concerned about impurity; the sentence continues on the next amud.",
     sugyot: [
       {
         id: "yoma-003b-s01",
@@ -4622,34 +4622,34 @@ const DAF_CONTENT = {
           startLineId: "yoma-003b-l01",
           endLineId: "yoma-003b-l12",
           startVilnaLine: 1,
-          endVilnaLine: 12
+          endVilnaLine: 19
         },
         display: {
-          title: "Kach lecha and Aseh lecha: personal or communal - the dispute and its resolution",
-          oneLine: "R. Yoshiya says both 'take for yourself' and 'make for yourself' mean personal property; R. Yonatan says both are communal but God prefers Moses's contribution. Abba Chanan resolves the Ark contradiction by context. The Gemara then overrides the general dispute: both inauguration and YK passages explicitly signal personal property through textual contrast.",
-          shortSummary: "The tannaitic dispute over 'kach lecha'/'aseh lecha' does not definitively resolve which interpretation is correct. Abba Chanan cuts through it: when Israel obeys God they get credit, when not, Moses acts alone - no property distinction needed. But the Gemara shows the dispute is moot here anyway: both key passages explicitly contrast communal language with a special personal-property formulation, proving the offerings must come from the Kohen Gadol's personal funds regardless of the general rule.",
-          whats: "The daf opens mid-discussion. R. Abbahu had argued on 3a that 'kach lecha' proves the YK and inauguration offerings come from the Kohen's personal funds. The problem: R. Yonatan holds 'kach lecha' actually signals communal property - so R. Abbahu's argument fails. A baraita presents the dispute: R. Yoshiya says 'kach lecha' and 'aseh lecha' both mean personal; R. Yonatan says both phrases mean communal, but God expresses a preference for Moses's personal contribution ('I desire yours more than theirs'). Abba Chanan resolves a Tanach contradiction about the Ark (Deut 10:1 says 'make you an ark,' Exod 25:10 says 'they shall make an ark') not by the kach/aseh grammar but by context: when Israel obeys, they get credit; when not, Moses acts alone. The Gemara then sidesteps the whole dispute: in both the inauguration and YK passages, the Torah itself creates an explicit contrast - addressing Israel with one phrase and Aaron with 'kach lecha' (inauguration) or 'his bull' (YK). That contrast, not the general rule, proves personal property in each case.",
-          hint: "Abba Chanan's contextual reading bypasses the grammatical dispute entirely. What does this say about how the Talmud adjudicates between competing hermeneutical methods?"
+          title: "Take for yourself: R. Yoshiya and R. Yonatan, Abba Chanan's ark verses, and the inauguration verse",
+          oneLine: "For the view that 'take for yourself' means communal property, the Gemara cites the R. Yoshiya - R. Yonatan baraita and Abba Chanan's two ark verses, then answers that the dispute concerns only takings and makings in general, while at the inauguration Aaron's 'take for yourself a calf' means from his own.",
+          shortSummary: "The Gemara asks what can be said according to the one who holds these phrases mean communal property. A baraita: R. Yoshiya says 'take for yourself' and 'make for yourself' mean from your own and 'they shall take to you' means communal; R. Yonatan says 'take for yourself' and 'they shall take to you' are both communal, and 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' Abba Chanan contrasts two ark verses: one refers to when Israel do the will of the Omnipresent, the other to when they do not. The Gemara answers that they disagree only about takings and makings in general; at the inauguration Israel are told 'take a goat kid' and Aaron 'take for yourself a calf', so 'take for yourself' there means from your own.",
+          whats: "The amud opens with a question: according to the one who says these phrases mean communal property, what is there to say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your own, 'make for yourself' means from your own, and 'they shall take to you' means communal. R. Yonatan: both 'take for yourself' and 'they shall take to you' are communal; the verse says 'take for yourself' to mean, as it were, 'I want it from yours more than from theirs.' Abba Chanan said in the name of R. Elazar: one verse says 'and make for yourself an ark of wood' and another says 'and they shall make an ark of acacia wood'; here it refers to when Israel do the will of the Omnipresent, there to when they do not (Rashi: when they do His will, the work is called by their name). The Gemara answers (Rashi: this is an answer) that they disagree only about takings in general, such as 'take for yourself spices', and makings in general, such as 'make for yourself two silver trumpets', but in these cases the verse specifies that it is from your own. At the inauguration it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering'; why is this needed? Learn from it that 'take for yourself' means from your own. Rashi: the verse changed its wording within the speech from how it began.",
+          hint: "If 'take for yourself' can mean communal property, why does the inauguration verse's 'take for yourself a calf' to Aaron, after 'take a goat kid' to Israel, still mean the calf is from Aaron's own?"
         },
         learning: {
-          learnerQuestion: "R. Abbahu's argument depended on 'kach lecha' meaning personal property - but R. Yonatan says it actually means communal. Doesn't that destroy the derivation?",
-          coreTension: "The exclusion of Rosh Hashana seemed to rest on a grammatical rule about 'kach lecha.' But that rule is itself contested. If the derivation depends on a disputed reading, it is on shaky ground.",
-          coreMove: "Bypass the general dispute by identifying explicit textual contrasts in the specific passages: each passage itself distinguishes between communal and personal property, making the general grammatical rule irrelevant to these cases.",
-          resolution: "Both the inauguration and YK passages create their own internal proof of personal property through explicit contrast - Israel is addressed one way, the Kohen Gadol another. The tannaitic dispute about the general rule does not touch these specific passages.",
+          learnerQuestion: "According to the view that 'take for yourself' means communal property, how can the inauguration verse still show that Aaron's calf is from his own?",
+          coreTension: "Line 1 asks what can be said according to the one who holds these phrases mean communal property, and the baraita shows that R. Yonatan reads 'take for yourself' as communal, so the phrase alone does not show personal property.",
+          coreMove: "The Gemara limits the dispute to takings and makings in general ('take for yourself spices', 'make for yourself two silver trumpets') and reads the inauguration verse itself: Israel are told 'take a goat kid', Aaron is told 'take for yourself a calf', and the Gemara asks why that wording is needed.",
+          resolution: "The Gemara concludes from the inauguration verse: 'take for yourself' there means from your own.",
           takeaway: {
             type: "derivation_principle",
-            text: "When a general hermeneutical rule is contested, look for a textual proof internal to the specific passage. A verse that explicitly contrasts two groups' obligations does not need an external rule to interpret it."
+            text: "Here the dispute over 'take for yourself' is limited to takings and makings in general; at the inauguration the change from 'take a goat kid' (to Israel) to 'take for yourself a calf' (to Aaron) is read as meaning the calf is from Aaron's own."
           },
           reasoningPattern: {
             id: "internal_textual_proof",
             category: "hermeneutical",
-            notes: "The Gemara overrides a disputed general rule with a specific textual contrast that is self-proving."
+            notes: "The Gemara does not decide between R. Yoshiya and R. Yonatan; it reads the inauguration verse, where the wording to Israel and to Aaron differs, as specifying personal property."
           },
-          ahaMoment: "The whole 'kach lecha' dispute becomes irrelevant because the verse in each case creates its own contrast: 'tell Israel to take a goat kid... and tell Aaron: take for yourself a calf.' The contrast is the proof - no general rule needed.",
-          learningBlocker: "Students may think the Gemara must resolve the tannaitic dispute before proceeding. Instead it shows the dispute does not apply to these passages.",
-          memoryAnchor: "Two different proof-patterns, neither within a single verse: Abba Chanan's ark texts (Deuteronomy 10:1 vs. Exodus 25:10) are far-apart verses; the inauguration's animal verses (Leviticus 9:2 to Aaron, 9:3 to Israel) are adjacent, in the same speech. Both contrast a personal command with a communal one - the contrast itself is the argument, working even for the view that 'kach lecha' generally means communal.",
+          ahaMoment: "Rashi explains the question 'why do I need it': the verse changed its wording within the speech from how it began. The change between 'take' to Israel and 'take for yourself' to Aaron, not the general meaning of the phrase, carries the inference.",
+          learningBlocker: "Learners may think the Gemara must decide between R. Yoshiya and R. Yonatan before continuing. Instead it says their dispute concerns only takings and makings in general, and that the inauguration verse specifies personal property.",
+          memoryAnchor: "Disputed, general cases: 'take for yourself spices', 'make for yourself two silver trumpets'. The inauguration: 'take a goat kid' to Israel, 'take for yourself a calf' to Aaron, so the calf is his own.",
           alternateAngles: [
-            "Abba Chanan's contextual reading of the Ark contradiction is actually a different approach entirely - he abandons the grammatical question and asks: when does God credit Israel with shared work? Answer: when they are obeying. This is a theology of collaborative merit, not a property rule."
+            "Abba Chanan's statement concerns making, not taking: one ark verse says 'make for yourself' and the other 'they shall make'. The page distinguishes them by whether Israel do the will of the Omnipresent; Rashi adds that when they do, the work is called by their name."
           ]
         },
         lines: [
@@ -4670,60 +4670,75 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "challenge",
-            label: "R. Yonatan: 'kach lecha' is communal",
+            label: "According to the communal view, what is there to say?",
             speaker: "Gemara",
-            text: "The exclusion of RH and Shavuot was based on 'kach lecha' meaning personal property. But R. Yonatan says 'kach lecha' means communal - God merely prefers Moses's contribution.",
+            text: "According to the one who says these phrases mean communal property, what is there to say?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l01",
                 vilnaLine: 1,
-                note: "Opening of 3b: R. Yonatan's position"
+                note: "Question opening the amud"
               }
             ]
           },
           {
             id: "step-02",
-            type: "case",
-            label: "Baraita: R. Yoshiya vs. R. Yonatan",
-            speaker: "Tanna",
-            text: "R. Yoshiya: 'kach lecha' = personal; 'veyikchu eilecha' = communal. R. Yonatan: both mean communal; 'kach lecha' is God saying 'I prefer yours more than theirs.'",
+            type: "proof",
+            label: "Baraita: R. Yoshiya and R. Yonatan",
+            speaker: "Baraita (R. Yoshiya, R. Yonatan)",
+            text: "R. Yoshiya: 'take for yourself' and 'make for yourself' mean from your own; 'they shall take to you' means communal. R. Yonatan: both 'take for yourself' and 'they shall take to you' mean communal; 'take for yourself' means, as it were, 'I want it from yours more than from theirs.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l02",
                 vilnaLine: 2,
-                note: "Baraita presenting the tannaitic dispute"
+                note: "The baraita of R. Yoshiya and R. Yonatan"
               }
             ]
           },
           {
             id: "step-03",
-            type: "resolution",
-            label: "Abba Chanan: context, not grammar",
-            speaker: "Abba Chanan (via R. Elazar)",
-            text: "The Ark contradiction (Deut 10:1 vs. Exod 25:10) is resolved not by grammar but by Israel's spiritual state: when they obey, they get credit; when they don't, Moses acts alone.",
+            type: "proof",
+            label: "Abba Chanan: two ark verses",
+            speaker: "Abba Chanan in the name of R. Elazar",
+            text: "One verse says 'and make for yourself an ark of wood', another 'and they shall make an ark of acacia wood'. How so? One refers to when Israel do the will of the Omnipresent, the other to when they do not. Rashi: when they do His will, the work is called by their name.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l07",
                 vilnaLine: 7,
-                note: "Abba Chanan's contextual resolution"
+                note: "Abba Chanan's ark verses"
               }
             ]
           },
           {
             id: "step-04",
-            type: "distinction",
-            label: "The specific passages prove their own point",
+            type: "answer",
+            label: "The dispute concerns only general takings and makings",
             speaker: "Gemara",
-            text: "The general kach/aseh dispute applies to ordinary occurrences. But the inauguration verse itself contrasts Israel's command with Aaron's 'kach lecha' - the contrast internally proves personal property without needing the general rule.",
+            text: "They disagree only about takings in general ('take for yourself spices') and makings in general ('make for yourself two silver trumpets'); but these cases specify that it is from your own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l12",
                 vilnaLine: 12,
-                note: "The Gemara's rejection of the dispute's relevance here"
+                note: "Rashi: this is an answer"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "proof",
+            label: "Inauguration: 'take for yourself a calf'",
+            speaker: "Gemara",
+            text: "Since it is written 'to the children of Israel speak, saying: take a goat kid for a sin-offering' and 'he said to Aaron: take for yourself a calf for a sin-offering', why is it needed? Learn from it: 'take for yourself' means from your own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-003b-l12",
+                vilnaLine: 16,
+                note: "Inauguration verse and its inference"
               }
             ]
           }
@@ -4748,10 +4763,13 @@ const DAF_CONTENT = {
         requiresUnderstanding: [
           "yoma-003a-s03"
         ],
+        prerequisiteKnowledge: [
+          "Background only, from the end of the previous amud: R. Abbahu derived Yom Kippur from the inauguration as 'his bull and ram' from 'his bull and ram', excluding Atzeret and Rosh Hashana as communal, and the Gemara noted that this works for the one who holds 'take for yourself' means from your own."
+        ],
         misconceptions: [
           {
-            misconception: "The tannaitic dispute over 'kach lecha' must be resolved before the argument can proceed.",
-            correction: "The Gemara shows the dispute is irrelevant to these specific cases. Both passages create their own internal proof of personal property through explicit textual contrast - independent of any general rule about 'kach lecha.'",
+            misconception: "The Gemara rules for R. Yoshiya that 'take for yourself' always means from one's own property.",
+            correction: "The Gemara does not decide the dispute. It says the dispute concerns only takings and makings in general, and that at the inauguration the verse itself specifies personal property.",
             correctedByStepId: "step-04"
           }
         ],
@@ -4761,41 +4779,37 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two parallel verse columns - inauguration verse showing Israel's command vs. Aaron's 'kach lecha,' YK verse showing 'from the community' vs. 'his bull' - the contrast visible side-by-side",
-            role: "anchor",
-            priority: 1
+            item: "The inauguration verse as quoted on the page: to Israel 'take a goat kid for a sin-offering', to Aaron 'take for yourself a calf for a sin-offering', with the change in wording highlighted"
           },
           {
-            item: "Abba Chanan's ark resolution: two verses side by side (Deut 10:1 singular, Exod 25:10 plural) with arrow pointing to 'when Israel obeys vs. not'",
-            role: "aha",
-            priority: 2
+            item: "Abba Chanan's two ark verses side by side: 'and make for yourself an ark of wood' and 'and they shall make an ark of acacia wood', with the page's distinction: when Israel do the will of the Omnipresent and when they do not"
           }
         ],
         quizSeeds: [
           {
-            question: "R. Yonatan says 'kach lecha' means communal property - God just prefers Moses's contribution. How does this threaten R. Abbahu's exclusion of Rosh Hashana?",
-            answer: "R. Abbahu had derived that the YK/inauguration offerings must be personal because of the 'kach lecha' phrase. If R. Yonatan is right that 'kach lecha' is actually communal, then this phrase proves nothing about personal property - and Rosh Hashana cannot be excluded on that basis.",
+            question: "According to R. Yonatan, what do 'take for yourself' and 'they shall take to you' mean, and why does the verse say 'take for yourself'?",
+            answer: "Both mean communal property. 'Take for yourself' means, as it were, 'I want it from yours more than from theirs.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-003b-l01",
-                vilnaLine: 1
+                lineId: "yoma-003b-l02",
+                vilnaLine: 2
               }
             ]
           },
           {
-            question: "How does the Gemara salvage the personal-property requirement for the inauguration and YK offerings despite the tannaitic dispute?",
-            answer: "By finding explicit textual contrasts within each passage: the inauguration verse addresses Israel communally and then addresses Aaron with 'kach lecha' - the contrast itself proves Aaron must use personal funds. Similarly for YK. This proof works regardless of the general 'kach lecha' rule.",
+            question: "How does the Gemara show that at the inauguration 'take for yourself' means from Aaron's own property, despite the dispute?",
+            answer: "It says the dispute concerns only takings and makings in general. At the inauguration Israel are told 'take a goat kid for a sin-offering' while Aaron is told 'take for yourself a calf for a sin-offering'; since that wording is otherwise not needed, learn from it that 'take for yourself' there means from your own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l12",
-                vilnaLine: 12
+                vilnaLine: 16
               }
             ]
           }
         ],
-        finalRuling: "The bull (chatat) on Yom Kippur and at the inauguration must come from the Kohen Gadol's personal funds - proven by explicit textual contrast within each passage, independent of the disputed 'kach lecha' rule. The ram's personal-property status is not proven this way; it rests on a separate, structural argument (Rav Ashi, sugya 2).",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
@@ -4821,32 +4835,32 @@ const DAF_CONTENT = {
           startLineId: "yoma-003b-l20",
           endLineId: "yoma-003b-l30",
           startVilnaLine: 20,
-          endVilnaLine: 30
+          endVilnaLine: 34
         },
         display: {
-          title: "Explicit derivation for Yom Kippur; Rav Ashi's exclusion and Ravina's teaching (two transmissions)",
-          oneLine: "For YK, 'his bull' in the same verse as 'from the community' proves personal property. Rav Ashi adds: derive bull-chatat + ram-olah from bull-chatat + ram-olah. A teaching of Ravina is transmitted in two versions - one holds he derived High-Priest service from High-Priest service; the other, that he derived initial service in the place from initial service in the place.",
-          shortSummary: "Yom Kippur's explicit proof: Leviticus 16 mentions the community's goats and then adds 'his bull' (the contrast implies personal). Rav Ashi offers a structural exclusion: the inauguration and YK share a bull-chatat + ram-olah pair; RH and Shavuot don't - excluding them. A teaching of Ravina reaches the Gemara in two alternate versions ('ika de'amri' - some say instead): one has him deriving High-Priest-restricted service from High-Priest-restricted service; the other has him deriving initial service in the sanctuary from initial service in the sanctuary. Only one of these is what Ravina actually said.",
-          whats: "Yom Kippur's proof: Leviticus 16 commands the KG to take two goats 'from the community' (for the people) and then says 'he shall bring his bull' - the word 'his' in the same verse as 'from the community' proves personal ownership. Rav Ashi offers another approach: derive from the structural matching of offering types: inauguration and YK both involve a bull-chatat + ram-olah combination. Rosh Hashana and Shavuot bring only olot (no chatat) - so they cannot be derived from the inauguration's chatat-olah pattern. A teaching of Ravina is then transmitted in two alternate versions, introduced by the standard 'ika de'amri' (some say instead) formula - a marker for a competing report of what one authority actually said, not a second teaching alongside the first. Version 1: derive KG-restricted service from KG-restricted service. Version 2: 'initial service in the place' - the Holy of Holies was entered for the first time on the eighth day and on Yom Kippur.",
-          hint: "Rav Ashi's argument and Ravina's teaching work even without the personal-property derivation. Why does the Gemara transmit Ravina's own teaching in two alternate versions instead of settling on one?"
+          title: "Yom Kippur's 'which is his'; Rav Ashi's bull-and-ram pair; Ravina in two versions",
+          oneLine: "The Gemara reads 'the bull of the sin-offering which is his' as meaning from Aaron's own; Rav Ashi derives Yom Kippur's bull-and-ram pair from the inauguration's, excluding Rosh Hashana and Atzeret; Ravina derives service by the High Priest from service by the High Priest, or, as some report, first service in a place from first service in a place.",
+          shortSummary: "Continuing its answer, the Gemara notes that Yom Kippur's verses give Aaron a bull for a sin-offering and take two goats from the congregation, so 'the bull of the sin-offering which is his' teaches that 'his' means from his own. Rav Ashi derives bull for a sin-offering and ram for a burnt-offering from the same pair, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. Ravina derives service by the High Priest from service by the High Priest, excluding all the earlier difficulties. Some report that Ravina said first service from first service; since first by the High Priest would repeat the first version, the Gemara explains it as first service in a place.",
+          whats: "Yom Kippur: since it is written 'with this Aaron shall come into the Sanctuary, with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it that this 'his' means from his own. Rav Ashi said: we derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings. Rashi: on Yom Kippur the bull for a sin-offering and ram for a burnt-offering are the High Priest's individual offering, and on the eighth day of the inauguration there was likewise a calf for a sin-offering and a ram for a burnt-offering. Ravina said: we derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest (Rashi cites 'and Aaron drew near to the altar'). Some say Ravina said: we derive first service from first service, excluding those that are not first. The Gemara asks what 'first' means: if first by the High Priest, that is the first version; rather, first service in a place from first service in a place. Rashi: the first Yom Kippur was the first service in the innermost place, where no one had entered for service before, and the eighth day of the inauguration was the first service on the outer altar; Moses's service during the seven days does not count, since he served in a white robe rather than priestly garments.",
+          hint: "Why does the Gemara reject reading Ravina's 'first service' as first service by the High Priest, and how does it explain it instead?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara need three independent arguments (personal property, offering profile, High Priest service) when one would suffice?",
-          coreTension: "Each argument has its own scope of exclusion - they don't all exclude exactly the same set of candidates. The question is whether they converge on the same correct answer by different paths.",
-          coreMove: "The personal-property proof and Rav Ashi's offering-profile argument are two independent lines of reasoning; Ravina's teaching is a third, but reaches the Gemara as two alternate reports of what he actually said, not two additional arguments stacked on top.",
-          resolution: "The personal-property proof and Rav Ashi's offering-profile argument each independently support excluding Rosh Hashana and Shavuot. Ravina's own teaching adds a third angle, but is preserved as two competing transmissions ('ika de'amri') of a single position - only one candidate version is what he actually held, not both simultaneously.",
+          learnerQuestion: "Besides 'which is his', what do Rav Ashi and Ravina point to that Yom Kippur shares with the inauguration and the excluded days lack?",
+          coreTension: "Each statement here names a different feature shared by Yom Kippur and the inauguration, and the alternate report of Ravina must be read so that it does not repeat his first version.",
+          coreMove: "Rav Ashi matches the offering pair (bull for a sin-offering, ram for a burnt-offering); Ravina matches service by the High Priest; the alternate report is explained as first service in a place, since first by the High Priest would be identical to the first version.",
+          resolution: "The Gemara concludes that 'his' in the Yom Kippur verse means from his own. Rav Ashi excludes Rosh Hashana and Atzeret; Ravina excludes all the earlier difficulties as not service by the High Priest; in the other report he excludes those that are not first service in a place.",
           takeaway: {
-            type: "logical_principle",
-            text: "Independent derivations from different authorities can reinforce the same conclusion without needing to be individually decisive - but a single teaching transmitted in two alternate versions ('ika de'amri') is not the same thing as two independent arguments; only one version is what the authority actually said."
+            type: "derivation_principle",
+            text: "Here Yom Kippur is matched to the inauguration in several ways by different speakers: 'which is his' (the Gemara), the bull-and-ram pair (Rav Ashi), service by the High Priest (Ravina), and, in another report of Ravina, first service in a place."
           },
           reasoningPattern: {
             id: "converging_arguments",
             category: "logical",
-            notes: "Two independent authorities (the anonymous YK-verse proof and Rav Ashi) each derive the exclusion through a different hermeneutical lens; a third teaching from Ravina survives only as two alternate transmissions of one position, not a confirmed third independent derivation."
+            notes: "Several statements name different features shared by Yom Kippur and the inauguration; the page does not compare or choose among them, and records Ravina's statement in two versions."
           },
-          ahaMoment: "Ravina's 'initial service in the place' is the most precise criterion: it captures the uniqueness of both the eighth day and Yom Kippur (first services ever performed at their respective locations) without relying on offering profiles or priestly rank.",
-          learningBlocker: "Students may wonder why three arguments are needed if one works. The Gemara preserves all three because each excludes different hypothetical extensions of the rule, and each illuminates a different dimension of what makes YK analogous to the inauguration.",
-          memoryAnchor: "Two independent lenses on the exclusion - personal property (the bull is 'his') and offering profile (bull-chatat + ram-olah, not two olot) - plus a third from Ravina, transmitted in two competing versions ('ika de'amri'): High-Priest-only service, or initial service in the place. Only one version is what Ravina actually said."
+          ahaMoment: "The Gemara tests the alternate report by asking what 'first' means: if it meant first by the High Priest, it would be the first version, so it must mean first in a place. Rashi: the first Yom Kippur was the first service in the innermost place, and the eighth day of the inauguration the first service on the outer altar.",
+          learningBlocker: "Learners may read 'first service in a place' as the same place on both occasions. Per Rashi, Yom Kippur's first was in the innermost place, while the eighth day of the inauguration was the first service on the outer altar.",
+          memoryAnchor: "Yom Kippur matches the inauguration by: 'which is his'; bull for a sin-offering plus ram for a burnt-offering (Rav Ashi); service by the High Priest (Ravina); or first service in a place (Ravina, as some report)."
         },
         lines: [
           { id: "yoma-003b-l20", kind: "gemara", he: "בְּיוֹם הַכִּפּוּרִים מִכְּדֵי כְּתִיב:\n״בְּזֹאת יָבֹא אַהֲרֹן אֶל הַקֹּדֶשׁ בְּפַר בֶּן בָּקָר\nלְחַטָּאת וְגוֹ׳ ... וּמֵאֵת עֲדַת בְּנֵי יִשְׂרָאֵל יִקַּח\nשְׁנֵי שְׂעִירֵי עִזִּים לְחַטָּאת״. ״וְהִקְרִיב אֶת פַּר\nהַחַטָּאת אֲשֶׁר לוֹ״ לְמָה לִי? שְׁמַע מִינַּהּ: הַאי ״לוֹ״\n— מִשֶּׁלּוֹ הוּא.",
@@ -4866,39 +4880,39 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "proof",
-            label: "YK explicit: 'his bull' vs. 'from the community'",
+            label: "Yom Kippur: 'the bull of the sin-offering which is his'",
             speaker: "Gemara",
-            text: "Leviticus 16 commands taking two goats 'from the community of Israel' for the people, then says 'he shall bring his sin-offering bull.' The contrast within the verse proves the bull must be personal.",
+            text: "Since it is written 'with this Aaron shall come... with a bull for a sin-offering' and 'from the congregation of the children of Israel he shall take two goats for a sin-offering', why is 'and he shall offer the bull of the sin-offering which is his' needed? Learn from it: this 'his' means from his own.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l20",
                 vilnaLine: 20,
-                note: "Explicit proof for YK personal property"
+                note: "Yom Kippur half of the Gemara's answer"
               }
             ]
           },
           {
             id: "step-02",
             type: "proof",
-            label: "Rav Ashi: offering profile",
+            label: "Rav Ashi: bull and ram from bull and ram",
             speaker: "Rav Ashi",
-            text: "Derive bull-chatat + ram-olah (YK) from bull-chatat + ram-olah (inauguration), to the exclusion of Rosh Hashana and Shavuot - where both offerings are olot, not the chatat-olah pair.",
+            text: "We derive bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering, excluding Rosh Hashana and Atzeret, where both are burnt-offerings.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l25",
                 vilnaLine: 25,
-                note: "Rav Ashi's offering-profile exclusion"
+                note: "Rav Ashi's statement"
               }
             ]
           },
           {
             id: "step-03",
             type: "proof",
-            label: "Ravina (one version): High Priest service from High Priest service",
+            label: "Ravina: High Priest service from High Priest service",
             speaker: "Ravina",
-            text: "One transmission of Ravina's teaching: derive High Priest-restricted service (YK) from High Priest-restricted service (inauguration) - excluding all the other candidates, whose service may be performed by any kohen.",
+            text: "We derive service by the High Priest from service by the High Priest, excluding all our difficulties, which are not service by the High Priest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4910,16 +4924,46 @@ const DAF_CONTENT = {
           },
           {
             id: "step-04",
-            type: "proof",
-            label: "Ravina (alternate version, 'ika de'amri'): initial service in the place",
-            speaker: "Ravina (alternate version)",
-            text: "The alternate transmission ('ika de'amri' - some say instead) of Ravina's teaching: derive initial service in the sacred place (first entry into the Holy of Holies on YK) from initial service in the sacred place (first service at the Tabernacle on the eighth day).",
+            type: "proposal",
+            label: "Some say: first service from first service",
+            speaker: "Ravina (as some report)",
+            text: "Some say Ravina said: we derive first service from first service, excluding those that are not first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l30",
                 vilnaLine: 30,
-                note: "Ravina's second version: first service in the place"
+                note: "Alternate report of Ravina"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "question",
+            label: "What is 'first'?",
+            speaker: "Gemara",
+            text: "What is 'first'? If first by the High Priest, that is the first version.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-003b-l30",
+                vilnaLine: 32,
+                note: "The Gemara's question on the alternate report"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "resolution",
+            label: "First service in a place",
+            speaker: "Gemara",
+            text: "Rather, first service in a place from first service in a place. Rashi: the first Yom Kippur was the first service in the innermost place; the eighth day of the inauguration was the first service on the outer altar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-003b-l30",
+                vilnaLine: 34,
+                note: "First service in a place"
               }
             ]
           }
@@ -4941,9 +4985,9 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The Gemara gives three independent, simultaneously-held arguments for the same exclusion.",
-            correction: "Two are independent (the personal-property contrast and Rav Ashi's offering-profile argument). The third, from Ravina, is transmitted in two alternate versions via the 'ika de'amri' formula - a marker for competing reports of a single position, not two additional proofs. Only one version is what Ravina actually held.",
-            correctedByStepId: "step-04"
+            misconception: "Ravina's 'first service' in the alternate report means the first service performed by a High Priest.",
+            correction: "The Gemara rejects that reading because it would be identical to Ravina's first version, and explains it as first service in a place.",
+            correctedByStepId: "step-06"
           }
         ],
         relatedSugyot: [
@@ -4952,20 +4996,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Three-column comparison: YK offering profile (bull-chatat + ram-olah) vs. RH offering profile (both olot) vs. inauguration profile (bull-chatat + ram-olah) - showing which pairs match",
-            role: "anchor",
-            priority: 1
+            item: "Offering pairs: Yom Kippur (bull for a sin-offering, ram for a burnt-offering) and, per Rashi, the eighth day of the inauguration (calf for a sin-offering, ram for a burnt-offering), beside Rosh Hashana and Atzeret, where both are burnt-offerings"
           },
           {
-            item: "Ravina's criterion: 'initial service in the place' - timeline showing eighth day of inauguration (first entry at the altar) and first Yom Kippur (first entry into the Holy of Holies) as the only two qualifying moments",
-            role: "aha",
-            priority: 2
+            item: "Per Rashi on 'first in a place': the first Yom Kippur as the first service in the innermost place, and the eighth day of the inauguration as the first service on the outer altar"
           }
         ],
         quizSeeds: [
           {
-            question: "How does Rav Ashi's argument exclude Rosh Hashana from deriving from the inauguration?",
-            answer: "The inauguration and YK both involve a bull-chatat + ram-olah combination. On Rosh Hashana, both the bull and ram are olot - no chatat. You can only derive 'bull-chatat + ram-olah' from 'bull-chatat + ram-olah,' so RH is excluded.",
+            question: "How does Rav Ashi's statement exclude Rosh Hashana and Atzeret?",
+            answer: "He derives bull for a sin-offering and ram for a burnt-offering from bull for a sin-offering and ram for a burnt-offering; on Rosh Hashana and Atzeret both of them are burnt-offerings, so they are excluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4975,18 +5015,18 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What does Ravina's second version mean by 'initial service in the place'?",
-            answer: "The Yom Kippur service involves entering the Holy of Holies - which on the first Yom Kippur was entered for the very first time. Similarly, the eighth day of the inauguration was the first service performed at the outer altar. Both are 'initial' services at their respective locations. This criterion uniquely captures both occasions.",
+            question: "Why does the Gemara not explain Ravina's alternate version as first service by the High Priest, and how does it explain it?",
+            answer: "Because that would be identical to his first version (service by the High Priest). It explains it as first service in a place; per Rashi, the first Yom Kippur in the innermost place and the eighth day of the inauguration on the outer altar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l30",
-                vilnaLine: 30
+                vilnaLine: 33
               }
             ]
           }
         ],
-        finalRuling: "Yom Kippur is the sole calendar event whose seven-day separation requirement derives from the inauguration at Torah level, established by the personal-property contrast, Rav Ashi's offering-profile argument, and a teaching of Ravina transmitted in two alternate versions.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
@@ -4994,7 +5034,8 @@ const DAF_CONTENT = {
           "kohen-gadol-service",
           "rav-ashi",
           "ravina",
-          "textual-proof"
+          "textual-proof",
+          "first-service-in-place"
         ],
         review: {
           learning: "ai_generated",
@@ -5012,32 +5053,32 @@ const DAF_CONTENT = {
           startLineId: "yoma-003b-l35",
           endLineId: "yoma-003b-l41",
           startVilnaLine: 35,
-          endVilnaLine: 41
+          endVilnaLine: 44
         },
         display: {
           title: "Rav Dimi's report: one case or two derived from the inauguration?",
-          oneLine: "R. Yochanan derives only Yom Kippur from 'to do, to atone'; R. Yehoshua b. Levi derives both heifer and YK. But the mishna explicitly mentions both separations - so R. Yochanan must hold heifer sequestering is only rabbinic (a maaleh).",
-          shortSummary: "Rav Dimi reports a disagreement between leading Amoraim: R. Yochanan reads 'to do, to atone' as referring only to YK; R. Yehoshua b. Levi reads it as referring to both heifer ('to do') and YK ('to atone'). The Gemara challenges R. Yochanan's one-case position with the mishna's explicit mention of heifer sequestering. R. Yochanan resolves this: heifer sequestering is rabbinic only. A further challenge from a transmission in R. Yochanan's own name teaching two cases is resolved: that was his teacher R. Yishmael's view, transmitted through R. Yochanan but not his own.",
-          whats: "Rav Dimi brings a report from Israel: R. Yochanan taught that the verse 'to do, to atone' derives only Yom Kippur from the inauguration; R. Yehoshua b. Levi taught it derives both the heifer and Yom Kippur. The Gemara immediately challenges R. Yochanan: the mishna itself lists heifer sequestering as equal to YK sequestering - doesn't that prove two cases? R. Yochanan's answer is terse: the heifer sequestering is a rabbinic enhancement (maaleh) without a Torah source. A further complication: a different chain of transmission quotes R. Yochanan himself as teaching two cases. Resolution: that transmission was in the name of his teacher R. Yishmael; when Ravin came from Israel, he clarified that R. Yochanan personally held only one case.",
-          hint: "R. Yochanan's position has a significant consequence: heifer sequestering is only rabbinic while YK sequestering is Torah-level. What practical difference could this make?"
+          oneLine: "Rav Dimi reports that R. Yochanan taught one case from 'to do, to atone' (Yom Kippur) and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur); the Gemara answers the mishna's seven days before the heifer as a mere added stringency, and a two-case statement in R. Yochanan's name as his teacher's.",
+          shortSummary: "When Rav Dimi came he said: R. Yochanan taught one case, 'to do, to atone' referring to the acts of Yom Kippur; R. Yehoshua ben Levi taught two, 'to do' for the acts of the heifer and 'to atone' for the acts of Yom Kippur. The Gemara challenges R. Yochanan from the mishna's seven days before burning the heifer and answers: a mere added stringency. It challenges again from R. Minyomi bar Chilkiya's report of R. Yochanan teaching two cases and answers: that is his teacher's, as Ravin reported R. Yochanan saying it in the name of R. Yishmael.",
+          whats: "When Rav Dimi came he said: R. Yochanan taught one and R. Yehoshua ben Levi taught two. R. Yochanan: 'to do, to atone' - these are the acts of Yom Kippur (Rashi: he expounds only one separation from this verse). R. Yehoshua ben Levi: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur. The Gemara asks: did R. Yochanan teach only one? But we learned seven days before Yom Kippur and seven days before burning the heifer. Answer: a mere added stringency (Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it). The Gemara asks again: R. Minyomi bar Chilkiya said in the name of R. Machseya bar Idi in the name of R. Yochanan: 'as was done this day, the Lord commanded to do, to atone for you' - 'to do' is the acts of the heifer, 'to atone' the acts of Yom Kippur. Answer: that is his teacher's, for when Ravin came he said that R. Yochanan said in the name of R. Yishmael: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
+          hint: "If R. Yochanan derives only Yom Kippur from 'to do, to atone', how does the Gemara account for the mishna's seven days before burning the heifer and for the two-case statement in his name?"
         },
         learning: {
-          learnerQuestion: "Why does R. Yochanan insist on deriving only one case from the inauguration, when the mishna clearly mandates both?",
-          coreTension: "R. Yochanan is committed to reading 'to do, to atone' as a single unified phrase referring to one event (YK), not two. But the mishna's explicit parallel - 'seven days before YK, seven days before the heifer' - seems to directly contradict his position.",
-          coreMove: "Classify the heifer sequestering as rabbinic (maaleh) rather than Torah-derived. This keeps the derivation clean (one Torah source, one Torah-derived case) while accommodating the mishna as a rabbinic enactment.",
-          resolution: "R. Yochanan: 'to do, to atone' = one case (YK). The heifer sequestering is a rabbinic stringency added because the Sages permitted a tvul yom to perform the heifer ritual. The apparent contradiction from his own transmitted ruling is resolved: that was his teacher's view.",
+          learnerQuestion: "How can R. Yochanan teach only one case from 'to do, to atone' when the mishna also lists seven days before burning the heifer and a statement in his name teaches two?",
+          coreTension: "R. Yochanan's one-case reading faces two challenges: the mishna's seven days before burning the heifer, and a statement in his own name that 'to do' is the heifer and 'to atone' is Yom Kippur.",
+          coreMove: "The Gemara answers the first challenge with 'a mere added stringency' (maalah be'alma) and the second with 'that is his teacher's'.",
+          resolution: "The heifer's seven days are a mere added stringency; the two-case statement is his teacher's, as Ravin reported R. Yochanan saying it in the name of R. Yishmael.",
           takeaway: {
             type: "legal_principle",
-            text: "A rabbinic enactment (maaleh) may look identical to a Torah obligation in practice but differs in scope and overridability. Classifying a law as one vs. the other has real legal consequences."
+            text: "For R. Yochanan as presented here, only Yom Kippur is derived from 'to do, to atone'; the Gemara calls the seven days before burning the heifer a mere added stringency and assigns the two-case reading to his teacher, R. Yishmael."
           },
           reasoningPattern: {
             id: "rabbinic_vs_torah",
             category: "conceptual",
-            notes: "The same external practice (seven-day sequestering) is Torah-level for YK and rabbinic for the heifer. The distinction matters for edge cases where the full requirement cannot be met."
+            notes: "Two answers of different kinds defend one position: classifying the heifer's seven days as a mere added stringency, and assigning a statement transmitted in R. Yochanan's name to his teacher."
           },
-          ahaMoment: "The transmission chain matters: what R. Yochanan cited in one context was his teacher R. Yishmael's ruling. When Ravin came from Israel, he clarified what R. Yochanan personally held. The Gemara carefully distinguishes between 'R. Yochanan said X' and 'R. Yochanan cited X in the name of R. Yishmael.'",
-          learningBlocker: "Students may assume the mishna's listing of both cases settles the question in favor of two-case Torah derivation. R. Yochanan shows that mishna passages can reflect rabbinic requirements, not only Torah-derived ones.",
-          memoryAnchor: "R. Yochanan reads one case from the verse but the mishna lists two. His bridge: the second case (heifer) is a rabbinic maaleh, not a Torah derivation. The verse teaches only YK; the Sages added the heifer as a compensating stringency for their tvul yom leniency."
+          ahaMoment: "The two-case statement in R. Yochanan's name is not presented as his own view: the Gemara calls it his teacher's, and Ravin's report has R. Yochanan saying it in the name of R. Yishmael.",
+          learningBlocker: "Learners may think the mishna's seven days before burning the heifer refute R. Yochanan. The Gemara answers that those seven days are a mere added stringency; Rashi explains it as one of many stringencies made because of the leniency of deliberately rendering the burning priest impure.",
+          memoryAnchor: "R. Yochanan: one (Yom Kippur). R. Yehoshua ben Levi: two ('to do' = heifer, 'to atone' = Yom Kippur). Heifer's seven days: a mere added stringency. Two-case statement in R. Yochanan's name: his teacher's (R. Yishmael)."
         },
         lines: [
           { id: "yoma-003b-l35", kind: "gemara", he: "כִּי אֲתָא רַב דִּימִי, אָמַר: רַבִּי יוֹחָנָן\nמַתְנֵי חֲדָא, [רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי] מַתְנֵי תַּרְתֵּי.\nרַבִּי יוֹחָנָן מַתְנֵי חֲדָא: ״לַעֲשׂוֹת לְכַפֵּר״ — אֵלּוּ מַעֲשֵׂה\nיוֹם הַכִּפּוּרִים. [וִיהוֹשֻׁעַ בֶּן לֵוִי] מַתְנֵי תַּרְתֵּי: ״לַעֲשׂוֹת״\n— אֵלּוּ מַעֲשֵׂה פָרָה, ״לְכַפֵּר״ — אֵלּוּ מַעֲשֵׂה יוֹם\nהַכִּפּוּרִים.",
@@ -5056,13 +5097,13 @@ const DAF_CONTENT = {
             type: "case",
             label: "Rav Dimi's report",
             speaker: "Rav Dimi",
-            text: "R. Yochanan taught one case: 'to do, to atone' = YK service only. R. Yehoshua b. Levi taught two cases: 'to do' = heifer, 'to atone' = YK.",
+            text: "R. Yochanan taught one: 'to do, to atone' - the acts of Yom Kippur. R. Yehoshua ben Levi taught two: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l35",
                 vilnaLine: 35,
-                note: "Rav Dimi's report from Eretz Yisrael"
+                note: "When Rav Dimi came"
               }
             ]
           },
@@ -5071,58 +5112,58 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "The mishna lists both",
             speaker: "Gemara",
-            text: "How can R. Yochanan derive only one case? The mishna explicitly mentions both: seven days before YK and seven days before burning the heifer!",
+            text: "Did R. Yochanan teach only one? But we learned: seven days before Yom Kippur, and seven days before burning the heifer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l40",
                 vilnaLine: 40,
-                note: "Challenge from the mishna's dual listing"
+                note: "Challenge from the mishna"
               }
             ]
           },
           {
             id: "step-03",
             type: "answer",
-            label: "Heifer sequestering is a maaleh only",
-            speaker: "R. Yochanan",
-            text: "The heifer sequestering is a rabbinic stringency - a compensating measure for the leniency of permitting a tvul yom to perform the heifer service. The mishna records a rabbinic requirement, not a Torah-derived one.",
+            label: "A mere added stringency",
+            speaker: "Gemara",
+            text: "The heifer's seven days are a mere added stringency (maalah be'alma). Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l41",
                 vilnaLine: 41,
-                note: "R. Yochanan: 'maaleh be'alma'"
+                note: "'maalah be'alma'"
               }
             ]
           },
           {
             id: "step-04",
             type: "challenge",
-            label: "But R. Yochanan himself taught two cases",
+            label: "R. Yochanan cited as teaching two",
             speaker: "Gemara",
-            text: "But didn't R. Minyomi bar Chilkiya cite a ruling from R. Yochanan explicitly deriving both heifer and YK from the verse 'to do, to atone'?",
+            text: "But R. Minyomi bar Chilkiya said in the name of R. Machseya bar Idi in the name of R. Yochanan: 'as was done this day, the Lord commanded to do, to atone for you' - 'to do' is the acts of the heifer, 'to atone' the acts of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l41",
-                vilnaLine: 41,
-                note: "Second challenge: R. Yochanan's own transmitted ruling"
+                vilnaLine: 42,
+                note: "Second challenge"
               }
             ]
           },
           {
             id: "step-05",
-            type: "resolution",
-            label: "That was his teacher R. Yishmael's view",
+            type: "answer",
+            label: "That is his teacher's",
             speaker: "Gemara",
-            text: "The two-case ruling cited in R. Yochanan's name was really his teacher R. Yishmael's view. Ravin later clarified: R. Yochanan personally held one case; the two-case teaching he had transmitted was in the name of R. Yishmael.",
+            text: "That statement is his teacher's: when Ravin came he said that R. Yochanan said in the name of R. Yishmael: 'to do' - the acts of the heifer; 'to atone' - the acts of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l41",
-                vilnaLine: 41,
-                note: "Resolution: attributed to R. Yishmael via R. Yochanan"
+                vilnaLine: 44,
+                note: "'That is his teacher's' and Ravin's report"
               }
             ]
           }
@@ -5145,9 +5186,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "If the mishna requires heifer sequestering, it must be Torah-level.",
-            correction: "R. Yochanan shows that the mishna can record a rabbinic enactment (maaleh) that looks identical to a Torah requirement in practice. Classification as Torah vs. rabbinic is not always visible in the mishna's language.",
+            misconception: "If the mishna requires seven days before burning the heifer, R. Yochanan must derive the heifer from the verse.",
+            correction: "The Gemara answers that the heifer's seven days are a mere added stringency (maalah be'alma).",
             correctedByStepId: "step-03"
+          },
+          {
+            misconception: "The statement in R. Yochanan's name that 'to do' is the heifer and 'to atone' is Yom Kippur is his own view.",
+            correction: "The Gemara says it is his teacher's; Ravin reported R. Yochanan saying it in the name of R. Yishmael.",
+            correctedByStepId: "step-05"
           }
         ],
         relatedSugyot: [
@@ -5157,20 +5203,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two-column table: R. Yochanan's reading (one case: YK) vs. R. Yehoshua b. Levi's reading (two cases: heifer + YK) - with the same verse text above both columns",
-            role: "contrast",
-            priority: 1
+            item: "Two-column table: R. Yochanan's reading (one case: Yom Kippur) vs. R. Yehoshua ben Levi's reading (two cases: heifer and Yom Kippur), with 'to do, to atone' above both columns"
           },
           {
-            item: "Transmission chain diagram: R. Yishmael -> R. Yochanan (attributed) -> R. Minyomi bar Chilkiya (cited as two cases) vs. R. Yochanan's own position (one case) clarified by Ravin",
-            role: "aha",
-            priority: 2
+            item: "Transmission chain: R. Minyomi bar Chilkiya - R. Machseya bar Idi - R. Yochanan (two cases), and Ravin - R. Yochanan in the name of R. Yishmael (two cases), with the Gemara's answer 'that is his teacher's'"
           }
         ],
         quizSeeds: [
           {
-            question: "R. Yochanan holds the verse derives only one case from the inauguration. How does he explain the mishna's explicit mention of heifer sequestering?",
-            answer: "Heifer sequestering is a maaleh - a rabbinic enhancement with no Torah source. The Sages added it as a compensating stringency because they permitted a tvul yom to burn the heifer (a leniency). The mishna records a rabbinic requirement, not a Torah-derived one.",
+            question: "R. Yochanan derives only Yom Kippur from the verse. How does the Gemara answer the mishna's seven days before burning the heifer?",
+            answer: "It is a mere added stringency (maalah be'alma). Rashi: because they were lenient to deliberately render impure the priest who burns the heifer, they made many stringencies for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5180,22 +5222,20 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How is the apparent contradiction resolved between R. Yochanan citing one case and the transmission in his name citing two cases?",
-            answer: "The two-case ruling in R. Yochanan's name was actually his teacher R. Yishmael's view, which R. Yochanan transmitted in his teacher's name but did not personally hold. Ravin's report from Eretz Yisrael clarifies R. Yochanan's own position: one case only.",
+            question: "How does the Gemara answer R. Minyomi bar Chilkiya's report that R. Yochanan taught two cases?",
+            answer: "That statement is his teacher's: when Ravin came he reported R. Yochanan saying the two-case reading in the name of R. Yishmael.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l41",
-                vilnaLine: 41
+                vilnaLine: 44
               }
             ]
           }
         ],
         finalRuling: "",
         difficulty: "advanced",
-        alternateAngles: [
-          "The distinction between R. Yochanan 'saying' something and R. Yochanan 'citing his teacher' is critical in Talmudic transmission. Ravin's report resolves the contradiction by clarifying what R. Yochanan personally held vs. what he attributed to R. Yishmael."
-        ],
+        alternateAngles: [],
         topicTags: [
           "one-case-vs-two",
           "maaleh-bealma",
@@ -5223,28 +5263,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Reish Lakish challenges the inauguration derivation; proposes Sinai instead",
-          oneLine: "If YK derives from the inauguration, all inauguration details should invalidate YK if violated - but Reish Lakish himself shows via the mishna's 'matkin' vs. 'mafrishin' word choice that they don't. He proposes Sinai as his own source instead: six days Moses was covered in cloud. The page ends with the challenge that our mishna says seven days, not six.",
-          shortSummary: "Reish Lakish presses a formal challenge: deriving from the inauguration would require all inauguration details to be indispensable. The mishna itself refutes this - the backup priest is 'designated' (matkin), not 'separated' (mafrishin), showing sequestering is not indispensable. Reish Lakish then reveals his alternative: Sinai, where Moses was covered in cloud for six days before God called him on the seventh. This gives a general principle - anyone entering the Divine Presence requires six days of preparation. But our mishna requires seven - and the daf ends open.",
-          whats: "Reish Lakish challenges R. Yochanan: if YK derives from the inauguration, then all the details written about the inauguration should invalidate the service if violated - including, perhaps, the backup priest needing to be separated too. But the mishna uses 'matkin' (designate, prepare) for the backup priest, not 'mafrishin' (separate). If sequestering were indispensable, the mishna would use 'mafrishin' for both the KG and the backup. The word difference proves sequestering is not invalidating. R. Yochanan turns the challenge back: so then where do YOU derive it from? Reish Lakish reveals his source: Moses at Sinai. The cloud covered Moses for six days before God called to him on the seventh - proving that anyone entering the Divine Presence needs six days of preparation. The challenge: our mishna says seven. Reish Lakish's answer (continuing on 4a): the mishna follows R. Yehuda b. Beteira, who requires seven out of concern for niddah impurity.",
-          hint: "The 'matkin' vs. 'mafrishin' argument is a close reading of a single word. What makes this kind of argument reliable evidence in Talmudic reasoning?"
+          oneLine: "Reish Lakish challenges R. Yochanan: if derived from the inauguration, all that is written there should be indispensable, yet the mishna says they prepare another priest, not that they separate him. His own source is Sinai: six days of cloud, then the call on the seventh, a binyan av for six days of separation. Challenged that the mishna says seven, the answer begins that it follows R. Yehuda ben Beteira, who is concerned about impurity; the sentence continues on the next amud.",
+          shortSummary: "Reish Lakish asks R. Yochanan where he derives the separation from: from the inauguration? Then just as there all that is written is indispensable, so here too. If he answers that this is so, the mishna says they prepare another priest and does not say they separate him; and 'prepare' cannot mean 'separate', or the mishna would use one verb for both. R. Yochanan asks Reish Lakish for his own source: Sinai, where the cloud covered six days and He called to Moses on the seventh day, a binyan av that whoever enters the camp of the Shechinah requires six days of separation. The Gemara objects that the mishna says seven, and the answer begins: the mishna is R. Yehuda ben Beteira, who is concerned about impurity; the amud ends mid-sentence.",
+          whats: "Reish Lakish said to R. Yochanan: from where do you derive it? From the inauguration. If so, just as at the inauguration all that is written there is indispensable, so here too all that is written should be indispensable. And if you say that is indeed so, but we learned: 'they prepare another priest in his place', and it does not teach 'they separate' (Rashi: if a disqualification befalls the High Priest, the replacement serves without separation). And if you say 'they prepare' means 'they separate', let the mishna say 'prepare' for both or 'separate' for both. R. Yochanan said to him: rather, from where do you derive it? He said: from Sinai, as it is written 'and the glory of the Lord rested on Mount Sinai, and the cloud covered it six days, and He called to Moses on the seventh day' (Rashi: the cloud covered Moses). Since 'He called to Moses on the seventh day' is written, what is 'six days'? This is a binyan av: whoever enters the camp of the Shechinah requires six days of separation. But we learned seven! Our mishna is R. Yehuda ben Beteira, who is concerned about impurity; the sentence continues on the next amud.",
+          hint: "Why does the mishna's 'they prepare another priest', rather than 'they separate', challenge deriving the separation from the inauguration?"
         },
         learning: {
-          learnerQuestion: "If Reish Lakish rejects the inauguration as the source, isn't he left without any derivation for the seven-day rule?",
-          coreTension: "Reish Lakish must reject the inauguration derivation because it creates an obligation to follow all inauguration details. But then he needs an alternative source. His Sinai derivation yields six days, not seven - immediately creating a new problem.",
-          coreMove: "Sinai generates a general principle (six days for entering Divine Presence) that avoids the inauguration's over-specification problem. The gap to seven days is then filled by a tannaitic attribution.",
-          resolution: "The page closes open. Reish Lakish answers the seven-vs-six challenge: the mishna follows R. Yehuda b. Beteira's concern about niddah impurity. This resolution continues on 4a.",
+          learnerQuestion: "If Reish Lakish challenges the inauguration as the source, from where does he derive the separation, and how does that fit the mishna's seven days?",
+          coreTension: "Deriving from the inauguration would make all that is written there indispensable, but the mishna does not say the replacement priest is separated; Reish Lakish's own source, Sinai, yields six days while the mishna says seven.",
+          coreMove: "Reish Lakish reads 'six days' at Sinai as a binyan av, since the call on the seventh day is stated separately: whoever enters the camp of the Shechinah requires six days of separation.",
+          resolution: "The amud ends mid-answer: the mishna is attributed to R. Yehuda ben Beteira, who is concerned about impurity; the rest of the sentence is on the next amud.",
           takeaway: {
-            type: "logical_principle",
-            text: "A derivation creates an analogy in both directions: it imports laws from the source case and also subjects the derived case to the source's full framework. This double obligation can itself become a reason to reject a derivation in favor of an alternative source."
+            type: "derivation_principle",
+            text: "Reish Lakish argues that deriving the separation from the inauguration would make all that is written there indispensable, which the mishna's 'they prepare another priest' does not fit; he derives the separation from Sinai instead."
           },
           reasoningPattern: {
             id: "derivation_overspecification",
             category: "logical",
-            notes: "Reish Lakish's challenge shows that the inauguration analogy proves too much - it would make all inauguration details binding. This forces a search for an alternative source."
+            notes: "Reish Lakish argues that the inauguration analogy would make everything written there indispensable, which conflicts with the mishna, and proposes Sinai instead; his own source then faces the mishna's seven days."
           },
-          ahaMoment: "The 'matkin vs. mafrishin' argument is the key: a single word difference in the mishna is enough to prove that sequestering is not indispensable. If it were, the mishna would say 'they also separate the backup priest.' It doesn't - so sequestering is not invalidating.",
-          learningBlocker: "Students may not see why deriving from Sinai avoids the overspecification problem. Sinai gives a general principle (entrance into Divine Presence requires preparation) without the full inauguration template. There's no list of Sinai-specific rules to import.",
-          memoryAnchor: "Reish Lakish refuses to derive from the inauguration because it would import all inauguration details. His source is Sinai: six days, then the seventh day call. Clean, general, no side effects. The only problem: our mishna says seven, not six."
+          ahaMoment: "The challenge rests on the mishna's wording: 'they prepare another priest', not 'they separate'. Reading 'prepare' as 'separate' is rejected, since the mishna would then use one verb for both. Rashi: if the High Priest is disqualified, the replacement serves without separation.",
+          learningBlocker: "Learners may think Reish Lakish's Sinai derivation settles the matter. On this amud it is immediately challenged by the mishna's seven days, and the answer is cut off at the end of the amud.",
+          memoryAnchor: "Inauguration: all that is written is indispensable - but the replacement is only 'prepared'. Sinai: six days of cloud, called on the seventh - six days of separation. Mishna: seven - R. Yehuda ben Beteira, concerned about impurity (continues)."
         },
         lines: [
           { id: "yoma-003b-l45", kind: "gemara", he: "אֲמַר לֵיהּ רֵישׁ לָקִישׁ לְרַבִּי\nיוֹחָנָן: מֵהֵיכָא קָא יָלְפַתְּ לַהּ — מִמִּלּוּאִים, אִי מָה מִלּוּאִים כׇּל הַכָּתוּב בָּהֶן\nמְעַכֵּב בָּהֶן, אַף הָכָא נָמֵי — כׇּל הַכָּתוּב בָּהֶן מְעַכֵּב בָּהֶן.",
@@ -5267,30 +5307,30 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "challenge",
-            label: "All inauguration details should invalidate",
+            label: "All that is written at the inauguration is indispensable",
             speaker: "Reish Lakish",
-            text: "You derive YK sequestering from the inauguration - but shouldn't that mean failure to observe any inauguration detail also invalidates the YK service?",
+            text: "From where do you derive it? From the inauguration. If so, just as at the inauguration all that is written there is indispensable, so here too all that is written should be indispensable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l45",
                 vilnaLine: 45,
-                note: "Reish Lakish's challenge: overspecification from inauguration"
+                note: "Reish Lakish to R. Yochanan"
               }
             ]
           },
           {
             id: "step-02",
-            type: "proof",
-            label: "Matkin vs. mafrishin refutes overspecification",
+            type: "objection",
+            label: "'They prepare', not 'they separate'",
             speaker: "Reish Lakish",
-            text: "The mishna uses 'matkin' (designate) for the backup priest, not 'mafrishin' (remove). If sequestering were indispensable, the mishna would require separation for the backup too - the word choice proves it is not.",
+            text: "And if you say that is so, but we learned 'they prepare another priest in his place' and it does not teach 'they separate'. And if you say 'they prepare' means 'they separate', let it say 'prepare' for both or 'separate' for both.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l47",
-                vilnaLine: 47,
-                note: "Continuation of Reish Lakish's own challenge via matkin/mafrishin"
+                vilnaLine: 48,
+                note: "The mishna's wording"
               }
             ]
           },
@@ -5299,7 +5339,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "R. Yochanan asks Reish Lakish's source",
             speaker: "R. Yochanan",
-            text: "You rejected my inauguration derivation - then from where do YOU derive the sequestering rule?",
+            text: "Rather, from where do you derive it?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5311,31 +5351,46 @@ const DAF_CONTENT = {
           },
           {
             id: "step-04",
-            type: "proposal",
+            type: "proof",
             label: "Reish Lakish: from Sinai",
             speaker: "Reish Lakish",
-            text: "From Sinai: 'The glory of the Lord rested on Mount Sinai, and the cloud covered it six days, and He called to Moses on the seventh day.' Since the verse tells us Moses was called on the seventh, the six days of cloud-covering teach that anyone entering the Divine Presence requires six days of preparation.",
+            text: "'And the glory of the Lord rested on Mount Sinai, and the cloud covered it six days, and He called to Moses on the seventh day.' Since the seventh day is stated, what is 'six days'? This is a binyan av: whoever enters the camp of the Shechinah requires six days of separation. Rashi: the cloud covered Moses.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l50",
-                vilnaLine: 50,
-                note: "Reish Lakish's Sinai derivation"
+                vilnaLine: 52,
+                note: "The Sinai binyan av"
               }
             ]
           },
           {
             id: "step-05",
             type: "challenge",
-            label: "But our mishna says seven!",
+            label: "But we learned seven",
             speaker: "Gemara",
-            text: "Our mishna requires seven days of sequestering - not six. How does Sinai's six days account for our mishna?",
+            text: "But we learned seven days in the mishna, not six.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l53",
                 vilnaLine: 53,
-                note: "Challenge from mishna's seven-day requirement"
+                note: "Challenge from the mishna"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "answer",
+            label: "The mishna is R. Yehuda ben Beteira (continues)",
+            speaker: "Gemara",
+            text: "Our mishna is R. Yehuda ben Beteira, who is concerned about impurity; the sentence continues on the next amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-003b-l53",
+                vilnaLine: 53,
+                note: "Answer begins; cut off at the end of the amud"
               }
             ]
           }
@@ -5348,7 +5403,7 @@ const DAF_CONTENT = {
           },
           {
             id: "concept.sinai_paradigm",
-            label: "Sinai derivation: general principle from Moses's preparation",
+            label: "Sinai derivation: binyan av from the six days of cloud",
             scope: "tractate"
           }
         ],
@@ -5357,9 +5412,14 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "Reish Lakish has no source for sequestering since he rejects the inauguration.",
-            correction: "He derives from Sinai: Moses covered by cloud for six days before being called establishes a general principle that entry into the Divine Presence requires preparation. His problem is only that Sinai gives six days while the mishna requires seven.",
+            misconception: "Reish Lakish has no source for the separation since he challenges the inauguration derivation.",
+            correction: "He derives it from Sinai: since 'He called to Moses on the seventh day' is stated, 'six days' is a binyan av that whoever enters the camp of the Shechinah requires six days of separation. That source is then challenged by the mishna's seven days.",
             correctedByStepId: "step-04"
+          },
+          {
+            misconception: "This amud explains why R. Yehuda ben Beteira requires seven days.",
+            correction: "The amud ends at 'who is concerned about impurity'; the rest of the explanation is on the next amud.",
+            correctedByStepId: "step-06"
           }
         ],
         relatedSugyot: [
@@ -5368,20 +5428,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Mishna text with 'mafrishin' (for the KG) and 'matkin' (for the backup) highlighted - the single-word difference that proves sequestering is not indispensable",
-            role: "anchor",
-            priority: 1
+            item: "The mishna's verbs highlighted: 'they separate' for the High Priest and 'they prepare another priest' for the replacement, with the rejected reading 'prepare = separate'"
           },
           {
-            item: "Sinai timeline: Day 1-6 (cloud covers Moses) -> Day 7 (God calls Moses) = paradigm for entering Divine Presence",
-            role: "sequence",
-            priority: 2
+            item: "Sinai: six days the cloud covered (Rashi: Moses), the call on the seventh day, leading to 'whoever enters the camp of the Shechinah requires six days of separation' and the challenge 'we learned seven'"
           }
         ],
         quizSeeds: [
           {
-            question: "What is Reish Lakish's formal challenge to deriving YK sequestering from the inauguration?",
-            answer: "If YK is derived from the inauguration, then all inauguration details should be obligatory for YK - making failure to observe any of them invalidate the service. But the mishna shows sequestering is not invalidating (the backup priest is designated but not separated).",
+            question: "What is Reish Lakish's challenge to deriving the separation from the inauguration?",
+            answer: "If it is derived from the inauguration, then just as all that is written there is indispensable, all that is written here should be indispensable. Yet the mishna says they prepare another priest and does not say they separate him; Rashi: the replacement serves without separation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -5391,26 +5447,24 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How does Reish Lakish's Sinai derivation work, and what is its immediate problem?",
-            answer: "Moses was covered in cloud for six days before God called him on the seventh - proving that entering the Divine Presence requires six days of preparation. The immediate problem: our mishna requires seven days, not six. (The resolution - R. Yehuda b. Beteira's concern for niddah impurity - appears on 4a.)",
+            question: "How does Reish Lakish derive the separation from Sinai, and what problem does it face on this amud?",
+            answer: "Since 'He called to Moses on the seventh day' is stated, the 'six days' the cloud covered are a binyan av: whoever enters the camp of the Shechinah requires six days of separation. The problem: the mishna says seven. The answer begins that the mishna is R. Yehuda ben Beteira, who is concerned about impurity, and continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-003b-l50",
-                vilnaLine: 50
+                vilnaLine: 52
               }
             ]
           }
         ],
         finalRuling: "",
         difficulty: "advanced",
-        alternateAngles: [
-          "The 'matkin vs. mafrishin' argument illustrates how Talmudic reasoning treats verbal precision as legally significant evidence. If the mishna intended 'separate' for the backup priest, it would have said so. The use of a different word is intentional and legally meaningful."
-        ],
+        alternateAngles: [],
         topicTags: [
           "sinai-derivation",
           "matkin-mafrishin",
-          "overspecification",
+          "indispensable-details",
           "reish-lakish",
           "seven-vs-six"
         ],
@@ -5426,22 +5480,22 @@ const DAF_CONTENT = {
       {
         he: "קַח לְךָ / עֲשֵׂה לְךָ",
         translit: "Kach Lecha / Aseh Lecha",
-        en: "Take for yourself / Make for yourself. R. Yoshiya holds these phrases signal personal property; R. Yonatan holds they signal communal property but express God's preference for Moses's personal contribution. The Gemara ultimately bypasses the dispute by finding explicit textual contrasts in the specific passages."
+        en: "Take for yourself / Make for yourself. R. Yoshiya: both mean from your own property, while 'they shall take to you' means communal. R. Yonatan: 'take for yourself' and 'they shall take to you' both mean communal, and 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' The Gemara says the dispute concerns only takings and makings in general, and that at the inauguration and on Yom Kippur the verses specify personal property."
       },
       {
         he: "מַעֲלָה בְּעָלְמָא",
         translit: "Maaleh Be'alma",
-        en: "A rabbinic stringency beyond the letter of the law, not derived from a Torah verse. The heifer sequestering is a maaleh added to compensate for the Sages' permissiveness in allowing a tvul yom to perform the heifer ritual. It looks identical to the YK sequestering in practice but differs in legal force."
+        en: "A mere added stringency. The Gemara's answer for the mishna's seven days before burning the heifer, given that R. Yochanan derives only Yom Kippur from the verse. Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it."
       },
       {
         he: "מַתְקִינִין / מַפְרִישִׁין",
-        translit: "Matkinim / Mafrishin",
-        en: "Designate/prepare vs. remove/separate. The mishna's use of 'matkinim' (not 'mafrishin') for the backup priest proves that sequestering is not indispensable - if it were, the backup would also be required to separate. Single-word precision in mishnaic language carries legal weight."
+        translit: "Matkinin / Mafrishin",
+        en: "They prepare / they separate. The mishna says they prepare another priest in the High Priest's place and does not say they separate him; Reish Lakish uses this against deriving the separation from the inauguration. Rashi: if a disqualification befalls the High Priest, the replacement serves without separation."
       },
       {
         he: "מַחֲנֵה שְׁכִינָה",
         translit: "Machaneh Shekhinah",
-        en: "The camp of the Divine Presence - the site of the Revelation at Sinai, and by extension the Holy of Holies on Yom Kippur. Reish Lakish's Sinai derivation creates a general principle: anyone entering the Machaneh Shekhinah requires prior preparation (six days according to Sinai, seven according to the mishna following R. Yehuda b. Beteira)."
+        en: "The camp of the Shechinah. Reish Lakish's binyan av from Sinai: whoever enters the camp of the Shechinah requires six days of separation. Rashi: Moses separated before entering the camp of the Shechinah."
       }
     ],
     rashiLines: [
