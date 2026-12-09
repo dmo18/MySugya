@@ -19577,7 +19577,7 @@ const DAF_CONTENT = {
   "9b": {
     canonicalRef: "Yoma 9b",
     daf: "9b",
-    summary: "9b continues the aggadic examination of Temple destruction. The bizayon kodashim (desecration of offerings) by Eli's sons is detailed, completing the Shiloh account from 9a. The First Temple's three cardinal sins are then proven from separate verses. The Second Temple's sinat chinam (baseless hatred) is declared equivalent to all three, while the corrupt First Temple generation is described as relying on God and receiving three decrees corresponding to its three sins. A challenge that the First Temple also had sinat chinam is answered by restricting it to the nesi'im (leaders). R. Yochanan and R. Elazar state that revealed sin had a revealed end to exile, while unrevealed sin did not. Reish Lakish argues that the later generations were greater because they studied Torah under foreign rule, but R. Yochanan answers that the rebuilt Temple proves the earlier generation's superiority, and R. Elazar gives the same answer. Finally, Reish Lakish rebukes Babylonian Jewry for not returning en masse with Ezra. The wall/door and silver/cedar imagery, sasmagor, and the bat kol are explained; the reported participants are corrected; and R. Yochanan rejects Reish Lakish's explanation, saying that even a complete return would not have caused the Shechina to rest in the Second Temple. His proof begins but is cut off at the end of the daf and continues on 10a.",
+    summary: "9b opens by completing the account of Eli's sons: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim (degradation of offerings) is shown from the verse about the priest's servant demanding raw meat before the fat was burned. The First Temple is then said to have been destroyed for three sins, idolatry, sexual immorality, and bloodshed, each supported by its own verse. The Second Temple, whose people engaged in Torah, mitzvot, and kindness, was destroyed for sinat chinam (baseless hatred), which is declared equal to those three sins together. The First Temple generation is described as wicked yet trusting in God, and three decrees are matched to its three sins. A challenge that the First Temple also had sinat chinam is answered by locating it among the princes of Israel. R. Yochanan and R. Elazar state that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not. R. Yochanan prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under foreign rule, and R. Yochanan answers that the Temple was restored to the earlier ones and not to the later ones; R. Elazar, when asked, also points to the Temple. Finally, Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. The cedar is explained as sasmagor and sasmagor as the bat kol. The Gemara questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced. R. Yochanan rejects Reish Lakish's reason: even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple. He cites 'May God enlarge Yefet, and he shall dwell in the tents of Shem'; the exposition that follows is cut off at the end of the amud and continues on 10a.",
     sugyot: [
       {
         id: "yoma-009b-s01",
@@ -19592,28 +19592,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Eli's sons: delayed bird-offerings and desecration of sacrifices",
-          oneLine: "The two sins of Eli's sons are detailed: delaying women's bird-offerings (treated by scripture as sexual immorality) and taking raw meat before the fat was burned (degradation of sacred offerings).",
-          shortSummary: "Eli's sons' delay of women's bird-offerings: although they did not commit adultery, their delay kept women at the Tabernacle and thus separated from their husbands - scripture holds them accountable as if they had cohabited with the women. Their second sin: bizayon kodashim. Before the fat of an offering was burned on the altar, a servant of the priests would come and demand raw meat for roasting. The man bringing the sacrifice would protest: 'Let them first burn the fat today, then take whatever you wish.' The servant would say: 'No, give it now or I will take it by force.' This brazen taking of raw, unburned meat was the desecration.",
-          whats: "This section closes the account of Shiloh's sins. The delay of bird-offerings kept women waiting and away from their husbands; the raw-meat taking showed contempt for the sacrificial order and threatened worshippers with force.",
-          hint: "The raw-meat verse says they took it 'before the fat was burned' - why does that specific sequencing make the taking a desecration rather than just a rude request?"
+          oneLine: "The two sins of Eli's sons are completed: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim is shown from the verse in which the priest's servant demands raw meat before the fat is burned.",
+          shortSummary: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands. Their second sin, bizayon kodashim, is shown from the verse: before the fat was burned, the priest's servant would come and say to the man sacrificing, 'Give meat to roast for the priest; he will not take cooked meat from you, only raw.' When the man answered, 'Let them first burn the fat, then take as you desire,' the servant said, 'No, give it now, and if not, I will take it by force.' The verse continues that the sin of the young men was very great before the Lord.",
+          whats: "This section completes the account of the sins of Eli's sons: the delayed bird-offerings, which scripture regards as if they had lain with the women, and the demand for raw meat before the fat was burned, backed by a threat to take it by force.",
+          hint: "What did Eli's sons do with the women's bird-offerings, and what did their servant demand before the fat was burned?"
         },
         learning: {
-          learnerQuestion: "Why does scripture treat the delay of bird-offerings as equivalent to adultery?",
-          coreTension: "Eli's sons did not literally cohabit with the women, yet scripture treats the delay of their offerings as though they had. The delay kept the women at Shiloh and away from their husbands.",
-          coreMove: "The Gemara distinguishes the literal act from scriptural attribution in this case: because Eli's sons delayed the bird-offerings and thereby delayed the women from returning home, scripture treats them as though they had cohabited with the women.",
-          resolution: "The two sins of Shiloh are established: delayed bird-offerings, treated by scripture as though Eli's sons had cohabited with the women, and taking raw meat prematurely, identified as bizayon kodashim.",
+          learnerQuestion: "Why does scripture regard Eli's sons as if they had lain with the women, and what verse shows their degradation of offerings?",
+          coreTension: "Scripture regards Eli's sons as if they had lain with the women, yet the act named on the page is that they delayed the women's bird-offerings. Rashi explains the link: the women waited there for their offerings and were delayed from returning to their husbands.",
+          coreMove: "The Gemara states that delaying the women's bird-offerings is regarded by scripture as if Eli's sons had lain with them, then cites the verse about the priest's servant demanding raw meat before the fat was burned as the source for their bizayon kodashim.",
+          resolution: "Both sins of Eli's sons are accounted for: the delayed bird-offerings, which scripture regards as if they had lain with the women, and the demand for raw meat before the fat was burned, identified as bizayon kodashim.",
           takeaway: {
             type: "conceptual",
-            text: "Eli's sons did not literally cohabit with the women, but their delay kept the women from returning to their husbands, so scripture treats this delay as though they had."
+            text: "Eli's sons delayed the women's bird-offerings, and scripture regards this as if they had lain with the women; Rashi explains that the delay kept the women from returning to their husbands."
           },
           reasoningPattern: {
             id: "scriptural-attribution-in-context",
             category: "aggadic",
-            notes: "The Gemara explains why scripture uses the language of cohabitation here even though the underlying act was delaying the women's offerings."
+            notes: "The Gemara reads the verse's language of lying with the women as scripture's attribution for delaying their offerings; Rashi supplies how the delay affected the women."
           },
-          ahaMoment: "The raw-meat scene is vivid: a worshipper brings an animal, the priest's servant demands raw meat, the worshipper protests, the servant says 'give it now or I take it by force.' This is Temple service turned extortion - a shocking portrait of institutional corruption.",
-          learningBlocker: "The passage establishes that Eli's sons delayed the bird-offerings and thereby kept the women waiting. It does not specify how long the delay lasted or describe the precise processing mechanics.",
-          memoryAnchor: "Two Eli-sons sins: delay the kanim (bird-offerings) - women stuck waiting and kept from their husbands, so scripture treats the delay as cohabitation. Take raw meat before the fat is burned - intimidation and desecration of the offerings."
+          ahaMoment: "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'No, give it now, and if not, I will take it by force.'",
+          learningBlocker: "The Gemara states only that Eli's sons delayed the bird-offerings. That the women were waiting to become pure after childbirth and were kept from their husbands is Rashi's explanation, not a statement of the Gemara itself.",
+          memoryAnchor: "Two sins of Eli's sons: delaying the kinim (bird-offerings), which scripture regards as if they lay with the women; and demanding raw meat before the fat was burned, under threat of force - bizayon kodashim."
         },
         lines: [
           { id: "yoma-009b-l01", kind: "gemara", he: "שֶׁשִּׁהוּ אֶת קִינֵּיהֶן, מִיהָא מַעֲלֶה עֲלֵיהֶן הַכָּתוּב\nכְּאִילּוּ שְׁכָבוּם.",
@@ -19626,25 +19626,25 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "explanation",
-            label: "Delayed bird-offerings kept women impure; scripture attributes the sin",
+            type: "statement",
+            label: "Delayed bird-offerings: scripture regards it as if they lay with the women",
             speaker: "Gemara",
-            text: "Eli's sons delayed the processing of women's bird-offerings. Since the women had to wait, they could not achieve purity and could not return to their husbands. Scripture treats the priests as if they had committed the act of cohabitation themselves.",
+            text: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth to become pure, waited there until they were offered, and were delayed from returning to their husbands.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l01",
                 vilnaLine: 1,
-                note: "Delayed bird-offerings attributed as giluy arayot"
+                note: "Delayed bird-offerings regarded by scripture as if they lay with the women"
               }
             ]
           },
           {
             id: "step-02",
-            type: "explanation",
+            type: "proof",
             label: "Bizayon kodashim: raw meat seized before fat was burned",
             speaker: "Gemara",
-            text: "The desecration: a servant of the priests would demand raw meat before the fat was burned on the altar. The worshipper would protest. The servant would say: 'Give it now or I will take it by force.' This brazen seizing of raw meat - before the proper sacrificial sequence - was the bizayon kodashim.",
+            text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'No, give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -19664,41 +19664,41 @@ const DAF_CONTENT = {
           "yoma-009a-s03"
         ],
         prerequisiteKnowledge: [
-          "The distinction between literal and attributed sin in Talmudic reading"
+          "Background only, from the previous amud (9a): Shiloh was said to have been destroyed for sexual immorality and bizayon kodashim, a verse speaks of Eli's sons lying with the women, and a statement is cited that whoever says Eli's sons sinned is mistaken."
         ],
         misconceptions: [
           {
             misconception: "Eli's sons refused to accept women's bird-offerings entirely.",
-            correction: "The Gemara says they delayed the offerings, causing the women to wait and delaying their return to their husbands. It does not specify a refusal, a precise duration, or detailed processing mechanics."
+            correction: "The Gemara says they delayed the women's offerings. It does not say they refused them, and it gives no duration; that the women waited and were kept from their husbands is Rashi's explanation."
           }
         ],
         relatedSugyot: [
           {
             daf: "9a",
-            sugyaId: "yoma-009a-s02",
-            reason: "9a introduced the Shiloh destruction and began the Eli's sons rehabilitation"
+            sugyaId: "yoma-009a-s03",
+            reason: "9a introduced Shiloh's destruction and the discussion of Eli's sons"
           },
           {
             daf: "9b",
             sugyaId: "yoma-009b-s02",
-            reason: "Immediately following: the First Temple's three cardinal sins and Second Temple's sinat chinam"
+            reason: "Immediately following: the First Temple destroyed for three sins, each with its own verse"
           }
         ],
         visualizableElements: [
           {
-            item: "A worshipper bringing an animal to the altar; a priest's servant aggressively demanding raw, uncooked meat before the fat is burned; the worshipper protesting; the servant threatening force. Captures the extortion aspect of bizayon kodashim.",
+            item: "A man bringing a sacrifice; the priest's servant demanding raw meat to roast before the fat is burned; the man asking that the fat be burned first; the servant threatening to take it by force.",
             type: "action",
             label: "Raw meat seizure scene"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does scripture treat the delay of women's bird-offerings as equivalent to sexual immorality?",
-            answer: "Because delaying the offerings kept the women at the Tabernacle and away from their husbands. Scripture therefore treats Eli's sons as though they had cohabited with the women, even though they did not literally do so."
+            question: "What did Eli's sons do that scripture regards as if they had lain with the women, and how does Rashi explain the connection?",
+            answer: "They delayed the women's bird-offerings. Rashi explains that the women, who brought these offerings after childbirth to become pure, waited there until they were offered and were delayed from returning to their husbands."
           },
           {
             question: "What was the specific act of bizayon kodashim by Eli's sons?",
-            answer: "Their servants would demand raw meat before the fat of the offering was burned on the altar. If the worshipper refused, they would take the meat by force. This violated the sacrificial order and treated sacred meat as personal property."
+            answer: "The priest's servant would demand raw meat to roast before the fat of the offering was burned, and if the man sacrificing asked him to wait until the fat was burned, he would say, 'Give it now, and if not, I will take it by force.'"
           }
         ],
         finalRuling: "",
@@ -19708,8 +19708,6 @@ const DAF_CONTENT = {
           "eli",
           "bizayon-kodashim",
           "bird-offerings",
-          "shiloh",
-          "temple-sin",
           "priests"
         ],
         review: {
@@ -19731,17 +19729,17 @@ const DAF_CONTENT = {
           endVilnaLine: 23
         },
         display: {
-          title: "First Temple: three cardinal sins, each independently proven",
-          oneLine: "The First Temple was destroyed for avodah zarah, giluy arayot, and shefichut damim (three cardinal sins) - each independently proven from its own verse.",
-          shortSummary: "The Gemara states that the First Temple was destroyed for three things: avodah zarah (idolatry), giluy arayot (sexual immorality), and shefichut damim (bloodshed). Each is supported by a biblical verse. Idolatry: 'the bed is too short for both to lie' (Isaiah) - R. Yonatan reads this as the Sanctuary becoming too narrow once an idol shared the space with God; R. Shmuel bar Nachmani says R. Yonatan wept when he reached this teaching. Sexual immorality: the Gemara expounds Isaiah's daughters-of-Zion verse phrase by phrase, with R. Yitzchak interpreting its final phrase as hiding myrrh and balsam in their shoes and kicking the scent toward young men. Bloodshed: the cited verse says Manasseh shed very much innocent blood; the sentence continues into the next sugya.",
-          whats: "The Gemara grounds the First Temple's three-sin charge in separate biblical passages: the narrow-bed exposition for idolatry, Isaiah's daughters of Zion for sexual immorality, and Manasseh's innocent blood for bloodshed.",
-          hint: "The passage charges the First Temple generation with three grave sins at once - how does the Gemara prove each one from the text?"
+          title: "First Temple: three sins, each with its own verse",
+          oneLine: "The First Temple was destroyed for three things: avodah zarah, giluy arayot, and shefichut damim - each supported by its own verse.",
+          shortSummary: "The Gemara states that the First Temple was destroyed for three things: avodah zarah (idolatry), giluy arayot (sexual immorality), and shefichut damim (bloodshed). Each is supported by a verse. Idolatry: 'the bed is too short for stretching' (Isaiah) - R. Yonatan says the bed is too short for two companions to rule over it together, which Rashi explains as the idol Manasseh set up in the Sanctuary. On the continuation, 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse, saying that a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap. Sexual immorality: the Gemara expounds Isaiah's daughters-of-Zion verse phrase by phrase, with R. Yitzchak interpreting its final phrase as placing myrrh and balsam in their shoes and kicking and spraying it on the young men of Israel. Bloodshed: the cited verse says Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
+          whats: "The Gemara grounds the First Temple's three-sin charge in separate verses: the too-short bed and too-narrow cover for idolatry, Isaiah's daughters of Zion for sexual immorality, and Manasseh's innocent blood for bloodshed.",
+          hint: "The passage charges the First Temple generation with idolatry, sexual immorality, and bloodshed - which verse does the Gemara bring for each one?"
         },
         learning: {
           learnerQuestion: "The passage charges the First Temple generation with idolatry, sexual immorality, and bloodshed - what specific verse proves each of these three sins?",
-          coreTension: "A blanket charge of three grave sins needs textual support. How does the Gemara derive idolatry, sexual immorality, and bloodshed from Scripture, and how is each phrase of the daughters-of-Zion verse used in the sexual-immorality proof?",
-          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for both to stretch out' (Isaiah) as describing the Sanctuary itself: a space built for one that became too narrow once an idol shared it with God - R. Shmuel bar Nachmani reports that R. Yonatan wept upon reaching this teaching. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as hiding myrrh and balsam in their shoes and kicking the scent toward young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
-          resolution: "The three-sin charge is grounded: idolatry from the narrow-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood. The verse's sentence continues into the next sugya.",
+          coreTension: "The Gemara names three sins for the First Temple's destruction and brings a verse for each. How does it derive idolatry, sexual immorality, and bloodshed from Scripture, and how is each phrase of the daughters-of-Zion verse used in the sexual-immorality proof?",
+          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for stretching' as a bed too short for two companions to rule over it together; Rashi identifies the second companion as the idol Manasseh set up in the Sanctuary. R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow for gathering': a molten image became a rival to the One who gathers the waters of the sea as a heap. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as myrrh and balsam placed in their shoes and sprayed on young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
+          resolution: "The three-sin charge is grounded: idolatry from the narrow-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
           takeaway: {
             type: "conceptual",
             text: "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages: the narrow bed for idolatry, the daughters of Zion for immorality, and the verse stating that Manasseh shed very much innocent blood for bloodshed."
@@ -19751,7 +19749,7 @@ const DAF_CONTENT = {
             category: "aggadic",
             notes: "The passage matches each named sin to its own independent proof-text rather than relying on one verse for the three-part charge."
           },
-          ahaMoment: "Each sin is matched to scriptural evidence: the narrow bed depicts the Sanctuary sharing space with a rival, Isaiah's daughters-of-Zion catalogue is expounded phrase by phrase, and Manasseh's verse says he shed very much innocent blood.",
+          ahaMoment: "R. Yonatan wept over the verse: the One of whom it is written that He gathers the waters of the sea as a heap had a molten image made His rival.",
           learningBlocker: "R. Yitzchak is interpreting the final phrase of the daughters-of-Zion verse, 'with their feet they would tinkle.' His perfume account belongs to the phrase-by-phrase exposition itself.",
           memoryAnchor: "Three sins, three proofs: a bed too narrow for two (idolatry), the daughters of Zion's provocative walk (immorality), and Manasseh shedding very much innocent blood (bloodshed)."
         },
@@ -19776,7 +19774,7 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "statement",
-            label: "First Temple destroyed for three cardinal sins",
+            label: "First Temple destroyed for three sins",
             speaker: "Gemara",
             text: "The First Temple was destroyed for three sins practiced in it: avodah zarah, giluy arayot, and shefichut damim.",
             sourceRefs: [
@@ -19791,15 +19789,21 @@ const DAF_CONTENT = {
           {
             id: "step-02",
             type: "proof",
-            label: "Idolatry: the 'narrow bed' metaphor",
+            label: "Idolatry: the bed too short for two",
             speaker: "R. Yonatan",
-            text: "'The bed is too short for both to stretch out' (Isaiah) - R. Yonatan: this bed [= the Sanctuary] is too narrow to hold two [= God and the idol]. Manasseh's idol in the Temple is the referent; R. Shmuel bar Nachmani reports that R. Yonatan wept upon reaching this teaching.",
+            text: "'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains the companions as the idol Manasseh set up in the Sanctuary. On 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse: a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l12",
                 vilnaLine: 12,
                 note: "Isaiah verse interpreted as idolatry in the Temple"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-009b-l13",
+                vilnaLine: 14,
+                note: "R. Shmuel bar Nachmani reports R. Yonatan weeping over the verse"
               }
             ]
           },
@@ -19838,7 +19842,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Bloodshed: Manasseh shed very much innocent blood",
             speaker: "Gemara",
-            text: "The verse in II Kings states that Manasseh shed very much innocent blood. Its sentence continues beyond this sugya's final line.",
+            text: "The verse in II Kings states that Manasseh shed very much innocent blood, until he had filled Jerusalem from end to end.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -19911,28 +19915,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Second Temple destroyed for sinat chinam; First Temple generation trusted in God despite its sins",
-          oneLine: "The Second Temple generation studied Torah and practiced kindness, yet was destroyed for sinat chinam - declared equal to all three cardinal sins combined; the passage then notes that the First Temple generation, wicked as it was, still trusted in God, and traces the three decrees God brought upon them to their three sins.",
-          shortSummary: "The Second Temple generation engaged in Torah study, mitzvot, and acts of kindness. Why was the Temple destroyed? For sinat chinam (baseless hatred). This teaches that sinat chinam equals the three cardinal sins combined. The Gemara then returns to the First Temple generation: wicked as they were, they still trusted in God - proven by Micah 3:11, where even corrupt heads, priests, and prophets say 'is the Lord not among us? No evil shall befall us.' Therefore God brought upon them three decrees corresponding to their three sins, per Micah 3:12: Zion plowed as a field, Jerusalem in heaps, and the Temple Mount like the high places of a forest.",
-          whats: "The passage states that sinat chinam is weighed against the three cardinal sins together, without explaining the measure of that equivalence. It then returns to the First Temple generation: despite its wickedness it relied on God, and God brought three decrees corresponding to its three sins.",
-          hint: "How can a generation of Torah scholars and practitioners of kindness be destroyed for the same reason as a generation charged with idolatry, sexual immorality, and bloodshed?"
+          oneLine: "The Second Temple generation engaged in Torah, mitzvot, and kindness, yet the Temple was destroyed for sinat chinam - declared equal to the three sins together; the passage then says the First Temple generation, though wicked, trusted in God, and matches three decrees to its three sins.",
+          shortSummary: "The Second Temple generation engaged in Torah study, mitzvot, and acts of kindness. Why was the Temple destroyed? For sinat chinam (baseless hatred). This teaches that sinat chinam equals the three sins combined. The Gemara then returns to the First Temple generation: wicked as they were, they still trusted in God - proven by Micah 3:11, where even corrupt heads, priests, and prophets say 'is the Lord not among us? No evil shall befall us.' Therefore God brought upon them three decrees corresponding to their three sins, per Micah 3:12: Zion plowed as a field, Jerusalem in heaps, and the Temple Mount like the high places of a forest.",
+          whats: "The passage states that sinat chinam is weighed against the three sins together, without explaining the measure of that equivalence. It then returns to the First Temple generation: despite its wickedness it relied on God, and God brought three decrees corresponding to its three sins.",
+          hint: "A generation engaged in Torah, mitzvot, and acts of kindness still lost its Temple - for what, and how does the Gemara weigh that sin against the First Temple's three sins?"
         },
         learning: {
-          learnerQuestion: "How can sinat chinam be equal to all three cardinal sins combined, and what does the passage then say about the First Temple generation's own trust in God?",
-          coreTension: "The Second Temple generation practiced Torah, mitzvot, and kindness, yet its Temple was destroyed for sinat chinam. The Gemara weighs that hatred against all three sins named for the First Temple, then turns back to the earlier generation's surprising reliance on God despite its corruption.",
+          learnerQuestion: "How does the Gemara weigh sinat chinam against the First Temple's three sins, and what does it then say about the First Temple generation's trust in God?",
+          coreTension: "The Second Temple generation practiced Torah, mitzvot, and kindness, yet its Temple was destroyed for sinat chinam. The Gemara weighs that hatred against all three sins named for the First Temple, then turns back to the earlier generation, which was wicked yet relied on God.",
           coreMove: "The Gemara states the equivalence without supplying a causal theory for it. It then cites Micah 3:11 to show corrupt leaders still saying that God was among them, followed by Micah 3:12 and three decrees corresponding to the three sins in their hands.",
-          resolution: "Sinat chinam is stated to equal the three cardinal sins together. The First Temple generation's three sins are then matched to three decrees - Zion as a field, Jerusalem as heaps, and the Temple Mount as forest high places. The next sugya asks whether the First Temple was truly free of sinat chinam.",
+          resolution: "Sinat chinam is stated to equal the three sins together. The First Temple generation's three sins are then matched to three decrees - Zion as a field, Jerusalem as heaps, and the Temple Mount as forest high places.",
           takeaway: {
             type: "conceptual",
-            text: "Torah, mitzvot, and kindness did not prevent destruction when sinat chinam was present; the Gemara weighs that hatred against the First Temple's three sins together. It then matches those three earlier sins with three decrees."
+            text: "The Second Temple generation, though engaged in Torah, mitzvot, and kindness, lost the Temple for sinat chinam, which the Gemara weighs against the First Temple's three sins together. It then matches those three earlier sins with three decrees."
           },
           reasoningPattern: {
             id: "sinat-chinam-weighed-against-three-sins",
             category: "aggadic",
-            notes: "The Gemara states that sinat chinam is weighed against the three cardinal sins together but does not explain the metric of comparison."
+            notes: "The Gemara states that sinat chinam is weighed against the three sins together but does not explain the metric of comparison."
           },
           ahaMoment: "A generation explicitly described as studying Torah, observing mitzvot, and practicing kindness still loses the Temple because of sinat chinam, which the Gemara weighs against the three First Temple sins together.",
-          learningBlocker: "Students may think the Second Temple generation was hypocritical - that they did not really practice Torah and mitzvot. The Talmud affirms they genuinely did; their failure was internal (hatred of each other), not external.",
-          memoryAnchor: "Second Temple: Torah + mitzvot + kindness, yet destroyed for sinat chinam, weighed against all three cardinal sins. First Temple: wicked, yet still relied on God (Micah 3:11); three decrees correspond to its three sins (Micah 3:12)."
+          learningBlocker: "The page describes the Second Temple generation as engaged in Torah, mitzvot, and acts of kindness and names sinat chinam as the cause of destruction. It does not say their observance was feigned.",
+          memoryAnchor: "Second Temple: Torah + mitzvot + kindness, yet destroyed for sinat chinam, weighed against all three sins together. First Temple: wicked, yet relied on God (Micah 3:11); three decrees correspond to its three sins (Micah 3:12)."
         },
         lines: [
           { id: "yoma-009b-l24", kind: "gemara", he: "אֲבָל מִקְדָּשׁ שֵׁנִי שֶׁהָיוּ עוֹסְקִין בְּתוֹרָה וּבְמִצְוֹת\nוּגְמִילוּת חֲסָדִים, מִפְּנֵי מָה חָרַב? מִפְּנֵי שֶׁהָיְתָה בּוֹ שִׂנְאַת חִנָּם. לְלַמֶּדְךָ\nשֶׁשְּׁקוּלָה שִׂנְאַת חִנָּם כְּנֶגֶד שָׁלֹשׁ עֲבֵירוֹת: עֲבוֹדָה זָרָה, גִּלּוּי עֲרָיוֹת,\nוּשְׁפִיכוּת דָּמִים.",
@@ -19948,7 +19952,7 @@ const DAF_CONTENT = {
             type: "contrast",
             label: "Second Temple: Torah and kindness practiced - yet destroyed for sinat chinam",
             speaker: "Gemara",
-            text: "The Second Temple generation engaged in Torah study, mitzvot, and acts of kindness. Why was the Temple destroyed? Because of sinat chinam (baseless hatred). This teaches that sinat chinam is weighed equally against the three cardinal sins combined.",
+            text: "The Second Temple generation engaged in Torah study, mitzvot, and acts of kindness. Why was the Temple destroyed? Because of sinat chinam (baseless hatred). This teaches that sinat chinam is equal to the three sins of idolatry, sexual immorality, and bloodshed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -19960,7 +19964,7 @@ const DAF_CONTENT = {
           },
           {
             id: "step-02",
-            type: "digression",
+            type: "statement",
             label: "First Temple generation: wicked, yet trusted in God",
             speaker: "Gemara",
             text: "Turning back to the First Temple generation: they were wicked, but they still relied on their trust in God, as shown by Micah 3:11 - even the corrupt heads who judge for bribes, priests who teach for a price, and prophets who divine for money, still say: 'is the Lord not among us? No evil shall befall us.'",
@@ -20001,7 +20005,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The Second Temple generation was hypocritical - they did not really practice Torah and mitzvot.",
-            correction: "The Talmud affirms they genuinely studied Torah, performed mitzvot, and practiced kindness. Their failure was not external behavior but internal: hatred of each other."
+            correction: "The Gemara describes them as engaged in Torah, mitzvot, and acts of kindness, and names sinat chinam as the reason the Temple was destroyed. It does not say their observance was feigned."
           },
           {
             misconception: "Sinat chinam is worse than murder or idolatry in terms of individual severity.",
@@ -20012,7 +20016,7 @@ const DAF_CONTENT = {
           {
             daf: "9b",
             sugyaId: "yoma-009b-s02",
-            reason: "The First Temple three cardinal sins that this passage contrasts with sinat chinam"
+            reason: "The First Temple three sins that this passage contrasts with sinat chinam"
           },
           {
             daf: "9b",
@@ -20022,9 +20026,9 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Sinat chinam on one side, avodah zarah + giluy arayot + shefichut damim combined on the other - the Gemara weighs them against one another without specifying the metric.",
+            item: "Sinat chinam on one side, avodah zarah + giluy arayot + shefichut damim together on the other - the Gemara weighs them against one another without specifying the measure.",
             type: "relationship",
-            label: "Sinat chinam vs. three cardinal sins on a scale"
+            label: "Sinat chinam vs. three sins on a scale"
           },
           {
             item: "The First Temple generation's three sins mapped to three corresponding decrees: Zion plowed as a field, Jerusalem in heaps, and the Temple Mount like forest high places (Micah 3:12).",
@@ -20034,8 +20038,8 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "How does the Talmud explain that the Second Temple generation - who studied Torah and performed kindness - was destroyed?",
-            answer: "Because of sinat chinam (baseless hatred), which the Gemara says is weighed against all three cardinal sins combined. The passage does not supply a separate theory for how that equivalence is measured."
+            question: "How does the Talmud explain that the Second Temple generation - engaged in Torah, mitzvot, and kindness - was destroyed?",
+            answer: "Because of sinat chinam (baseless hatred), which the Gemara says is equal to idolatry, sexual immorality, and bloodshed together. The passage does not explain how that equivalence is measured."
           },
           {
             question: "What does Micah 3:11 prove about the First Temple generation, and what does Micah 3:12 explain?",
@@ -20068,32 +20072,32 @@ const DAF_CONTENT = {
           startLineId: "yoma-009b-l32",
           endLineId: "yoma-009b-l34",
           startVilnaLine: 32,
-          endVilnaLine: 34
+          endVilnaLine: 35
         },
         display: {
-          title: "First Temple sinat chinam: confined to the nesi'im",
-          oneLine: "A challenge - wasn't there sinat chinam in the First Temple too? - is answered: R. Eliezer identifies it as leaders who ate and drank together while slandering each other, and a baraita confirms it was confined to the nesi'im (leaders), not the general population.",
-          shortSummary: "But wait - was the First Temple free of sinat chinam entirely? A verse (Ezekiel: 'terrors of the sword are among my people; therefore strike your thigh') suggests otherwise. R. Eliezer explains: these are people who eat and drink with each other, yet stab each other with the swords of their tongues (slander). A baraita then confirms via the verse 'cry and wail, son of man, for it was against My people' that this applied specifically to the nesi'im (leaders and princes) of Israel, not the population generally.",
-          whats: "This section qualifies the sinat chinam argument: it was not entirely absent from the First Temple era. R. Eliezer describes people eating and drinking together while attacking one another with words, and the baraita restricts the cited behavior to Israel's princes.",
-          hint: "How does the baraita narrow the apparent evidence that sinat chinam also existed in the First Temple era?"
+          title: "Was there no sinat chinam in the First Temple? It was among the princes",
+          oneLine: "The Gemara challenges: was there no sinat chinam in the First Temple, given Ezekiel's verse as R. Elazar expounds it about people who eat and drink together and stab each other with their tongues? It answers that this was among the princes of Israel.",
+          shortSummary: "The Gemara asks: was there no sinat chinam in the First Temple era? Ezekiel writes, 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said these are people who eat and drink with one another and stab one another with the swords of their tongues. The Gemara answers: that was among the princes of Israel, as it is written, 'Cry and wail, son of man, for it is upon My people'; and a baraita teaches: 'Cry and wail, son of man' - one might think it applies to all, so the verse says 'it is upon all the princes of Israel.'",
+          whats: "This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Elazar expounds it; the answer limits that behavior to the princes of Israel, supported by a verse and a baraita.",
+          hint: "How does the Gemara answer the evidence that sinat chinam also existed in the First Temple era?"
         },
         learning: {
-          learnerQuestion: "How does the Gemara answer the evidence that sinat chinam also existed in the First Temple era?",
-          coreTension: "The sinat chinam argument seems to break down: both Temple eras had sinat chinam. The Gemara resolves this with a scope question: who exactly harbored the hatred?",
-          coreMove: "R. Eliezer identifies the First Temple's sinat chinam concretely: people who ate and drank together while stabbing each other with slanderous words. A baraita then narrows the verse's target: it applied specifically to the nesi'im (leaders), not the general population.",
-          resolution: "The First Temple's sinat chinam is confirmed but scoped: confined to the leadership. Whether and how this changes the exile-length picture is developed in the next sugya.",
+          learnerQuestion: "What evidence suggests sinat chinam existed in the First Temple era, and how does the Gemara answer it?",
+          coreTension: "If sinat chinam was the Second Temple's sin, R. Elazar's exposition of Ezekiel seems to show it in the First Temple era as well: people eating and drinking together while stabbing each other with their tongues.",
+          coreMove: "The Gemara answers by locating the behavior among the princes of Israel, citing the verse 'Cry and wail, son of man, for it is upon My people,' and a baraita that reads the verse as 'upon all the princes of Israel' rather than upon all.",
+          resolution: "The challenge is answered: the sinat chinam Ezekiel describes was among the princes of Israel. A baraita supports this: one might think the verse applies to all, but it says 'upon all the princes of Israel.'",
           takeaway: {
             type: "conceptual",
-            text: "A sweeping claim (sinat chinam destroyed only the Second Temple) survives a direct challenge by being scoped rather than abandoned: the First Temple did have sinat chinam, but confined to its leadership."
+            text: "The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Elazar describes but by saying it was among the princes of Israel."
           },
           reasoningPattern: {
             id: "challenge-narrowed-by-scope",
             category: "aggadic",
-            notes: "The Gemara answers the broad challenge by restricting the verse's target to the princes of Israel."
+            notes: "The Gemara answers the challenge by restricting the verse's subject to the princes of Israel."
           },
-          ahaMoment: "R. Eliezer's image is vivid: people literally eating and drinking together while 'stabbing' each other with slander - sinat chinam does not require open conflict, only two-faced sociability.",
-          learningBlocker: "The passage establishes a scope distinction - the cited hatred was among the princes - but does not itself explain the later exile endpoint through that social scope.",
-          memoryAnchor: "First Temple sinat chinam: real, but R. Eliezer locates it as leaders eating/drinking together while slandering each other, and a baraita confirms it was confined to the nesi'im, not the general population."
+          ahaMoment: "In R. Elazar's exposition, the people who stab one another with the swords of their tongues are people who eat and drink with one another.",
+          learningBlocker: "R. Elazar's statement is part of the challenge, not the answer: it shows what Ezekiel's verse describes. The answer is the Gemara's statement that this was among the princes of Israel.",
+          memoryAnchor: "Challenge: Ezekiel's verse, per R. Elazar - eating and drinking together, stabbing with the tongue. Answer: that was among the princes of Israel."
         },
         lines: [
           { id: "yoma-009b-l32", kind: "gemara", he: "וּבְמִקְדָּשׁ רִאשׁוֹן לָא הֲוָה בֵּיהּ שִׂנְאַת חִנָּם? וְהָכְתִיב: ״מְגוּרֵי אֶל\nחֶרֶב הָיוּ אֶת עַמִּי לָכֵן סְפוֹק אֶל יָרֵךְ״, וְאָמַר רַבִּי (אֱלִיעֶזֶר): אֵלּוּ בְּנֵי אָדָם שֶׁאוֹכְלִין וְשׁוֹתִין זֶה עִם זֶה וְדוֹקְרִין\nזֶה אֶת זֶה בַּחֲרָבוֹת שֶׁבִּלְשׁוֹנָם.",
@@ -20107,45 +20111,30 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "challenge",
-            label: "Challenge: wasn't there sinat chinam in the First Temple too?",
+            label: "Challenge: was there no sinat chinam in the First Temple?",
             speaker: "Gemara",
-            text: "But wasn't there sinat chinam in the First Temple too? Isn't it written (Ezekiel): 'Terrors of the sword are among my people; therefore strike your thigh'?",
+            text: "And in the First Temple was there no sinat chinam? Isn't it written (Ezekiel): 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said: these are people who eat and drink with one another and stab one another with the swords of their tongues.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l32",
                 vilnaLine: 32,
-                note: "Challenge: sinat chinam existed in the First Temple too"
+                note: "Challenge from Ezekiel's verse as expounded by R. Elazar"
               }
             ]
           },
           {
             id: "step-02",
             type: "answer",
-            label: "R. Eliezer: eating and drinking together while slandering with the tongue",
-            speaker: "R. Eliezer",
-            text: "R. Eliezer answers: these are people who eat and drink with each other, yet stab each other with the swords of their tongues (slander).",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-009b-l32",
-                vilnaLine: 33,
-                note: "R. Eliezer identifies First Temple sinat chinam as slander among sociable people"
-              }
-            ]
-          },
-          {
-            id: "step-03",
-            type: "clarification",
-            label: "Baraita: confined to the nesi'im",
-            speaker: "Baraita",
-            text: "A baraita confirms via the verse 'cry and wail, son of man, for it was against My people' that this applied specifically to the nesi'im (leaders and princes) of Israel, not the general population.",
+            label: "Answer: that was among the princes of Israel",
+            speaker: "Gemara",
+            text: "That was among the princes of Israel, as it is written: 'Cry and wail, son of man, for it is upon My people.' And it was taught: 'Cry and wail, son of man' - might it be all? The verse says: 'it is upon all the princes of Israel.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l34",
                 vilnaLine: 34,
-                note: "First Temple sinat chinam scoped to the nesi'im specifically"
+                note: "Answer: the behavior was among the princes of Israel, with the supporting baraita"
               }
             ]
           }
@@ -20161,37 +20150,37 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The First Temple era had no sinat chinam at all.",
-            correction: "It did, per R. Eliezer's answer to the direct challenge - but confined to the nesi'im (leadership), not the general population."
+            misconception: "R. Elazar's statement about eating and drinking together is the Gemara's answer to the challenge.",
+            correction: "It is part of the challenge: it shows that Ezekiel's verse describes sinat chinam. The answer is that this was among the princes of Israel."
           }
         ],
         relatedSugyot: [
           {
             daf: "9b",
             sugyaId: "yoma-009b-s03",
-            reason: "The sinat chinam teaching that this section qualifies with a challenge"
+            reason: "The sinat chinam teaching that this section challenges"
           },
           {
             daf: "9b",
             sugyaId: "yoma-009b-s05",
-            reason: "Immediately following: why revealed sin gets a revealed end, and the generational-merit dispute"
+            reason: "Immediately following: revealed sin and revealed end, and the generational-merit dispute"
           }
         ],
         visualizableElements: [
           {
-            item: "People eating and drinking together while slandering each other 'with the swords of their tongues' - R. Eliezer's image of First Temple sinat chinam, later confirmed to be confined to the nesi'im.",
+            item: "People eating and drinking together while stabbing one another 'with the swords of their tongues' - R. Elazar's reading of Ezekiel's verse, which the Gemara and a baraita place among the princes of Israel.",
             type: "action",
             label: "Sinat chinam among the nesi'im"
           }
         ],
         quizSeeds: [
           {
-            question: "How does R. Eliezer characterize the sinat chinam that existed in the First Temple era?",
-            answer: "People who ate and drank together socially, yet stabbed each other with slanderous words - sinat chinam disguised as friendliness."
+            question: "In the challenge, what does R. Elazar say Ezekiel's verse describes?",
+            answer: "People who eat and drink with one another and stab one another with the swords of their tongues."
           },
           {
-            question: "Per the baraita, who specifically harbored this sinat chinam in the First Temple era?",
-            answer: "The nesi'im (leaders and princes) of Israel specifically, not the general population - per the verse 'cry and wail, son of man, for it was against My people.'"
+            question: "How does the Gemara answer the challenge that the First Temple era also had sinat chinam?",
+            answer: "It says that this was among the princes of Israel, citing 'Cry and wail, son of man, for it is upon My people,' and a baraita: one might think it applies to all, so the verse says 'upon all the princes of Israel.'"
           }
         ],
         finalRuling: "",
@@ -20201,7 +20190,7 @@ const DAF_CONTENT = {
           "sinat-chinam",
           "nesiim",
           "first-temple",
-          "slander"
+          "speech"
         ],
         review: {
           learning: "ai_generated",
@@ -20222,29 +20211,29 @@ const DAF_CONTENT = {
           endVilnaLine: 39
         },
         display: {
-          title: "Revealed sin gets a revealed end; R. Yochanan and Reish Lakish dispute generational merit",
-          oneLine: "R. Yochanan and R. Elazar together teach that a generation whose sin is revealed gets a revealed end to its exile, while a generation whose sin is hidden does not; R. Yochanan then prefers the earlier generation, Reish Lakish argues for the later one, and R. Yochanan answers with the rebuilt Temple as proof.",
-          shortSummary: "Completing the baraita: the verse 'cry and wail, son of man' was specifically about the nesi'im of Israel. R. Yochanan and R. Elazar both taught: the earlier generations, whose sin was revealed, had their end [of exile] revealed; the later generations, whose sin was not revealed, did not have their end revealed. R. Yochanan then preferred the earlier generations. Reish Lakish objected that the later generations were greater because they studied Torah under foreign rule. R. Yochanan answered that the restored Temple proves the earlier generation's superiority. Students then asked R. Elazar which generation was greater; his answer begins 'set your eyes...' at the end of this range and completes with the Temple building at the start of the next sugya.",
-          whats: "R. Yochanan and R. Elazar correlate revealed sin with a revealed end to exile and concealed sin with an undisclosed end. R. Yochanan answers Reish Lakish's generational-merit argument with the restored Temple. R. Elazar is asked the same question, but the referent of his answer appears just beyond this sugya's boundary.",
-          hint: "Why would a generation whose sin was openly visible get a clearer end to its punishment than a generation whose sin stayed hidden?"
+          title: "Revealed sin, revealed end; R. Yochanan and Reish Lakish dispute generational merit",
+          oneLine: "R. Yochanan and R. Elazar teach that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not; R. Yochanan then prefers the earlier generations, Reish Lakish argues for the later ones, R. Yochanan answers from the Temple, and R. Elazar, when asked, also points to the Temple.",
+          shortSummary: "R. Yochanan and R. Elazar both said: the earlier ones, whose sin was revealed, had their end revealed; the later ones, whose sin was not revealed, did not have their end revealed. Rashi explains that the earlier ones did not conceal their sins and their end was the seventy years of Babylon, while the people of the Second Temple were wicked in secret. R. Yochanan then said the fingernail of the earlier ones is better than the belly of the later ones. Reish Lakish objected that the later ones are better, since they engage in Torah though under the subjugation of kingdoms. R. Yochanan answered that the Temple proves it: it returned to the earlier ones and not to the later ones. They then asked R. Elazar whether the earlier or the later ones were greater; he answered, 'Set your eyes on the Temple'; some say he told them, 'Your witness is the Temple.'",
+          whats: "R. Yochanan and R. Elazar correlate a revealed sin with a revealed end and an unrevealed sin with an unrevealed end. R. Yochanan answers Reish Lakish's argument for the later generations by pointing to the Temple, and R. Elazar, asked the same question, also points to the Temple.",
+          hint: "What do R. Yochanan and R. Elazar say about the end of the earlier ones whose sin was revealed, and of the later ones whose sin was not?"
         },
         learning: {
-          learnerQuestion: "Why does a generation whose sin was revealed get a revealed end to its exile, while a generation whose sin was hidden does not?",
-          coreTension: "The earlier generation's sin was exposed and its exile endpoint was disclosed, while the later generation's sin was concealed and its endpoint remained undisclosed. The Gemara states this correlation without explaining a repentance or rebuke mechanism.",
-          coreMove: "R. Yochanan and R. Elazar state the principle jointly. R. Yochanan then makes his own value judgment (earlier generations are preferable), which Reish Lakish directly challenges (later generations achieve more, given their harder circumstances). R. Yochanan's rebuttal appeals to an external, verifiable fact: the Temple was rebuilt for the earlier generation, not for the later one.",
-          resolution: "The revealed-sin/revealed-end correlation is established. Reish Lakish argues that the later generations are greater because they study Torah under foreign rule, and R. Yochanan answers with the restored Temple. R. Elazar's response begins at this sugya's final line but names its witness only in the next sugya.",
+          learnerQuestion: "What do R. Yochanan and R. Elazar correlate with whether a generation's sin was revealed, and how does R. Yochanan answer Reish Lakish on which generation is greater?",
+          coreTension: "The earlier ones' sin was revealed and their end was revealed; the later ones' sin was not revealed and their end was not revealed. Rashi identifies the end as the seventy years of Babylon and the later ones as the Second Temple generation, wicked in secret. The Gemara states the correlation without explaining it.",
+          coreMove: "R. Yochanan and R. Elazar state the correlation jointly. R. Yochanan then prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under the subjugation of kingdoms, and R. Yochanan answers that the Temple returned to the earlier ones and not to the later ones.",
+          resolution: "The revealed-sin/revealed-end correlation is stated. Reish Lakish argues that the later generations are greater because they engage in Torah under foreign rule, and R. Yochanan answers with the Temple. R. Elazar, asked which were greater, says 'set your eyes on the Temple,' or in another version, 'your witness is the Temple.'",
           takeaway: {
             type: "conceptual",
-            text: "The earlier generation's exposed sin corresponded to a disclosed exile endpoint; the later generation's concealed sin corresponded to an undisclosed endpoint. The passage states the correlation without supplying its mechanism."
+            text: "According to R. Yochanan and R. Elazar, the earlier ones' revealed sin corresponded to a revealed end and the later ones' unrevealed sin to an unrevealed end. The passage states the correlation without supplying its reason."
           },
           reasoningPattern: {
             id: "revealed-sin-revealed-end",
             category: "aggadic",
-            notes: "The structural principle pairs exposed sin with a disclosed end and concealed sin with an undisclosed end, without adding a causal mechanism."
+            notes: "The statement pairs a revealed sin with a revealed end and an unrevealed sin with an unrevealed end, without adding a causal mechanism."
           },
-          ahaMoment: "Reish Lakish points to Torah study under foreign rule as evidence for the later generations, while R. Yochanan answers with the earlier generation's restored Temple. The page division splits R. Elazar's answer between this sugya and the next.",
-          learningBlocker: "R. Yochanan's Temple-building answer is complete here. R. Elazar's separate answer is not: line 39 says only 'set your eyes,' and line 40 supplies 'on the Temple building.'",
-          memoryAnchor: "Revealed sin -> revealed end; hidden sin -> no revealed end. R. Yochanan: earlier generations greater, proven by the restored Temple. Reish Lakish: later generations greater because they study Torah under oppression. R. Elazar's answer starts here and completes in the next sugya."
+          ahaMoment: "Reish Lakish points to Torah study under foreign rule as evidence for the later generations, while R. Yochanan answers that the Temple returned to the earlier ones and not to the later ones. When R. Elazar is asked, he too sends the questioners to the Temple.",
+          learningBlocker: "R. Elazar's 'set your eyes on the Temple' (or 'your witness is the Temple') does not spell out its conclusion; read beside R. Yochanan's answer, it points to the same evidence, the Temple that returned to the earlier ones and not to the later ones.",
+          memoryAnchor: "Revealed sin -> revealed end; unrevealed sin -> unrevealed end. R. Yochanan: a fingernail of the earlier ones is better than the belly of the later ones, and the Temple proves it. Reish Lakish: the later ones are greater because they engage in Torah under subjugation. R. Elazar: set your eyes on the Temple / your witness is the Temple."
         },
         lines: [
           { id: "yoma-009b-l35", kind: "gemara", he: "רַבִּי יוֹחָנָן וְרַבִּי אֶלְעָזָר דְּאָמְרִי\nתַּרְוַויְיהוּ: רִאשׁוֹנִים שֶׁנִּתְגַּלָּה עֲוֹנָם — נִתְגַּלָּה קִצָּם. אַחֲרוֹנִים שֶׁלֹּא נִתְגַּלָּה עֲוֹנָם — לֹא נִתְגַּלָּה קִצָּם.",
@@ -20260,25 +20249,10 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "clarification",
-            label: "Baraita completes: the verse targeted the nesi'im specifically",
-            speaker: "Baraita",
-            text: "It was taught: 'cry and wail, son of man' - one might think this was directed at everyone; the text specifies 'it,' meaning it was specifically about all the nesi'im (leaders) of Israel.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-009b-l35",
-                vilnaLine: 35,
-                note: "Baraita confirms the verse targeted the nesi'im"
-              }
-            ]
-          },
-          {
-            id: "step-02",
             type: "statement",
             label: "R. Yochanan and R. Elazar: revealed sin gets a revealed end",
             speaker: "R. Yochanan and R. Elazar",
-            text: "Both taught together: the earlier generations, whose sin was revealed, had their end [of exile] revealed [the 70 years of Jeremiah 29]; the later generations, whose sin was not revealed, did not have their end revealed.",
+            text: "Both said: the earlier ones, whose sin was revealed, had their end revealed; the later ones, whose sin was not revealed, did not have their end revealed. Rashi explains that the earlier ones did not conceal their sins and that their end was the seventy years of Babylon (Jeremiah 29), while the later ones, the people of the Second Temple, were wicked in secret.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20289,11 +20263,11 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-03",
+            id: "step-02",
             type: "statement",
             label: "R. Yochanan: better the earlier generations' fingernails than the later ones' bellies",
             speaker: "R. Yochanan",
-            text: "R. Yochanan added his own preference: better the fingernails of the earlier generations than the belly of the later ones.",
+            text: "R. Yochanan said: the fingernail of the earlier ones is better than the belly of the later ones.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20304,7 +20278,7 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-04",
+            id: "step-03",
             type: "challenge",
             label: "Reish Lakish: the later generations are greater",
             speaker: "Reish Lakish",
@@ -20319,11 +20293,11 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-05",
+            id: "step-04",
             type: "answer",
             label: "R. Yochanan: the rebuilt Temple proves it",
             speaker: "R. Yochanan",
-            text: "R. Yochanan replied: let the Temple building prove it - it was restored to the earlier generation but was not restored to the later one.",
+            text: "R. Yochanan replied: the Temple proves it - it returned to the earlier ones but did not return to the later ones.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20334,17 +20308,17 @@ const DAF_CONTENT = {
             ]
           },
           {
-            id: "step-06",
-            type: "closing",
-            label: "Students ask R. Elazar the same question; his answer begins",
+            id: "step-05",
+            type: "answer",
+            label: "They ask R. Elazar the same question; he points to the Temple",
             speaker: "R. Elazar",
-            text: "They asked R. Elazar directly: were the earlier generations greater, or the later ones? He began his answer: 'set your eyes...' The object of that instruction appears at the start of the next sugya.",
+            text: "They asked R. Elazar: were the earlier ones greater, or the later ones? He said to them: set your eyes on the Temple. Some say he said to them: your witness is the Temple.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l39",
                 vilnaLine: 39,
-                note: "R. Elazar's answer begins; its referent appears on line 40 in the next sugya"
+                note: "R. Elazar asked which generations were greater; his answer points to the Temple"
               }
             ]
           }
@@ -20359,15 +20333,15 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "R. Elazar's complete Temple-building answer appears within this sugya's lines 35-39.",
-            correction: "Only 'set your eyes...' appears by line 39. The words identifying the Temple building as the witness occur on line 40, at the start of the next sugya."
+            misconception: "R. Elazar sided with Reish Lakish that the later generations were greater.",
+            correction: "When asked, R. Elazar pointed to the Temple ('set your eyes on the Temple' or 'your witness is the Temple'), the same evidence R. Yochanan used for the earlier generations."
           }
         ],
         relatedSugyot: [
           {
             daf: "9b",
             sugyaId: "yoma-009b-s04",
-            reason: "The nesi'im-scoped sinat chinam that this passage's opening baraita completes"
+            reason: "The preceding challenge about sinat chinam in the First Temple, answered as among the princes of Israel."
           },
           {
             daf: "9b",
@@ -20377,12 +20351,12 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Revealed sin -> revealed end (First Temple, 70 years, Jeremiah 29) vs. hidden sin -> no revealed end (Second Temple, sinat chinam). The Gemara states the correlation without explaining its mechanism.",
+            item: "Revealed sin -> revealed end vs. unrevealed sin -> unrevealed end. Rashi: the earlier ones' end was the seventy years of Babylon (Jeremiah 29); the later ones were the Second Temple generation, wicked in secret. The Gemara states the correlation without explaining it.",
             type: "contrast",
-            label: "Revealed sin vs. hidden sin: mechanism of exile-end"
+            label: "Revealed sin vs. unrevealed sin"
           },
           {
-            item: "Reish Lakish argues for the later generations from Torah study under oppression; R. Yochanan answers from the restored Temple; R. Elazar's separate answer begins here and crosses into the next sugya.",
+            item: "Reish Lakish argues for the later generations from Torah study under subjugation; R. Yochanan answers from the Temple; R. Elazar, asked separately, also points to the Temple.",
             type: "relationship",
             label: "Generational-merit dispute"
           }
@@ -20390,11 +20364,11 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What principle do R. Yochanan and R. Elazar state together about revealed vs. hidden sin?",
-            answer: "A generation whose sin was revealed gets a revealed end to its exile (the First Temple's 70 years); a generation whose sin was hidden does not get a revealed end (the Second Temple's sinat chinam)."
+            answer: "The earlier ones, whose sin was revealed, had their end revealed; the later ones, whose sin was not revealed, did not. Rashi identifies the revealed end as the seventy years of Babylon and the later ones as the Second Temple generation, wicked in secret."
           },
           {
-            question: "What is R. Yochanan's proof that the earlier generations were greater, and how far does R. Elazar's answer proceed within this sugya?",
-            answer: "R. Yochanan points to the Temple building: it was restored to the earlier generation but not to the later one. R. Elazar's answer begins 'set your eyes...' here, but the Temple building is named only at the start of the next sugya."
+            question: "What is R. Yochanan's proof that the earlier generations were greater, and what does R. Elazar answer when asked the same question?",
+            answer: "R. Yochanan points to the Temple: it returned to the earlier ones but not to the later ones. R. Elazar says 'set your eyes on the Temple'; some say he said 'your witness is the Temple.'"
           }
         ],
         finalRuling: "",
@@ -20428,29 +20402,29 @@ const DAF_CONTENT = {
           endVilnaLine: 50
         },
         display: {
-          title: "Reish Lakish rebukes Babylonian Jewry in the Jordan; sasmagor and bat kol explained",
-          oneLine: "Reish Lakish, swimming in the Jordan, denounces Babylonian Jewry for not returning en masse with Ezra, applying Song of Songs' wall/door and silver/cedar imagery; sasmagor and the bat kol are explained; the Gemara questions and resolves who was actually in the river, then cuts off mid-thought on a further point about Ezra's generation, continuing on 10a.",
-          shortSummary: "R. Elazar's answer completes: 'your witness is the Temple building.' Reish Lakish was swimming in the Jordan River; Rabbah bar bar Chana extended a hand to him, and Reish Lakish rebuked Babylonian Jewry through Song of Songs' wall/door and silver/cedar imagery for not returning together with Ezra. Ulla explains sasmagor as cedar rot, and R. Abba connects it to the bat kol that remained after prophecy departed. The Gemara questions the reported participants; Rav Papa proposes either Reish Lakish with Ze'iri or R. Elazar with Rabbah bar bar Chana. When Reish Lakish reported his teaching to R. Yochanan, R. Yochanan rejected its causal explanation: even had everyone returned with Ezra, the Shechina would not have rested in the Second Temple. His proof from 'may God enlarge Yefet, and let him dwell in the tents of Shem' begins but is cut off at the end of 9b.",
-          whats: "This closing passage presents Reish Lakish's incomplete-return explanation through the cedar/sasmagor and bat kol imagery, then records R. Yochanan's rejection of that explanation: even a complete return would not have brought the Shechina to the Second Temple. The proof for R. Yochanan's position begins but is cut off at the daf boundary.",
+          title: "Reish Lakish in the Jordan: wall and door, cedar, sasmagor, and bat kol",
+          oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; the cedar is explained as sasmagor and sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects Reish Lakish's reason, with his exposition cut off at the end of 9b.",
+          shortSummary: "Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar': had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect; now that you went up like doors, you are likened to cedar, which rot affects. Ulla identifies the cedar as sasmagor, and R. Abba identifies sasmagor as the bat kol, as a baraita teaches that after the last prophets died the holy spirit departed from Israel, though they still used a bat kol. The Gemara questions whether Reish Lakish, who would not even converse with R. Elazar, would have spoken with Rabbah bar bar Chana; Rav Papa says to replace one man: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. R. Yochanan said to him that this is not the reason: even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written, 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows is cut off at the end of 9b.",
+          whats: "This closing passage presents Reish Lakish's wall/door exposition, the identification of the cedar as sasmagor and of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of Reish Lakish's reason. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
           hint: "By the time 9b ends, has the Gemara finished explaining its final point about Ezra's generation and the Shechina - or has it only just introduced it?"
         },
         learning: {
-          learnerQuestion: "Why is Reish Lakish so harsh toward Babylonian Jewry, and how far does the daf's final point about Ezra's generation actually get explained?",
-          coreTension: "Reish Lakish attributes the diminished result to Babylonian Jewry's incomplete return with Ezra, using the wall/door and silver/cedar imagery. R. Yochanan rejects that causal account and says the Shechina would not have rested in the Second Temple even after a complete return.",
-          coreMove: "Wall = unified complete return = silver (imperishable). Door = partial return = cedar (some solid, some rot). Ulla and R. Abba specify what that rot is: a literal worm (sasmagor), and allegorically the bat kol that replaced full prophecy. A critical aside then questions the story's own transmission (would Reish Lakish really speak with Rabbah bar bar Chana?), resolved by Rav Papa proposing alternate pairings - with the swimmer and hand-extender specifically swapped in the second option, not merely relabeled.",
-          resolution: "The participant question receives Rav Papa's alternate pairings. R. Yochanan then rejects Reish Lakish's causal explanation and states that even a complete return would not have brought the Shechina to the Second Temple. His scriptural proof begins but is not completed on 9b.",
+          learnerQuestion: "What does Reish Lakish hold against those who did not all go up with Ezra, and how far does R. Yochanan's reply get on 9b?",
+          coreTension: "Reish Lakish expounds the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. R. Yochanan rejects that reason and says the Shechina would not have rested in the Second Temple even had all of them gone up.",
+          coreMove: "Wall = all going up in Ezra's days = silver, which rot does not affect. Door = going up like doors = cedar, which rot affects. Rashi explains the door as a gate with two doors, one opening while the other closes, so they went up in halves, and the cedar's rot as a partial presence of the Shechina. Ulla identifies the cedar as sasmagor, which Rashi explains as a worm, and R. Abba identifies sasmagor as the bat kol that remained after the holy spirit departed. The Gemara then questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced.",
+          resolution: "Rav Papa proposes two alternative pairings for the incident. R. Yochanan then rejects Reish Lakish's reason, stating that even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, and cites a verse; the exposition of that verse continues on 10a.",
           takeaway: {
             type: "conceptual",
-            text: "Historical rebuke in the Talmud can rest on precise, dual-layered imagery (a literal worm and an allegorical diminishment of prophecy) while the underlying story's own transmission is treated with critical scrutiny, not taken at face value."
+            text: "Reish Lakish's exposition likens a complete return in Ezra's days to silver and a return like doors to cedar, whose rot is identified as sasmagor and then as the bat kol; R. Yochanan rejects that reason, saying the Shechina would not have rested in the Second Temple even had all gone up."
           },
           reasoningPattern: {
-            id: "cut-off-citation-continues-next-daf",
-            category: "structural",
-            notes: "The same daf-boundary pattern seen elsewhere in this campaign: a final point is introduced but not completed, continuing to the next daf."
+            id: "verse-imagery-applied-then-rejected",
+            category: "aggadic",
+            notes: "Reish Lakish applies a verse's wall/door and silver/cedar imagery to those who did not go up with Ezra; R. Yochanan rejects that reason and begins a different verse, whose exposition is cut off at the end of the amud."
           },
-          ahaMoment: "The Gemara does not just tell the Jordan story - it interrupts itself to ask whether the story's own cast of characters is even correct, given what is independently known about Reish Lakish's selectiveness in his associations. Rav Papa's resolution swaps BOTH who swam and who extended the hand between the two proposed pairings, not just the names.",
-          learningBlocker: "R. Yochanan's 'that is not the reason' rejects Reish Lakish's explanation about the incomplete return; it is not a dismissal of the participant question. His contrary claim is stated on 9b, while its proof continues on 10a.",
-          memoryAnchor: "Reish Lakish: wall+silver = complete return; door+cedar = partial return, with sasmagor and bat kol. Rav Papa supplies two possible participant pairings. R. Yochanan rejects the incomplete-return explanation: even a complete return would not have brought the Shechina to the Second Temple; his proof continues on 10a."
+          ahaMoment: "The Gemara stops to ask whether the incident's participants are right: Reish Lakish would not even converse with R. Elazar, and whoever he spoke with in the market was given a business loan without witnesses. Rav Papa answers by replacing one participant.",
+          learningBlocker: "R. Yochanan's 'that is not the reason' rejects Reish Lakish's explanation about not all going up in Ezra's days; it is not an answer to the participant question. His contrary claim and verse are on 9b, while the exposition of the verse continues on 10a.",
+          memoryAnchor: "Reish Lakish: wall + silver = all going up with Ezra; door + cedar = going up like doors, with cedar = sasmagor = bat kol. Rav Papa replaces one participant. R. Yochanan rejects the reason: even had all gone up, the Shechina would not have rested in the Second Temple; his exposition continues on 10a."
         },
         lines: [
           { id: "yoma-009b-l40", kind: "gemara", he: "רֵישׁ לָקִישׁ הֲוֵי סָחֵי בְּיַרְדְּנָא אֲתָא רַבָּה בַּר בַּר חָנָה יְהַב\nלֵיהּ יְדָא. אֲמַר לֵיהּ: אֱלָהָא! סָנֵינָא לְכוּ — דִּכְתִיב: ״אִם חוֹמָה הִיא נִבְנֶה עָלֶיהָ טִירַת כָּסֶף וְאִם דֶּלֶת הִיא נָצוּר עָלֶיהָ\nלוּחַ אָרֶז״. אִם עֲשִׂיתֶם עַצְמְכֶם כְּחוֹמָה וַעֲלִיתֶם כּוּלְּכֶם בִּימֵי עֶזְרָא — נִמְשַׁלְתֶּם כְּכֶסֶף שֶׁאֵין רָקָב שׁוֹלֵט בּוֹ,\nעַכְשָׁיו שֶׁעֲלִיתֶם כִּדְלָתוֹת — נִמְשַׁלְתֶּם כְּאֶרֶז שֶׁהָרָקָב שׁוֹלֵט בּוֹ.",
@@ -20473,24 +20447,24 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "incident",
-            label: "Reish Lakish in the Jordan denounces Babylonian Jewry",
+            label: "Reish Lakish in the Jordan: 'I hate you'",
             speaker: "Reish Lakish",
-            text: "R. Elazar's answer completes: 'your witness is the Temple building.' Reish Lakish was swimming in the Jordan River. Rabbah bar bar Chana came and extended a hand to him. Reish Lakish said: 'I despise you [Babylonians]!' - quoting Song of Songs 8:9: if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with a cedar board.",
+            text: "Reish Lakish was bathing in the Jordan. Rabbah bar bar Chana came and gave him his hand. Reish Lakish said: 'God, I hate you' (Rashi: all the Babylonians who did not go up in Ezra's days), citing the verse: if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l40",
                 vilnaLine: 40,
-                note: "R. Elazar's answer completes; Reish Lakish's Jordan River rebuke begins"
+                note: "Reish Lakish's Jordan River rebuke"
               }
             ]
           },
           {
             id: "step-02",
-            type: "clarification",
+            type: "exposition",
             label: "Wall vs. door explained: silver vs. cedar",
             speaker: "Reish Lakish",
-            text: "Applied: had all Babylonian Jews ascended together with Ezra (like a wall - unified), they would have been likened to silver, which rot cannot touch. Since they ascended only partially (like a door), they are likened to cedar, which rot can reach.",
+            text: "Had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect. Now that you went up like doors, you are likened to cedar, which rot affects. Rashi explains the doors as a gate whose two doors open one at a time, so they went up in halves, and the rot as a partial presence of the Shechina.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20503,9 +20477,9 @@ const DAF_CONTENT = {
           {
             id: "step-03",
             type: "clarification",
-            label: "Sasmagor: Ulla explains the rot, R. Abba identifies it with the bat kol",
+            label: "Cedar: Ulla identifies it as sasmagor, R. Abba identifies sasmagor as the bat kol",
             speaker: "Ulla / R. Abba",
-            text: "What is the 'cedar'-rot? Ulla said: sasmagor, a worm that hollows cedar from within. What is sasmagor? R. Abba said: it alludes to the bat kol - once the last prophets (Chagai, Zechariah, Malachi) died, the Ruach HaKodesh departed from Israel, but they still made use of the bat kol.",
+            text: "What is the cedar? Ulla said: sasmagor (Rashi: a worm that grates the cedar from within). What is sasmagor? R. Abba said: the bat kol, as it was taught: once the last prophets, Haggai, Zechariah, and Malachi, died, the holy spirit departed from Israel, but they still made use of the bat kol.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20517,10 +20491,10 @@ const DAF_CONTENT = {
           },
           {
             id: "step-04",
-            type: "question",
+            type: "challenge",
             label: "Gemara questions the story: would Reish Lakish really speak with Rabbah bar bar Chana?",
             speaker: "Gemara",
-            text: "The Gemara objects: Reish Lakish was famously selective about his associates - he would not even converse with R. Elazar, the master of the Land of Israel. Whoever he DID converse with was trusted implicitly for business loans without witnesses. Would he really have conversed with Rabbah bar bar Chana?",
+            text: "The Gemara asks: would Reish Lakish speak with Rabbah bar bar Chana? Even R. Elazar, the master of the Land of Israel, Reish Lakish would not converse with, and whoever Reish Lakish conversed with in the market was given a business loan without witnesses. Would he converse with Rabbah bar bar Chana?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20532,31 +20506,31 @@ const DAF_CONTENT = {
           },
           {
             id: "step-05",
-            type: "resolution",
-            label: "Rav Papa: a third party - two alternate pairings, swimmer and hand-extender both swapped",
+            type: "answer",
+            label: "Rav Papa: replace one participant",
             speaker: "Rav Papa",
-            text: "Rav Papa resolved the participant question: either Reish Lakish was swimming and Ze'iri extended the hand, or R. Elazar was swimming and Rabbah bar bar Chana extended the hand. Reish Lakish later reported his teaching to R. Yochanan, who rejected Reish Lakish's causal explanation.",
+            text: "Rav Papa said: put a man between them - either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. Rashi explains: either Reish Lakish was the bather and Ze'iri gave him his hand, or Rabbah bar bar Chana gave his hand and R. Elazar was the bather.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l47",
                 vilnaLine: 47,
-                note: "Rav Papa's participant resolution, followed by R. Yochanan's rejection of Reish Lakish's explanation"
+                note: "Rav Papa's alternative pairings"
               }
             ]
           },
           {
             id: "step-06",
-            type: "stub",
-            label: "R. Yochanan: even a complete return would not have brought the Shechina",
+            type: "rejection",
+            label: "R. Yochanan: that is not the reason",
             speaker: "R. Yochanan",
-            text: "R. Yochanan answered that even had all Babylonian Jews ascended in the days of Ezra, the Shechina would not have rested in the Second Temple. He begins a proof from 'may God enlarge Yefet, and let him dwell in the tents of Shem,' but the daf cuts off on the word 'even' before the proof is completed.",
+            text: "When he came before R. Yochanan (Rashi: Reish Lakish, reporting what he had said), R. Yochanan said: that is not the reason. Even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written: 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows begins with the word 'even' at the end of the amud and continues on 10a.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l47",
-                vilnaLine: 49,
-                note: "Final point cut off mid-citation, continuing on 10a"
+                vilnaLine: 48,
+                note: "R. Yochanan's rejection and verse; the exposition is cut off at the end of the amud"
               }
             ]
           }
@@ -20574,45 +20548,45 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "9b ends with R. Yochanan confirming that Reish Lakish's rebuke was justified.",
-            correction: "9b ends mid-citation on a different, further point about Ezra's generation and the Shechina - not with any such confirmation. That point continues on 10a."
+            correction: "9b ends with R. Yochanan rejecting Reish Lakish's reason and citing 'May God enlarge Yefet'; the exposition of that verse is cut off at the end of the amud and continues on 10a."
           },
           {
-            misconception: "Rav Papa's second pairing is 'Rabbah bar bar Chana swimming, R. Elazar extending the hand.'",
-            correction: "It is the reverse: R. Elazar was the one swimming, and Rabbah bar bar Chana extended the hand to him - matching Rashi's own gloss on this passage."
+            misconception: "Rav Papa's second pairing is 'Rabbah bar bar Chana bathing, R. Elazar giving the hand.'",
+            correction: "According to Rashi it is the reverse: R. Elazar was the bather, and Rabbah bar bar Chana gave him his hand. The Gemara itself names only the pair."
           }
         ],
         relatedSugyot: [
           {
             daf: "9b",
             sugyaId: "yoma-009b-s05",
-            reason: "R. Elazar's answer that opens this passage, and the generational-merit context"
+            reason: "The preceding dispute over whether the earlier or later generations were greater."
           },
           {
             daf: "9a",
             sugyaId: "yoma-009a-s02",
-            reason: "The Second Temple corruption statistics that set the context for the 9b Temple-destruction theme"
+            reason: "The First and Second Temple High Priest counts on 9a"
           }
         ],
         visualizableElements: [
           {
-            item: "Reish Lakish's wall + silver image for a complete return versus door + cedar for a partial return, followed by R. Yochanan's rejection of return size as the reason the Shechina did not rest in the Second Temple.",
+            item: "Reish Lakish's wall + silver image for all going up in Ezra's days versus door + cedar for going up like doors, followed by R. Yochanan's statement that the Shechina would not have rested in the Second Temple even had all gone up.",
             type: "contrast",
-            label: "Wall vs. door: two visions of aliyah"
+            label: "Wall vs. door"
           },
           {
-            item: "Two alternate pairings for who was in the Jordan, per Rav Papa: (A) Reish Lakish swimming, Ze'iri extending the hand; (B) R. Elazar swimming, Rabbah bar bar Chana extending the hand. Both the swimmer and the hand-extender change between the two options.",
+            item: "Rav Papa's two alternative pairings for the Jordan incident, as Rashi explains them: (A) Reish Lakish bathing, Ze'iri giving the hand; (B) R. Elazar bathing, Rabbah bar bar Chana giving the hand.",
             type: "person",
             label: "The Jordan River pairings"
           }
         ],
         quizSeeds: [
           {
-            question: "What is sasmagor, and what two things does the Gemara say it represents?",
-            answer: "Literally, per Ulla, a worm that hollows cedar from within. R. Abba adds that it alludes to the bat kol - the diminished form of divine communication that remained after the last prophets died."
+            question: "What is the cedar in Reish Lakish's exposition, according to Ulla and R. Abba?",
+            answer: "Ulla identifies it as sasmagor, which Rashi explains as a worm that grates the cedar from within. R. Abba identifies sasmagor as the bat kol, as the baraita teaches that after the last prophets died the holy spirit departed but they still used a bat kol."
           },
           {
-            question: "What are Rav Papa's two possible pairings for who was in the Jordan, and does 9b end by confirming either one?",
-            answer: "Either Reish Lakish was swimming with Ze'iri extending the hand, or R. Elazar was swimming with Rabbah bar bar Chana extending the hand. R. Yochanan's subsequent rejection concerns Reish Lakish's incomplete-return explanation, not which pairing is correct; his proof continues on 10a."
+            question: "What does Rav Papa propose about who took part in the Jordan incident, and what does R. Yochanan's following statement address?",
+            answer: "Rav Papa says one man should be replaced: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi: R. Elazar was then the bather). R. Yochanan's following statement rejects Reish Lakish's reason about not all going up in Ezra's days; it does not address the participants."
           }
         ],
         finalRuling: "",
@@ -20640,22 +20614,22 @@ const DAF_CONTENT = {
       {
         he: "שִׂנְאַת חִנָּם",
         translit: "Sinat chinam",
-        en: "Baseless hatred - hatred without cause. Identified by the Talmud as the sin that caused the destruction of the Second Temple and the longer exile."
+        en: "Baseless hatred - hatred without cause. The Gemara names it as the reason the Second Temple was destroyed and says it is equal to idolatry, sexual immorality, and bloodshed together."
       },
       {
         he: "בִּזָּיוֹן קֳדָשִׁים",
         translit: "Bizayon kodashim",
-        en: "Degradation of sacred offerings - a sin of Eli's sons who seized raw meat before the fat was burned on the altar, treating sacred service as an opportunity for personal benefit."
+        en: "Degradation of consecrated offerings - the sin of Eli's sons shown from the verse in which the priest's servant demands raw meat before the fat is burned and threatens to take it by force."
       },
       {
         he: "בַּת קוֹל",
         translit: "Bat kol",
-        en: "Heavenly voice - the diminished form of divine communication that replaced direct prophecy after the last prophets (Haggai, Zechariah, Malachi) died."
+        en: "Heavenly voice - according to the baraita cited here, after the last prophets (Haggai, Zechariah, and Malachi) died the holy spirit departed from Israel, but they still made use of a bat kol."
       },
       {
         he: "סַסְמָגוֹר",
         translit: "Sasmagor",
-        en: "A cedar-destroying rot. The passage connects it to the bat kol that remained after prophecy departed, within Reish Lakish's wall-and-door interpretation of the incomplete return with Ezra."
+        en: "Ulla's identification of the 'cedar' in Reish Lakish's exposition; Rashi explains it as the name of a worm that grates the cedar from within. R. Abba identifies sasmagor with the bat kol."
       }
     ],
     rashiLines: [
