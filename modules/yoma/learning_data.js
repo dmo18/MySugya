@@ -198,6 +198,13 @@ const TRACTATE_META = {
   ]
 };
 TRACTATE_META.dataVersion = DATA_VERSION;  // always mirrors DATA_VERSION - never a stale literal
+TRACTATE_META.enCorrections = {
+  "yoma-002a-l18": {
+    "sefariaEn": "That mishna continues: Since they would intentionally render the priest who burned the heifer ritually impure, <b>the Sages</b> in turn <b>instituted</b> the stringencies of utilizing <b>dung vessels, stone vessels, and earth vessels, which do not</b> have the capacity to <b>become ritually impure, lest people</b> come <b>to treat</b> the ritual <b>with contempt</b> and perform it in ritual impurity after seeing that the red heifer ritual was performed by one who immersed that day.",
+    "en": "The Gemara concludes: Since they would intentionally render the priest who burned the heifer ritually impure, <b>the Sages</b> in turn <b>instituted</b> the stringencies of utilizing <b>dung vessels, stone vessels, and earth vessels, which do not</b> have the capacity to <b>become ritually impure, lest people</b> come <b>to treat</b> the ritual <b>with contempt</b> and perform it in ritual impurity after seeing that the red heifer ritual was performed by one who immersed that day.",
+    "reason": "This line is the Gemara's own Aramaic conclusion, not a continuation of the mishna (the quoted mishna, Parah 3:7, ends before it)."
+  }
+};  // owner-approved, see assets/en_corrections.json
 const PERAKIM = [
   { n: 1, name_he: "שִׁבְעַת יָמִים", name_en: "Shivat Yamim", topic: "The seven-day separation of the Kohen Gadol", start: "2a", end: "21b" },
   { n: 2, name_he: "בָּרִאשׁוֹנָה", name_en: "Barishonah", topic: "The lottery system for the daily service", start: "22a", end: "28a" },
