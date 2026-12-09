@@ -11928,7 +11928,7 @@ const DAF_CONTENT = {
   "6a": {
     canonicalRef: "Yoma 6a",
     daf: "6a",
-    summary: "6a opens by completing the belt dispute: the positions explained; two verses reconciled. The Gemara then returns to the mishna: why does the Kohen Gadol leave his home (not just enter the Parhedrin chamber)? R. Yehuda ben Beteira: to prevent accidental safek niddah relations. The Gemara corrects the phrasing - the concern is that blood will be found after relations, not that he will knowingly approach a safek niddah. Rav Chisda clarifies that even the Rabbis (who normally exempt safek niddah from retroactive impurity) agree when blood is found immediately. R. Zeira then draws a broader legal conclusion: bo'el niddah must immerse by day (not night) - proven by the Yom Kippur scenario: if he had to wait for nightfall he could never serve. Rav Shimi's counter: separate him slightly before sunset, eight days before Yom Kippur; since that small sliver of the eighth day isn't counted as a full day, the count is still seven, completing before Yom Kippur night. The Gemara then tests Rav Shimi's 'even if night' hypothesis against a baraita: read naively, the baraita would rule out treating bo'el niddah like niddah at all, but the Gemara rejects that reading, since the baraita's own term 'niddah' already extends by ribbuy to cover him. A second baraita is then deflected on its immersion-timing reading but immediately reopens a new question about what it actually teaches, cutting off mid-sentence at the complete word 'ela' before the answer, which continues on 6b.",
+    summary: "6a opens by finishing the belt (avnet) discussion carried over from 5b. For the view that Aaron and his sons were girded together, 'he girded him' and 'he girded them' teach that the High Priest's belt is not the ordinary priest's belt; for the view that Aaron came first, 'and you shall gird them with a belt' teaches that the High Priest's belt is the ordinary priest's belt, and the two separate girding verses teach Aaron and then his sons. Asked whether 'at once' can be found at all, the Gemara answers that it is needed only where he girded in advance (Rashi: one after another in a single order). The Gemara then returns to the mishna: the question 'why do they separate him?' was already answered according to Rabbi Yochanan and Reish Lakish, so it is reread as 'why does he separate from his house?'. Rabbi Yehuda ben Beteira says: lest his wife be found a doubtful niddah and he come upon her; since we are not dealing with wicked people, the Gemara rewords it: lest he come upon his wife and she then be found a doubtful niddah. The Sages before Rav Chisda say this follows Rabbi Akiva, who holds that a niddah renders her bo'el impure; Rav Chisda answers that even the Rabbis disagree only in 'afterward of afterward' and agree in a single 'afterward'. Rabbi Zeira infers that a bo'el niddah is not like a niddah and immerses by day, since otherwise he would immerse at night and still require sunset before serving the next day. Rav Shimi of Nehardea answers that even if he is like a niddah, he is separated one hour before sunset. Two baraitot are then brought as objections: the first (a niddah and a yoledet immerse at night) is answered that 'niddah' includes whoever comes from an inclusion; the second (a bo'el niddah is like one impure from a corpse) is read as being about their impurity, but the Gemara objects that their seven-day impurity is written explicitly, and the amud ends at the word 'ela' with the answer continuing on 6b.",
     sugyot: [
       {
         id: "yoma-006a-s01",
@@ -11942,29 +11942,29 @@ const DAF_CONTENT = {
           endVilnaLine: 6
         },
         display: {
-          title: "The High Priest's belt vs. the ordinary priest's belt: same or different material?",
-          oneLine: "The two belt-dispute positions are explained in full: if belts differ in material, simultaneous girding is possible; if they are the same, the sequential implementation verses prove Aaron-before-sons.",
-          shortSummary: "The position of 'Aaron and sons together' explains: the two separate implementation verses ('he girded him' then 'he girded them') teach not sequence but material difference - the Kohen Gadol's belt is kilaim (wool-linen mix) while the ordinary priest's belt is plain linen. The position of 'Aaron first then sons' explains: the command's 've-chagarta otam' (gird them) teaches the belts are the same material. The two sequential verses then prove Aaron was girded before his sons. The Gemara asks: if they are the same, why are there two separate verses? Answer: learn from it that Aaron was first, then his sons. But could they even have been done simultaneously? Answer: not literally - Moses dressed Aaron in all garments, dressed the sons (except belts), then returned to gird Aaron and then the sons.",
-          whats: "The 5b belt dispute left two open questions: (1) what material was the ordinary priest's belt, and (2) can you actually gird five people 'simultaneously'? 6a resolves both. The 'together' position holds the belts differ - High Priest wears kilaim (mixed weave, Exodus 39:29 makes this clear), ordinary priest wears plain linen. The two implementation verses are not about sequence; they distinguish the materials by showing Aaron's girding separately from his sons'. The 'Aaron first' position holds the belts are identical (both kilaim). 've-chagarta otam' (command: gird them together) teaches material identity. The two implementation verses prove sequential dressing. The practical question - can Moses gird five people at once? - is answered: 'bvat achat' does not mean literally simultaneous; Moses dressed Aaron completely (except belt), then dressed sons (except belt), then returned and girded Aaron, then sons, in one uninterrupted operation.",
-          hint: "The belt-material dispute and the dressing-sequence dispute turn out to be two sides of the same coin. Understanding one immediately resolves the other. Why is this kind of dual-resolution satisfying halakhically?"
+          title: "The High Priest's belt and the ordinary priest's belt: what each view learns from the belt verses",
+          oneLine: "Each view of how Moses girded Aaron and his sons explains the other side's belt verse as teaching whether the High Priest's belt is the ordinary priest's belt, and 'at once' is explained as girding in advance.",
+          shortSummary: "For the view that Aaron and his sons were girded together, the verses 'he girded him' and 'he girded them' teach that the High Priest's belt is not the ordinary priest's belt. The Gemara asks the view that Aaron came first about 'and you shall gird them with a belt'; that view answers that it teaches that the High Priest's belt is the ordinary priest's belt. Then why are 'he girded him with a belt' and 'he girded them' needed? Learn from it: Aaron and then his sons. Asked whether 'at once' can be found at all, the Gemara answers that it is needed only where he girded in advance. Rashi explains the belts: the High Priest's is kilaim, and the ordinary priest's is linen on the first view and kilaim on the second; and he explains 'at once' as one after another in a single order with no other garment in between.",
+          whats: "The amud opens with the answer for the view (from 5b) that Aaron and his sons were girded together: the verses 'he girded him with a belt' and 'he girded them' teach that the High Priest's belt is not the ordinary priest's belt. Rashi explains that the High Priest's belt is described (Exodus 39) as made of shesh, techelet and argaman, so it is kilaim (linen and wool), while the verse does not say what the sons' belt was made of; this teaches that theirs was different, of linen (butz). The Gemara then asks the view that Aaron came first: is it not written 'and you shall gird them with a belt'? That view answers that it teaches that the High Priest's belt is the ordinary priest's belt (Rashi: both are kilaim). Then why are 'he girded him with a belt' and 'he girded them' needed? Learn from it: Aaron and then his sons. The Gemara asks whether 'at once' can be found at all (Rashi: that Moses alone girds five people at the same time), and answers that it is needed only where he girded in advance. Rashi: not literally at once, but one after another in a single order with no other garment in between: Moses dressed Aaron in all his garments except the belt, then dressed the sons in trousers, tunic and turban, and then girded Aaron and then his sons.",
+          hint: "According to each view, which belt verse teaches the order of girding, and which teaches whether the High Priest's belt is the ordinary priest's belt?"
         },
         learning: {
-          learnerQuestion: "If both disputants read the same two verses - 'he girded him' then 'he girded them' - how can one read this as proving sequence and the other as proving material distinction?",
-          coreTension: "The command says 'gird them together'; the implementation shows two separate girding events. The dispute is which text is the anchor and which is the commentary. If you anchor on the command (together), the sequential verses must teach something else (material difference). If you anchor on the implementation (sequential), the command must teach something else (material identity).",
-          coreMove: "Each disputant builds a coherent reading using the same two verses - but assigns one verse to sequence and one to material, or vice versa. The resolution of 'can you gird five people simultaneously' - 'not literally, but sequentially in one uninterrupted operation' - dissolves the practical objection to the 'together' position.",
-          resolution: "Both readings are internally coherent. The dispute about belt-material and the dispute about sequence are entangled: your answer to one determines your answer to the other. The Gemara presents both packages without ruling between them.",
+          learnerQuestion: "How can the 'together' view and the 'Aaron first' view each account for the belt verse that seems to support the other side?",
+          coreTension: "On the 'together' view, the verses 'he girded him' and 'he girded them' seem to show an order; on the 'Aaron first' view, 'and you shall gird them with a belt' seems to show girding at once. Each view must give the other side's verse a different teaching.",
+          coreMove: "Each view assigns the other side's verse to the question of whether the High Priest's belt is the ordinary priest's belt: 'he girded him' and 'he girded them' teach that it is not (together view); 'and you shall gird them with a belt' teaches that it is (Aaron first view).",
+          resolution: "On the 'Aaron first' view the separate verses teach Aaron and then his sons. Asked whether 'at once' can be found, the Gemara answers that it is needed only where he girded in advance; Rashi explains this as one after another in a single order, with no other garment in between. The amud does not decide between the two views.",
           takeaway: {
             type: "derivation_principle",
-            text: "When two verses appear to conflict, the resolution often requires assigning each verse a distinct teaching role. Which verse carries 'sequence' and which carries 'material' is not obvious from the text - it requires a prior commitment about what is more likely to be the command's emphasis vs. the implementation's emphasis."
+            text: "The same belt verses are read two ways: the 'together' view reads 'he girded him' and 'he girded them' as teaching that the High Priest's belt is not the ordinary priest's belt, and the 'Aaron first' view reads 'and you shall gird them with a belt' as teaching that it is the same belt, leaving the separate verses to teach Aaron and then his sons."
           },
           reasoningPattern: {
             id: "tsivui-asiyah-dual-resolution",
             category: "textual",
-            notes: "The tsivui-vs-asiyah pattern generates two internally consistent packages: anchor on command = use implementation verses for material teaching; anchor on implementation = use command verse for material teaching. Both packages are valid until an external tie-breaker is found."
+            notes: "Rashi frames the verses as the command (tzava'ah) and the making (asiyah): on the 'together' view the command verse is meant literally as at once, and the asiyah verses split the girding to teach that the belts are not the same."
           },
-          ahaMoment: "The belt-material question and the dressing-sequence question are not independent. They are two manifestations of the same underlying textual choice: which of the two belt-verses is the controlling one. Once you see this, the two-position dispute becomes a single clean binary.",
-          learningBlocker: "Students may try to treat the material question and sequence question as independent facts to be established separately. The Gemara treats them as logically coupled: your sequence commitment entails your material commitment and vice versa.",
-          memoryAnchor: "The belt dispute from 5b resolves here: same material = sequential; different material = simultaneous (in one uninterrupted sequence). The whole controversy was always a two-verse puzzle."
+          ahaMoment: "Neither view sets a verse aside: each one gives the other side's girding verse a teaching about whether the two belts are the same.",
+          learningBlocker: "It is easy to read 'at once' as Moses girding all of them at the same instant. The Gemara questions whether that can be found and answers that he girded in advance; Rashi explains this as one after another in a single order.",
+          memoryAnchor: "Together: 'him' and 'them' mean different belts. Aaron first: 'gird them' means the same belt."
         },
         lines: [
           { id: "yoma-006a-l01", kind: "gemara", he: "אָמַר לָךְ: הַהוּא אַבְנֵטוֹ שֶׁל כֹּהֵן גָּדוֹל לֹא\nזֶה הוּא אַבְנֵטוֹ שֶׁל כֹּהֵן הֶדְיוֹט.",
@@ -11981,60 +11981,90 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "answer",
-            label: "'Together' position explains: 'he girded him / he girded them' teaches material difference",
-            speaker: "Position 1 (Aaron and sons together)",
-            text: "The High Priest's belt is not the ordinary priest's belt: High Priest wears kilaim (wool-linen mix); ordinary priest wears plain linen. The two sequential verses convey this material distinction, not a time-sequence.",
+            label: "'Together' view: 'he girded him / he girded them' teaches the belts differ",
+            speaker: "Gemara, for the view that Aaron and his sons were girded together",
+            text: "That view would say to you: that verse teaches that the High Priest's belt is not the ordinary priest's belt. Rashi: the High Priest's belt is kilaim (linen and wool), and the ordinary priest's belt is linen.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l01",
                 vilnaLine: 1,
-                note: "Together-position's full answer (Sefaria Yoma.6a.1): the belts are not the same, with the material specifics (kilaim vs. plain linen) from Exodus 39:29"
+                note: "Answer for the 'together' view (Sefaria Yoma.6a.1)"
               }
             ]
           },
           {
             id: "step-02",
-            type: "answer",
-            label: "'Aaron first' position explains: 've-chagarta otam' teaches material identity",
-            speaker: "Position 2 (Aaron first, then sons)",
-            text: "The command's 've-chagarta otam' (gird them) teaches: the High Priest's belt is the same as the ordinary priest's belt - both are kilaim. The two implementation verses then prove sequential dressing: Aaron was girded first, then his sons.",
+            type: "question",
+            label: "'Aaron first' view asked about 'and you shall gird them with a belt'",
+            speaker: "Gemara",
+            text: "And for the view that Aaron came first and then his sons, is it not written 'and you shall gird them with a belt'?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l02",
                 vilnaLine: 2,
-                note: "Aaron-first position's explanation of 've-chagarta otam'"
+                note: "Question to the 'Aaron first' view"
               }
             ]
           },
           {
             id: "step-03",
-            type: "question",
-            label: "If belts are the same, why two verses? And can 'bvat achat' even be done?",
-            speaker: "Gemara",
-            text: "If the belts are the same material, what do the two sequential verses add beyond proving Aaron-before-sons? And practically: can Moses gird five people simultaneously?",
+            type: "answer",
+            label: "'Aaron first' view: 'gird them' teaches the belts are the same",
+            speaker: "Gemara, for the view that Aaron came first",
+            text: "That view would say to you: that verse teaches that the High Priest's belt is the ordinary priest's belt. Rashi: both are kilaim.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l06",
-                vilnaLine: 6,
-                note: "Gemara's objection and practical question"
+                lineId: "yoma-006a-l02",
+                vilnaLine: 4,
+                note: "Answer for the 'Aaron first' view"
               }
             ]
           },
           {
             id: "step-04",
-            type: "resolution",
-            label: "'Bvat achat' = one uninterrupted operation, not literally simultaneous",
+            type: "proof",
+            label: "The separate girding verses teach Aaron and then his sons",
             speaker: "Gemara",
-            text: "The two verses prove Aaron first then sons - this is the teaching they add. 'Bvat achat' does not mean literally simultaneous: Moses dressed Aaron in all garments (except belt), then dressed the sons (except belt), then returned and girded Aaron, then the sons - one continuous sequence without interruption.",
+            text: "Then why are 'he girded him with a belt' and 'he girded them' needed? Learn from it: Aaron and then his sons.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l06",
                 vilnaLine: 6,
-                note: "Resolution dissolving the simultaneous-girding objection"
+                note: "Inference from the two separate girding verses"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "question",
+            label: "Can 'at once' be found at all?",
+            speaker: "Gemara",
+            text: "And can 'at once' be found? Rashi: that Moses alone girds five people at the same time.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-006a-l06",
+                vilnaLine: 7,
+                note: "Question on girding at once"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "answer",
+            label: "Needed only where he girded in advance",
+            speaker: "Gemara",
+            text: "It is needed only where he girded in advance. Rashi: not literally at once, but one after another in a single order with no other garment in between: Aaron dressed in all his garments except the belt, then the sons in trousers, tunic and turban, then the belts for Aaron and then for his sons.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-006a-l06",
+                vilnaLine: 6,
+                note: "Answer 'la tzricha d'akdim' (end of segment l06)"
               }
             ]
           }
@@ -12047,40 +12077,38 @@ const DAF_CONTENT = {
           "yoma-005b-s02"
         ],
         prerequisiteKnowledge: [
-          "The 5b belt dispute: two positions and their textual sources",
-          "What kilaim is and why the Torah normally forbids it but requires it for certain priestly garments",
-          "Tsivui-vs-asiyah as the pattern: command and implementation sometimes diverge for didactic reasons"
+          "Background only (from 5b): the dispute whether Moses girded Aaron and then his sons, or Aaron and his sons at once, and the belt verses each view cites"
         ],
         misconceptions: [
           {
-            misconception: "The 'together' position says Moses literally girded all five people at once.",
-            correction: "The Gemara clarifies that 'bvat achat' means a single uninterrupted sequence - Moses dressed all the garments, then girded Aaron, then the sons, all without breaking off. It is not literal simultaneity."
+            misconception: "The 'together' view means Moses girded Aaron and all his sons at the same instant.",
+            correction: "The Gemara asks whether 'at once' can be found and answers that it is needed only where he girded in advance. Rashi explains: one after another in a single order, with no other garment in between."
           },
           {
-            misconception: "The belt-material question is separate from the dressing-sequence question.",
-            correction: "They are logically coupled. Your answer to 'same or different material?' determines which verse teaches what - and therefore entails your answer to 'sequential or together?'"
+            misconception: "Both views agree that the High Priest's belt and the ordinary priest's belt are the same.",
+            correction: "The 'together' view says 'he girded him' and 'he girded them' teach that the High Priest's belt is not the ordinary priest's belt; only the 'Aaron first' view says 'and you shall gird them with a belt' teaches that they are the same."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
             type: "contrast",
-            item: "Two belts side-by-side: the High Priest's belt (labeled kilaim: blue, purple, fine linen intertwined) vs. the ordinary priest's belt (labeled plain linen / disputed)"
+            item: "The two belts according to Rashi: the High Priest's belt of kilaim (linen and wool); the ordinary priest's belt of linen on the 'together' view, or kilaim on the 'Aaron first' view"
           },
           {
             type: "sequence",
-            item: "Moses dressing Aaron step-by-step: tunic, mitre, robe, ephod, choshen - then turning to sons for the same sequence - then returning to gird Aaron with the belt, then each son"
+            item: "Rashi's order for girding in advance: Aaron dressed in all his garments except the belt, the sons dressed in trousers, tunic and turban, then the belt for Aaron, then the belts for the sons"
           },
           {
             type: "text",
-            item: "The two belt verses from Lev. 8 displayed side-by-side: 'va-yachgor oto ba-avnet' (him, singular) vs. 'va-yachgor otam avnet' (them, plural) with arrows showing each disputant's interpretation"
+            item: "The belt verses side by side: 'and you shall gird them with a belt' vs. 'he girded him with a belt' and 'he girded them', with what each view learns from each"
           }
         ],
         quizSeeds: [
           {
             type: "multiple_choice",
-            question: "According to the 'Aaron and sons together' position, what do the two separate implementation verses ('he girded him' / 'he girded them') teach?",
-            answer: "Material distinction: the High Priest's belt is kilaim (wool-linen mix) while the ordinary priest's belt is plain linen.",
+            question: "According to the 'Aaron and sons together' view, what do the separate verses 'he girded him' and 'he girded them' teach?",
+            answer: "That the High Priest's belt is not the ordinary priest's belt (Rashi: his is kilaim, theirs is linen).",
             distractors: [
               "That Moses dressed Aaron completely before starting on the sons",
               "That the belt was the last garment placed on each priest",
@@ -12089,15 +12117,14 @@ const DAF_CONTENT = {
           },
           {
             type: "short_answer",
-            question: "What does the Gemara mean when it says 'bvat achat' (simultaneously) regarding the belt-girding?",
-            answer: "Not literal simultaneity - Moses dressed all garments on Aaron and sons first (except belts), then returned in one uninterrupted operation to gird Aaron and then each son sequentially."
+            question: "How does the Gemara answer the question whether 'at once' can be found?",
+            answer: "It is needed only where he girded in advance. Rashi: not literally at once, but one after another in a single order with no other garment in between."
           }
         ],
         finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "inauguration",
           "priestly-vestments",
           "avnet",
           "kilaim",
@@ -12123,29 +12150,29 @@ const DAF_CONTENT = {
           endVilnaLine: 13
         },
         display: {
-          title: "Why the Kohen Gadol leaves his home: the safek niddah concern",
-          oneLine: "The mishna's 'removed from his home' requires a separate justification: R. Yehuda ben Beteira explains it prevents the Kohen Gadol from accidentally being with a wife who turns out to have been a safek niddah.",
-          shortSummary: "The Gemara already explained why the Kohen Gadol is sequestered in the Parhedrin chamber - derived from the inauguration or Sinai. But why must he leave his home (his wife)? The Gemara raises this as a distinct sub-question. R. Yehuda ben Beteira's answer: so he won't accidentally have relations with a safek niddah wife and become ritually impure before Yom Kippur. The Gemara corrects the phrasing: the concern is not that he will knowingly approach a safek niddah wife (that would assume wickedness). Rather: he might have relations innocently, and blood is later found on the sheets, creating uncertainty about whether she was a niddah during relations. This retroactive uncertainty would make him impure.",
-          whats: "The sequestering question has two components. The first (why sequester at all?) was answered via R. Yochanan (from inauguration precedent) and Reish Lakish (from Sinai). The second (why specifically leave his wife?) is what this sugya addresses. R. Yehuda ben Beteira's concern is safek niddah - uncertain niddah status arising after the fact. If a woman finds blood after relations, and it is unclear whether she had already become a niddah during relations, her husband has potentially contracted seven-day impurity. The Gemara's correction is important: the Kohen Gadol is not expected to knowingly approach a safek niddah (he would not). The concern is that he acted innocently, and the discovery of blood afterward creates retroactive uncertainty. This is a standard legal mechanism: the law responds to what actually happened, not to the couple's intentions.",
-          hint: "Why does the Gemara bother correcting the phrasing from 'lest she be found a safek niddah and he comes to her' to 'lest he come to her and she be found a safek niddah afterward'? What is at stake in this sequence reversal?"
+          title: "Why the High Priest is separated from his house: the doubtful niddah concern",
+          oneLine: "The Gemara's question on the mishna, 'why do they separate him?', is reread as 'why does he separate from his house?', and Rabbi Yehuda ben Beteira's answer, lest his wife be found a doubtful niddah, is reworded so that it does not assume wicked people.",
+          shortSummary: "Quoting the mishna, the Gemara asks why they separate the High Priest, and wonders at the question: it was already explained, according to Rabbi Yochanan as he holds and according to Reish Lakish as he holds (Rashi: one learns it from the inauguration, the other from Sinai). It rereads the question: why does he separate from his house? (Rashi: let his wife come with him.) A baraita: Rabbi Yehuda ben Beteira says, lest his wife be found a doubtful niddah and he come upon her. The Gemara asks: are we dealing with wicked people? Rather: lest he come upon his wife and she then be found a doubtful niddah.",
+          whats: "The Gemara quotes the mishna's 'they separate the High Priest' and asks why. It wonders at the question, since it was already explained according to Rabbi Yochanan as he holds and according to Reish Lakish as he holds (Rashi: Rabbi Yochanan learns it from the inauguration, Reish Lakish from Sinai). So the question means: why does he separate from his house? Rashi: let his wife come with him there, for the Parhedrin chamber was not sanctified, since there is no sitting in the azara except for kings of the house of David, all the more so lying down. A baraita: Rabbi Yehuda ben Beteira says, lest his wife be found a doubtful niddah and he come upon her. The Gemara asks: are we dealing with wicked people? (Rashi: that he would come upon a doubtful niddah.) Rather: lest he come upon his wife and she then be found a doubtful niddah. Rashi: she finds blood on the cloth she wiped with, and it is not known whether the blood was there at the time of relations; a bo'el niddah is impure seven days and would be barred from entering the Temple on Yom Kippur.",
+          hint: "Why does the Gemara reword Rabbi Yehuda ben Beteira's concern from 'lest she be found a doubtful niddah and he come upon her' to 'lest he come upon his wife and she then be found a doubtful niddah'?"
         },
         learning: {
-          learnerQuestion: "Why does the Kohen Gadol need to leave his home specifically? Can't his wife join him in the Parhedrin chamber?",
-          coreTension: "The chamber is already a sacred space with restrictions (no sitting in the courtyard except Davidic kings). Bringing a wife into the Parhedrin arrangement doesn't solve the problem if the concern is ritual impurity through post-coital blood discovery.",
-          coreMove: "Introduce the safek niddah mechanism: blood discovered after relations creates retroactive impurity uncertainty. The solution is physical separation for seven days before Yom Kippur to prevent the scenario from arising at all.",
-          resolution: "R. Yehuda ben Beteira's answer: the separation from his home/wife is precisely to prevent the post-coital-blood scenario. The Gemara's phrasing correction ('and then she was found') clarifies this is not about known impurity but about a condition that becomes apparent after the fact.",
+          learnerQuestion: "Why does the High Priest need to separate from his house? Why can't his wife join him in the Parhedrin chamber?",
+          coreTension: "The reason for separating the High Priest was already given according to Rabbi Yochanan and Reish Lakish, so the Gemara's question 'why do they separate him?' seems unnecessary. Read as 'why from his house', it asks why his wife cannot come with him; Rashi notes that the Parhedrin chamber was not sanctified.",
+          coreMove: "Rabbi Yehuda ben Beteira gives the reason: lest his wife be found a doubtful niddah. The Gemara rewords the order of events so that relations come first and the doubtful niddah status is found afterward, since it will not assume wicked people.",
+          resolution: "The concern is that he come upon his wife and she then be found a doubtful niddah. Rashi: as a bo'el niddah he would be impure seven days and barred from entering the Temple on Yom Kippur.",
           takeaway: {
-            type: "legal_principle",
-            text: "Jewish law responds to the legal state that actually obtains, not to subjective awareness. A man who had innocent relations and then discovers blood on the sheets is retroactively placed in a state of uncertainty - regardless of what he knew at the time. Prophylactic separation prevents this scenario from materializing."
+            type: "conceptual",
+            text: "The separation from his house is explained by Rabbi Yehuda ben Beteira's concern, as the Gemara rewords it: lest he come upon his wife and she then be found a doubtful niddah."
           },
           reasoningPattern: {
-            id: "prophylactic-separation",
-            category: "legal",
-            notes: "A rabbinic institution (separation from home) addresses a scenario where innocent action could trigger a legal state that would disqualify the Kohen Gadol. The institution is prophylactic: it eliminates the possibility of the triggering event, not just the response to it."
+            id: "reread-question-and-reword-baraita",
+            category: "textual",
+            notes: "The Gemara first rereads its own question on the mishna ('why do they separate him' becomes 'why does he separate from his house') and then rewords the baraita's answer, because its plain wording would assume wicked people."
           },
-          ahaMoment: "The Gemara's phrasing correction shows that the concern is about legal reality, not moral intent. 'Lest he come to a safek niddah' implies he knew her status - which would make him wicked. 'Lest he come and she be found afterward' correctly describes an innocent man placed retroactively in legal jeopardy. This distinction matters because the Kohen Gadol's character is not in question - his legal state is.",
-          learningBlocker: "Students may conflate knowing impurity with unexpected impurity. R. Yehuda ben Beteira is not protecting against a wicked Kohen - he is protecting against the legal mechanism of retroactive safek niddah impurity, which can trap even the most careful person.",
-          memoryAnchor: "The Kohen Gadol leaves his wife not from suspicion of him - but to prevent the blood-discovered-after-the-fact scenario from triggering seven-day impurity that would disqualify him from Yom Kippur service."
+          ahaMoment: "The rewording changes only the order of events: in the original wording the doubtful niddah status is found before relations; in the Gemara's wording it is found only afterward, so no wrongdoing is assumed.",
+          learningBlocker: "The question 'why do they separate him?' seems already answered. The Gemara's point is that here it asks something else: why he separates from his house.",
+          memoryAnchor: "Not 'found, then came upon her' but 'came upon her, then found'."
         },
         lines: [
           { id: "yoma-006a-l08", kind: "gemara", he: "מַפְרִישִׁין כֹּהֵן\nגָּדוֹל וְכוּ׳. לָמָּה מַפְרִישִׁין? לָמָּה מַפְרִישִׁין?! כִּדְקָאָמְרִינַן,\nאִי לְרַבִּי יוֹחָנָן כִּדְאִית לֵיהּ, אִי לְרֵישׁ לָקִישׁ כִּדְאִית\nלֵיהּ!",
@@ -12162,60 +12189,90 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "question",
-            label: "Sub-question: why does he leave his home (his wife)?",
+            label: "Why do they separate him?",
             speaker: "Gemara",
-            text: "The Gemara already explained why the Kohen Gadol is sequestered in the Parhedrin chamber. But why specifically must he leave his home - i.e., his wife? What is the concern that separation from his wife addresses?",
+            text: "Quoting the mishna ('they separate the High Priest'), the Gemara asks: why do they separate him?",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l11",
-                vilnaLine: 11,
-                note: "The specific sub-question (\"mibeito lama peirash\"); segment l08 (lines 8-10) only covers the general sequestering question and its R. Yochanan/Reish Lakish cross-reference"
+                lineId: "yoma-006a-l08",
+                vilnaLine: 8,
+                note: "Mishna quotation and question"
               }
             ]
           },
           {
             id: "step-02",
-            type: "answer",
-            label: "R. Yehuda ben Beteira: safek niddah concern",
-            speaker: "Rabbi Yehuda ben Beteira",
-            text: "The concern is that his wife might be found to be a safek niddah and he will approach her - contracting seven-day retroactive impurity that would disqualify him from Yom Kippur service.",
+            type: "objection",
+            label: "Already explained by Rabbi Yochanan and Reish Lakish",
+            speaker: "Gemara",
+            text: "Why do they separate him?! As we said: according to Rabbi Yochanan as he holds, according to Reish Lakish as he holds. Rashi: Rabbi Yochanan learns it from the inauguration, Reish Lakish from Sinai.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l11",
-                vilnaLine: 11,
-                note: "R. Yehuda ben Beteira's baraita answer"
+                lineId: "yoma-006a-l08",
+                vilnaLine: 9,
+                note: "Wonder at the question"
               }
             ]
           },
           {
             id: "step-03",
-            type: "objection",
-            label: "Are we dealing with wicked people?",
+            type: "answer",
+            label: "The question means: why from his house?",
             speaker: "Gemara",
-            text: "Would a Kohen Gadol knowingly approach a wife in a state of safek niddah? The phrasing implies he would go to her knowing her uncertain status - but the Kohen Gadol would not do that.",
+            text: "This is what it means: why does he separate from his house? Rashi: let his wife come with him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l13",
-                vilnaLine: 13,
-                note: "Gemara's objection to the implied intent in the original phrasing"
+                lineId: "yoma-006a-l11",
+                vilnaLine: 11,
+                note: "The question reread (\"mibeito lama peirash\")"
               }
             ]
           },
           {
             id: "step-04",
-            type: "resolution",
-            label: "Corrected phrasing: he comes innocently, she is found afterward",
+            type: "answer",
+            label: "Rabbi Yehuda ben Beteira: lest his wife be found a doubtful niddah",
+            speaker: "Rabbi Yehuda ben Beteira (baraita)",
+            text: "Lest his wife be found a doubtful niddah and he come upon her.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-006a-l11",
+                vilnaLine: 12,
+                note: "Rabbi Yehuda ben Beteira's baraita"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "objection",
+            label: "Are we dealing with wicked people?",
             speaker: "Gemara",
-            text: "Rephrase: the concern is lest he have relations innocently, and afterward she be found to be a safek niddah - blood discovered on the sheets creating retroactive uncertainty about whether she was a niddah during relations.",
+            text: "Are we dealing with wicked people? Rashi: that he would come upon a doubtful niddah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l13",
                 vilnaLine: 13,
-                note: "Corrected phrasing of R. Yehuda ben Beteira's concern"
+                note: "Objection to the baraita's wording"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "resolution",
+            label: "Reworded: he comes upon her, and she is then found a doubtful niddah",
+            speaker: "Gemara",
+            text: "Rather: lest he come upon his wife and she then be found a doubtful niddah. Rashi: blood is found on the cloth she wiped with and it is not known whether it was there at the time of relations; a bo'el niddah is impure seven days and would be barred from entering the Temple on Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-006a-l13",
+                vilnaLine: 14,
+                note: "Reworded concern"
               }
             ]
           }
@@ -12226,40 +12283,40 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The difference between knowing impurity and retroactive legal impurity",
-          "The mechanism of bo'el niddah: seven-day impurity from relations with a niddah",
-          "Why prophylactic separation is a valid rabbinic tool: prevents triggering events rather than managing consequences"
+          "The mishna's ruling, quoted here, that the High Priest is separated before Yom Kippur",
+          "That Rabbi Yochanan and Reish Lakish each gave a source for the separation, as this amud refers to them (Rashi: the inauguration and Sinai)",
+          "Rashi: a man who has relations with a niddah is impure seven days"
         ],
         misconceptions: [
           {
-            misconception: "The concern is that the Kohen Gadol might knowingly approach a niddah wife.",
-            correction: "The Gemara explicitly rejects this: that would assume wickedness. The concern is innocent relations followed by blood discovery - a legal mechanism that does not depend on intent."
+            misconception: "The concern is that the High Priest might knowingly come upon a wife of doubtful niddah status.",
+            correction: "The Gemara rejects that wording ('are we dealing with wicked people?') and rewords it: lest he come upon his wife and she then be found a doubtful niddah."
           },
           {
-            misconception: "The Kohen Gadol's sequestering and his separation from his wife are the same requirement with the same justification.",
-            correction: "They are two distinct requirements. Sequestering is derived from inauguration or Sinai precedent. Separation from his wife is justified separately by R. Yehuda ben Beteira's safek niddah concern."
+            misconception: "The Gemara's question on the mishna 'why do they separate him?' asks again for the source of the separation.",
+            correction: "The Gemara says that was already explained according to Rabbi Yochanan and Reish Lakish; the question means: why does he separate from his house?"
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
             type: "people",
-            item: "The Kohen Gadol departing from his home in the days before Yom Kippur, wife remaining behind"
+            item: "The High Priest separated from his house to the Parhedrin chamber, his wife not coming with him"
           },
           {
             type: "timeline",
-            item: "Scenario diagram: evening relations - morning discovery of blood - retroactive impurity starting from the relations - seven-day count that would overlap with Yom Kippur"
+            item: "Rashi's scenario: relations, then blood found on the cloth she wiped with, with no way to know whether it was there at the time of relations, leaving him impure seven days and barred from the Temple on Yom Kippur"
           },
           {
             type: "contrast",
-            item: "Two framings: 'lest she be a safek niddah and he approaches' (wrong: implies intent) vs. 'lest he approach and she be found afterward' (correct: innocent action, retroactive legal consequence)"
+            item: "Two wordings: 'lest she be found a doubtful niddah and he come upon her' (rejected: assumes wicked people) vs. 'lest he come upon his wife and she then be found a doubtful niddah' (the Gemara's wording)"
           }
         ],
         quizSeeds: [
           {
             type: "multiple_choice",
-            question: "Why does the Gemara object to the phrasing 'lest his wife be found a safek niddah and he come to her'?",
-            answer: "Because it implies the Kohen Gadol would knowingly approach a safek niddah wife - which would make him wicked. The correct concern is innocent relations followed by post-coital blood discovery.",
+            question: "Why does the Gemara object to the wording 'lest his wife be found a doubtful niddah and he come upon her'?",
+            answer: "Because it would mean the High Priest knowingly comes upon a doubtful niddah ('are we dealing with wicked people?'). The Gemara rewords it: lest he come upon his wife and she then be found a doubtful niddah.",
             distractors: [
               "Because safek niddah is not a real legal category",
               "Because the Kohen Gadol's wife is always presumed pure",
@@ -12268,8 +12325,8 @@ const DAF_CONTENT = {
           },
           {
             type: "short_answer",
-            question: "What is the difference between the Kohen Gadol's transfer to the Parhedrin chamber and his separation from his home?",
-            answer: "The transfer to Parhedrin is derived from inauguration or Sinai precedent (discussed earlier). The separation from his home (wife) is separately justified by R. Yehuda ben Beteira's safek niddah concern - the two requirements have distinct justifications."
+            question: "Why does the Gemara wonder at the question 'why do they separate him?'",
+            answer: "Because it was already explained according to Rabbi Yochanan and according to Reish Lakish (Rashi: from the inauguration and from Sinai); the question is reread as 'why does he separate from his house?'"
           }
         ],
         finalRuling: "",
@@ -12280,8 +12337,7 @@ const DAF_CONTENT = {
           "kohen-gadol",
           "yom-kippur",
           "ritual-purity",
-          "prophylactic-separation",
-          "retroactive-impurity"
+          "separation-from-home"
         ],
         review: {
           learning: "ai_generated",
@@ -12302,29 +12358,29 @@ const DAF_CONTENT = {
           endVilnaLine: 35
         },
         display: {
-          title: "Bo'el niddah: does he immerse by day or by night?",
-          oneLine: "R. Zeira proves from the Yom Kippur scenario that bo'el niddah must immerse by day; Rav Shimi offers an alternative that would work even under the nighttime rule; a baraita's apparent proof against that alternative is rejected, and a second baraita is deflected on one reading but reopens a further question, cutting off before the daf answers it.",
-          shortSummary: "The Sages assume the safek niddah ruling requires R. Akiva's position (retroactive impurity even for safek). Rav Chisda corrects: even the Rabbis agree when blood is found immediately after relations ('chad achar'); their leniency applies only when found much later ('achar achar'). R. Zeira then uses the Yom Kippur scenario to establish a general rule: bo'el niddah immerses by day. Proof: if he had to wait until nightfall (like the niddah herself), then on the seventh day (which falls on Yom Kippur eve), he would immerse that night - but that is Yom Kippur night, and by the time sunset passes he could not serve. Therefore he must be able to immerse during the day on the seventh day. Rav Shimi's counter: even if we say he is like the niddah (nighttime), we separate him slightly before sunset eight days before Yom Kippur - since that small sliver of the eighth day isn't counted as a full day, the count is still seven, completing before Yom Kippur night. The Gemara then tests Rav Shimi's 'even if night' hypothesis against a baraita: read naively, the baraita would exclude bo'el niddah from the night-immersion exceptions entirely - but the Gemara rejects that reading, since the baraita's term 'niddah' already extends by ribbuy to cover him, keeping the nighttime possibility alive. A second baraita is then examined; it is deflected on its immersion-timing reading but immediately reopens a new question, and the page ends mid-discussion.",
-          whats: "Three distinct legal developments on this page. First, Rav Chisda clarifies the Rabbinic position on safek niddah: the Rabbis hold that retroactive impurity from safek niddah applies only when blood is found 'chad achar' (one 'afterward' - immediately after, within the time she could get up and wash her face). When found 'achar achar' (long afterward), the Rabbis dispute R. Akiva. The mishna's safek niddah concern works even for the Rabbis. Second, R. Zeira establishes the bo'el niddah immersion rule. Unlike a regular niddah or yoledet (childbirth) who must immerse at night, a bo'el niddah immerses by day (like a tamei met). The proof is from the Yom Kippur scenario itself: if bo'el niddah must wait for night, and the seventh day of impurity falls on Yom Kippur eve, then he immerses Yom Kippur night - but he then needs sunset to complete purification ('he'erev hashemesh'), and that is Yom Kippur night, too late to serve. This proves daytime immersion is the rule. Third, Rav Shimi proposes an alternative: even if bo'el niddah were like the niddah (nighttime), we could simply separate the Kohen Gadol slightly before sunset, eight days before Yom Kippur. Because that small sliver of the eighth day isn't counted as a full day, the count is still seven, completing before Yom Kippur night. The Gemara then examines whether this 'even if night' hypothesis is even textually plausible, citing a baraita: all who must immerse do so by day; the exceptions are niddah and yoledet, who immerse at night. Read naively, bo'el niddah's absence from that exception list would mean he can never be treated like niddah at night - which would make Rav Shimi's hypothesis moot. But the Gemara rejects this reading: the baraita's term 'niddah' is not limited to the woman herself, but extends by ribbuy to everyone whose impurity derives from her status, including bo'el niddah - so his absence from the explicit list doesn't rule him out, and Rav Shimi's hypothesis remains live. A second baraita then compares bo'el niddah to one impure by corpse-contact; the Gemara deflects the reading that this is about immersion timing (it's only about duration), but immediately asks why the comparison was needed at all if both durations are already explicit in the Torah - and the page cuts off mid-sentence at the complete word 'ela' before answering, continuing on 6b.",
-          hint: "R. Zeira proves a general rule about bo'el niddah from a scheduling problem specific to the Kohen Gadol and Yom Kippur. Is this a valid derivation? What does it mean to derive a universal halakha from a limiting case?"
+          title: "Rav Chisda on the Rabbis' view, and whether a bo'el niddah immerses by day",
+          oneLine: "Rav Chisda shows the concern fits the Rabbis too; Rabbi Zeira infers that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers that even if he is like a niddah the separation works, and two baraitot are brought as objections, the second still open when the amud ends.",
+          shortSummary: "The Sages before Rav Chisda say the doubtful niddah concern follows Rabbi Akiva, who says a niddah renders her bo'el impure, since the Rabbis say she does not. Rav Chisda answers: even the Rabbis disagree with Rabbi Akiva only in 'afterward of afterward', but in a single 'afterward' they agree. Rabbi Zeira: learn from it that a bo'el niddah is not like a niddah and immerses by day; for if he were like a niddah he would immerse at night, and the next day he could not serve, since he still requires sunset. Rav Shimi of Nehardea: even if he is like a niddah, we separate him one hour before sunset. An objection from a baraita: all who require immersion immerse by day, a niddah and a yoledet at night; a niddah yes, a bo'el niddah no! Answer: 'niddah' includes whoever comes from an inclusion. Another objection: a baal keri is like one who touched a sheretz, a bo'el niddah like one impure from a corpse; is that not about immersion? No, about their impurity. But their impurity is written explicitly: seven-day impurity is written of each. The amud ends at 'ela', and the answer continues on 6b.",
+          whats: "The Sages say before Rav Chisda: like whom is the doubtful niddah concern? Like Rabbi Akiva, who says a niddah renders her bo'el impure; for the Rabbis say she does not. Rashi: Rabbi Akiva holds that a woman who sees blood renders her bo'el impure retroactively for twenty-four hours, and Rashi cites the mishna in Niddah about blood found 'afterward'. Rav Chisda answers: even if you say the Rabbis, they disagree with Rabbi Akiva only in 'afterward of afterward', but in a single 'afterward' they agree with him. Rashi: a single 'afterward' is within the time she needs to get down from the bed and wash, where both are impure out of doubt; 'afterward of afterward' is when she waited longer. Rabbi Zeira says: learn from it that a bo'el niddah is not like a niddah and immerses by day (Rashi: learned from the mishna's seven-day separation, explained by the niddah concern). For if a bo'el niddah were like a niddah, when would he immerse? At night (Rashi: had he come upon her on the day of separation, on the night of Yom Kippur). The next day how could he do the service? He still requires sunset. Rav Shimi of Nehardea says: even if a bo'el niddah is like a niddah, we separate him one hour before sunset. Rashi: eight days before Yom Kippur, and that small part is not counted, so he immerses on the night of the eve of Yom Kippur and his sunset is at the end of that day. An objection from a baraita: all who require immersion immerse by day; a niddah and a yoledet immerse at night. A niddah, yes; a bo'el niddah, no! The Gemara answers: 'niddah' includes whoever comes from an inclusion. Another objection: a baal keri is like one who touched a sheretz, a bo'el niddah is like one impure from a corpse; is that not about immersion? (Rashi: the bo'el niddah immerses by day on the seventh day, like one impure from a corpse.) No, it is about their impurity (Rashi: evening impurity and rishon le-tumah for the baal keri; seven-day impurity and av ha-tumah for the bo'el niddah). The Gemara objects: their impurity is written explicitly; this one has seven-day impurity written of it, and that one has seven-day impurity written of it. The amud ends at the word 'ela' (rather), and the answer continues on 6b.",
+          hint: "Why does Rabbi Zeira infer from the separation that a bo'el niddah immerses by day, and how does Rav Shimi of Nehardea avoid that inference?"
         },
         learning: {
-          learnerQuestion: "Why does it matter whether bo'el niddah immerses by day or by night? And why does the Yom Kippur case prove the general rule?",
-          coreTension: "A niddah herself immerses at night (after her seven-day count ends). Does a man who had relations with her share her immersion timing, or does he follow a different track? If he must wait for night like her, there is a scheduling impossibility on Yom Kippur.",
-          coreMove: "Use the impossibility proof: if the nighttime rule applied to bo'el niddah, the Kohen Gadol who accidentally became impure before sequestering could never serve on Yom Kippur (he would need an extra day beyond his seventh). Since the halakha does allow him to serve, the daytime rule must be correct.",
-          resolution: "R. Zeira's conclusion: bo'el niddah is like tamei met (corpse impurity), not like niddah - he immerses by day on his seventh day. This allows the Yom Kippur service to proceed, independently of anything that follows. Rav Shimi separately proposes an alternative escape route (separate him slightly before sunset, eight days out, so the count still finishes in seven) that would work even if bo'el niddah followed the nighttime rule instead. The Gemara then tests whether that 'even if night' possibility is textually coherent: a baraita's naive reading would rule it out entirely, but the Gemara rejects that reading since the baraita's own term 'niddah' already extends by ribbuy to bo'el niddah. A second baraita is deflected on its immersion-timing reading but immediately reopens a further question, carried over to 6b.",
+          learnerQuestion: "What does the timing of the High Priest's separation show about when a bo'el niddah immerses?",
+          coreTension: "If a bo'el niddah is like a niddah and immerses only at night, then after immersing he still requires sunset, and he could not do the service the next day.",
+          coreMove: "Rabbi Zeira infers that a bo'el niddah is not like a niddah and immerses by day; Rav Shimi of Nehardea keeps the other possibility open by having the separation begin one hour before sunset.",
+          resolution: "The amud does not settle it. The baraita that only a niddah and a yoledet immerse at night is answered: 'niddah' includes whoever comes from an inclusion. The second baraita, 'a bo'el niddah is like one impure from a corpse', is read as being about their impurity, but the Gemara objects that their impurity is written explicitly, and the amud ends at 'ela' with the answer on 6b.",
           takeaway: {
-            type: "derivation_principle",
-            text: "Impossibility proofs are powerful in Talmudic reasoning: if a legal rule would make a legitimate Torah obligation impossible to fulfill in a known scenario, the rule must be modified. R. Zeira uses the Yom Kippur impossibility to prove the bo'el niddah daytime rule."
+            type: "open_question",
+            text: "Rabbi Zeira infers from the separation that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers that the separation works even if he is like a niddah, and the objection from 'a bo'el niddah is like one impure from a corpse' is still open when the amud ends."
           },
           reasoningPattern: {
-            id: "impossibility-proof",
+            id: "inference-from-timing",
             category: "logical",
-            notes: "If rule X would make obligation Y impossible in scenario Z, and Z is a real and legitimate scenario recognized by halacha, then rule X cannot be correct. R. Zeira: if bo'el niddah must immerse at night (rule X), Yom Kippur service (obligation Y) is impossible when the seventh day falls on erev Yom Kippur (scenario Z). Therefore rule X must be wrong."
+            notes: "Rabbi Zeira argues from the timing: if a bo'el niddah immersed at night, the High Priest would still require sunset and could not serve the next day. Rav Shimi of Nehardea answers by changing the time the separation begins rather than the immersion rule."
           },
-          ahaMoment: "The Yom Kippur scenario is not just a practical scheduling problem - it is a logical proof that a general halakhic rule (bo'el niddah immerses by day) must be true. The Kohen Gadol's calendar is the laboratory that tests the bo'el niddah rule and forces the conclusion.",
-          learningBlocker: "Students may think R. Zeira is only solving the Yom Kippur problem. He is actually deriving a universal rule about bo'el niddah and using Yom Kippur as his proof-case. The universality of the conclusion is what makes it a legal ruling, not just a workaround.",
-          memoryAnchor: "Bo'el niddah immerses by day: the Yom Kippur calendar is the proof. If he had to wait for night on his seventh day, and the seventh day is erev Yom Kippur, he could never serve."
+          ahaMoment: "Rav Shimi answers Rabbi Zeira without deciding the immersion question: 'even if you say a bo'el niddah is like a niddah', separating him one hour before sunset is enough. Rashi: the separation then begins eight days before Yom Kippur, and that small part is not counted.",
+          learningBlocker: "Rabbi Zeira's 'learn from it' is not the last word: Rav Shimi of Nehardea answers it, and the baraitot brought afterward are still being argued when the amud ends.",
+          memoryAnchor: "Rabbi Zeira: by day, or he misses sunset. Rav Shimi: one hour before sunset, so even night works."
         },
         lines: [
           { id: "yoma-006a-l15", kind: "gemara", he: "אַמְרוּהָ רַבָּנַן קַמֵּיהּ דְּרַב חִסְדָּא:\nכְּמַאן — כְּרַבִּי עֲקִיבָא, דְּאָמַר: נִדָּה מְטַמְּאָה\nאֶת בּוֹעֲלָהּ. דְּאִי רַבָּנַן, הָא אָמְרִי: אֵין נִדָּה\nמְטַמְּאָה אֶת בּוֹעֲלָהּ.",
@@ -12361,151 +12417,151 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "question",
-            label: "Is the safek niddah ruling only R. Akiva's position?",
+            type: "proposal",
+            label: "The Sages: the concern follows Rabbi Akiva",
             speaker: "Sages before Rav Chisda",
-            text: "The safek niddah concern must follow R. Akiva, who holds retroactive impurity applies even for safek niddah. The Rabbis who disagree with R. Akiva would see no problem.",
+            text: "Like whom? Like Rabbi Akiva, who says a niddah renders her bo'el impure; for the Rabbis say a niddah does not render her bo'el impure. Rashi: Rabbi Akiva's view is that a woman who sees blood renders her bo'el impure retroactively for twenty-four hours.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l15",
                 vilnaLine: 15,
-                note: "Assumption that safek niddah concern is R. Akiva's position only"
+                note: "Attribution of the concern to Rabbi Akiva"
               }
             ]
           },
           {
             id: "step-02",
             type: "distinction",
-            label: "Rav Chisda: Rabbis also agree when blood found immediately",
+            label: "Rav Chisda: the Rabbis agree in a single 'afterward'",
             speaker: "Rav Chisda",
-            text: "The Rabbis disagree with R. Akiva only when blood is found 'achar achar' (long afterward). When found 'chad achar' (immediately - within the time it takes the woman to get up and wash), even the Rabbis agree the man is retroactively impure. The mishna's concern works for everyone.",
+            text: "Even if you say the Rabbis: they disagree with Rabbi Akiva only in 'afterward of afterward', but in a single 'afterward' they agree with him. Rashi: a single 'afterward' is within the time she needs to get down from the bed and wash; 'afterward of afterward' is when she waited longer than that.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l18",
                 vilnaLine: 18,
-                note: "Rav Chisda's distinction between chad achar and achar achar"
+                note: "Rav Chisda's distinction"
               }
             ]
           },
           {
             id: "step-03",
-            type: "takeaway",
-            label: "R. Zeira: learn from it - bo'el niddah immerses by day",
+            type: "proposal",
+            label: "Rabbi Zeira: a bo'el niddah is not like a niddah and immerses by day",
             speaker: "Rabbi Zeira",
-            text: "From the Yom Kippur scenario we learn: bo'el niddah is unlike a niddah - he immerses on the seventh day (daytime), not at night.",
+            text: "Learn from it that a bo'el niddah is not like a niddah, and he immerses by day. Rashi: learned from the mishna's seven-day separation, explained by the niddah concern.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l21",
                 vilnaLine: 21,
-                note: "R. Zeira's conclusion"
+                note: "Rabbi Zeira's inference"
               }
             ]
           },
           {
             id: "step-04",
             type: "proof",
-            label: "Impossibility proof for daytime immersion",
+            label: "Otherwise he would still require sunset",
             speaker: "Rabbi Zeira",
-            text: "If bo'el niddah were like a niddah (nighttime immersion), when would he immerse? At night on the seventh day - which is Yom Kippur night. He then needs sunset ('he'erev hashemesh') before becoming fully pure - but that sunset is Yom Kippur itself. He could never serve. Therefore bo'el niddah must immerse by day.",
+            text: "For if you say a bo'el niddah is like a niddah, when would he immerse? At night. The next day how would he do the service? He still requires sunset. Rather, learn from it that a bo'el niddah is not like a niddah. Rashi: had he come upon her on the day of separation, he would immerse on the night of Yom Kippur.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l22",
                 vilnaLine: 22,
-                note: "The impossibility proof establishing daytime immersion"
+                note: "Argument for Rabbi Zeira's inference"
               }
             ]
           },
           {
             id: "step-05",
             type: "counter_objection",
-            label: "Rav Shimi: alternatively, separate him slightly before sunset eight days early",
-            speaker: "Rav Shimi from Neharde'a",
-            text: "Even if bo'el niddah must immerse at night (like a niddah), the problem is solvable: separate the Kohen Gadol one hour before sunset on the eighth day before Yom Kippur. His seventh day then completes before Yom Kippur night, and he can immerse in the evening of erev Yom Kippur and serve the next day.",
+            label: "Rav Shimi: separate him one hour before sunset",
+            speaker: "Rav Shimi of Nehardea",
+            text: "Even if you say a bo'el niddah is like a niddah: we separate him one hour before sunset. Rashi: eight days before Yom Kippur, and that small part is not counted, so he immerses on the night of the eve of Yom Kippur and his sunset is at the end of that day.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l26",
                 vilnaLine: 26,
-                note: "Rav Shimi's alternative that eliminates the scheduling impossibility without requiring daytime immersion"
+                note: "Rav Shimi's answer to Rabbi Zeira"
               }
             ]
           },
           {
             id: "step-06",
             type: "challenge",
-            label: "Baraita 1: testing whether bo'el niddah could be governed by the night rule",
-            speaker: "Tanna (baraita)",
-            text: "In examining Rav Shimi's 'even if he's like niddah, night' hypothesis, the Gemara cites a baraita: all who are obligated in immersion do so by day; the exceptions are a niddah and a yoledet, who immerse at night. By inference: niddah - yes, at night; bo'el niddah - no, not among the night exceptions. This would rule out treating bo'el niddah like niddah at all, undermining Rav Shimi's premise.",
+            label: "Baraita: only a niddah and a yoledet immerse at night",
+            speaker: "Gemara (citing a baraita)",
+            text: "An objection: all who require immersion immerse by day; a niddah and a yoledet immerse at night. A niddah, yes; a bo'el niddah, no!",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l28",
                 vilnaLine: 28,
-                note: "First baraita - supporting daytime immersion"
+                note: "First baraita objection"
               }
             ]
           },
           {
             id: "step-07",
-            type: "rejection",
-            label: "The Gemara rejects the inference: 'niddah' already extends by ribbuy to bo'el niddah",
+            type: "answer",
+            label: "'Niddah' includes whoever comes from an inclusion",
             speaker: "Gemara",
-            text: "The Gemara rejects this proof: the baraita's term 'niddah' is not limited to the woman herself - it includes everyone whose impurity derives from her status (ribbuy), which covers bo'el niddah. So the baraita's silence about him doesn't exclude him from the night rule after all; the possibility that he could be governed by the night rule, as Rav Shimi's hypothesis entertains, survives.",
+            text: "Niddah, and whoever comes from an inclusion.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l30",
                 vilnaLine: 30,
-                note: "The Gemara's rejection of the day-only inference (Sefaria Yoma.6a.13): 'niddah' extends via ribbuy to include bo'el niddah"
+                note: "Answer to the first baraita (Sefaria Yoma.6a.13)"
               }
             ]
           },
           {
             id: "step-08",
             type: "challenge",
-            label: "Baraita 2: bo'el niddah is like tamei met (corpse impurity)",
-            speaker: "Tanna (baraita)",
-            text: "Baal keri (seminal emission) is like one who touched a creeping animal (one-day impurity); bo'el niddah is like tamei met (seven-day impurity). Does this mean bo'el niddah immerses by day, like tamei met?",
+            label: "Baraita: a bo'el niddah is like one impure from a corpse",
+            speaker: "Gemara (citing a baraita)",
+            text: "Another objection: a baal keri is like one who touched a sheretz; a bo'el niddah is like one impure from a corpse. Is it not about immersion? Rashi: the bo'el niddah immerses by day on the seventh day, like one impure from a corpse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l31",
                 vilnaLine: 31,
-                note: "Second baraita - tamei met comparison"
+                note: "Second baraita objection"
               }
             ]
           },
           {
             id: "step-09",
-            type: "rejection",
-            label: "Baraita 2 deflected: the comparison is about duration, not immersion timing",
+            type: "answer",
+            label: "No, it is about their impurity",
             speaker: "Gemara",
-            text: "The baraita compares bo'el niddah to tamei met only for the duration of impurity, not for immersion timing: one who experiences a seminal emission is impure for one day, like one who touched a creeping animal; one who has relations with a menstruating woman is impure for seven days, like one impure by corpse-contact.",
+            text: "No, it is about their impurity. Rashi: the baal keri has evening impurity and is a rishon le-tumah like one who touched a sheretz; the bo'el niddah has seven-day impurity and is an av ha-tumah like one impure from a corpse.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l31",
                 vilnaLine: 31,
-                note: "Deflection of baraita 2 (Sefaria Yoma.6a.14, same segment as step-08's citation): the comparison is about impurity duration, not immersion timing"
+                note: "Answer to the second baraita (Sefaria Yoma.6a.14, same segment as step-08)"
               }
             ]
           },
           {
             id: "step-10",
-            type: "question",
-            label: "Then what is baraita 2 teaching? (continues on 6b)",
+            type: "objection",
+            label: "Their impurity is written explicitly (continues on 6b)",
             speaker: "Gemara",
-            text: "If both impurity durations are explicit in Torah, why does the baraita need to derive one from the other? The answer continues on the next daf.",
+            text: "Their impurity? It is written explicitly of them: this one has seven-day impurity written of it, and that one has seven-day impurity written of it. Rashi cites 'and her impurity be upon him, he shall be impure seven days'. The amud ends at 'ela' (rather), and the answer continues on 6b.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l33",
                 vilnaLine: 33,
-                note: "The follow-up question (Sefaria Yoma.6a.15): why would the baraita need to derive impurity duration through comparison when the Torah explicitly writes both durations already; the daf cuts off mid-sentence at the complete word 'ela' (confirmed to open Sefaria Yoma.6b.1) before answering, continuing on 6b"
+                note: "Objection to the answer (Sefaria Yoma.6a.15); the amud ends at the word 'ela', which opens Sefaria Yoma.6b.1"
               }
             ]
           }
@@ -12517,45 +12573,44 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The mechanism of bo'el niddah: seven-day impurity, counts like tamei met",
-          "Tvul yom: one who immersed that day must still wait for sunset",
-          "The R. Akiva vs. Rabbis dispute on safek niddah retroactive impurity",
-          "Why impossibility proofs establish universal halakhic rules"
+          "Rashi: a woman who sees blood renders her bo'el impure retroactively for twenty-four hours according to Rabbi Akiva",
+          "The Gemara's premise here that after immersing he still requires sunset before he can do the service",
+          "Rashi: Rabbi Zeira's inference rests on the mishna's seven-day separation of the High Priest"
         ],
         misconceptions: [
           {
-            misconception: "The safek niddah ruling in the mishna only follows R. Akiva.",
-            correction: "Rav Chisda shows even the Rabbis agree when blood is found immediately after relations ('chad achar'). The Rabbinic leniency applies only to blood found much later ('achar achar')."
+            misconception: "The concern of separating him from his house works only according to Rabbi Akiva.",
+            correction: "Rav Chisda answers that even the Rabbis disagree with Rabbi Akiva only in 'afterward of afterward' and agree in a single 'afterward'. Rashi: a single 'afterward' is within the time she needs to get down from the bed and wash."
           },
           {
-            misconception: "R. Zeira is only solving the Yom Kippur scheduling problem.",
-            correction: "R. Zeira is establishing a universal rule about bo'el niddah: he always immerses by day. The Yom Kippur scenario is the proof, not the ruling."
+            misconception: "Rav Shimi of Nehardea agrees that the timing argument forces daytime immersion.",
+            correction: "Rav Shimi says 'even if you say a bo'el niddah is like a niddah': separating the High Priest one hour before sunset answers the timing problem without daytime immersion."
           },
           {
-            misconception: "Rav Shimi and R. Zeira disagree about when to separate the Kohen Gadol.",
-            correction: "Rav Shimi proposes an alternative that avoids R. Zeira's impossibility argument - but accepts R. Zeira's analysis. Rav Shimi's approach would work even if bo'el niddah immersed at night, by separating the Kohen Gadol earlier."
+            misconception: "The second baraita ('a bo'el niddah is like one impure from a corpse') is settled on this amud as being about the duration of impurity.",
+            correction: "The Gemara answers 'about their impurity' but objects that their impurity is written explicitly; the amud ends at 'ela' and the answer continues on 6b."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
             type: "timeline",
-            item: "Calendar diagram: Day 0 (relations) through Day 7 (Yom Kippur eve) showing immersion timing options - nighttime immersion making service impossible, daytime immersion permitting it"
+            item: "Rabbi Zeira's case per Rashi: relations on the day of separation, immersion on the night of Yom Kippur, still requiring sunset when the service is due"
           },
           {
             type: "contrast",
-            item: "Two immersion tracks: niddah/yoledet (nighttime, after count ends) vs. tamei met/bo'el niddah (daytime on seventh day)"
+            item: "The baraita's two groups: all who require immersion immerse by day; a niddah and a yoledet immerse at night, with the Gemara's answer that 'niddah' includes whoever comes from an inclusion"
           },
           {
             type: "sequence",
-            item: "Rav Shimi's alternative timeline: separation slightly before sunset on day -8 from Yom Kippur, counting seven days, immersing on erev Yom Kippur afternoon"
+            item: "Rav Shimi's timeline per Rashi: separation one hour before sunset eight days before Yom Kippur, the small part not counted, immersion on the night of the eve of Yom Kippur, sunset at the end of that day, service on Yom Kippur"
           }
         ],
         quizSeeds: [
           {
             type: "multiple_choice",
-            question: "According to Rav Chisda, when do the Rabbis agree with R. Akiva about safek niddah retroactive impurity?",
-            answer: "When blood is found immediately after relations ('chad achar') - within the time it takes to get up and wash. The Rabbis dispute R. Akiva only when blood is found much later ('achar achar').",
+            question: "According to Rav Chisda, where do the Rabbis agree with Rabbi Akiva?",
+            answer: "In a single 'afterward'; they disagree only in 'afterward of afterward' (Rashi: a single 'afterward' is within the time she needs to get down and wash).",
             distractors: [
               "The Rabbis never agree with R. Akiva on safek niddah",
               "The Rabbis agree with R. Akiva only when the woman was certainly a niddah",
@@ -12564,13 +12619,13 @@ const DAF_CONTENT = {
           },
           {
             type: "short_answer",
-            question: "What is the scheduling impossibility that proves bo'el niddah must immerse by day?",
-            answer: "If bo'el niddah must immerse at night (like a niddah), and his seventh day falls on Yom Kippur eve, he would immerse on Yom Kippur night. But he then needs to wait for sunset ('he'erev hashemesh') to complete purification - and that sunset is Yom Kippur itself, too late to serve. Therefore he must be able to immerse by day on his seventh day."
+            question: "What is Rabbi Zeira's argument that a bo'el niddah immerses by day?",
+            answer: "If he were like a niddah he would immerse at night, and the next day he could not do the service because he still requires sunset; so a bo'el niddah is not like a niddah (Rashi: had he come upon her on the day of separation, he would immerse on the night of Yom Kippur)."
           },
           {
             type: "multiple_choice",
-            question: "How does Rav Shimi avoid the scheduling impossibility without adopting R. Zeira's daytime immersion rule?",
-            answer: "By separating the Kohen Gadol slightly before sunset eight days before Yom Kippur, ensuring the seventh day of impurity completes before Yom Kippur night - so even a nighttime immersion would occur on erev Yom Kippur, not Yom Kippur night.",
+            question: "How does Rav Shimi of Nehardea answer Rabbi Zeira?",
+            answer: "Even if a bo'el niddah is like a niddah, the High Priest is separated one hour before sunset (Rashi: eight days before Yom Kippur, the small part not counted).",
             distractors: [
               "By holding that the Kohen Gadol's impurity only lasts six days",
               "By arguing the safek niddah does not create real impurity at all",
@@ -12578,7 +12633,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "R. Zeira concludes bo'el niddah immerses by day, proven via the Yom Kippur scheduling impossibility; Rav Shimi separately offers a workaround that would resolve the same scheduling problem even under the nighttime rule. A baraita's apparent proof that bo'el niddah could never be governed by the nighttime rule at all is rejected by the Gemara, since the baraita's own term 'niddah' extends by ribbuy to cover him. A second baraita is deflected on one reading but reopens a further question, left open as the page cuts off, continuing on 6b.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
@@ -12604,27 +12659,27 @@ const DAF_CONTENT = {
       {
         he: "בּוֹעֵל נִדָּה",
         translit: "Bo'el niddah",
-        en: "A man who had relations with a woman in a state of niddah impurity. He contracts seven-day impurity. R. Zeira establishes on this daf that he immerses on his seventh day, by day - unlike the niddah herself who immerses at night."
+        en: "A man who had relations with a niddah. Rashi on this amud: he is impure seven days. Rabbi Zeira infers that he is not like a niddah and immerses by day; Rav Shimi of Nehardea answers that the separation works even if he is like a niddah."
       },
       {
         he: "סָפֵק נִדָּה",
         translit: "Safek niddah",
-        en: "Uncertain niddah status - blood found after relations when it is unclear whether the woman was already a niddah during the relations. Rav Chisda distinguishes: when found immediately (chad achar), even the Rabbis agree on retroactive impurity; when found long after (achar achar), R. Akiva and the Rabbis disagree."
+        en: "A doubtful niddah. Rashi: blood is found on the cloth she wiped with after relations, and it is not known whether it was there at the time of relations. Rav Chisda says the Rabbis disagree with Rabbi Akiva only in 'afterward of afterward' and agree in a single 'afterward'."
       },
       {
         he: "הֶעֱרֵב הַשֶּׁמֶשׁ",
         translit: "He'erev hashemesh",
-        en: "Awaiting sunset after immersion. A tvul yom (one who has immersed but not yet waited for sunset) remains in a minor state of impurity and cannot perform Temple service. This is the second stage of purification after immersion."
+        en: "The setting of the sun after immersion. Rabbi Zeira argues that a bo'el niddah who immersed at night would still require sunset, so he could not do the service the next day."
       },
       {
         he: "כִּלְאַיִם",
         translit: "Kilaim",
-        en: "A mixture of wool and linen fibers in a single garment, normally forbidden by the Torah (sha'atnez). The High Priest's belt was made of kilaim. Whether the ordinary priest's belt was also kilaim is the disputed question that drives the 5b-6a belt controversy."
+        en: "A mixture of linen and wool. Rashi on this amud: the High Priest's belt is kilaim (shesh is linen, techelet is wool); on the view that the belts differ, the ordinary priest's belt is linen, and on the view that they are the same, both are kilaim."
       },
       {
         he: "טְבִילָה בַּיּוֹם",
         translit: "Tevila ba-yom",
-        en: "Daytime immersion. The general rule for those obligated in immersion. Exceptions: a niddah and a woman after childbirth immerse at night. R. Zeira establishes that bo'el niddah follows the daytime rule, not the niddah exception."
+        en: "Immersion by day. A baraita cited on this amud: all who require immersion immerse by day, while a niddah and a yoledet immerse at night. Rabbi Zeira infers that a bo'el niddah immerses by day; the Gemara answers the baraita's objection by saying 'niddah' includes whoever comes from an inclusion."
       }
     ],
     rashiLines: [
