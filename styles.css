@@ -898,6 +898,15 @@ body::before {
 .learn-q { font-weight: 600; }
 .learn-takeaway { background: var(--tint); border-radius: 4px; padding: 8px 10px; }
 .learn-aha { font-style: italic; }
+.learn-ruling { border-left: 3px solid var(--accent); padding-left: 10px; }
+.learn-mistake-list { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.learn-mistake p + p { margin-top: 2px; }
+.learn-mistake strong { color: var(--accent); font-weight: 600; }
+.related-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.related-list a { color: var(--ink); text-decoration: none; line-height: 1.5; }
+.related-list a:hover { text-decoration: underline; }
+.related-reason { margin: 2px 0 0; font-size: 0.85rem; color: var(--ink-soft); line-height: 1.5; }
+.related-daf { font-family: var(--ff-mono); font-size: 0.8rem; color: var(--accent); margin-right: 6px; }
 .learn-panel-fallback { border-style: dashed; }
 
 /* Mobile sugya comprehension collapse */

@@ -626,12 +626,14 @@ function SugyaWhats({ whats }) {
 // takeaway. hasCanonicalCore distinguishes the two shapes so the panel can show
 // real legacy content under honest labels instead of going blank while those
 // sugyot await a backfill pass.
-function LearningPanel({ learning, display }) {
+function LearningPanel({ learning, display, finalRuling, misconceptions }) {
   if (!learning) return null;
   const { learnerQuestion, coreTension, takeaway, ahaMoment, memoryAnchor, summary, openQuestion } = learning;
   const hasCanonicalCore = !!learnerQuestion || !!(takeaway && takeaway.text);
   const hasFallbackContent = !!ahaMoment || !!memoryAnchor || !!summary || !!openQuestion;
-  if (!hasCanonicalCore && !hasFallbackContent) return null;
+  const ruling = typeof finalRuling === "string" ? finalRuling.trim() : "";
+  const mistakes = (misconceptions || []).filter(m => m && m.misconception && m.correction);
+  if (!hasCanonicalCore && !hasFallbackContent && !ruling && !mistakes.length) return null;
   return (
     <div className={"learn-panel learn-meta" + (hasCanonicalCore ? "" : " learn-panel-fallback")}>
       {learnerQuestion && (
@@ -650,6 +652,25 @@ function LearningPanel({ learning, display }) {
         <div className="learn-row learn-takeaway">
           <span className="learn-label">Takeaway</span>
           <p>{takeaway.text}</p>
+        </div>
+      )}
+      {ruling && (
+        <div className="learn-row learn-ruling">
+          <span className="learn-label">Bottom line</span>
+          <p>{ruling}</p>
+        </div>
+      )}
+      {mistakes.length > 0 && (
+        <div className="learn-row learn-mistakes">
+          <span className="learn-label">{mistakes.length === 1 ? "Common mistake" : "Common mistakes"}</span>
+          <ul className="learn-mistake-list">
+            {mistakes.map((m, i) => (
+              <li key={i} className="learn-mistake">
+                <p className="learn-mistake-wrong"><strong>Not quite:</strong> {m.misconception}</p>
+                <p className="learn-mistake-right"><strong>Actually:</strong> {m.correction}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
       {ahaMoment && (
@@ -688,6 +709,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
   const [learnOpen, setLearnOpen]   = useState(false);
   const [storiesOpen, setStoriesOpen] = useState(false);
   const [scenesOpen, setScenesOpen] = useState(false);
+  const [relatedOpen, setRelatedOpen] = useState(false);
   const [activeRashiLine, setActiveRashiLine] = useState(null);
 
   const display  = sugya.display  || {};
@@ -708,6 +730,9 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
     return (sugya.visualizableElements || []).filter(v => v.item || v.description);
   }, [sugya.visualizableElements]);
 
+  // Related sugyot: only ids that resolve to a sugya in this tractate.
+  const relatedLinks = useMemo(() => resolveRelatedSugyot(sugya.relatedSugyot, sugya.id), [sugya.relatedSugyot, sugya.id]);
+
   const hasUnderstanding = !!whats || !!learning;
 
   return (
@@ -726,7 +751,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
         <div className="desktop-understanding">
           <SugyaWhats whats={whats} />
           {learning && (
-            <LearningPanel learning={learning} display={display} />
+            <LearningPanel learning={learning} display={display} finalRuling={sugya.finalRuling} misconceptions={sugya.misconceptions} />
           )}
         </div>
 
@@ -784,7 +809,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
             <div className="mobile-understanding-content">
               <SugyaWhats whats={whats} />
               {learning && (
-                <LearningPanel learning={learning} display={display} />
+                <LearningPanel learning={learning} display={display} finalRuling={sugya.finalRuling} misconceptions={sugya.misconceptions} />
               )}
             </div>
           </details>
@@ -841,6 +866,25 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
               </ol>
             </Chip>
           )}
+          {relatedLinks.length > 0 && (
+            <Chip
+              open={relatedOpen}
+              onToggle={() => setRelatedOpen(v => !v)}
+              label="See also" labelHe="עַיֵּן"
+              kind="Related sugyot"
+            >
+              <ul className="related-list">
+                {relatedLinks.map(r => (
+                  <li key={r.id}>
+                    <a href={"?module=" + encodeURIComponent(TRACTATE_META.id) + "&daf=" + encodeURIComponent(r.daf) + "#" + encodeURIComponent(r.id)}>
+                      <span className="related-daf">{TRACTATE_META.title} {r.daf}</span> {r.title}
+                    </a>
+                    {r.reason && <p className="related-reason">{r.reason}</p>}
+                  </li>
+                ))}
+              </ul>
+            </Chip>
+          )}
           {visualScenes.length > 0 && (
             <Chip
               open={scenesOpen}
@@ -866,6 +910,30 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap }) {
   );
 }
 
+
+let SUGYA_BY_ID = null;
+function resolveRelatedSugyot(ids, selfId) {
+  if (!Array.isArray(ids) || !ids.length) return [];
+  if (!SUGYA_BY_ID) {
+    SUGYA_BY_ID = new Map();
+    for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
+      for (const s of (c.sugyot || [])) SUGYA_BY_ID.set(s.id, { id: s.id, daf: s.daf || dafId, title: sugyaNavTitle(s) });
+    }
+  }
+  // Entries are either a sugya id string or { sugyaId, daf?, reason? }.
+  const seen = new Set();
+  const out = [];
+  for (const entry of ids) {
+    const id = typeof entry === "string" ? entry : (entry && typeof entry.sugyaId === "string" ? entry.sugyaId : null);
+    if (!id || id === selfId || seen.has(id)) continue;
+    const hit = SUGYA_BY_ID.get(id);
+    if (!hit) continue;
+    seen.add(id);
+    const reason = entry && typeof entry === "object" && typeof entry.reason === "string" ? entry.reason.trim() : "";
+    out.push({ ...hit, reason });
+  }
+  return out;
+}
 
 function QuizItem({ q }) {
   const [shown, setShown] = useState(false);
