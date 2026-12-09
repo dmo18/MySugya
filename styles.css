@@ -532,6 +532,25 @@ body::before {
   text-wrap: pretty;
   line-height: 1.5;
 }
+.daf-summary.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.daf-summary-toggle {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .daf-meta {
   display: flex; flex-direction: column; gap: 10px;
   align-items: flex-end;

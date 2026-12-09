@@ -269,7 +269,12 @@ function ProgressRail({ currentDaf, bookmarks, completed, onSelect }) {
 // =============================================================================
 // DAF HEAD
 // =============================================================================
+const DAF_SUMMARY_CLAMP_CHARS = 280;
+
 function DafHead({ daf, perek, summary, isBookmarked, onBookmark, isCompleted, onComplete }) {
+  const [summaryOpen, setSummaryOpen] = useState(false);
+  useEffect(() => { setSummaryOpen(false); }, [daf]);
+  const longSummary = !!summary && summary.length > DAF_SUMMARY_CLAMP_CHARS;
   return (
     <header className="daf-head">
       <div>
@@ -281,14 +286,27 @@ function DafHead({ daf, perek, summary, isBookmarked, onBookmark, isCompleted, o
           <h1 className="daf-title-he">{hebrewizeDaf(daf)}</h1>
           <h2 className="daf-title-en">{TRACTATE_META.title} {daf}</h2>
         </div>
-        {summary && <p className="daf-summary">{summary}</p>}
+        {summary && (
+          <p id={"daf-summary-" + daf} className={"daf-summary" + (longSummary && !summaryOpen ? " is-clamped" : "")}>{summary}</p>
+        )}
+        {longSummary && (
+          <button
+            type="button"
+            className="daf-summary-toggle"
+            aria-expanded={summaryOpen}
+            aria-controls={"daf-summary-" + daf}
+            onClick={() => setSummaryOpen(v => !v)}
+          >
+            {summaryOpen ? "Show less" : "Read the full daf overview"}
+          </button>
+        )}
       </div>
       <div className="daf-meta">
-        <button className={"daf-meta-pill" + (isBookmarked ? " is-bookmarked" : "")} onClick={onBookmark}>
+        <button className={"daf-meta-pill" + (isBookmarked ? " is-bookmarked" : "")} onClick={onBookmark} aria-pressed={isBookmarked}>
           {isBookmarked ? <Icons.BookmarkFilled/> : <Icons.Bookmark/>}
           {isBookmarked ? "Bookmarked" : "Bookmark"}
         </button>
-        <button className={"daf-meta-pill" + (isCompleted ? " is-bookmarked" : "")} onClick={onComplete}>
+        <button className={"daf-meta-pill" + (isCompleted ? " is-bookmarked" : "")} onClick={onComplete} aria-pressed={isCompleted}>
           <Icons.Check/>
           {isCompleted ? "Completed" : "Mark complete"}
         </button>
@@ -1307,6 +1325,15 @@ function App() {
           currentDaf === "1a" ? <VilnaTitlePage/> : <VilnaChapterList/>
         ) : content ? (
           <>
+            <DafHead
+              daf={currentDaf}
+              perek={perek}
+              summary={content.summary || entry?.topic || ""}
+              isBookmarked={isBookmarked}
+              onBookmark={toggleBookmark}
+              isCompleted={isCompleted}
+              onComplete={toggleCompleted}
+            />
             {renderedSugyot}
             <Glossary items={content.glossary}/>
           </>
