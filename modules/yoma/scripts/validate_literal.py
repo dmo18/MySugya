@@ -11,6 +11,7 @@ Usage (from modules/yoma/):
 """
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -47,8 +48,22 @@ def main():
     print(f"Non-empty:     {filled}")
     print(f"Coverage:      {pct}%")
 
+    # A line whose sefaria_ref belongs to another amud (a page-final
+    # catchword) must not show that amud's literal text.
+    cross = []
+    for item in items:
+        m_id = re.match(r"^[a-z]+-0*(\d+[ab])-l", item.get("id") or "")
+        parts = (item.get("sefaria_ref") or "").split(".")
+        if m_id and len(parts) >= 3 and m_id.group(1) != parts[-2] and item["en_lit"]:
+            cross.append(item["id"])
+    print(f"Cross-amud en_lit: {len(cross)}")
+
     if args.status:
         sys.exit(0)
+
+    if cross:
+        print(f"FAIL: en_lit carries another amud's text on {', '.join(cross)}", file=sys.stderr)
+        sys.exit(1)
 
     if pct < args.min:
         print(f"FAIL: coverage {pct}% < required {args.min}%", file=sys.stderr)
