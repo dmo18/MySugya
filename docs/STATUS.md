@@ -132,7 +132,7 @@ See "Known issues and risks" in `docs/TAKEOVER.md`.
 
 Source check against live Sefaria, re-run 2026-12-09:
 
-- Fixed at 15.607 (owner approved 2026-12-09): 24b Gemara Hebrew
+- Fixed at 15.608 (owner approved 2026-12-09): 24b Gemara Hebrew
   line l26 had an extra comma after "וְהַמְמַצֶּה" that no Sefaria
   version has; 54b English line l13 was missing "i.e., from Zion the
   beauty of the world was perfected" after Psalms 50:2 (literal
