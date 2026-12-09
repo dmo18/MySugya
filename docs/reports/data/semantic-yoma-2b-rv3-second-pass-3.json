@@ -1,0 +1,80 @@
+{
+ "reviewId": "rv3-second3-2b",
+ "daf": "2b",
+ "sourceFirst": true,
+ "method": "Read all 30 authoritative Hebrew lines of 2b and the Hebrew Rashi of 2b (talmuddev 2b.json) and the last 14 Gemara lines plus Rashi tail of 2a before opening s01 enrichment. Reconstructed page flow independently, then checked every semantic field of yoma-002b-s01 sentence by sentence against lines 1-6 and the 12-item checklist of semantic-nothing-beyond-the-page.md, plus enrichment authoring contracts. Verified segment ids against modules/yoma/learning_data.js gemara segments (l01 = line 1 through the first half of line 4 ending 'mi-tzivah di-lifnei asiyah'; l04 = from 've-eima' at end of line 4 through line 6; l07 starts line 7).",
+ "independentSourceFlow": {
+  "continuationFrom2a": "2a ends: R. Yochanan derives separation from 'ka'asher asah ba-yom ha-zeh tzivah H' la'asot lechaper aleichem' (la'asot = parah acts, lechaper = Yom Kippur acts); challenged that the whole verse could refer to Yom Kippur; answered by tzivah-tzivah pairing with parah ('zot chukat ha-torah asher tzivah'): as there parah so here parah, as here separation so there separation. Rashi 2a: ka'asher asah = the milu'im (seven-day separation before one day's service); 'di-lifnei asiyah' = before fulfilling the commandment. 2a ends with 've-eima'.",
+  "s01_lines_1_6": "L1-2: 'And say [the pairing is with] the tzivah of Yom Kippur, as written: and he did as H' commanded Moshe.' L2-4: 'We derive a tzivah that is before the act from a tzivah before the act, and do not derive a tzivah after the act from a tzivah before the act.' (Implicit: the milu'im/parah tzivah is before the act; the Yom Kippur verse's tzivah follows 'va-ya'as'.) L4-5: 'And say the tzivah of offerings, as written: on the day He commanded (tzavoto) the children of Israel.' L6: 'We derive tzivah from tzivah, and do not derive tzavoto from tzivah.' The lines do not state the practical consequence of either alternative and do not use the term gezerah shavah. Hebrew Rashi on L4-5 only: the offerings alternative would require every priest serving in the Temple to separate for public offerings. No 2b Rashi on L1-3.",
+  "restOfDaf": "L7-11 (s02): what difference, the school of R. Yishmael paired shivah/bi'ah; answer: only where nothing more similar exists. L11-19: lechaper as atonement of offerings; which priest; whole beit av; fixed time; Festivals not once a year. L19-23: single Festival; seven-for-one. L23-29: Shemini, sanctity before it, kal va-chomer, Rav Mesharshiyya 'ka-zeh', Rav Ashi; L29-30 ends mid-sentence.",
+  "boundary": "s01 = lines 1-6 matches the source: both alternatives and their rejections; line 7 opens a new challenge."
+ },
+ "perSugya": [
+  {
+   "sugyaId": "yoma-002b-s01",
+   "verdict": "REJECTED",
+   "fieldsChecked": [
+    "display.title",
+    "display.oneLine",
+    "display.shortSummary",
+    "display.whats",
+    "display.hint",
+    "learning.learnerQuestion",
+    "learning.coreTension",
+    "learning.coreMove",
+    "learning.resolution",
+    "learning.takeaway.type",
+    "learning.takeaway.text",
+    "learning.reasoningPattern.id/category/notes",
+    "learning.ahaMoment",
+    "learning.learningBlocker",
+    "learning.memoryAnchor",
+    "argumentFlow[0..3].type/label/speaker/text/sourceRefs",
+    "quizSeeds[0..1].question/answer/sourceRefs",
+    "misconceptions[0]",
+    "topicTags",
+    "requiresUnderstanding",
+    "prerequisiteKnowledge",
+    "relatedSugyot",
+    "visualizableElements",
+    "finalRuling",
+    "difficulty",
+    "alternateAngles",
+    "lineRange"
+   ],
+   "evidence": "All prose fields restate lines 1-6 faithfully: both proposals, verses quoted correctly (Lev 16:34 'va-ya'as ka'asher tzivah H' et Moshe'; 'be-yom tzavoto et bnei Yisrael'), both 'danin X mi-X ve-ein danin Y mi-X' answers. Step-03 Rashi gloss matches Hebrew Rashi ('le-hatzrich kol kohen ha-oved ba-mikdash perishah le-korbanot tzibbur') and is labelled as Rashi. finalRuling empty (correct, no ruling). requiresUnderstanding empty; topicTags valid slugs; display.hint is a question; visualizableElements empty. prerequisiteKnowledge is background-only from 2a (pairing of the milu'im verse's tzivah with parah's tzivah; milu'im attributed to Rashi on 2a) and matches 2a's final lines and Rashi; it makes no claim about this sugya. relatedSugyot s02 is the direct follow-up challenge. Only defect: two sourceRefs cite line 4's Yom Kippur before/after contrast under segment l04, but that clause belongs to segment l01; l04 begins with 've-eima' (the offerings proposal) at the end of line 4.",
+   "defects": [
+    {
+     "fieldPath": "argumentFlow[1].sourceRefs[1].lineId",
+     "checklistItem": 11,
+     "lines": [
+      4
+     ],
+     "says": "lineId 'yoma-002b-l04', vilnaLine 4, note 'The determinative tzivah after performance contrast'",
+     "sourceSupports": "The clause 've-ein danin tzivah di-le'achar asiyah mi-tzivah di-lifnei asiyah' on line 4 is in segment yoma-002b-l01 (which ends there); l04 starts at 've-eima' and holds only the offerings proposal and answer. Under the convention that lineId names the containing segment, this metadata places the step's claim in a segment that does not say it.",
+     "proposedCorrection": "lineId 'yoma-002b-l01' (keep vilnaLine 4 and the note)"
+    },
+    {
+     "fieldPath": "quizSeeds[0].sourceRefs[2].lineId",
+     "checklistItem": 11,
+     "lines": [
+      4
+     ],
+     "says": "lineId 'yoma-002b-l04', vilnaLine 4, supporting the Yom Kippur before/after answer",
+     "sourceSupports": "Same clause; it is in segment yoma-002b-l01, not l04.",
+     "proposedCorrection": "lineId 'yoma-002b-l01' (keep vilnaLine 4)"
+    }
+   ],
+   "classificationNote": "These are source-coordinate metadata errors. Item 11 (metadata describing something the step does not say) is the closest checklist item. If the owner judges that sourceRef segment ids are outside item 11, downgrade both to advisories, and the record would then be CONFIRMED: no prose defect was found."
+  }
+ ],
+ "advisories": [
+  "learning.learnerQuestion: 'Why isn't the separation rule derived from either of those' could suggest the alternative passages are the source of separation. On 2a separation comes from the milu'im verse and is carried over to the paired passage. 'Derived' matches the page's 'danin', so this is not a defect. Possible wording: 'why isn't the pairing made with either of those instead?'",
+  "quizSeeds[0].answer: 'recorded after the Yom Kippur service was performed' names the act. The page says only 'after the act'. The identification follows from the quoted 'va-ya'as' in the Yom Kippur passage, so it is not an added circumstance.",
+  "argumentFlow[2].sourceRefs cites only line 4. The verse quotation is on line 5, and the Rashi used in the text has no rashi sourceRef. Optional: add vilnaLine 5 (l04) and a rashi ref.",
+  "quizSeeds[0].sourceRefs skips line 3. That is harmless because lines 2-4 form one clause.",
+  "topicTags 'gezera-shavah' and 'verbal-analogy' overlap. This is a style point only.",
+  "Continuity: the prerequisiteKnowledge item cites 2a background. Its finalAudit.continuity / crossReference supportRole 'background' / backgroundOnly attestation must be present for the validator. This reviewer did not inspect those fields."
+ ],
+ "completeness": "Whole daf 2b (30 lines) and its Hebrew Rashi were read, along with the 2a tail Gemara and Rashi. Every semantic field of yoma-002b-s01 was checked. The verdict covers s01 only. No forbidden material was read: no docs/reports/data/semantic-* files, certification registry, git log/show/diff, repair manifest, STATUS.md, or other /tmp/w paths."
+}
