@@ -1,48 +1,49 @@
 {
- "type": "english-correction",
+ "type": "gemara-layout-repair",
  "module": "yoma",
  "targets": [
-  "8b"
+  "9b"
  ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
  "mechanicalTier": false,
- "independentReviewRequired": false,
- "reviewPolicy": "none",
+ "independentReviewRequired": true,
+ "reviewPolicy": "independent",
  "escalationRole": "project-lead",
  "authorizations": [
-  "ownerApprovedEnglishCorrection"
+  "ownerApprovedSourceCorrection"
  ],
- "maxBatch": 1,
+ "maxBatch": null,
  "allowedFiles": [
-  "modules/<module>/assets/en_corrections.json",
+  "modules/<module>/assets/talmuddev/<daf>.json",
+  "modules/<module>/assets/daftexts/<daf>.txt",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
-  "docs/rashi-audit-backlog.md",
-  "docs/reports/english-correction-*.md",
   "package.json",
   "package-lock.json",
+  "docs/rashi-audit-backlog.md",
+  "docs/reports/data/<module>-semantic-certifications.json",
+  "docs/reports/gemara-layout-repair-*.md",
   ".worker-manifest.json"
  ],
- "allowedJsonPaths": [],
+ "allowedJsonPaths": [
+  "lines[*]"
+ ],
  "forbiddenFiles": [
   ".github/workflows/*",
-  "scripts/*",
-  "modules/yoma/scripts/*.py",
-  "githooks/*",
   "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/scripts/allowlists/*",
   "modules/yoma/source_store.js",
-  "modules/yoma/assets/literal_en/*"
+  "modules/yoma/assets/literal_en/*",
+  "modules/yoma/scripts/*.py",
+  "scripts/*",
+  "githooks/*"
  ],
- "allowlistPolicy": "forbidden",
- "structurePolicy": "forbidden",
+ "allowlistPolicy": "not-applicable",
+ "structurePolicy": "not-applicable",
  "requiredValidators": [
-  "validate:en:yoma",
+  "validate:daftext:yoma",
   "validate:offline:yoma"
  ],
  "generationCommands": [
@@ -51,11 +52,14 @@
  ],
  "buildTestCommands": [
   "npm run build",
-  "npm test"
+  "npm run check:deploy-html",
+  "npm test",
+  "npm run test:browser"
  ],
  "escalationTriggers": [
-  "fewer than 2 blind outside sources confirm the correction",
-  "the correction would change line boundaries, segment mapping, Hebrew, or any sugya field",
+  "fewer than 2 blind outside sources beyond Sefaria confirm the reading",
+  "the correction would change the number of lines, line boundaries, or any sugya lineRange",
+  "a covering sugya cannot be freshly re-certified in the same PR",
   "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
