@@ -211,6 +211,24 @@ Fix to a module generator or its validator (modules/<module>/scripts/*.py) toget
   - a source file would need to change
   - any existing gate would be weakened
 
+## glossary-backfill
+
+Fills an EMPTY daf-level glossary with new {he, translit, en} entries, up to 12 daf per PR. Only daf whose glossary is empty at the merge base and that carry no semantic-certification record; each entry must rest on that daf's own lines (nothing-beyond-the-page). Editing an existing glossary is glossary-edit.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: 12
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, .worker-manifest.json
+- mutable JSON paths: glossary, glossary[*], glossary[*].he, glossary[*].translit, glossary[*].en
+- allowlist policy: forbidden; structure policy: not-applicable
+- required validators: validate:offline:yoma
+- stop conditions:
+  - the daf already has a glossary or a certification record
+  - a term cannot be defined from the daf's own lines
+
 ## glossary-edit
 
 Glossary entry text edits (he/translit/en) at daf or sugya level. Entry add/remove is structure.

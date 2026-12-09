@@ -1250,6 +1250,71 @@
         "any change outside the mutable path set would be needed"
       ]
     },
+    "glossary-backfill": {
+      "description": "Fills an EMPTY daf-level glossary with new {he, translit, en} entries, up to 12 daf per PR. Only daf whose glossary is empty at the merge base and that carry no semantic-certification record; each entry must rest on that daf's own lines (nothing-beyond-the-page). Editing an existing glossary is glossary-edit.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": true,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/assets/learning/<module>/<daf>.learning.json",
+        "modules/<module>/learning_data.js",
+        "modules/<module>/coverage.json",
+        "VERSION",
+        "package.json",
+        "package-lock.json",
+        ".worker-manifest.json"
+      ],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "scripts/*",
+        "modules/yoma/scripts/*.py",
+        "githooks/*",
+        "modules/yoma/scripts/allowlists/*"
+      ],
+      "allowedJsonPaths": [
+        "glossary",
+        "glossary[*]",
+        "glossary[*].he",
+        "glossary[*].translit",
+        "glossary[*].en"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "not-applicable",
+      "mechanicalTier": false,
+      "independentReviewRequired": false,
+      "maxBatch": 12,
+      "optionalAuthorizations": [],
+      "jsonScope": {
+        "mutable": [
+          "glossary",
+          "glossary[*]",
+          "glossary[*].he",
+          "glossary[*].translit",
+          "glossary[*].en"
+        ],
+        "flagMutable": {},
+        "structureFlag": "allowStructure"
+      },
+      "requiredValidators": [
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "cd modules/yoma && python3 scripts/build_learning_data.py",
+        "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm run check:deploy-html",
+        "npm test",
+        "npm run test:browser"
+      ],
+      "escalationTriggers": [
+        "the daf already has a glossary or a certification record",
+        "a term cannot be defined from the daf's own lines"
+      ]
+    },
     "quiz-edit": {
       "description": "quizSeeds and misconceptions text edits. Must test real distinctions per CLAUDE.md; bounded-implementation-worker role only.",
       "workerRole": "bounded-implementation-worker",

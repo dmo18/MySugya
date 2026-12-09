@@ -965,6 +965,39 @@ def json_leaf_diff(old, new, ptr, leaves, structure):
             leaves.append({"ptr": ptr, "kind": "changed"})
 
 
+GLOSSARY_BACKFILL_TYPE = "glossary-backfill"
+
+
+def glossary_backfill_errors(mb, module, daf, old, new):
+    """glossary-backfill may only FILL a daf-level glossary that is empty at
+    the merge base, on a daf with no semantic-certification record at all
+    (so no certificate is ever staled by it), and must leave every entry a
+    complete {he, translit, en} triple of nonblank strings. Editing an
+    existing glossary stays glossary-edit (one daf per PR)."""
+    errs = []
+    if old.get("glossary"):
+        errs.append(f"{daf}: glossary-backfill target already has a glossary at base "
+                    f"({len(old['glossary'])} entries); use glossary-edit instead")
+    entries = new.get("glossary")
+    if not isinstance(entries, list) or not entries:
+        errs.append(f"{daf}: glossary-backfill must leave a non-empty glossary list")
+    else:
+        for i, e in enumerate(entries):
+            if (not isinstance(e, dict) or set(e) != {"he", "translit", "en"}
+                    or not all(isinstance(e[k], str) and e[k].strip() for k in e)):
+                errs.append(f"{daf}: glossary[{i}] must be exactly {{he, translit, en}} "
+                            f"with nonblank string values")
+    reg = sh(["git", "show", f"{mb}:docs/reports/data/{module}-semantic-certifications.json"])
+    if reg.returncode == 0:
+        records = json.loads(reg.stdout).get("records", {})
+        held = sorted(sid for sid, rec in records.items() if rec.get("daf") == daf)
+        if held:
+            errs.append(f"{daf}: glossary-backfill may not touch a daf with semantic-"
+                        f"certification records ({', '.join(held)}); add its glossary "
+                        f"during that daf's re-certification instead")
+    return errs
+
+
 def json_scope_check(mb, changed, m, spec, errors):
     """Generic per-task JSON scope engine, driven by the registry's
     jsonScope: {mutable: [path patterns], flagMutable: {flag: [patterns]},
@@ -1031,6 +1064,8 @@ def json_scope_check(mb, changed, m, spec, errors):
             errors.append(f"{p}: does not exist at base; new files require structure authorization")
             continue
         old, new = json.loads(r.stdout), json.loads((REPO / p).read_text())
+        if m["type"] == GLOSSARY_BACKFILL_TYPE:
+            errors += glossary_backfill_errors(mb, m["module"], daf, old, new)
         leaves, structure = [], []
         json_leaf_diff(old, new, "", leaves, structure)
         for s in structure:

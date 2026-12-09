@@ -1660,6 +1660,41 @@ try:
          "genuine terminal COMPLETE)",
           r.returncode != 0 and "already marked COMPLETE" in out(r), out(r))
 
+    # ---- 34. glossary-backfill: fills an EMPTY glossary on an uncertified daf
+    #          only; existing glossaries, certified daf and bad entries fail.
+    def backfill_case(rng, edits, label):
+        reset_to_base()
+        wp("manifest", "--type", "glossary-backfill", "--module", "yoma", "--range", rng,
+           "--out", ".worker-manifest.json")
+        for daf, gl in edits.items():
+            doc = load_learning(daf)
+            doc["glossary"] = gl
+            save_learning(daf, doc)
+        rebuild_yoma()
+        commit(label)
+        return wp("scope", "--manifest", ".worker-manifest.json", "--base", BASE_SHA)
+
+    good = [{"he": "\u05e4\u05e8\u05d5\u05d4", "translit": "Parva", "en": "A name explained on the page."}]
+    empty_uncert = next(d for d in ("35a", "49a", "77a") if not load_learning(d).get("glossary"))
+    r = backfill_case(empty_uncert, {empty_uncert: good}, "glossary-backfill: fill empty glossary")
+    check("34a. glossary-backfill filling an empty glossary on an uncertified daf passes scope",
+          r.returncode == 0, out(r))
+    r = backfill_case(empty_uncert, {empty_uncert: [{"he": "x", "translit": "", "en": "y"}]},
+                      "glossary-backfill: blank translit")
+    check("34b. glossary-backfill entry with a blank field FAILS scope",
+          r.returncode != 0 and "nonblank" in out(r), out(r))
+    r = backfill_case("34b", {"34b": good}, "glossary-backfill: overwrite existing glossary")
+    check("34c. glossary-backfill over an existing glossary FAILS scope",
+          r.returncode != 0 and "already has a glossary" in out(r), out(r))
+    reset_to_base()
+    reg = json.loads((FIXTURE / "docs/reports/data/yoma-semantic-certifications.json").read_text())
+    cert_daf = next((d for d in ("17a",) if any(r_.get("daf") == d for r_ in reg["records"].values())
+                     and not load_learning(d).get("glossary")), None)
+    if cert_daf:
+        r = backfill_case(cert_daf, {cert_daf: good}, "glossary-backfill: certified daf")
+        check("34d. glossary-backfill on a daf with certification records FAILS scope",
+              r.returncode != 0 and "semantic-certification records" in out(r), out(r))
+
     os.chdir(str(ROOT))
 
 finally:
