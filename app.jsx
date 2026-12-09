@@ -1182,10 +1182,22 @@ function initialDafFromUrl() {
 }
 
 
+// The sugya id in the URL hash, only when it names a sugya on this daf.
+function sugyaIdFromHash(daf) {
+  let id = "";
+  try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return null; }
+  if (!id) return null;
+  const sugyot = (DAF_CONTENT[daf] && DAF_CONTENT[daf].sugyot) || [];
+  return sugyot.some(s => s.id === id) ? id : null;
+}
+
 function syncUrlDaf(daf) {
   const url = new URL(window.location.href);
   url.searchParams.set("module", TRACTATE_META.id);
   url.searchParams.set("daf", daf);
+  // Drop a sugya hash left over from another daf, so the URL never points
+  // at a sugya that is not on the page.
+  if (url.hash && !sugyaIdFromHash(daf)) url.hash = "";
   history.replaceState({}, "", url);
 }
 
@@ -1234,10 +1246,17 @@ function App() {
   useEffect(() => { LS.set(TRACTATE_META.id + ":bookmarks", bookmarks); }, [bookmarks]);
   useEffect(() => { LS.set(TRACTATE_META.id + ":completed", completed); }, [completed]);
 
-  // Save scroll per daf
+  // Save scroll per daf. A shared sugya link (#<sugya-id>) wins over the
+  // saved position: the sugya is rendered by React after the browser's own
+  // hash scroll has already run, so scroll to it explicitly.
   useEffect(() => {
     const saved = LS.get(TRACTATE_META.id + ":scroll:" + currentDaf, 0);
-    requestAnimationFrame(() => window.scrollTo({top: saved, behavior: "auto"}));
+    const target = sugyaIdFromHash(currentDaf);
+    requestAnimationFrame(() => {
+      const el = target && document.getElementById(target);
+      if (el) el.scrollIntoView({ block: "start", behavior: "auto" });
+      else window.scrollTo({top: saved, behavior: "auto"});
+    });
     let timer = null;
     const onScroll = () => {
       clearTimeout(timer);

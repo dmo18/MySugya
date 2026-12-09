@@ -77,3 +77,34 @@ test.describe('Sugya position indicators', () => {
     expect(errors).toEqual([]);
   });
 });
+
+test.describe('Shared sugya links', () => {
+  test('a link to a sugya opens the daf scrolled to that sugya', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('6a') + '#yoma-006a-s03');
+    await expect(page.locator('#yoma-006a-s03')).toBeVisible();
+    await expect.poll(async () => page.evaluate(() => {
+      const top = document.getElementById('yoma-006a-s03').getBoundingClientRect().top;
+      return top >= -5 && top < window.innerHeight / 2;
+    })).toBe(true);
+
+    // Moving to another daf drops the stale sugya hash.
+    await page.getByRole('button', { name: 'Next daf' }).click();
+    await expect(page).toHaveURL(/daf=6b$/);
+    expect(errors).toEqual([]);
+  });
+
+  test('the share button copies a link that resolves back to the same sugya', async ({ page, context }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.addInitScript(() => { Object.defineProperty(navigator, 'share', { value: undefined, configurable: true }); });
+    await page.goto(DAF('6a'));
+    await page.locator('#yoma-006a-s02 .share-btn').click();
+    const url = await page.evaluate(() => navigator.clipboard.readText());
+    expect(url).toMatch(/\?module=yoma&daf=6a#yoma-006a-s02$/);
+    await page.goto(url.replace(/^https?:\/\/[^/]+/, ''));
+    await expect.poll(async () => page.evaluate(() => {
+      const top = document.getElementById('yoma-006a-s02').getBoundingClientRect().top;
+      return top >= -5 && top < window.innerHeight / 2;
+    })).toBe(true);
+  });
+});
