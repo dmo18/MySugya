@@ -68194,40 +68194,128 @@
       "daf": "7a",
       "state": "CERTIFIED",
       "firstPass": {
-        "reviewId": "campaign-7a-recert-first-a56f62d2",
-        "reviewerContextId": "a56f62d27410fa780",
+        "reviewId": "rv3-second2-7a",
+        "reviewerContextId": "rv3-ctx-second2-7a-245dfc67b5fa6d72",
         "sourceFirst": true,
-        "verdict": "VERIFIED",
+        "verdict": "REPAIR_REQUIRED",
         "reviewedSourceFingerprint": "3cf0ac4387fa97adfde9fa8a78c46439a65cc9213996829f8938c125c723fba2",
-        "reviewedSemanticFingerprint": "fa3703eee5f8fbe285f8d07be4cb42c9128689874130be4dbc4c16d2c97c4c52",
+        "reviewedSemanticFingerprint": "4f5478025762faefb26cfe5b41e4e1b8955434cd679f7b235f32a76c653a10c1",
         "evidence": {
-          "role": "sourceAuditor",
-          "agentId": "a56f62d27410fa780",
-          "verdict": "VERIFIED",
-          "summary": "Independent reconstruction of raw Hebrew lines 1-30 confirms all ten argumentFlow speaker attributions, all ten sourceRefs at content level (including explicit re-verification of the step-06 fix: lineId yoma-007a-l17/vilnaLine 18, and the step-04 l11-vs-l12 boundary), all external citations (Exodus 28:38, Numbers 15:22-26/Shelach Lecha, Leviticus 4/Horayot), and honest handling of the mid-sentence physical cutoff at the complete word 'הא' with no false closure and no directional claim about the unresolved final objection. Five non-blocking advisory notes recorded, no repair required."
+          "origin": "independent-second-pass-rejection",
+          "reviewEvidence": {
+            "reviewId": "rv3-second2-7a",
+            "reviewerContextId": "rv3-ctx-second2-7a-245dfc67b5fa6d72",
+            "daf": "7a",
+            "sourceFirst": true,
+            "method": "Read the 30 Hebrew Gemara lines of 7a (talmuddev lines), all 53 Hebrew Rashi lines, and the tail of 6b, and wrote an independent flow and boundary map before opening the candidate. Then checked daf summary, glossary, and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts, with particular attention to anything stating a target or outcome only revealed on 7b. Ran validate_source_refs.py --daf 7a (12/12 OK) and checked argumentFlow types against shared/argument_step_taxonomy.json.",
+            "independentSourceFlow": [
+              "L1: end of Rav Nachman's (ika d'amrei) statement from 6b: all corpse impurity in the community the Torah permitted. Rashi: Pesach Sheni verse; individual deferred, community not; bodily impurities not permitted.",
+              "L2-6: Rav Sheshet: from where do I say it (dechuya) - baraita: offering the omer meal-offering and it became impure in his hand, he says so and another is brought; if only that one, 'be clever and keep silent'. Inference: it teaches 'he says and another is brought'.",
+              "L7-8: Rav Nachman: I concede where there are remnants for eating. Rashi: communal offering brought in impurity is not eaten in impurity; for a meal-offering from which a handful is taken one seeks purity so remnants are eaten.",
+              "L8-12: Objection: meal-offering of bulls, rams and lambs became impure - same rule; are these not of the festival? (Rashi: communal, fixed time, libation mincha overrides impurity, so dechuya.)",
+              "L12-17: Rav Nachman would tell you: bulls = bull for idolatry (communal, no fixed time, we seek); rams = Aaron's ram (fixed time but individual); lambs = lamb with the omer (remnants for eating). Rashi: Aaron's ram of Yom Kippur; mincha meant is the omer itself, not libation mincha which is wholly burned.",
+              "L17-19: Objection: impure blood sprinkled unwittingly accepted, deliberately not. Answer: that is about an individual. Rashi: Sages penalized; we learn it is not heter.",
+              "L19-26: Come and hear: tzitz effects acceptance on impure blood, flesh, fat, unwittingly/deliberately, duress/willingly, individual/community; if heter in community, why needed? Rav Nachman would tell you: refers to individual; or even community, for those with no fixed time.",
+              "L26-30: Objection: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? Not piggul ('lo yeratzeh'), not notar ('lo yechashev'); breaks off at 'הא'. Rashi: which sin the tzitz atones so the offering is valid; piggul = machshevet chutz limkomo, notar = intention at slaughter to eat it outside its time. Outcome and target not on this amud."
+            ],
+            "boundaryVerdict": "VERIFIED - one sugya, lines 1-30, continuing the 6b hutrah/dechuya dispute from line 1 and ending mid-objection at line 30. No internal topic break warrants a split. sourceRefs 12/12 resolve correctly (line 7 -> l06, line 18 -> l17).",
+            "dafLevelDefects": [
+              {
+                "path": "glossary[2].en (Piggul)",
+                "checklistItem": 1,
+                "current": "Rashi here: the intention to eat it outside its place.",
+                "source": "Hebrew Rashi line 48: אם עון מחשבת חוץ למקומו הקרויה פיגול. Rashi does not specify eating for piggul; he specifies eating only for notar (line 51: על מנת לאוכלו חוץ לזמנו).",
+                "correction": "Rashi here: an intention of 'outside its place' (מחשבת חוץ למקומו)."
+              }
+            ],
+            "perSugya": [
+              {
+                "sugyaId": "yoma-007a-s01",
+                "verdict": "REJECTED",
+                "defects": [
+                  {
+                    "path": "(daf-level) glossary[2].en",
+                    "checklistItem": 1,
+                    "current": "the intention to eat it outside its place",
+                    "source": "Rashi line 48: מחשבת חוץ למקומו הקרויה פיגול",
+                    "correction": "an intention of 'outside its place'"
+                  },
+                  {
+                    "path": "argumentFlow[8].text (step-09)",
+                    "checklistItem": 1,
+                    "current": "Rashi explains piggul here as the intention to eat it outside its place and notar as the intention to eat it outside its time.",
+                    "source": "Rashi line 48 (piggul: מחשבת חוץ למקומו, no 'eat'); line 51 (notar: שחישב בשחיטה על מנת לאוכלו חוץ לזמנו)",
+                    "correction": "Rashi explains piggul here as an intention of 'outside its place' and notar as an intention, at slaughter, to eat it outside its time."
+                  },
+                  {
+                    "path": "quizSeeds[2].answer",
+                    "checklistItem": 1,
+                    "current": "Rashi explains these as the intention to eat it outside its place and outside its time.",
+                    "source": "Rashi lines 48, 51 as above",
+                    "correction": "Rashi explains piggul as an intention of 'outside its place' and notar as an intention at slaughter to eat it outside its time."
+                  }
+                ],
+                "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), argumentFlow steps 1-9 with types and sourceRefs, conceptRefs, requiresUnderstanding (yoma-006b-s02 resolves), misconceptions, relatedSugyot, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge, plus daf summary and glossary. No field states the 7b target or outcome of the final objection; all say it continues on the next amud."
+              }
+            ],
+            "advisories": [
+              "summary and shortSummary say the Gemara answers 'in Rav Nachman's name'; the page has אמר לך רב נחמן (Rav Nachman would tell you), i.e. on his behalf. The parenthetical quote makes the meaning clear and learningBlocker states it precisely; consider 'on Rav Nachman's behalf' for consistency.",
+              "step-02 type 'distinction' for Rav Nachman's concession is acceptable (he distinguishes cases with remnants for eating); 'qualification' would also fit.",
+              "Linking the omer baraita to the concession about remnants (coreMove, takeaway, visualizableElements[0]) rests on placement and on Rashi's 'במנחה הנקמצת מודינא'; the Gemara does not say so explicitly. Not rejected."
+            ]
+          }
         }
       },
+      "repairRef": "a0a680ee20be53e0584a881afe12671b3e228f42",
       "sourceFingerprint": "3cf0ac4387fa97adfde9fa8a78c46439a65cc9213996829f8938c125c723fba2",
-      "semanticFingerprint": "fa3703eee5f8fbe285f8d07be4cb42c9128689874130be4dbc4c16d2c97c4c52",
+      "semanticFingerprint": "18f24e85b42a3a9d1859a63d7e4d90a4d21d3d8ee9103d7e98ced6405ace7232",
       "secondPass": {
-        "reviewId": "campaign-7a-recert-second-a28d2579",
-        "reviewerContextId": "a28d2579613da7864",
+        "reviewId": "rv3-second3-7a",
+        "reviewerContextId": "rv3-ctx-second3-7a-0497e3c3a3262207",
         "sourceFirst": true,
         "verdict": "CONFIRMED",
         "reviewedSourceFingerprint": "3cf0ac4387fa97adfde9fa8a78c46439a65cc9213996829f8938c125c723fba2",
-        "reviewedSemanticFingerprint": "fa3703eee5f8fbe285f8d07be4cb42c9128689874130be4dbc4c16d2c97c4c52",
+        "reviewedSemanticFingerprint": "18f24e85b42a3a9d1859a63d7e4d90a4d21d3d8ee9103d7e98ced6405ace7232",
         "evidence": {
-          "role": "independentReviewer",
-          "agentId": "a28d2579613da7864",
-          "verdict": "CONFIRMED",
-          "summary": "Mutually-blind independent reconstruction of raw Hebrew lines 1-30, with sourceRefs re-verified against actual per-segment text extracted from learning_data.js (not the packet's map alone), confirming all ten steps including the three spanning-segment cases (l06, l12, l17) where a numeric-only check would misassign content. Explicitly confirmed the step-06 fix (yoma-007a-l17/vilnaLine 18) is correct and correct for the right reason. Speaker attribution, external citations, and the honest mid-sentence-cutoff handling all verified clean. Five non-blocking advisory notes recorded, no defect found."
+          "reviewId": "rv3-second3-7a",
+          "reviewerContextId": "rv3-ctx-second3-7a-0497e3c3a3262207",
+          "daf": "7a",
+          "round": 3,
+          "sourceFirst": true,
+          "method": "Read all 30 authoritative Hebrew Gemara lines of 7a, the full Hebrew Rashi column (53 lines) from talmuddev/7a.json, and the tail of 6b for context; reconstructed flow and boundaries; then checked the daf summary, glossary, and every field of yoma-007a-s01 sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 7a (12/12 OK), validate_argument_taxonomy.py (OK), validate_enrichment_contracts.py --targets yoma-007a-s01 (target clean). Confirmed requiresUnderstanding id yoma-006b-s02 resolves.",
+          "independentSourceFlow": [
+            "L1: tail of the 6b statement (ika d'amri): 'for all corpse impurity in the community the Merciful One permitted' (Rashi: individual deferred to Pesach Sheni, community not; zav etc. not permitted).",
+            "L2-6: Rav Sheshet 'from where do I say it': baraita - omer meal-offering became impure in his hand: he says so and another is brought; if only it, 'be clever and keep silent'. Inference: 'in any case it teaches another is brought'.",
+            "L7-8: Rav Nachman: I concede where there are remnants for eating (Rashi: communal offering brought in impurity is not eaten in impurity; with a minchah nikmetzet we return to purity so remnants are eaten).",
+            "L8-12: Meitivei: meal-offering of bulls, rams, lambs - same rule; 'are these not of the festival?' (Rashi: communal, fixed time, libation minchah overrides impurity; so dechuya).",
+            "L12-17: 'Rav Nachman would tell you': bull of idolatry (communal, no fixed time), Aaron's ram (fixed time, individual; Rashi: Yom Kippur), lamb with the omer (remnants for eating; Rashi: the omer minchah itself, not the wholly burned libation minchah).",
+            "L17-19: Meitivei: impure blood sprinkled unwittingly accepted, deliberately not; answer (unattributed): that is of an individual (Rashi: Sages' penalty, meat not eaten, owners atoned; shows not heter).",
+            "L19-23: Ta shma: tzitz effects acceptance for impure blood, flesh, fat ... whether individual or community; if heter in the community, why need acceptance?",
+            "L23-26: 'Rav Nachman would tell you': 'tzitz effects acceptance' refers to the individual; or even community, for offerings with no fixed time.",
+            "L26-30: Meitivei: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? Not piggul ('lo yeratzeh'), not notar ('lo yechashev'); breaks off at 'הא'."
+          ],
+          "boundaryVerdict": "VERIFIED - one continuous sugya, lines 1-30, continuing the 6b hutrah/dechuya dispute and running off the end of the amud mid-objection.",
+          "dafSummaryVerdict": "VERIFIED",
+          "dafLevelDefects": [],
+          "perSugya": [
+            {
+              "sugyaId": "yoma-007a-s01",
+              "verdict": "CONFIRMED",
+              "defects": [],
+              "fieldsChecked": "Every field was checked: display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), all 9 argumentFlow steps with types, speakers and sourceRefs, conceptRefs, requiresUnderstanding, misconceptions, visualizableElements, quizSeeds, finalRuling (empty, correct), difficulty, alternateAngles, topicTags, prerequisiteKnowledge, plus daf summary and glossary. Rashi attributions verified against Hebrew Rashi lines 4-9, 10-14, 15-23, 23-28, 28-45, 45-52."
+            }
+          ],
+          "advisories": [
+            "Summary, memoryAnchor and misconception wording identify line 1 as Rav Nachman's statement; the speaker label itself is on 6b, but the view is identifiable on this amud as the position Rav Nachman defends (lines 7, 12, 22-24) and the background item in prerequisiteKnowledge covers it. Not treated as a defect.",
+            "'Answers in Rav Nachman's name' (summary) paraphrases 'אמר לך רב נחמן'; the quoted Hebrew/English is given alongside, so no misattribution."
+          ]
         }
       },
       "finalAudit": {
-        "reviewId": "campaign-7a-recert-final-a47c12cb",
-        "auditorContextId": "a47c12cb4708652a8",
+        "reviewId": "rv3-final-7a",
+        "auditorContextId": "rv3-ctx-final-7a-46dc87d76fccb1d9",
         "auditedSourceFingerprint": "3cf0ac4387fa97adfde9fa8a78c46439a65cc9213996829f8938c125c723fba2",
-        "auditedSemanticFingerprint": "fa3703eee5f8fbe285f8d07be4cb42c9128689874130be4dbc4c16d2c97c4c52",
+        "auditedSemanticFingerprint": "18f24e85b42a3a9d1859a63d7e4d90a4d21d3d8ee9103d7e98ced6405ace7232",
         "dafBoundary": {
           "rawLineCount": 30,
           "finalRawLine": "הא",
@@ -68237,2374 +68325,2636 @@
           {
             "path": "lineRange",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "lines",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "dafLevel.glossary[0].en",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 14
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[0].he",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 14
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[0].translit",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 14
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[1].en",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 19,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[1].he",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 19,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[1].translit",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 19,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[2].en",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[2].he",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[2].translit",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[3].en",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[3].he",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[3].translit",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[4].en",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[4].he",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.glossary[4].translit",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "dafLevel.summary",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "alternateAngles[0].angle",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "alternateAngles[0].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-01].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-01].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-01].sourceRefs[1].lineId",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-01].sourceRefs[1].note",
+            "verdict": "SUPPORTED",
+            "supportingLines": [
+              {
+                "daf": "7a",
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
+              }
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
+          },
+          {
+            "path": "argumentFlow[step-01].sourceRefs[1].sourceType",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-01].sourceRefs[1].vilnaLine",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-01].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-01].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-01].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "proof: L2-6 is Rav Sheshet's own dchuya proof from the omer baraita (מנא אמינא לה), a positive argument, not a rejection of one."
+            "note": "proof: Rav Sheshet's 'מנא אמינא לה' (line 2) and 'קתני מיהת' (line 6)."
           },
           {
             "path": "argumentFlow[step-02].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-02].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 8
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 8
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-02].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 8
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-02].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 8
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-02].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "rejection: L7 (מודינא) is Rav Nachman conceding/narrowing the omer case, rejecting its force as a test of hutrah/dchuya."
+            "note": "distinction: Rav Nachman's 'מודינא היכא דאיכא שיריים לאכילה' limits his view (lines 7-8)."
           },
           {
             "path": "argumentFlow[step-03].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-03].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 12
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-03].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-03].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 12
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-03].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-03].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-03].sourceRefs[1].lineId",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-03].sourceRefs[1].note",
+            "verdict": "SUPPORTED",
+            "supportingLines": [
+              {
+                "daf": "7a",
+                "startVilnaLine": 8,
+                "endVilnaLine": 12
+              }
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
+          },
+          {
+            "path": "argumentFlow[step-03].sourceRefs[1].sourceType",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-03].sourceRefs[1].vilnaLine",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-03].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 12
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-03].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 12
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-03].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "proof: L8-11 (מיתיבי) advances a further dchuya proof from the meal-offering baraita, parallel in structure to step-01."
+            "note": "objection: 'מיתיבי' (line 8)."
           },
           {
             "path": "argumentFlow[step-04].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-04].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-04].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-04].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-04].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-04].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-04].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-04].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-04].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "rejection: L12-17 (אמר לך רב נחמן) rejects the proof's force by disaggregating the three cases."
+            "note": "answer: 'אמר לך רב נחמן לא' (line 12)."
           },
           {
             "path": "argumentFlow[step-05].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-05].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 17,
+                "endVilnaLine": 18
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-05].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-05].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 17,
+                "endVilnaLine": 18
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-05].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-05].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-05].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 17,
+                "endVilnaLine": 18
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-05].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 17,
+                "endVilnaLine": 18
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-05].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "proof: L17-18 (מיתיבי) advances a further dchuya proof from the blood-sprinkling baraita."
+            "note": "objection: 'מיתיבי' (line 17)."
           },
           {
             "path": "argumentFlow[step-06].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-06].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 18,
+                "endVilnaLine": 19
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-06].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-06].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 18,
+                "endVilnaLine": 19
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-06].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-06].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-06].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 18,
+                "endVilnaLine": 19
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-06].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 18,
+                "endVilnaLine": 19
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-06].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "rejection: L19 (כי תניא ההיא דיחיד) rejects the proof's force by confining the baraita to an individual's offering; classified rejection despite the unattributed speaker, consistent with its function in the exchange."
+            "note": "answer: 'כי תניא ההיא דיחיד' (lines 18-19)."
           },
           {
             "path": "argumentFlow[step-07].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-07].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 19,
+                "endVilnaLine": 23
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-07].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-07].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 19,
+                "endVilnaLine": 23
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-07].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-07].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-07].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 19,
+                "endVilnaLine": 23
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-07].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 19,
+                "endVilnaLine": 23
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-07].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "proof: L19-23 (ת\"ש) advances the strongest dchuya proof, from the tzitz baraita's explicit inclusion of tzibbur."
+            "note": "objection: 'ת\"ש' challenge ending 'למה לי לרצויי' (lines 19-23)."
           },
           {
             "path": "argumentFlow[step-08].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-08].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 23,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-08].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-08].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 23,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-08].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-08].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-08].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 23,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-08].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 23,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-08].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "rejection: L23-25 (אמר לך רב נחמן) rejects the proof's force via the two-stage answer (individual; or non-fixed-time communal)."
+            "note": "answer: 'אמר לך רב נחמן' with 'ואיבעית אימא' (lines 23-26)."
           },
           {
             "path": "argumentFlow[step-09].id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-09].label",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-09].sourceRefs[0].lineId",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-09].sourceRefs[0].note",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-09].sourceRefs[0].sourceType",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-09].sourceRefs[0].vilnaLine",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-09].sourceRefs[1].lineId",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-09].sourceRefs[1].note",
+            "verdict": "SUPPORTED",
+            "supportingLines": [
+              {
+                "daf": "7a",
+                "startVilnaLine": 26,
+                "endVilnaLine": 30
+              }
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
+          },
+          {
+            "path": "argumentFlow[step-09].sourceRefs[1].sourceType",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
+          },
+          {
+            "path": "argumentFlow[step-09].sourceRefs[1].vilnaLine",
+            "verdict": "NONFACTUAL",
+            "supportingLines": [],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "argumentFlow[step-09].speaker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-09].text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "argumentFlow[step-09].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "objection: L26-29 (מיתיבי) raises a new line of attack from the tzitz's own atonement verse rather than rejecting a prior move."
-          },
-          {
-            "path": "argumentFlow[step-10].id",
-            "verdict": "NONFACTUAL",
-            "boundarySafe": true,
-            "crossReference": false
-          },
-          {
-            "path": "argumentFlow[step-10].label",
-            "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
-            "supportingLines": [
-              {
-                "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
-              }
-            ]
-          },
-          {
-            "path": "argumentFlow[step-10].sourceRefs[0].lineId",
-            "verdict": "NONFACTUAL",
-            "boundarySafe": true,
-            "crossReference": false
-          },
-          {
-            "path": "argumentFlow[step-10].sourceRefs[0].note",
-            "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
-            "supportingLines": [
-              {
-                "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
-              }
-            ]
-          },
-          {
-            "path": "argumentFlow[step-10].sourceRefs[0].sourceType",
-            "verdict": "NONFACTUAL",
-            "boundarySafe": true,
-            "crossReference": false
-          },
-          {
-            "path": "argumentFlow[step-10].sourceRefs[0].vilnaLine",
-            "verdict": "NONFACTUAL",
-            "boundarySafe": true,
-            "crossReference": false
-          },
-          {
-            "path": "argumentFlow[step-10].speaker",
-            "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
-            "supportingLines": [
-              {
-                "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
-              }
-            ]
-          },
-          {
-            "path": "argumentFlow[step-10].text",
-            "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
-            "supportingLines": [
-              {
-                "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
-              }
-            ]
-          },
-          {
-            "path": "argumentFlow[step-10].type",
-            "verdict": "REVIEWED",
-            "boundarySafe": true,
-            "crossReference": false,
-            "note": "question: L30 poses the open, unresolved question of what sin remains, consistent with the daf's physical mid-sentence cutoff at 'הא'."
+            "note": "objection: 'מיתיבי' (line 26), cut off at line 30."
           },
           {
             "path": "conceptRefs[0]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "conceptRefs[1]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "conceptRefs[2]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "conceptRefs[3]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "difficulty",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "advanced: the sugya requires tracking a four-round technical dispute across multiple sacrificial categories (par avodah zarah, Aaron's ram, the omer lamb) and a chained two-stage answer, appropriate for an advanced rating."
+            "note": "advanced: four baraitot, two answers with alternatives, and Rashi-dependent readings of piggul/notar; consistent with the page."
           },
           {
             "path": "display.hint",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "display.oneLine",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "display.shortSummary",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "display.title",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "display.whats",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.ahaMoment",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.coreMove",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.coreTension",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.learnerQuestion",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.learningBlocker",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.memoryAnchor",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
                 "startVilnaLine": 1,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.reasoningPattern.category",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "dialectical: the sugya's structure is a back-and-forth proof/rejection exchange between two positions (hutrah vs dchuya), the defining shape of a dialectical reasoning pattern."
+            "note": "dialectical: a sequence of objections and answers (lines 7-26), matching the page."
           },
           {
             "path": "learning.reasoningPattern.id",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "learning.reasoningPattern.notes",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 8,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.resolution",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.takeaway.text",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 7,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "learning.takeaway.type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "logical_principle: the takeaway states a general principle about argumentative strain from repeated reclassification, not a fact, halachic ruling, or terminology point."
+            "note": "open_question: the sugya ends with an objection cut off at 'הא' (line 30), its target and outcome not on this amud."
           },
           {
             "path": "misconceptions[0].correction",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "misconceptions[0].misconception",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "misconceptions[1].correction",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "misconceptions[1].misconception",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 6
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "misconceptions[2].correction",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "misconceptions[2].misconception",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "prerequisiteKnowledge[0]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
-                "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "daf": "6b",
+                "startVilnaLine": 20,
+                "endVilnaLine": 24
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": true,
+            "supportRole": "background",
+            "backgroundOnly": true,
+            "note": "Background only: 6b lines 20-24 state Rav Nachman 'היתר היא בציבור' and Rav Sheshet 'דחויה היא בציבור', and Rav Nachman's statement breaks off at 'דכל' (6b l24), completed by 7a line 1."
           },
           {
             "path": "prerequisiteKnowledge[1]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "prerequisiteKnowledge[2]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 19,
+                "endVilnaLine": 23
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].answer",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].distractors[0]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].distractors[1]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].distractors[2]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].question",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 7,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[0].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "multiple_choice: the quiz item supplies a question, one correct answer, and distractors, matching the multiple_choice contract."
+            "note": "multiple_choice with three distractors drawn from the page's own distinctions; fits."
           },
           {
             "path": "quizSeeds[1].answer",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[1].question",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 8,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[1].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "short_answer: the quiz item supplies a question and answer with no distractors array, matching the short_answer contract."
+            "note": "short_answer: asks for the three identifications at lines 12-17; fits."
           },
           {
             "path": "quizSeeds[2].answer",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[2].distractors[0]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[2].distractors[1]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[2].distractors[2]",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[2].question",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "quizSeeds[2].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "multiple_choice: the quiz item supplies a question, one correct answer, and distractors, matching the multiple_choice contract."
+            "note": "multiple_choice with distractors; fits the piggul/notar question on lines 26-29."
           },
           {
             "path": "requiresUnderstanding[0]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[0]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[1]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[2]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[3]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[4]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[5]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[6]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[7]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "topicTags[8]",
             "verdict": "NONFACTUAL",
+            "supportingLines": [],
             "boundarySafe": true,
-            "crossReference": false
+            "crossReference": false,
+            "note": "Structural identifier/coordinate; checked against sourceSegmentMap or slug/id shape."
           },
           {
             "path": "visualizableElements[0].item",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 2,
+                "endVilnaLine": 26
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "visualizableElements[0].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "contrast: the item is a four-round comparison table (proof vs. answer per round), a contrast structure."
+            "note": "contrast: baraita versus answer table; fits."
           },
           {
             "path": "visualizableElements[1].item",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
-                "endVilnaLine": 30
+                "startVilnaLine": 12,
+                "endVilnaLine": 17
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "visualizableElements[1].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "sequence: the item is an ordered three-step disaggregation (bulls/rams/sheep into three cases), a sequence structure."
+            "note": "sequence: the three-part split bulls/rams/lambs in order on lines 12-17; acceptable."
           },
           {
             "path": "visualizableElements[2].item",
             "verdict": "SUPPORTED",
-            "boundarySafe": true,
-            "crossReference": false,
             "supportingLines": [
               {
                 "daf": "7a",
-                "startVilnaLine": 1,
+                "startVilnaLine": 26,
                 "endVilnaLine": 30
               }
-            ]
+            ],
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against the Hebrew lines and Hebrew Rashi."
           },
           {
             "path": "visualizableElements[2].type",
             "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "note": "text: the item is an annotated verse quotation, a text-type visualization."
+            "note": "text: displays the verse with exclusions, lines 26-30; fits."
           }
         ],
         "boundaryLeakageSweep": [
           {
             "path": "dafLevel.glossary[0].en",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[0].he",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[0].translit",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[1].en",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[1].he",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[1].translit",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[2].en",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[2].he",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[2].translit",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[3].en",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[3].he",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[3].translit",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[4].en",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[4].he",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.glossary[4].translit",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "dafLevel.summary",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "alternateAngles[0].angle",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "alternateAngles[0].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-01].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
+          },
+          {
+            "path": "argumentFlow[step-01].sourceRefs[1].note",
+            "importsNextDafConclusion": false,
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-01].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-01].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-01].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-02].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-02].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-02].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-02].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-03].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-03].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
+          },
+          {
+            "path": "argumentFlow[step-03].sourceRefs[1].note",
+            "importsNextDafConclusion": false,
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-03].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-03].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-03].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-04].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-04].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-04].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-04].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-04].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-05].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-05].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-05].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-05].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-05].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-06].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-06].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-06].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-06].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-06].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-07].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-07].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-07].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-07].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-07].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-08].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-08].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-08].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-08].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-08].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-09].label",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-09].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
+          },
+          {
+            "path": "argumentFlow[step-09].sourceRefs[1].note",
+            "importsNextDafConclusion": false,
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-09].speaker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-09].text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "argumentFlow[step-09].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
-          },
-          {
-            "path": "argumentFlow[step-10].label",
-            "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
-          },
-          {
-            "path": "argumentFlow[step-10].sourceRefs[0].note",
-            "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
-          },
-          {
-            "path": "argumentFlow[step-10].speaker",
-            "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
-          },
-          {
-            "path": "argumentFlow[step-10].text",
-            "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
-          },
-          {
-            "path": "argumentFlow[step-10].type",
-            "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "difficulty",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "display.hint",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "display.oneLine",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "display.shortSummary",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "display.title",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "display.whats",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.ahaMoment",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.coreMove",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.coreTension",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.learnerQuestion",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.learningBlocker",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.memoryAnchor",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.reasoningPattern.category",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.reasoningPattern.notes",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.resolution",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.takeaway.text",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "learning.takeaway.type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[0].correction",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[0].misconception",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[1].correction",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[1].misconception",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[2].correction",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "misconceptions[2].misconception",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "prerequisiteKnowledge[0]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "prerequisiteKnowledge[1]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "prerequisiteKnowledge[2]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].answer",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].distractors[0]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].distractors[1]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].distractors[2]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].question",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[0].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[1].answer",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[1].question",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[1].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].answer",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].distractors[0]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].distractors[1]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].distractors[2]",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].question",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "quizSeeds[2].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[0].item",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[0].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[1].item",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[1].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[2].item",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           },
           {
             "path": "visualizableElements[2].type",
             "importsNextDafConclusion": false,
-            "note": "Daf breaks off mid-sentence after the complete word 'הא' (L30); the field's own text either states no conclusion beyond what lines 1-30 establish, or (where it references 7b) only the mechanical fact that Rashi's comment continues there, never importing 7b's actual content or resolving which side of the hutrah/dchuya dispute the final objection favors."
+            "note": "Says nothing about 7b's continuation beyond that the objection continues; no outcome or target asserted."
           }
         ],
         "staleContentSweep": {
           "entries": [
             {
               "category": "stale_original_error",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_speaker_or_attribution",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "contradictory_speaker_attribution",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "old_conclusion_in_secondary_field",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "false_closure",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "next_daf_content_leaked_backward",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "claim_unsupported_by_physical_daf",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_quiz_question_or_answer",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_final_ruling",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_summary",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_learning_field",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_misconception",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_related_sugya_description",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "stale_visualizable_element_prose",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "source_refs_no_longer_supporting_claim",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             },
             {
               "category": "reference_outside_declared_line_range",
-              "found": false
+              "found": false,
+              "note": "Not found on a full sentence-by-sentence read of every field against 7a lines 1-30 and the Hebrew Rashi."
             }
           ]
+        },
+        "continuity": {
+          "continuesFromPreviousAmud": true,
+          "previousAmud": "6b",
+          "startVilnaLine": 20,
+          "endVilnaLine": 24,
+          "justification": "7a line 1 'דכל טומאת מת בציבור רחמנא שרייה' completes Rav Nachman's statement begun on 6b line 23-24 ('ואמר עבדי נמי טמאין דכל'), within the Rav Nachman / Rav Sheshet heter-dechuya dispute of 6b lines 20-24; Rav Sheshet's 'מנא אמינא לה' on line 2 continues that dispute."
         }
       },
-      "certifiedAtCommit": "6b6acbb721146cc9a0eab65db9030aab8cf471fc"
+      "certifiedAtCommit": "11243bcce75d014093cff4d9b03d450b69175143"
     },
     "yoma-007b-s01": {
       "sugyaId": "yoma-007b-s01",

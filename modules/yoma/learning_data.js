@@ -14522,7 +14522,7 @@ const DAF_CONTENT = {
   "7a": {
     canonicalRef: "Yoma 7a",
     daf: "7a",
-    summary: "7a continues the hutrah/dchuya dispute framed on 6b (Rav Nachman: hutrah; Rav Sheshet: dchuya). Rav Sheshet opens with a proof for dchuya from the omer baraita; three further anonymous objections (מיתיבי / ת״ש) then press the same direction, from the meal-offering baraita, the blood-sprinkling rule, and the tzitz atonement list. Rav Nachman answers Rav Sheshet's proof and two of the objections by identifying a distinct technical factor unrelated to hutrah/dchuya, and the anonymous Gemara answers the blood-sprinkling objection the same way, on his behalf. The omer case: there are eating-remnants, a separate concern that always requires purity regardless of hutrah/dchuya. The meal-offering objection: Rav Nachman reassigns each listed sacrifice to a different explaining factor - the par avodah zarah has no fixed time, Aaron's ram is an individual's offering, and the omer lamb has eating-remnants like the first case. The blood-sprinkling ruling: the anonymous Gemara answers that it concerns an individual, not a communal offering. The tzitz objection: Rav Nachman answers that the clause means an individual's offering (a communal one needs no tzitz at all, since impurity is simply permitted for it), or, if it does mean a communal offering, one without a fixed time. The page closes with a new objection from the tzitz's own atonement verse: what sin does it address? Not piggul and not notar, both already excluded by their own pesukim. The Gemara's text breaks off mid-sentence after the complete word 'הא', before naming the remaining sin; Rashi notes the comment is completed on 7b.",
+    summary: "7a opens on the last words of Rav Nachman's statement that the Torah permitted all corpse impurity in the community (line 1). Rav Sheshet then cites a baraita as the source for his own view: if the omer meal-offering became impure in the priest's hand, he says so and another is brought in its place; only if there is no other do they tell him 'be clever and keep silent' (lines 2-6). Rav Nachman replies that he concedes where there are remnants for eating (lines 7-8); Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, so for a meal-offering whose remnants are eaten one seeks to act in purity. An objection (מיתיבי) cites the same rule for the meal-offerings of bulls, rams, and lambs and asks whether these are not the offerings of the festival (lines 8-12). The Gemara answers in Rav Nachman's name ('Rav Nachman would tell you'): the bulls are the bull for idolatry, communal but with no fixed time; the rams are Aaron's ram, which has a fixed time but is an individual's; the lambs are the lamb brought with the omer, where there are remnants for eating (lines 12-17). A second objection cites the rule that impure blood sprinkled unwittingly is accepted and deliberately is not; the Gemara answers that this concerns an individual (lines 17-19). A third challenge (ת״ש) cites the baraita that the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community', and asks why it would be needed if impurity were heter (permitted) in the community (lines 19-23). The Gemara answers for Rav Nachman that 'the tzitz effects acceptance' refers to the individual, or alternatively that for the community it refers to offerings with no fixed time (lines 23-26). A further objection cites 'And Aaron shall bear the iniquity of the holy things': which iniquity does he bear? If the iniquity of piggul, it is already said 'it shall not be accepted'; if the iniquity of notar, it is already said 'it shall not be reckoned' (lines 26-29). The amud ends mid-sentence on the word 'הא' (line 30); the objection continues on the next amud.",
     sugyot: [
       {
         id: "yoma-007a-s01",
@@ -14536,29 +14536,29 @@ const DAF_CONTENT = {
           endVilnaLine: 30
         },
         display: {
-          title: "Rav Sheshet's proof and three anonymous objections press dchuya; Rav Nachman's side answers each; tzitz sin-scope opens",
-          oneLine: "Rav Sheshet's proof and three further anonymous objections press dchuya from four baraitot; Rav Nachman, and for one objection the anonymous Gemara on his behalf, answers each case-by-case; the tzitz's own atonement verse then opens a new objection - which sin does the tzitz bear, if not piggul and not notar - that the daf leaves unresolved, breaking off mid-sentence after the complete word 'הא'.",
-          shortSummary: "Rav Sheshet's proof from the omer baraita: the priest searches for a replacement when possible, suggesting dchuya (prohibition still exists, minimize it). Rav Nachman's answer: the omer has eating-remnants, which is a separate reason to seek purity regardless of the tumas meit rule. Second challenge, an anonymous objection (מיתיבי), from the meal-offering baraita (bulls, rams, sheep): same structure. Rav Nachman assigns each of the three categories to a case outside the true communal-fixed-time class: the par avodah zarah (bull for communal idol worship) has no fixed time; Aaron's ram is an individual's offering; the lamb with the omer has eating-remnants. Third challenge, an anonymous objection (מיתיבי), from the blood-sprinkling ruling: sprinkling impure blood on the altar is accepted beshogeg (unwittingly) but not bmezid (intentionally) - if hutrah, why the distinction? That ruling concerns an individual's offering, not communal - unattributed in the raw text, falling outside the communal hutrah/dchuya dispute either way. Fourth challenge, an anonymous objection (ת״ש), from the tzitz baraita: the frontplate effects acceptance 'whether individual or communal' - if hutrah for the tzibbur, why would the tzitz be needed at all for communal impurity? Rav Nachman answers in two stages: (1) the tzitz clause is about an individual - a communal offering needs no tzitz, since impurity is simply a permission (heter) for it; (2) or, granting it does mean a communal offering, it is limited to offerings without a fixed time. The page closes with a new objection: the tzitz verse says Aaron 'shall bear the sin' of the sacred things - which sin? Not piggul (the Torah already says it 'will not be accepted') and not notar (the Torah already says it 'will not be credited'). The daf's text breaks off mid-sentence after the complete word 'הא', before naming what remains; Rashi notes the comment is completed on 7b.",
-          whats: "The debate continues as a point-by-point contest, continuing the dispute stated on 6b: Rav Nachman holds tumas meit btzibur is hutrah (fully permitted); Rav Sheshet holds it is dchuya (overridden by necessity, minimized wherever possible). Rav Sheshet opens with a proof from the omer baraita; three further anonymous objections then press the same direction, citing baraitot that show the system treats tumas meit as if a prohibition still exists (finding replacements, conditional acceptance, a needed atonement). Rav Nachman's strategy: in each case, identify a technical factor that explains the ruling without conceding dchuya; the anonymous Gemara answers the blood-sprinkling objection the same way, on his behalf. The final objection - from the tzitz baraita - is the most direct challenge, because it explicitly includes 'tzibbur' among the cases the tzitz's acceptance covers; if tumas meit in tzibbur were simply permitted, the tzitz should have nothing to do for it. Rav Nachman answers that the clause either means an individual, or a communal offering without a fixed time. The tzitz-sin-scope objection that follows presses further: the verse frames the tzitz's function as bearing a sin - by elimination, not piggul, not notar - but the daf ends before the Gemara says what sin remains or what that implies for hutrah versus dchuya.",
-          hint: "If every objection on this daf is answered, why does the sugya still end on an open, unresolved challenge instead of a resolution?"
+          title: "Rav Sheshet's omer proof, the objections raised against Rav Nachman's view that corpse impurity is permitted in the community, and an unfinished objection from 'And Aaron shall bear'",
+          oneLine: "Rav Sheshet cites the omer baraita for his view; Rav Nachman concedes where there are remnants for eating, and the Gemara answers the meal-offering, blood-sprinkling, and tzitz baraitot on his behalf by case distinctions; a further objection, whose target the amud does not state, cites 'And Aaron shall bear the iniquity of the holy things', excludes piggul and notar and breaks off mid-sentence at 'הא'.",
+          shortSummary: "Rav Sheshet's source: if the omer meal-offering became impure, the priest says so and another is brought in its place; only if there is no other is he told 'be clever and keep silent'. Rav Nachman: I concede where there are remnants for eating (Rashi: a communal offering brought in impurity is still not eaten in impurity). Objection (מיתיבי): the same rule is taught for the meal-offerings of bulls, rams, and lambs - are these not those of the festival? Answered in Rav Nachman's name: the bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, but an individual's), and the lamb with the omer (remnants for eating). Objection: impure blood sprinkled unwittingly is accepted, deliberately it is not. Answer: that baraita concerns an individual. Challenge (ת״ש): the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community' - if impurity is heter in the community, why does it need acceptance? Answered in Rav Nachman's name: the tzitz clause refers to the individual; or, for the community, to offerings with no fixed time. A further objection (מיתיבי), whose target this amud does not state: 'And Aaron shall bear the iniquity of the holy things' - which iniquity does he bear? Not piggul ('it shall not be accepted' is already said), not notar ('it shall not be reckoned' is already said). The text breaks off mid-sentence at 'הא'; the objection continues on the next amud, and its target and outcome are not stated here.",
+          whats: "Most of the amud is a series of challenges to the view, completed on line 1 and called 'heter' on line 23, that corpse impurity in the community is permitted. Rav Sheshet cites the omer baraita (another is brought in its place), and Rav Nachman concedes cases where there are remnants for eating. The Gemara then raises baraitot on the meal-offerings of bulls, rams, and lambs, on impure blood sprinkled deliberately, and on the tzitz effecting acceptance 'for the community'; each is answered on Rav Nachman's behalf by identifying its case as one with no fixed time, an individual's offering, or one with remnants for eating. Rashi frames what the objections aim to show as dechuya: impurity in the community is only overridden. A further objection, whose target the amud does not state, cites 'And Aaron shall bear the iniquity of the holy things', asks which iniquity he bears, excludes piggul and notar, and is cut off mid-sentence at the end of the amud.",
+          hint: "Which feature of each case - no fixed time, an individual's offering, or remnants for eating - is used to answer each baraita cited against Rav Nachman?"
         },
         learning: {
-          learnerQuestion: "Rav Sheshet's proof, plus three further anonymous objections, all press dchuya. Every one is answered - three times by Rav Nachman himself, once by the anonymous Gemara on his behalf. Who is winning this debate?",
-          coreTension: "Rav Sheshet's proof and the anonymous objections that follow it all point the same direction: the system treats tumas meit in tzibbur as a prohibited act that must be minimized wherever possible, not simply ignored. Rav Nachman's answers are individually valid but each one narrows what his hutrah position still covers - he concedes cases where purity is required for unrelated reasons (eating-remnants), cases that are not really communal (individual offerings), and cases that are not really fixed-time. The question is whether the combination of concessions still leaves a coherent hutrah position, or amounts in practice to dchuya.",
-          coreMove: "Track the three grounds used on Rav Nachman's side to push each challenge outside the disputed class: (1) eating-remnants (the omer, and the omer's lamb in the meal-offering baraita) - purity is required, but for a reason unrelated to hutrah/dchuya. (2) individual offerings (Aaron's ram, answered by Rav Nachman himself; the blood-sprinkling baraita, answered by the anonymous Gemara on his behalf) - these fall outside the communal hutrah/dchuya dispute entirely, proving nothing either way. (3) communal offerings without a fixed time (the par avodah zarah; the tzitz's residual case) - the tzitz may still be needed for them. After all four challenges are answered, hutrah applies, in Rav Nachman's account, only to: true communal offerings with a fixed time, where there are no eating-remnants.",
-          resolution: "The debate is unresolved on this daf. A new objection opens from the tzitz's own atonement verse: 'Aaron shall bear the sin of the sacred things.' Which sin does the tzitz address? Not piggul - already excluded by its own pasuk ('it will not be accepted'). Not notar - already excluded by its own pasuk ('it will not be credited'). By elimination the Gemara appears to be narrowing toward tumah, but the text breaks off mid-sentence after the complete word 'הא', before saying so, and Rashi notes explicitly that this comment is completed on 7b. What the answer implies for hutrah versus dchuya is not stated here.",
+          learnerQuestion: "Each baraita cited against Rav Nachman seems to show that impurity in the community is avoided when possible. What case distinction answers each one, and where does the amud break off?",
+          coreTension: "Line 1 has the Torah permitting corpse impurity in the community, and line 23 calls that view heter. Yet several baraitot treat impurity as something to avoid: another omer or meal-offering is brought in its place, impure blood sprinkled deliberately is not accepted, and the tzitz must effect acceptance even 'for the community'. Rashi reads these as pointing to dechuya, that impurity in the community is only overridden. The question is whether each baraita can be placed outside the case Rav Nachman's view covers.",
+          coreMove: "The answers on Rav Nachman's side use three distinctions: (1) remnants for eating - Rav Nachman himself concedes these (line 7), and the Gemara applies it to the lamb brought with the omer; Rashi explains that a communal offering brought in impurity is still not eaten in impurity. (2) an individual's offering - Aaron's ram, the blood-sprinkling baraita, and the first answer to the tzitz baraita. (3) no fixed time - the bull for idolatry, and the alternative answer to the tzitz baraita.",
+          resolution: "Not resolved on this amud. A further objection cites 'And Aaron shall bear the iniquity of the holy things' and asks which iniquity is meant: not piggul, since 'it shall not be accepted' is already said, and not notar, since 'it shall not be reckoned' is already said. The text breaks off mid-sentence at 'הא' (line 30); the objection continues on the next amud.",
           takeaway: {
-            type: "logical_principle",
-            text: "A position can answer every individual objection and still look strained for it: each answer given on Rav Nachman's behalf to the four dchuya challenges is textually defensible, but stacking four separate reclassifications to preserve one ruling is itself evidence worth weighing - and the sugya does not let Rav Nachman close the case before raising one more open challenge."
+            type: "open_question",
+            text: "On this amud each baraita cited against Rav Nachman is answered by naming a feature of its case: the bull for idolatry has no fixed time, Aaron's ram and the blood-sprinkling baraita concern an individual, the omer and its lamb have remnants for eating, and the tzitz clause refers to an individual or to communal offerings with no fixed time. A further objection from 'And Aaron shall bear the iniquity of the holy things' excludes piggul and notar and breaks off at 'הא'; its target and outcome are not stated on this amud."
           },
           reasoningPattern: {
             id: "defense-by-repeated-reclassification",
             category: "dialectical",
-            notes: "After each dchuya challenge - Rav Sheshet's opening proof and the three anonymous objections - the hutrah side narrows which cases still count as a genuine test of hutrah, until only true communal fixed-time offerings with no eating-remnants remain covered. Whether such a case is common in practice, and whether the final, unresolved tzitz-atonement objection undoes even that narrow residue, are the questions the sugya leaves open into 7b."
+            notes: "Each challenge to Rav Nachman is met by identifying the baraita's case with a specific offering or category (the bull for idolatry, Aaron's ram, the lamb with the omer, an individual's offering, offerings with no fixed time) rather than by disputing the baraita's ruling. The amud ends while a further objection, from 'And Aaron shall bear the iniquity of the holy things', is still in progress; its target and outcome are not on this amud."
           },
-          ahaMoment: "Rav Nachman's answer to the meal-offering baraita is the most instructive: he disaggregates 'bulls, rams, sheep' into three completely different sacrificial categories - par avodah zarah, Aaron's ram, and the omer lamb - each of which falls outside the true communal-fixed-time class for a different reason. This is not evasion; it is precise taxonomic work showing the baraita was never describing the case hutrah and dchuya actually dispute.",
-          learningBlocker: "Students may think that because Rav Nachman keeps having to answer new challenges, his answers are gradually conceding ground to dchuya. Rav Nachman genuinely is being challenged - four real proofs and objections are raised against him - but each answer is a successful defense that keeps hutrah intact for the true case, not a concession that dchuya is correct.",
-          memoryAnchor: "Nachman = hutrah, Sheshet = dchuya (from 6b). One proof, three anonymous objections, four answers: (1) omer - eating-remnants, unrelated to hutrah/dchuya. (2) par/ram/lamb - no fixed time, individual, and eating-remnants respectively, none a genuine test case. (3) blood shogeg/mezid - about an individual. (4) tzitz lists tzibbur - Nachman answers it means an individual, or (if communal) only offerings without a fixed time. New objection: tzitz 'bears a sin' - not piggul, not notar - daf ends before naming what remains; continues on 7b."
+          ahaMoment: "The baraita's 'bulls, rams, and lambs' is not read as one group: the Gemara, answering for Rav Nachman, assigns each word to a different offering - the bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, but an individual's), and the lamb brought with the omer (remnants for eating) - so that none is the festival offering the objection assumed (lines 11-17).",
+          learningBlocker: "Rav Nachman's own word on line 7 is 'I concede' (מודינא), while the answers to the meal-offering and tzitz baraitot are introduced as 'Rav Nachman would tell you' (אמר לך רב נחמן), the Gemara answering on his behalf, and the answer to the blood baraita is unattributed. Students may treat all the answers as his own statements, or read the concession as giving up his view; on the page it is limited to cases where there are remnants for eating.",
+          memoryAnchor: "Line 1: the Torah permitted corpse impurity in the community (Rav Nachman). Rav Sheshet: omer - another is brought. Rav Nachman: I concede where remnants are eaten. Bulls/rams/lambs = idolatry bull (no fixed time), Aaron's ram (individual), omer lamb (remnants). Blood sprinkled deliberately = individual. Tzitz 'for the community' = individual, or communal with no fixed time. Last: which iniquity does Aaron bear? Not piggul, not notar - 'הא', continued on the next amud."
         },
         lines: [
           { id: "yoma-007a-l01", kind: "gemara", he: "דְּכֹל טוּמְאַת מֵת בְּצִיבּוּר רַחֲמָנָא שַׁרְיַיהּ.",
@@ -14599,150 +14599,153 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "proof",
-            label: "Rav Sheshet: omer baraita proves dchuya",
+            label: "Rav Sheshet cites the omer baraita for his view",
             speaker: "Rav Sheshet",
-            text: "A baraita: if the omer meal-offering became impure while being sacrificed, the priest says so and a replacement is brought. Only if there is no replacement do they say 'be shrewd and keep silent.' This shows that when purity is possible, it is preferred - proving dchuya (the prohibition still operates and is minimized).",
+            text: "Rav Sheshet: 'From where do I say it? As it is taught': one who was offering the omer meal-offering and it became impure in his hand says so, and another is brought in its place; if there is only that one, they tell him 'be clever and keep silent'. His point: 'in any case it teaches, he says so and another is brought in its place.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l02",
                 vilnaLine: 2,
-                note: "Rav Sheshet's proof from the omer baraita"
+                note: "Rav Sheshet's source, the omer baraita"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007a-l06",
+                vilnaLine: 6,
+                note: "Rav Sheshet's inference from the baraita"
               }
             ]
           },
           {
             id: "step-02",
-            type: "rejection",
-            label: "Rav Nachman: omer case is eating-remnants, not the hutrah/dchuya question",
+            type: "distinction",
+            label: "Rav Nachman: I concede where there are remnants for eating",
             speaker: "Rav Nachman",
-            text: "'I concede where there are leftover portions to eat.' The omer's leftover minhah must be eaten by the priests, and remainders must be eaten in purity regardless of the tumas meit question - so seeking a replacement here proves nothing about hutrah or dchuya either way.",
+            text: "Rav Nachman: 'I concede where there are remnants for eating.' Rashi: even though a communal offering is brought in impurity, it is not eaten in impurity; with a meal-offering from which a handful is taken, one seeks to act in purity so that the remnants can be eaten.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l06",
                 vilnaLine: 7,
-                note: "Rav Nachman's concession, limited to this specific baraita"
+                note: "Rav Nachman's concession"
               }
             ]
           },
           {
             id: "step-03",
-            type: "proof",
-            label: "Anonymous objection: meal-offering of bulls/rams/sheep proves dchuya",
+            type: "objection",
+            label: "Objection: the meal-offerings of bulls, rams, and lambs",
             speaker: "Gemara",
-            text: "A second baraita: if the meal-offering accompanying bulls, rams, or sheep became impure, the same rule applies - bring a replacement if available.",
+            text: "An objection (מיתיבי): if he was offering the meal-offering of bulls, rams, and lambs and it became impure in his hand, he says so and another is brought in its place; if there is only that one, 'be clever and keep silent'. Are these not the bulls, rams, and lambs of the festival? Rashi: those are communal offerings with a fixed time, and the libation meal-offering overrides impurity, yet another is brought - so impurity is dechuya in the community.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l08",
                 vilnaLine: 8,
-                note: "Anonymous objection (מיתיבי) from the meal-offering baraita, continuing the dchuya challenge"
+                note: "The meal-offering baraita"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007a-l11",
+                vilnaLine: 11,
+                note: "'Are these not those of the festival?'"
               }
             ]
           },
           {
             id: "step-04",
-            type: "rejection",
-            label: "Rav Nachman disaggregates bulls/rams/sheep into three non-qualifying cases",
-            speaker: "Rav Nachman",
-            text: "Bulls = the par avodah zarah (the communal idol-worship atonement offering), which has no fixed time, so seeking a replacement is unremarkable. Rams = Aaron's own ram on Yom Kippur, an individual's offering, not communal. Sheep = specifically the lamb accompanying the omer (not the general libation-minchah of a sheep-offering, which is entirely burned with no remainder to require this distinction) - the omer's own minchah has eating-remnants. None of these is a true communal-fixed-time offering without eating-remnants.",
+            type: "answer",
+            label: "Answered for Rav Nachman: bulls, rams, and lambs are three other offerings",
+            speaker: "Gemara (in Rav Nachman's name)",
+            text: "'Rav Nachman would tell you': no. The bulls are the bull for idolatry: even though it is communal, since it has no fixed time, we seek another. The rams are Aaron's ram: even though it has a fixed time, since it is an individual's, we seek another. The lambs are the lamb brought with the omer, where there are remnants for eating. Rashi: Aaron's ram is that of Yom Kippur, and the meal-offering meant with the lambs is the omer offering itself, whose remnants are eaten, not the libation meal-offering, which is wholly burned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l12",
                 vilnaLine: 12,
-                note: "Rav Nachman's taxonomic disaggregation of the three cases"
+                note: "The answer given in Rav Nachman's name"
               }
             ]
           },
           {
             id: "step-05",
-            type: "proof",
-            label: "Anonymous objection: blood-sprinkling ruling proves dchuya",
+            type: "objection",
+            label: "Objection: impure blood sprinkled deliberately is not accepted",
             speaker: "Gemara",
-            text: "A third proof: blood that became impure and was sprinkled - if done beshogeg (unwittingly), the service is accepted; if bmezid (intentionally), it is not accepted. If hutrah, why would intentional sprinkling of impure blood not be accepted?",
+            text: "An objection (מיתיבי): blood that became impure and he sprinkled it - unwittingly, it is accepted; deliberately, it is not accepted. Rashi: although the tzitz effects acceptance, the Sages penalized him so that the meat is not eaten, though the owners have atonement; and from this we learn that impurity is not heter.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l17",
                 vilnaLine: 17,
-                note: "Anonymous objection (מיתיבי) from the blood-sprinkling baraita"
+                note: "The blood-sprinkling baraita"
               }
             ]
           },
           {
             id: "step-06",
-            type: "rejection",
-            label: "Anonymous answer: the blood-sprinkling baraita concerns an individual",
+            type: "answer",
+            label: "Answer: that baraita concerns an individual",
             speaker: "Gemara",
-            text: "That baraita was taught only about an individual's offering, which falls outside the communal hutrah/dchuya dispute entirely. It says nothing about the communal case.",
+            text: "'When that is taught, it concerns an individual.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l17",
                 vilnaLine: 18,
-                note: "The Gemara's answer to the blood-sprinkling proof; unattributed in the raw text"
+                note: "Unattributed answer to the blood-sprinkling baraita"
               }
             ]
           },
           {
             id: "step-07",
-            type: "proof",
-            label: "Anonymous objection: tzitz baraita explicitly includes tzibbur",
+            type: "objection",
+            label: "Challenge: the tzitz effects acceptance 'for the community'",
             speaker: "Gemara",
-            text: "A fourth proof: the tzitz effects acceptance 'for blood, flesh, and fat that became impure - whether unwittingly or intentionally, whether under compulsion or willfully, whether for an individual or a communal offering.' If tumas meit in tzibbur were simply permitted, the tzitz would have nothing to do for communal impurity - why is it listed?",
+            text: "'Come and hear': on what does the tzitz effect acceptance? On blood, flesh, and fat that became impure, whether unwittingly or deliberately, whether under duress or willingly, whether for an individual or for the community. 'And if you think impurity is heter in the community, why does it need to effect acceptance?'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l19",
                 vilnaLine: 19,
-                note: "Anonymous objection (ת״ש) from the tzitz baraita; the strongest challenge on the daf"
+                note: "The tzitz baraita and the challenge (ת״ש)"
               }
             ]
           },
           {
             id: "step-08",
-            type: "rejection",
-            label: "Rav Nachman answers in two stages: an individual's offering, or non-fixed-time communal",
-            speaker: "Rav Nachman",
-            text: "Two answers: (1) When the baraita teaches that the tzitz effects acceptance, it is teaching this about an individual's offering; a communal offering is fit even without the tzitz, simply because impurity is a permission (heter) for it. (2) Or, granting that the baraita does mean a communal offering, it is limited to offerings without a fixed time, for which hutrah's rationale does not apply.",
+            type: "answer",
+            label: "Answered for Rav Nachman: the individual, or communal offerings with no fixed time",
+            speaker: "Gemara (in Rav Nachman's name)",
+            text: "'Rav Nachman would tell you': when it teaches 'the tzitz effects acceptance', that refers to the individual. Alternatively: even say it refers to the community, it speaks of those offerings that have no fixed time. Rashi: in the first answer, the community clause teaches only that the communal offering is valid, not through the tzitz but because impurity is heter for it; in the second, for offerings with no fixed time impurity is not overridden, so the tzitz effects acceptance for them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l23",
                 vilnaLine: 23,
-                note: "Rav Nachman's two-pronged answer to the tzitz proof"
+                note: "The two answers to the tzitz challenge"
               }
             ]
           },
           {
             id: "step-09",
             type: "objection",
-            label: "New objection: which sin does the tzitz atone for?",
+            label: "Objection: which iniquity does Aaron bear? Not piggul, not notar",
             speaker: "Gemara",
-            text: "An objection is raised from the tzitz's own verse: 'Aaron shall bear the sin of the sacred things' (Exodus 28:38). Which sin can this mean? Not piggul - the Torah already states a piggul offering 'will not be accepted.' Not notar - the Torah already states notar 'will not be credited.'",
+            text: "An objection (מיתיבי) cites: 'And Aaron shall bear the iniquity of the holy things' - which iniquity does he bear? If the iniquity of piggul, it is already said 'it shall not be accepted'; if the iniquity of notar, it is already said 'it shall not be reckoned'. The text then breaks off mid-sentence at 'הא' (line 30); the objection continues on the next amud. Rashi explains piggul here as an intention of 'outside its place' and notar as an intention, at slaughter, to eat it outside its time.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l26",
                 vilnaLine: 26,
-                note: "Objection opened from the tzitz's atonement verse"
-              }
-            ]
-          },
-          {
-            id: "step-10",
-            type: "question",
-            label: "By elimination the candidate is tumah - but the daf ends before the Gemara says so",
-            speaker: "Gemara",
-            text: "Having excluded piggul and notar, the only sin left unaddressed is tumah - but the Gemara's own text breaks off mid-sentence after the complete word 'הא' ('Hence...'), leaving the clause unfinished. Rashi notes explicitly that the comment is completed on 7b. What this implies for the hutrah/dchuya dispute is not stated on this daf.",
-            sourceRefs: [
+                note: "The objection from the verse"
+              },
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l30",
                 vilnaLine: 30,
-                note: "The daf's physical cutoff; Rashi: 'the comment is completed on 7b'"
+                note: "The amud ends mid-sentence at 'הא'"
               }
             ]
           }
@@ -14757,63 +14760,63 @@ const DAF_CONTENT = {
           "yoma-006b-s02"
         ],
         prerequisiteKnowledge: [
-          "What makes an offering 'communal' and what makes it 'fixed time'",
-          "The tzitz's atonement function and its limits",
-          "The logical structure of elimination arguments: if not X and not Y, then Z"
+          "Background only (previous amud): Rav Nachman and Rav Sheshet dispute whether corpse impurity in the community is permitted (hutrah) or only overridden (dchuya); line 1 here completes Rav Nachman's statement.",
+          "What makes an offering communal or an individual's, and what it means for an offering to have a fixed time",
+          "The tzitz (frontplate) and the idea that it effects acceptance for offerings that became impure"
         ],
         misconceptions: [
           {
-            misconception: "Rav Nachman is losing this debate - each answer is a step toward conceding dchuya.",
-            correction: "Rav Nachman holds hutrah (per the dispute stated on 6b) and Rav Sheshet holds dchuya; Rav Sheshet opens the challenge with the omer baraita, and three further anonymous objections continue pressing the same direction. Rav Nachman's answers narrow the scope of what still counts as a genuine test of hutrah, but each one is a defense of his position, not a concession to dchuya."
+            misconception: "Every answer on this amud is Rav Nachman's own statement.",
+            correction: "Only line 7 ('I concede where there are remnants for eating') is introduced as Rav Nachman's own statement (אמר רב נחמן). The answers to the meal-offering and tzitz baraitot are introduced as 'Rav Nachman would tell you' (אמר לך רב נחמן), the Gemara answering on his behalf, and the answer to the blood-sprinkling baraita is unattributed."
           },
           {
-            misconception: "The 'be shrewd and keep silent' instruction supports hutrah, since the impure offering can proceed.",
-            correction: "Rav Sheshet uses it to argue for dchuya: the priest is told to seek a replacement first. Only when no replacement exists does the impure offering proceed. This is exactly the structure of dchuya: minimize where possible."
+            misconception: "Rav Sheshet's proof rests on the instruction 'be clever and keep silent'.",
+            correction: "Rav Sheshet cites the clause 'he says so and another is brought in its place' (line 6, קתני מיהת). 'Be clever and keep silent' applies only when there is no other offering."
           },
           {
-            misconception: "The daf concludes that the tzitz atones only for tumah.",
-            correction: "The Gemara narrows the possibilities by elimination - piggul and notar are both excluded by their own pesukim - but the daf's text breaks off mid-sentence after the complete word 'הא', before stating which sin remains. Rashi notes this comment is completed on 7b."
+            misconception: "The amud concludes which iniquity Aaron bears in 'And Aaron shall bear the iniquity of the holy things'.",
+            correction: "The objection excludes piggul ('it shall not be accepted') and notar ('it shall not be reckoned') and breaks off mid-sentence at 'הא' at the end of the amud; what it says next, and whom it is directed against, is not on this amud. Rashi reads the question as asking for which sin the tzitz effects acceptance."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
             type: "contrast",
-            item: "Four-round debate diagram: each row shows the proof or objection (Rav Sheshet's first, then three anonymous), the claimed implication (dchuya), and Rav Nachman's specific answer"
+            item: "Table of each baraita cited against Rav Nachman (omer; meal-offerings of bulls, rams, and lambs; impure blood sprinkled; tzitz 'for the community') beside the answer given (remnants for eating; no fixed time, individual, remnants; individual; individual or no fixed time)"
           },
           {
             type: "sequence",
-            item: "Rav Nachman's disaggregation of 'bulls, rams, sheep' into three cases: par avodah zarah (no fixed time), Aaron's ram (individual), omer lamb (eating-remnants) - showing why none qualifies as a true communal-fixed-time offering"
+            item: "The answer in Rav Nachman's name splitting 'bulls, rams, and lambs' into three offerings: the bull for idolatry (no fixed time), Aaron's ram (individual), the lamb with the omer (remnants for eating)"
           },
           {
             type: "text",
-            item: "The tzitz verse (Exodus 28:38) 'And Aaron shall bear the sin of the sacred things' with annotations showing which sins are excluded (piggul - lo yeiratzeh, notar - lo yechashev) and that the daf ends before naming what remains"
+            item: "The verse 'And Aaron shall bear the iniquity of the holy things' with the two exclusions on this amud (piggul - 'it shall not be accepted'; notar - 'it shall not be reckoned') and a marker that the text breaks off at 'הא'"
           }
         ],
         quizSeeds: [
           {
             type: "multiple_choice",
-            question: "Why does Rav Nachman concede that the omer offering must be performed in purity, without that concession counting against his hutrah position?",
-            answer: "The omer has eating-remnants (the leftover minhah is eaten by priests). The requirement for purity derives from the obligation to eat the remnants in purity - not from the tumas meit rule for communal service.",
+            question: "Rav Nachman concedes a case in which another offering is brought. What condition does he state for this concession?",
+            answer: "'Where there are remnants for eating' (line 7). Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, so for a meal-offering whose remnants are eaten one seeks to act in purity.",
             distractors: [
-              "The omer is an individual's offering, so the communal rule never applies to it",
-              "The omer has no fixed time, so it is not covered by hutrah",
-              "The omer is performed before the opening of the Temple service"
+              "Where the offering is an individual's",
+              "Where the offering has no fixed time",
+              "Where the priest himself is impure"
             ]
           },
           {
             type: "short_answer",
-            question: "What three cases does Rav Nachman identify when he disaggregates 'bulls, rams, and sheep' in the meal-offering baraita?",
-            answer: "Bulls = par avodah zarah (a communal offering, but since it lacks a fixed time, seeking a pure replacement is unremarkable and doesn't test the rule governing fixed-time communal offerings). Rams = Aaron's ram on Yom Kippur (an individual's offering, not communal). Sheep = the lamb accompanying the omer (has eating-remnants, so purity is required for that reason)."
+            question: "In the answer given on Rav Nachman's behalf, which three offerings are the 'bulls, rams, and lambs' of the meal-offering baraita, and why does each not count against him?",
+            answer: "Bulls = the bull for idolatry: communal, but it has no fixed time, so another is sought. Rams = Aaron's ram: it has a fixed time, but it is an individual's (Rashi: the ram of Yom Kippur). Lambs = the lamb that comes with the omer, where there are remnants for eating (Rashi: the meal-offering meant is the omer offering itself, whose remnants are eaten, not the wholly burned libation meal-offering)."
           },
           {
             type: "multiple_choice",
-            question: "The Gemara's final objection on 7a argues from the tzitz's own atonement verse. What two sins does it rule out by elimination, and why doesn't the daf name which sin remains?",
-            answer: "Piggul is ruled out because the Torah already says a piggul offering 'will not be accepted'; notar is ruled out because the Torah already says notar 'will not be credited.' The Gemara's text breaks off mid-sentence after the complete word 'הא', before naming the remaining sin - Rashi notes the comment is completed on 7b.",
+            question: "The objection from 'And Aaron shall bear the iniquity of the holy things' asks which iniquity is meant. Which two does it exclude on this amud, and on what basis?",
+            answer: "Piggul, since it is already said 'it shall not be accepted'; and notar, since it is already said 'it shall not be reckoned'. Rashi explains piggul as an intention of 'outside its place' and notar as an intention, at slaughter, to eat it outside its time. The text then breaks off at 'הא'; the rest is on the next amud.",
             distractors: [
-              "The verse names tumah explicitly, so nothing needs to be ruled out",
-              "A gezerah shavah links the tzitz verse directly to a tumah verse on this daf",
-              "The daf states the conclusion, but only in Rav Nachman's name"
+              "Impurity and notar, both from 'it shall not be reckoned'",
+              "Piggul and impurity, from the tzitz baraita",
+              "None; the verse names the iniquity explicitly"
             ]
           }
         ],
@@ -14821,8 +14824,8 @@ const DAF_CONTENT = {
         difficulty: "advanced",
         alternateAngles: [
           {
-            angle: "Cumulative concessions and the erosion of hutrah",
-            text: "Tracking the answers given on Rav Nachman's behalf reveals how sharply he delimits which cases genuinely test hutrah: only true communal sacrifices with a fixed time and no eating-remnants. That class is not marginal - the tamid and the festival musafim sit squarely inside it, and line 11's מאי לאו … דחג assumes as much. The angle worth pressing is not whether the class is empty, but whether needing four separate reclassifications to keep the disputed baraitot out of it is itself a strain on the position."
+            angle: "Reading the objections through Rashi",
+            text: "Rashi states what each objection is meant to show: on the meal-offering baraita, 'so it is dechuya in the community'; on the blood and tzitz baraitot, that impurity is not heter."
           }
         ],
         topicTags: [
@@ -14848,27 +14851,27 @@ const DAF_CONTENT = {
       {
         he: "פַּר עֲבוֹדָה זָרָה",
         translit: "Par avodah zarah",
-        en: "The bull offered when the entire community unwittingly commits idol worship (Numbers 15:22-26, Shelach Lecha), as Rashi cites here - distinct from par he'elem davar (Leviticus 4, the bull for a mistaken communal halachic ruling, subject of tractate Horayot). A communal offering but with no fixed time - brought only when the specific sin occurs. Rav Nachman cites its lack of a fixed time to explain why seeking a pure replacement is unremarkable here, so this case does not test the hutrah/dchuya question either way."
+        en: "The bull brought for idolatry. In the answer given on Rav Nachman's behalf it is the 'bulls' of the meal-offering baraita: a communal offering with no fixed time, so another is sought. Rashi: it is a communal burnt-offering that requires libations, in parashat Shelach Lecha."
       },
       {
         he: "צִיץ",
         translit: "Tzitz",
-        en: "The golden frontplate worn by the Kohen Gadol, inscribed with the divine name. It effects acceptance for offerings that became impure. A closing objection on 7a argues by elimination that it cannot atone for piggul or notar (both excluded by their own pesukim); the daf's text breaks off before naming which sin remains, and Rashi notes the comment is completed on 7b."
+        en: "The frontplate. The baraita on this amud states that it effects acceptance for blood, flesh, and fat that became impure, whether for an individual or for the community. A further objection asks which iniquity Aaron bears in 'And Aaron shall bear the iniquity of the holy things' (Rashi: which sin the tzitz effects acceptance for) and breaks off at the end of the amud."
       },
       {
         he: "פִּגּוּל",
         translit: "Piggul",
-        en: "An offering disqualified for a reason the Gemara treats as already fully excluded by its own verse: 'lo yeiratzeh' (it will not be accepted). Because the Torah has already foreclosed acceptance for this reason, the tzitz - whose function is to effect acceptance - cannot be operating on piggul, so piggul cannot be the sin the tzitz addresses."
+        en: "An offering disqualified by improper intention; Rashi here: an intention of 'outside its place' (מחשבת חוץ למקומו). The objection on lines 26-29 excludes it as the iniquity Aaron bears ('which iniquity does he bear'; Rashi: which sin the tzitz effects acceptance for), since it is already said 'it shall not be accepted'."
       },
       {
         he: "נוֹתָר",
         translit: "Notar",
-        en: "Meat of an offering left after the permitted eating time. The Torah declares 'it will not be credited' (lo yechashev) - so the tzitz cannot remedy this disqualification either."
+        en: "Literally 'left over'; Rashi here: the intention, at slaughter, to eat it outside its time. The objection on lines 26-29 excludes it as the iniquity Aaron bears ('which iniquity does he bear'; Rashi: which sin the tzitz effects acceptance for), since it is already said 'it shall not be reckoned'."
       },
       {
         he: "הֱוֵי פִּקֵּחַ וּשְׁתוֹק",
         translit: "Hevei pikeach ushtok",
-        en: "Be shrewd and keep silent. The pragmatic instruction to proceed with an impure offering when no replacement is available, without announcing the impurity. Rav Sheshet cites the existence of this instruction as proof of dchuya: the default is to seek a replacement, so the prohibition remains operative."
+        en: "Be clever and keep silent. The baraita's instruction when there is no other omer or meal-offering (Rashi: none was found prepared). Rav Sheshet's proof rests on the preceding clause, that otherwise another is brought in its place."
       }
     ],
     rashiLines: [
