@@ -16367,7 +16367,7 @@ const DAF_CONTENT = {
         daf: "7b",
         vilnaLine: 18,
         he: "אחד",
-        en: "'One' - the word is cut off here; the tzitz bears only a single inscribed mention of God's name, the premise opening the kal v'chomer argument to tefillin that continues on 8a.",
+        en: "'One' - the comment breaks off here at the end of the amud and continues on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
