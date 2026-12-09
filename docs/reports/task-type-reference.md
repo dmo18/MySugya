@@ -147,11 +147,29 @@ Regenerate learning_data.js/coverage.json from unchanged sources (e.g. after a g
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: n/a
-- allowed files: modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:offline:yoma
 - stop conditions:
   - regeneration output differs in unexpected sections
+
+## generator-fix
+
+Fix to a module generator or its validator (modules/<module>/scripts/*.py) together with the regenerated learning_data.js/coverage.json it produces. Sources (learning JSON, talmuddev, daftexts, source_store.js, literal_en) stay forbidden, and check:generated proves the outputs equal regeneration from those unchanged sources. One PR, one VERSION bump.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: yes
+- max batch: n/a
+- allowed files: modules/<module>/scripts/*.py, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:offline:yoma
+- stop conditions:
+  - regeneration changes anything the generator fix does not explain
+  - a source file would need to change
+  - any existing gate would be weakened
 
 ## glossary-edit
 
@@ -219,7 +237,7 @@ en_lit literal-translation fetch/injection work (assets/literal_en + regeneratio
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: 1
-- allowed files: modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
 - mutable JSON paths: <literal_en per-daf JSON>
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:literal:yoma, validate:offline:yoma

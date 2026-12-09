@@ -569,6 +569,7 @@
         "modules/<module>/learning_data.js",
         "modules/<module>/coverage.json",
         "VERSION",
+        "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
         ".worker-manifest.json"
@@ -754,6 +755,7 @@
         "modules/<module>/learning_data.js",
         "modules/<module>/coverage.json",
         "VERSION",
+        "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
         ".worker-manifest.json"
@@ -764,8 +766,7 @@
         "scripts/*",
         "modules/yoma/scripts/*",
         ".github/workflows/*",
-        "githooks/*",
-        "docs/*"
+        "githooks/*"
       ],
       "allowlistPolicy": "forbidden",
       "structurePolicy": "forbidden",
@@ -783,6 +784,52 @@
       ],
       "escalationTriggers": [
         "regeneration output differs in unexpected sections"
+      ],
+      "sourcesMustBeUnchanged": true
+    },
+    "generator-fix": {
+      "description": "Fix to a module generator or its validator (modules/<module>/scripts/*.py) together with the regenerated learning_data.js/coverage.json it produces. Sources (learning JSON, talmuddev, daftexts, source_store.js, literal_en) stay forbidden, and check:generated proves the outputs equal regeneration from those unchanged sources. One PR, one VERSION bump.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": false,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/scripts/*.py",
+        "modules/<module>/learning_data.js",
+        "modules/<module>/coverage.json",
+        "VERSION",
+        "docs/rashi-audit-backlog.md",
+        "package.json",
+        "package-lock.json",
+        ".worker-manifest.json"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "githooks/*",
+        "scripts/*",
+        "modules/yoma/assets/*",
+        "modules/yoma/source_store.js"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "forbidden",
+      "mechanicalTier": true,
+      "requiredValidators": [
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "cd modules/yoma && python3 scripts/build_learning_data.py",
+        "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm test"
+      ],
+      "escalationTriggers": [
+        "regeneration changes anything the generator fix does not explain",
+        "a source file would need to change",
+        "any existing gate would be weakened"
       ],
       "sourcesMustBeUnchanged": true
     },
