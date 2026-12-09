@@ -12519,7 +12519,7 @@ const DAF_CONTENT = {
             vilna_line: 33, en: "The Gemara wonders: For what purpose would the <i>baraita</i> come to teach the duration of <b>their impurity?</b> The Torah <b>explicitly writes</b> the durations of <b>their</b> impurity. <b>This,</b> one impure with impurity imparted by a corpse, has <b>impurity of seven</b> days <b>written in his</b> regard; <b>and</b> similarly, <b>that,</b> one who is impure because he had relations with a menstruating woman, has <b>impurity of seven</b> days <b>written in his</b> regard. There is no need for the <i>baraita</i> to derive a matter explicitly written in the Torah from another matter explicitly written in the Torah.", en_lit: "their impurity? explicitly writes their This, impurity of seven written in his and that, impurity of seven written in his",
             sefaria_ref: "Yoma.6a.15", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-006a-l35", kind: "gemara", he: "אֶלָּא",
-            vilna_line: 35, en: "", en_lit: "Rather, it not to their immersion,",
+            vilna_line: 35, en: "", en_lit: "",
             sefaria_ref: "Yoma.6b.1", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
@@ -13974,7 +13974,7 @@ const DAF_CONTENT = {
             vilna_line: 22, en: "<b>Some say</b> that the dispute is slightly different: <b>Even</b> in a case <b>where there are</b> both <b>ritually pure and ritually impure</b> priests in <b>that patrilineal family, Rav Naḥman disagreed</b> with Rav Sheshet <b>and said</b> that the priests serve <b>even</b> when they are <b>impure,</b>", en_lit: "Some say Even where there are ritually pure and ritually impure that patrilineal family, Rav Naḥman disagreed and said even impure,",
             sefaria_ref: "Yoma.6b.9", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-006b-l24", kind: "gemara", he: "דְּכׇל",
-            vilna_line: 24, en: "", en_lit: "as all of impurity by corpses the public, the Merciful One permits",
+            vilna_line: 24, en: "", en_lit: "",
             sefaria_ref: "Yoma.7a.1", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
@@ -22676,7 +22676,7 @@ const DAF_CONTENT = {
             vilna_line: 18, en: "<b>Who</b> is the <i>tanna</i> who <b>taught</b> the following <i>baraita</i>? <b>As the Sages taught:</b>", en_lit: "Who taught As the Sages taught:",
             sefaria_ref: "Yoma.10b.7", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-010b-l19", kind: "gemara", he: "כׇּל",
-            vilna_line: 19, en: "", en_lit: "All the gates that were there did not have a mezuza except for the Gate of Nicanor, as inside the Chamber of Parhedrin,",
+            vilna_line: 19, en: "", en_lit: "",
             sefaria_ref: "Yoma.11a.1", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [

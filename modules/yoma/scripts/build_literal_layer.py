@@ -14,6 +14,7 @@ Usage:
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -43,6 +44,19 @@ def load_literal_cache(daf_filter: list[str] | None = None) -> dict[str, str]:
     return cache
 
 
+def ref_amud_differs(block: str, ref: str) -> bool:
+    """True when a line's sefaria_ref points at a different amud than its id."""
+    try:
+        line_id = extract_string_field(block, "id")
+    except ValueError:
+        return False
+    m_id = re.match(r"^[a-z]+-0*(\d+[ab])-l", line_id)
+    parts = ref.split(".")
+    if not m_id or len(parts) < 3:
+        return False
+    return m_id.group(1) != parts[-2]
+
+
 def inject(source: str, cache: dict[str, str]) -> tuple[str, int, int]:
     """
     Find every line object that has sefaria_ref: "..." and either:
@@ -70,6 +84,13 @@ def inject(source: str, cache: dict[str, str]) -> tuple[str, int, int]:
         if lit is None:
             skipped += 1
             continue
+
+        # A page-final catchword line can carry the next amud's first
+        # Sefaria segment as its sefaria_ref. That segment's literal text
+        # belongs to the next amud, so the catchword line gets an empty
+        # en_lit (its en is empty for the same reason).
+        if ref_amud_differs(block, ref):
+            lit = ""
 
         lit_escaped = lit.replace("\\", "\\\\").replace('"', '\\"')
 
