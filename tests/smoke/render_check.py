@@ -107,6 +107,21 @@ def main() -> int:
         if not re.search(r'dataVersion\s*:\s*"[^"]+"', manifest_src):
             raise AssertionError("manifest.js dataVersion must be a non-empty quoted string")
 
+        # Cache keys: the built manifest must carry a content hash of each
+        # module's data file in dataVersion, and the stylesheet link must be
+        # versioned, so a content merge can never be masked by a cached copy.
+        import hashlib
+        built_manifest = fetch("/manifest.js")
+        stamped = re.findall(r'dataScript\s*:\s*"([^"]+)"\s*,\s*dataVersion\s*:\s*"[^"+]+\+([0-9a-f]{10})"', built_manifest)
+        if not stamped:
+            raise AssertionError("built manifest.js dataVersion is not stamped with a data content hash")
+        for data_script, digest in stamped:
+            expected = hashlib.sha256((DIST / data_script).read_bytes()).hexdigest()[:10]
+            if digest != expected:
+                raise AssertionError(f"built manifest cache key for {data_script} is {digest}, data hash is {expected}")
+        if not re.search(r'href="styles\.css\?v=[0-9a-f]{10}"', index_html):
+            raise AssertionError("built index.html must load styles.css with a content-hash cache key")
+
         print("OK: built pages render and key UI hooks are present")
         return 0
     except Exception as e:
