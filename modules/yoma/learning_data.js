@@ -6199,7 +6199,7 @@ const DAF_CONTENT = {
   "4a": {
     canonicalRef: "Yoma 4a",
     daf: "4a",
-    summary: "The daf opens explaining that the priest is sequestered from his house to avoid impurity from his wife, then has Rabbi Yochanan argue that deriving sequestering from the inauguration explains the sprinkling of purification water (since blood was sprinkled there too, water now replacing blood), while Reish Lakish's derivation from Sinai has no sprinkling to explain and he calls it merely a stringency. The mishna's ruling is cited: seven days before Yom Kippur the High Priest is removed from his house to the Chamber of Parhedrin, and the priest who burns the heifer is likewise removed to the chamber by the bira's northeast corner, with purification water sprinkled on both throughout the seven days. Two baraitot follow: one supports Rabbi Yochanan, deriving from the word 'bezot' that Aaron's seven-day withdrawal and training before the inauguration models the High Priest's sequestering before Yom Kippur for all generations, and reading the verse's 'la'asot'/'lechaper' split as referring respectively to the heifer-burning and the Yom Kippur service; the other supports Reish Lakish, describing Moses' six days in the cloud at Sinai before being called, dated by Rabbi Yosei HaGelili after the Ten Commandments and by Rabbi Akiva to the New Moon of Sivan before them.",
+    summary: "The amud opens with the last words of a clause from the previous amud, 'for the impurity of his house,' which Rashi explains as concern that the High Priest's wife might see blood during relations and leave him impure for seven days. Rabbi Yochanan tells Reish Lakish that his own derivation from the inauguration (milu'im) accounts for the baraita that both the Yom Kippur priest and the priest of the parah are sprinkled upon all seven days, since there was sprinkling at the inauguration, while at Sinai there was none. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; Rabbi Yochanan answers with Rabbi Chiyya's teaching that water entered in place of blood and repeats his question, and Reish Lakish answers that the sprinkling is merely a stringency (ma'alah). A baraita supporting Rabbi Yochanan reads 'With this (bezot) Aaron shall come into the holy' as referring to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples, excluding Sadducees. From here the baraita states that seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber and the priest who burns the parah to the chamber facing the bira at the northeast, both sprinkled upon all seven days; water entered in place of blood; and the verse 'as he did this day... to do... to atone' refers to the acts of the parah and of Yom Kippur. The Gemara explains that 'bezot' teaches both the offerings and this, since the verse could have said 'bezeh' or 'be'eleh', and that the additional verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. A baraita supporting Reish Lakish states that Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity; Rabbi Yose HaGelili places 'And the glory of the Lord dwelt on Mount Sinai' after the Ten Commandments, while Rabbi Akiva says it was from Rosh Chodesh, and his statement continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004a-s01",
@@ -6213,29 +6213,29 @@ const DAF_CONTENT = {
           endVilnaLine: 9
         },
         display: {
-          title: "R. Yochanan Challenges Reish Lakish on Sprinkling; RL Concedes",
-          oneLine: "R. Yochanan: if you derive from Sinai, there was no sprinkling at Sinai - so why do we sprinkle? RL counters that inauguration had blood not water. R. Yochanan invokes R. Chiyya ('water replaced blood'), then presses RL on sprinkling at Sinai; RL answers that it is merely a higher standard the Sages established, not a requirement.",
-          shortSummary: "The debate over the source of seven-day sequestering (inauguration vs. Sinai) hits a critical asymmetry: the inauguration included sprinkling, so R. Yochanan's derivation naturally accounts for today's practice. Reish Lakish's Sinai source had no sprinkling at all, so he cannot derive that practice from his source. A principle from R. Chiyya ('water replaced blood') resolves R. Yochanan's blood-vs-water problem, but RL has no analogous principle for 'no sprinkling vs. sprinkling.' He is left with no way to derive the sprinkling practice from Sinai - his concession, that it is a maaleh, opens the next passage.",
-          whats: "R. Yochanan presses Reish Lakish: if the seven-day separation derives from Sinai, there was no sprinkling at Sinai - so why do we sprinkle the sequestered priest today? RL counters that the inauguration derivation has its own problem: inauguration sprinkling was with blood, but today we use water. R. Yochanan invokes the principle that water replaced blood as equivalent ritual media, bridging the medium shift cleanly. RL has no parallel bridge for Sinai (which had no sprinkling in any medium) - the exchange leaves him with nothing left to derive the sprinkling from, and his concession is that it is a maaleh, a higher standard the Sages voluntarily adopted, not derivable from his source.",
-          hint: "R. Chiyya's 'water replaced blood' resolves R. Yochanan's problem cleanly but leaves RL with no equivalent. What does this tell us about how halacha handles changes in ritual medium vs. complete absence of a practice?"
+          title: "R. Yochanan and Reish Lakish on the Sprinkling; RL: Merely a Stringency",
+          oneLine: "R. Yochanan: my inauguration source accounts for sprinkling the separated priests all seven days, but was there sprinkling at Sinai? Reish Lakish: at the inauguration it was blood, here water. R. Yochanan cites R. Chiyya ('water entered in place of blood') and repeats his question; Reish Lakish answers that the sprinkling is merely a ma'alah.",
+          shortSummary: "After the opening words that close the previous amud's clause ('for the impurity of his house'), R. Yochanan argues that a baraita requiring 'this one and that one' (Rashi: the Yom Kippur priest and the parah priest) to be sprinkled upon all seven days fits his derivation from the inauguration, where there was also sprinkling, but not Reish Lakish's derivation from Sinai, where there was none. Reish Lakish turns the question back: the inauguration sprinkling was blood, while here it is water. R. Yochanan answers with R. Chiyya's teaching that water entered in place of blood, and asks again about Sinai. Reish Lakish answers that the sprinkling is merely a ma'alah.",
+          whats: "The amud opens with 'for the impurity of his house', the end of a clause from the previous amud; Rashi explains that if the High Priest had relations with his wife and she saw blood, he would be impure seven days like one who has relations with a niddah and could not serve on Yom Kippur. R. Yochanan then says to Reish Lakish: for me, deriving from the inauguration, the baraita that 'this one and that one' (Rashi: the Yom Kippur priest and the parah priest) are sprinkled upon all seven days from all the chata'ot that were there makes sense, since there was sprinkling at the inauguration too. But for you, deriving from Sinai, was there sprinkling at Sinai? Reish Lakish replies: is it fine according to you? At the inauguration it was blood, here it is water. R. Yochanan answers that this is no difficulty, since R. Chiyya taught that water entered in place of blood, and asks again whether there was sprinkling at Sinai. Reish Lakish answers: it is merely a ma'alah. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
+          hint: "When R. Yochanan asks whether there was sprinkling at Sinai, how does Reish Lakish account for the sprinkling of the separated priests?"
         },
         learning: {
-          learnerQuestion: "Both R. Yochanan and RL seem to have problems with sprinkling - why does RL end up conceding while R. Yochanan does not?",
-          coreTension: "R. Yochanan's inauguration source had sprinkling (with blood); today we sprinkle with water. RL's Sinai source had no sprinkling at all. One is a medium-change problem; the other is a presence-vs-absence problem.",
-          coreMove: "R. Chiyya's principle ('water replaced blood') resolves medium substitution but cannot conjure a practice that was never present. The asymmetry is fatal to RL's position on sprinkling.",
-          resolution: "R. Yochanan's argument leaves Reish Lakish with no way to derive the sprinkling practice from Sinai. Reish Lakish concedes that it is merely a maaleh, a higher standard adopted by the Sages, not something derived from his Sinai source.",
+          learnerQuestion: "Both R. Yochanan and Reish Lakish raise a problem about the sprinkling. How does each one answer the problem raised against him?",
+          coreTension: "R. Yochanan's inauguration source had sprinkling, but with blood, while the baraita's sprinkling is with water. Reish Lakish's Sinai source had no sprinkling at all.",
+          coreMove: "R. Yochanan answers the blood-versus-water objection with R. Chiyya's teaching that water entered in place of blood. Reish Lakish answers the Sinai question by calling the sprinkling merely a ma'alah.",
+          resolution: "Reish Lakish answers that the sprinkling is merely a ma'alah. He does not derive it from Sinai, and he does not withdraw his Sinai derivation. Rashi explains the ma'alah: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
           takeaway: {
-            type: "logical_principle",
-            text: "Having the right bridging principle in reserve determines who wins a derivational argument. R. Yochanan wins not by generating a new argument but by citing R. Chiyya's established principle."
+            type: "derivation_principle",
+            text: "R. Yochanan accounts for the sprinkling from his inauguration source, with water in place of blood as R. Chiyya taught; Reish Lakish, whose Sinai source had no sprinkling, treats the sprinkling as merely a ma'alah."
           },
           reasoningPattern: {
-            id: "resource_based_resolution",
+            id: "source_accounts_for_detail",
             category: "logical",
-            notes: "Pre-existing principles (like R. Chiyya's water-for-blood rule) can be the decisive factor in debates. The side that can cite an established bridge wins; the side with no bridge must concede."
+            notes: "Each side tests the other's source against one detail of the practice, the sprinkling: R. Yochanan asks whether Sinai had sprinkling, Reish Lakish asks about blood versus water. R. Yochanan answers with R. Chiyya's teaching; Reish Lakish answers that the detail is merely a ma'alah."
           },
-          ahaMoment: "The argument is perfectly symmetrical - each side attacks the other's source on sprinkling - until R. Chiyya's principle breaks the tie. Having an existing resource available is the difference between winning and conceding.",
-          learningBlocker: "Students may think RL's concession means his position is fully rejected. He only concedes that the sprinkling cannot be derived from his Sinai source and calls it a maaleh; he does not concede that the sequestering itself is not derived from Sinai.",
-          memoryAnchor: "Two opponents, each attacking the other's source: 'No sprinkling at Sinai!' vs. 'Blood at inauguration, not water!' - R. Chiyya's principle saves one side, leaves the other to say 'it's just a maaleh.'"
+          ahaMoment: "Each side attacks the other's source on the same detail. R. Yochanan has an answer drawn from a teaching of R. Chiyya; Reish Lakish answers by classing the sprinkling as merely a ma'alah rather than deriving it.",
+          learningBlocker: "Students may read Reish Lakish's answer as giving up his position. On the page he says only that the sprinkling is merely a ma'alah; he does not withdraw his derivation of the separation from Sinai.",
+          memoryAnchor: "'No sprinkling at Sinai!' versus 'Blood at the inauguration, not water!' - R. Chiyya's 'water in place of blood' answers one; 'merely a ma'alah' answers the other."
         },
         lines: [
           { id: "yoma-004a-l01a", kind: "gemara", he: "לְטוּמְאַת בֵּיתוֹ.",
@@ -6250,62 +6250,92 @@ const DAF_CONTENT = {
         ],
         argumentFlow: [
           {
+            id: "step-01",
+            type: "context",
+            label: "Opening words close the previous amud's clause: 'for the impurity of his house'",
+            speaker: "Gemara",
+            text: "The amud opens with the end of a clause from the previous amud: 'for the impurity of his house.' Rashi explains: lest he have relations with his wife and she see blood during relations, so that he is impure seven days like one who has relations with a niddah and cannot serve on Yom Kippur.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004a-l01a",
+                vilnaLine: 1,
+                note: "Closing words of the previous amud's clause"
+              }
+            ]
+          },
+          {
             id: "step-02",
-            type: "question",
-            label: "The mishna's seven days (vs. Sinai's six) is explained as Rabbi Yehuda ben Beteira's concern for the impurity of the priest's home (his wife); R. Yochanan then asks Reish Lakish: if from Sinai, where was sprinkling at Sinai?",
+            type: "challenge",
+            label: "R. Yochanan: the inauguration had sprinkling; was there sprinkling at Sinai?",
             speaker: "R. Yochanan",
-            text: "My inauguration derivation explains sprinkling: the baraita teaches that one sprinkles upon him for all seven days the purification water mixed with ashes from all the previous red heifer sin-offerings that were safeguarded there in the Temple, since inauguration included sprinkling too. But if you derive from Sinai, there was no sprinkling at Sinai - so what is the source for today's sprinkling practice?",
+            text: "For me, who derive from the inauguration, that is why it is taught that this one and that one are sprinkled upon all seven days from all the chata'ot that were there, since there was sprinkling at the inauguration too. Rashi explains 'this one and that one' as the Yom Kippur priest and the parah priest, and 'all the chata'ot' as ash kept from every parah. But for you, who derive from Sinai, was there sprinkling at Sinai?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l01b",
                 vilnaLine: 1,
-                note: "R. Yochanan's challenge to RL's Sinai derivation"
+                note: "R. Yochanan's challenge to Reish Lakish's Sinai derivation"
               }
             ]
           },
           {
             id: "step-03",
             type: "objection",
-            label: "RL counter: inauguration had blood, not water",
+            label: "Reish Lakish: at the inauguration it was blood, here water",
             speaker: "Reish Lakish",
-            text: "Your inauguration derivation has its own problem: at the inauguration, sprinkling was with blood. But Yom Kippur and heifer sequestering use water. So even from your source the medium has changed.",
+            text: "And according to your reasoning, is it fine? At the inauguration the sprinkling was blood, and here it is water.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
                 vilnaLine: 6,
-                note: "RL's counter-challenge on blood vs. water"
+                note: "Reish Lakish's counter-challenge on blood versus water"
               }
             ]
           },
           {
             id: "step-04",
             type: "answer",
-            label: "R. Chiyya: water replaced blood",
+            label: "R. Chiyya: water entered in place of blood",
             speaker: "R. Yochanan",
-            text: "That is not difficult - R. Chiyya taught: water entered as a replacement for blood as an equivalent ritual medium. The medium shift is not a break in the derivation.",
+            text: "That is no difficulty, for R. Chiyya taught: water entered in place of blood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
-                vilnaLine: 6,
-                note: "R. Chiyya's bridging principle: niknas mayim tachat dam"
+                vilnaLine: 7,
+                note: "R. Chiyya's teaching: niknesu mayim tachat dam"
               }
             ]
           },
           {
             id: "step-05",
             type: "challenge",
-            label: "But at Sinai there was no sprinkling in any medium",
+            label: "R. Yochanan repeats: was there sprinkling at Sinai?",
             speaker: "R. Yochanan",
-            text: "R. Chiyya's principle handles a medium change but cannot create a practice where none existed. At Sinai there was no sprinkling at all - not with blood, not with water. This leaves Reish Lakish with no way to derive today's sprinkling practice from his own source.",
+            text: "But for you, was there sprinkling at Sinai?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
-                vilnaLine: 6,
-                note: "R. Yochanan presses: Sinai had no sprinkling in any form"
+                vilnaLine: 8,
+                note: "R. Yochanan repeats his question"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "answer",
+            label: "Reish Lakish: merely a ma'alah",
+            speaker: "Reish Lakish",
+            text: "Reish Lakish answers: it is merely a ma'alah. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-004a-l06",
+                vilnaLine: 8,
+                note: "Answer at the end of the segment, physically on line 9"
               }
             ]
           }
@@ -6328,27 +6358,30 @@ const DAF_CONTENT = {
           },
           {
             id: "concept.maaleh_bealma",
-            label: "Maaleh b'alma - rabbinic stringency beyond derivation",
+            label: "Ma'alah b'alma - merely a stringency",
             scope: "tractate"
           },
           {
             id: "concept.niknas_mayim_tachat_dam",
-            label: "Water replaced blood as a ritual medium",
+            label: "Water entered in place of blood",
             scope: "global"
           }
         ],
         requiresUnderstanding: [
           "yoma-003b-s04"
         ],
+        prerequisiteKnowledge: [
+          "Background only, from the previous amud (3b): R. Yochanan derives the High Priest's seven-day separation from the inauguration and Reish Lakish derives it from Sinai, and the clause this amud's first words complete attributes the mishna's seven days to R. Yehuda ben Beteira."
+        ],
         misconceptions: [
           {
-            misconception: "Reish Lakish's concession means his Sinai derivation for sequestering is rejected.",
-            correction: "The exchange only leaves Reish Lakish unable to derive the sprinkling from Sinai; he concedes that it is merely a maaleh. His core position - that the seven-day sequestering derives from Sinai - is not addressed by this concession.",
-            correctedByStepId: "step-05"
+            misconception: "Reish Lakish's answer means he abandons his Sinai derivation of the separation.",
+            correction: "He says only that the sprinkling is merely a ma'alah. He does not derive the sprinkling from Sinai, and he does not withdraw his derivation of the separation from Sinai.",
+            correctedByStepId: "step-06"
           },
           {
-            misconception: "R. Chiyya's 'water replaced blood' was invented by R. Yochanan specifically for this argument.",
-            correction: "R. Chiyya's principle is a pre-existing independent rule, not created for this debate. It is persuasive precisely because it is not ad hoc.",
+            misconception: "R. Yochanan answers the blood-versus-water objection with his own reasoning.",
+            correction: "He cites a teaching of R. Chiyya: water entered in place of blood.",
             correctedByStepId: "step-04"
           }
         ],
@@ -6358,20 +6391,16 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Split contrast: inauguration scene (blood sprinkling on Aaron) vs. YK sequestering (water sprinkling on KG), with 'water replaced blood' as the bridge - R. Yochanan's side resolved; RL's side (Sinai, no sprinkling) left without a bridge",
-            role: "anchor",
-            priority: 1
+            item: "Split contrast: the inauguration (sprinkling with blood) and the separated priests (sprinkling with water), linked by 'water entered in place of blood'; beside it Sinai, with no sprinkling, labeled 'merely a ma'alah'"
           },
           {
-            item: "Two vessels: one with blood (inauguration) and one with water/ash (purification water), visually equated by R. Chiyya's principle",
-            role: "contrast",
-            priority: 2
+            item: "Two vessels: one with blood (inauguration) and one with water (the separated priests), linked by R. Chiyya's teaching"
           }
         ],
         quizSeeds: [
           {
-            question: "Why is R. Yochanan's position stronger than Reish Lakish's when it comes to explaining the water sprinkling of the sequestered priest?",
-            answer: "R. Yochanan derives from the inauguration, which included sprinkling. The medium shift (blood to water) is bridged by R. Chiyya's existing principle that water replaced blood. RL's Sinai source had no sprinkling in any medium, so he is left with no way to derive the practice at all.",
+            question: "What does R. Yochanan say his inauguration derivation accounts for that a Sinai derivation does not, and what objection does Reish Lakish raise against him?",
+            answer: "R. Yochanan says it accounts for the baraita that 'this one and that one' (Rashi: the Yom Kippur priest and the parah priest) are sprinkled upon all seven days, since there was sprinkling at the inauguration, while there was none at Sinai. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; R. Yochanan answers with R. Chiyya's teaching that water entered in place of blood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6386,18 +6415,18 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What is the halakhic category of 'maaleh b'alma' and how does it differ from a derived obligation?",
-            answer: "A maaleh is an enhancement of holiness that the Sages voluntarily adopted beyond what is derivationally required. It is real and observed but cannot be extended by analogy in the same way as a derived obligation.",
+            question: "How does Reish Lakish account for the sprinkling, given that there was no sprinkling at Sinai?",
+            answer: "He says it is merely a ma'alah. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l06",
-                vilnaLine: 6
+                vilnaLine: 8
               }
             ]
           }
         ],
-        finalRuling: "No final ruling between inauguration and Sinai as the sequestering source is reached here. Reish Lakish is left with no way to derive the sprinkling from Sinai; he concedes it is merely a maaleh. Practically, the sprinkling of both the KG and heifer priest throughout all seven days is an undisputed practice.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -6405,7 +6434,7 @@ const DAF_CONTENT = {
           "water-replaced-blood",
           "maaleh-bealma",
           "inauguration-vs-sinai",
-          "reish-lakish-concedes"
+          "sinai-derivation"
         ],
         review: {
           learning: "ai_generated",
@@ -6427,28 +6456,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Baraitot for Both Opinions; Bezot's Double Meaning; Moses in the Cloud",
-          oneLine: "A baraita supports Rabbi Yochanan: the word 'bezot' in Leviticus 16:3 refers to the inauguration, where Aaron withdrew seven days and served one day while Moses trained him; likewise in every generation the High Priest withdraws seven days and serves one day, trained by two Torah scholars (not Sadducees), and the feminine 'bezot' teaches both the offerings and the sequestering, extended to all generations by a second verse. A baraita supports Reish Lakish: Moses ascended and was sanctified in the cloud at Sinai to receive the Torah, with Rabbi Yosei HaGelili dating this after the Ten Commandments and Rabbi Akiva dating it to the New Moon of Sivan.",
-          shortSummary: "The passage presents baraitot supporting both positions in the dispute. For R. Yochanan: the word bezot in Leviticus 16:3 ('with this Aaron will come') is grammatically feminine, but bull and ram (the nearby offerings) are both masculine - so the feminine signals it teaches something beyond the offerings: the inauguration context, where Aaron withdrew seven days and served one day, and Moses taught him. Two Torah scholars transmit the service to the KG each year, who also serves one day, explicitly excluding Sadducees who are not students of Moses. A second verse ('as done this day') extends the obligation to all future generations. For Reish Lakish: a baraita confirms Moses was covered in cloud for six days at Sinai - a sanctification before receiving Torah. R. Yosi HaGalili says this was after the Ten Commandments; R. Akiva says it was before.",
-          whats: "The Gemara presents two baraitot, one supporting each position in the running dispute over the source of seven-day sequestering. The baraita for R. Yochanan derives everything from the word bezot ('with this') in Leviticus 16:3. The word is grammatically feminine, yet bull and ram (the following offerings) are both masculine nouns. This mismatch signals that bezot refers to something else - the inauguration context. In that context, Aaron withdrew for seven days, served one day, and Moses trained him daily in the service all seven days. By parallel, two Torah scholars who are students of Moses (explicitly not Sadducees, who are not students of Moses) transmit the Yom Kippur service to the KG each year, who likewise withdraws seven days and serves one day. The feminine bezot therefore teaches two things at once: the specific offerings AND the seven-day sequestering requirement. A second verse is then needed: one might think the obligation only applied to Aaron's inaugural Yom Kippur, or alternatively that only the first High Priest required sequestering while subsequent High Priests did not. The verse 'as done this day, so God commanded to do, to make atonement' extends it to all future generations. A baraita for Reish Lakish: Moses ascended in the cloud, was covered by cloud, and was sanctified in cloud before receiving Torah. R. Yosi HaGalili places this after the Ten Commandments (the start of the forty-day Torah-receiving period); R. Akiva places it before the Commandments, from Rosh Chodesh Sivan.",
+          oneLine: "A baraita supports R. Yochanan: 'bezot' refers to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples (excluding Sadducees). The Gemara explains that 'bezot' teaches two things and why a second verse is cited. A baraita supports Reish Lakish: Moses was sanctified in the cloud to receive the Torah; R. Yose HaGelili places this after the Ten Commandments, and R. Akiva's view ('from Rosh Chodesh') continues on the next amud.",
+          shortSummary: "The Gemara cites a baraita for each side. For R. Yochanan: 'With this (bezot) Aaron shall come into the holy' means with what is stated in the inauguration section, where Aaron separated seven days and served one day and Moses trained him all seven days. So too for the generations, the High Priest separates seven days and two Torah scholars from Moses' disciples, excluding Sadducees, train him. From here: the High Priest and the parah priest are separated seven days and sprinkled upon, water having entered in place of blood, and 'to do' and 'to atone' refer to the acts of the parah and of Yom Kippur. The Gemara asks that 'bezot' is needed for the offerings and answers that the verse could have said 'bezeh' or 'be'eleh', so two things are learned; the second verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. For Reish Lakish: Moses went up, was covered, and was sanctified in the cloud; R. Yose HaGelili places 'the glory of the Lord dwelt' after the Ten Commandments, and R. Akiva begins 'from Rosh Chodesh', continuing on the next amud.",
+          whats: "The Gemara presents two baraitot, one supporting each side of the dispute over the source of the seven-day separation. The baraita for R. Yochanan reads 'With this (bezot) Aaron shall come into the holy' as 'with what is stated in the section', the section of the inauguration. There Aaron separated seven days and served one day (Rashi: the eighth-day service), and Moses instructed him all seven days to train him in the service. So too for the generations the High Priest separates seven and serves one day, and two Torah scholars from the disciples of Moses, to exclude Sadducees, train him all seven days. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service. From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and the priest who burns the parah to the chamber facing the bira, northeast, and both are sprinkled upon all seven days from all the chata'ot that were there; if you object that the inauguration used blood and here water, water entered in place of blood. The baraita adds the verse 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' the acts of Yom Kippur. The Gemara objects that 'bezot' is needed for its own content, the bull for a sin offering and the ram for a burnt offering, and answers: for the offering alone the verse would say 'bezeh' or 'be'eleh'; why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, and that milu'im and perisha are feminine. The Gemara then explains the additional verse: lest one say only the first Yom Kippur needs separation, as found at the inauguration, or only the first High Priest, come hear: 'As he did'. The baraita for Reish Lakish: Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was after the Ten Commandments, which were at the beginning of the forty days, in the words of R. Yose HaGelili. R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh; his statement continues on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
           hint: "Why does the baraita specify that the two scholars who train the High Priest must be 'students of Moses' and explicitly exclude Sadducees from this role?"
         },
         learning: {
-          learnerQuestion: "Why does the Gemara use the feminine form of 'bezot' to derive a completely separate law about sequestering? Isn't it reading too much into a grammatical form?",
-          coreTension: "Bezot is the word that introduces the specific offerings ('with this [bezot] Aaron will come...'). If bezot means the offerings, the feminine form is grammatically arbitrary. But if it is grammatically significant, it must be pointing to something feminine - the inauguration context (a feminine reading of the surrounding passage).",
-          coreMove: "Bezeh or be'elleh would have sufficed to refer only to the offerings. The feminine bezot is surplus, teaching two things: the offerings, and the sequestering practice.",
-          resolution: "Bezot refers to the inauguration (a reading supported by the surrounding passage). The verse itself specifies the offerings Aaron brings; the inauguration supplies the model for the seven-day sequestering practice. The grammatical mismatch is the signal that both teachings are packed into one word.",
+          learnerQuestion: "How can the single word 'bezot' refer both to the offerings named in its own verse and to the inauguration section?",
+          coreTension: "'Bezot' introduces the offerings in its own verse (a bull for a sin offering and a ram for a burnt offering), yet the baraita reads it as pointing to what is stated in the inauguration section.",
+          coreMove: "The Gemara answers that for the offerings alone the verse would have said 'bezeh' or 'be'eleh'; since it says 'bezot', two things are learned from it. Rashi explains that 'bezot' is feminine while bull and ram are not.",
+          resolution: "'Bezot' teaches both the offerings of its own verse and the reference to the inauguration section, from which the baraita learns the seven-day separation. The additional verse 'As he did this day' answers the thought that only the first Yom Kippur or the first High Priest needed separation.",
           takeaway: {
             type: "derivation_principle",
-            text: "When a word's grammatical gender does not match its immediate syntactic context, the Gemara reads the mismatch as a signal: the word is carrying extra content that a gender-matched form would not carry."
+            text: "The baraita learns the High Priest's seven-day separation from the inauguration through the word 'bezot', which the Gemara says teaches two things because the verse did not say 'bezeh' or 'be'eleh'."
           },
           reasoningPattern: {
-            id: "grammatical_surplus",
+            id: "word_form_teaches_two",
             category: "hermeneutical",
-            notes: "Gender mismatch in a verse (feminine word where masculine is expected) signals derivational surplus. Classic form of gezeirot and kefalayim analysis."
+            notes: "The Gemara reads the form 'bezot', where 'bezeh' or 'be'eleh' would have served for the offerings, as teaching two things. Rashi explains the point as gender: 'bezot' is feminine and bull and ram are not."
           },
-          ahaMoment: "If the verse only meant to specify the offerings, it would have used the masculine 'bezeh' (pointing to the bull) or 'be'elleh' (pointing to both). The unexpected feminine form bezot is the hermeneutical crack that opens into a full second teaching.",
-          learningBlocker: "Students may feel this is reading too much into grammar. But the Gemara's logic is consistent: if a form is grammatically unexpected, the unexpected choice is meaningful. The alternative - that the Torah used an unusual form for no reason - is the less parsimonious reading.",
-          memoryAnchor: "Bezot is feminine - but nothing around it is. Bull and ram are both masculine. That grammatical tension is the hook: an unexpected feminine form signals 'I am teaching something beyond my face value.'"
+          ahaMoment: "The word that seems to belong only to its own verse's offerings is the very word the baraita uses to point to the inauguration: because the verse said 'bezot' and not 'bezeh' or 'be'eleh', the Gemara learns two things from it.",
+          learningBlocker: "The sugya interleaves layers: a baraita for R. Yochanan (lines 9-28), the Gemara's analysis of that baraita (lines 28-35), and a separate baraita for Reish Lakish (lines 35-41). Students may attribute the 'bezot' analysis to the baraita itself, or think it concerns the Reish Lakish baraita.",
+          memoryAnchor: "Bezot, not bezeh or be'eleh: one word, two teachings. Rashi: bezot is feminine, bull and ram are not."
         },
         lines: [
           { id: "yoma-004a-l09", kind: "gemara", he: "תַּנְיָא כְּווֹתֵיהּ\nדְּרַבִּי יוֹחָנָן, תַּנְיָא כְּווֹתֵיהּ דְּרֵישׁ לָקִישׁ. תַּנְיָא\nכְּווֹתֵיהּ דְּרַבִּי יוֹחָנָן: ״בְּזֹאת יָבֹא אַהֲרֹן אֶל הַקֹּדֶשׁ״,\nבְּמַה שֶּׁאָמוּר בָּעִנְיָן, מַאי הִיא — בְּעִנְיָן דְּמִלּוּאִים.\nוּמָה אָמוּר בְּעִנְיָן דְּמִלּוּאִים — אַהֲרֹן פֵּירַשׁ שִׁבְעָה\nוְשִׁמֵּשׁ יוֹם אֶחָד, וּמֹשֶׁה מָסַר לוֹ כׇּל שִׁבְעָה כְּדֵי\nלְחַנְּכוֹ בָּעֲבוֹדָה.",
@@ -6482,16 +6511,16 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "proof",
-            label: "Baraita supports R. Yochanan: bezot alludes to the inauguration",
-            speaker: "Baraita",
-            text: "A baraita is cited in support of R. Yochanan: the word bezot ('with this') in Leviticus 16:3 refers to what is stated 'in the matter,' namely the inauguration. There, Aaron withdrew for seven days and served one day, and Moses transmitted the service to him all seven days in order to train him.",
+            type: "transition",
+            label: "A baraita for each side",
+            speaker: "Gemara",
+            text: "A baraita is taught in accordance with R. Yochanan, and a baraita is taught in accordance with Reish Lakish.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l09",
                 vilnaLine: 9,
-                note: "Baraita cited in support of R. Yochanan's view, linking bezot to the inauguration narrative (segment 4)"
+                note: "Header introducing the two baraitot"
               }
             ]
           },
@@ -6500,7 +6529,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Baraita for R. Yochanan: bezot points to inauguration context",
             speaker: "Baraita",
-            text: "'With this (bezot) Aaron will come into the Sanctuary' - bezot refers to 'what is stated in the matter': the inauguration. In the inauguration, Aaron withdrew seven days and served one day, and Moses transmitted the service to him all seven days to train him.",
+            text: "'With this (bezot) Aaron will come into the Sanctuary' - bezot refers to 'what is stated in the matter': the inauguration. In the inauguration, Aaron withdrew seven days and served one day, and Moses instructed him all seven days to train him in the service.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6512,10 +6541,10 @@ const DAF_CONTENT = {
           },
           {
             id: "step-03",
-            type: "proof",
-            label: "Two Torah scholars (not Sadducees) transmit to the KG annually",
+            type: "application",
+            label: "Two Torah scholars from Moses' disciples (not Sadducees) train the High Priest for the generations",
             speaker: "Baraita",
-            text: "Just as Moses transmitted the service to Aaron during the inauguration, so too in every generation the High Priest withdraws seven days and serves one day, and two Torah scholars who are 'students of Moses' - explicitly not Sadducees - transmit the Yom Kippur service procedure to him throughout his seven-day sequestering.",
+            text: "So too for the generations, the High Priest separates seven days and serves one day, and two Torah scholars from the disciples of Moses - to exclude Sadducees - instruct him all seven days to train him in the service. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6527,16 +6556,16 @@ const DAF_CONTENT = {
           },
           {
             id: "step-04",
-            type: "proof",
-            label: "All mishna practices derive from here; water-for-blood applies",
+            type: "derivation",
+            label: "From here they said: both priests are separated and sprinkled upon; water in place of blood; 'to do' and 'to atone'",
             speaker: "Baraita",
-            text: "From here: seven days before Yom Kippur the Kohen Gadol is removed to the Chamber of Parhedrin; the heifer-burning priest is likewise sequestered, to the chamber before the bira at its northeast corner. Both are sprinkled all seven days from the ashes of all the preserved red heifer sin-offerings. If the inauguration used blood and here water, the answer is: water replaced blood. And the verse 'as has been done... to do... to make atonement' teaches: 'to do' refers to the actions of the heifer, 'to make atonement' to the actions of Yom Kippur.",
+            text: "From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and as the High Priest is separated, so the priest who burns the parah is separated to the chamber facing the bira, northeast; both are sprinkled upon all seven days from all the chata'ot that were there. If you say the inauguration used blood and here water, say: water entered in place of blood. And it says 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' is the acts of Yom Kippur. Rashi notes that the parah priest's separation is not derived from a verse but is merely a ma'alah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l18",
                 vilnaLine: 18,
-                note: "Baraita traces all mishna practices to inauguration"
+                note: "'From here they said' - separation and sprinkling of both priests"
               },
               {
                 sourceType: "gemara",
@@ -6548,10 +6577,10 @@ const DAF_CONTENT = {
           },
           {
             id: "step-05",
-            type: "question",
+            type: "challenge",
             label: "Objection: bezot is needed for its face-value meaning (offerings)",
             speaker: "Gemara",
-            text: "The verse uses bezot to introduce the specific offerings (bull for sin-offering, ram for burnt-offering). If bezot is already doing this work, why does it need to also point to the inauguration context?",
+            text: "The Gemara objects: this 'bezot' is needed for itself - with a bull for a sin offering and a ram for a burnt offering.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6564,45 +6593,39 @@ const DAF_CONTENT = {
           {
             id: "step-06",
             type: "answer",
-            label: "Bezot is feminine - bull and ram are masculine; surplus signals double teaching",
-            speaker: "Sages",
-            text: "If bezot only meant the offerings, the verse would use bezeh (masculine, matching bull) or be'elleh (plural, matching both). The unexpected feminine form bezot does not match either offering - so it points to something else (the inauguration context) while simultaneously introducing the offerings. One word, two teachings.",
+            label: "Bezeh or be'eleh would have sufficed; bezot teaches two things",
+            speaker: "Gemara",
+            text: "They answer: if it were for the offering alone, the verse would say 'bezeh' or 'be'eleh'. Why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, and that the inauguration and the separation are feminine terms.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l28",
                 vilnaLine: 28,
-                note: "Feminine gender of bezot is the key signal"
+                note: "'Bezeh or be'eleh' - learn two from bezot"
               }
             ]
           },
           {
             id: "step-07",
-            type: "answer",
-            label: "Second verse extends obligation to all generations",
+            type: "explanation",
+            label: "Why the additional verse: not only the first Yom Kippur or the first High Priest",
             speaker: "Gemara",
-            text: "One might think: only Aaron's first Yom Kippur requires this preparation (since inauguration was Aaron's one-time consecration); or alternatively, that only the first High Priest requires sequestering while subsequent High Priests do not. The verse 'as done this day, so God commanded to do, to make atonement for you' extends the requirement forward to all generations and all future High Priests.",
+            text: "What is 'and it says' for? Lest you say only the first Yom Kippur requires separation, as we found at the inauguration, but not Yom Kippur generally; or only the first High Priest (Rashi: Aaron) requires separation, but not High Priests generally - come hear: 'As he did' etc.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l31",
                 vilnaLine: 31,
-                note: "'As done this day' - obligation for all generations"
-              },
-              {
-                sourceType: "gemara",
-                lineId: "yoma-004a-l35",
-                vilnaLine: 35,
-                note: "The resolving proof-text, 'come and hear: as he did'"
+                note: "The Gemara explains the additional verse 'As he did'"
               }
             ]
           },
           {
             id: "step-08",
-            type: "case",
-            label: "Baraita for RL: Moses in cloud, covered, sanctified; R. Yosi HaGalili's dating",
+            type: "proof",
+            label: "Baraita for Reish Lakish: Moses in the cloud; R. Yose HaGelili: after the Ten Commandments",
             speaker: "Baraita",
-            text: "Moses ascended in the cloud, was covered by cloud, and was sanctified through cloud to receive Torah for Israel in holiness. This is from 'the glory of God rested on Mount Sinai.' R. Yosi HaGalili: this was after the Ten Commandments, at the start of the forty-day Torah-receiving period.",
+            text: "Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was an event after the Ten Commandments, which were at the beginning of the forty days - the words of R. Yose HaGelili.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6614,16 +6637,16 @@ const DAF_CONTENT = {
           },
           {
             id: "step-09",
-            type: "distinction",
-            label: "R. Akiva: cloud was from Rosh Chodesh Sivan, before the Ten Commandments",
+            type: "position",
+            label: "R. Akiva: 'And the glory of the Lord dwelt' - from Rosh Chodesh (continues on the next amud)",
             speaker: "R. Akiva",
-            text: "Rabbi Akiva holds that 'the glory of the Lord abode' refers to the Divine Presence resting from the New Moon of Sivan, six days before the revelation of the Ten Commandments.",
+            text: "R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh. The amud ends as his statement continues with the next word of the verse, 'and covered it'; the rest is on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l40",
                 vilnaLine: 40,
-                note: "R. Akiva: cloud preceded Sinai revelation"
+                note: "R. Akiva's statement begins; continues on the next amud"
               }
             ]
           }
@@ -6651,12 +6674,12 @@ const DAF_CONTENT = {
           },
           {
             id: "concept.sadducees_excluded",
-            label: "Sadducees excluded from transmitting YK service",
+            label: "Sadducees excluded from training the High Priest",
             scope: "tractate"
           },
           {
             id: "concept.grammatical_surplus",
-            label: "Feminine bezot as derivational signal",
+            label: "Bezot, not bezeh or be'eleh: learn two from it",
             scope: "sugya"
           }
         ],
@@ -6666,12 +6689,12 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The two baraitot resolve the dispute in favor of R. Yochanan since his baraita is more detailed.",
-            correction: "Both baraitot provide support for their respective positions without refuting the other. The Gemara explicitly presents them in parallel ('a baraita for R. Yochanan; a baraita for RL'). More detail in R. Yochanan's baraita reflects more exposition, not a verdict.",
-            correctedByStepId: "step-02"
+            correction: "The Gemara presents the two baraitot in parallel ('a baraita in accordance with R. Yochanan; a baraita in accordance with Reish Lakish') and does not decide between them on this amud. The greater length of R. Yochanan's baraita is not a verdict.",
+            correctedByStepId: "step-01"
           },
           {
-            misconception: "One might mistakenly think that Rabbi Yosei HaGelili and Rabbi Akiva agree about when the cloud of God's glory came upon Mount Sinai.",
-            correction: "Rabbi Yosei HaGelili holds that Moses was covered in the cloud for six days after the Ten Commandments were given, which matches Reish Lakish's view that sequestering comes from Sinai. Rabbi Akiva instead says the cloud came from the New Moon of Sivan, before the Ten Commandments.",
+            misconception: "One might think R. Yose HaGelili and R. Akiva agree about when 'And the glory of the Lord dwelt on Mount Sinai' took place.",
+            correction: "R. Yose HaGelili says it was after the Ten Commandments, which were at the beginning of the forty days. R. Akiva says 'from Rosh Chodesh', and his statement continues on the next amud; Rashi explains that for R. Akiva it was before the Ten Commandments.",
             correctedByStepId: "step-09"
           }
         ],
@@ -6681,30 +6704,22 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Aaron at the inauguration with Moses teaching him, arrows pointing to KG with two scholars teaching him - the annual parallel",
-            role: "anchor",
-            priority: 1
+            item: "Aaron at the inauguration with Moses training him all seven days, with an arrow to a later High Priest trained by two Torah scholars from Moses' disciples"
           },
           {
-            item: "Leviticus 16:3 text with 'bezot' circled and annotated: 'bezeh or be'elleh expected; bezot is feminine signal pointing beyond the offerings'",
-            role: "aha",
-            priority: 2
+            item: "The words 'With this (bezot) Aaron shall come into the holy' with 'bezot' circled and annotated: 'not bezeh or be'eleh - learn two from it'"
           },
           {
-            item: "Moses standing in a glowing cloud on Sinai, sequestered from the Israelites below - the Sinai source scene for RL's baraita",
-            role: "sequence",
-            priority: 3
+            item: "Moses going up, covered, and sanctified in the cloud on Mount Sinai to receive the Torah - the scene of the baraita for Reish Lakish"
           },
           {
-            item: "Two-column dispute: R. Yosi HaGalili timeline (cloud after Ten Commandments) vs. R. Akiva timeline (cloud from Rosh Chodesh, before Commandments)",
-            role: "contrast",
-            priority: 4
+            item: "Two columns: R. Yose HaGelili ('the glory of the Lord dwelt' after the Ten Commandments) and R. Akiva ('from Rosh Chodesh', continued on the next amud)"
           }
         ],
         quizSeeds: [
           {
             question: "Why does the baraita specify that the two scholars who train the Kohen Gadol must be 'students of Moses' and not Sadducees?",
-            answer: "The Sadducees are excluded because they are not considered students of Moses - that is, they do not follow the Oral Torah tradition transmitted from Moses. The two scholars who train the High Priest must be transmitters of that tradition.",
+            answer: "The baraita says only 'two Torah scholars from the disciples of Moses - to exclude Sadducees' and gives no reason. Rashi explains that the Sadducees altered the Yom Kippur incense service, placing the incense on the fire outside and then bringing it in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6715,7 +6730,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does the Gemara derive two separate teachings from the single word bezot?",
-            answer: "Bezot is grammatically feminine, but bull and ram (the offerings it introduces) are both masculine nouns. If bezot only meant the offerings, the verse would use the masculine bezeh or plural be'elleh. The unexpected feminine form signals an additional reference to the inauguration, from which two things are learned: the offerings, stated directly in the verse, and the seven-day sequestering, derived from the inauguration's model.",
+            answer: "The Gemara objects that 'bezot' is needed for the offerings in its own verse, and answers that for the offering alone the verse would have said 'bezeh' or 'be'eleh'; since it says 'bezot', two things are learned: the offerings and the reference to the inauguration section. Rashi explains that 'bezot' is feminine while bull and ram are not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6725,10 +6740,10 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "No final ruling between inauguration and Sinai is reached on this daf. Both positions receive baraita support. The dispute about the source (and its implications) continues on 4b.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [
-          "The 'exclusion of Sadducees' language in the baraita is not merely polemical - it defines who is qualified to transmit authoritative YK practice. Only those who stand in the Oral Torah chain can be trusted to teach the procedure correctly."
+          "Lines 28-35 read the first baraita closely: 'bezot' is shown to teach two things, and 'and it says' (the second verse) is explained as answering the thought that only the first Yom Kippur or only the first High Priest required separation."
         ],
         topicTags: [
           "bezot-feminine",
@@ -6749,27 +6764,27 @@ const DAF_CONTENT = {
       {
         he: "הַזָּאָה",
         translit: "Haza'ah",
-        en: "Sprinkling of purification water mixed with red heifer ashes. During the inauguration it was blood; for the YK and heifer sequestering, water is used. R. Chiyya's principle establishes that water and blood serve the same ritual function here."
+        en: "Sprinkling. The baraita requires that both the Yom Kippur priest and the parah priest be sprinkled upon all seven days from all the chata'ot that were there (Rashi: ash kept from every parah). At the inauguration the sprinkling was blood; R. Chiyya taught that water entered in place of blood."
       },
       {
         he: "בְּזֹאת",
         translit: "Bezot",
-        en: "With this (feminine form). The unexpected feminine form in 'With this Aaron will come into the Sanctuary' signals two teachings: the offerings are stated directly in the verse, while the seven-day sequestering is learned from the inauguration."
+        en: "With this. 'With this (bezot) Aaron shall come into the holy' is read as 'with what is stated in the inauguration section'. The Gemara says that for the offerings alone the verse would have said 'bezeh' or 'be'eleh', so two things are learned from 'bezot'. Rashi explains that 'bezot' is feminine while bull and ram are not."
       },
       {
         he: "צַדּוּקִין",
         translit: "Tzedukim",
-        en: "Sadducees. The sect excluded from transmitting the Yom Kippur service to the Kohen Gadol during his seven days of sequestering; the baraita specifies that this role belongs only to two Torah scholars from among the students of Moses, to the exclusion of Sadducees."
+        en: "Sadducees. The baraita requires that the High Priest be trained all seven days by two Torah scholars from the disciples of Moses, 'to exclude Sadducees'. Rashi explains that the Sadducees altered the Yom Kippur incense service."
       },
       {
         he: "מַעֲלָה בְּעָלְמָא",
         translit: "Maaleh b'alma",
-        en: "Merely a higher standard. A practice voluntarily adopted by the Sages beyond what is strictly derivable. Reish Lakish assigns the sprinkling this status since his Sinai source cannot generate it. The practice is real and observed but lacks a derivational basis in his framework."
+        en: "Merely a stringency. Reish Lakish's answer when asked how the sprinkling fits his derivation from Sinai, where there was no sprinkling. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina."
       },
       {
         he: "לְדוֹרוֹת",
         translit: "L'dorot",
-        en: "For all generations. The verse 'as done this day, so God commanded to do' is cited to establish that the seven-day sequestering is a permanent obligation for every High Priest before every Yom Kippur, not a one-time Aaronic requirement."
+        en: "For the generations. The baraita applies Aaron's seven-day separation at the inauguration to the High Priest of every generation. The Gemara explains that the additional verse 'As he did this day' answers the thought that only the first Yom Kippur or the first High Priest needed separation."
       }
     ],
     rashiLines: [
