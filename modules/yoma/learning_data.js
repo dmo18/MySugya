@@ -15636,7 +15636,7 @@ const DAF_CONTENT = {
   "7b": {
     canonicalRef: "Yoma 7b",
     daf: "7b",
-    summary: "7b continues the tzitz analysis from 7a's closing objection. The Gemara first notes a difficulty: the baraita implies tumah was hutrah for the community, which is difficult for Rav Sheshet's dchuya position; it resolves this by treating it as a tannaitic dispute (tannai hi). The baraita: R. Shimon holds the tzitz effects acceptance whether or not it is on the Kohen Gadol's forehead; R. Yehuda holds it does so only while it is on his forehead. R. Shimon cites the Kohen Gadol's Yom Kippur inner service (performed without the tzitz on his forehead) as proof; R. Yehuda deflects that on Yom Kippur tumah is itself hutrah for the community, so the tzitz plays no role there at all - from which the Gemara infers R. Shimon holds tumah is generally dchuya (so the tzitz is ordinarily needed) - R. Yehuda's hutrah he has already stated in his own words. Abaye then localizes the dispute: both agree a broken tzitz never atones and an intact one worn on the forehead always does; they disagree only when it hangs, intact, on a peg. The word 'tamid' (always) in the tzitz verse is then read differently by each side, and Rabba bar Rav Huna's teaching that one must touch tefillin every hour, a fortiori from the tzitz, is cited - but the Gemara's own comparison justifying that inference breaks off after the single word 'u'mah' ('and what...'); it continues on 8a.",
+    summary: "7b opens with the last words of the baraita begun on 7a: the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says this is difficult for Rav Sheshet, and answers that it is a tannaitic dispute. It cites a baraita: R. Shimon says the tzitz effects acceptance whether or not it is on the Kohen Gadol's forehead; R. Yehuda says it effects acceptance only while it is still on his forehead. R. Shimon offers the Kohen Gadol on Yom Kippur as proof: the tzitz is not on his forehead, and it effects acceptance (Rashi: during the inner service, which he does not enter in the golden garments). R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community (Rashi: it is all a communal offering and needs no appeasement by the tzitz). The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community. Abaye says that when the tzitz is broken, everyone agrees it does not effect acceptance; they disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'; R. Shimon on 'always, for acceptance before the Lord'. The Gemara asks what 'always' means: it cannot mean always on his forehead, since he must go to the restroom and must sleep, so it means it always effects acceptance. For R. Yehuda, 'always' means he must not divert his attention from it, as Rabba bar Rav Huna said: a person must touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument begins with the word 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud.",
     sugyot: [
       {
         id: "yoma-007b-s01",
@@ -15651,28 +15651,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "R. Shimon vs. R. Yehuda on tzitz off-forehead; YK proof deflected; dchuya inferred",
-          oneLine: "The tannaitic dispute: R. Shimon holds the tzitz atones whether on the forehead or not; R. Shimon's own proof from the YK kohein gadol is deflected by R. Yehuda; inference establishes R. Shimon holds dchuya.",
-          shortSummary: "The page opens completing the 7a exchange: the tzitz atones only for tumah that was hutrah for the community - a difficulty for Rav Sheshet's dchuya position. The Gemara resolves this as a tannaitic dispute (tannai hi) and introduces a baraita: R. Shimon holds the tzitz atones whether or not it is on the forehead; R. Yehuda holds it atones only when on the forehead. R. Shimon then cites support for his own view: the YK kohein gadol serves during the inner Yom Kippur service without the tzitz on his forehead (since he wears white linen garments, not the golden ones that include the tzitz) - yet it still effects atonement. This should prove off-forehead atonement works. R. Yehuda deflects: leave the YK case - there, tumah is itself hutrah for the community, so the tzitz plays no role there at all. Implication: R. Shimon holds dchuya (he expects the tzitz to be ordinarily operative even in a communal-tumah case like this one); R. Yehuda holds hutrah (no tzitz role needed at all in Yom Kippur's communal tumah).",
-          whats: "R. Shimon's proof for his own position turns out not to persuade R. Yehuda: he says 'look, the YK kohein gadol doesn't wear the tzitz on his forehead, and it still effects atonement' - citing this to prove off-forehead atonement is real. But R. Yehuda responds: that case doesn't involve the tzitz at all. The proof fails because R. Shimon chose a case where, on R. Yehuda's view, the entire mechanism is inapplicable.",
-          hint: "R. Shimon's proof from the YK kohein gadol seems compelling at first - so why is R. Yehuda able to dismiss it entirely?"
+          oneLine: "The Gemara answers a difficulty for Rav Sheshet with a tannaitic dispute: R. Shimon says the tzitz effects acceptance whether or not it is on the forehead, R. Yehuda only while it is on the forehead; R. Yehuda deflects R. Shimon's proof from the Kohen Gadol on Yom Kippur, and the Gemara infers that R. Shimon holds dchuya.",
+          shortSummary: "The amud opens with the end of the baraita from 7a: the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says this is difficult for Rav Sheshet and answers that it is a tannaitic dispute (tannai hi). A baraita: R. Shimon says the tzitz effects acceptance whether or not it is on the Kohen Gadol's forehead; R. Yehuda says only while it is still on his forehead. R. Shimon says: the Kohen Gadol on Yom Kippur proves it, for the tzitz is not on his forehead and it effects acceptance. Rashi explains that this is during the inner service of the day, which he does not enter in the golden garments. R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz. The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community; Rashi adds that for R. Shimon the tzitz appeases for it, and that this is the tannaitic dispute.",
+          whats: "R. Shimon says that on Yom Kippur the tzitz is not on the Kohen Gadol's forehead and still effects acceptance. R. Yehuda does not answer about the forehead at all: he says that for the Kohen Gadol on Yom Kippur tumah was permitted in the community. From that exchange the Gemara infers R. Shimon's position: tumah is only overridden in the community.",
+          hint: "Why does R. Yehuda answer R. Shimon's Yom Kippur proof by saying that tumah was permitted in the community, and what does the Gemara infer from that about R. Shimon?"
         },
         learning: {
-          learnerQuestion: "Why does R. Shimon's proof from the YK kohein gadol fail to persuade R. Yehuda?",
-          coreTension: "R. Shimon intends to show that off-forehead atonement is real (the YK kohein gadol's service is valid without the tzitz on his forehead). But R. Yehuda says: in that case, tumah is hutrah - the tzitz plays no role whatsoever. So R. Shimon's proof assumes the tzitz is operating in the YK case, but R. Yehuda denies this assumption.",
-          coreMove: "Choosing a proof-case requires identifying a case where the mechanism you are proving IS operative. R. Shimon chose a case where, in R. Yehuda's view, the mechanism is entirely suspended. A proof can only work if both sides agree on the baseline.",
-          resolution: "The argument establishes the positions: R. Shimon = dchuya (tzitz needed, works even off forehead); R. Yehuda = hutrah (tzitz not needed, must be on forehead when worn). Abaye will clarify this in the next sugya.",
+          learnerQuestion: "How does R. Yehuda answer R. Shimon's proof from the Kohen Gadol on Yom Kippur, and what does the Gemara infer from it?",
+          coreTension: "R. Shimon says the Kohen Gadol on Yom Kippur shows that the tzitz effects acceptance when it is not on his forehead. R. Yehuda says to leave that case, because there tumah was permitted in the community; per Rashi, a communal offering there needs no appeasement by the tzitz.",
+          coreMove: "R. Yehuda sets the Yom Kippur case aside by calling tumah permitted there, and the Gemara reads R. Shimon's use of that case as showing that he holds tumah is only overridden in the community (Rashi: so the tzitz does appease for it).",
+          resolution: "The Gemara infers that R. Shimon holds tumah is overridden (dchuya) in the community, while R. Yehuda said it was permitted. Per Rashi, this is the tannaitic dispute the Gemara invoked to answer the difficulty for Rav Sheshet.",
           takeaway: {
-            type: "logical_principle",
-            text: "A proof from an example only works if both parties agree the example falls within the disputed category. Choosing an example where one party says 'this is a completely different category' does not advance the argument - it generates a new clarification (what makes that case different?)."
+            type: "conceptual",
+            text: "In this baraita R. Shimon says the tzitz effects acceptance even off the forehead and cites Yom Kippur; R. Yehuda says it does only while on the forehead and sets Yom Kippur aside because tumah was permitted there in the community. The Gemara infers from this that R. Shimon holds tumah is overridden in the community."
           },
           reasoningPattern: {
-            id: "proof-by-wrong-example",
+            id: "inference-from-rebuttal",
             category: "analytical",
-            notes: "R. Shimon's YK example fails to persuade because R. Yehuda denies it falls in the relevant category. The exchange is instructive: it forces R. Yehuda to articulate exactly why the YK case is different (hutrah l'tzibbur), which clarifies both positions and reveals by inference that R. Shimon himself must hold dchuya."
+            notes: "R. Yehuda rejects R. Shimon's example by saying tumah was permitted there for the community. The Gemara draws an inference (mikhlal) from this exchange about R. Shimon's own view: he holds tumah is overridden in the community."
           },
-          ahaMoment: "The inference from R. Yehuda's deflection is the key insight: because R. Yehuda says 'the tzitz doesn't operate in YK because tumah is hutrah there,' and R. Shimon had cited that very case as an ordinary illustration of his general rule, we learn that in R. Shimon's own view, there ARE cases where the tzitz DOES need to operate for the community's tumah. That means R. Shimon holds dchuya.",
-          learningBlocker: "Students may think R. Shimon's citation of the YK case is a routine, uncontested example. It is not - R. Yehuda specifically denies it belongs to the category R. Shimon needs it to illustrate, since he considers YK a completely different (hutrah) case where no tzitz atonement is needed at all.",
-          memoryAnchor: "R. Shimon: cites YK kohein gadol as proof off-forehead atonement is real. R. Yehuda: wrong category - YK is hutrah, tzitz not relevant there. Inference: R. Shimon holds dchuya (tzitz does atone; therefore off-forehead matters to him), R. Yehuda holds hutrah (tzitz irrelevant in YK; forehead only matters when the tzitz is actually worn)."
+          ahaMoment: "R. Shimon said that on Yom Kippur the tzitz 'effects acceptance' even though it is not on the forehead. R. Yehuda answered that there tumah was permitted in the community. So the exchange reveals that the two disagree about more than the forehead: the Gemara infers that R. Shimon holds tumah is only overridden in the community.",
+          learningBlocker: "Students may read R. Yehuda's answer as a statement about where the tzitz is worn. It is not: R. Yehuda says that for the Kohen Gadol on Yom Kippur tumah was permitted in the community. Rashi explains that the whole is a communal offering and needs no appeasement by the tzitz.",
+          memoryAnchor: "R. Shimon: Yom Kippur proves it - off the forehead, still effects acceptance. R. Yehuda: leave Yom Kippur - tumah was permitted there in the community. Gemara: so R. Shimon holds dchuya."
         },
         lines: [
           { id: "yoma-007b-l01", kind: "gemara", he: "הָא אֵינוֹ נוֹשֵׂא אֶלָּא עֲוֹן טוּמְאָה שֶׁהוּתְּרָה\nמִכְּלָלָהּ בְּצִיבּוּר. וְקַשְׁיָא לְרַב שֵׁשֶׁת! תַּנָּאֵי\nהִיא. דְּתַנְיָא: צִיץ, בֵּין שֶׁיֶּשְׁנוֹ עַל מִצְחוֹ בֵּין\nשֶׁאֵינוֹ עַל מִצְחוֹ — מְרַצֶּה, דִּבְרֵי רַבִּי שִׁמְעוֹן.",
@@ -15689,35 +15689,41 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "objection",
-            label: "Difficulty for Rav Sheshet, resolved as a tannaitic dispute",
+            label: "End of the 7a baraita is difficult for Rav Sheshet",
             speaker: "Gemara",
-            text: "The tzitz atones only for tumah that was hutrah for the community - which is a difficulty for Rav Sheshet's dchuya position (he holds it is not hutrah). The Gemara resolves this: it is a tannaitic dispute (tannai hi), and introduces a baraita on tzitz atonement.",
+            text: "The baraita concludes that the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says: and this is difficult for Rav Sheshet.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l01",
                 vilnaLine: 1,
-                note: "The difficulty against Rav Sheshet and its tannai hi resolution"
+                note: "End of the baraita: tumah permitted from its general prohibition in the community"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007b-l01",
+                vilnaLine: 2,
+                note: "The difficulty for Rav Sheshet"
               }
             ]
           },
           {
             id: "step-02",
-            type: "proof",
-            label: "Tannaitic baraita: R. Shimon (always atones) vs. R. Yehuda (only on forehead)",
-            speaker: "Baraita",
-            text: "R. Shimon: the tzitz atones whether it is on the High Priest's forehead or not. R. Yehuda: only when it is actually on the forehead.",
+            type: "citation",
+            label: "Tannai hi: R. Shimon vs. R. Yehuda on the tzitz off the forehead",
+            speaker: "Gemara (citing a baraita)",
+            text: "The Gemara answers that it is a tannaitic dispute, and cites a baraita: R. Shimon says the tzitz effects acceptance whether or not it is on his forehead. R. Yehuda says: while it is still on his forehead it effects acceptance; when it is no longer on his forehead it does not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l01",
                 vilnaLine: 3,
-                note: "R. Shimon's opening position in the baraita"
+                note: "Tannai hi, and R. Shimon's position in the baraita"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l04",
-                vilnaLine: 4,
+                vilnaLine: 5,
                 note: "R. Yehuda's position in the baraita"
               }
             ]
@@ -15725,45 +15731,45 @@ const DAF_CONTENT = {
           {
             id: "step-03",
             type: "proof",
-            label: "R. Shimon cites: YK kohein gadol proves off-forehead atonement",
-            speaker: "R. Shimon (in baraita)",
-            text: "The YK kohein gadol serves during the inner service wearing only white linen - not the golden garments that include the tzitz. The tzitz is not on his forehead. Yet it still effects atonement. This proves atonement works even without the tzitz on the forehead.",
+            label: "R. Shimon: the Kohen Gadol on Yom Kippur will prove it",
+            speaker: "R. Shimon (in the baraita)",
+            text: "R. Shimon says to R. Yehuda: the Kohen Gadol on Yom Kippur will prove it, for the tzitz is not on his forehead and it effects acceptance. Rashi explains that this is during the inner service of the day, which he does not enter in the golden garments.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l04",
-                vilnaLine: 6,
-                note: "R. Shimon's proof from the YK kohein gadol"
+                vilnaLine: 7,
+                note: "R. Shimon's proof from the Kohen Gadol on Yom Kippur"
               }
             ]
           },
           {
             id: "step-04",
             type: "rejection",
-            label: "R. Yehuda: YK case is hutrah, tzitz does not operate there",
-            speaker: "R. Yehuda (in baraita)",
-            text: "Leave the YK case - there, tumah is hutrah l'tzibbur (the prohibition is entirely suspended). The tzitz does not need to operate in that context. That case cannot prove anything about how the tzitz works when it does need to operate.",
+            label: "R. Yehuda: leave Yom Kippur, where tumah was permitted in the community",
+            speaker: "R. Yehuda (in the baraita)",
+            text: "R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l08",
                 vilnaLine: 9,
-                note: "R. Yehuda's deflection; hutrah vs. dchuya implication"
+                note: "R. Yehuda's answer: tumah was permitted for him in the community"
               }
             ]
           },
           {
             id: "step-05",
             type: "inference",
-            label: "R. Shimon = dchuya; R. Yehuda = hutrah",
+            label: "Inference: R. Shimon holds dchuya",
             speaker: "Gemara",
-            text: "We infer about R. Shimon: he treats the tzitz as ordinarily necessary for communal tumah, which is why he expected the YK case to be an unremarkable instance of it - so he holds dchuya. R. Yehuda's hutrah he has already stated himself: tumah is fully permitted for the community there, so the tzitz need only be evaluated when it is actually worn.",
+            text: "The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community. Rashi adds that for R. Shimon the tzitz appeases for it, and that this is the tannaitic dispute the Gemara invoked.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l08",
                 vilnaLine: 10,
-                note: "The dchuya position inferred from R. Shimon's proof-choice; R. Yehuda's hutrah is his own stated position"
+                note: "Mikhlal: R. Shimon holds tumah is overridden in the community"
               }
             ]
           }
@@ -15777,20 +15783,20 @@ const DAF_CONTENT = {
           "yoma-007a-s01"
         ],
         prerequisiteKnowledge: [
-          "The tzitz's scope of atonement and the Rav Sheshet/Rav Nachman dchuya-vs-hutrah dispute framed on 7a; the tannaitic forehead-location dispute itself is introduced fresh on 7b.",
-          "What 'dchuya' and 'hutrah' mean for tumah affecting public/communal offerings."
+          "Background only, from 7a: Rav Sheshet's position that tumah is overridden (dchuya) in the community, and the baraita on which sin the tzitz bears, whose last words open 7b.",
+          "What 'dchuya' (overridden) and 'hutrah' (permitted) mean for tumah in the community."
         ],
         misconceptions: [
           {
-            misconception: "R. Shimon's proof from the YK kohein gadol supports R. Yehuda's position.",
-            correction: "R. Shimon intends it to prove off-forehead atonement is real (supporting his own view). But R. Yehuda rejects that example - he considers it a completely different category (hutrah, where no tzitz atonement is needed)."
+            misconception: "R. Shimon's proof from the Kohen Gadol on Yom Kippur supports R. Yehuda's position.",
+            correction: "R. Shimon offers it as proof of his own view, that the tzitz effects acceptance off the forehead. R. Yehuda rejects the example, saying that for the Kohen Gadol on Yom Kippur tumah was permitted in the community."
           }
         ],
         relatedSugyot: [
           {
             daf: "7a",
             sugyaId: "yoma-007a-s01",
-            reason: "Rav Sheshet's dchuya proofs and the tzitz sin-scope that set up this conclusion"
+            reason: "The 7a sugya in which the baraita that ends at the start of 7b begins, and in which Rav Sheshet's dchuya position is discussed"
           },
           {
             daf: "7b",
@@ -15801,17 +15807,17 @@ const DAF_CONTENT = {
         visualizableElements: [
           {
             type: "contrast",
-            item: "The kohein gadol wearing full golden vestments (with tzitz on forehead, outer service) contrasted with white linen (inner YK service, no tzitz): the gold vestments including the tzitz are not worn during the inner service, which is the factual basis of R. Shimon's proof. R. Yehuda's rebuttal is not about the vestments at all - it is that on Yom Kippur tumah is itself hutrah for the community, so the tzitz's atonement is not operating there."
+            item: "Two sides of the baraita: R. Shimon - the tzitz effects acceptance on or off the forehead, citing the Kohen Gadol on Yom Kippur (Rashi: the inner service, not entered in the golden garments); R. Yehuda - only while on the forehead, setting Yom Kippur aside because tumah was permitted there in the community."
           }
         ],
         quizSeeds: [
           {
-            question: "Why does R. Shimon's proof from the YK kohein gadol fail to persuade R. Yehuda?",
-            answer: "R. Shimon points to the YK inner service as proof that atonement works without the tzitz on the forehead. But R. Yehuda says: in that case, tumah is hutrah l'tzibbur - the tzitz does not operate at all. So the example proves nothing about cases where the tzitz does need to atone."
+            question: "How does R. Yehuda answer R. Shimon's proof from the Kohen Gadol on Yom Kippur?",
+            answer: "He says to leave the Kohen Gadol on Yom Kippur, because for him tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz."
           },
           {
-            question: "What is the inference about R. Shimon's position on dchuya/hutrah from this exchange?",
-            answer: "Since R. Yehuda says the YK case is different (hutrah - tzitz not needed), and R. Shimon had cited it as an ordinary example, this implies R. Shimon holds there ARE cases where the community's tumah needs tzitz atonement. This means R. Shimon holds dchuya, not hutrah."
+            question: "What does the Gemara infer about R. Shimon from this exchange?",
+            answer: "That R. Shimon holds tumah is only overridden (dchuya) in the community; Rashi adds that for him the tzitz appeases for it."
           }
         ],
         finalRuling: "",
@@ -15845,28 +15851,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Abaye: peg case is the real dispute; 'tamid' analyzed; kal v'chomer to tefillin",
-          oneLine: "Abaye localizes the dispute to the tzitz-hanging-on-a-peg case; 'tamid' cannot mean always-on-forehead; R. Yehuda reads it as mindfulness; R. Shimon as perpetual atonement; kal v'chomer from tzitz to tefillin.",
-          shortSummary: "Abaye clarifies: when the tzitz is broken, both R. Yehuda and R. Shimon agree it does not effect acceptance. Their dispute is only when the tzitz is intact but hanging on a peg (not on the forehead). R. Yehuda reads 'al mitzcho v'nasa' - the tzitz must actually be on the forehead to atone. R. Shimon reads 'tamid l'ratzon lifnei Hashem' - it always effects acceptance. 'Tamid' cannot mean literally always-on-forehead: the kohen must use a restroom and must sleep. So R. Shimon reads 'tamid' as 'perpetually atones' (even off the forehead) and R. Yehuda reads it as 'do not be distracted from it.' Rabba bar Rav Huna teaches, a fortiori from the tzitz, that one must touch tefillin every single hour - but the Gemara's own comparison justifying that inference breaks off after the single word 'u'mah'; it continues on 8a.",
-          whats: "Abaye's localization is the key move: by identifying the precise case that divides R. Yehuda and R. Shimon (tzitz on peg), he eliminates unnecessary debate about broken tzitz and tzitz on forehead (both cases are unanimous). The kal v'chomer to tefillin is a bonus application showing how Temple-law principles migrate to everyday practice.",
+          oneLine: "Abaye: with a broken tzitz all agree it does not effect acceptance; they disagree when it hangs on a peg. 'Always' cannot mean always on the forehead, so for R. Shimon it means always effecting acceptance and for R. Yehuda not diverting attention, as in Rabba bar Rav Huna's a fortiori teaching on tefillin, which breaks off at the end of the amud.",
+          shortSummary: "Abaye says: when the tzitz is broken, everyone agrees it does not effect acceptance; they disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'; R. Shimon on 'always, for acceptance before the Lord'. The Gemara asks what 'always' means: if always on his forehead, is that possible? Must he not go to the restroom and sleep? Rather, it always effects acceptance. And for R. Yehuda too, 'always' is written? That 'always' means he must not divert his attention from it, as Rabba bar Rav Huna said: a person must touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument begins with the word 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud.",
+          whats: "Abaye names one case all agree on (a broken tzitz does not effect acceptance) and one case they dispute (the tzitz hanging on a peg), and ties each side to a phrase of the verse. The Gemara then explains how each side reads 'always'; for R. Yehuda it is not diverting attention, the basis Rabba bar Rav Huna uses for touching tefillin every hour.",
           hint: "Neither R. Yehuda nor R. Shimon can read 'tamid' as meaning the tzitz is literally always on the Kohen Gadol's forehead - so what does each side think the word is teaching instead?"
         },
         learning: {
-          learnerQuestion: "How does Abaye's localization change the dispute?",
-          coreTension: "Before Abaye, R. Yehuda and R. Shimon seem to disagree about all off-forehead scenarios. After Abaye, they only disagree about the peg case. Broken tzitz is unanimous (no atonement); on forehead is unanimous (yes atonement). This narrowing is clarifying and shows the dispute is really about verse interpretation, not about empirical questions about where the tzitz needs to be.",
-          coreMove: "Once the dispute is localized to the peg case, the verse analysis reveals the real disagreement: R. Yehuda reads 'al mitzcho v'nasa' as requiring the tzitz to actually be on the forehead; R. Shimon reads 'tamid l'ratzon' as the tzitz always effecting acceptance, whether worn or not.",
-          resolution: "The dispute is left unresolved on this daf: Abaye's localization and the 'tamid' analysis set out both positions precisely, but the Gemara reaches no halachic conclusion here. Rabba bar Rav Huna's teaching that one must touch tefillin every hour, a fortiori from the tzitz, is cited - but the Gemara's own comparison justifying that inference breaks off after the word 'u'mah'; it continues on 8a.",
+          learnerQuestion: "According to Abaye, where exactly do R. Yehuda and R. Shimon disagree, and how does each read 'always'?",
+          coreTension: "Abaye says a broken tzitz does not effect acceptance according to everyone, and places the dispute in the case of a tzitz hanging on a peg. R. Shimon's verse says 'always', but the Gemara shows it cannot mean the tzitz is always on the forehead, since he must go to the restroom and sleep.",
+          coreMove: "Once the dispute is localized to the peg case, the verse analysis reveals the real disagreement: R. Yehuda reads 'al metzach v'nasa' ('on the forehead ... and he shall bear') as requiring the tzitz to actually be on the forehead; R. Shimon reads 'tamid l'ratzon' as the tzitz always effecting acceptance, whether worn or not.",
+          resolution: "No halachic decision is given on this amud: Abaye and the Gemara set out each side's reading. Rabba bar Rav Huna's teaching that one must touch tefillin every hour, a fortiori from the tzitz, is cited; the a fortiori argument begins with 'u'mah' and breaks off at the end of the amud, continuing on the next amud.",
           takeaway: {
-            type: "logical_principle",
-            text: "Localizing a dispute to its precise scope is as valuable as resolving it. Abaye identifies the one case the tanaim actually disagree about, preventing overextension of both positions and allowing the verse analysis to be targeted."
+            type: "derivation_principle",
+            text: "Abaye places the dispute in the case of a tzitz hanging on a peg, R. Yehuda reading 'on the forehead... and he shall bear' and R. Shimon reading 'always, for acceptance'. For R. Yehuda, 'always' means not diverting attention from the tzitz."
           },
           reasoningPattern: {
             id: "dispute-localization",
             category: "analytical",
-            notes: "Abaye's technique: identify the cases both sides already agree on (broken - never atones; on the forehead - always atones), so the real dispute is narrowed to what remains - the peg case."
+            notes: "Abaye states a case both sides agree on (a broken tzitz does not effect acceptance) and names the case they dispute (the tzitz hanging on a peg), then gives each side's verse."
           },
-          ahaMoment: "'Tamid' cannot mean always-literally-on-forehead - the kohein has to go to the bathroom and sleep! This seemingly obvious observation forces both positions to give 'tamid' a different meaning, revealing the actual dispute is about what 'tamid' teaches, not about forehead physics.",
-          learningBlocker: "Students may think Abaye's localization means R. Yehuda and R. Shimon no longer disagree about any physical scenario. They still do - specifically the peg case (intact tzitz, not on the forehead). What Abaye's move does is narrow which physical scenario is actually disputed, from 'every off-forehead case' down to just that one.",
-          memoryAnchor: "Broken tzitz = both agree no atonement. On forehead = both agree yes. Peg = the dispute. R. Yehuda: 'al mitzcho v'nasa' = must actually be on the forehead. R. Shimon: 'tamid liratzon' = always atones, forehead or not. Then: Rabba bar Rav Huna's tefillin rule (touch every hour), a fortiori from the tzitz - the Gemara's own comparison proving it cuts off after 'u'mah'; continues on 8a."
+          ahaMoment: "'Always' cannot mean the tzitz is always on his forehead: the Gemara asks whether he does not need to go to the restroom and to sleep. So R. Shimon reads 'always' as always effecting acceptance, and R. Yehuda, for whom the word is also written, reads it as not diverting his attention from it.",
+          learningBlocker: "Students may think Abaye's statement means R. Yehuda and R. Shimon no longer disagree about any case. They still disagree about a tzitz hanging on a peg; Abaye only states that for a broken tzitz both agree it does not effect acceptance.",
+          memoryAnchor: "Broken tzitz = all agree, no acceptance. Peg = the dispute. R. Yehuda: 'on the forehead... and he shall bear'. R. Shimon: 'always, for acceptance'. 'Always' for R. Yehuda = do not divert attention, like touching tefillin every hour - and the a fortiori breaks off at 'u'mah'."
         },
         lines: [
           { id: "yoma-007b-l11", kind: "gemara", he: "אָמַר אַבָּיֵי: בְּנִשְׁבַּר הַצִּיץ דְּכוּלֵּי עָלְמָא\nלָא פְּלִיגִי דְּלָא מְרַצֶּה. כִּי פְּלִיגִי דִּתְלֵי בְּסִיכְּתָא,\nרַבִּי יְהוּדָה סָבַר: ״עַל מֵצַח ... וְנָשָׂא״,",
@@ -15886,66 +15892,102 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "distinction",
-            label: "Abaye: broken tzitz unanimous; peg case is the actual dispute",
+            label: "Abaye: broken tzitz agreed; the dispute is a tzitz hanging on a peg",
             speaker: "Abaye",
-            text: "When the tzitz is broken, everyone agrees it does not effect acceptance. The dispute is only when the tzitz is hanging on a peg - intact but not on the forehead. R. Yehuda reads the verse 'al mitzcho (on his forehead) ... v'nasa (and he shall bear)' as requiring the tzitz to actually be on the forehead for it to atone. R. Shimon reads a different clause of the same verse, 'tamid l'ratzon lifnei Hashem' (it shall be always for acceptance before the Lord), as teaching that the tzitz always effects acceptance.",
+            text: "When the tzitz is broken, everyone agrees it does not effect acceptance. They disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'. R. Shimon relies on 'always, for acceptance before the Lord'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l11",
                 vilnaLine: 11,
-                note: "Abaye localizes the dispute to the peg case; R. Yehuda's verse-based position"
+                note: "Abaye: broken tzitz agreed; dispute on the peg; R. Yehuda's verse"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l13",
                 vilnaLine: 13,
-                note: "Abaye continues, in the same statement: R. Shimon's verse-based position"
+                note: "R. Shimon's verse: always, for acceptance"
               }
             ]
           },
           {
             id: "step-02",
-            type: "proof",
-            label: "'Tamid' analyzed: cannot mean always-literally-on-forehead",
+            type: "question",
+            label: "What does 'always' mean?",
             speaker: "Gemara",
-            text: "What does 'tamid' (always) mean here? It cannot mean the tzitz is literally always on the Kohen Gadol's forehead - he must use a restroom and must sleep. So it must mean: the tzitz always effects acceptance, on the forehead or not.",
+            text: "What is 'always'? If it means always on his forehead, is that possible? Does he not need to go to the restroom, and does he not need to sleep?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l13",
                 vilnaLine: 14,
-                note: "The Gemara's own elaboration of R. Shimon's 'tamid' reading (Abaye's own statement ends before this point)"
+                note: "The question on 'always'"
               }
             ]
           },
           {
             id: "step-03",
-            type: "proof",
-            label: "'Tamid' for R. Yehuda: mindfulness, not physical presence; Rabba bar Rav Huna's tefillin rule",
+            type: "answer",
+            label: "For R. Shimon: 'always' effects acceptance",
             speaker: "Gemara",
-            text: "And for R. Yehuda too, doesn't the verse say 'tamid'? That word teaches that the Kohen Gadol must never divert his attention from the tzitz. Rabba bar Rav Huna cites this as the basis for an a fortiori teaching: a person is obligated to touch his tefillin every single hour, derived a fortiori from the tzitz.",
+            text: "Rather, 'always' means it always effects acceptance.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-007b-l15",
-                vilnaLine: 15,
-                note: "R. Yehuda's 'tamid' reading and Rabba bar Rav Huna's a fortiori teaching"
+                lineId: "yoma-007b-l13",
+                vilnaLine: 14,
+                note: "Rather, it always effects acceptance"
               }
             ]
           },
           {
             id: "step-04",
-            type: "transition",
-            label: "Physical cutoff: the kal vachomer's own comparison is on 8a",
+            type: "challenge",
+            label: "For R. Yehuda too, 'always' is written",
             speaker: "Gemara",
-            text: "The Gemara's own text then begins to spell out why this a fortiori inference holds, opening with the word 'u'mah' ('and what...') - but the daf's text breaks off after this single word. The comparison (how many times God's name appears on the tzitz versus on tefillin) and its conclusion are given only on 8a.",
+            text: "And for R. Yehuda too, is 'always' not written?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007b-l15",
+                vilnaLine: 15,
+                note: "The challenge from 'always' to R. Yehuda"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "answer",
+            label: "For R. Yehuda: do not divert attention; Rabba bar Rav Huna on tefillin",
+            speaker: "Gemara",
+            text: "That 'always' means he must not divert his attention from it, in line with Rabba bar Rav Huna, who said: a person is obligated to touch his tefillin every hour, a fortiori from the tzitz.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007b-l15",
+                vilnaLine: 16,
+                note: "Not diverting attention; Rabba bar Rav Huna introduced"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-007b-l15",
+                vilnaLine: 17,
+                note: "Touching tefillin every hour, a fortiori from the tzitz"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "transition",
+            label: "The a fortiori argument breaks off at the end of the amud",
+            speaker: "Gemara",
+            text: "The a fortiori argument begins with the word 'u'mah' ('and if...') and the amud ends there; the argument continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l18",
                 vilnaLine: 18,
-                note: "The daf's physical cutoff at the single word 'ומה'"
+                note: "The amud ends at the word 'u'mah'"
               }
             ]
           }
@@ -15960,12 +16002,12 @@ const DAF_CONTENT = {
           "yoma-007b-s01"
         ],
         prerequisiteKnowledge: [
-          "What a 'peg' (yated/sichta) case means in Temple service - an object hung up but not worn."
+          "Sichta: Rashi explains it as a peg (yated); the case is a tzitz hanging on a peg rather than worn."
         ],
         misconceptions: [
           {
-            misconception: "'Tamid' means the kohein gadol must literally never remove the tzitz from his forehead.",
-            correction: "Both sides agree 'tamid' cannot mean the tzitz is literally always physically on the forehead, since the kohein must sleep and use a restroom. R. Shimon reads 'tamid' as 'perpetually atones'; R. Yehuda reads it as a mindfulness obligation."
+            misconception: "'Always' means the Kohen Gadol must literally never remove the tzitz from his forehead.",
+            correction: "The Gemara rejects that reading, since he needs to go to the restroom and to sleep. For R. Shimon 'always' means it always effects acceptance; for R. Yehuda it means he must not divert his attention from it."
           }
         ],
         relatedSugyot: [
@@ -15977,23 +16019,23 @@ const DAF_CONTENT = {
           {
             daf: "8a",
             sugyaId: "yoma-008a-s01",
-            reason: "The verse analysis is continued in 8a, tracing R. Yehuda and R. Shimon's derivations"
+            reason: "The a fortiori argument that breaks off at the end of 7b continues on 8a"
           }
         ],
         visualizableElements: [
           {
             type: "comparison",
-            item: "Three panels: (1) broken tzitz - no atonement (unanimous); (2) tzitz on forehead - atonement (unanimous); (3) tzitz hanging on peg - disputed (R. Yehuda: no; R. Shimon: yes). The peg case is the real dispute."
+            item: "Two panels from Abaye: (1) broken tzitz - all agree it does not effect acceptance; (2) tzitz hanging on a peg - disputed, R. Yehuda relying on 'on the forehead... and he shall bear', R. Shimon on 'always, for acceptance'."
           }
         ],
         quizSeeds: [
           {
-            question: "According to Abaye, what is the one case where R. Yehuda and R. Shimon actually disagree?",
-            answer: "When the tzitz is intact but hanging on a peg (not on the forehead). Broken tzitz = both agree it does not atone. Tzitz on forehead = both agree it atones."
+            question: "According to Abaye, in which case do R. Yehuda and R. Shimon not disagree, and in which do they disagree?",
+            answer: "When the tzitz is broken, all agree it does not effect acceptance. They disagree when it hangs on a peg."
           },
           {
-            question: "What teaching does Rabba bar Rav Huna derive a fortiori from the tzitz, and what part of the Gemara's reasoning for it is missing from this daf?",
-            answer: "Rabba bar Rav Huna teaches that a person must touch his tefillin every single hour, an a fortiori inference from the tzitz. The daf states this teaching but breaks off, after the single word 'u'mah', right as the Gemara begins to spell out the comparison (how many times God's name appears on each) that justifies the inference; that comparison and its conclusion are only given on 8a."
+            question: "What does Rabba bar Rav Huna teach a fortiori from the tzitz, and how far does the argument get on this amud?",
+            answer: "A person is obligated to touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument itself begins with 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud."
           }
         ],
         finalRuling: "",
@@ -16020,17 +16062,17 @@ const DAF_CONTENT = {
       {
         he: "צִיץ",
         translit: "Tzitz",
-        en: "The golden headband worn by the High Priest bearing the words 'Holy to God.' At issue: does it atone when not physically on the forehead?"
+        en: "The Kohen Gadol's forehead plate. At issue on this amud: does it effect acceptance when it is not on his forehead?"
       },
       {
         he: "דְּחוּיָה",
         translit: "Dchuya",
-        en: "Overridden - the view that tumah is technically prohibited but overridden for communal offerings; the prohibition still applies."
+        en: "Overridden. The Gemara infers that R. Shimon holds tumah is only overridden in the community; Rashi adds that the tzitz then appeases for it."
       },
       {
         he: "הוּתְּרָה",
         translit: "Hutrah",
-        en: "Permitted - the view that tumah is fully permitted for communal offerings; no prohibition applies."
+        en: "Permitted. R. Yehuda's words: tumah was permitted for the Kohen Gadol on Yom Kippur in the community; Rashi explains that, being all a communal offering, it needs no appeasement by the tzitz."
       }
     ],
     rashiLines: [
