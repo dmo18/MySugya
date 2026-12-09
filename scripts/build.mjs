@@ -1,6 +1,7 @@
 import { build } from 'esbuild';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
+import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -184,8 +185,50 @@ if (selectedModule) {
   await cp(join(root, 'modules'), join(dist, 'modules'), { recursive: true });
 }
 
+// Cache keys for data and styles. The app loads each module's data as
+// `<dataScript>?v=<dataVersion>`, but dataVersion is a hand-managed label
+// that content PRs do not bump, so browsers and the Pages CDN could keep
+// serving an old learning_data.js after new content merged. In dist/ only,
+// append a short content hash of the built data file to every manifest
+// dataVersion, so the cache key changes exactly when the data changes. The
+// committed manifest.js keeps its human label untouched.
+function contentHash(text) {
+  return createHash('sha256').update(text).digest('hex').slice(0, 10);
+}
+{
+  const distManifestPath = join(dist, 'manifest.js');
+  const manifestText = await readFile(distManifestPath, 'utf8');
+  const entryRe = /dataScript(\s*["']?\s*:\s*)"([^"]+)"(\s*,\s*["']?dataVersion["']?\s*:\s*)"([^"]+)"/g;
+  let stamped = 0;
+  const pending = [];
+  for (const m of manifestText.matchAll(entryRe)) pending.push(m);
+  let out = manifestText;
+  for (const m of pending) {
+    const [whole, sep1, dataScript, sep2, label] = m;
+    if (!dataScriptPattern.test(dataScript)) {
+      throw new Error(`build.mjs: unsafe dataScript in built manifest: ${dataScript}`);
+    }
+    let dataText;
+    try {
+      dataText = await readFile(join(dist, dataScript), 'utf8');
+    } catch {
+      continue; // module not part of this build (e.g. --module selection)
+    }
+    const baseLabel = label.replace(/\+[0-9a-f]{10}$/, '');
+    const replacement = `dataScript${sep1}"${dataScript}"${sep2}"${baseLabel}+${contentHash(dataText)}"`;
+    out = out.replace(whole, replacement);
+    stamped++;
+  }
+  if (!stamped) {
+    throw new Error('build.mjs: no manifest dataVersion was stamped with a data content hash');
+  }
+  await writeFile(distManifestPath, out);
+}
+const stylesKey = contentHash(await readFile(join(dist, 'styles.css'), 'utf8'));
+
 let html = await readFile(join(root, 'index.html'), 'utf8');
 html = html
+  .replace(/href="styles\.css(?:\?v=[^"]*)?"/g, `href="styles.css?v=${stylesKey}"`)
   .replace(/manifest\.js(?:\?v=[^"]*)?/g, `manifest.js?v=${version}`)
   .replace(/\n\s*<script src="https:\/\/unpkg\.com\/react[^\n]+<\/script>/g, '')
   .replace(/\n\s*<script src="https:\/\/unpkg\.com\/react-dom[^\n]+<\/script>/g, '')
