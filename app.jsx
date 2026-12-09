@@ -2461,15 +2461,16 @@ function HelpOverlay({ open, onClose }) {
         </div>
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
-          A free Talmud study companion, in active development. Yoma is complete;
-          more masechtot are being added over time.
+          A free Talmud study companion, in active development. All of Yoma is live,
+          its learning notes are being re-checked against the Hebrew source, and more
+          masechtot are being added over time.
         </p>
         <ul className="help-list">
           <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to jump straight to any daf.</li>
-          <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English, Rashi shown inline with the gemara.</li>
+          <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English. Tap a line's Rashi button to open Rashi inline beneath it.</li>
           <li><strong>Follow the argument.</strong> Each sugya is mapped into its moves - question, proof, objection, resolution.</li>
           <li><strong>Track your place.</strong> Bookmark, mark complete, and resume where you left off - saved on your device.</li>
-          <li><strong>Tune the page.</strong> Open Tweaks inside a daf for theme, font sizes, and reading aids.</li>
+          <li><strong>Tune the page.</strong> Open Tweaks (⚙) inside a daf for font sizes, reading aids, and position indicators.</li>
         </ul>
         <p className="help-foot">
           Because this is an early release, some daf are still being enriched and details may change.
