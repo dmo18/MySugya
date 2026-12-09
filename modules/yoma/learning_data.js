@@ -3580,7 +3580,7 @@ const DAF_CONTENT = {
         daf: "2b",
         vilnaLine: 29,
         he: "לענין",
-        en: "Regarding - the daf ends mid-word here; the comment (identifying the mnemonic 'PZR KSHB', the six halakhic distinctions of Shemini Atzeret) continues on 3a.",
+        en: "'Regarding' - the comment breaks off here at the end of the amud and continues on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
