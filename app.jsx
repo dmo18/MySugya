@@ -2461,15 +2461,16 @@ function HelpOverlay({ open, onClose }) {
         </div>
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
-          A free Talmud study companion, in active development. Yoma is complete;
-          more masechtot are being added over time.
+          A free Talmud study companion, in active development. All of Yoma is live,
+          its learning notes are being re-checked against the Hebrew source, and more
+          masechtot are being added over time.
         </p>
         <ul className="help-list">
           <li><strong>Pick a masechta</strong> from the home page, or press <kbd>/</kbd> to jump straight to any daf.</li>
-          <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English, Rashi shown inline with the gemara.</li>
+          <li><strong>Read side by side.</strong> Hebrew with nekudot and elucidated English. Tap a line's Rashi button to open Rashi inline beneath it.</li>
           <li><strong>Follow the argument.</strong> Each sugya is mapped into its moves - question, proof, objection, resolution.</li>
           <li><strong>Track your place.</strong> Bookmark, mark complete, and resume where you left off - saved on your device.</li>
-          <li><strong>Tune the page.</strong> Open Tweaks inside a daf for theme, font sizes, and reading aids.</li>
+          <li><strong>Tune the page.</strong> Open Tweaks (⚙) inside a daf for font sizes, reading aids, and position indicators.</li>
         </ul>
         <p className="help-foot">
           Because this is an early release, some daf are still being enriched and details may change.
@@ -2570,7 +2571,8 @@ function LandingPage() {
           </div>
           <p className="landing-beta-note">
             <span className="lbn-pill">Beta</span>
-            Yoma is complete and live. More masechtot are being added - this is an
+            All of Yoma is live. Its learning notes are being re-checked against the
+            Hebrew source, page by page, and more masechtot are on the way. This is an
             early, evolving release.
             <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
               How it works
@@ -2661,9 +2663,9 @@ function LandingPage() {
             {[
               { ic: "§",   he: false, t: "Sugya structure",            d: "Each daf split into labeled discussion units. Navigate by topic, not just by line." },
               { ic: "א",   he: false, t: "Interlinear Hebrew-English", d: "Full nekudot with Sefaria-sourced English. Toggle vowel marks anytime." },
-              { ic: "↯",   he: false, t: "Argument flow",              d: "Question, proof, objection, resolution - mapped for every sugya." },
+              { ic: "↯",   he: false, t: "Argument flow",              d: "Question, proof, objection, resolution - mapped for every sugya, with a quiz and common mistakes to check yourself." },
               { ic: "רש\"י", he: true, t: "Rashi commentary",          d: "All Rashi lines, shown inline with the gemara, with Vilna references and English helpers." },
-              { ic: "מ",   he: false, t: "Glossary per daf",           d: "Aramaic and Hebrew key terms defined in context, in plain language." },
+              { ic: "מ",   he: false, t: "Daf glossaries",             d: "Aramaic and Hebrew key terms defined in context, in plain language, on the pages that have them." },
               { ic: "★",   he: false, t: "Progress tracking",          d: "Bookmark, mark complete, and resume exactly where you left off - stored on your device." },
             ].map(f => (
               <div className="lf-item" key={f.t}>
