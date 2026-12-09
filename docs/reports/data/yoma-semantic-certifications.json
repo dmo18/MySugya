@@ -96123,311 +96123,131 @@
       "daf": "9b",
       "state": "CERTIFIED",
       "firstPass": {
-        "reviewId": "rv3g-first-9b",
-        "reviewerContextId": "rv3-ctx-first-9b-8216c0527ad660fc",
+        "reviewId": "rv3h-first-9b",
+        "reviewerContextId": "rv3-ctx-first-9b-2f1fe03d9ccf8794",
         "sourceFirst": true,
         "verdict": "VERIFIED",
-        "reviewedSourceFingerprint": "f0632a6ca5018934b086b168db6c34c7297cf18167c0c1d85a5f4634c91280b5",
+        "reviewedSourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
         "reviewedSemanticFingerprint": "0cdfc4ca3404168474c3c2f315d7bfb43a7df472e28a7cd06724a86d33d625b1",
         "evidence": {
-          "reviewId": "rv3g-first-9b",
+          "reviewId": "rv3h-first-9b",
           "reviewMode": "FIRST_PASS",
           "module": "yoma",
           "daf": "9b",
           "sourceFirst": true,
-          "method": "Read all 50 Hebrew Gemara lines of 9b, the full Hebrew Rashi column, and the last 10 lines of 9a before opening the enrichment; wrote an independent clause-by-clause flow; then checked the daf summary, glossary, and every field of all six sugyot sentence by sentence against the 12-item checklist and field contracts; checked lineRange against segment starts and sourceRefs against learning_data.js segments; ran validate_source_refs.py, validate_argument_taxonomy.py and validate_enrichment_contracts.py --targets after repair.",
+          "method": "Read the full Hebrew of 9b (authoritativeHebrewLines 1-50), the full Hebrew Rashi column for 9b, and the last 12 lines of 9a for context, and wrote an independent flow before opening the enrichment. Then checked the daf summary and glossary as they bear on lines 1-9, and every field of yoma-009b-s01 sentence by sentence against the 12-item checklist and field contracts, plus lineRange and sourceRefs against the segment map (l01 = vilna 1, l02 = vilna 2-9). Ran validate_source_refs.py and validate_argument_taxonomy.py (both clean). English rashiTranslations and Sefaria English used only as reference, not evidence.",
           "independentSourceFlow": [
             {
-              "lines": "1-10a",
-              "speaker": "Gemara (continuing R. Yochanan ben Torta from 9a)",
-              "move": "Since Eli's sons delayed the women's bird-offerings (kinneihen), scripture regards them as if they lay with them (Rashi: postpartum women waited to bring offerings and were kept from their husbands). Bizayon kodashim from I Sam 2:15-17: before the fat was burned the priest's lad demands raw meat to roast, refuses to wait, threatens to take by force; the sin of the lads was very great, for they despised the offering of God."
+              "lines": "9a tail (context)",
+              "speaker": "R. Yochanan ben Torta; R. Shmuel bar Nachmani citing R. Yochanan",
+              "move": "Shiloh was destroyed for two things, giluy arayot and bizyon kodashim; giluy arayot from the verse that Eli's sons lay with the women; concession: even though whoever says Eli's sons sinned is mistaken, 'mitokh' (since) ..."
             },
             {
-              "lines": "10-12a",
-              "speaker": "Gemara (baraita)",
-              "move": "First Temple destroyed for three things: avodah zarah, giluy arayot, shefichut damim."
+              "lines": "1-2",
+              "speaker": "Gemara (continuing the same sentence)",
+              "move": "... since they delayed their bird-offerings (kinim), nonetheless scripture regards them as if they lay with them. Rashi: the women brought the offerings at the completion of their days of childbirth to become pure to eat sacred food; the priests were arrogant and lax in offering them; the women waited there until they offered them, were delayed from returning to their husbands, and were kept from procreation."
             },
             {
-              "lines": "12-15a",
-              "speaker": "R. Yonatan; R. Shmuel bar Nachmani",
-              "move": "Idolatry: Isa 28:20 'the bed is too short for stretching' = too short for two companions to rule over it (Rashi: the idol Menashe set in the Heikhal; tzarah = rival wife). 'The cover is too narrow for gathering': R. Yonatan wept: for the One who gathers the waters of the sea, a molten image became a rival."
-            },
-            {
-              "lines": "15-22a",
-              "speaker": "Gemara; R. Yitzchak",
-              "move": "Giluy arayot: Isa 3:16 expounded phrase by phrase (tall beside short, upright stature, eyes filled with kohl, heel beside big toe); R. Yitzchak: myrrh and balsam in shoes, kicked and sprayed at young men, injecting the evil inclination like snake venom."
-            },
-            {
-              "lines": "22-24a",
+              "lines": "2-9",
               "speaker": "Gemara",
-              "move": "Bloodshed: II Kings 21:16, Menashe shed much innocent blood filling Jerusalem end to end."
+              "move": "Bizyon kodashim, as it is written (1 Sam 2:15-17): before they burned the fat the priest's servant came and told the man sacrificing to give meat to roast for the priest, who will not take cooked meat, only raw; the man said let them burn the fat first and take as you desire; he said give it now, and if not I will take it by force; the sin of the young men was very great before the Lord, for the men scorned the Lord's offering."
             },
             {
-              "lines": "24-27a",
+              "lines": "10-23",
+              "speaker": "Gemara, R. Yonatan, R. Shmuel bar Nachmani, R. Yitzchak",
+              "move": "First Temple destroyed for idolatry, giluy arayot, bloodshed, each with a verse and exposition."
+            },
+            {
+              "lines": "24-31",
               "speaker": "Gemara",
-              "move": "Second Temple, though engaged in Torah, mitzvot and gemilut chasadim, destroyed for sinat chinam; teaches sinat chinam equals the three sins."
+              "move": "Second Temple, with Torah, mitzvot and kindness, destroyed for sinat chinam, equal to the three sins; First Temple people were wicked but trusted in God; three decrees against three sins."
             },
             {
-              "lines": "27-32a",
+              "lines": "32-35",
               "speaker": "Gemara",
-              "move": "'They were wicked but trusted in God' - this refers to the First Temple (Rashi: amikdash rishon kai): Micah 3:11 (bribed heads, priests, prophets who say God is among us); therefore three decrees for three sins, Micah 3:12 (Rashi lists field, heaps, forest high places)."
+              "move": "Challenge: First Temple had no sinat chinam? Answer: that verse was about the princes of Israel, with a baraita."
             },
             {
-              "lines": "32-35a",
-              "speaker": "Gemara; R. Elazar; baraita",
-              "move": "Challenge: was there no sinat chinam in First Temple? Ezek 21:17 with R. Elazar: people who eat and drink together and stab with tongue-swords. Answer: that was among the princes; baraita: 'it is upon all the princes of Israel'."
+              "lines": "35-40",
+              "speaker": "R. Yochanan and R. Elazar; R. Yochanan vs Reish Lakish; R. Elazar",
+              "move": "Revealed sin, revealed end; dispute whether earlier or later generations are greater; the Temple as proof."
             },
             {
-              "lines": "35-40a",
-              "speaker": "R. Yochanan and R. Elazar; Reish Lakish; R. Elazar asked",
-              "move": "Earlier ones, sin revealed, end revealed; later ones, sin not revealed, end not revealed (Rashi: 70 years; second Temple wicked in secret). R. Yochanan: fingernail of earlier better than belly of later. Reish Lakish: later better, they learn Torah under subjugation. R. Yochanan: the Bira (Rashi: Temple) proves it, it returned to the earlier and not the later. R. Elazar asked: set your eyes on the Bira / your witness is the Bira (Rashi explains)."
-            },
-            {
-              "lines": "40-45a",
-              "speaker": "Reish Lakish; Ulla; R. Abba; baraita",
-              "move": "Reish Lakish bathing in Jordan, Rabbah bar bar Chana gives him a hand; 'By God, I hate you' (Rashi: Babylonians who did not go up); Song 8:9 wall/silver vs door/cedar exposition. What is the cedar? Ulla: sasmagor (Rashi: worm grating from within). What is sasmagor? R. Abba: bat kol; baraita on last prophets and bat kol."
-            },
-            {
-              "lines": "45-48a",
-              "speaker": "Gemara; Rav Papa",
-              "move": "Would Reish Lakish speak with Rabbah bar bar Chana, when he did not speak even with R. Elazar, and whoever he spoke with in the market got a business deal without witnesses? Rav Papa: put a man between them, either Reish Lakish and Ze'iri or Rabbah bar bar Chana and R. Elazar."
-            },
-            {
-              "lines": "48-50",
-              "speaker": "R. Yochanan",
-              "move": "When he (Rashi: Reish Lakish) came before R. Yochanan, he said: that is not the reason; even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, Gen 9:27 'God will enlarge Yefet and he will dwell in the tents of Shem'. Line 50 'af' begins the exposition, cut off."
+              "lines": "40-50",
+              "speaker": "Reish Lakish, Ulla, R. Abba, Gemara, Rav Papa, R. Yochanan",
+              "move": "Reish Lakish bathing in the Jordan to Rabbah bar bar Chana: I hate you; wall/door, silver/cedar exposition; sasmagor, bat kol; Gemara questions whether Reish Lakish spoke with Rabbah bar bar Chana; Rav Papa substitutes a participant; R. Yochanan: that is not the reason, even had all gone up the Shechina would not rest in the Second Temple, 'May God enlarge Yefet ...'; amud ends on the word 'af'."
             }
           ],
-          "dafEndState": "MID_SENTENCE",
+          "dafEndState": "MID_ARGUMENT",
           "boundaryVerdict": "VERIFIED",
-          "boundaryNotes": "lineRanges 1-9, 10-23, 24-31, 32-35, 35-39, 40-50 match segment starts (l01, l10, l24, l32, l35, l40). Shared physical lines (23/24, 31/32, 35) carry the tail of the prior segment; ownership follows segment start convention. No lineRange changed. Note: the worktree already carried an uncommitted source change to talmuddev/9b.json and daftexts/9b.txt line 1 ('shehu' -> 'sheshahu') before this review; not made by me.",
-          "dafSummaryVerdict": "REPAIR_REQUIRED",
-          "glossaryVerdict": "REPAIR_REQUIRED (sasmagor entry repaired; other three entries verified)",
+          "boundaryNotes": "s01 lineRange 1-9 matches the source: lines 1-9 finish the Eli's-sons sentence begun on 9a and the full 1 Sam 2:15-17 citation; line 10 begins the First Temple topic. Segments l01 (vilna 1) and l02 (vilna 2-9) are both inside the range. sourceRefs step-01 (l01, vilna 1) and step-02 (l02, vilna 3) resolve correctly; validate_source_refs.py reports 0 defects.",
+          "dafSummaryVerdict": "VERIFIED",
+          "dafSummaryNotes": "Judged as it bears on lines 1-9: the opening sentence faithfully states the 'as if they lay with them' attribution for delaying the bird-offerings and the bizyon kodashim verse. The rest of the summary was read for advisories only.",
+          "glossaryVerdict": "VERIFIED",
+          "glossaryNotes": "Bizayon kodashim entry matches lines 2-9 (servant demands raw meat before the fat is burned, threatens force). Other entries rest on lines of the same amud.",
           "perSugya": [
             {
               "sugyaId": "yoma-009b-s01",
               "verdict": "VERIFIED",
-              "defects": []
-            },
-            {
-              "sugyaId": "yoma-009b-s02",
-              "verdict": "REPAIR_REQUIRED",
-              "defects": [
-                {
-                  "fields": [
-                    "argumentFlow.step-02.text"
-                  ],
-                  "lines": "12-14",
-                  "checklistItem": 8,
-                  "current": "Rashi explains the companions as the idol Manasseh set up in the Sanctuary.",
-                  "source": "Rashi on 'shnei re'im': the image Menashe set in the Heikhal, i.e. the second companion, not both.",
-                  "correction": "Rashi explains that the second companion is the idol Manasseh set up in the Sanctuary."
-                },
-                {
-                  "fields": [
-                    "argumentFlow.step-03.text"
-                  ],
-                  "lines": "17-18",
-                  "checklistItem": 7,
-                  "current": "haughty gait next to a shorter companion, upright posture",
-                  "source": "shehayu mehalkhot arukah betzad ketzarah; bekomah zekufah",
-                  "correction": "a tall woman walking beside a short one, upright stature"
-                }
-              ]
-            },
-            {
-              "sugyaId": "yoma-009b-s03",
-              "verdict": "VERIFIED",
-              "defects": []
-            },
-            {
-              "sugyaId": "yoma-009b-s04",
-              "verdict": "VERIFIED",
-              "defects": []
-            },
-            {
-              "sugyaId": "yoma-009b-s05",
-              "verdict": "REPAIR_REQUIRED",
-              "defects": [
-                {
-                  "fields": [
-                    "learning.learningBlocker"
-                  ],
-                  "lines": "39-40",
-                  "checklistItem": 6,
-                  "current": "read beside R. Yochanan's answer, it points to the same evidence, the Temple that returned to the earlier ones and not to the later ones.",
-                  "source": "The Gemara gives only 'tnu eineikhem babirah / eideikhem birah'; the explanation is Rashi's: binyan habayit ed lakhem, shelo chazar lanu vechazar larishonim.",
-                  "correction": "Attribute the explanation to Rashi explicitly."
-                }
-              ]
-            },
-            {
-              "sugyaId": "yoma-009b-s06",
-              "verdict": "REPAIR_REQUIRED",
-              "defects": [
-                {
-                  "fields": [
-                    "display.shortSummary",
-                    "argumentFlow.step-01.text"
-                  ],
-                  "lines": "41",
-                  "checklistItem": 8,
-                  "current": "Reish Lakish said, 'God, I hate you'",
-                  "source": "elaha sanina lekhu: an oath formula 'By God, I hate you', addressed to the Babylonians (Rashi), not to God.",
-                  "correction": "'By God, I hate you'"
-                },
-                {
-                  "fields": [
-                    "display.oneLine",
-                    "display.shortSummary",
-                    "display.whats",
-                    "learning.coreMove",
-                    "learning.memoryAnchor",
-                    "argumentFlow.step-03.label",
-                    "quizSeeds[0]",
-                    "glossary:sasmagor",
-                    "summary"
-                  ],
-                  "lines": "43",
-                  "checklistItem": 8,
-                  "current": "Ulla identifies the cedar as sasmagor, which Rashi explains as a worm",
-                  "source": "mai erez? amar Ulla sasmagor; Rashi: what is the comparison to cedar, sasmagor is a worm that grates it from within. Calling the cedar itself sasmagor and then a worm makes the cedar the worm.",
-                  "correction": "Render as Ulla's answer 'sasmagor' to 'What is the cedar?', with Rashi's worm explanation attached to sasmagor."
-                },
-                {
-                  "fields": [
-                    "learning.coreMove"
-                  ],
-                  "lines": "44-45",
-                  "checklistItem": 6,
-                  "current": "the bat kol that remained after the holy spirit departed",
-                  "source": "'remained' (nishtayer) is Rashi's word; the baraita says they still used the bat kol.",
-                  "correction": "the bat kol, which the baraita says was still used after the holy spirit departed"
-                }
-              ]
+              "defects": [],
+              "notes": "Checked title, oneLine, shortSummary, whats, hint, learnerQuestion, coreTension, coreMove, resolution, takeaway (text and type), reasoningPattern (id, category, notes), ahaMoment, learningBlocker, memoryAnchor, argumentFlow (2 steps: types, labels, speakers, texts, sourceRefs), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty, correct), requiresUnderstanding (yoma-009a-s03, resolves), difficulty, prerequisiteKnowledge (background-only item from 9a, allowed because s01 starts at line 1 and continues the 9a sentence). Rashi-derived detail (childbirth, purity, waiting, kept from husbands) is consistently attributed to Rashi. 'Because' renders the page's own 'mitokh'. 'No, give it now' follows the standard qere rendering of the verse and is an accepted translation. No checklist item violated."
             }
           ],
           "advisories": [
-            "s06 relatedSugyot link to yoma-009a-s02 (High Priest counts) is a weak navigational link; not a checklist defect.",
-            "s05 and s06 lack a prerequisiteKnowledge key; contract gate passes."
+            "s01 display.title renders bizyon kodashim as 'desecration of sacrifices' while the rest of the record and glossary use 'degradation'; style/consistency only, fits no checklist item.",
+            "s01 display.hint says 'their servant' where the verse says 'the priest's servant' (na'ar ha-kohen); the identification with Eli's sons follows from the Gemara's use of the verse, so not a defect.",
+            "Eli's sons are not named on 9b itself; s01 fields name them as the referent of the 9a sentence that line 1 completes. Correct referent, noted only for transparency."
           ],
-          "repairsApplied": "All listed defects repaired in modules/yoma/assets/learning/yoma/9b.learning.json; no lineRange, rashiTranslations, or lines changed.",
-          "allFieldsChecked": "Every semantic field on the amud was checked sentence by sentence: daf summary, all four glossary entries, and for each of the six sugyot display (title, oneLine, shortSummary, whats, hint), learning (learnerQuestion, coreTension, coreMove, resolution, takeaway with type, reasoningPattern, ahaMoment, learningBlocker, memoryAnchor), every argumentFlow step (type, label, speaker, text, sourceRefs), topicTags, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling, requiresUnderstanding, prerequisiteKnowledge, including fields that looked fine."
+          "edits": "none",
+          "allFieldsChecked": "Every semantic field of yoma-009b-s01 was checked sentence by sentence against all 12 checklist items and the field contracts, including fields that looked fine, together with the daf summary and every glossary entry as they bear on lines 1-9, lineRange, and sourceRefs. Other sugyot (s02-s06) were outside this assignment and were not judged."
         }
       },
-      "sourceFingerprint": "f0632a6ca5018934b086b168db6c34c7297cf18167c0c1d85a5f4634c91280b5",
+      "sourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
       "semanticFingerprint": "0cdfc4ca3404168474c3c2f315d7bfb43a7df472e28a7cd06724a86d33d625b1",
       "secondPass": {
-        "reviewId": "rv3g-second1-9b",
-        "reviewerContextId": "rv3-ctx-second-9b-45801154d822847e",
+        "reviewId": "rv3h-second1-9b",
+        "reviewerContextId": "rv3-ctx-second1-9b-017142d9c214ab3e",
         "sourceFirst": true,
         "verdict": "CONFIRMED",
-        "reviewedSourceFingerprint": "f0632a6ca5018934b086b168db6c34c7297cf18167c0c1d85a5f4634c91280b5",
+        "reviewedSourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
         "reviewedSemanticFingerprint": "0cdfc4ca3404168474c3c2f315d7bfb43a7df472e28a7cd06724a86d33d625b1",
         "evidence": {
-          "reviewId": "rv3g-second1-9b",
+          "reviewId": "rv3h-second1-9b",
           "daf": "9b",
           "sourceFirst": true,
-          "method": "Read the full Vilna Hebrew of 9b (lines 1-50), the Hebrew Rashi column from modules/yoma/assets/talmuddev/9b.json, and the tail of 9a, and wrote an independent flow and boundary map before opening the candidate enrichment. Then checked the daf summary, glossary, and every field of all six sugyot sentence by sentence against the 12-item checklist and field contracts. Segment ids and Vilna coverage were taken from learning_data.js; validate_source_refs.py --daf 9b reports 24/24 refs sound; validate_enrichment_contracts.py with all six targets passes clean; argumentFlow types all resolve in shared/argument_step_taxonomy.json.",
+          "method": "Read all 50 Vilna Gemara lines of 9b (talmuddev lines), all 41 Hebrew Rashi column lines, and the tail of 9a for context, and wrote an independent flow and boundary map before opening the candidate enrichment. Then checked the daf summary, glossary, and every field of yoma-009b-s01 sentence by sentence against the 12-item checklist and field contracts. Ran validate_source_refs.py --daf 9b (24 refs, 0 defects), confirmed argumentFlow types statement/proof exist in shared/argument_step_taxonomy.json, and confirmed requiresUnderstanding yoma-009a-s03 resolves. English rashiTranslations not used as evidence. No repository file changed.",
           "independentSourceFlow": [
-            "L1-10a: End of the Shiloh / Eli's sons passage begun on 9a. Since they delayed their bird-offerings (kinim), scripture regards them as if they lay with the women. Bizayon kodashim from I Sam 2:15-17: before the fat was burned the priest's servant demanded raw meat to roast; the man asked that the fat be burned first; the servant said give it now or I take it by force; the sin of the young men was very great. Rashi: the women brought these offerings at the end of their days of childbirth to be purified, waited, and were delayed from returning to their husbands.",
-            "L10-24a: The First Temple was destroyed for three things: idolatry (Isa 28:20, R. Yonatan: the bed is too short for two companions to rule; R. Shmuel bar Nachmani: R. Yonatan wept, He who gathers the sea as a heap, the masecha became a tzara to Him; Rashi: two companions = the image Manasseh set in the Heichal, tzara = rivalry), sexual immorality (Isa 3:16 expounded phrase by phrase; R. Yitzchak: myrrh and balsam in shoes, kicked and sprayed at young men), bloodshed (II Kings 21:16, Manasseh).",
-            "L24-32a: Second Temple people engaged in Torah, mitzvot, and gemilut chasadim; destroyed for sinat chinam, which is equal to the three sins. They were wicked but trusted in God; we have come to the First Temple (Micah 3:11); therefore three decrees for three sins (Micah 3:12). Rashi: refers to the First Temple; the three decrees are field, ruins, forest high places.",
-            "L32-35: Challenge: was there no sinat chinam in the First Temple? Ezek 21:17 and R. (Eliezer, in parentheses on the page) on people who eat and drink together and stab with tongue-swords. Answer: that was among the princes of Israel; baraita: one might think all, the verse says 'it' among all the princes of Israel.",
-            "L35-40a: R. Yochanan and R. Elazar: the earlier ones whose sin was revealed had their end revealed; the later ones, not. R. Yochanan: fingernail of the earlier better than belly of the later; Reish Lakish: on the contrary, the later engage in Torah under subjugation; R. Yochanan: the Temple proves it, it returned to the earlier and not the later. R. Elazar asked: look to the Temple / your witness is the Temple.",
-            "L40-50: Reish Lakish bathing in the Jordan; Rabbah bar bar Chana gave him a hand; 'I hate you', Song 8:9 wall/door, silver/cedar. What is cedar? Ulla: sasmagor. What is sasmagor? R. Abba: bat kol, with the baraita on the last prophets. Would Reish Lakish speak with Rabbah bar bar Chana, when he did not even converse with R. (Eliezer) the master of Eretz Yisrael? Rav Papa: put a man between them. When he came before R. Yochanan: that is not the reason; even had all gone up, the Shechina would not have rested in the Second Temple, Gen 9:27; line 50 'af' breaks off into 10a. Rashi: Reish Lakish came and told R. Yochanan; on Rav Papa, either RL bathed and Ze'iri gave the hand, or RBBC gave the hand and R. Elazar bathed; R. Abba's bat kol is the small remnant, like what remains of the cedar."
+            "Context (9a tail, background only): R. Yochanan ben Torta says Shiloh was destroyed for two things, gilui arayot and bizayon kodashim; gilui arayot from the verse that Eli's sons lay with the women at the tent of meeting; though R. Shmuel bar Nachmani in R. Yochanan's name says whoever says Eli's sons sinned is mistaken, 'since' (mitokh, last word of 9a)...",
+            "L1-2a: ...they delayed their (the women's) bird-offerings, in any case scripture regards them as if they lay with them. Hebrew Rashi: the women brought them at the completion of the days of childbirth to be purified to eat kodashim; the sons were arrogant and lax in offering them; the women waited there and were delayed from returning to their husbands, keeping them from procreation.",
+            "L2b-9 (verse runs to the start of L10): bizayon kodashim, as written: also before they burned the fat, the priest's servant came and said to the man sacrificing, give meat to roast for the priest, he will not take cooked meat from you, only raw; the man said, let them burn the fat first, then take as you desire; he said, no, give it now, and if not I will take it by force; and the sin of the young men was very great before the Lord, for (L10) the men despised the Lord's offering.",
+            "L10-23: First Temple destroyed for three things: idolatry (Isaiah 28 'the bed is too short', R. Yonatan's notarikon and weeping, Rashi: Manasseh's image in the Heikhal), gilui arayot (Isaiah 3 daughters of Zion, with R. Yitzchak on the myrrh and balsam), bloodshed (Manasseh filled Jerusalem with innocent blood).",
+            "L24-31: Second Temple, though engaged in Torah, mitzvot and kindness, destroyed for sinat chinam, equal to the three sins; the First Temple people were wicked but trusted in God (Micah 3), so three decrees corresponded to three sins.",
+            "L32-35: challenge that the First Temple had sinat chinam (Ezekiel 21, people who eat together and stab with their tongues); answer: that was among the princes of Israel, with a baraita.",
+            "L35-40a: R. Yochanan and R. Elazar: earlier ones whose sin was revealed had their end revealed; later ones not. R. Yochanan: fingernail of the earlier better than belly of the later; Reish Lakish: the later are greater, learning Torah under subjugation; R. Yochanan: the Temple proves it, it returned to the earlier; R. Elazar likewise points to the Temple.",
+            "L40b-50: Reish Lakish bathing in the Jordan, Rabbah bar bar Chana gives him a hand; 'I hate you' with Song 8:9 wall/door, silver/cedar, against those who did not all go up in Ezra's days; Ulla: cedar is sasmagor; R. Abba: bat kol, with baraita on the last prophets; Gemara questions whether Reish Lakish spoke with Rabbah bar bar Chana; Rav Papa: swap a participant; R. Yochanan: that is not the reason, even had all gone up the Shechina would not have rested in the Second Temple, citing Yefet/Shem; L50 'af' breaks off, continuing on 10a."
           ],
-          "boundaryVerdict": "VERIFIED. The six sugyot match the independent map: 1-9, 10-23, 24-31, 32-35, 35-39, 40-50. Ownership of the shared Vilna lines (10, 24, 32, 35, 40) follows segment starts; s04 ending at 35 covers the baraita text on line 35 that belongs to segment l34. All sourceRefs resolve to the correct segment.",
+          "boundaryVerdict": "VERIFIED for yoma-009b-s01: lines 1-9. The bizayon kodashim verse (segment yoma-009b-l02) physically ends with 'ki niatzu ha-anashim et minchat Hashem' on line 10, but line 10 is where the new segment (First Temple, three sins) begins, so by the stated convention line 10 belongs to s02. s01 does not use the line 10 words. The s01/s02 boundary is source-correct.",
           "dafLevelDefects": [],
           "perSugya": [
             {
               "sugyaId": "yoma-009b-s01",
               "verdict": "CONFIRMED",
               "defects": [],
-              "fieldsChecked": "Every field checked: display (title, oneLine, shortSummary, whats, hint), all learning fields, argumentFlow steps 1-2 with types and sourceRefs, topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (resolves), prerequisiteKnowledge (background-only, sugya starts at line 1 and continues 9a; content matches the 9a tail). Rashi-derived details are attributed to Rashi."
-            },
-            {
-              "sugyaId": "yoma-009b-s02",
-              "verdict": "CONFIRMED",
-              "defects": [],
-              "fieldsChecked": "Every field checked: display, learning, argumentFlow steps 1-5 (types and sourceRefs, l13 at vilnaLine 14 and l15 at vilnaLine 20 resolve correctly), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions (empty), relatedSugyot, finalRuling (empty), requiresUnderstanding (empty), prerequisiteKnowledge (empty). The Manasseh verse ending 'from end to end' is inside segment l22, owned by this sugya."
-            },
-            {
-              "sugyaId": "yoma-009b-s03",
-              "verdict": "CONFIRMED",
-              "defects": [],
-              "fieldsChecked": "Every field checked: display, learning, argumentFlow steps 1-3 (contrast/statement/proof), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (yoma-009b-s02 resolves), prerequisiteKnowledge (empty). The 'returns to the First Temple' reading matches 'atan le-mikdash rishon' and Rashi."
-            },
-            {
-              "sugyaId": "yoma-009b-s04",
-              "verdict": "CONFIRMED",
-              "defects": [],
-              "fieldsChecked": "Every field checked: display, learning, argumentFlow steps 1-2 (challenge/answer), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (resolves), prerequisiteKnowledge (empty). See advisory on the name reading of the parenthesized (Eliezer)."
-            },
-            {
-              "sugyaId": "yoma-009b-s05",
-              "verdict": "REJECTED",
-              "defects": [
-                {
-                  "path": "argumentFlow[0].label",
-                  "checklistItem": 3,
-                  "current": "R. Yochanan and R. Elazar: revealed sin gets a revealed end",
-                  "source": "L35-36: rishonim she-nitgaleh avonam nitgaleh kitzam, acharonim she-lo nitgaleh avonam lo nitgaleh kitzam (a statement about the earlier ones and the later ones, not a general rule about any sin)",
-                  "correction": "R. Yochanan and R. Elazar: the earlier ones' sin and end were revealed, the later ones' were not"
-                },
-                {
-                  "path": "quizSeeds[0].question",
-                  "checklistItem": 3,
-                  "current": "What principle do R. Yochanan and R. Elazar state together about revealed vs. hidden sin?",
-                  "source": "L35-36, same statement about the earlier ones and the later ones",
-                  "correction": "What do R. Yochanan and R. Elazar both say about the earlier ones and the later ones, whose sin was or was not revealed?"
-                },
-                {
-                  "path": "argumentFlow[0].sourceRefs[0].note",
-                  "checklistItem": 3,
-                  "current": "Revealed sin, revealed end principle",
-                  "source": "L35-36",
-                  "correction": "Earlier ones: sin revealed, end revealed; later ones: neither revealed"
-                },
-                {
-                  "path": "learning.memoryAnchor",
-                  "checklistItem": 3,
-                  "current": "Revealed sin -> revealed end; unrevealed sin -> unrevealed end.",
-                  "source": "L35-36",
-                  "correction": "Earlier ones: revealed sin -> revealed end; later ones: unrevealed sin -> unrevealed end. (rest of the anchor unchanged)"
-                }
-              ],
-              "fieldsChecked": "Every field checked: display, learning, argumentFlow steps 1-5 (types and sourceRefs at vilnaLines 35, 36, 37, 38, 39 resolve correctly), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (resolves). All other content matches L35-39 and the Hebrew Rashi."
-            },
-            {
-              "sugyaId": "yoma-009b-s06",
-              "verdict": "REJECTED",
-              "defects": [
-                {
-                  "path": "learning.takeaway.text",
-                  "checklistItem": 8,
-                  "current": "...a return like doors to cedar, whose rot is identified as sasmagor and then as the bat kol...",
-                  "source": "L43-44: mai erez? amar Ulla sasmagor. mai sasmagor? amar R. Abba bat kol. The Gemara never calls the bat kol the rot; Hebrew Rashi on 'amar R. Abba bat kol': nishtayer lehu ka-asher nishar min ha-erez miktzat muat (the bat kol is the small part that remained, like what remains of the infested cedar), i.e. the opposite of the rot.",
-                  "correction": "Reish Lakish's exposition likens a complete return in Ezra's days to silver and a return like doors to cedar, which rot affects; asked what the cedar is, Ulla answers sasmagor, and asked what sasmagor is, R. Abba answers the bat kol (Rashi: only a bat kol remained to them, like the small part left of the cedar). R. Yochanan rejects that reason, saying the Shechina would not have rested in the Second Temple even had all gone up."
-                }
-              ],
-              "fieldsChecked": "Every field checked: display, learning, argumentFlow steps 1-6 (incident/exposition/clarification/challenge/answer/rejection; sourceRefs at vilnaLines 40, 42, 43, 45, 47, 48 resolve correctly), topicTags, conceptRefs, visualizableElements, quizSeeds, misconceptions, relatedSugyot, finalRuling (empty), requiresUnderstanding (resolves). End-of-amud handling is correct: only the verse is stated and the exposition is said to continue on 10a. Rashi-only details (Reish Lakish came before R. Yochanan; who bathed under Rav Papa's pairings) are attributed to Rashi."
+              "fieldsChecked": "Every field of yoma-009b-s01 was checked against lines 1-9 and the Hebrew Rashi on them: lineRange, lines/sefariaRefs, display.title, oneLine, shortSummary, whats, hint (complete question ending in '?'), learning.learnerQuestion, coreTension, coreMove, resolution, takeaway (type conceptual, text), reasoningPattern (id, category, notes), ahaMoment, learningBlocker, memoryAnchor, argumentFlow step-01 (statement, l01/v1) and step-02 (proof, l02/v3, resolves to l02 per validate_source_refs), topicTags (valid slugs, no duplicates), conceptRefs, visualizableElements (item/type/label only, no role or priority), quizSeeds x2, misconceptions x1, relatedSugyot, finalRuling (empty, correct: no decision stated), requiresUnderstanding (yoma-009a-s03 resolves), difficulty, alternateAngles, prerequisiteKnowledge (single background-only 9a item on a line-1 sugya that continues 9a; content matches 9a). Rashi-derived detail (childbirth purification, waiting, delayed return to husbands) is consistently worded as Rashi's. The verse paraphrase matches the page, including 'No, give it now' (qere of the 'lo' on line 7). Daf summary sentence on lines 1-9 and glossary entry bizayon kodashim also checked: no defect."
             }
           ],
           "advisories": [
-            "Lines 33 and 46 print the name as '(אליעזר)' in parentheses. The record renders both as R. Elazar (consistent with 'ור\"א' and 'רבי אלעזר' on lines 35, 39, 48); Sefaria's English has R. Eliezer at line 33. Consistent within the record, so not rejected, but the repairer may note the parenthesized reading.",
-            "Several fields (glossary sasmagor entry, s06 coreMove, argumentFlow[2] label and note, quizSeeds[0] answer, daf summary) say R. Abba 'identifies sasmagor as/with the bat kol'. This is the literal surface of 'mai sasmagor? bat kol', but Hebrew Rashi reads R. Abba as saying only a bat kol remained, like the remnant of the cedar. Consider 'R. Abba answers: the bat kol' with Rashi's explanation, especially when it sits next to Rashi's gloss of sasmagor as a worm.",
-            "s05 learningBlocker says Rashi explains R. Elazar's answer; the Hebrew Rashi lemma is specifically 'עידיכם בירה' (the second version). Accurate in content.",
-            "s06 relatedSugyot entry to yoma-009a-s02 (High Priest counts) has weak relevance to this sugya; navigation metadata only.",
-            "conceptRefs slug 'three-cardinal-sins' (s02, s03) uses 'cardinal', which the page does not say; reserved metadata, not learner-facing.",
-            "Daf summary and s06 say 'R. Yochanan rejects Reish Lakish's reason'; the Gemara's 'ki ata' has no explicit subject after Rav Papa's alternatives, and Rashi supplies Reish Lakish. Acceptable since the reason is the one the narrative attributes to Reish Lakish."
+            "s01 (no checklist item violated): lines 1-9 never name Eli's sons; the subject of line 1 is the immediate antecedent on 9a, and the attribution of bizayon kodashim to Eli's sons ('their bizayon kodashim', hint 'their servant', quiz 2 'by Eli's sons', memoryAnchor) rests on reading the verse's 'the priest' and 'the young men' as Eli's sons. This is the plain reading of the Gemara's continuation and is backed by the background-only prerequisiteKnowledge item, so not rejected. A future repair could prefer 'the priest's servant' over 'their servant' in display.hint.",
+            "s01 (style, consistency): display.title renders bizayon kodashim as 'desecration of sacrifices', while the daf summary and glossary use 'degradation of offerings'. Not rejected (no checklist item), but one consistent rendering would be cleaner.",
+            "s01: step-02 sourceRef cites vilnaLine 3 although bizayon kodashim begins on line 2; validate_source_refs resolves it to yoma-009b-l02 correctly, so it is sound.",
+            "Daf summary outside lines 1-9: read in full against lines 10-50; no defect found in the sentences I checked (three sins, sinat chinam equivalence, three decrees, princes, revealed sin/end, fingernail/belly dispute, Temple as witness, Jordan episode, sasmagor/bat kol, Rav Papa, R. Yochanan's rejection, cut off at 'af' continuing on 10a). The phrase 'tells Rabbah bar bar Chana that he hates them' renders the page's 'I hate you (plural)' in reported speech, acceptable. Other sugyot (s02-s06) were not given verdicts in this pass per instructions."
           ]
         }
       },
       "finalAudit": {
-        "reviewId": "rv3g-final-9b",
-        "auditorContextId": "rv3-ctx-final-9b-c4b87fa3f925d074",
-        "auditedSourceFingerprint": "f0632a6ca5018934b086b168db6c34c7297cf18167c0c1d85a5f4634c91280b5",
+        "reviewId": "rv3h-final-9b",
+        "auditorContextId": "rv3-ctx-final-9b-63274a88f8504b60",
+        "auditedSourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
         "auditedSemanticFingerprint": "0cdfc4ca3404168474c3c2f315d7bfb43a7df472e28a7cd06724a86d33d625b1",
         "dafBoundary": {
           "rawLineCount": 50,
@@ -96437,38 +96257,36 @@
         "fieldInventory": [
           {
             "path": "lineRange",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "lines",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "dafLevel.glossary[0].en",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 25,
-                "endVilnaLine": 26
+                "startVilnaLine": 24,
+                "endVilnaLine": 27
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 25-27: Second Temple destroyed for sinat chinam, equal to the three sins."
           },
           {
             "path": "dafLevel.glossary[0].he",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96477,12 +96295,12 @@
                 "endVilnaLine": 26
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Term appears on lines 25-26."
           },
           {
             "path": "dafLevel.glossary[0].translit",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96491,54 +96309,54 @@
                 "endVilnaLine": 26
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Transliteration of the term on lines 25-26."
           },
           {
             "path": "dafLevel.glossary[1].en",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 2,
-                "endVilnaLine": 8
+                "endVilnaLine": 9
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Line 2 names bizayon kodashim and cites the verse of lines 2-9 (raw meat before the fat is burned, 'I will take it by force')."
           },
           {
             "path": "dafLevel.glossary[1].he",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 2,
-                "endVilnaLine": 8
+                "endVilnaLine": 2
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Term on line 2."
           },
           {
             "path": "dafLevel.glossary[1].translit",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 2,
-                "endVilnaLine": 8
+                "endVilnaLine": 2
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Transliteration of the term on line 2."
           },
           {
             "path": "dafLevel.glossary[2].en",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96547,12 +96365,12 @@
                 "endVilnaLine": 45
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 44-45: baraita, after Haggai, Zechariah and Malachi died the holy spirit departed, yet they used a bat kol."
           },
           {
             "path": "dafLevel.glossary[2].he",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96561,12 +96379,12 @@
                 "endVilnaLine": 45
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Term on lines 44-45."
           },
           {
             "path": "dafLevel.glossary[2].translit",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96575,12 +96393,12 @@
                 "endVilnaLine": 45
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Transliteration of the term on lines 44-45."
           },
           {
             "path": "dafLevel.glossary[3].en",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96589,40 +96407,40 @@
                 "endVilnaLine": 44
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Line 43 Ulla: sasmagor; Hebrew Rashi on 'amar Ulla sasmagor': mekhatteto u-megarero mi-bifnim, sasmagor shem tola'at; line 44 R. Abba: bat kol. Rashi wording attributed to Rashi."
           },
           {
             "path": "dafLevel.glossary[3].he",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 43,
-                "endVilnaLine": 44
+                "endVilnaLine": 43
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Term on line 43."
           },
           {
             "path": "dafLevel.glossary[3].translit",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 43,
-                "endVilnaLine": 44
+                "endVilnaLine": 43
               }
             ],
-            "note": "Glossary entry matches the term and its use on this amud (Rashi worded as Rashi where used)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Transliteration of the term on line 43."
           },
           {
             "path": "dafLevel.summary",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96631,20 +96449,20 @@
                 "endVilnaLine": 50
               }
             ],
-            "note": "Daf summary checked clause by clause against lines 1-50; it says the R. Yochanan exposition is cut off and continues on 10a without stating its content."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Checked sentence by sentence against lines 1-50: Eli's sons (1-9), First Temple three sins (10-23), Second Temple sinat chinam (24-27), decrees (27-31), princes (32-35), revealed sin/end and the R. Yochanan/Reish Lakish/R. Elazar exchange (35-40), Jordan episode, cedar/sasmagor/bat kol, Rav Papa (40-48), R. Yochanan's rejection and Yefet verse (48-49); states the exposition is cut off and continues on 10a without its outcome."
           },
           {
             "path": "argumentFlow[step-01].id",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-01].label",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96653,20 +96471,20 @@
                 "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-2: shehu et kineihen ... ke'ilu shekhavum."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].lineId",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].note",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96675,28 +96493,28 @@
                 "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Segment l01 (lines 1-2) states this."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].sourceType",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].vilnaLine",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-01].speaker",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96705,12 +96523,12 @@
                 "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "The 'miha' clause on lines 1-2 is the anonymous Gemara's own statement continuing the argument; no named speaker on these lines."
           },
           {
             "path": "argumentFlow[step-01].text",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96719,34 +96537,28 @@
                 "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Gemara on lines 1-2; Rashi detail (brought at end of days of birth to be purified, women waited, delayed from returning to husbands) matches the Hebrew Rashi on 'shehu et kineihen' and is worded as Rashi."
           },
           {
             "path": "argumentFlow[step-01].type",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Step type 'statement' matches what the step does on lines 1-2; valid taxonomy type."
+            "note": "statement: line 1-2 is a declarative assertion of how scripture regards the act; no proof or question."
           },
           {
             "path": "argumentFlow[step-02].id",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-02].label",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96755,20 +96567,20 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 2-9 verse: raw meat demanded before the fat is burned."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].lineId",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].note",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96777,28 +96589,28 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Segment l02 starts at line 2 and runs through line 10; vilnaLine 3 is inside it."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].sourceType",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].vilnaLine",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "argumentFlow[step-02].speaker",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96807,12 +96619,12 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "'bizayon kodashim dikhtiv' is the anonymous Gemara citing the verse."
           },
           {
             "path": "argumentFlow[step-02].text",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96821,64 +96633,52 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Faithful paraphrase of the verse on lines 2-9. 'No, give it now' renders 've-amar lo ki attah titen' by the accepted reading; advisory only, not a defect."
           },
           {
             "path": "argumentFlow[step-02].type",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Step type 'proof' matches what the step does on lines 2-9; valid taxonomy type."
+            "note": "proof: 'dikhtiv' on line 2 introduces the verse as the source for bizayon kodashim."
           },
           {
             "path": "conceptRefs[0]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "conceptRefs[1]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "conceptRefs[2]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "difficulty",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Intermediate fits an aggadic passage with several verse expositions and attributions; no factual claim."
+            "note": "intermediate is a reasonable level: short aggadic unit whose sense depends on the 9a setup and on Rashi."
           },
           {
             "path": "display.hint",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96887,12 +96687,12 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Complete question ending '?'; both parts answered on lines 1-2 and 2-9. 'their servant' = na'ar ha-kohen in the verse about Eli's sons."
           },
           {
             "path": "display.oneLine",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96901,12 +96701,12 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9."
           },
           {
             "path": "display.shortSummary",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96915,12 +96715,12 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9 plus Hebrew Rashi on line 1 (worded as Rashi). Verse paraphrase matches lines 2-9."
           },
           {
             "path": "display.title",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96929,12 +96729,12 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9."
           },
           {
             "path": "display.whats",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96943,26 +96743,26 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9; threat of force on line 8."
           },
           {
             "path": "learning.ahaMoment",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "startVilnaLine": 6,
+                "endVilnaLine": 8
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 6-8: the man asks that the fat be burned first, then take as desired; the servant answers give it now or I will take it by force."
           },
           {
             "path": "learning.coreMove",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96971,26 +96771,26 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-2 statement, lines 2-9 verse as source for bizayon kodashim."
           },
           {
             "path": "learning.coreTension",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-2 and Hebrew Rashi on line 1; Rashi part worded as Rashi."
           },
           {
             "path": "learning.learnerQuestion",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -96999,26 +96799,26 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Both parts answered on lines 1-9."
           },
           {
             "path": "learning.learningBlocker",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Correctly separates the Gemara's line 1 statement from Hebrew Rashi's explanation (liteher le'ekhol be-kodashim; mishtahot mi-lachazor ... etzel ba'aleihen)."
           },
           {
             "path": "learning.memoryAnchor",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -97027,48 +96827,42 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9."
           },
           {
             "path": "learning.reasoningPattern.category",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Aggadic: the passage is non-halachic narrative and verse exposition, as the lines show."
+            "note": "aggadic: scriptural exposition about Eli's sons, no halachic content."
           },
           {
             "path": "learning.reasoningPattern.id",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "learning.reasoningPattern.notes",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-2 'ma'aleh aleihen ha-katuv ke'ilu' and Hebrew Rashi on line 1."
           },
           {
             "path": "learning.resolution",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -97077,182 +96871,176 @@
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-9; no claim beyond the lines."
           },
           {
             "path": "learning.takeaway.text",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 1-2 plus Hebrew Rashi, worded as Rashi; restates this sugya only."
           },
           {
             "path": "learning.takeaway.type",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Conceptual: the takeaway restates what the passage itself says, matching its content."
+            "note": "conceptual: explains how scripture characterizes the act; not halachic or procedural."
           },
           {
             "path": "misconceptions[0].correction",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Line 1 'shehu' = delayed; no duration given; Rashi's explanation attributed to Rashi."
           },
           {
             "path": "misconceptions[0].misconception",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Plausible learner error contradicted by 'shehu' on line 1."
           },
           {
             "path": "prerequisiteKnowledge[0]",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9a",
-                "startVilnaLine": 17,
-                "endVilnaLine": 21
+                "startVilnaLine": 18,
+                "endVilnaLine": 22
               }
             ],
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Background only: 9a lines 18-21 state Shiloh destroyed for gilui arayot and bizayon kodashim, the verse 'asher yishkevun et ha-nashim', and R. Shmuel bar Nachmani citing R. Yochanan that whoever says Eli's sons sinned is mistaken. Makes no claim about 9b.",
             "supportRole": "background",
-            "backgroundOnly": true,
-            "note": "Background only: restates 9a lines 17-21 (Shiloh destroyed for giluy arayot and bizayon kodashim, the verse about Eli's sons lying with the women, and the statement that whoever says Eli's sons sinned is mistaken). Makes no claim about 9b."
+            "backgroundOnly": true
           },
           {
             "path": "quizSeeds[0].answer",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Line 1-2 and Hebrew Rashi, attributed to Rashi."
           },
           {
             "path": "quizSeeds[0].question",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
                 "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "endVilnaLine": 2
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Answerable from lines 1-2 and Rashi on line 1."
           },
           {
             "path": "quizSeeds[1].answer",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 1,
+                "startVilnaLine": 2,
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 2-9."
           },
           {
             "path": "quizSeeds[1].question",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 1,
+                "startVilnaLine": 2,
                 "endVilnaLine": 9
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 2-9."
           },
           {
             "path": "relatedSugyot[0].daf",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9a",
                 "startVilnaLine": 17,
-                "endVilnaLine": 21
+                "endVilnaLine": 22
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9a lines 17-21."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Cross-reference to 9a sugya s03 (lines 17-22)."
           },
           {
             "path": "relatedSugyot[0].reason",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9a",
                 "startVilnaLine": 17,
-                "endVilnaLine": 21
+                "endVilnaLine": 22
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9a lines 17-21."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "9a lines 17-22 introduce Shiloh's destruction and the statement on Eli's sons."
           },
           {
             "path": "relatedSugyot[0].sugyaId",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9a",
                 "startVilnaLine": 17,
-                "endVilnaLine": 21
+                "endVilnaLine": 22
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9a lines 17-21."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Resolves to yoma-009a-s03."
           },
           {
             "path": "relatedSugyot[1].daf",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -97261,12 +97049,12 @@
                 "endVilnaLine": 23
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9b lines 10-23."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Cross-reference to 9b s02 (lines 10-23)."
           },
           {
             "path": "relatedSugyot[1].reason",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -97275,12 +97063,12 @@
                 "endVilnaLine": 23
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9b lines 10-23."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Lines 10-23: First Temple destroyed for three sins, verses on lines 11-12, 15-16, 23."
           },
           {
             "path": "relatedSugyot[1].sugyaId",
-            "boundarySafe": true,
-            "crossReference": true,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
@@ -97289,371 +97077,367 @@
                 "endVilnaLine": 23
               }
             ],
-            "note": "Cross-reference to the related sugya; its reason is true of 9b lines 10-23."
+            "boundarySafe": true,
+            "crossReference": true,
+            "note": "Resolves to yoma-009b-s02."
           },
           {
             "path": "requiresUnderstanding[0]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "topicTags[0]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "topicTags[1]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "topicTags[2]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "topicTags[3]",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "NONFACTUAL",
             "supportingLines": [],
-            "note": "Identifier or coordinate; checked mechanically (sourceRefs pass validate_source_refs.py for 9b, ids resolve, slugs well formed)."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "identifier/coordinate; lineIds checked against segment map (l01 starts line 1, l02 starts line 2 and covers line 3)"
           },
           {
             "path": "visualizableElements[0].item",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "startVilnaLine": 3,
+                "endVilnaLine": 8
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 3-8."
           },
           {
             "path": "visualizableElements[0].label",
-            "boundarySafe": true,
-            "crossReference": false,
             "verdict": "SUPPORTED",
             "supportingLines": [
               {
                 "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
+                "startVilnaLine": 3,
+                "endVilnaLine": 8
               }
             ],
-            "note": "Read sentence by sentence against the Hebrew lines and Hebrew Rashi; every claim is on the cited lines, Rashi detail is worded as Rashi."
+            "boundarySafe": true,
+            "crossReference": false,
+            "note": "Lines 3-8."
           },
           {
             "path": "visualizableElements[0].type",
+            "verdict": "REVIEWED",
+            "supportingLines": [],
             "boundarySafe": true,
             "crossReference": false,
-            "verdict": "REVIEWED",
-            "supportingLines": [
-              {
-                "daf": "9b",
-                "startVilnaLine": 1,
-                "endVilnaLine": 9
-              }
-            ],
-            "note": "Visual element type is a plain description of the depicted content; consistent with the source lines."
+            "note": "action: depicts the servant's demand and threat, an action scene on lines 3-8."
           }
         ],
         "boundaryLeakageSweep": [
           {
             "path": "dafLevel.glossary[0].en",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[0].he",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[0].translit",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[1].en",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[1].he",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[1].translit",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[2].en",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[2].he",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[2].translit",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[3].en",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[3].he",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.glossary[3].translit",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "dafLevel.summary",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-01].label",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-01].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-01].speaker",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-01].text",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-01].type",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-02].label",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-02].sourceRefs[0].note",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-02].speaker",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-02].text",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "argumentFlow[step-02].type",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "difficulty",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "display.hint",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "display.oneLine",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "display.shortSummary",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "display.title",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "display.whats",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.ahaMoment",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.coreMove",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.coreTension",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.learnerQuestion",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.learningBlocker",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.memoryAnchor",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.reasoningPattern.category",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.reasoningPattern.notes",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.resolution",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.takeaway.text",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "learning.takeaway.type",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "misconceptions[0].correction",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "misconceptions[0].misconception",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "prerequisiteKnowledge[0]",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "quizSeeds[0].answer",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "quizSeeds[0].question",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "quizSeeds[1].answer",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "quizSeeds[1].question",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[0].daf",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[0].reason",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[0].sugyaId",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[1].daf",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[1].reason",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "relatedSugyot[1].sugyaId",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "visualizableElements[0].item",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "visualizableElements[0].label",
             "importsNextDafConclusion": false,
-            "note": "Field states nothing from 10a; the amud ends with the single word 'af', and this field claims only what lines on 9b say."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           },
           {
             "path": "visualizableElements[0].type",
             "importsNextDafConclusion": false,
-            "note": "Metadata classification only; it asserts no resolution beyond the amud, whose last line 'af' begins an unfinished sentence."
+            "note": "Claim rests on 9b lines (or 9a background); nothing from 10a, and the daf summary only says the Yefet exposition continues on 10a."
           }
         ],
         "staleContentSweep": {
@@ -97661,94 +97445,94 @@
             {
               "category": "stale_original_error",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_speaker_or_attribution",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "contradictory_speaker_attribution",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "old_conclusion_in_secondary_field",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "false_closure",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "next_daf_content_leaked_backward",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "claim_unsupported_by_physical_daf",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_quiz_question_or_answer",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_final_ruling",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_summary",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_learning_field",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_misconception",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_related_sugya_description",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "stale_visualizable_element_prose",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "source_refs_no_longer_supporting_claim",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             },
             {
               "category": "reference_outside_declared_line_range",
               "found": false,
-              "note": "Checked across all fields of this record against the 9b Hebrew and Rashi; none found."
+              "note": "Checked: none found in this record against lines 1-9, Hebrew Rashi, and the amud end."
             }
           ]
         },
         "continuity": {
           "continuesFromPreviousAmud": true,
           "previousAmud": "9a",
-          "startVilnaLine": 17,
+          "startVilnaLine": 18,
           "endVilnaLine": 22,
-          "justification": "Line 1 of 9b ('shehu et kineihen') completes the sentence begun on 9a lines 20-22 inside R. Yochanan ben Torta's account of why Shiloh was destroyed; the bizayon kodashim proof on line 2 is the second of the two sins announced on 9a line 18."
+          "justification": "9a lines 18-22 open the Shiloh discussion (gilui arayot and bizayon kodashim) and break off at 'shehu'; 9b line 1 repeats 'shehu et kineihen' and completes that sentence, then line 2 gives the bizayon kodashim verse, the second of the two items named on 9a."
         }
       },
-      "certifiedAtCommit": "a0e58453634f2558c065a5b994b6d43d8b493fa5"
+      "certifiedAtCommit": "41f3f2c620c45613bbd528abd9aaea590e9fb2ce"
     },
     "yoma-009b-s02": {
       "sugyaId": "yoma-009b-s02",
