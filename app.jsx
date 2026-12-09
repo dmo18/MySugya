@@ -106,6 +106,16 @@ function AmudGauge({ pct }) {
   );
 }
 
+// Sugya records keep their heading in display.title; there is no top-level
+// title field. Navigation strips show the full heading as the tooltip and
+// the part before the first colon as the short label.
+function sugyaNavTitle(s) {
+  return (s.display && s.display.title) || deriveFallbackTitle(s.display, s.learning);
+}
+function sugyaNavLabel(s) {
+  return sugyaNavTitle(s).split(":")[0];
+}
+
 function SugyaTimeline({ sugyot, currentIdx }) {
   if (!sugyot?.length) return null;
   return (
@@ -117,12 +127,12 @@ function SugyaTimeline({ sugyot, currentIdx }) {
             key={s.id}
             className={"tl-btn" + (i === currentIdx ? " is-active" : "")}
             onClick={() => document.getElementById(s.id)?.scrollIntoView({ behavior: "smooth" })}
-            title={s.title}
-            aria-label={s.title}
+            title={sugyaNavTitle(s)}
+            aria-label={sugyaNavTitle(s)}
             aria-current={i === currentIdx ? "true" : undefined}
           >
             {vl != null && <span className="tl-vl">L{vl}</span>}
-            <span className="tl-label">{s.title?.split(":")[0] ?? s.title}</span>
+            <span className="tl-label">{sugyaNavLabel(s)}</span>
           </button>
         );
       })}
@@ -139,8 +149,8 @@ function SugyaPipDots({ sugyot, currentIdx }) {
           key={s.id}
           className={"pip-dot" + (i <= currentIdx ? " reached" : "") + (i === currentIdx ? " current" : "")}
           onClick={() => document.getElementById(s.id)?.scrollIntoView({ behavior: "smooth" })}
-          title={s.title}
-          aria-label={s.title}
+          title={sugyaNavTitle(s)}
+          aria-label={sugyaNavTitle(s)}
           aria-current={i === currentIdx ? "true" : undefined}
         />
       ))}
@@ -157,12 +167,12 @@ function BottomDock({ sugyot, currentIdx }) {
           key={s.id}
           className={"dock-btn" + (i === currentIdx ? " is-active" : "")}
           onClick={() => document.getElementById(s.id)?.scrollIntoView({ behavior: "smooth" })}
-          title={s.title}
-          aria-label={s.title}
+          title={sugyaNavTitle(s)}
+          aria-label={sugyaNavTitle(s)}
           aria-current={i === currentIdx ? "true" : undefined}
         >
           <span className="dock-num">{i + 1}</span>
-          <span className="dock-label">{s.title?.split(":")[0] ?? s.title}</span>
+          <span className="dock-label">{sugyaNavLabel(s)}</span>
         </button>
       ))}
     </nav>
