@@ -159,3 +159,16 @@ test.describe('Learning panel extras', () => {
     expect(errors).toEqual([]);
   });
 });
+
+test.describe('Untranslated lines', () => {
+  test('catchword and hadran lines explain themselves instead of showing blank English', async ({ page }) => {
+    await page.goto(DAF('2a'));
+    const last = page.locator('.line').last();
+    await expect(last.locator('.line-note')).toContainText('Catchword');
+    await page.goto(DAF('28a'));
+    await expect(page.locator('.line-note', { hasText: 'Hadran' })).toHaveCount(1);
+    // Every other English line keeps its own translation.
+    const blank = await page.locator('.line-en > span:not(.line-note)').evaluateAll(els => els.filter(e => !e.textContent.trim()).length);
+    expect(blank).toBe(0);
+  });
+});

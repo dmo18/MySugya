@@ -532,6 +532,11 @@ body::before {
   text-wrap: pretty;
   line-height: 1.5;
 }
+.line-note {
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--ink-mute);
+}
 .daf-summary.is-clamped {
   display: -webkit-box;
   -webkit-line-clamp: 3;
