@@ -126,3 +126,36 @@ test.describe('Quiz', () => {
     expect(errors).toEqual([]);
   });
 });
+
+test.describe('Learning panel extras', () => {
+  test('shows the bottom line, common mistakes and related sugyot from the record', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('8b'));
+    const rec = await page.evaluate(() => {
+      const s = DAF_CONTENT['8b'].sugyot.find(x => (x.finalRuling || '').trim() && (x.misconceptions || []).length && (x.relatedSugyot || []).length);
+      return s && { id: s.id, ruling: s.finalRuling.trim(), mistakes: s.misconceptions, related: s.relatedSugyot.length };
+    });
+    expect(rec).toBeTruthy();
+    const sugya = page.locator('#' + rec.id);
+    const panel = sugya.locator('.desktop-understanding .learn-panel');
+    await expect(panel.locator('.learn-ruling p')).toHaveText(rec.ruling);
+    await expect(panel.locator('.learn-mistake')).toHaveCount(rec.mistakes.length);
+    await expect(panel.locator('.learn-mistake-wrong').first()).toContainText(rec.mistakes[0].misconception);
+    await expect(panel.locator('.learn-mistake-right').first()).toContainText(rec.mistakes[0].correction);
+
+    await sugya.getByRole('button', { name: /see also/i }).click();
+    const links = sugya.locator('.related-list a');
+    expect(await links.count()).toBeGreaterThan(0);
+    const href = await links.first().getAttribute('href');
+    expect(href).toMatch(/^\?module=yoma&daf=\d+[ab]#yoma-\d{3}[ab]-s\d+$/);
+    await links.first().click();
+    const target = decodeURIComponent(href.split('#')[1]);
+    await expect.poll(async () => page.evaluate(id => {
+      const el = document.getElementById(id);
+      if (!el) return false;
+      const top = el.getBoundingClientRect().top;
+      return top >= -5 && top < window.innerHeight / 2;
+    }, target)).toBe(true);
+    expect(errors).toEqual([]);
+  });
+});
