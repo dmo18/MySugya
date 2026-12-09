@@ -1,22 +1,27 @@
 {
- "type": "generator-fix",
+ "type": "english-correction",
  "module": "yoma",
- "targets": [],
+ "targets": [
+  "2a"
+ ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
- "mechanicalTier": true,
+ "mechanicalTier": false,
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
- "maxBatch": null,
+ "authorizations": [
+  "ownerApprovedEnglishCorrection"
+ ],
+ "maxBatch": 1,
  "allowedFiles": [
-  "modules/<module>/scripts/*.py",
+  "modules/<module>/assets/en_corrections.json",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
   "docs/rashi-audit-backlog.md",
+  "docs/reports/english-correction-*.md",
   "package.json",
   "package-lock.json",
   ".worker-manifest.json"
@@ -24,14 +29,20 @@
  "allowedJsonPaths": [],
  "forbiddenFiles": [
   ".github/workflows/*",
-  "githooks/*",
   "scripts/*",
-  "modules/yoma/assets/*",
-  "modules/yoma/source_store.js"
+  "modules/yoma/scripts/*.py",
+  "githooks/*",
+  "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
+  "modules/yoma/assets/daftexts/*",
+  "modules/yoma/scripts/allowlists/*",
+  "modules/yoma/source_store.js",
+  "modules/yoma/assets/literal_en/*"
  ],
  "allowlistPolicy": "forbidden",
  "structurePolicy": "forbidden",
  "requiredValidators": [
+  "validate:en:yoma",
   "validate:offline:yoma"
  ],
  "generationCommands": [
@@ -43,9 +54,9 @@
   "npm test"
  ],
  "escalationTriggers": [
-  "regeneration changes anything the generator fix does not explain",
-  "a source file would need to change",
-  "any existing gate would be weakened"
+  "fewer than 2 blind outside sources confirm the correction",
+  "the correction would change line boundaries, segment mapping, Hebrew, or any sugya field",
+  "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
