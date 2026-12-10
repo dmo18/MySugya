@@ -44,7 +44,7 @@ import subprocess
 from pathlib import Path
 from typing import Any, Dict, Tuple
 
-from semantic_certification import CERT_SCHEMA_VERSION, cert_path
+from semantic_certification import CERT_SCHEMA_VERSION, cert_path, registry_text
 
 
 def resolve_ref(ref: str) -> str:
@@ -122,7 +122,7 @@ def main() -> None:
         )
         return
 
-    path.write_text(json.dumps(migrated_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(registry_text(migrated_data), encoding="utf-8")
     print(f"Migrated {args.module} certification registry: schemaVersion 1.0 -> {CERT_SCHEMA_VERSION}")
     print(f"  {count} CERTIFIED record(s) marked REVALIDATION_REQUIRED pending a schema-2.0 final audit")
     print("  Historical firstPass/secondPass evidence and fingerprints were preserved unchanged.")

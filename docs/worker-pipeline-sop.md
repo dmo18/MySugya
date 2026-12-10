@@ -470,7 +470,7 @@ queue derivation mechanics, and the no-direct-push guarantees.
 1. Pick the task type from docs/reports/task-type-reference.md; check
    the readiness matrix in docs/reports/schema-pipeline-coverage.md says
    the type is ready to run.
-2. Generate and commit nothing yet; run:
+2. Generate the manifest (preflight ignores the freshly written manifest file itself, any other uncommitted change still fails it); run:
    `npm run worker:manifest -- --type <type> --module yoma --range <daf> --out .worker-manifest.json`
    `npm run worker:prompt -- --manifest .worker-manifest.json`
 3. Paste the generated prompt to the worker verbatim. Do not hand-write

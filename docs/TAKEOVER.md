@@ -1,5 +1,7 @@
 # Takeover audit
 
+> HISTORICAL. This is a dated audit, not the current state. Counts, holds and "next page" statements below are out of date. For live status run `python3 scripts/validate_semantic_certification.py --module yoma --report` and `python3 scripts/semantic_self_heal.py --module yoma status`. For how to work, read `CLAUDE.md` and `docs/operator-recipes.md`.
+
 Audit date: 2026-11-19. Version: 15.600. Commit: `4c983a2`.
 Nothing in the product was changed during this audit.
 

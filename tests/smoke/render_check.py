@@ -7,7 +7,19 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PORT = 4173
+import socket
+
+
+def _free_port() -> int:
+    # Ask the OS for a free port. A fixed port silently tested whatever
+    # server was already listening there (another checkout, a stale
+    # `npm run serve`), so a run could pass or fail on the wrong build.
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
+PORT = _free_port()
 BASE = f"http://127.0.0.1:{PORT}"
 DIST = ROOT / "dist"
 VERSION = (ROOT / "VERSION").read_text().strip()

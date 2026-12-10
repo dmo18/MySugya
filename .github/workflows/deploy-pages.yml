@@ -42,7 +42,16 @@ jobs:
         run: npm run lint
 
       - name: Install Playwright browsers
-        run: npx playwright install --with-deps chromium
+        # The apt step behind --with-deps fails now and then on a mirror
+        # hiccup. Retry it instead of failing the whole run (on main that
+        # would silently skip a deploy).
+        run: |
+          for attempt in 1 2 3; do
+            if npx playwright install --with-deps chromium; then exit 0; fi
+            echo "playwright install failed (attempt $attempt); retrying in 20s"
+            sleep 20
+          done
+          exit 1
 
       - name: Yoma offline validation gates
         run: npm run validate:offline:yoma
@@ -76,18 +85,24 @@ jobs:
       - name: Worker or holistic semantic scope check
         if: github.event_name == 'pull_request'
         run: |
+          # Compare against the merge-base, never the tip of main. Main can
+          # move while this job runs; a tip comparison then blames this PR
+          # for another PR's files ("outside one-daf semantic scope").
           git fetch --no-tags origin ${{ github.base_ref }}
-          if git diff --name-only origin/${{ github.base_ref }} HEAD | grep -qx '.semantic-repair-manifest.json'; then
-            python3 scripts/semantic_repair_scope_v2.py --base origin/${{ github.base_ref }}
+          MB=$(git merge-base origin/${{ github.base_ref }} HEAD)
+          echo "merge-base: $MB"
+          if git diff --name-only "$MB" HEAD | grep -qx '.semantic-repair-manifest.json'; then
+            python3 scripts/semantic_repair_scope_v2.py --base "$MB"
           else
-            python3 scripts/worker_pipeline.py ci-check --base origin/${{ github.base_ref }}
+            python3 scripts/worker_pipeline.py ci-check --base "$MB"
           fi
 
       - name: Semantic certification ratchet
         if: github.event_name == 'pull_request'
         run: |
           git fetch --no-tags origin ${{ github.base_ref }}
-          python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base origin/${{ github.base_ref }}
+          MB=$(git merge-base origin/${{ github.base_ref }} HEAD)
+          python3 scripts/validate_semantic_certification.py --module yoma --ratchet --base "$MB"
 
       - name: Build production site
         # Explicit module selection (Phase 3 Step 4A): GitHub Pages must
@@ -104,7 +119,10 @@ jobs:
         run: npm test
 
       - name: Run browser smoke test
-        run: npm run test:browser
+        # Every daf, not the default sample of 8: a field of the wrong type
+        # can blank a single page (React error 31) while every validator and
+        # the sampled run stay green. Costs about 100 seconds.
+        run: SCHEMA_FIELDS_DAF=all npm run test:browser
 
       - name: Run fixture onboarding proof
         # Phase 3 row 34: the fixture-onboarding proof (Step 6) was
