@@ -867,6 +867,17 @@ body::before {
 /* Rashi takes the inner margin: right on amud alef, left on amud bet. */
 .vp-rashi { float: right; }
 .vpage-wrap[data-amud="b"] .vp-rashi { float: left; }
+/* Tosafot takes the outer margin, in the same script as Rashi. */
+.vp-tos { float: left; font-family: var(--ff-rashi); font-weight: 400; font-size: 0.74em; line-height: 1.42; }
+.vpage-wrap[data-amud="b"] .vp-tos { float: right; }
+.vp-tos-row { max-width: 100%; }
+.vp-tos-row[data-lead="1"] { white-space: nowrap; position: relative; z-index: 1; }
+.vp-tos-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
+/* The opening word of each comment is large square type; the heading is square. */
+.vp-tos-big { font-family: var(--ff-hebrew); font-weight: 700; font-size: 1.5em; line-height: 0.9; }
+.vp-tos-dh { font-family: var(--ff-hebrew); font-weight: 700; font-size: 1.04em; }
+.vp-tos-catch { text-align: end; }
+.vp-tos-toggle { margin-inline-start: 10px; }
 .vp-row[data-full="1"] { clear: both; }
 .vp-row {
   position: relative;

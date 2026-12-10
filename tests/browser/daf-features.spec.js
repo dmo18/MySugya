@@ -320,10 +320,54 @@ test.describe('Vilna layout', () => {
     expect(errors).toEqual([]);
   });
 
+  test('Vilna page view shows the Tosafot column line for line on the outer margin', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    const norm = (t) => t.replace(/\s+/g, ' ').trim();
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.line, .vp-row').first()).toBeVisible();
+    await page.getByRole('button', { name: 'Vilna page' }).click();
+    for (const daf of ['2a', '3b']) {
+      if (daf !== '2a') await page.goto(DAF(daf));
+      const tos = page.getByTestId('vilna-tosafot');
+      await expect(tos).toBeVisible();
+      const lines = await page.evaluate(async (d) => (await (await fetch(`modules/yoma/assets/tosafot/${d}.json`)).json()).lines, daf);
+      const body = lines.filter(l => !l.catchword);
+      await expect(tos.locator('.vp-tos-row:not([data-catchword])')).toHaveCount(body.length);
+      const shown = await tos.locator('.vp-tos-row:not([data-catchword])').evaluateAll(rows => rows.map(r => r.textContent));
+      expect(shown.map(norm)).toEqual(body.map(l => norm(l.runs.map(r => r[1]).join(''))));
+      // Outer margin: left of the Gemara on amud alef, right of it on amud bet; Rashi is on the other side.
+      await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+      const tb = await tos.boundingBox();
+      const gb = await page.locator('.vp-row[data-vilna-row="6"]').boundingBox();
+      const rb = await page.locator('.vp-rashi').boundingBox();
+      if (daf === '2a') { expect(tb.x + tb.width).toBeLessThanOrEqual(gb.x + 1); expect(rb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); }
+      else { expect(tb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); expect(rb.x + rb.width).toBeLessThanOrEqual(gb.x + 1); }
+      // The first comment opens with its large word and heading.
+      await expect(tos.locator('.vp-tos-row').first().locator('.vp-tos-big')).toHaveCount(1);
+    }
+    // The column can be switched off and the choice persists.
+    await page.getByRole('button', { name: 'Tosafot' }).click();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await page.reload();
+    await expect(page.locator('.vp-row').first()).toBeVisible();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Tosafot' }).click();
+    await expect(page.getByTestId('vilna-tosafot')).toBeVisible();
+    // A page with no Tosafot shows no column and no switch.
+    await page.goto(DAF('28b'));
+    await expect(page.locator('.vp-row').first()).toBeVisible();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await expect(page.getByRole('button', { name: 'Tosafot' })).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+
   test('on amud bet the Rashi column moves to the left margin and wide closing lines span the page', async ({ page }) => {
     await page.goto(DAF('3b'));
     await expect(page.locator('.line').first()).toBeVisible();
     await page.getByRole('button', { name: 'Vilna page' }).click();
+    // Wait until the page has measured its rows and laid itself out.
+    await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+    await expect.poll(async () => { const r = await page.locator('.vp-rashi').boundingBox(); const n = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox(); return r.x + r.width < n.x + 1; }).toBe(true);
     const rashiBox = await page.locator('.vp-rashi').boundingBox();
     const narrow = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
     const wide = await page.locator('.vp-row[data-vilna-row="45"]').boundingBox();

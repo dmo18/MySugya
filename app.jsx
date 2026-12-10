@@ -621,6 +621,25 @@ function useVilnaPrintLines(daf, enabled) {
   return enabled && state.daf === daf ? state.lines : null;
 }
 
+// The Tosafot column of the printed page, line for line (text only). It is a
+// page-view layer of its own: modules/<id>/assets/tosafot/<daf>.json. A
+// module without the layer, or a page without Tosafot, shows no column.
+function useVilnaTosafot(daf, enabled) {
+  const [state, setState] = useState({ daf: null, lines: null });
+  useEffect(() => {
+    if (!enabled || !/^\d+[ab]$/.test(daf) || !/^[a-z0-9]+$/.test(String(TRACTATE_META.id || ""))) return;
+    let live = true;
+    const ok = l => l && Array.isArray(l.runs) && l.runs.length > 0 &&
+      l.runs.every(r => Array.isArray(r) && r.length === 2 && ["", "big", "dh"].includes(r[0]) && typeof r[1] === "string");
+    fetch("modules/" + TRACTATE_META.id + "/assets/tosafot/" + daf + ".json")
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(ok) ? j.lines : null }); })
+      .catch(() => { if (live) setState({ daf, lines: null }); });
+    return () => { live = false; };
+  }, [daf, enabled]);
+  return enabled && state.daf === daf ? state.lines : null;
+}
+
 function HeRuns({ runs }) {
   return runs.map((r, i) => r.strong ? <strong key={i} className="vilna-strong">{r.text}</strong> : <React.Fragment key={i}>{r.text}</React.Fragment>);
 }
@@ -739,6 +758,24 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
     }));
   }, [content.rashiLines, fontsReady]);
 
+  // Tosafot rows: one per printed Tosafot line, on the outer margin.
+  const showTosafot = tweaks.tosafot !== false;
+  const tosAll = useVilnaTosafot(daf, true);
+  const tosLines = showTosafot ? tosAll : null;
+  const tosRows = useMemo(() => {
+    const lines = (tosLines || []).filter(l => !l.catchword);
+    const texts = lines.map(l => l.runs.map(r => r[1]).join(""));
+    const ws = fontsReady && lines.length ? measureRowsEm(texts, cssFontVar("--ff-rashi", "serif"), 400) : null;
+    const zones = ws ? vilnaZones(ws) : null;
+    return lines.map((l, i) => ({
+      l,
+      w: zones ? zones[i].w * 1.03 : null,
+      scale: zones ? zones[i].scale || 1 : 1,
+      justify: zones ? zones[i].justify : false,
+    }));
+  }, [tosLines, fontsReady]);
+  const tosCatchword = (tosLines || []).find(l => l.catchword) || null;
+
   // Page shape. The printed Gemara column changes width down the page:
   // most rows sit beside Rashi, and a closing run of the widest rows spans
   // the page once the commentary has ended. Rashi is one continuous column
@@ -758,13 +795,18 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
     const widths = (major.length ? major : [...zoneW.keys()]).map(z => zoneW.get(z));
     const minZ = Math.min(...widths), maxZ = Math.max(...zoneW.values());
     const rashiSide = rashiW * RASHI_SCALE + 1.2;
+    // Tosafot on the outer margin, when the page has it.
+    const tosW = medianOf(tosRows.filter(tr => tr.justify && tr.scale === 1).map(tr => tr.w)) || null;
+    const tosSide = tosW ? tosW * RASHI_SCALE + 1.7 : 0;
+    let tosLead = 0;
+    while (tosW && tosLead < tosRows.length && tosRows[tosLead].w > tosW * 1.3) tosLead++;
     const hasFull = maxZ >= minZ + 0.8 * rashiSide;
     const full = new Set();
     rows.forEach(r => { if (hasFull && (zoneW.get(r.zone) || r.w) >= 0.93 * maxZ) full.add(r.n); });
     const sideMax = Math.max(0, ...rows.filter(r => !full.has(r.n)).map(r => r.w));
-    const pageW = Math.max(maxZ, sideMax + rashiSide);
-    return { rashiW, rashiSide, leadWide, full, pageW };
-  }, [layout, rashiRows]);
+    const pageW = Math.max(maxZ, sideMax + rashiSide) + tosSide;
+    return { rashiW, rashiSide, leadWide, full, pageW, tosW, tosSide, tosLead };
+  }, [layout, rashiRows, tosRows]);
 
   const select = (lineId) => {
     if (!lineId) return;
@@ -801,7 +843,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
 
   return (
     <section className="vpage-wrap" data-amud={amudB ? "b" : "a"} data-testid="vilna-page">
-      <div className="vpage" lang="he" dir="rtl" style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
+      <div className="vpage" lang="he" dir="rtl" data-shaped={shape && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
         <div className="vp-head">
           <span className="vp-head-daf">{hebrewNum(dafNum)}</span>
           <span className="vp-head-title">
@@ -812,8 +854,11 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
         <div className="vp-wording" dir="ltr" lang="en" role="group" aria-label="Gemara wording" data-print-ready={printLines ? "1" : "0"}>
           <button type="button" aria-pressed={printWording} onClick={() => setTweak("printWording", true)}>Print wording</button>
           <button type="button" aria-pressed={!printWording} onClick={() => setTweak("printWording", false)}>Vocalized</button>
+          {tosAll && tosAll.length > 0 && (
+            <button type="button" className="vp-tos-toggle" aria-pressed={showTosafot} onClick={() => setTweak("tosafot", !showTosafot)}>Tosafot</button>
+          )}
         </div>
-        <div className="vp-body">
+        <div className="vp-body" style={shape ? { width: shape.pageW.toFixed(3) + "em" } : undefined}>
           <div className="vp-rashi" style={shape ? { width: shape.rashiW.toFixed(3) + "em" } : undefined}>
             {rashiRows.map(({ r, w, justify, scale }, i) => {
               const lead = shape && i < shape.leadWide;
@@ -830,8 +875,24 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
               );
             })}
           </div>
-          {shape && shape.leadWide > 0 && layout.rows.length > 0 && !shape.full.has(layout.rows[0].n) && (
-            <div className="vp-lead-gap" style={{ height: (shape.leadWide * RASHI_SCALE * RASHI_LINE_HEIGHT + 0.3).toFixed(3) + "em" }}/>
+          {shape && shape.tosW && tosRows.length > 0 && (
+            <div className="vp-tos" data-testid="vilna-tosafot" style={{ width: shape.tosW.toFixed(3) + "em" }}>
+              {tosRows.map(({ l, w, justify, scale }, i) => {
+                const lead = i < shape.tosLead;
+                const st = vilnaRowStyle(w, scale);
+                return (
+                  <div key={i} className="vp-tos-row" data-justify={justify ? "1" : "0"} data-lead={lead ? "1" : undefined}
+                    data-start={l.start ? "1" : undefined} data-vp-tos-row={i + 1}
+                    style={lead && !amudB ? { ...st, marginRight: (shape.tosW - w).toFixed(3) + "em" } : st}>
+                    {l.runs.map((r, ri) => r[0] ? <span key={ri} className={"vp-tos-" + r[0]}>{r[1]}</span> : <React.Fragment key={ri}>{r[1]}</React.Fragment>)}
+                  </div>
+                );
+              })}
+              {tosCatchword && <div className="vp-tos-row vp-tos-catch" data-catchword="1">{tosCatchword.runs.map(r => r[1]).join("")}</div>}
+            </div>
+          )}
+          {shape && Math.max(shape.leadWide, shape.tosLead) > 0 && layout.rows.length > 0 && !shape.full.has(layout.rows[0].n) && (
+            <div className="vp-lead-gap" style={{ height: (Math.max(shape.leadWide, shape.tosLead) * RASHI_SCALE * RASHI_LINE_HEIGHT + 0.3).toFixed(3) + "em" }}/>
           )}
           {layout.rows.map(gemRow)}
         </div>
@@ -2265,6 +2326,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "vilnaLines": true,
   "pageView": false,
   "printWording": true,
+  "tosafot": true,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
