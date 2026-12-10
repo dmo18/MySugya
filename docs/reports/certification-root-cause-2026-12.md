@@ -153,8 +153,9 @@ audit found by eye.
 
 Nine blind reviewers, one packet each, about ten planted errors per packet.
 
-- Planted errors: 87 of 90 reported as S1 or S2, and one more reported as
-  S3 (pooled 97%). Every review passed the 75% rule.
+- Planted errors: 87 of 90 reported as S1 or S2, and the other three found
+  but reported as S3 (97% at the failing level). Every review passed the 75%
+  rule.
 - Known false statements: all four on the benchmark pages were found
   (4b "Rabba", 5b "tzuveiti", 10a "response", 5b Rashi "from Scripture").
   The benchmark pages were read at the audited commit, before any repair.

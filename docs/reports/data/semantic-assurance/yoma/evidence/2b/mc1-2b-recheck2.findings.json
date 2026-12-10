@@ -1,0 +1,107 @@
+{
+ "reviewId": "mc1-2b-recheck2",
+ "daf": "2b",
+ "pageReading": "L1-4: 've-eima' the tzivah of Yom Kippur ('va-ya'as ka'asher tzivah', written after the act); answered: tzivah before the act is derived from tzivah before the act, not tzivah after the act. L4-6: 've-eima' the tzivah of offerings ('be-yom tzavoto'); answered: tzivah from tzivah, not tzavoto from tzivah. L7-11 (ends with 'yalfinan' at head of 11): 'mai nafka minah', the school of R. Yishmael taught ve-shav/u-va, 'this is returning, this is coming'; answered: that holds only where nothing similar exists, where something similar exists we derive from the similar. L11-16: 'le-chaper' = acts of Yom Kippur; ve-eima atonement of offerings; do we know which kohen will happen to serve; 'amri alama lo', let the whole mishmeret beit av separate; answered: fixed time from fixed time, excluding offerings which are every day. L16-19: ve-eima Festivals; answered: once a year from once a year, Festivals are not once a year. L19-23: ve-eima one Festival; 'and if you say we do not know which', Matzot because Scripture opened with it, Sukkot because its mitzvah is abundant; 'ela' seven-for-one from seven-for-one, not seven-for-seven. L23-27: ve-eima Shemini, which is seven for one; answered: no sanctity before it from no sanctity before it; kal va-chomer challenge; Rav Mesharshiyya: no, 'ha-zeh' is written, 'ka-zeh'. L28-30: Rav Ashi: can the primary Festival need no separation and its secondary need it; and even for the view that Shemini is a Festival in itself, 'hani milei le-inyan' and the page ends on the catchword (L30). Left open: Rav Ashi's sentence. Rashi 1-2 on the offerings proposal (every serving kohen, communal offerings); 2-3 on shivah/biah (removes, scrapes, plasters); 3-5 atonement of individual offerings; 5-7 lottery, 22a; 7-14 the reading 'amri alama lo' and the beit av of the watch separating seven days before its day; 15-18 fixed time = Yom Kippur from the milu'im, Exodus 40; 19-20 milu'im once in the year; 20-25 Matzot/Sukkot; 25-26 'for one day' = the eighth day alone; 26 Shemini = Atzeret; 27-28 ha-zeh/ka-zeh; 29 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference worded as the write-up's own",
+   "quote": "Passover and Sukkot each last seven days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "פרישת שבעה לשבעה"
+   },
+   "problem": "The length of the Festivals is not stated on the page; the Gemara only says 'seven for seven'. It follows from those words and is not put in the Gemara's mouth, but only argumentFlow step-02 marks it as explanation.",
+   "fix": "Mark it as explanation in each field, as step-02 does, for example '(that is, a Festival of seven days)'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rav Ashi adds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "רב אשי אמר"
+   },
+   "problem": "The Hebrew gives Rav Ashi's answer as a separate answer ('Rav Ashi said'), not an addition to Rav Mesharshiyya's; the same topic's memoryAnchor correctly calls them two independent answers.",
+   "fix": "Rav Ashi answers differently: ..."
+  },
+  {
+   "id": "F3",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1]",
+    "sugyot[0].quizSeeds[0].sourceRefs[2]",
+    "sugyot[2].argumentFlow[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[3].sourceRefs[1]",
+    "sugyot[2].quizSeeds[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[5].sourceRefs[1]",
+    "sugyot[2].quizSeeds[1].sourceRefs[2]",
+    "sugyot[3].argumentFlow[0].sourceRefs[2]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "The determinative 'tzivah after performance' contrast",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "צוה דלאחר עשיה"
+   },
+   "problem": "In each listed link the Vilna line is right, but the words meant stand at the head of that line and belong to the previous segment, while the link names the segment that begins later on the line (lines 4, 12, 16, 19, 22).",
+   "fix": "No content change; tooling convention under P2. Logged only."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying word without brackets",
+   "quote": "since Scripture opens with it first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הואיל ופתח בו תחילה"
+   },
+   "problem": "'Scripture' is not in this Rashi line (it is in the Gemara, line 21). Correct, but unbracketed.",
+   "fix": "since [Scripture] opens with it first"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 405,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "sugyot[0].prerequisiteKnowledge[0] says Rashi on 2a explains the verse as the milu'im: Rashi on 2a is not in the packet. Rashi 16 on this page does name the milu'im, and the pairing with the red heifer is visible in 2a lines 35-38.",
+  "Verse references not printed on the page (Leviticus 16:34, 14:39, 14:44, 7:38, 8:34) and Rashi's cross reference to 22a could not be checked against the verses or that page.",
+  "The Hebrew letters themselves against a printed Vilna, and the pointing of the segments, were taken as given.",
+  "Whether seven days is the right length for Passover and Sukkot is outside the page; only that the Gemara says 'seven for seven' was checked.",
+  "The continuation on 3a beyond the five context lines."
+ ]
+}

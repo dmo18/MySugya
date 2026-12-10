@@ -1,0 +1,135 @@
+{
+ "reviewId": "mc1-2b-recheck",
+ "daf": "2b",
+ "pageReading": "L1-4: 'And say the tzivah is that of Yom Kippur (vaya'as ka'asher tzivah)'; answer: tzivah before the act is derived from tzivah before the act, not tzivah after the act. L4-6: 'And say the tzivah of offerings (beyom tzavoto)'; answer: tzivah from tzivah, not tzavoto from tzivah. L7-11: challenge 'what difference does it make?' from tanna devei R. Yishmael (veshav hakohen / uva hakohen, shivah = biah); answer: only where nothing similar exists, otherwise we learn from the similar one. L11-16: lemma 'lechaper - these are the acts of Yom Kippur'; 'and say the atonement of offerings'; do we know which kohen will happen to serve; 'they say, why not, require the whole mishmeret beit av'; answer: fixed time from fixed time, excluding offerings which are every day (Rashi: individual offerings; service by lottery; batei av by weekday; YK from milu'im, Exodus 40). L16-19: 'and say the Festivals'; once a year from once a year. L19-23: 'and say one Festival; and if you say we do not know which, Matzot since Scripture opens with it, or Sukkot since its mitzvot are many'; rather: seven for one from seven for one, not seven for seven. L23-26: 'and say Shemini, which is seven for one'; no sanctity before it from no sanctity before it. L26-27: kal vachomer; Rav Mesharshiyya: no, 'hazeh' is written, kazeh. L28-29: Rav Ashi: can the primary Festival need no separation and its secondary need it? and even for the view Shemini is a Festival of its own, that applies regarding... (cut off). L30 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1]",
+    "sugyot[0].quizSeeds[0].sourceRefs[2]",
+    "sugyot[2].argumentFlow[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[3].sourceRefs[1]",
+    "sugyot[2].argumentFlow[5].sourceRefs[1]",
+    "sugyot[2].quizSeeds[0].sourceRefs[1]",
+    "sugyot[2].quizSeeds[1].sourceRefs[2]",
+    "sugyot[3].argumentFlow[0].sourceRefs[2]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "The determinative 'tzivah after performance' contrast",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "צוה דלאחר עשיה"
+   },
+   "problem": "In each of these links the Vilna line is right, but the words meant are the tail of the previous segment on that line, while the link names the segment that starts later on the same line (for example line 4 'tzivah after the act' belongs to segment l01, not l04; line 12 'kaparah dekorbanot' to l11; line 16 'dekhol yoma itanhu' to l12; line 19 'pa'am achat bashanah ninhu' to l16; line 22 'umerubah mitzvato' to l19).",
+   "fix": "Point each link at the segment that holds the words (l01, l11, l12, l16, l19 respectively) once the checker allows it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P5 entailed inference placed in a step whose speaker is the Gemara",
+   "quote": "Passover and Sukkot each last seven days, so they are not derived from this model.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ואין דנין פרישת שבעה לשבעה"
+   },
+   "problem": "The Gemara only says 'seven for seven'; that Passover and Sukkot each last seven days is the write-up's own (correct) explanation, but here it stands unmarked inside a step attributed to the Gemara. The same sentence in whats, resolution, memoryAnchor and the quiz answers reads as the write-up's explanation and is fine.",
+   "fix": "End the step at '...from separation of seven for one.' or mark the rest: '(That is: Passover and Sukkot each last seven days.)'"
+  },
+  {
+   "id": "F3",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[4].argumentFlow[4].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "and even according to the one who says Shemini is a Festival in its own right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ואפילו למאן דאמר שמיני רגל בפני עצמו"
+   },
+   "problem": "The step quotes words that stand on line 29 but links only line 28.",
+   "fix": "Add a link to line 29 (segment yoma-002b-l28)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "if a case without a certain feature requires something, a case with that feature surely requires it",
+   "problem": "As a general definition of kal va-chomer this is loose; it only restates the instance on this page.",
+   "fix": "A fortiori argument: what holds in the lesser case holds all the more in the weightier case."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P1 cut-off sentence",
+   "quote": "he begins to limit that independence to certain matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "הני מילי לענין"
+   },
+   "problem": "The page shows only 'that applies regarding' and then breaks off. 'Certain matters' and 'limit that independence' lean slightly on what follows on 3a, though 'hanei milei le-inyan' itself implies a limitation. Also 'explicitly applies' is strong for a sentence that is unfinished on this amud.",
+   "fix": "'he begins: \"that applies regarding...\" and the sentence breaks off at the end of the amud.'"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "falls to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "והלא ע\"י פייס היו עובדין"
+   },
+   "problem": "'mitrami' means 'will happen (to serve)'; 'which one falls to him' reads as if something falls to the kohen.",
+   "fix": "'will happen [to serve] - but did they not serve by lottery,'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 205,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi entries 25-26 read 'beshvil yom shemini levado' (for the eighth day alone) under the lemma 'leyom echad'. I recall the printed text as 'for one day alone', but cannot show that from the packet, and the standard does not cover the Hebrew letters. The helper English and the write-up's '(Rashi: for the eighth day alone)' in sugyot[3] match the packet Hebrew as given; if the Hebrew is corrected, those must follow.",
+  "Verse references taken from the shown English (Leviticus 16:34, 7:38, 14:39, 14:44) were not checked against a Bible.",
+  "Whether Rav Ashi answers the kal va-chomer (write-up) or gives a second reason against Shemini (shown English): the Hebrew allows both, not filed.",
+  "Whether 've-afilu le-man de-amar' is Rav Ashi's own continuation or the anonymous Gemara: the page does not decide; write-up and shown English both give it to Rav Ashi."
+ ]
+}
