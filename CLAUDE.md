@@ -445,7 +445,7 @@ The semantic recertification registry and live fingerprints are now the higher-o
 - Do not hand-edit `modules/yoma/learning_data.js`; rebuild for content changes.
 - Do not hand-edit `modules/yoma/assets/daftexts/*.txt`; regenerate them.
 - Do not bypass the pre-commit hook with `--no-verify`.
-- Do not add Tosafot or expand scope beyond current enrichment.
+- Do not add Tosafot beyond the text-only column of the Vilna page view (`modules/<id>/assets/tosafot/`, task type `tosafot-layer`), and do not expand scope beyond current enrichment. No Tosafot translation, enrichment or study-view display.
 - Do not add schema fields casually; update `shared/schema_map.js`.
 - Do not repair, populate, or re-contract the removed `concepts` field; it is scheduled for deletion.
 - Do not weaken or delete an enrichment-contract rule, semantic-certification rule, or Rashi rule, or rewrite a baseline, to make a gate pass.

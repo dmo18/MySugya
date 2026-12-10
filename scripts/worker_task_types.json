@@ -729,6 +729,62 @@
         "any file outside the allowed set would need to change"
       ]
     },
+    "tosafot-layer": {
+      "description": "Install or refresh the Tosafot page-view layer: modules/<module>/assets/tosafot/<daf>.json, the printed Tosafot column line for line (text only, no translation, no enrichment), written only by modules/<module>/scripts/fetch_tosafot.py from talmud.dev. Used by the Vilna page view alone; it is not part of learning_data.js, of any fingerprint or of any certificate. The owner chose an exact Vilna replica including Tosafot on 2026-12-10. The PR report must give the word agreement with a second source (validate_tosafot.py --compare against Sefaria's Tosafot) and say what was not checked. Requires --authorize ownerApprovedTosafotLayer.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": false,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/assets/tosafot/*.json",
+        "VERSION",
+        "package.json",
+        "package-lock.json",
+        "docs/rashi-audit-backlog.md",
+        "docs/reports/tosafot-layer-*.md",
+        ".worker-manifest.json"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "scripts/*",
+        "modules/yoma/scripts/*.py",
+        "githooks/*",
+        "modules/yoma/assets/learning/*",
+        "modules/yoma/assets/talmuddev/*",
+        "modules/yoma/assets/daftexts/*",
+        "modules/yoma/scripts/allowlists/*",
+        "modules/yoma/source_store.js",
+        "modules/yoma/learning_data.js",
+        "modules/yoma/assets/literal_en/*"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "forbidden",
+      "mechanicalTier": false,
+      "requiredAuthorizations": [
+        "ownerApprovedTosafotLayer"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedTosafotLayer"
+      ],
+      "requiredValidators": [
+        "validate:tosafot:yoma",
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "cd modules/yoma && python3 scripts/fetch_tosafot.py --all"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm test"
+      ],
+      "escalationTriggers": [
+        "the word agreement with the second source falls below 99 percent",
+        "hand edits to a Tosafot file would be needed",
+        "any file outside the allowed set would need to change"
+      ]
+    },
     "english-correction": {
       "description": "Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. One daf per PR. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.",
       "workerRole": "bounded-implementation-worker",
