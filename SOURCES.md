@@ -37,3 +37,8 @@
 ## Talmud Attribution Note
 
 The Babylonian Talmud was compiled by the Amoraim and Stammaim in Babylonia, redacted approximately 200-600 CE. The Vilna edition printing (1880-1886) is in the public domain. Rashi (Rabbi Shlomo Yitzchaki, 1040-1105 CE) wrote his commentary in France; it is also in the public domain. The William Davidson Talmud English translation is © Koren Publishers Jerusalem; it is reproduced here via Sefaria's open-access API under Sefaria's terms of service for non-commercial, educational use.
+
+## Typefaces
+
+- **Frank Ruhl Libre** (Gemara and Mishnah Hebrew), Copyright 2015 The Frank Ruhl Libre Project Authors, SIL Open Font License 1.1. Self-hosted in `fonts/`.
+- **Noto Rashi Hebrew** (Rashi script in the Vilna page view), Copyright 2022 The Noto Project Authors, SIL Open Font License 1.1. Self-hosted in `fonts/`.
