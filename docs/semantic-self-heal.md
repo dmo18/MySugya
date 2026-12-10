@@ -442,3 +442,17 @@ A module may be called semantically frozen only when all of the following are tr
 9. CI is green on the exact commit being deployed
 
 No report, historical completion claim, old `reviewed` flag, or green non-semantic validator can substitute for those conditions.
+
+## Owner trust policy (VERSION 15.670)
+
+`scripts/semantic_trust_policy.json` lists, per module, the review-id
+prefixes of the runs the owner trusts. For Yoma that is `rv3` (the
+re-validation run that began at 2a after the owner decision of
+2026-11-19). A record that is fingerprint-valid but was issued by any
+other run reports as `CERTIFIED_LEGACY_UNTRUSTED` in
+`validate_semantic_certification.py --report`, in
+`semantic_self_heal.py status` and `next`, and fails `--strict`. Its
+fingerprints still bind, so the ratchet keeps refusing unreviewed edits to
+that payload. It is never counted as certified, and the campaign queue
+treats it as needing a fresh source-first audit. A module with no entry
+keeps the earlier behaviour. Add a prefix only by owner decision.
