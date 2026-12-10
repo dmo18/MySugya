@@ -20146,7 +20146,7 @@ const DAF_CONTENT = {
   "9b": {
     canonicalRef: "Yoma 9b",
     daf: "9b",
-    summary: "9b opens by completing the account of Eli's sons: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim (degradation of offerings) is shown from the verse about the priest's servant demanding raw meat before the fat was burned. The First Temple is then said to have been destroyed for three sins, idolatry, sexual immorality, and bloodshed, each supported by its own verse. The Second Temple, whose people engaged in Torah, mitzvot, and kindness, was destroyed for sinat chinam (baseless hatred), which is declared equal to those three sins together. The First Temple generation is described as wicked yet trusting in God, and three decrees are matched to its three sins. A challenge that the First Temple also had sinat chinam is answered by locating it among the princes of Israel. R. Yochanan and R. Elazar state that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not. R. Yochanan prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under foreign rule, and R. Yochanan answers that the Temple was restored to the earlier ones and not to the later ones; R. Elazar, when asked, also points to the Temple. Finally, Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba explains sasmagor as the bat kol. The Gemara questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced. R. Yochanan rejects Reish Lakish's reason: even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple. He cites 'May God enlarge Yefet, and he shall dwell in the tents of Shem'; the exposition that follows is cut off at the end of the amud and continues on 10a.",
+    summary: "9b opens by completing the account of Eli's sons: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim (degradation of offerings) is shown from the verse about the priest's servant demanding raw meat before the fat was burned. The First Temple is then said to have been destroyed for three sins, idolatry, sexual immorality, and bloodshed, each supported by its own verse. The Second Temple, whose people engaged in Torah, mitzvot, and kindness, was destroyed for sinat chinam (baseless hatred), which is declared equal to those three sins together. The First Temple generation is described as wicked yet trusting in God, and three decrees are matched to its three sins. A challenge that the First Temple also had sinat chinam is answered by locating it among the princes of Israel. R. Yochanan and R. Elazar state that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not. R. Yochanan prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under foreign rule, and R. Yochanan answers that the Temple was restored to the earlier ones and not to the later ones; R. Elazar, when asked, also points to the Temple. Finally, Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba explains sasmagor as the bat kol. The Gemara questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced. R. Yochanan rejects the reason given in the incident: even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple. He cites 'May God enlarge Yefet, and he shall dwell in the tents of Shem'; the exposition that follows is cut off at the end of the amud and continues on 10a.",
     sugyot: [
       {
         id: "yoma-009b-s01",
@@ -20307,11 +20307,11 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "The passage charges the First Temple generation with idolatry, sexual immorality, and bloodshed - what specific verse proves each of these three sins?",
           coreTension: "The Gemara names three sins for the First Temple's destruction and brings a verse for each. How does it derive idolatry, sexual immorality, and bloodshed from Scripture, and how is each phrase of the daughters-of-Zion verse used in the sexual-immorality proof?",
-          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for stretching' as a bed too short for two companions to rule over it together; Rashi identifies the second companion as the idol Manasseh set up in the Sanctuary. R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow for gathering': a molten image became a rival to the One who gathers the waters of the sea as a heap. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as myrrh and balsam placed in their shoes and sprayed on young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
-          resolution: "The three-sin charge is grounded: idolatry from the narrow-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
+          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for stretching' as a bed too short for two companions to rule over it together; Rashi explains 'two companions' by reference to the image that Manasseh set up in the Sanctuary. R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow for gathering': a molten image became a rival to the One who gathers the waters of the sea as a heap. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as myrrh and balsam placed in their shoes and sprayed on young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
+          resolution: "The three-sin charge is grounded: idolatry from the too-short-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
           takeaway: {
             type: "conceptual",
-            text: "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages: the narrow bed for idolatry, the daughters of Zion for immorality, and the verse stating that Manasseh shed very much innocent blood for bloodshed."
+            text: "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages: the too-short bed for idolatry, the daughters of Zion for immorality, and the verse stating that Manasseh shed very much innocent blood for bloodshed."
           },
           reasoningPattern: {
             id: "independent-verse-per-charge",
@@ -20320,7 +20320,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "R. Yonatan wept over the verse: the One of whom it is written that He gathers the waters of the sea as a heap had a molten image made His rival.",
           learningBlocker: "R. Yitzchak is interpreting the final phrase of the daughters-of-Zion verse, 'with their feet they would tinkle.' His perfume account belongs to the phrase-by-phrase exposition itself.",
-          memoryAnchor: "Three sins, three proofs: a bed too narrow for two (idolatry), the daughters of Zion's provocative walk (immorality), and Manasseh shedding very much innocent blood (bloodshed)."
+          memoryAnchor: "Three sins, three proofs: a bed too short for two (idolatry), the daughters of Zion's provocative walk (immorality), and Manasseh shedding very much innocent blood (bloodshed)."
         },
         lines: [
           { id: "yoma-009b-l10", kind: "gemara", he: "מִקְדָּשׁ רִאשׁוֹן מִפְּנֵי מָה חָרַב — מִפְּנֵי\nשְׁלֹשָׁה דְּבָרִים שֶׁהָיוּ בּוֹ: עֲבוֹדָה זָרָה, וְגִלּוּי עֲרָיוֹת, וּשְׁפִיכוּת דָּמִים. עֲבוֹדָה זָרָה, דִּכְתִיב:\n״כִּי קָצַר הַמַּצָּע מֵהִשְׂתָּרֵעַ״.",
@@ -20351,7 +20351,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l10",
                 vilnaLine: 10,
-                note: "Three cardinal sins of First Temple era"
+                note: "Three sins named for the First Temple"
               }
             ]
           },
@@ -20360,7 +20360,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Idolatry: the bed too short for two",
             speaker: "R. Yonatan",
-            text: "'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains that the second companion is the idol Manasseh set up in the Sanctuary. On 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse: a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap.",
+            text: "'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains 'two companions' by reference to the image that Manasseh set up in the Sanctuary. On 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse: a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20504,7 +20504,7 @@ const DAF_CONTENT = {
             notes: "The Gemara states that sinat chinam is weighed against the three sins together but does not explain the metric of comparison."
           },
           ahaMoment: "A generation explicitly described as studying Torah, observing mitzvot, and practicing kindness still loses the Temple because of sinat chinam, which the Gemara weighs against the three First Temple sins together.",
-          learningBlocker: "The page describes the Second Temple generation as engaged in Torah, mitzvot, and acts of kindness and names sinat chinam as the cause of destruction. It does not say their observance was feigned.",
+          learningBlocker: "In these lines the Gemara describes the Second Temple generation as engaged in Torah, mitzvot, and acts of kindness and names sinat chinam as the cause of destruction.",
           memoryAnchor: "Second Temple: Torah + mitzvot + kindness, yet destroyed for sinat chinam, weighed against all three sins together. First Temple: wicked, yet relied on God (Micah 3:11); three decrees correspond to its three sins (Micah 3:12)."
         },
         lines: [
@@ -20573,12 +20573,12 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The Second Temple generation was hypocritical - they did not really practice Torah and mitzvot.",
-            correction: "The Gemara describes them as engaged in Torah, mitzvot, and acts of kindness, and names sinat chinam as the reason the Temple was destroyed. It does not say their observance was feigned."
+            misconception: "These lines say nothing good about the Second Temple generation.",
+            correction: "In these lines the Gemara describes them as engaged in Torah, mitzvot, and acts of kindness, and names sinat chinam as the reason the Temple was destroyed."
           },
           {
             misconception: "Sinat chinam is worse than murder or idolatry in terms of individual severity.",
-            correction: "The passage says sinat chinam is weighed against the three sins together, but it does not define that equivalence as either individual severity or communal destructive capacity."
+            correction: "The passage says only that sinat chinam is weighed against the three transgressions; it does not rank it against each one separately."
           }
         ],
         relatedSugyot: [
@@ -20777,7 +20777,7 @@ const DAF_CONTENT = {
           startLineId: "yoma-009b-l35",
           endLineId: "yoma-009b-l39",
           startVilnaLine: 35,
-          endVilnaLine: 39
+          endVilnaLine: 40
         },
         display: {
           title: "Revealed sin, revealed end; R. Yochanan and Reish Lakish dispute generational merit",
@@ -20972,16 +20972,16 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Reish Lakish in the Jordan: wall and door, cedar, sasmagor, and bat kol",
-          oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar is, Ulla answers sasmagor, and R. Abba explains sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects Reish Lakish's reason, with his exposition cut off at the end of 9b.",
+          oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar is, Ulla answers sasmagor, and R. Abba explains sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects the reason given in the incident, with his exposition cut off at the end of 9b.",
           shortSummary: "Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar': had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect; now that you went up like doors, you are likened to cedar, which rot affects. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba identifies sasmagor as the bat kol, as a baraita teaches that after the last prophets died the holy spirit departed from Israel, though they still used a bat kol. The Gemara questions whether Reish Lakish, who would not even converse with R. Elazar, would have spoken with Rabbah bar bar Chana; Rav Papa says to replace one man: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. R. Yochanan said to him that this is not the reason: even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written, 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows is cut off at the end of 9b.",
-          whats: "This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of Reish Lakish's reason. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
+          whats: "This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of the reason given in the incident. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
           hint: "By the time 9b ends, has the Gemara finished explaining its final point about Ezra's generation and the Shechina - or has it only just introduced it?"
         },
         learning: {
           learnerQuestion: "What does Reish Lakish hold against those who did not all go up with Ezra, and how far does R. Yochanan's reply get on 9b?",
           coreTension: "Reish Lakish expounds the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. R. Yochanan rejects that reason and says the Shechina would not have rested in the Second Temple even had all of them gone up.",
           coreMove: "Wall = all going up in Ezra's days = silver, which rot does not affect. Door = going up like doors = cedar, which rot affects. Rashi explains the door as a gate with two doors, one opening while the other closes, so they went up in halves, and the cedar's rot as a partial presence of the Shechina. Asked 'What is the cedar?', Ulla answers 'sasmagor', which Rashi explains as a worm that grates the cedar from within, and R. Abba identifies sasmagor as the bat kol, which the baraita says was still used after the holy spirit departed. The Gemara then questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced.",
-          resolution: "Rav Papa proposes two alternative pairings for the incident. R. Yochanan then rejects Reish Lakish's reason, stating that even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, and cites a verse; the exposition of that verse continues on 10a.",
+          resolution: "Rav Papa proposes two alternative pairings for the incident. R. Yochanan then rejects the reason given in the incident, stating that even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, and cites a verse; the exposition of that verse continues on 10a.",
           takeaway: {
             type: "conceptual",
             text: "Reish Lakish's exposition likens a complete return in Ezra's days to silver and a return like doors to cedar, which rot affects; asked what the cedar is, Ulla answers sasmagor, and asked what sasmagor is, R. Abba answers the bat kol (Rashi: only a bat kol remained to them, like the small part left of the cedar). R. Yochanan rejects that reason, saying the Shechina would not have rested in the Second Temple even had all gone up."
@@ -20992,7 +20992,7 @@ const DAF_CONTENT = {
             notes: "Reish Lakish applies a verse's wall/door and silver/cedar imagery to those who did not go up with Ezra; R. Yochanan rejects that reason and begins a different verse, whose exposition is cut off at the end of the amud."
           },
           ahaMoment: "The Gemara stops to ask whether the incident's participants are right: Reish Lakish would not even converse with R. Elazar, and whoever he spoke with in the market was given a business loan without witnesses. Rav Papa answers by replacing one participant.",
-          learningBlocker: "R. Yochanan's 'that is not the reason' rejects Reish Lakish's explanation about not all going up in Ezra's days; it is not an answer to the participant question. His contrary claim and verse are on 9b, while the exposition of the verse continues on 10a.",
+          learningBlocker: "R. Yochanan's 'that is not the reason' rejects the explanation given in the incident about not all going up in Ezra's days; it is not an answer to the participant question. His contrary claim and verse are on 9b, while the exposition of the verse continues on 10a.",
           memoryAnchor: "Reish Lakish: wall + silver = all going up with Ezra; door + cedar = going up like doors, with 'What is the cedar?' answered by sasmagor (Ulla), and sasmagor explained as the bat kol (R. Abba). Rav Papa replaces one participant. R. Yochanan rejects the reason: even had all gone up, the Shechina would not have rested in the Second Temple; his exposition continues on 10a."
         },
         lines: [
@@ -21117,7 +21117,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "9b ends with R. Yochanan confirming that Reish Lakish's rebuke was justified.",
-            correction: "9b ends with R. Yochanan rejecting Reish Lakish's reason and citing 'May God enlarge Yefet'; the exposition of that verse is cut off at the end of the amud and continues on 10a."
+            correction: "9b ends with R. Yochanan rejecting the reason given in the incident and citing 'May God enlarge Yefet'; the exposition of that verse is cut off at the end of the amud and continues on 10a."
           },
           {
             misconception: "Rav Papa's second pairing is 'Rabbah bar bar Chana bathing, R. Elazar giving the hand.'",
@@ -21155,7 +21155,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does Rav Papa propose about who took part in the Jordan incident, and what does R. Yochanan's following statement address?",
-            answer: "Rav Papa says one man should be replaced: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi: R. Elazar was then the bather). R. Yochanan's following statement rejects Reish Lakish's reason about not all going up in Ezra's days; it does not address the participants."
+            answer: "Rav Papa says one man should be replaced: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi: R. Elazar was then the bather). R. Yochanan's following statement rejects the reason given in the incident about not all going up in Ezra's days; it does not address the participants."
           }
         ],
         finalRuling: "",
@@ -21186,7 +21186,7 @@ const DAF_CONTENT = {
         en: "Baseless hatred - hatred without cause. The Gemara names it as the reason the Second Temple was destroyed and says it is equal to idolatry, sexual immorality, and bloodshed together."
       },
       {
-        he: "בִּזָּיוֹן קֳדָשִׁים",
+        he: "בִּזְיוֹן קֳדָשִׁים",
         translit: "Bizayon kodashim",
         en: "Degradation of consecrated offerings - the sin of Eli's sons shown from the verse in which the priest's servant demands raw meat before the fat is burned and threatens to take it by force."
       },
