@@ -6703,7 +6703,7 @@ const DAF_CONTENT = {
   "4a": {
     canonicalRef: "Yoma 4a",
     daf: "4a",
-    summary: "The amud opens with the last words of a clause from the previous amud, 'for the impurity of his house,' which Rashi explains as concern that the High Priest's wife might see blood during relations and leave him impure for seven days. Rabbi Yochanan tells Reish Lakish that his own derivation from the inauguration (milu'im) accounts for the baraita that both the Yom Kippur priest and the priest of the parah are sprinkled upon all seven days, since there was sprinkling at the inauguration, while at Sinai there was none. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; Rabbi Yochanan answers with Rabbi Chiyya's teaching that water entered in place of blood and repeats his question, and Reish Lakish answers that the sprinkling is merely a stringency (ma'alah). A baraita supporting Rabbi Yochanan reads 'With this (bezot) Aaron shall come into the holy' as referring to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples, excluding Sadducees. From here the baraita states that seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber and the priest who burns the parah to the chamber facing the bira at the northeast, both sprinkled upon all seven days; water entered in place of blood; and the verse 'as he did this day... to do... to atone' refers to the acts of the parah and of Yom Kippur. The Gemara explains that 'bezot' teaches both the offerings and this, since the verse could have said 'bezeh' or 'be'eleh', and that the additional verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. A baraita supporting Reish Lakish states that Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity; Rabbi Yose HaGelili places 'And the glory of the Lord dwelt on Mount Sinai' after the Ten Commandments, while Rabbi Akiva says it was from Rosh Chodesh, and his statement continues on the next amud.",
+    summary: "The amud opens with the last words of a clause from the previous amud, 'for the impurity of his house,' which Rashi explains as concern that the High Priest's wife might see blood during relations and leave him impure for seven days. Rabbi Yochanan tells Reish Lakish that his own derivation from the inauguration (milu'im) accounts for the baraita that both the Yom Kippur priest and the priest of the parah are sprinkled upon all seven days, since there was sprinkling at the inauguration, while at Sinai there was none. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; Rabbi Yochanan answers with Rabbi Chiyya's teaching that water entered in place of blood and repeats his question, and Reish Lakish answers that the sprinkling is merely a stringency (ma'alah). A baraita supporting Rabbi Yochanan reads 'With this (bezot) Aaron shall come into the holy' as referring to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples, which the Gemara glosses as excluding Sadducees. From here the baraita states that seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber and the priest who burns the parah to the chamber facing the bira at the northeast, both sprinkled upon all seven days; water entered in place of blood; and the verse 'as he did this day... to do... to atone' refers to the acts of the parah and of Yom Kippur. The Gemara explains that 'bezot' teaches both the offerings and this, since the verse could have said 'bezeh' or 'be'eleh', and that the additional verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. A baraita supporting Reish Lakish states that Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity; Rabbi Yose HaGelili places 'And the glory of the Lord dwelt on Mount Sinai' after the Ten Commandments, while Rabbi Akiva says it was from Rosh Chodesh, and his statement continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004a-s01",
@@ -6901,7 +6901,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Split contrast: the inauguration (sprinkling with blood) and the separated priests (sprinkling with water), linked by 'water entered in place of blood'; beside it Sinai, with no sprinkling, labeled 'merely a ma'alah'"
+            item: "Split contrast: the inauguration (sprinkling with blood) and the separated priests (sprinkling with water), linked by 'water entered in place of blood'; beside it Sinai with no sprinkling, and the priests' sprinkling labeled 'merely a ma'alah'"
           },
           {
             item: "Two vessels: one with blood (inauguration) and one with water (the separated priests), linked by R. Chiyya's teaching"
@@ -6966,10 +6966,10 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Baraitot for Both Opinions; Bezot's Double Meaning; Moses in the Cloud",
-          oneLine: "A baraita supports R. Yochanan: 'bezot' refers to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples (excluding Sadducees). The Gemara explains that 'bezot' teaches two things and why a second verse is cited. A baraita supports Reish Lakish: Moses was sanctified in the cloud to receive the Torah; R. Yose HaGelili places this after the Ten Commandments, and R. Akiva's view ('from Rosh Chodesh') continues on the next amud.",
-          shortSummary: "The Gemara cites a baraita for each side. For R. Yochanan: 'With this (bezot) Aaron shall come into the holy' means with what is stated in the inauguration section, where Aaron separated seven days and served one day and Moses trained him all seven days. So too for the generations, the High Priest separates seven days and two Torah scholars from Moses' disciples, excluding Sadducees, train him. From here: the High Priest and the parah priest are separated seven days and sprinkled upon, water having entered in place of blood, and 'to do' and 'to atone' refer to the acts of the parah and of Yom Kippur. The Gemara asks that 'bezot' is needed for the offerings and answers that the verse could have said 'bezeh' or 'be'eleh', so two things are learned; the second verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. For Reish Lakish: Moses went up, was covered, and was sanctified in the cloud; R. Yose HaGelili places 'the glory of the Lord dwelt' after the Ten Commandments, and R. Akiva begins 'from Rosh Chodesh', continuing on the next amud.",
-          whats: "The Gemara presents two baraitot, one supporting each side of the dispute over the source of the seven-day separation. The baraita for R. Yochanan reads 'With this (bezot) Aaron shall come into the holy' as 'with what is stated in the section', the section of the inauguration. There Aaron separated seven days and served one day (Rashi: the eighth-day service), and Moses instructed him all seven days to train him in the service. So too for the generations the High Priest separates seven and serves one day, and two Torah scholars from the disciples of Moses, to exclude Sadducees, train him all seven days. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service. From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and the priest who burns the parah to the chamber facing the bira, northeast, and both are sprinkled upon all seven days from all the chata'ot that were there; if you object that the inauguration used blood and here water, water entered in place of blood. The baraita adds the verse 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' the acts of Yom Kippur. The Gemara objects that 'bezot' is needed for its own content, the bull for a sin offering and the ram for a burnt offering, and answers: for the offering alone the verse would say 'bezeh' or 'be'eleh'; why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, so the feminine form is used for the matter of the inauguration and the separation. The Gemara then explains the additional verse: lest one say only the first Yom Kippur needs separation, as found at the inauguration, or only the first High Priest, come hear: 'As he did'. The baraita for Reish Lakish: Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was an event after the Ten Commandments, at the beginning of the forty days, in the words of R. Yose HaGelili; Rashi explains that these were the six days of the cloud. R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh; his statement continues on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
-          hint: "Why does the baraita specify that the two scholars who train the High Priest must be 'students of Moses' and explicitly exclude Sadducees from this role?"
+          oneLine: "A baraita supports R. Yochanan: 'bezot' refers to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples (which the Gemara glosses as excluding Sadducees). The Gemara explains that 'bezot' teaches two things and why a second verse is cited. A baraita supports Reish Lakish: Moses was sanctified in the cloud to receive the Torah; R. Yose HaGelili places this after the Ten Commandments, and R. Akiva's view ('from Rosh Chodesh') continues on the next amud.",
+          shortSummary: "The Gemara cites a baraita for each side. For R. Yochanan: 'With this (bezot) Aaron shall come into the holy' means with what is stated in the inauguration section, where Aaron separated seven days and served one day and Moses trained him all seven days. So too for the generations, the High Priest separates seven days and two Torah scholars from Moses' disciples, which the Gemara glosses as excluding Sadducees, train him. From here: the High Priest and the parah priest are separated seven days and sprinkled upon, water having entered in place of blood, and 'to do' and 'to atone' refer to the acts of the parah and of Yom Kippur. The Gemara asks that 'bezot' is needed for the offerings and answers that the verse could have said 'bezeh' or 'be'eleh', so two things are learned; the second verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. For Reish Lakish: Moses went up, was covered, and was sanctified in the cloud; R. Yose HaGelili places 'the glory of the Lord dwelt' after the Ten Commandments, and R. Akiva begins 'from Rosh Chodesh', continuing on the next amud.",
+          whats: "The Gemara presents two baraitot, one supporting each side of the dispute over the source of the seven-day separation. The baraita for R. Yochanan reads 'With this (bezot) Aaron shall come into the holy' as 'with what is stated in the section', the section of the inauguration. There Aaron separated seven days and served one day (Rashi: the eighth-day service), and Moses instructed him all seven days to train him in the service. So too for the generations the High Priest separates seven and serves one day, and two Torah scholars from the disciples of Moses, which the Gemara glosses as excluding Sadducees, train him all seven days. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service. From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and the priest who burns the parah to the chamber facing the bira, northeast, and both are sprinkled upon all seven days from all the chata'ot that were there; if you object that the inauguration used blood and here water, water entered in place of blood. The baraita adds the verse 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' the acts of Yom Kippur. The Gemara objects that 'bezot' is needed for its own content, the bull for a sin offering and the ram for a burnt offering, and answers: for the offering alone the verse would say 'bezeh' or 'be'eleh'; why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not; Rashi adds that it points to the inauguration matter, and that perishah (separation) is a feminine word. The Gemara then explains the additional verse: lest one say only the first Yom Kippur needs separation, as found at the inauguration, or only the first High Priest, come hear: 'As he did'. The baraita for Reish Lakish: Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was an event after the Ten Commandments, at the beginning of the forty days, in the words of R. Yose HaGelili; Rashi explains that these were the six days of the cloud. R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh; his statement continues on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
+          hint: "Why does the verse say 'bezot' rather than 'bezeh' or 'be'eleh', and what does the Gemara learn from that?"
         },
         learning: {
           learnerQuestion: "How can the single word 'bezot' refer both to the offerings named in its own verse and to the inauguration section?",
@@ -6986,7 +6986,7 @@ const DAF_CONTENT = {
             notes: "The Gemara reads the form 'bezot', where 'bezeh' or 'be'eleh' would have served for the offerings, as teaching two things. Rashi explains the point as gender: 'bezot' is feminine and bull and ram are not."
           },
           ahaMoment: "The word that seems to belong only to its own verse's offerings is the very word the baraita uses to point to the inauguration: because the verse said 'bezot' and not 'bezeh' or 'be'eleh', the Gemara learns two things from it.",
-          learningBlocker: "The sugya interleaves layers: a baraita for R. Yochanan (lines 9-28), the Gemara's analysis of that baraita (lines 28-35), and a separate baraita for Reish Lakish (lines 35-41). Students may attribute the 'bezot' analysis to the baraita itself, or think it concerns the Reish Lakish baraita.",
+          learningBlocker: "The sugya interleaves layers: the two headers (lines 9-11), a baraita for R. Yochanan (lines 11-28), the Gemara's analysis of that baraita (lines 28-35), and a separate baraita for Reish Lakish (lines 35-41). Students may attribute the 'bezot' analysis to the baraita itself, or think it concerns the Reish Lakish baraita.",
           memoryAnchor: "Bezot, not bezeh or be'eleh: one word, two teachings. Rashi: bezot is feminine, bull and ram are not."
         },
         lines: [
@@ -7054,7 +7054,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "Two Torah scholars from Moses' disciples (not Sadducees) train the High Priest for the generations",
             speaker: "Baraita",
-            text: "So too for the generations, the High Priest separates seven days and serves one day, and two Torah scholars from the disciples of Moses - to exclude Sadducees - instruct him all seven days to train him in the service. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service.",
+            text: "So too for the generations, the High Priest separates seven days and serves one day, and two Torah scholars from the disciples of Moses, which the Gemara glosses as excluding Sadducees, instruct him all seven days to train him in the service. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -7105,7 +7105,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Bezeh or be'eleh would have sufficed; bezot teaches two things",
             speaker: "Gemara",
-            text: "They answer: if it were for the offering alone, the verse would say 'bezeh' or 'be'eleh'. Why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, so the feminine form is used for the matter of the inauguration and the separation.",
+            text: "They answer: if it were for the offering alone, the verse would say 'bezeh' or 'be'eleh'. Why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not; Rashi adds that it points to the inauguration matter, and that perishah (separation) is a feminine word.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -7141,7 +7141,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l35",
                 vilnaLine: 35,
-                note: "Baraita for RL; R. Yosi HaGalili's dating"
+                note: "Baraita for RL; R. Yose HaGelili's dating"
               }
             ]
           },
@@ -7179,7 +7179,7 @@ const DAF_CONTENT = {
           },
           {
             id: "person.rabbi_yosi_hagalili",
-            label: "R. Yosi HaGalili",
+            label: "R. Yose HaGelili",
             scope: "global"
           },
           {
@@ -7234,8 +7234,8 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Why does the baraita specify that the two scholars who train the Kohen Gadol must be 'students of Moses' and not Sadducees?",
-            answer: "The baraita says only 'two Torah scholars from the disciples of Moses - to exclude Sadducees' and gives no reason. Rashi explains that the Sadducees altered the Yom Kippur incense service, placing the incense on the fire outside and then bringing it in.",
+            question: "Whom does the phrase 'from the disciples of Moses' exclude, and what reason does Rashi give?",
+            answer: "The Gemara glosses the baraita's phrase as excluding Sadducees (le'afukei Tzadukin) and gives no reason. Rashi explains that the Sadducees altered the Yom Kippur incense service, placing the incense on the fire outside and then bringing it in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -7289,12 +7289,12 @@ const DAF_CONTENT = {
       },
       {
         he: "צַדּוּקִין",
-        translit: "Tzedukim",
-        en: "Sadducees. The baraita requires that the High Priest be trained all seven days by two Torah scholars from the disciples of Moses, 'to exclude Sadducees'. Rashi explains that the Sadducees altered the Yom Kippur incense service."
+        translit: "Tzadukin",
+        en: "Sadducees. The baraita requires that the High Priest be trained all seven days by two Torah scholars from the disciples of Moses, and the Gemara glosses this as 'to exclude Sadducees' (le'afukei Tzadukin). Rashi explains that the Sadducees altered the Yom Kippur incense service."
       },
       {
         he: "מַעֲלָה בְּעָלְמָא",
-        translit: "Maaleh b'alma",
+        translit: "Ma'alah b'alma",
         en: "Merely a stringency. Reish Lakish's answer when asked how the sprinkling fits his derivation from Sinai, where there was no sprinkling. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina."
       },
       {
