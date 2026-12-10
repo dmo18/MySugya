@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""
+vilna_break_audit.py - check, and on request move, the printed-line breaks
+inside a module's Gemara Hebrew.
+
+Each Gemara segment's `he` carries a literal line break wherever the printed
+Vilna page starts a new line, and `vilna_line` names the printed line its
+first row sits on. This tool aligns the segment words to the module's raw
+printed-line list (assets/talmuddev/<daf>.json, key "lines") word by word and
+reports every word that the breaks place on a different printed line than the
+print does.
+
+  report (default)   list misplaced breaks and segments whose first word is on
+                     a different printed line than their label
+  --apply            rewrite only the break positions in source_store.js for
+                     segments whose label is right; no letter, mark or
+                     punctuation changes, and labels and line ids never change
+  --daf 16a 16b      limit to these pages
+  --exclude 5b 6a    skip these pages
+
+A segment whose label is wrong is never rewritten: a label change renames the
+line id and needs that page's certification path. Words the print omits at a
+line edge are left where they are (reported as AMBIGUOUS).
+
+The alignment is evidence from one source (the cached line list). Before a
+break is moved, confirm the line edge on a scan of the printed page as well.
+"""
+import argparse, difflib, json, re, subprocess, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+NODE_DUMP = r"""
+const fs=require('fs');const vm=require('vm');
+const src=fs.readFileSync(process.argv[1],'utf8');
+const ctx={window:{}};vm.createContext(ctx);
+vm.runInContext(src+';this.DC=DAF_CONTENT;',ctx);
+const out={};
+for(const [daf,d] of Object.entries(ctx.DC)){
+  out[daf]=d.sugyot.flatMap(s=>s.lines.filter(Boolean).map(l=>({id:l.id,he:l.he,vl:l.vilna_line})));
+}
+process.stdout.write(JSON.stringify(out));
+"""
+
+
+def strip_marks(w):
+    return re.sub(r'[\u0591-\u05c7]', '', w)
+
+
+def letters(w):
+    return re.sub(r'[^א-ת]', '', strip_marks(w))
+
+
+def print_token(w):
+    return re.sub(r'[^א-ת"\']', '', w.replace('״', '"').replace('׳', "'"))
+
+
+def split_ok(ab, words):
+    """True when the abbreviation letters split into prefixes of the words."""
+    if not words:
+        return ab == ''
+    w = words[0]
+    for k in range(1, len(ab) + 1):
+        if w.startswith(ab[:k]):
+            if len(words) > 1:
+                if split_ok(ab[k:], words[1:]):
+                    return True
+            elif k == len(ab):
+                return True
+    return False
+
+
+def consume(tok, words):
+    """How many segment words one printed token stands for, or None."""
+    tl = letters(tok)
+    if not re.search(r'["\']', tok):
+        return 1
+    for k in range(1, min(5, len(words)) + 1):
+        if split_ok(tl, words[:k]):
+            return k
+    if tok.endswith("'") and words and words[0].startswith(tl):
+        return 1
+    return None
+
+
+def encode_js(t):
+    return t.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n')
+
+
+def load_segments(module):
+    data = ROOT / 'modules' / module / 'learning_data.js'
+    r = subprocess.run(['node', '-e', NODE_DUMP, str(data)], capture_output=True, text=True)
+    if r.returncode != 0:
+        sys.exit('ERROR: cannot read learning_data.js: ' + r.stderr[-400:])
+    return json.loads(r.stdout)
+
+
+def audit_daf(daf, segs, printed):
+    """Returns (changes, flags). changes: list of (segment, new_he, notes)."""
+    A, Aseg, Acur = [], [], []
+    for si, s in enumerate(segs):
+        he = re.sub(r'<[^>]+>', '', s['he'])
+        for ri, row in enumerate(he.split('\n')):
+            for w in row.split(' '):
+                if letters(w):
+                    A.append(letters(w)); Aseg.append(si); Acur.append(s['vl'] + ri)
+    T, Tline = [], []
+    for i, t in enumerate(printed):
+        for w in t.split():
+            n = print_token(w)
+            if letters(n):
+                T.append(n); Tline.append(i + 1)
+    Tl = [letters(x) for x in T]
+    flags, changes = [], []
+    if not A or not T:
+        return changes, flags
+    sm = difflib.SequenceMatcher(None, A, Tl, autojunk=False)
+    amap = [None] * len(A)
+    for tag, a1, a2, b1, b2 in sm.get_opcodes():
+        if tag == 'equal':
+            for k in range(a2 - a1):
+                amap[a1 + k] = Tline[b1 + k]
+            continue
+        if a1 == a2:
+            continue
+        prev = Tline[b1 - 1] if b1 > 0 else 1
+        nxt = Tline[b2] if b2 < len(Tline) else Tline[-1]
+        if prev == nxt:
+            for k in range(a1, a2):
+                amap[k] = prev
+            continue
+        if len(set(Tline[b1:b2])) == 1:
+            for k in range(a1, a2):
+                amap[k] = Tline[b1]
+            continue
+        ai, ok = a1, True
+        for bi in range(b1, b2):
+            k = consume(T[bi], A[ai:a2])
+            if k is None or ai + k > a2:
+                ok = False
+                break
+            for j in range(ai, ai + k):
+                amap[j] = Tline[bi]
+            ai += k
+        if ok and ai == a2:
+            continue
+        for k in range(a1, a2):
+            if amap[k] is None:
+                amap[k] = Acur[k]
+        flags.append(('AMBIGUOUS', 'words "%s" against print "%s" between lines %d and %d; left as is'
+                      % (' '.join(A[a1:a2]), ' '.join(T[b1:b2]), prev, nxt)))
+    for i in range(1, len(amap)):
+        if amap[i] < amap[i - 1]:
+            flags.append(('NONMONOTONIC', 'word %s maps to line %d after line %d' % (A[i], amap[i], amap[i - 1])))
+            return [], flags
+    for si, s in enumerate(segs):
+        idx = [i for i in range(len(A)) if Aseg[i] == si]
+        if not idx:
+            continue
+        if amap[idx[0]] != s['vl']:
+            flags.append(('STARTLABEL', '%s is labelled line %d but its first word is on printed line %d'
+                          % (s['id'], s['vl'], amap[idx[0]])))
+            continue
+        old = s['he']
+        words = re.split(r'[ \n]', old)
+        seps = re.findall(r'[ \n]', old)
+        lw = [i for i, w in enumerate(words) if letters(re.sub(r'<[^>]+>', '', w))]
+        if len(lw) != len(idx):
+            flags.append(('TOKENS', '%s: word count mismatch, skipped' % s['id']))
+            continue
+        wl = [None] * len(words)
+        for wi, ai in zip(lw, idx):
+            wl[wi] = amap[ai]
+        # a mark with no letters stays with the word it was attached to
+        for i in range(1, len(words)):
+            if wl[i] is None and seps[i - 1] == ' ' and wl[i - 1] is not None:
+                wl[i] = wl[i - 1]
+        nx = None
+        for i in range(len(words) - 1, -1, -1):
+            if wl[i] is None:
+                wl[i] = nx
+            else:
+                nx = wl[i]
+        last = [x for x in wl if x is not None][-1]
+        wl = [x if x is not None else last + 1 for x in wl]
+        new = words[0]
+        for i in range(1, len(words)):
+            new += ('\n' if wl[i] != wl[i - 1] else ' ') + words[i]
+        if re.sub(r'[ \n]', ' ', new) != re.sub(r'[ \n]', ' ', old):
+            flags.append(('INVARIANT', '%s: rebuilt text differs beyond breaks, skipped' % s['id']))
+            continue
+        ob = [i for i, c in enumerate(seps) if c == '\n']
+        nb = [i - 1 for i in range(1, len(words)) if wl[i] != wl[i - 1]]
+        if ob == nb:
+            continue
+        notes = []
+        for i in sorted(set(ob) ^ set(nb)):
+            notes.append('%s break after %s, before %s (printed line %s starts there)'
+                         % ('remove' if i in ob else 'add', strip_marks(words[i]), strip_marks(words[i + 1]), wl[i + 1]))
+        changes.append((s, new, notes))
+    return changes, flags
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--module', default='yoma')
+    ap.add_argument('--daf', nargs='*')
+    ap.add_argument('--exclude', nargs='*', default=[])
+    ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--fail-on-findings', action='store_true')
+    o = ap.parse_args()
+    segs = load_segments(o.module)
+    store = ROOT / 'modules' / o.module / 'source_store.js'
+    src = store.read_text(encoding='utf-8')
+    n_changes = n_flags = 0
+    for daf in (o.daf or list(segs)):
+        if daf in o.exclude or daf not in segs:
+            continue
+        pf = ROOT / 'modules' / o.module / 'assets' / 'talmuddev' / f'{daf}.json'
+        if not pf.exists():
+            continue
+        printed = json.loads(pf.read_text(encoding='utf-8')).get('lines', [])
+        changes, flags = audit_daf(daf, segs[daf], printed)
+        for kind, msg in flags:
+            n_flags += 1
+            print(f'{daf} FLAG {kind}: {msg}')
+        for s, new, notes in changes:
+            n_changes += 1
+            print(f"{daf} {s['id']}:")
+            for n in notes:
+                print('    ' + n)
+            if o.apply:
+                eo = 'he: "' + encode_js(s['he']) + '"'
+                if src.count(eo) != 1:
+                    print(f"    NOT APPLIED: found {src.count(eo)} matches in source_store.js")
+                    continue
+                src = src.replace(eo, 'he: "' + encode_js(new) + '"')
+    print(f'{n_changes} segment(s) with misplaced breaks, {n_flags} flag(s)')
+    if o.apply:
+        store.write_text(src, encoding='utf-8')
+        print('applied to', store.relative_to(ROOT))
+    if o.fail_on_findings and (n_changes or n_flags):
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

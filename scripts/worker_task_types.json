@@ -667,6 +667,68 @@
         "any file outside the allowed set would need to change"
       ]
     },
+    "vilna-line-breaks": {
+      "description": "Owner-approved move of printed-line breaks inside Gemara Hebrew (the line break inside he in source_store.js) so each displayed row ends where the printed Vilna line ends, plus the regenerated learning_data.js. Breaks only: scripts/check_line_break_only.py runs in the scope check and fails the PR if any letter, vowel, mark, punctuation, English text, vilna_line label or line id changes. May cover many pages in one PR because the check proves the change is whitespace only. Each moved break must be confirmed by the cached printed-line list (scripts/vilna_break_audit.py) and by a scan of the printed page; list them in the PR report. A segment whose vilna_line label is wrong is out of scope (a label change renames the line id and belongs to that page's certification path). Requires --authorize ownerApprovedLineBreaks.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": false,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/source_store.js",
+        "modules/<module>/learning_data.js",
+        "modules/<module>/coverage.json",
+        "VERSION",
+        "package.json",
+        "package-lock.json",
+        "docs/rashi-audit-backlog.md",
+        "docs/reports/vilna-line-breaks-*.md",
+        ".worker-manifest.json"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "scripts/*",
+        "modules/yoma/scripts/*.py",
+        "githooks/*",
+        "modules/yoma/assets/learning/*",
+        "modules/yoma/assets/talmuddev/*",
+        "modules/yoma/assets/daftexts/*",
+        "modules/yoma/scripts/allowlists/*",
+        "modules/yoma/assets/literal_en/*"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "forbidden",
+      "mechanicalTier": false,
+      "requiredAuthorizations": [
+        "ownerApprovedLineBreaks"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedLineBreaks"
+      ],
+      "requiredValidators": [
+        "check:line-breaks-only",
+        "validate:yoma",
+        "validate:en:yoma",
+        "validate:daftext:yoma",
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "python3 scripts/vilna_break_audit.py --module yoma --apply",
+        "cd modules/yoma && python3 scripts/build_learning_data.py",
+        "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm test"
+      ],
+      "escalationTriggers": [
+        "a break cannot be confirmed on a scan of the printed page",
+        "the fix would need a vilna_line label, line id, lineRange or any character to change",
+        "a page with a MEASURED assurance record would become stale",
+        "any file outside the allowed set would need to change"
+      ]
+    },
     "english-correction": {
       "description": "Owner-approved correction of the Sefaria English shown for single Gemara lines, as an overlay. Adds or updates entries in modules/<module>/assets/en_corrections.json (lineId, Sefaria's exact English, corrected English, reason, at least 2 outside sources, approval) and the regenerated learning_data.js. source_store.js and every line's en stay verbatim Sefaria; the app shows the correction marked as ours, and the build fails if Sefaria's text for a listed line changes. One daf per PR. Requires --authorize ownerApprovedEnglishCorrection, issued only after the owner approves the specific correction and 2 blind outside sources confirm it.",
       "workerRole": "bounded-implementation-worker",

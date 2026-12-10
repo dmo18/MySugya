@@ -608,3 +608,23 @@ Top-level daf summary copy edits.
 - required validators: validate:offline:yoma
 - stop conditions:
   - any change outside the mutable path set would be needed
+
+## vilna-line-breaks
+
+Owner-approved move of printed-line breaks inside Gemara Hebrew (the line break inside he in source_store.js) so each displayed row ends where the printed Vilna line ends, plus the regenerated learning_data.js. Breaks only: scripts/check_line_break_only.py runs in the scope check and fails the PR if any letter, vowel, mark, punctuation, English text, vilna_line label or line id changes. May cover many pages in one PR because the check proves the change is whitespace only. Each moved break must be confirmed by the cached printed-line list (scripts/vilna_break_audit.py) and by a scan of the printed page; list them in the PR report. A segment whose vilna_line label is wrong is out of scope (a label change renames the line id and belongs to that page's certification path). Requires --authorize ownerApprovedLineBreaks.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- REQUIRED authorization: ownerApprovedLineBreaks (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/vilna-line-breaks-*.md, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: check:line-breaks-only, validate:yoma, validate:en:yoma, validate:daftext:yoma, validate:offline:yoma
+- stop conditions:
+  - a break cannot be confirmed on a scan of the printed page
+  - the fix would need a vilna_line label, line id, lineRange or any character to change
+  - a page with a MEASURED assurance record would become stale
+  - any file outside the allowed set would need to change

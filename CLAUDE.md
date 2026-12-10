@@ -71,6 +71,8 @@ MySugya/
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
     content_lints.py            Regression lints for defect classes found on certified pages
+    vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
+    check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
