@@ -85,6 +85,7 @@ OPEN = real, not yet fixed.
 | B14 | HIGH | The documented rebuild ran half the sequence and deleted 2,270 literal translations. | R5-04, E2-09 | FIXED (`npm run build:yoma` runs both; MODULE.md corrected) |
 | B15 | MEDIUM | A version bump broke an offline gate whose printed fix command did not work. | R3-10, E2-11 | FIXED (`sync_version.py` regenerates the doc) |
 | B16 | MEDIUM | `.gitignore` `assets/` hid every new file under `modules/yoma/assets/`. | R2-12, R4-15, E2-18 | FIXED |
+| B19 | HIGH | Found while landing this PR: the pre-commit hook refused every merge of main into a branch when main carried another daf's changes (it compared the merged tree with the old merge-base). | this PR | FIXED (hook leaves the scope check to CI while a merge is being concluded) |
 | B17 | MEDIUM | `npm run worker:queue` in a shallow clone proposes finished work. | R3-02 | Documented; OPEN in code |
 | B18 | MEDIUM | The sourceRefs gate rejects the correct segment for words at the head of a shared printed line (the convention reviewers keep flagging). | R1-13 | OPEN |
 
