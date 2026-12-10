@@ -55,6 +55,7 @@ jobs:
           python3 scripts/test_semantic_certification.py
           python3 scripts/test_semantic_self_heal.py
           python3 scripts/test_semantic_certification_v2.py
+          python3 scripts/test_semantic_trust_policy.py
           python3 scripts/test_campaign_packet.py
 
       - name: Semantic certification status
