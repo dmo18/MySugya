@@ -535,6 +535,25 @@ Rashi translation-quality campaign (Step 4+): apply English-only repairs to Rash
   - a proposed change fails its own second semantic pass
   - any gate failure not fixable by correcting the entry's own English
 
+## ruling-hold
+
+Withhold audited, unsupported finalRuling texts from display, as an overlay. Adds, updates, or removes entries in modules/<module>/assets/ruling_holds.json (sugyaId, the exact audited ruling text, verdict REMOVE or FIX, checklist item, source evidence) and the regenerated learning_data.js, whose TRACTATE_META.rulingHolds lists the held sugya ids. The learning JSON, its semantic fingerprints, and every certificate stay untouched: a finalRuling edit is still possible only inside a daf's full two-pass certification. A hold binds to the exact text it was audited against and lapses by itself when a certification rewrites the field. Hide-only: a hold can never add or change learner-facing text. Every entry must come from a source-first audit of the sugya's own Hebrew lines and Rashi under docs/reports/semantic-nothing-beyond-the-page.md, recorded in docs/reports/data/<module>-ruling-audit.json.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- allowed files: modules/<module>/assets/ruling_holds.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/ruling-audit*.md, docs/reports/data/<module>-ruling-audit.json, package.json, package-lock.json, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:offline:yoma
+- stop conditions:
+  - an entry is not backed by a source-first audit of the sugya's own lines
+  - the change would add or alter any learner-facing text instead of hiding it
+  - any learning JSON, certificate, or source file would need to change
+  - any file outside the allowed set would need to change
+
 ## source-correction
 
 Owner-approved correction of verbatim Gemara source text (source_store.js he/en) so it matches the live Sefaria text exactly, plus the regenerated learning_data.js and that daf's literal layer. One daf per PR. Requires --authorize ownerApprovedSourceCorrection, issued only after the owner approves the specific correction. Never changes enrichment, Rashi, talmuddev, or daftexts.

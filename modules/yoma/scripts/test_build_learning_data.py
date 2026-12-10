@@ -180,9 +180,57 @@ def test_schema_version_preserve_and_override():
     shutil.rmtree(dest.parent, ignore_errors=True)
 
 
+def test_ruling_holds():
+    print("\n9-14. ruling holds: text-bound, hide-only, validated")
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix="yoma-ruling-holds-"))
+    learn = tmp / "learning"
+    learn.mkdir()
+    (learn / "2a.learning.json").write_text(json.dumps({"sugyot": [
+        {"id": "yoma-002a-s01", "finalRuling": "Old ruling A."},
+        {"id": "yoma-002a-s02", "finalRuling": "Rewritten ruling B."},
+        {"id": "yoma-002a-s03", "finalRuling": ""},
+    ]}), encoding="utf-8")
+    holds = tmp / "ruling_holds.json"
+    if "build_learning_data" in sys.modules:
+        del sys.modules["build_learning_data"]
+    sys.path.insert(0, str(YOMA_ROOT / "scripts"))
+    B = importlib.import_module("build_learning_data")
+
+    def entry(sid, ruling, **over):
+        e = {"sugyaId": sid, "ruling": ruling, "verdict": "REMOVE", "item": 4, "evidence": "lines 1-2 state no decision"}
+        e.update(over)
+        return e
+
+    check("no holds file means no holds", B.load_ruling_holds(learn, holds) == [])
+    holds.write_text(json.dumps({"holds": [
+        entry("yoma-002a-s02", "Old ruling B."),
+        entry("yoma-002a-s01", "Old ruling A."),
+        entry("yoma-002a-s03", "Old ruling C."),
+    ]}), encoding="utf-8")
+    got = B.load_ruling_holds(learn, holds)
+    check("a hold applies only while the ruling text is the audited text", got == ["yoma-002a-s01"], got)
+
+    def fails(doc):
+        holds.write_text(json.dumps(doc), encoding="utf-8")
+        try:
+            B.load_ruling_holds(learn, holds)
+        except SystemExit:
+            return True
+        return False
+
+    check("unknown sugya id fails the build", fails({"holds": [entry("yoma-999a-s01", "x.")]}))
+    check("duplicate hold fails the build", fails({"holds": [entry("yoma-002a-s01", "Old ruling A."), entry("yoma-002a-s01", "Old ruling A.")]}))
+    check("a hold without evidence fails the build", fails({"holds": [entry("yoma-002a-s01", "Old ruling A.", evidence="")]}))
+    check("a hold with a bad verdict or item fails the build",
+          fails({"holds": [entry("yoma-002a-s01", "Old ruling A.", verdict="KEEP")]})
+          and fails({"holds": [entry("yoma-002a-s01", "Old ruling A.", item=0)]}))
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
 def main():
     test_prerequisite_knowledge_passthrough()
     test_schema_version_preserve_and_override()
+    test_ruling_holds()
     print()
     if FAILED:
         for name in FAILED:
