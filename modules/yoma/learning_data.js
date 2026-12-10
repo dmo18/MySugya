@@ -19399,8 +19399,8 @@ const DAF_CONTENT = {
             category: "practical",
             notes: "Each gift gets its own reason on the page: the baraita's report for terumah gedolah, the burden-of-proof principle for maaser rishon and maaser ani, and Ulla's account of the parhedrin for maaser sheni."
           },
-          ahaMoment: "The Gemara does not reuse the burden-of-proof answer for maaser sheni. Rashi explains why: maaser sheni goes to no Levite or poor man, since its owners eat it themselves in Jerusalem, so it needs Ulla's separate reason about the parhedrin.",
-          learningBlocker: "Do not read the baraita as saying terumat maaser was reliably separated. The line says only that people separated terumah gedolah; Rashi explains that terumat maaser within maaser rishon must still be given to a kohen because eating it carries a prohibition and death penalty.",
+          ahaMoment: "The Gemara does not reuse the burden-of-proof answer for maaser sheni. Rashi on the challenge: maaser sheni carries the prohibition 'you may not eat within your gates,' and they lose nothing by separating it, since they themselves then eat it in Jerusalem. Ulla then gives a different reason, about the parhedrin.",
+          learningBlocker: "Do not read the baraita as saying terumat maaser was reliably separated. The line says only that people separated terumah gedolah; Rashi explains that terumat maaser within maaser rishon must still be given to a kohen because, in Rashi's words, there is a prohibition and a sin liable to death in eating it.",
           memoryAnchor: "Only terumah gedolah was being separated. Maaser rishon and maaser ani: the one who extracts bears the burden of proof. Maaser sheni: Ulla - the parhedrin beat them all year, so the Rabbis did not burden them."
         },
         lines: [
@@ -19577,24 +19577,24 @@ const DAF_CONTENT = {
           title: "First vs. Second Temple: 18 High Priests vs. 300+",
           oneLine: "Rabbah bar bar Chana in R. Yochanan's name applies Proverbs 10:27 to the Temples: the First stood 410 years with only 18 High Priests, the Second stood 420 years with more than 300, and after the long tenures are removed each of the rest did not complete his year.",
           shortSummary: "Rabbah bar bar Chana in R. Yochanan's name: 'The fear of the Lord adds days, but the years of the wicked will be shortened.' 'The fear of the Lord adds days' is the First Temple, which stood 410 years and in which only 18 High Priests served. 'The years of the wicked will be shortened' is the Second Temple, which stood 420 years and in which more than 300 High Priests served. Remove from them the 40 years Shimon HaTzaddik served, the 80 Yochanan the High Priest served, the 10 Yishmael ben Pavi served, and some say the 11 R. Elazar ben Charsom served; from then on, go and calculate: each one did not complete his year.",
-          whats: "R. Yochanan reads the two halves of the verse as the two Temples and shows the second half in the High Priests' tenures: the Second Temple stood longer, yet apart from a few long tenures its High Priests did not complete a year each.",
+          whats: "R. Yochanan reads the two halves of the verse as the two Temples and shows the second half in the High Priests' tenures: apart from the named tenures, the Second Temple's High Priests did not complete a year each.",
           hint: "How does the number of High Priests serving each Temple period illustrate the two halves of the Proverbs verse?"
         },
         learning: {
           learnerQuestion: "Why does R. Yochanan contrast 18 High Priests in 410 years with more than 300 in 420 years?",
-          coreTension: "The Second Temple stood ten years longer than the First, yet it is the one identified with 'the years of the wicked will be shortened.' The statement locates the shortening in the High Priests: more than 300 served in it, against 18 in the First Temple.",
+          coreTension: "The statement assigns 'adds days' to the First Temple (410 years, only 18 High Priests) and 'shortened' to the Second (420 years, more than 300 High Priests).",
           coreMove: "The statement removes the long tenures - Shimon HaTzaddik's 40 years, Yochanan the High Priest's 80, Yishmael ben Pavi's 10, and some say R. Elazar ben Charsom's 11 - and says that, calculating from then on, each remaining High Priest did not complete his year.",
           resolution: "After removing the tenures of Shimon HaTzaddik, Yochanan the High Priest, Yishmael ben Pavi, and (some say) R. Elazar ben Charsom, each remaining High Priest did not complete his year.",
           takeaway: {
             type: "conceptual",
-            text: "The Proverbs contrast is illustrated through tenure: the First Temple's few High Priests served for long periods, whereas the Second Temple's many remaining High Priests did not complete a year."
+            text: "The Proverbs contrast is illustrated through the High Priests: in the First Temple only 18 served in 410 years, whereas in the Second Temple, apart from the tenures removed, each did not complete his year."
           },
           reasoningPattern: {
             id: "verse-applied-to-history",
             category: "aggadic",
             notes: "The two halves of Proverbs 10:27 are assigned to the First and Second Temples, and the second half is shown through the count of High Priests and their tenures."
           },
-          ahaMoment: "The verse's 'adds days' and 'shortened' are measured here not by how long each Temple stood but by how long its High Priests served.",
+          ahaMoment: "The statement shows the verse's 'shortened' in the High Priests of the Second Temple: after the named tenures are removed, each did not complete his year.",
           learningBlocker: "The text introduces R. Elazar ben Charsom's 11 years with 'and some say,' after Yishmael ben Pavi's 10; do not present it as an undisputed fourth tenure.",
           memoryAnchor: "First Temple: 410 years, 18 High Priests. Second Temple: 420 years, over 300. Remove 40 (Shimon HaTzaddik), 80 (Yochanan), 10 (Yishmael ben Pavi), and some say 11 (R. Elazar ben Charsom); each of the rest did not complete his year."
         },
@@ -19612,13 +19612,19 @@ const DAF_CONTENT = {
             type: "exposition",
             label: "Proverbs verse mapped onto Temple history",
             speaker: "Rabbah bar bar Chana in R. Yochanan's name",
-            text: "'Yirat Hashem tosif yamim' (fear of God adds days) = the First Temple, which stood 410 years with only 18 High Priests. 'Shnot resha'im tikatzornah' (years of the wicked will be shortened) = the Second Temple, which stood 420 years with over 300 High Priests.",
+            text: "'Yirat Hashem tosif yamim' (fear of God adds days) = the First Temple, which stood 410 years with only 18 High Priests. 'U'shnot resha'im tiktzornah' (years of the wicked will be shortened) = the Second Temple, which stood 420 years with over 300 High Priests.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009a-l08",
                 vilnaLine: 8,
                 note: "Proverbs verse applied to Temple history"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-009a-l13",
+                vilnaLine: 13,
+                note: "The Second Temple half of the statement"
               }
             ]
           },
@@ -19639,7 +19645,6 @@ const DAF_CONTENT = {
           }
         ],
         conceptRefs: [
-          "temple-destruction",
           "high-priest-history"
         ],
         requiresUnderstanding: [],
@@ -19715,10 +19720,10 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          title: "Shiloh destroyed for two sins; the statement on Eli's sons breaks off",
+          title: "Shiloh destroyed for two sins; the sentence about Eli's sons breaks off",
           oneLine: "R. Yochanan ben Torta says Shiloh was destroyed for gilui arayot and bizayon kodashim; the Gemara cites 1 Samuel 2:22 for gilui arayot and begins, 'even though' R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, 'since they delayed' - where the amud ends.",
           shortSummary: "R. Yochanan ben Torta: why was Shiloh destroyed? Because two things were in it, gilui arayot and bizayon kodashim. Gilui arayot, as it is written: 'And Eli was very old, and he heard all that his sons did to all Israel, and that they lay with the women who assembled at the entrance of the Tent of Meeting.' The Gemara continues: and even though R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is only mistaken, since they delayed - and the amud ends mid-sentence. What they delayed, and the source for bizayon kodashim, are not reached on 9a; the discussion continues on the next amud.",
-          whats: "Only R. Yochanan ben Torta's two causes and the verse for the first of them are complete on 9a. The Gemara then begins to cite R. Shmuel bar Nachmani's statement about Eli's sons with 'even though,' but the sentence breaks off after 'since they delayed.'",
+          whats: "Only R. Yochanan ben Torta's two causes and the verse for the first of them are complete on 9a. The Gemara then cites R. Shmuel bar Nachmani's statement about Eli's sons with 'even though,' and its own sentence breaks off after 'since they delayed.'",
           hint: "By the time 9a ends, has the Gemara explained what Eli's sons actually delayed - or has it only said that they did?"
         },
         learning: {
@@ -19837,7 +19842,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What were the two sins for which Shiloh was destroyed, according to R. Yochanan ben Torta?",
-            answer: "Giluy arayot (sexual immorality) and bizayon kodashim (degradation of sacred offerings)."
+            answer: "Gilui arayot (sexual immorality) and bizayon kodashim (degradation of sacred offerings)."
           },
           {
             question: "By the end of 9a, has the Gemara explained what Eli's sons delayed?",
@@ -19866,11 +19871,11 @@ const DAF_CONTENT = {
       {
         he: "דְּמַאי",
         translit: "Dema'i",
-        en: "Produce whose tithing is in doubt. Rashi on line 1 identifies the one who 'sent and saw' as Yochanan the High Priest, who decreed concerning dema'i; Rashi on lines 2-4 speaks of produce bought from an am ha'aretz who may not have tithed."
+        en: "Produce whose tithing is in doubt. Rashi on line 1 identifies the one who 'sent and saw' as Yochanan the High Priest, who decreed concerning dema'i; Rashi on 'hamotzi mechaveiro' (Gemara lines 3-4) speaks of produce bought from an am ha'aretz who may not have tithed."
       },
       {
-        he: "הַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה",
-        translit: "Hamotzi m'chaveiro alav hara'ayah",
+        he: "הַמּוֹצִיא מֵחֲבֵירוֹ עָלָיו הָרְאָיָה",
+        translit: "Hamotzi mechaveiro alav hare'ayah",
         en: "One who extracts from his fellow bears the burden of proof. Rashi applies it here: the buyer may tell the Levite and the poor man to bring proof that the am ha'aretz from whom he bought did not tithe."
       }
     ],
