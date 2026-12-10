@@ -1,5 +1,5 @@
 {
- "type": "docs-tooling",
+ "type": "chapter-table-correction",
  "module": "yoma",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
@@ -12,49 +12,46 @@
  "authorizations": [],
  "maxBatch": null,
  "allowedFiles": [
-  "docs/*",
-  "scripts/*",
-  "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
-  ".github/workflows/*",
-  "githooks/*",
+  "modules/<module>/source_store.js",
+  "modules/<module>/learning_data.js",
+  "modules/<module>/coverage.json",
+  "VERSION",
+  "docs/rashi-audit-backlog.md",
+  "docs/reports/process-review-2026-12-10.md",
   "package.json",
   "package-lock.json",
-  "VERSION",
-  "README.md",
-  "CLAUDE.md",
-  "SOURCES.md",
-  "tests/*",
-  "playwright.config.js",
-  ".gitignore",
-  ".worker-manifest.json",
-  ".worker-queue.json"
+  ".worker-manifest.json"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
+  ".github/workflows/*",
+  "scripts/*",
+  "modules/yoma/scripts/*.py",
+  "githooks/*",
   "modules/yoma/assets/learning/*",
   "modules/yoma/assets/talmuddev/*",
   "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  "modules/yoma/scripts/allowlists/*",
+  "modules/yoma/assets/literal_en/*"
  ],
- "allowlistPolicy": "restructure-with-env",
- "structurePolicy": "not-applicable",
+ "allowlistPolicy": "forbidden",
+ "structurePolicy": "forbidden",
  "requiredValidators": [
   "validate:offline:yoma"
  ],
- "generationCommands": [],
+ "generationCommands": [
+  "cd modules/yoma && python3 scripts/build_learning_data.py",
+  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+ ],
  "buildTestCommands": [
   "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
+  "npm test"
  ],
  "escalationTriggers": [
-  "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "an entry is not backed by a source-first audit of the sugya's own lines",
+  "the change would add or alter any learner-facing text instead of hiding it",
+  "any learning JSON, certificate, or source file would need to change",
+  "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
