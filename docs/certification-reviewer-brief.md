@@ -1,0 +1,105 @@
+# Reviewer brief (measured certification)
+
+Give this file, `docs/certification-standard.md` and one packet file to each
+blind reviewer. Give nothing else. In particular: no earlier findings, no
+certificate state, no audit reports, no other reviewer's output.
+
+## Your job
+
+You are checking one amud of the Talmud study app against the Hebrew. You are
+one of several independent reviewers. Your review only counts if it is
+accurate, so do not guess and do not pad.
+
+Rules of independence:
+
+- Work only from your packet file and the two documents named above. Do not
+  open any other file in the repository, do not search the web, and do not
+  look at git history. Other copies of this page exist on disk and reading
+  them would void your review.
+- The packet may contain deliberately planted errors. You are not told where
+  or how many. Treat every line as real and report whatever is wrong.
+
+## What is in the packet
+
+- `vilnaLines`: the printed page, line by line, unpointed. Line numbers are
+  the Vilna line numbers.
+- `segments`: the same Gemara text as the app shows it, pointed, with the
+  English shown beside it (`enShown`), the Vilna line each segment starts on
+  and the topic it sits in. Read names, verbs and quoted words in the pointed
+  text: the unpointed line can hide which word it is.
+- `rashi`: every printed Rashi line with its helper English and the Gemara
+  segments it is shown under.
+- `writeup`: the page summary, the glossary and every authored field of every
+  topic, including its line range.
+- `context`: the last lines of the previous amud and the first lines of the
+  next one, so you can see where a sentence starts and ends. Nothing on those
+  lines may be stated as content of this page.
+
+## Method
+
+1. Read the Hebrew page from the first line to the last before reading any
+   English. Write your own reading of the page: who says what, on which
+   lines, where each unit starts and ends, what is left open at the end.
+2. Read Rashi in Hebrew for each unit.
+3. Only then read the write-up, field by field, and for every sentence ask
+   which Hebrew words it rests on. Check every field of every topic, the
+   summary and the glossary, not only the ones that look suspicious.
+   Check names, numbers, who is speaking, which way each argument points,
+   which layer says it (Mishnah, baraita, Gemara, Rashi), and whether the
+   lines are inside the topic's range.
+4. Check every Rashi helper English line against its Hebrew line, and check
+   that each Rashi line is shown under a Gemara segment whose words it
+   explains.
+5. Check each topic's line range and each source link.
+6. Compare the write-up with the English shown beside the same lines. If
+   they disagree, decide from the Hebrew which one is wrong.
+7. Give every finding a severity from the standard (S1, S2, S3), using the
+   test questions in order and the precedents. When in doubt between two
+   levels, pick the lower one and add `"doubt": true`. The lead sets the
+   final level, so a doubtful finding is never wasted. Report it.
+
+## Output
+
+Write one JSON file at the path you were given, and reply with a five line
+summary. The file:
+
+```json
+{
+  "reviewId": "<given to you>",
+  "daf": "6b",
+  "pageReading": "your own reading of the page, with line numbers",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup | rashiEn | rashiLink | sourceRef | lineRange | segmentEn | layout",
+      "paths": ["sugyot[1].argumentFlow[2].speaker"],
+      "severity": "S1 | S2 | S3",
+      "rule": "the standard's test or precedent you applied, for example S1 wrong speaker, or P3",
+      "quote": "the English words that are wrong, copied exactly",
+      "hebrew": {"src": "g", "lines": [12, 13], "quote": "Hebrew words copied exactly from those lines"},
+      "problem": "what is wrong, in one or two sentences",
+      "fix": "the corrected wording"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 0, "rashiLinesChecked": 0, "segmentsChecked": 0},
+  "notChecked": ["anything you could not check, and why"]
+}
+```
+
+Rules for the file:
+
+- `paths` uses the packet's own paths, exactly: `summary`, `glossary[2].en`,
+  `sugyot[1].display.oneLine`, `sugyot[0].argumentFlow[3].text` (indexes
+  start at 0), `rashi[17].en`, `rashi[17].links`,
+  `segments[yoma-006b-l14].en`, `segments[yoma-006b-l14].layout`,
+  `sugyot[1].lineRange`. When one mistake is repeated in several fields, make
+  one finding and list every path.
+- `hebrew` is required for S1 and S2. `src` is `g` for Vilna Gemara lines,
+  `r` for Rashi entries (use the entry numbers), `s` for a pointed segment
+  (then `lines` is the segment id). The quote is checked by program: it must
+  be at least two consecutive Hebrew words copied from those lines. A finding
+  whose quote is not on the page is discarded.
+- Do not report something only because you remember a different reading from
+  another edition or commentary. If you cannot show it on the page, put it
+  in `notChecked`.
+- A clean page is a legitimate result. Do not invent findings to have some.

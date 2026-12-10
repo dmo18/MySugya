@@ -66,6 +66,8 @@ MySugya/
     semantic_daf_packet.py      Whole-daf source-first semantic review packet
     semantic_self_heal.py       Live semantic state and next-action queue
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
+    measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
+    content_lints.py            Regression lints for defect classes found on certified pages
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
@@ -89,6 +91,8 @@ MySugya/
     fixtures/modules/demotractate/      Phase 3 synthetic replication-proof fixture module (never real content)
   docs/
     semantic-self-heal.md       Mandatory semantic certification protocol
+    certification-standard.md   The fixed bar: layers, severity levels, precedents, measured process
+    certification-reviewer-brief.md  Instructions handed to every blind reviewer
     claude-semantic-campaign-runbook.md Autonomous source-first Yoma campaign contract
     reports/open-items.md       CURRENT STATUS: classified open/paused/deferred inventory
     reports/phase3-inventory.md CURRENT STATUS: Phase 3 replication-readiness blocker inventory and acceptance matrix
@@ -116,6 +120,17 @@ A record is semantically trusted only when the live registry computes it as `CER
 Certificates issued by a run the owner does not trust (see `scripts/semantic_trust_policy.json`; for Yoma only `rv3` review ids are trusted) compute as `CERTIFIED_LEGACY_UNTRUSTED`, never as `CERTIFIED`, and need a fresh source-first review.
 
 Missing records are `UNCERTIFIED`. A changed source, boundary, line map, Sefaria mapping, daf summary, or authored semantic field makes a prior certificate `STALE` automatically.
+
+### Measured certification (mandatory from 2026-12-10)
+
+`CERTIFIED` in the registry is necessary and no longer sufficient. The owner found that certified pages kept failing rechecks; the cause and the fix are in `docs/reports/certification-root-cause-2026-12.md` and `docs/certification-standard.md`. Read the standard before any certification work. In short:
+
+- A page is done only when it has an assurance record that `python3 scripts/measured_cert.py validate` reports as `MEASURED`: every layer covered (write-up, Rashi helper English, Rashi placement, source links, line ranges; Sefaria English and layout flagged for the owner), no confirmed S1 or S2 finding, a claim ledger whose Hebrew quotes were checked by program, and two clean reviews of the exact final page by blind reviewers who each caught at least 75% of the errors planted in their own packet.
+- Severity S1, S2, S3 and the precedents in the standard are the only bar. Do not invent a stricter or looser one for a recheck. S3 findings are logged and never fail a page. A new kind of question becomes a new precedent in the same pull request.
+- Never stop at the first reviewer who says "clean", and never count a review of an earlier version of the text.
+- Blind reviewers get only their packet, the standard and `docs/certification-reviewer-brief.md`.
+- Never tell the owner a page is perfect, error free or fully verified. Quote the measured numbers from the record and say what was not checked.
+- `npm run lint:content:yoma` holds the regression lints for defect classes already fixed. New hits fail; never add to its baseline.
 
 ### Current Yoma bootstrap state
 

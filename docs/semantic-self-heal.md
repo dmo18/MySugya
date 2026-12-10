@@ -1,5 +1,7 @@
 # MySugya semantic self-heal protocol
 
+> **Read `docs/certification-standard.md` first.** Since 2026-12-10 the process in this document is necessary and not sufficient: a page is finished only when it also has a `MEASURED` assurance record (fixed severity bar, planted-error test, two clean reviews of the final page, claim ledger with program-checked Hebrew quotes). Where the two documents differ on process, the standard wins.
+
 ## Purpose
 
 This protocol closes the gap that allowed structurally valid but semantically wrong enrichment to be marked reviewed and frozen.
