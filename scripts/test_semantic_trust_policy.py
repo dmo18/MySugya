@@ -14,6 +14,9 @@ from semantic_self_heal import action_for
 def main() -> None:
     policy = sc.load_trust_policy("yoma")
     assert policy and policy["trustedReviewIdPrefixes"], "yoma must carry an owner trust policy"
+    # Pinned on purpose (process review R4-04): a new trusted prefix is an
+    # owner decision, so adding one must also change this line and be seen.
+    assert policy["trustedReviewIdPrefixes"] == ["rv3", "mc1"], "trusted prefixes changed: this needs an owner decision"
     assert sc.load_trust_policy("no-such-module") is None
     assert sc.certificate_trusted("no-such-module", {}) is True, "a module without a policy keeps the old behaviour"
 
@@ -42,6 +45,9 @@ def main() -> None:
     assert action_for(sc.LEGACY_UNTRUSTED_STATE) == "AUDIT"
     print("OK: semantic trust policy")
     check_range_past_page_end()
+    # Wired here so CI runs it without a workflow change.
+    import test_sugya_structure
+    test_sugya_structure.main()
 
 
 def check_range_past_page_end() -> None:

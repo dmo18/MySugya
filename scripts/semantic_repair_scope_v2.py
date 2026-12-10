@@ -374,6 +374,16 @@ def changed_files(base: str) -> list[str]:
     return [line.strip() for line in p.stdout.splitlines() if line.strip()]
 
 
+def _without_version(data: Any) -> Any:
+    if not isinstance(data, dict):
+        return data
+    out = {k: v for k, v in data.items() if k != "version"}
+    packages = out.get("packages")
+    if isinstance(packages, dict) and isinstance(packages.get(""), dict):
+        out["packages"] = dict(packages, **{"": {k: v for k, v in packages[""].items() if k != "version"}})
+    return out
+
+
 def sugya_map(doc: Dict[str, Any]) -> Dict[str, Any]:
     return {item.get("id"): item for item in doc.get("sugyot", []) if item.get("id")}
 
@@ -474,6 +484,16 @@ def main() -> None:
             continue
         if path.startswith(protected_prefixes):
             errors.append(f"{path}: protected from semantic repair PRs")
+
+    # A content pull request bumps the version and nothing else in the npm
+    # files: it may not redefine the scripts that CI runs (process review
+    # R4-03).
+    for npm_file in ("package.json", "package-lock.json"):
+        if npm_file in files:
+            before = git_json(args.base, npm_file)
+            after = json.loads((ROOT / npm_file).read_text(encoding="utf-8"))
+            if _without_version(before) != _without_version(after):
+                errors.append(f"{npm_file}: only the version may change in a semantic repair PR")
 
     old_doc = git_json(args.base, learning)
     head_path = ROOT / learning
