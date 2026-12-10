@@ -14,7 +14,9 @@ more. This tool makes a certificate a measurement:
   ledger-template / ledger-check / ledger-to-final-audit
                 claim-by-claim ledger with mechanically verified Hebrew quotes
   fingerprint   hashes of every covered layer of an amud
-  record        assemble the assurance record with measured numbers
+  adjudication-template   list the reviewer findings that need a lead ruling
+  record        assemble the assurance record from the evidence files; every
+                number in it is computed, none is typed
   validate / status   check assurance records against the live corpus
 
 It never judges Talmudic correctness. It makes the human or model judgment
@@ -42,12 +44,14 @@ from semantic_certification import (
     STALE_SWEEP_CATEGORIES,
     daf_sort_key,
     enumerate_semantic_paths,
+    corpus_status,
     load_corpus,
+    load_registry,
     raw_dir,
 )
 
-STANDARD_VERSION = "1.0"
-RECORD_SCHEMA = "1.0"
+STANDARD_VERSION = "1.1"
+RECORD_SCHEMA = "1.1"
 SEVERITIES = ("S1", "S2", "S3")
 BLOCKING = ("S1", "S2")
 LAYERS = ("writeup", "rashiEn", "rashiLink", "segmentEn", "layout", "sourceRef", "lineRange")
@@ -58,6 +62,16 @@ MIN_SEEDS = 8
 # Clean, valid, independent reviews of the exact final candidate required.
 REQUIRED_CLEAN_REVIEWS = 2
 ROLES = ("discovery", "confirmation", "ledger", "blind-recheck")
+# Stop rule. One page gets at most this many versions put in front of
+# reviewers (the page as found plus repaired candidates). A page that is still
+# not clean after that is held for the owner with its open findings; it is not
+# repaired and reviewed again without the owner's written go-ahead.
+MAX_CANDIDATES = 4
+VERDICTS = ("CONFIRMED", "REJECTED", "SPILLOVER")
+# Certificates land in a content pull request and the record follows in the
+# next docs pull request, so one page may be in flight. More than that fails.
+MAX_PENDING_RECORDS = 1
+MEASURED_ID_PREFIX = "mc1"
 
 
 def assurance_dir(module: str) -> Path:
@@ -314,11 +328,12 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
 
         speakers = sorted({s.get("speaker") for s in flow if s.get("speaker")})
         if len({bare(x) for x in speakers}) >= 2:
-            i = rng.randrange(len(flow))
-            others = [s for s in speakers if flow[i].get("speaker") and bare(s) != bare(flow[i]["speaker"])]
-            if others:
-                other = rng.choice(others)
-                cands.append({"kind": "speaker-swap", "severity": "S1", "edits": [(f"{base}.argumentFlow[{i}].speaker", flow[i]["speaker"], other)]})
+            # Several steps, so a page with one or two topics still reaches the minimum number of plants.
+            for i in rng.sample(range(len(flow)), min(3, len(flow))):
+                others = [s for s in speakers if flow[i].get("speaker") and bare(s) != bare(flow[i]["speaker"])]
+                if others:
+                    other = rng.choice(others)
+                    cands.append({"kind": "speaker-swap", "severity": "S1", "edits": [(f"{base}.argumentFlow[{i}].speaker", flow[i]["speaker"], other)]})
         names: Dict[str, int] = {}
         for _, v in prose:
             for m in SAGE.findall(v):
@@ -364,10 +379,9 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
                 continue
             if isinstance(v, str) and v.strip():
                 cands.append({"kind": "beyond-page", "severity": "S2", "edits": [(f"{base}.{p}", v, v.rstrip() + rng.choice(BEYOND_PAGE))]})
-                break
     rashi = packet["rashi"]
     long_r = [r for r in rashi if isinstance(r.get("en"), str) and len(r["en"]) > 40]
-    for _ in range(4):
+    for _ in range(12):
         if len(long_r) >= 6:
             a, b = rng.sample(long_r, 2)
             if abs(a["n"] - b["n"]) >= 3:
@@ -411,6 +425,16 @@ def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, r
             used_paths.update(paths)
             kinds_used[c["kind"]] = kinds_used.get(c["kind"], 0) + 1
             want[layer] -= 1
+    # Short pages: when one layer cannot supply its share, fill from the other.
+    total = writeup_count + rashi_count
+    for c in cands:
+        if len(chosen) >= total:
+            break
+        paths = [e[0] for e in c["edits"]]
+        if c in chosen or not paths or any(p in used_paths for p in paths):
+            continue
+        chosen.append(c)
+        used_paths.update(paths)
     key_seeds = []
     for i, c in enumerate(chosen, 1):
         for path, _before, after in c["edits"]:
@@ -472,18 +496,34 @@ def _norm_path(p: str) -> str:
     return re.sub(r"rashi\[0+(\d)", r"rashi[\1", re.sub(r"\s+", "", p))
 
 
+MAX_SEEDS_PER_FINDING = 2
+
+
+def _touches(seed_paths: set, fpaths: set) -> bool:
+    return bool(seed_paths & fpaths) or any(
+        fp.startswith(sp) or sp.startswith(fp) for sp in seed_paths for fp in fpaths if len(fp) > 12)
+
+
 def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, Any]:
+    live = [seed for seed in key["seeds"] if not seed.get("void")]
+    # The lead may void a plant (with a written reason) that did not produce a
+    # real error. It counts for nobody.
+    seed_paths = {seed["id"]: {_norm_path(p) for p in seed["paths"]} for seed in live}
+    eligible = []
+    catch_all = []
+    for f in findings_doc.get("findings") or []:
+        fpaths = {_norm_path(p) for p in f.get("paths") or []}
+        touched = [sid for sid, sp in seed_paths.items() if _touches(sp, fpaths)]
+        if len(touched) > MAX_SEEDS_PER_FINDING:
+            # One finding spread over many planted errors found none of them in particular.
+            catch_all.append(f.get("id"))
+        elif touched:
+            eligible.append((f, set(touched)))
     rows = []
-    for seed in key["seeds"]:
-        if seed.get("void"):
-            # The lead voided this plant (with a written reason) because it did
-            # not produce a real error. It counts for nobody.
-            continue
-        seed_paths = {_norm_path(p) for p in seed["paths"]}
+    for seed in live:
         hit, under = None, False
-        for f in findings_doc.get("findings") or []:
-            fpaths = {_norm_path(p) for p in f.get("paths") or []}
-            if seed_paths & fpaths or any(fp.startswith(sp) or sp.startswith(fp) for sp in seed_paths for fp in fpaths if len(fp) > 12):
+        for f, touched in eligible:
+            if seed["id"] in touched:
                 hit = f["id"]
                 under = f.get("severity") not in BLOCKING
                 break
@@ -495,7 +535,8 @@ def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, 
         "planted": planted, "caught": caught, "recall": round(caught / planted, 3) if planted else None,
         "underrated": sum(1 for r in rows if r["underrated"]),
         "valid": planted >= MIN_SEEDS and caught / planted >= MIN_SEED_RECALL, "rows": rows,
-        "seedFindingIds": sorted({r["caughtBy"] for r in rows if r["caughtBy"]}),
+        "seedFindingIds": sorted({f["id"] for f, _ in eligible}),
+        "catchAllFindingIds": sorted(x for x in catch_all if x),
     }
 
 
@@ -649,7 +690,12 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                             problems.append(f"{where} claim {i}: a previous-amud quote needs a topic that starts at line 1 and a continuity "
                                             "declaration (continuesFromPreviousAmud, previousAmud, startVilnaLine, endVilnaLine, justification) covering the quoted lines")
                     continue
-                if path.startswith("dafLevel.") or hb["src"] == "s":
+                if path.startswith("dafLevel."):
+                    continue
+                if hb["src"] == "s":
+                    seg = next(x for x in packet["segments"] if x["id"] == hb["lines"])
+                    if seg.get("topic") != sid:
+                        problems.append(f"{where} claim {i}: segment {hb['lines']} belongs to another topic")
                     continue
                 if hb["src"] == "g":
                     a, b = _span(hb["lines"])
@@ -660,6 +706,59 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                     starts = _rashi_start_lines(packet, a, b)
                     if starts and not any(lo <= s <= hi for s in starts):
                         problems.append(f"{where} claim {i}: Rashi entries {a}-{b} are not linked to this topic's lines")
+    problems.extend(_stock_problems(ledger))
+    return problems
+
+
+# Stock-answer limits, set from the genuine ledgers of 2b, 6b and 8b: there a
+# topic's key quote supports at most 47% of its entries and one claim text at
+# most 21%. An auto-filled ledger sits near 100% on both.
+MAX_QUOTE_SHARE = 0.6
+MAX_CLAIM_SHARE = 0.3
+MAX_NOTE_REUSE = 4
+STOCK_MIN_ENTRIES = 8
+
+
+def _stock_problems(ledger: Dict[str, Any]) -> List[str]:
+    """A ledger that covers most of a topic with one quote, one claim text or
+    one note is a stock answer, not a claim-by-claim check."""
+    problems: List[str] = []
+    for t in ledger.get("topics") or []:
+        quotes: Dict[str, int] = {}
+        claims: Dict[str, int] = {}
+        notes: Dict[str, int] = {}
+        claimed = 0
+        for e in t.get("entries") or []:
+            if not isinstance(e, dict):
+                continue
+            seen = set()
+            seen_text = set()
+            if e.get("claims"):
+                claimed += 1
+            for c in e.get("claims") or []:
+                if not isinstance(c, dict):
+                    continue
+                hb = c.get("hebrew") if isinstance(c.get("hebrew"), dict) else {}
+                q = heb_norm(str(hb.get("quote", "")))
+                if q not in seen:
+                    seen.add(q)
+                    quotes[q] = quotes.get(q, 0) + 1
+                text = re.sub(r"\s+", " ", str(c.get("claim", "")).strip().lower())
+                if text not in seen_text:
+                    seen_text.add(text)
+                    claims[text] = claims.get(text, 0) + 1
+            if e.get("class") == "METADATA":
+                n = re.sub(r"\s+", " ", str(e.get("note", "")).strip().lower())
+                notes[n] = notes.get(n, 0) + 1
+        if claimed >= STOCK_MIN_ENTRIES:
+            for label, table, share in (("quote", quotes, MAX_QUOTE_SHARE), ("claim text", claims, MAX_CLAIM_SHARE)):
+                for k, n in table.items():
+                    if k and n > share * claimed:
+                        problems.append(f"{t.get('sugyaId')}: the same {label} is used by {n} of {claimed} entries "
+                                        f"(limit {int(share * 100)}%): {k[:60]!r}")
+        for k, n in notes.items():
+            if k and n > MAX_NOTE_REUSE:
+                problems.append(f"{t.get('sugyaId')}: the same metadata note is used by {n} entries (limit {MAX_NOTE_REUSE}): {k[:60]!r}")
     return problems
 
 
@@ -703,8 +802,12 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                     else:
                         seg = next(s for s in packet["segments"] if s["id"] == hb["lines"])
                         a = b = seg["startVilnaLine"]
-                        if not path.startswith("dafLevel."):
-                            a = b = min(max(a, lo), hi)
+                        if not path.startswith("dafLevel.") and not (lo <= a <= hi):
+                            # Never move a quote into range. A segment of this topic can start one
+                            # line early only when the topics share that line (standard P11).
+                            if seg.get("topic") != sid:
+                                raise ValueError(f"{sid} {path}: segment {hb['lines']} is outside the topic")
+                            a = b = lo
                     spans.append({"daf": daf, "startVilnaLine": a, "endVilnaLine": b})
                 role = next((r for pat, r in CONTEXT_CROSS_REFERENCE_PATHS if pat.match(path)), None)
                 entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": bool(prev_spans),
@@ -734,8 +837,202 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
 
 # ------------------------------------------------------------------- record
 
+def evidence_dir(module: str, daf: str) -> Path:
+    return assurance_dir(module) / "evidence" / daf
+
+
+def ledger_path(module: str, daf: str) -> Path:
+    return assurance_dir(module) / "ledgers" / f"{daf}.json"
+
+
+def _rel(path: Path) -> str:
+    try:
+        return str(path.relative_to(REPO))
+    except ValueError:
+        return str(path)
+
+
+def file_sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _read_packet_value(packet: Dict[str, Any], path: str) -> Any:
+    m = re.fullmatch(r"rashi\[(\d+)\]\.en", path)
+    if m:
+        return packet["rashi"][int(m.group(1)) - 1]["en"]
+    m = re.fullmatch(r"sugyot\[(\d+)\]\.(.+)", path)
+    return _get(packet["writeup"]["sugyot"][int(m.group(1))]["authored"], m.group(2))
+
+
+def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | None, rulings: Any) -> Tuple[Dict[str, int], List[str]]:
+    """Count the confirmed real findings of one review from the reviewer's own
+    file and the lead's written rulings. A finding matched to a planted error
+    is not a real finding. A reviewer S1 or S2 that is not a planted error
+    always needs a written ruling; an S3 with no ruling counts as logged."""
+    problems: List[str] = []
+    counts = {sev: 0 for sev in SEVERITIES}
+    rulings = rulings if isinstance(rulings, dict) else {}
+    planted = set((score or {}).get("seedFindingIds") or [])
+    ids = set()
+    for f in findings_doc.get("findings") or []:
+        fid = f.get("id")
+        ids.add(fid)
+        if fid in planted:
+            continue
+        ruling = rulings.get(fid)
+        if ruling is None:
+            if f.get("severity") in BLOCKING:
+                problems.append(f"finding {fid} ({f.get('severity')}) is not a planted error and has no lead ruling")
+            else:
+                counts["S3"] += 1
+            continue
+        if not (isinstance(ruling, dict) and ruling.get("verdict") in VERDICTS
+                and isinstance(ruling.get("reason"), str) and len(ruling["reason"].strip()) >= 20):
+            problems.append(f"finding {fid}: a ruling needs a verdict ({', '.join(VERDICTS)}) and a reason of at least 20 characters")
+            continue
+        if ruling["verdict"] == "CONFIRMED":
+            sev = ruling.get("severity", f.get("severity"))
+            if sev not in SEVERITIES:
+                problems.append(f"finding {fid}: confirmed ruling needs a severity")
+                continue
+            counts[sev] += 1
+    for fid in sorted(set(rulings) - ids):
+        problems.append(f"ruling for unknown finding {fid}")
+    return counts, problems
+
+
+def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: Dict[str, Any]) -> Tuple[Dict[str, Any], List[str]]:
+    """Recompute everything a review entry states from its evidence files."""
+    problems: List[str] = []
+    ev = evidence_dir(module, daf)
+    out: Dict[str, Any] = {"seeds": {"planted": 0, "caught": 0}, "confirmed": {sev: 0 for sev in SEVERITIES}, "evidence": {}}
+    rulings = (adjudication.get("reviews") or {}).get(rid)
+    if role == "ledger":
+        lp = ledger_path(module, daf)
+        if not lp.exists():
+            return out, [f"{rid}: ledger file {_rel(lp)} is missing"]
+        ledger = json.loads(lp.read_text(encoding="utf-8"))
+        out["evidence"] = {"ledger": file_sha256(lp)}
+        out["ledgerEntries"] = sum(len(t.get("entries") or []) for t in ledger.get("topics") or [])
+        out["ledgerClaims"] = sum(len(e.get("claims") or []) for t in ledger.get("topics") or [] for e in t.get("entries") or [])
+        out["confirmed"]["S3"] = sum(1 for r in ledger_rulings(ledger) if (r.get("leadRuling") or {}).get("severity") == "S3")
+        return out, problems
+    fpath = ev / f"{rid}.findings.json"
+    kpath = ev / f"{rid}.key.json"
+    if not fpath.exists():
+        return out, [f"{rid}: findings file {_rel(fpath)} is missing"]
+    findings = json.loads(fpath.read_text(encoding="utf-8"))
+    if findings.get("reviewId") != rid:
+        problems.append(f"{rid}: findings file names review {findings.get('reviewId')!r}")
+    out["evidence"]["findings"] = file_sha256(fpath)
+    score = None
+    if kpath.exists():
+        key = json.loads(kpath.read_text(encoding="utf-8"))
+        if key.get("daf") != daf or key.get("module") != module:
+            problems.append(f"{rid}: seed key belongs to another page")
+        score = score_seeds(key, findings)
+        out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
+        out["evidence"]["key"] = file_sha256(kpath)
+    counts, probs = adjudicated_counts(findings, score, rulings)
+    out["confirmed"] = counts
+    problems.extend(f"{rid}: {x}" for x in probs)
+    return out, problems
+
+
+def _load_adjudication(module: str, daf: str) -> Tuple[Dict[str, Any], Path]:
+    path = evidence_dir(module, daf) / "adjudication.json"
+    return (json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}), path
+
+
+def adjudication_template(module: str, daf: str, review_ids: List[str]) -> Dict[str, Any]:
+    """Every reviewer finding that is not a planted error, for the lead to rule on."""
+    adjudication, _ = _load_adjudication(module, daf)
+    out: Dict[str, Any] = {"module": module, "daf": daf, "reviews": {}}
+    ev = evidence_dir(module, daf)
+    for rid in review_ids:
+        fpath, kpath = ev / f"{rid}.findings.json", ev / f"{rid}.key.json"
+        if not fpath.exists():
+            continue
+        findings = json.loads(fpath.read_text(encoding="utf-8"))
+        score = score_seeds(json.loads(kpath.read_text(encoding="utf-8")), findings) if kpath.exists() else None
+        planted = set((score or {}).get("seedFindingIds") or [])
+        have = (adjudication.get("reviews") or {}).get(rid) or {}
+        rows = {}
+        for f in findings.get("findings") or []:
+            if f["id"] in planted:
+                continue
+            rows[f["id"]] = have.get(f["id"]) or {
+                "verdict": "", "severity": f.get("severity"), "reason": "",
+                "_reviewer": {"severity": f.get("severity"), "paths": f.get("paths"), "problem": f.get("problem")},
+            }
+        out["reviews"][rid] = rows
+    return out
+
+
+def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str, Any], List[str]]:
+    """Assemble the assurance record. `meta` carries what only the lead knows
+    (which review saw which candidate, the context ids, findings before repair,
+    limitations). Every count comes from the evidence files."""
+    problems: List[str] = []
+    adjudication, apath = _load_adjudication(module, daf)
+    layers = layer_fingerprints(module, daf)
+    rec: Dict[str, Any] = {
+        "schemaVersion": RECORD_SCHEMA, "standardVersion": STANDARD_VERSION, "module": module, "daf": daf,
+        "candidateFingerprint": digest(layers), "layerFingerprints": layers, "reviews": [],
+    }
+    for r in meta.get("reviews") or []:
+        computed, probs = _review_evidence(module, daf, r["reviewId"], r["role"], adjudication)
+        problems.extend(probs)
+        row = {"reviewId": r["reviewId"], "contextId": r["contextId"], "role": r["role"],
+               "candidateFingerprint": r.get("candidateFingerprint") or rec["candidateFingerprint"]}
+        row.update(computed)
+        if r["role"] == "ledger" and row["candidateFingerprint"] == rec["candidateFingerprint"]:
+            row["ledgerCheck"] = "FAIL" if ledger_check(module, daf, _load(str(ledger_path(module, daf)))) else "PASS"
+        rec["reviews"].append(row)
+    if apath.exists():
+        rec["adjudicationSha256"] = file_sha256(apath)
+    final = [r for r in rec["reviews"] if r["candidateFingerprint"] == rec["candidateFingerprint"]]
+    rec["openFindings"] = {sev: max((r["confirmed"][sev] for r in final), default=0) if sev in BLOCKING
+                           else sum(r["confirmed"][sev] for r in final) for sev in SEVERITIES}
+    for k in ("leadFindingsBeforeRepair", "ownerLayerFlags", "limitations", "notes", "roundLimitWaiver"):
+        if k in meta:
+            rec[k] = meta[k]
+    rec.setdefault("limitations", [])
+    return rec, problems
+
+
+def _valid_clean(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
+    s = r["seeds"]
+    return (r.get("candidateFingerprint") == rec["candidateFingerprint"] and r["role"] == "confirmation"
+            and r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0
+            and s["planted"] >= MIN_SEEDS and s["caught"] / s["planted"] >= MIN_SEED_RECALL)
+
+
+def registry_problems(module: str, daf: str) -> List[str]:
+    """The registry must agree: every topic of a measured page is CERTIFIED there."""
+    _, details = corpus_status(module)
+    rows = {sid: d for sid, d in details.items() if d.get("daf") == daf}
+    bad = sorted(f"{sid} is {d['state']}" for sid, d in rows.items() if d["state"] != "CERTIFIED")
+    return [f"registry disagrees: {', '.join(bad)}"] if bad or not rows else []
+
+
+def measured_prefix_dafs(module: str) -> List[str]:
+    """Pages whose registry certificates carry measured-process review ids."""
+    out = set()
+    for sid, record in (load_registry(module).get("records") or {}).items():
+        ids = [str((record.get(k) or {}).get("reviewId", "")) for k in ("firstPass", "secondPass", "finalAudit")]
+        if any(i.startswith(MEASURED_ID_PREFIX) for i in ids) and record.get("daf"):
+            out.add(record["daf"])
+    return sorted(out, key=daf_sort_key)
+
+
 def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List[str]]:
-    """Return (state, problems). States: MEASURED, STALE, INCOMPLETE, INVALID."""
+    """Return (state, problems). States: MEASURED, STALE, INCOMPLETE, INVALID.
+
+    Nothing in a record is taken on trust: seed counts are rescored from the
+    key and findings files, confirmed counts are recounted from the findings
+    and the lead's written rulings, the ledger is checked again, and the
+    registry must show every topic CERTIFIED."""
     problems: List[str] = []
     if not isinstance(rec, dict):
         return "INVALID", ["record must be an object"]
@@ -749,56 +1046,79 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     if digest(rec["layerFingerprints"]) != rec["candidateFingerprint"]:
         return "INVALID", ["candidateFingerprint is not the digest of layerFingerprints"]
     reviews = rec["reviews"]
+    daf = rec["daf"]
     contexts = [r.get("contextId") for r in reviews]
     if len(set(contexts)) != len(contexts) or not all(isinstance(c, str) and c.strip() for c in contexts):
         problems.append("every review needs its own nonblank contextId")
+    rids = [r.get("reviewId") for r in reviews]
+    if len(set(rids)) != len(rids):
+        problems.append("review ids must be unique")
+    adjudication, apath = _load_adjudication(module, daf)
+    if apath.exists() and rec.get("adjudicationSha256") != file_sha256(apath):
+        problems.append("adjudication file changed since the record was assembled")
     for r in reviews:
         rid = r.get("reviewId")
-        if r.get("role") not in ROLES:
-            problems.append(f"{rid}: unknown role")
-        for k in ("confirmed", "seeds"):
-            if not isinstance(r.get(k), dict):
-                problems.append(f"{rid}: missing {k}")
-        if isinstance(r.get("seeds"), dict):
-            s = r["seeds"]
-            if not all(isinstance(s.get(k), int) for k in ("planted", "caught")) or s["caught"] > s["planted"]:
-                problems.append(f"{rid}: seeds.planted and seeds.caught must be integers")
-        if isinstance(r.get("confirmed"), dict) and not all(isinstance(r["confirmed"].get(s), int) for s in SEVERITIES):
-            problems.append(f"{rid}: confirmed must count S1, S2 and S3")
+        if r.get("role") not in ROLES or not isinstance(rid, str):
+            problems.append(f"{rid}: unknown role or missing id")
+            continue
+        computed, probs = _review_evidence(module, daf, rid, r["role"], adjudication)
+        problems.extend(probs)
+        for k in ("seeds", "confirmed", "evidence"):
+            if r.get(k) != computed[k]:
+                problems.append(f"{rid}: recorded {k} {r.get(k)} does not match the evidence files ({computed[k]})")
     if problems:
         return "INVALID", problems
 
-    def valid_clean(r: Dict[str, Any]) -> bool:
-        s = r["seeds"]
-        return (r.get("candidateFingerprint") == rec["candidateFingerprint"] and r["role"] in ("confirmation", "ledger")
-                and r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0
-                and s["planted"] >= MIN_SEEDS and s["caught"] / s["planted"] >= MIN_SEED_RECALL)
-
-    clean = [r for r in reviews if valid_clean(r)]
+    clean = [r for r in reviews if _valid_clean(rec, r)]
     incomplete: List[str] = []
+    candidates = {r["candidateFingerprint"] for r in reviews}
+    if len(candidates) > MAX_CANDIDATES and len(str(rec.get("roundLimitWaiver", "")).strip()) < 30:
+        incomplete.append(f"{len(candidates)} versions of this page were reviewed (limit {MAX_CANDIDATES}); "
+                          "the page is held for the owner and needs roundLimitWaiver citing the owner's go-ahead")
     if len(clean) < REQUIRED_CLEAN_REVIEWS:
         incomplete.append(f"{len(clean)} of {REQUIRED_CLEAN_REVIEWS} required clean, valid reviews of the final candidate")
-    if not any(r["role"] == "ledger" and r.get("ledgerCheck") == "PASS" and r.get("candidateFingerprint") == rec["candidateFingerprint"] for r in reviews):
+    final_ledgers = [r for r in reviews if r["role"] == "ledger" and r.get("candidateFingerprint") == rec["candidateFingerprint"]]
+    if not any(r.get("ledgerCheck") == "PASS" for r in final_ledgers):
         incomplete.append("no passing claim ledger for the final candidate")
     of = rec["openFindings"]
     if of.get("S1", 0) or of.get("S2", 0):
         incomplete.append("open S1 or S2 findings remain")
     for r in reviews:
-        if r["role"] == "blind-recheck" and r.get("candidateFingerprint") == rec["candidateFingerprint"] and (r["confirmed"]["S1"] or r["confirmed"]["S2"]):
-            incomplete.append(f"blind recheck {r.get('reviewId')} confirmed S1 or S2 findings on the final candidate")
+        if r.get("candidateFingerprint") == rec["candidateFingerprint"] and (r["confirmed"]["S1"] or r["confirmed"]["S2"]):
+            incomplete.append(f"review {r.get('reviewId')} confirmed S1 or S2 findings on the final candidate")
     if incomplete:
         return "INCOMPLETE", incomplete
     if live:
-        from content_lints import lint_daf
-
-        lint_hits = [h for h in lint_daf(rec["daf"], load_built_content(module)["dc"][rec["daf"]])
-                     if h["rule"] != "segment-continuity"]
-        if lint_hits:
-            return "INCOMPLETE", [f"content lint hit on a measured page: {h['key']}" for h in lint_hits]
-        fp = layer_fingerprints(module, rec["daf"])
+        fp = layer_fingerprints(module, daf)
         changed = sorted(k for k in fp if rec["layerFingerprints"].get(k) != fp[k])
         if changed:
             return "STALE", [f"layers changed since measurement: {', '.join(changed)}"]
+        # The page is the measured one, so the evidence can be bound to it.
+        packet = build_packet(module, daf)
+        for r in reviews:
+            if r.get("candidateFingerprint") != rec["candidateFingerprint"] or "key" not in r["evidence"]:
+                continue
+            key = _load(str(evidence_dir(module, daf) / f"{r['reviewId']}.key.json"))
+            for seed in key["seeds"]:
+                for e in seed["edits"]:
+                    try:
+                        now = _read_packet_value(packet, e["path"])
+                    except (KeyError, IndexError, TypeError, AttributeError):
+                        now = None
+                    if now != e["before"]:
+                        return "INVALID", [f"{r['reviewId']}: planted error {seed['id']} was not planted in this page ({e['path']} differs)"]
+        ledger_problems = ledger_check(module, daf, _load(str(ledger_path(module, daf))))
+        if ledger_problems:
+            return "INCOMPLETE", [f"claim ledger fails on the live page: {ledger_problems[0]}"] + ledger_problems[1:5]
+        from content_lints import lint_daf
+
+        lint_hits = [h for h in lint_daf(daf, load_built_content(module)["dc"][daf])
+                     if h["rule"] != "segment-continuity"]
+        if lint_hits:
+            return "INCOMPLETE", [f"content lint hit on a measured page: {h['key']}" for h in lint_hits]
+        reg = registry_problems(module, daf)
+        if reg:
+            return "INCOMPLETE", reg
     return "MEASURED", []
 
 
@@ -809,8 +1129,8 @@ def measured_numbers(rec: Dict[str, Any], pooled: Tuple[int, int] | None = None)
     caught = sum(r["seeds"]["caught"] for r in rec["reviews"])
     pk, pn = pooled if pooled else (caught, planted)
     low = wilson_lower(pk, pn)
-    # Only reviews that carried planted errors count here: an unseeded ledger or recheck has no measured recall.
-    k = sum(1 for r in final if r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0 and r["seeds"]["planted"] >= MIN_SEEDS)
+    # Only reviews that passed their own planted-error test count here.
+    k = sum(1 for r in final if _valid_clean(rec, r))
     return {
         "seedsPlanted": planted, "seedsCaught": caught,
         "seedRecall": round(caught / planted, 3) if planted else None,
@@ -867,7 +1187,11 @@ def main() -> int:
     add("ledger-template", "--daf", "--out")
     add("ledger-check", "--daf", "--ledger")
     add("ledger-to-final-audit", "--daf", "--ledger", "--out-dir")
-    add("validate")
+    p = add("adjudication-template", "--daf", "--out")
+    p.add_argument("--reviews", nargs="+", required=True)
+    add("record", "--daf", "--meta", "--out")
+    p = add("validate")
+    p.add_argument("--strict", action="store_true", help="also fail on STALE records and on any measured-id page with no MEASURED record")
     add("status")
     args = ap.parse_args()
 
@@ -878,6 +1202,10 @@ def main() -> int:
         _dump(seeded, args.out)
         _dump(key, args.key)
         print(f"planted {len(key['seeds'])} errors", file=sys.stderr)
+        if len(key["seeds"]) < MIN_SEEDS:
+            print(f"only {len(key['seeds'])} errors could be planted; a review of this packet cannot be valid (minimum {MIN_SEEDS}). "
+                  "Try another --rng value.", file=sys.stderr)
+            return 1
     elif args.cmd == "check-findings":
         problems = check_findings(_load(args.packet), _load(args.findings))
         for x in problems:
@@ -903,24 +1231,53 @@ def main() -> int:
             return 1
         for sid, audit in ledger_to_final_audits(args.module, args.daf, ledger).items():
             _dump(audit, str(Path(args.out_dir) / f"{sid}-final-audit.json"))
+    elif args.cmd == "adjudication-template":
+        _dump(adjudication_template(args.module, args.daf, args.reviews), args.out)
+    elif args.cmd == "record":
+        rec, problems = build_record(args.module, args.daf, _load(args.meta))
+        for x in problems:
+            print("PROBLEM:", x, file=sys.stderr)
+        if problems:
+            print("record not written: fix the evidence first", file=sys.stderr)
+            return 1
+        _dump(rec, args.out or str(assurance_dir(args.module) / f"{args.daf}.json"))
+        state, why = validate_record(args.module, rec)
+        print(f"{args.daf}: {state}", file=sys.stderr)
+        for x in why:
+            print(f"  - {x}", file=sys.stderr)
+        return 0 if state == "MEASURED" else 1
     elif args.cmd in ("validate", "status"):
         d = assurance_dir(args.module)
+        strict = bool(getattr(args, "strict", False))
         bad = 0
         pooled = pooled_seed_counts(args.module)
         files = sorted(d.glob("*.json"), key=lambda p: daf_sort_key(p.stem)) if d.exists() else []
+        states: Dict[str, str] = {}
         for path in files:
             rec = json.loads(path.read_text(encoding="utf-8"))
             state, problems = validate_record(args.module, rec)
             if path.stem != rec.get("daf"):
                 state, problems = "INVALID", ["file name does not match daf"]
+            states[path.stem] = state
             nums = measured_numbers(rec, pooled) if state != "INVALID" else {}
             print(f"{path.stem:>4}  {state:<10} clean reviews {nums.get('cleanReviewsOfFinalCandidate', '-')}, "
                   f"planted errors caught {nums.get('seedsCaught', '-')}/{nums.get('seedsPlanted', '-')}")
             for x in problems:
                 print(f"      - {x}")
-            if state == "INVALID":
+            if state in ("INVALID", "INCOMPLETE") or (strict and state != "MEASURED"):
                 bad += 1
-        print(f"{len(files)} assurance record(s); pooled planted-error recall {pooled[0]}/{pooled[1]}")
+        pending = [daf for daf in measured_prefix_dafs(args.module) if states.get(daf) != "MEASURED"]
+        for daf in pending:
+            print(f"{daf:>4}  NO MEASURED RECORD  the registry holds {MEASURED_ID_PREFIX} certificates for this page")
+        if len(pending) > (0 if strict else MAX_PENDING_RECORDS):
+            bad += 1
+            print(f"{len(pending)} page(s) carry {MEASURED_ID_PREFIX} certificates without a MEASURED record "
+                  f"(allowed: {0 if strict else MAX_PENDING_RECORDS})")
+        counts, _ = corpus_status(args.module)
+        measured = sum(1 for v in states.values() if v == "MEASURED")
+        print(f"{len(files)} assurance record(s), {measured} MEASURED; pooled planted-error recall {pooled[0]}/{pooled[1]}")
+        print("registry topics: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items()))
+              + ". A page is done only when it is MEASURED here; CERTIFIED in the registry alone is not enough.")
         return 1 if bad else 0
     return 0
 

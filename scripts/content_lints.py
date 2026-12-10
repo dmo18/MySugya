@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -105,8 +106,27 @@ def load_baseline(module: str) -> set:
     return set((json.loads(BASELINE.read_text(encoding="utf-8")).get(module) or {}).get("keys") or [])
 
 
+def baseline_growth(module: str, base_ref: str | None) -> List[str]:
+    """Keys in the baseline that the base branch's baseline does not have.
+
+    The baseline is known debt and may only shrink. Without this check a pull
+    request could hide a new hit by adding its key to the file."""
+    if not base_ref or not BASELINE.exists():
+        return []
+    import subprocess
+
+    rel = str(BASELINE.relative_to(REPO))
+    proc = subprocess.run(["git", "show", f"{base_ref}:{rel}"], cwd=REPO, capture_output=True, text=True)
+    if proc.returncode != 0:
+        return []  # the base branch has no baseline yet
+    old = set((json.loads(proc.stdout).get(module) or {}).get("keys") or [])
+    return sorted(load_baseline(module) - old)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--base", help="base ref; the baseline may not hold a key that the base ref's baseline lacks "
+                                   "(default on a pull request: origin/$GITHUB_BASE_REF)")
     ap.add_argument("--module", default="yoma")
     ap.add_argument("--daf")
     ap.add_argument("--write-baseline", action="store_true")
@@ -131,6 +151,10 @@ def main() -> int:
         print(f"baseline written: {len(keys)} key(s)")
         return 0
     base = load_baseline(args.module)
+    base_ref = args.base or (f"origin/{os.environ['GITHUB_BASE_REF']}" if os.environ.get("GITHUB_BASE_REF") else None)
+    grown = baseline_growth(args.module, base_ref)
+    for key in grown:
+        print(f"BASELINE GREW {key}: the baseline may only shrink; fix the hit instead of listing it")
     new = [h for h in hits if h["key"] not in base]
     counts: Dict[str, int] = {}
     for h in hits:
@@ -141,7 +165,7 @@ def main() -> int:
     print(f"{len(hits)} hit(s), {len(base)} in baseline, {len(fixed)} baseline entr(ies) already fixed, {len(new)} new")
     for h in new:
         print(f"NEW {h['key']}: {RULES[h['rule']]}\n    {h['detail']}")
-    return 1 if new else 0
+    return 1 if new or grown else 0
 
 
 if __name__ == "__main__":

@@ -1,6 +1,7 @@
 # Certification standard (measured certification)
 
-Standard version: 1.0. Owner request, 2026-12-10: "Every time you certify and
+Standard version: 1.1 (1.0 plus the stop rule, the S3 rule and evidence-backed
+records). Owner request, 2026-12-10: "Every time you certify and
 then I ask you to check again, you find more errors. Find the cause and fix it
 permanently."
 
@@ -21,7 +22,7 @@ A certificate is a measurement, not a promise. It says:
 4. and what chance remains that an error above the bar is still there.
 
 Nobody may describe a page as "perfect", "error free" or "fully verified".
-The honest sentence is: "Measured at standard 1.0: no known error above the
+The honest sentence is: "Measured at standard 1.1: no known error above the
 bar, N clean reviews, planted-error catch rate X of Y."
 
 Zero errors cannot be promised for text this size. A bounded, published rate
@@ -163,27 +164,43 @@ added here in the same pull request, and applies to all later pages.
    not told the location of. No certificate state, no earlier review.
 3. **Adjudication.** The lead scores the planted errors
    (`measured_cert.py score`), removes them, and confirms or rejects every
-   other finding against the Hebrew.
+   other finding against the Hebrew. Every reviewer S1 or S2 that is not a
+   planted error gets a written ruling (CONFIRMED, REJECTED or SPILLOVER, with
+   the reason) in `evidence/<daf>/adjudication.json`;
+   `measured_cert.py adjudication-template` lists them. An S3 with no ruling
+   counts as logged.
 4. **Repair** every confirmed S1 and S2 in one pass, with the cheap S3s.
 5. **Confirmation, two fresh blind reviewers** on the repaired page, new
    planted errors, new contexts. A separate auditor with a clean, unseeded
    packet writes the claim ledger (`docs/certification-ledger-brief.md`).
    Certification needs **two clean, valid reviews of the exact final page**.
    A confirmed S1 or S2 means repair and two new reviewers. The count never
-   carries over an edit.
+   carries over an edit. The stop rule below limits how often.
 6. **Claim ledger.** For every authored field the ledger lists its claims,
    each with the Hebrew words that support it and the line they stand on.
    `measured_cert.py ledger-check` verifies every quote is really on that
    line and inside the topic's range. Background items may quote the previous
    amud by its own line numbers. A defect the ledger auditor records fails
    the check until it is repaired or the lead rules it S3 or not a defect,
-   with the reason kept in the ledger. The schema-2.0 final audit is derived
-   from the checked ledger, so it can no longer be filled with a stock note.
-7. **Record.** The assurance record goes to
-   `docs/reports/data/semantic-assurance/<module>/<daf>.json` with the measured
-   numbers. `measured_cert.py validate` recomputes its state from the live
-   page: `MEASURED`, `STALE` (a covered layer changed), `INCOMPLETE` or
-   `INVALID`.
+   with the reason kept in the ledger. A quote given by segment must be a
+   segment of that topic. A ledger that rests most of a topic on one quote,
+   one claim text or one note fails as a stock answer. The schema-2.0 final
+   audit is derived from the checked ledger, so it can no longer be filled
+   with a stock note.
+7. **Record.** `measured_cert.py record` assembles the assurance record
+   `docs/reports/data/semantic-assurance/<module>/<daf>.json` from the
+   evidence kept beside it: each reviewer's findings file and seed key and the
+   lead's rulings under `evidence/<daf>/`, and the ledger under `ledgers/`.
+   No number in a record is typed. `measured_cert.py validate` rescores the
+   planted errors, recounts the confirmed findings, checks that the planted
+   errors were planted in this very page, runs the ledger check again and
+   requires the registry to show every topic `CERTIFIED`. States: `MEASURED`,
+   `STALE` (a covered layer changed), `INCOMPLETE` or `INVALID`. `validate`
+   fails on `INVALID`, on `INCOMPLETE`, and when more than one page carries
+   `mc1` certificates without a `MEASURED` record (one page may be in flight:
+   the certificates land in a content pull request and the record in the next
+   docs pull request). `validate --strict` also fails on any `STALE` or
+   missing record; it is the completion gate.
 
 ### Rules that make the result stable
 
@@ -191,6 +208,24 @@ added here in the same pull request, and applies to all later pages.
   errors.** A reviewer who misses planted errors cannot vouch for a page.
 - **Stopping rule.** Two clean valid reviews of the same final page, never
   "the first reviewer who says clean".
+- **Stop rule for a page that does not settle.** At most four versions of one
+  page go in front of reviewers: the page as found and three repaired
+  candidates. If the third repaired candidate still has a confirmed S1 or S2,
+  the page is held: its open findings go to the owner, the registry keeps its
+  honest state, and work moves to the next page. A held page is taken up
+  again only on the owner's written go-ahead, quoted in the record
+  (`roundLimitWaiver`). This is the only round limit; older ones in plans and
+  status notes no longer apply. A reviewer who fails the planted-error test
+  is replaced by a fresh reviewer on the same candidate and does not use up a
+  version.
+- **S3 findings wait for the next real change.** Fixing an S3 changes the page,
+  and a changed page needs the full measurement again. So a logged S3 on a
+  measured page is not fixed alone. It is fixed when the page is opened for
+  another reason (a confirmed S1 or S2, a source correction, an owner
+  request), together with every other S3 logged for that page, and the page is
+  then measured once. The owner may ask for an S3 batch at any time.
+- **One finding cannot catch every planted error.** A finding whose paths
+  reach more than two planted errors is a catch-all and catches none.
 - **Same bar for every recheck.** A later audit uses this standard, these
   precedents and the same confirmation rule. Its S3 findings are logged; only
   a confirmed S1 or S2 reopens the page.
@@ -208,6 +243,11 @@ impure), a wrong layer, a bottom line filled in, a sentence about later
 practice added, Rashi English exchanged between two lines or reversed. The
 key stays with the lead. The lead reads the key before use and re-rolls a
 plant that does not produce a real error.
+
+Short pages have fewer places to plant. The seeder then plants more than one
+error of a kind and fills from whichever layer has room; `seed` fails when it
+cannot plant eight, and the lead tries another `--rng` value. Every Yoma amud
+can take at least eight for some value.
 
 Planted errors are cruder than real ones, so the catch rate is an upper
 estimate of how well reviewers catch real errors. Two further measurements

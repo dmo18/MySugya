@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-6b-c1",
+ "daf": "6b",
+ "pageReading": "L1: end of a challenge carried from 6a: 'Rather, is it not [that the baraita compares bo'el niddah to tamei met] for their immersion?' L1-4: rejection: no, it is for their tumah, and the baraita needed its seifa: the bo'el niddah is more severe in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi: even ten mattresses, whereas a tamei met defiles only by contact; light = not people and vessels, unlike zav, zavah, niddah, metzora who are av hatumah; derived from Lev 15, the verse removing him from the severe impurity of the niddah's own bedding. L4-7: ta shema, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet at night; teyuvta. L7-8: Gemara asks: before you separate him from the tumah of his house, separate him from tumat hamet (Rashi: others come and go by him; keep them away lest someone die by him). L9-11: Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur (Rashi: 'a man is pushed off, the community is not'; on Yom Kippur all is communal offering and even his own offering overrides tumah since its time is fixed and his offering depends on him). L11-14: Ravina: even if you say dechuya in the tzibbur, tumat hamet is not common, the tumah of his house is common (Rashi on dechuya: though the communal offering overrides it, it is permitted with difficulty, not a full heter, and whatever can be sought is sought so it is done in purity). L14-16: itmar: tumat hamet, Rav Nachman: hutra in the tzibbur; Rav Sheshet: dechuya. L16-20: where there are impure and pure in that beit av (Rashi: the one serving that day) all agree the pure serve and the impure do not (Rashi: that day's temidim, though communal offerings); they differ about seeking and bringing pure priests from another beit av. L20-22: Rav Nachman: heter in the tzibbur and we do not seek; Rav Sheshet: dechuya and we seek. L22-23: ika de-amrei: even where there are pure and impure in that beit av Rav Nachman disagrees and says the impure also serve. L24: catchword 'de-khol'; the sentence continues on 7a. Nothing is decided on this amud. Two topics: lines 1-14 (first word) and 14-24.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7 wrong content",
+   "quote": "'That he renders a bed or seat pure'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שמטמא משכב ומושב"
+   },
+   "problem": "The lemma says he renders a bed or seat IMPURE (metamei); the English says pure.",
+   "fix": "'That he renders a bed or seat impure' - even ten mattresses piled one atop another; whereas one impure through corpse-contact (tamei met)"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged); P7",
+   "quote": "of that day, even though they are communal offerings.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "טמא כמשכב נדה דהא כתיב ותהי"
+   },
+   "problem": "The English of entries 12 and 28 is exchanged. Entry 12 (tamei ke-mishkav niddah de-ha ketiv va-tehi) carries the English of entry 28 (de-hahu yoma af al pi she-korban tzibbur hen), and entry 28 carries entry 12's.",
+   "fix": "rashi[12].en: impure like the niddah's own bedding, since it is written 'and her | rashi[28].en: of that day, even though they are communal offerings."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the term (individual for communal); P7",
+   "quote": "though the individual offering overrides it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שהקרבן ציבור דוחה אותה"
+   },
+   "problem": "Rashi says the COMMUNAL offering (korban tzibbur) overrides the impurity; the English says the individual offering.",
+   "fix": "though the communal offering overrides it,"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; contradicts Rashi on the lines",
+   "quote": "even though they are individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אע\"פ שקרבן ציבור הן"
+   },
+   "problem": "Rashi says the pure priests perform that day's tamid offerings even though they are COMMUNAL offerings (the whole point: even for a communal offering the pure are preferred). The write-up says individual offerings.",
+   "fix": "Rashi adds that all agree the pure perform that day's tamid offerings even though they are communal offerings."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רב נחמן אמר היתר היא בציבור"
+   },
+   "problem": "The statement 'it is heter in the tzibbur and we do not seek' is said by Rav Nachman by name, not by the anonymous Gemara (the step's own label and the parallel step-04 name the amora).",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבינא אמר אפילו"
+   },
+   "problem": "The page gives exactly two explanations of the missing separation (Rav Tachlifa in the name of Rava: hutra; Ravina: even if dechuya, not common), and each field itself lists only two. Likewise Rabbi Chiyya's baraita has two groups (day / night) and two who immerse at night (niddah and yoledet, line 6: nidda ve-yoledet tevilatan ba-layla), not 'three groups' or 'three at night'.",
+   "fix": "hint: '...what two explanations does the Gemara give?'; resolution: 'The sugya leaves two explanations side by side...'; memoryAnchor: '...two at night (niddah, yoledet)'; visualizableElements[0]: '...as two groups...'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's comment put in the Gemara's mouth)",
+   "quote": "The Gemara states that a tamei met defiles only by his own contact.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אינו מטמא אלא מגעו"
+   },
+   "problem": "The Gemara on lines 1-4 says nothing about how a tamei met defiles; that contrast is Rashi's (entries 1-2). The other fields of this topic correctly credit Rashi.",
+   "fix": "Rashi: a tamei met defiles only by his own contact."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (general rule not on the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "טומאת המת לא שכיחא"
+   },
+   "problem": "Nothing on the page states or implies a rule about doubts being treated stringently, let alone that this passage is its source. The page only contrasts common and uncommon impurity and the hutra/dechuya readings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: no ruling stated on the topic's lines; undecided explanations presented as halacha",
+   "quote": "The halacha follows this conclusion: The lack of separation from tumat hamet is read by Rav Tachlifa as showing it is hutra in the tzibbur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבינא אמר אפילו תימא"
+   },
+   "problem": "The topic's lines state no halachic ruling: two amoraim give alternative explanations and the Gemara does not decide between them (the topic's own resolution and takeaway type say it is open). finalRuling must be empty.",
+   "fix": "\"\" (empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the same screen contradict; reversed term (pure for impure)",
+   "quote": "For Rav Nachman, hutra means the pure always serve in every case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דטהורין עבדי טמאין לא עבדי"
+   },
+   "problem": "The correction answers a different error (that for Rav Nachman the IMPURE may serve in every case). As worded, 'the pure always serve' is not an error the correction refutes; on the page the pure serve in every version. The item reads as if 'impure' was turned into 'pure'.",
+   "fix": "For Rav Nachman, hutra means the impure may serve in every case.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (beit av is a family group, not a 'division'/watch)",
+   "quote": "'In that priestly division'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בההוא בית אב"
+   },
+   "problem": "Beit av is the patrilineal family serving that day; 'priestly division' suggests the mishmar (watch). The write-up and segment English use family.",
+   "fix": "'In that beit av [priestly family]' - the one serving on that particular",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edge (break falls mid line)",
+   "quote": "\"endVilnaLine\": 13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "טומאת ביתו שכיחא"
+   },
+   "problem": "Ravina's answer ends with the first word of Vilna line 14 (shekhicha); itmar begins mid line 14. Topic 0 ends at 13 and its whats says 'lines 7-13', so its last word lies outside its stated range. Shared-line convention may be intended.",
+   "fix": "endVilnaLine 14 for topic 0 (line 14 shared), and 'lines 7-14' in whats.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].conceptRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 spelling of an id",
+   "quote": "teyvuta",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "בלילה תיובתא"
+   },
+   "problem": "The concept id is misspelled (teyvuta for teyuvta); may not resolve.",
+   "fix": "teyuvta",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-006a-s03 and the two 'Background only (previous amud)' prerequisite items: the previous amud is not in the packet beyond five lines, so their content could not be verified (they are allowed as background under P9 since the topic starts at line 1).",
+  "segments[yoma-006b-l04].en names Rav Shimi from Neharde'a as the refuted view; that name is not on this page and could not be checked (owner-only layer).",
+  "Hebrew letters of the page against a printed Vilna were not checked (outside the standard).",
+  "Whether concept/tag ids resolve in the app could not be checked from the packet."
+ ]
+}

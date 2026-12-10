@@ -1,0 +1,7560 @@
+{
+ "module": "yoma",
+ "daf": "6b",
+ "candidateFingerprint": "7e435e4c79387b3bacde6ecd97a5b46af95f641cfd8e3cd7ee8be0c218e263c2",
+ "topics": [
+  {
+   "sugyaId": "yoma-006b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 14
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "6a",
+    "startVilnaLine": 8,
+    "endVilnaLine": 35,
+    "justification": "Line 1 of 6b ('ela lav li-tvilatan') finishes the challenge from the baraita 'bo'el niddah ke-tamei met' begun on 6a lines 31-35, inside the 6a discussion (lines 8-30) of why the High Priest is separated from his house and whether a bo'el niddah immerses by day."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every s01 field against lines 1-14 and Rashi 1-26; no statement contradicted by the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Chiyya (4-5), Rav Tachlifa father of Rav Huna in the name of Rava (9-10) and Ravina (11) in steps, summaries, quiz and learning fields."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across argumentFlow, shortSummary, whats, oneLine, takeaway and quiz; hutra is always Rav Tachlifa and 'not common' always Ravina."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked resolution, takeaway, misconceptions and quiz answers; all present two explanations side by side and the teyuvta as the Gemara's verdict."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and takeaway do not choose between Rav Tachlifa and Ravina; finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared all s01 fields with the first lines of 7a; nothing from 7a ('rachmana sharya', the omer case) appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim quoted on lines 1-14 or Rashi 1-22; background items quote 6a. Only remark: 'before Yom Kippur' in prerequisiteKnowledge[2] is not in the quoted 6a lines."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked the three seeds against lines 2-7 and 9-11; answers and distractors match the baraita's lists and Rav Tachlifa's words."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, which fits a topic that ends with two explanations."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary and shortSummary follow the order of lines 1-23 and name each speaker as printed."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked ahaMoment, coreMove, coreTension, learnerQuestion, learningBlocker, memoryAnchor, reasoningPattern notes against lines 2-14."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both corrections rest on lines 2-4 with Rashi 1-2 and on lines 9-14."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty; nothing to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three items checked against lines 2-7 and Rashi 1-2, 14-17."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Six sourceRefs checked: segment ids and Vilna lines 1, 1, 4, 7, 9, 11 hold the words each step reports."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes fall in lines 1-14; line 14 is shared with s02 and only its first word 'shechicha' is used here."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Hutra: permitted. Dechuya: overridden. Rav Nachman holds tumat hamet is hutra in the tzibbur, Rav Sheshet that it is dechuya. Rashi explains dechuya as permitted with difficulty, not a full permission, so whatever can be sought out is sought out so that the service is done in purity; Rashi grounds hutra in what he cites as written: 'a man is pushed aside, but the community is not pushed aside'.",
+     "claims": [
+      {
+       "claim": "hutra, said of tumat hamet in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "dechuya, said of tumat hamet in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: dechuya is permitted with difficulty, not a full permission",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בקושי הותרה ולא היתר גמור"
+       }
+      },
+      {
+       "claim": "Rashi: whatever can be sought out we seek, so that it be done",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "מה דמצינו להדורי מהדרינן שיעשה"
+       }
+      },
+      {
+       "claim": "Rashi: in purity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בטהרה"
+       }
+      },
+      {
+       "claim": "Rashi on hutra: as written, a man is pushed aside and the community is not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כדכתיב איש נדחה ואין ציבור"
+       }
+      },
+      {
+       "claim": "Rashi: (the community is not) pushed aside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הוּתְּרָה / דְּחוּיָה",
+     "claims": [
+      {
+       "claim": "the term hutra on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הותרה היא"
+       }
+      },
+      {
+       "claim": "the term dechuya on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Hutrah / Dchuya",
+     "claims": [
+      {
+       "claim": "hutrah transliterates the printed word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הותרה היא"
+       }
+      },
+      {
+       "claim": "dchuya transliterates the printed word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A priestly family group; Rashi explains 'that beit av' as the one that serves on that day. In the first version all agree its pure priests serve and its impure ones do not, and the dispute is whether to seek out and bring pure priests from another beit av. In the second version (some say) Rav Nachman disagrees even there and says the impure also serve.",
+     "claims": [
+      {
+       "claim": "beit av, a group of priests, some pure some impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "Rashi: 'that beit av' is the one that serves on that (day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שעובד באותו"
+       }
+      },
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "בֵּית אָב",
+     "claims": [
+      {
+       "claim": "the term beit av on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בההוא בית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Beit av",
+     "claims": [
+      {
+       "claim": "beit av transliterates the printed words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בההוא בית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A refutation. The Gemara's verdict on this amud after citing Rabbi Chiyya's baraita, which lists bo'el niddah among those who immerse by day.",
+     "claims": [
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      },
+      {
+       "claim": "it follows Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "which lists bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "among those whose immersion is by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תְּיוּבְתָּא",
+     "claims": [
+      {
+       "claim": "the term teyuvta on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Teyuvta",
+     "claims": [
+      {
+       "claim": "teyuvta transliterates the printed word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Lying place and seat: things that become tamei when an impure person lies or sits on them. The Gemara says a bo'el niddah defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi adds: even ten mattresses one atop another, not people and vessels, whereas a tamei met defiles only what he touches.",
+     "claims": [
+      {
+       "claim": "mishkav and moshav are what the bo'el niddah defiles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: even ten mattresses one atop another",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אפילו עשר מצעות זו על גב זו"
+       }
+      },
+      {
+       "claim": "Rashi: not to defile people and vessels",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ולא לטמא אדם וכלים"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מִשְׁכָּב וּמוֹשָׁב",
+     "claims": [
+      {
+       "claim": "the term mishkav u-moshav on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משכב ומושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "Mishkav u-moshav",
+     "claims": [
+      {
+       "claim": "mishkav u-moshav transliterates the printed words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משכב ומושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "6b opens by closing a challenge carried over from the previous amud: the comparison is not about immersion but about their tumah, and the baraita needed its latter clause, that a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. A baraita taught by Rabbi Chiyya then lists zav, zavah, metzora, metzoraat, bo'el niddah and tamei met as immersing by day, and niddah and yoledet at night, and the Gemara declares a refutation (teyuvta). The Gemara next asks: before you separate him from the tumah of his house, separate him from tumat hamet! Rav Tachlifa, in the name of Rava, says this indicates that tumat hamet is hutra (permitted) in the tzibbur; Ravina answers that even if it is dechuya (overridden), tumat hamet is not common while the tumah of his house is common. It was then stated that Rav Nachman holds tumat hamet is hutra in the tzibbur and Rav Sheshet holds it is dechuya. Where a beit av has both pure and impure priests, all agree the pure serve and the impure do not; they disagree whether to seek out and bring pure priests from another beit av: Rav Nachman says we do not seek, Rav Sheshet says we seek. Some say Rav Nachman disagrees even where the beit av has both pure and impure, and holds the impure also serve; the passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the amud opens mid-challenge with 'Rather, is it not about their immersion', i.e. carried over",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      },
+      {
+       "claim": "not immersion but their tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the baraita needed its latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "taught by Rabbi Chiyya (come hear)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "zav, zavah, metzora, metzoraat and bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "(bo'el) niddah and tamei met immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      },
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      },
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa father of Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "in the name of Rava: this says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      },
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "the amud's last full line ends with Rav Nachman's statement, followed only by the catchword on line 24, so the passage runs on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Is the comparison about their immersion?",
+     "claims": [
+      {
+       "claim": "is the comparison about their immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, is it not for their immersion?",
+     "claims": [
+      {
+       "claim": "rather, is it not for their immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara voice asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rather, is it not that the comparison concerns their immersion?",
+     "claims": [
+      {
+       "claim": "rather, is it not about their immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 opens with 'ela lav', a rhetorical question pressing that the comparison is about immersion, so 'question' fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "No: their tumah; the latter clause was needed",
+     "claims": [
+      {
+       "claim": "no, their tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the latter clause was needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rejection and the latter clause about mishkav and moshav",
+     "claims": [
+      {
+       "claim": "the rejection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "about mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara voice answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "No, it is about their tumah, and the baraita needed its latter clause: a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi: a tamei met defiles only by his own contact.",
+     "claims": [
+      {
+       "claim": "no, it is about their tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the baraita needed its latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 'lo, le-olam le-tumatan' replies to that question and lines 2-4 say why the baraita was still needed, so 'answer' fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Chiyya's baraita: teyuvta",
+     "claims": [
+      {
+       "claim": "Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Chiyya's baraita and the verdict teyuvta",
+     "claims": [
+      {
+       "claim": "Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "the verdict teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara citing Rabbi Chiyya's baraita",
+     "claims": [
+      {
+       "claim": "the Gemara cites what Rabbi Chiyya taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "(Rabbi) Chiyya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet immerse at night. Bo'el niddah is in the daytime group, and the Gemara declares a teyuvta (refutation).",
+     "claims": [
+      {
+       "claim": "zav, zavah, metzora, metzoraat and bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "(bo'el) niddah and tamei met immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      },
+      {
+       "claim": "bo'el niddah stands in the daytime group",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4-7 bring a baraita with 'ta shema' as evidence and close with teyuvta, so 'proof' fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Why not separate him from tumat hamet?",
+     "claims": [
+      {
+       "claim": "separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The question about tumat hamet",
+     "claims": [
+      {
+       "claim": "the question about tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara voice asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Before you separate him from the tumah of his house, separate him from tumat hamet! Rashi: others come and go near him; he should be separated so that people do not come and go near him, lest someone die near him.",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rashi: other people come in (and go out near him)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושאר כל אדם נכנסין"
+       }
+      },
+      {
+       "claim": "Rashi: so that people should not come and go near him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ולא יהיו כל אדם נכנסין ויוצאין אצלו"
+       }
+      },
+      {
+       "claim": "Rashi: lest someone die near him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שמא ימות מת עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 7-8 demand 'separate him from tumat hamet' as an objection, so 'question' fits."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Rav Tachlifa: tumat hamet is hutra in the tzibbur",
+     "claims": [
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Tachlifa's inference: hutra in the tzibbur",
+     "claims": [
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "'this says': an inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Tachlifa, father of Rav Huna, in the name of Rava",
+     "claims": [
+      {
+       "claim": "Rav Tachlifa father of Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "in the name of Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "This says that tumat hamet is hutra (permitted) in the tzibbur. Rashi grounds this in 'a man is pushed aside, but the community is not', and notes that on Yom Kippur all is a communal offering.",
+     "claims": [
+      {
+       "claim": "this says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: as written, a man is pushed aside but the community is not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כדכתיב איש נדחה ואין ציבור"
+       }
+      },
+      {
+       "claim": "Rashi: on Yom Kippur all is a communal offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וביום הכפורים כוליה קרבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9-11 respond to that objection with Rav Tachlifa's 'zot omeret', so 'answer' fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Ravina: even if dechuya, tumat hamet is not common",
+     "claims": [
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Ravina's alternative explanation",
+     "claims": [
+      {
+       "claim": "Ravina's explanation, a second one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Ravina",
+     "claims": [
+      {
+       "claim": "Ravina said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "Even if you say tumat hamet is dechuya in the tzibbur, the missing separation is explained: tumat hamet is not common, while the tumah of his house is common.",
+     "claims": [
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11-14 give Ravina's second response to the same objection ('afilu teima'), so 'answer' fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two short exchanges with a tumah-law contrast and the hutra/dechuya terms, no long chain of proofs, so intermediate is a fair level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why is he separated from the tumah of his house but not from tumat hamet, and what two explanations does the Gemara give?",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "first explanation: Rav Tachlifa, hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "second explanation: Ravina, even if dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The comparison is about tumah, not immersion; Rabbi Chiyya's baraita puts bo'el niddah among the daytime immersers (teyuvta); then the Gemara asks why he is not separated from tumat hamet, answered by Rav Tachlifa (hutra) and Ravina (even if dechuya, it is not common).",
+     "claims": [
+      {
+       "claim": "not immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      },
+      {
+       "claim": "about tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "bo'el (niddah) in the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "of those who immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      },
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "even if dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "it is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks whether the comparison is about immersion, and answers: no, it is about their tumah, and the baraita needed its latter clause: a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi explains that a tamei met defiles only by his own contact. Come hear: Rabbi Chiyya taught that zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day, while niddah and yoledet immerse at night. The Gemara declares a refutation (teyuvta). The Gemara then asks: before you separate him from the tumah of his house, separate him from tumat hamet! (Rashi: so that people do not come and go near him, lest someone die near him.) Rav Tachlifa, father of Rav Huna, in the name of Rava: this says that tumat hamet is hutra (permitted) in the tzibbur. Ravina: even if you say it is dechuya (overridden) in the tzibbur, tumat hamet is not common, while the tumah of his house is common.",
+     "claims": [
+      {
+       "claim": "the Gemara raises: is the comparison not about their immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      },
+      {
+       "claim": "answer: no, it is about their tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the baraita needed its latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      },
+      {
+       "claim": "taught by Rabbi Chiyya (come hear)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "zav, zavah, metzora, metzoraat and bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "(bo'el) niddah and tamei met immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      },
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      },
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rashi: so that people should not come and go near him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ולא יהיו כל אדם נכנסין ויוצאין אצלו"
+       }
+      },
+      {
+       "claim": "Rashi: lest someone die near him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שמא ימות מת עליו"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa father of Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "in the name of Rava: this says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Bo'el niddah's tumah and immersion; why not separate him from tumat hamet?",
+     "claims": [
+      {
+       "claim": "bo'el niddah's immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      },
+      {
+       "claim": "and tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "bo'el niddah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "why not separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Two moves. First, lines 1-7 finish a challenge carried over from the previous amud. The Gemara rejects reading the comparison as about immersion and says it concerns their tumah; what the baraita needed was its latter clause, the one stringency of a bo'el niddah: he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rabbi Chiyya's baraita then names bo'el niddah among those who immerse by day, and the Gemara calls it a teyuvta. Second, lines 7-14 ask why he is separated from the tumah of his house but not from tumat hamet. Rav Tachlifa in the name of Rava reads this as saying tumat hamet is hutra in the tzibbur; Rashi supports this from 'a man is pushed aside, but the community is not', noting that on Yom Kippur all is a communal offering and even his own offering overrides tumah because its time is fixed and his offering depends on him. Ravina offers another explanation that works even if tumat hamet is only dechuya: it is not common, while the tumah of his house is common.",
+     "claims": [
+      {
+       "claim": "lines 1-7: the amud opens mid-challenge ('Rather, is it not...')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אלא לאו לטבילתן"
+       }
+      },
+      {
+       "claim": "the Gemara rejects immersion and says tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא לעולם לטומאתן"
+       }
+      },
+      {
+       "claim": "the baraita needed its latter clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "סיפא אצטריכא ליה"
+       }
+      },
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "names bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "among those immersing by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "the Gemara's verdict: teyuvta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "תיובתא"
+       }
+      },
+      {
+       "claim": "lines 7-14: the question starts on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "house tumah versus tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa father of Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "in the name of Rava: this says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: as written, a man is pushed aside but the community is not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כדכתיב איש נדחה ואין ציבור"
+       }
+      },
+      {
+       "claim": "Rashi: on Yom Kippur all is a communal offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וביום הכפורים כוליה קרבן"
+       }
+      },
+      {
+       "claim": "Rashi: even his own offering overrides",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואף קרבן שלו דוחה את"
+       }
+      },
+      {
+       "claim": "Rashi: because its time is fixed and his offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שהרי זמנו קבוע וקרבנו"
+       }
+      },
+      {
+       "claim": "Rashi: depends on him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תלוי בו"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The question 'separate him from tumat hamet!' turns a precaution that is missing into evidence: Rav Tachlifa hears in it that tumat hamet is hutra in the tzibbur, while Ravina shows the same silence fits a view that it is only dechuya.",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa hears an inference: 'this says'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina: even if",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Tachlifa infers from the absence of separation from tumat hamet ('this says') that it is hutra in the tzibbur. Ravina shows the same fact fits even the view that it is dechuya: tumat hamet is not common, the tumah of his house is common.",
+     "claims": [
+      {
+       "claim": "the missing separation from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "'this says'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "He is guarded against the tumah of his house but not against tumat hamet. Either tumat hamet is hutra in the tzibbur (Rav Tachlifa), or it is dechuya and the difference lies in how common each tumah is (Ravina).",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "house tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If he is separated from the tumah of his house, why is he not also separated from tumat hamet?",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may assume tumat hamet is in every respect more stringent than the tumah of a bo'el niddah. The Gemara here names one respect in which the bo'el niddah is more stringent: he defiles mishkav and moshav with a light tumah, to defile foods and liquids.",
+     "claims": [
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rabbi Chiyya's list: six immerse by day (zav, zavah, metzora, metzoraat, bo'el niddah, tamei met), two at night (niddah, yoledet). Then: tumat hamet - Rav Tachlifa: hutra; Ravina: not common.",
+     "claims": [
+      {
+       "claim": "taught by Rabbi Chiyya (come hear)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "zav, zavah, metzora, metzoraat and bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "(bo'el) niddah and tamei met immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "logical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The move in lines 7-14 is an inference from a missing precaution and a counter that blocks it, which is a logical pattern."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks why a precaution is not taken against tumat hamet as it is against the tumah of his house. Rav Tachlifa draws a status conclusion from the missing precaution (hutra in the tzibbur); Ravina blocks that inference with a difference in frequency (not common versus common).",
+     "claims": [
+      {
+       "claim": "before you separate him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ועד שאתה מפרישו"
+       }
+      },
+      {
+       "claim": "from the tumah of his house, separate him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa's conclusion from it: 'this says'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina: even if (you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "house tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The sugya leaves two explanations side by side: Rav Tachlifa (hutra) and Ravina (even if dechuya, tumat hamet is not common).",
+     "claims": [
+      {
+       "claim": "Rav Tachlifa's explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina's explanation stands beside it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "even if dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common; topic ends with no choice between them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The lack of separation from tumat hamet is read by Rav Tachlifa as showing it is hutra in the tzibbur, while Ravina explains it even if it is dechuya, because tumat hamet is not common and the tumah of his house is.",
+     "claims": [
+      {
+       "claim": "the lack of separation from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      },
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "showing ('this says')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9-14 set Rav Tachlifa's and Ravina's explanations next to each other and the topic's lines choose neither, so open_question fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara names one respect in which the bo'el niddah is more stringent: he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi explains that a tamei met defiles only by his own contact.",
+     "claims": [
+      {
+       "claim": "bo'el niddah is more stringent than him (tamei met)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Tumat hamet is in every respect more stringent than the tumah of a bo'el niddah.",
+     "claims": [
+      {
+       "claim": "the page says the bo'el niddah is more stringent than him in one respect",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "namely mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "That is Rav Tachlifa's reading. Ravina explains the same fact even if tumat hamet is dechuya: it is not common, while the tumah of his house is common.",
+     "claims": [
+      {
+       "claim": "that is Rav Tachlifa's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "Ravina said: even (if you say)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "tumat hamet is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      },
+      {
+       "claim": "tumat hamet is not common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת המת לא שכיחא"
+       }
+      },
+      {
+       "claim": "the tumah of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "טומאת ביתו"
+       }
+      },
+      {
+       "claim": "is common",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שכיחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The absence of separation from tumat hamet conclusively shows that it is hutra in the tzibbur.",
+     "claims": [
+      {
+       "claim": "hutra is one reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Ravina gives another: even if you say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "רבינא אמר אפילו"
+       }
+      },
+      {
+       "claim": "dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The categories of tumah named by Rashi here: av hatumah, which defiles people and vessels, versus a light tumah that defiles only foods and liquids",
+     "claims": [
+      {
+       "claim": "Rashi: av hatumah, to defile people and vessels",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אב הטומאה לטמא אדם וכלים"
+       }
+      },
+      {
+       "claim": "Rashi: a light tumah, to defile foods",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לטומאה קלה לטמא אוכלין"
+       }
+      },
+      {
+       "claim": "Rashi: not people and vessels",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ולא לטמא אדם וכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background only (previous amud): the comparison of a bo'el niddah to a tamei met, and the question whether a bo'el niddah immerses by day or at night, raised on 6a",
+     "claims": [
+      {
+       "claim": "6a: bo'el niddah compared to a tamei (met)",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "בועל נדה כטמא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: is that not about immersion",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מת מאי לאו לטבילה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: bo'el niddah is not like a niddah and immerses by day",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בועל נדה אינו כנדה וטובל ביום"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: or immerses at night",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אימת טביל בליליא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "Background only (previous amud): the Mishnah's separation of the High Priest before Yom Kippur, explained there as a concern about niddah tumah in his house",
+     "claims": [
+      {
+       "claim": "6a: Mishnah lemma, the (High) Priest is separated",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מפרישין כהן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: why was he separated from his house",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מביתו למה פירש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: lest (his wife) be found",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שמא תמצא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "6a: his wife a possible niddah",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אשתו ספק נדה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The 6a lines quote the Mishnah only as 'mafrishin kohen gadol vechu''; the words 'before Yom Kippur' are not on those lines (Rashi entry 19 on this amud ties the matter to Yom Kippur)."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "A niddah and a woman after childbirth (yoledet).",
+     "claims": [
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[0]",
+     "class": "SEMANTIC",
+     "value": "A zav and a tamei meit",
+     "claims": [
+      {
+       "claim": "wrong choice: the zav is in the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "wrong choice: tamei met immerses by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[1]",
+     "class": "SEMANTIC",
+     "value": "A bo'el niddah and a metzora",
+     "claims": [
+      {
+       "claim": "wrong choice: metzora and bo'el (niddah) are in the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "wrong choice: that immerses by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[2]",
+     "class": "SEMANTIC",
+     "value": "A zava and a bo'el niddah",
+     "claims": [
+      {
+       "claim": "wrong choice: zavah and bo'el (niddah) are in the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "wrong choice: that immerses by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In R. Chiyya's baraita, which of the following immerses at night rather than during the day?",
+     "claims": [
+      {
+       "claim": "Rabbi Chiyya's baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "some immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "some at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].type",
+     "class": "METADATA",
+     "value": "multiple_choice",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The seed has one answer and three distractors drawn from the list on lines 5-7, so multiple_choice describes it."
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He defiles mishkav and moshav (what he lies or sits on) with a light tumah, to defile foods and liquids. Rashi explains that a tamei met defiles only by his own contact.",
+     "claims": [
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What is the one respect in which bo'el niddah is more stringent than tamei meit?",
+     "claims": [
+      {
+       "claim": "bo'el niddah is more stringent than him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שחמור ממנו"
+       }
+      },
+      {
+       "claim": "bo'el niddah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].type",
+     "class": "METADATA",
+     "value": "short_answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The seed has an answer taken from lines 2-4 and no distractors, so short_answer describes it."
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "That tumat hamet is hutra (permitted) in the tzibbur.",
+     "claims": [
+      {
+       "claim": "tumat hamet is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].distractors[0]",
+     "class": "SEMANTIC",
+     "value": "That tumat hamet is less stringent than the tumah of his house",
+     "claims": [
+      {
+       "claim": "wrong choice: what Rav Tachlifa says is hutra in the tzibbur, not a ranking of the two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].distractors[1]",
+     "class": "SEMANTIC",
+     "value": "That no one may come near him",
+     "claims": [
+      {
+       "claim": "wrong choice: Rav Tachlifa's 'this says'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "concerns tumat hamet being hutra, not who may approach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].distractors[2]",
+     "class": "SEMANTIC",
+     "value": "That tumat hamet is dechuya (overridden) in the tzibbur",
+     "claims": [
+      {
+       "claim": "wrong choice: Rav Tachlifa says hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "המת הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "dechuya is the view Ravina addresses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תימא טומאת המת דחויה היא בצבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Rav Tachlifa reads the absence of separation from tumat hamet as saying what?",
+     "claims": [
+      {
+       "claim": "Rav Tachlifa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רב תחליפא אבוה דרב הונא"
+       }
+      },
+      {
+       "claim": "'this says'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמיה דרבא זאת אומרת"
+       }
+      },
+      {
+       "claim": "about not separating him from tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מטומאת ביתו הפרישהו מטומאת המת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].type",
+     "class": "METADATA",
+     "value": "multiple_choice",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The seed has one answer from lines 10-11 and three distractors, so multiple_choice describes it."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Rabbi Chiyya's baraita as two groups: by day - zav, zavah, metzora, metzoraat, bo'el niddah, tamei met; at night - niddah, yoledet",
+     "claims": [
+      {
+       "claim": "taught by Rabbi Chiyya (come hear)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ת\"ש דתני רבי"
+       }
+      },
+      {
+       "claim": "zav, zavah, metzora, metzoraat and bo'el (niddah)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חייא הזב והזבה והמצורע והמצורעת ובועל"
+       }
+      },
+      {
+       "claim": "(bo'el) niddah and tamei met immerse by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה וטמא מת טבילתן ביום"
+       }
+      },
+      {
+       "claim": "niddah and yoledet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נדה ויולדת"
+       }
+      },
+      {
+       "claim": "immerse at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "טבילתן בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 5-7 set a daytime group against a nighttime group, so 'contrast' fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Bo'el niddah vs. tamei met: the bo'el niddah defiles mishkav and moshav with a light tumah, to defile foods and liquids; per Rashi, a tamei met defiles only by his own contact",
+     "claims": [
+      {
+       "claim": "bo'el niddah defiles mishkav and moshav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בועל נדה שמטמא משכב ומושב"
+       }
+      },
+      {
+       "claim": "with a light tumah, to defile foods and liquids",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קלה לטמא אוכלין ומשקין"
+       }
+      },
+      {
+       "claim": "Rashi: and a tamei met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וטמא מת"
+       }
+      },
+      {
+       "claim": "Rashi: defiles only by his contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אינו מטמא אלא מגעו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2-4 with Rashi set the bo'el niddah against the tamei met, so 'contrast' fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Per Rashi: people coming and going near him, the concern being that someone might die near him and bring tumat hamet",
+     "claims": [
+      {
+       "claim": "Rashi: people come in (and go out near him)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושאר כל אדם נכנסין"
+       }
+      },
+      {
+       "claim": "Rashi: separate him from tumat met",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הפרישו מטומאת מת"
+       }
+      },
+      {
+       "claim": "Rashi: lest someone die near him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שמא ימות מת עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "people",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi on lines 7-8 describes people coming and going near him, so 'people' fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-006b-s02",
+   "lineRange": {
+    "startVilnaLine": 14,
+    "endVilnaLine": 24
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every s02 field against lines 14-24 and Rashi 26-29; no statement contradicted by the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Nachman (hutra/heter, we do not seek) and Rav Sheshet (dechuya, we seek) in every field against lines 14-16 and 20-22."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared steps, summaries, takeaway, misconceptions, quiz and visual items; the two names are never exchanged."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked resolution, takeaway, memoryAnchor and quiz answers; all keep the first version and the 'some say' version apart."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says the dispute is not decided on this amud; finalRuling is empty; takeaway type is open_question."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 7a; fields say only that the passage continues and give neither Rav Nachman's reason nor Rav Sheshet's proof."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim quoted on lines 14-23 or Rashi 26-28; coreTension's opening sentence is the write-up's reading of the two terms (see its note)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Two seeds checked against lines 18-23; answers and distractors match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, as P3 requires for an undecided dispute."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "shortSummary and oneLine follow lines 14-23 in order."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked ahaMoment, coreMove, coreTension, learnerQuestion, learningBlocker, memoryAnchor, reasoningPattern notes against lines 14-23."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both corrections rest on lines 17-19 and 22-23."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty; nothing to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Two items checked against lines 16-23 and Rashi 26."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Five sourceRefs checked: Vilna lines 14, 16, 20, 21, 22 hold the words each step reports."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes fall in lines 14-23; Rashi quotes are entries 26-28, shown under segment l16."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Formal statement of the dispute",
+     "claims": [
+      {
+       "claim": "the dispute is stated with 'itmar'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "second party: Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Formal statement of the Rav Nachman / Rav Sheshet dispute",
+     "claims": [
+      {
+       "claim": "statement naming Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (itmar)",
+     "claims": [
+      {
+       "claim": "the Gemara reports with 'itmar'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "It was stated regarding tumat hamet: Rav Nachman says it is hutra in the tzibbur; Rav Sheshet says it is dechuya in the tzibbur.",
+     "claims": [
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-16 set out the two positions on tumat hamet as the matter to be examined; 'case' fits only loosely, as this is a statement of a dispute."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Scope: both agree on same-beit-av case",
+     "claims": [
+      {
+       "claim": "both agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "in the case of that same beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Gemara's scope-of-dispute analysis",
+     "claims": [
+      {
+       "claim": "no one disagrees where...",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the disagreement is located ('ki pligi') elsewhere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara voice sets the scope",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Where there are impure and pure priests in that beit av, everyone agrees the pure serve and the impure do not. They disagree about seeking out and bringing pure priests from another beit av.",
+     "claims": [
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-20 separate the agreed situation (mixed beit av) from the disputed one (another beit av), so 'distinction' fits."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman: heter, we do not seek",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman's ruling",
+     "claims": [
+      {
+       "claim": "Rav Nachman's position",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman",
+     "claims": [
+      {
+       "claim": "Rav Nachman said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "It is heter (permitted) in the tzibbur, and we do not seek out pure priests from another beit av.",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "the seeking in question is of pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20-21 give Rav Nachman's position applied to the disputed situation; 'case' fits loosely, as it is one side's position."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet: dechuya, we seek",
+     "claims": [
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet's ruling",
+     "claims": [
+      {
+       "claim": "Rav Sheshet's position",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet",
+     "claims": [
+      {
+       "claim": "Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "It is dechuya (overridden) in the tzibbur, and we seek out pure priests.",
+     "claims": [
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "the seeking is of pure priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 21-22 give Rav Sheshet's position applied to the disputed situation; 'case' fits loosely, as it is one side's position."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Some say: Rav Nachman lets the impure serve even alongside the pure",
+     "claims": [
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Second version of the dispute (ikka de-amrei)",
+     "claims": [
+      {
+       "claim": "a second version: some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Ika de-amrei (some say)",
+     "claims": [
+      {
+       "claim": "ika de-amrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Even where there are pure and impure priests in that beit av, Rav Nachman disagrees and says the impure also serve. The passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "the amud's last full line ends with Rav Nachman's statement, followed only by the catchword on line 24, so the passage runs on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22-23 bring a second version that changes where Rav Nachman disagrees, which qualifies the first account, so 'qualification' fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One dispute, one scope distinction and a second version over ten lines, so intermediate is a fair level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Where do Rav Nachman and Rav Sheshet agree, where do they disagree, and how does the 'some say' version change Rav Nachman's position?",
+     "claims": [
+      {
+       "claim": "where they agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "where they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "the 'some say' version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "changes Rav Nachman's position",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman: tumat hamet is hutra in the tzibbur; Rav Sheshet: dechuya. All agree the pure of the serving beit av serve; they dispute whether to seek pure priests from another beit av. Some say Rav Nachman lets the impure serve even alongside the pure.",
+     "claims": [
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "all agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "Rashi: the beit av that serves on that (day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שעובד באותו"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "It was stated: regarding tumat hamet, Rav Nachman says it is hutra (permitted) in the tzibbur, and Rav Sheshet says it is dechuya (overridden) in the tzibbur. Where there are impure and pure priests in that beit av (Rashi: the one serving that day), all agree the pure serve and the impure do not. They disagree about seeking out and bringing pure priests from another beit av: Rav Nachman says it is heter in the tzibbur and we do not seek; Rav Sheshet says it is dechuya and we seek. Some say that even where there are pure and impure in that beit av, Rav Nachman disagrees and says the impure also serve. The passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "Rashi: 'that beit av' is the one that serves on that (day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שעובד באותו"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "the amud's last full line ends with Rav Nachman's statement, followed only by the catchword on line 24, so the passage runs on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman vs. Rav Sheshet: hutrah or dchuya for tumas meit in tzibbur?",
+     "claims": [
+      {
+       "claim": "it was stated regarding tumat hamet: Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "said it is hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "and Rav Sheshet said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורב ששת אמר"
+       }
+      },
+      {
+       "claim": "it is dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Transliteration style here (hutrah, dchuya, tumas meit) differs from the body (hutra, dechuya, tumat hamet); spelling style only (P6)."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara reports the dispute and then fixes its scope. Shared ground: in a beit av that has both pure and impure priests, the pure serve and the impure do not; Rashi adds that all agree the pure perform that day's tamid offerings even though they are communal offerings. Point of dispute: seeking out pure priests from another beit av. Rav Nachman (heter) does not seek; Rav Sheshet (dechuya) seeks. A second version (ika de-amrei) widens the dispute: Rav Nachman disagrees even within a mixed beit av and says the impure also serve. The amud ends there, and the passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the dispute is reported",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      },
+      {
+       "claim": "then its scope: where they do disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "Rashi: all agree the pure perform the tamid offerings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דכולי עלמא טהורין עבדי תמידים"
+       }
+      },
+      {
+       "claim": "Rashi: of that day, even though they are communal offerings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דההוא יומא אע\"פ שקרבן ציבור הן"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "the amud's last full line ends with Rav Nachman's statement, followed only by the catchword on line 24, so the passage runs on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara first says where Rav Nachman and Rav Sheshet agree (the pure of the beit av serve) before saying where they differ (seeking from another beit av), and then a second version moves Rav Nachman's disagreement into the very case first described as agreed.",
+     "claims": [
+      {
+       "claim": "first, where they agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "then where they differ: seeking from another beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "second version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "Rav Nachman disagrees in the mixed beit av itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara narrows the dispute: within the serving beit av all agree the pure serve, and the dispute is about bringing pure priests from another beit av. A second version then extends Rav Nachman's view to the mixed beit av.",
+     "claims": [
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Both positions accept service in tumah in the tzibbur. The question is whether pure priests must still be sought: Rav Nachman (hutra) says no, Rav Sheshet (dechuya) says yes.",
+     "claims": [
+      {
+       "claim": "Rav Nachman: hutra in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rav Sheshet: dechuya in the tzibbur; both terms have tumah give way in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rav Nachman: we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet: we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Both positions accept service in tumah in the tzibbur' is the write-up's reading of the two terms hutra/dechuya be-tzibbur; the Rashi that spells it out (entries 22-24) is shown under the previous topic's lines."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What practical difference does the Gemara attach to calling tumat hamet in the tzibbur hutra or dechuya?",
+     "claims": [
+      {
+       "claim": "heter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "leads to: we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "leads to: we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may read hutra as meaning tumah plays no role at all. In the first version even Rav Nachman agrees that within a mixed beit av the pure serve and the impure do not; he differs only about seeking from another beit av.",
+     "claims": [
+      {
+       "claim": "first version: no one disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve and the impure do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "in a mixed beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "they differ over seeking from another beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Hutra: we do not seek. Dechuya: we seek pure priests from another beit av. Some say: for Rav Nachman, the impure serve even alongside the pure.",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "legal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20-22 attach a practical rule (seek or do not seek) to each label, which is a legal pattern."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The Gemara ties each label to a practical result: heter, so we do not seek; dechuya, so we seek. It first sets out the shared case (a mixed beit av) and then names the case in dispute (bringing from another beit av).",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "shared case first: a mixed beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "agreed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "then the disputed case: bringing from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The dispute is not decided on this amud. In the first version the two disagree only about seeking from another beit av; in the second version Rav Nachman lets the impure serve even within a mixed beit av. The passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the last statement on the amud is still Rav Nachman's position; no decision is stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "first version: they disagree about seeking from another beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "second version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "Rav Nachman, in a mixed beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman (hutra: we do not seek) and Rav Sheshet (dechuya: we seek) differ over bringing pure priests from another beit av; in the second version Rav Nachman also lets the impure serve alongside the pure in the same beit av.",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-23 state the dispute in two versions and decide neither on this amud, so open_question fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The two versions differ. In the first, both agree that within a mixed beit av the pure serve and the impure do not, and only seeking from another beit av is disputed. In the second, Rav Nachman holds the impure also serve even alongside the pure.",
+     "claims": [
+      {
+       "claim": "where there are impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure in that beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "everyone agrees (does not disagree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Both versions of the dispute are equivalent - they just phrase the same thing differently.",
+     "claims": [
+      {
+       "claim": "first version: no dispute in the mixed beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "second version: Rav Nachman disputes there too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "In the first version Rav Nachman agrees that within a mixed beit av the pure serve and the impure do not; only in the 'some say' version do the impure also serve there.",
+     "claims": [
+      {
+       "claim": "first version: everyone agrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "only in 'some say'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "do the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "For Rav Nachman, hutra means the impure always serve in every case.",
+     "claims": [
+      {
+       "claim": "Rav Nachman says hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "yet in the first version all agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The terms hutra (permitted) and dechuya (overridden), applied to tumat hamet in the tzibbur",
+     "claims": [
+      {
+       "claim": "hutra, of tumat hamet in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אמר הותרה היא בציבור"
+       }
+      },
+      {
+       "claim": "dechuya in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "the subject is tumat hamet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "איתמר טומאת המת רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "What a beit av is: per Rashi, the priestly family group serving on that day",
+     "claims": [
+      {
+       "claim": "beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "Rashi: 'that beit av' is the one that serves on that (day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שעובד באותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Seeking out and bringing pure priests from another beit av.",
+     "claims": [
+      {
+       "claim": "they disagree about seeking out and bringing pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another (beit av)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      },
+      {
+       "claim": "Rav Sheshet: we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Nachman: we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[0]",
+     "class": "SEMANTIC",
+     "value": "Letting the pure priests of the serving beit av serve",
+     "claims": [
+      {
+       "claim": "wrong choice: that the pure of the beit av serve is agreed by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[1]",
+     "class": "SEMANTIC",
+     "value": "Letting the impure priests serve alongside the pure ones",
+     "claims": [
+      {
+       "claim": "wrong choice: in the first version all agree the impure do not serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "impure serving too is Rav Nachman in the second version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].distractors[2]",
+     "class": "SEMANTIC",
+     "value": "Separating the priests from tumat hamet",
+     "claims": [
+      {
+       "claim": "wrong choice: the dispute is about seeking pure priests, not separating priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In the first version, what does Rav Sheshet require that Rav Nachman does not?",
+     "claims": [
+      {
+       "claim": "first version: Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "requires seeking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Nachman does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].type",
+     "class": "METADATA",
+     "value": "multiple_choice",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The seed has one answer from lines 19-22 and three distractors, so multiple_choice describes it."
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "In the second version Rav Nachman holds that even where the beit av has both pure and impure priests, the impure also serve. The passage continues on the next amud.",
+     "claims": [
+      {
+       "claim": "some say: even where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "there are pure and impure in that beit av, Rav Nachman disagrees",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "and said the impure also serve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "the amud's last full line ends with Rav Nachman's statement, followed only by the catchword on line 24, so the passage runs on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the passage continues on the next amud, not what the continuation is (P1)."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the second version (ikka de-amrei) of the dispute, how does Rav Nachman's position go further than in the first version?",
+     "claims": [
+      {
+       "claim": "second version: ika de-amrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "Rav Nachman disagrees further",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].type",
+     "class": "METADATA",
+     "value": "short_answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The seed has an answer taken from lines 22-23 and no distractors, so short_answer describes it."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two panels: hutra (Rav Nachman) - we do not seek pure priests from another beit av; dechuya (Rav Sheshet) - we seek pure priests from another beit av",
+     "claims": [
+      {
+       "claim": "Rav Nachman said it is heter in the tzibbur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רב נחמן אמר היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "and we do not seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ולא מהדרינן"
+       }
+      },
+      {
+       "claim": "Rav Sheshet said it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ורב ששת אמר דחויה היא"
+       }
+      },
+      {
+       "claim": "in the tzibbur, and we seek",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בציבור ומהדרינן"
+       }
+      },
+      {
+       "claim": "pure priests from a beit av",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פליגי לאהדורי ולאתויי טהורין מבית אב"
+       }
+      },
+      {
+       "claim": "another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחרינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20-22 set Rav Nachman's rule against Rav Sheshet's, so 'contrast' fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The serving beit av with pure and impure priests: first version - the pure serve, the impure do not (agreed); some say - for Rav Nachman the impure serve too",
+     "claims": [
+      {
+       "claim": "that beit av with impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היכא דאיכא טמאין"
+       }
+      },
+      {
+       "claim": "and pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וטהורין בההוא בית אב"
+       }
+      },
+      {
+       "claim": "first version, agreed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כולי עלמא לא"
+       }
+      },
+      {
+       "claim": "the pure serve, the impure do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "פליגי דטהורין עבדי טמאין לא עבדי"
+       }
+      },
+      {
+       "claim": "some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "איכא דאמרי אפי' היכא"
+       }
+      },
+      {
+       "claim": "Rav Nachman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דאיכא טהורין וטמאין בההוא בית אב פליג רב נחמן"
+       }
+      },
+      {
+       "claim": "the impure serve too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואמר עבדי נמי טמאין"
+       }
+      },
+      {
+       "claim": "Rashi: the beit av serving that (day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שעובד באותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "relationships",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16-18 and 22-23 show how pure and impure priests of one beit av stand to the service under each version, so 'relationships' fits."
+    }
+   ]
+  }
+ ]
+}

@@ -106,58 +106,137 @@ def test_findings_format() -> None:
     check(mc.check_findings(p, s3) == [], "S3 finding needs no Hebrew quote")
 
 
-def record() -> dict:
-    layers = {"writeup": "a", "rashiEn": "b"}
-    fp = mc.digest(layers)
-
-    def review(rid: str, role: str, **kw) -> dict:
-        base = {"reviewId": rid, "contextId": rid, "role": role, "candidateFingerprint": fp,
-                "seeds": {"planted": 10, "caught": 9}, "confirmed": {"S1": 0, "S2": 0, "S3": 1}}
-        base.update(kw)
-        return base
-
-    return {"schemaVersion": mc.RECORD_SCHEMA, "standardVersion": mc.STANDARD_VERSION, "module": "demo", "daf": "2a",
-            "candidateFingerprint": fp, "layerFingerprints": layers,
-            "reviews": [review("d1", "discovery", candidateFingerprint="old", confirmed={"S1": 1, "S2": 2, "S3": 0}),
-                        review("c1", "confirmation"), review("c2", "ledger", ledgerCheck="PASS")],
-            "openFindings": {"S1": 0, "S2": 0, "S3": 1}, "limitations": []}
+def evidence(root: Path, catch: dict | None = None, rulings: dict | None = None) -> dict:
+    """Write evidence files for a synthetic page and return the lead's meta."""
+    mc.assurance_dir = lambda module: root / module  # type: ignore[assignment]
+    mc.layer_fingerprints = lambda module, daf: {"writeup": "a", "rashiEn": "b"}  # type: ignore[assignment]
+    mc.ledger_check = lambda module, daf, ledger: []  # type: ignore[assignment]
+    ev = mc.evidence_dir("demo", "2a")
+    ev.mkdir(parents=True, exist_ok=True)
+    catch = catch or {}
+    for rid, rng in (("d1", 2), ("c1", 2), ("c2", 3)):
+        _, key = mc.seed_packet(packet(), rng)
+        n = catch.get(rid, len(key["seeds"]) - 1)
+        findings = {"reviewId": rid, "pageReading": "x", "findings": [
+            {"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted"} for i, seed in enumerate(key["seeds"][:n])]}
+        findings["findings"].append({"id": "R1", "severity": "S3", "paths": ["sugyot[0].display.title"], "problem": "minor"})
+        if rid == "d1":
+            findings["findings"].append({"id": "R2", "severity": "S2", "paths": ["sugyot[0].argumentFlow[1].text"], "problem": "real"})
+        mc._dump(key, str(ev / f"{rid}.key.json"))
+        mc._dump(findings, str(ev / f"{rid}.findings.json"))
+    mc._dump({"reviewId": "b1", "pageReading": "x", "findings": []}, str(ev / "b1.findings.json"))
+    mc._dump({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "claims": [{"claim": "c"}]}]}]}, str(mc.ledger_path("demo", "2a")))
+    adj = {"reviews": {"d1": {"R2": {"verdict": "CONFIRMED", "severity": "S2", "reason": "The bottom line is not on the page."}}}}
+    for rid, rows in (rulings or {}).items():
+        adj["reviews"].setdefault(rid, {}).update(rows)
+    mc._dump(adj, str(ev / "adjudication.json"))
+    return {"reviews": [
+        {"reviewId": "d1", "contextId": "a-d1", "role": "discovery", "candidateFingerprint": "old"},
+        {"reviewId": "c1", "contextId": "a-c1", "role": "confirmation"},
+        {"reviewId": "c2", "contextId": "a-c2", "role": "confirmation"},
+        {"reviewId": "l1", "contextId": "a-l1", "role": "ledger"},
+        {"reviewId": "b1", "contextId": "a-b1", "role": "blind-recheck"},
+    ], "limitations": []}
 
 
 def test_record() -> None:
-    rec = record()
-    check(mc.validate_record("demo", rec, live=False)[0] == "MEASURED", "two clean valid reviews and a ledger measure the page")
-    r = copy.deepcopy(rec)
-    r["reviews"][2]["seeds"] = {"planted": 0, "caught": 0}
-    check(mc.measured_numbers(r)["cleanReviewsOfFinalCandidate"] == 1, "an unseeded ledger does not count as a measured clean review")
-    r = copy.deepcopy(rec)
-    r["reviews"] = r["reviews"][:2]
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "one clean review is not enough")
-    r = copy.deepcopy(rec)
-    r["reviews"][1]["seeds"]["caught"] = 5
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "a review that missed planted errors does not count")
-    r = copy.deepcopy(rec)
-    r["reviews"][1]["candidateFingerprint"] = "old"
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "a clean review of an earlier version does not count")
-    r = copy.deepcopy(rec)
-    r["reviews"][1]["confirmed"]["S2"] = 1
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "a confirmed S2 blocks")
-    r = copy.deepcopy(rec)
-    r["reviews"][2]["contextId"] = "c1"
-    check(mc.validate_record("demo", r, live=False)[0] == "INVALID", "two reviews may not share a context")
-    r = copy.deepcopy(rec)
-    r["reviews"].append({"reviewId": "b1", "contextId": "b1", "role": "blind-recheck", "candidateFingerprint": rec["candidateFingerprint"],
-                         "seeds": {"planted": 0, "caught": 0}, "confirmed": {"S1": 1, "S2": 0, "S3": 0}})
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "a blind recheck that confirms an S1 reopens the page")
-    r = copy.deepcopy(rec)
-    r["openFindings"]["S2"] = 1
-    check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "an open S2 blocks")
-    r = copy.deepcopy(rec)
-    r["candidateFingerprint"] = "tampered"
-    check(mc.validate_record("demo", r, live=False)[0] == "INVALID", "fingerprint must be the digest of the layers")
-    nums = mc.measured_numbers(rec)
-    check(nums["seedsPlanted"] == 30 and nums["cleanReviewsOfFinalCandidate"] == 2, "published numbers count plants and clean reviews")
-    check(0 < nums["chancePlantedStyleErrorSurvivesAllCleanReviews"] < 0.2, "published survival bound is computed")
-    check(abs(mc.wilson_lower(87, 90) - 0.92) < 0.02, "one-sided lower bound")
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def state(rec):
+                return mc.validate_record("demo", rec, live=False)[0]
+
+            meta = evidence(root)
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and state(rec) == "MEASURED", "two clean valid reviews and a passing ledger measure the page")
+            check(rec["reviews"][0]["confirmed"] == {"S1": 0, "S2": 1, "S3": 1}, "confirmed counts come from the findings and the lead rulings")
+            check(rec["reviews"][1]["seeds"] == {"planted": 10, "caught": 9}, "seed counts come from the key and the findings")
+            nums = mc.measured_numbers(rec)
+            check(nums["seedsPlanted"] == 30 and nums["cleanReviewsOfFinalCandidate"] == 2, "published numbers count plants and valid clean reviews")
+            check(0 < nums["chancePlantedStyleErrorSurvivesAllCleanReviews"] < 0.2, "published survival bound is computed")
+
+            r = copy.deepcopy(rec)
+            r["reviews"][1]["seeds"]["caught"] = 10
+            check(state(r) == "INVALID", "a typed seed count that the evidence does not give is refused")
+            r = copy.deepcopy(rec)
+            r["reviews"][0]["confirmed"]["S2"] = 0
+            check(state(r) == "INVALID", "a typed confirmed count that the evidence does not give is refused")
+            r = copy.deepcopy(rec)
+            r["reviews"].append({"reviewId": "ghost", "contextId": "g", "role": "confirmation", "candidateFingerprint": rec["candidateFingerprint"],
+                                 "seeds": {"planted": 10, "caught": 10}, "confirmed": {"S1": 0, "S2": 0, "S3": 0}, "evidence": {}})
+            check(state(r) == "INVALID", "a review with no findings file is refused")
+            r = copy.deepcopy(rec)
+            r["reviews"][2]["contextId"] = "a-c1"
+            check(state(r) == "INVALID", "two reviews may not share a context")
+            r = copy.deepcopy(rec)
+            r["candidateFingerprint"] = "tampered"
+            check(state(r) == "INVALID", "fingerprint must be the digest of the layers")
+            r = copy.deepcopy(rec)
+            r["reviews"] = [x for x in r["reviews"] if x["reviewId"] != "c2"]
+            check(state(r) == "INCOMPLETE", "one clean review is not enough")
+            r = copy.deepcopy(rec)
+            r["reviews"][1]["candidateFingerprint"] = "old"
+            check(state(r) == "INCOMPLETE", "a clean review of an earlier version does not count")
+            r = copy.deepcopy(rec)
+            r["reviews"] = [x for x in r["reviews"] if x["role"] != "ledger"]
+            check(state(r) == "INCOMPLETE", "no ledger, no measurement")
+            r = copy.deepcopy(rec)
+            r["openFindings"]["S2"] = 1
+            check(state(r) == "INCOMPLETE", "an open S2 blocks")
+            r = copy.deepcopy(rec)
+            for i, x in enumerate(r["reviews"]):
+                x["candidateFingerprint"] = x["candidateFingerprint"] if i else "v0"
+            r["reviews"][1]["candidateFingerprint"] = "v1"
+            check(state(r) == "INCOMPLETE", "sanity: moved review leaves one clean review")
+            mc._dump({"reviews": {}}, str(mc.evidence_dir("demo", "2a") / "adjudication.json"))
+            check(state(rec) == "INVALID", "changing the lead rulings after the record was assembled is refused")
+
+            meta = evidence(root, catch={"c1": 5})
+            rec, _ = mc.build_record("demo", "2a", meta)
+            check(state(rec) == "INCOMPLETE", "a review that missed planted errors does not count")
+            check(mc.measured_numbers(rec)["cleanReviewsOfFinalCandidate"] == 1, "a reviewer who failed the planted-error test is not a clean review")
+
+            ev = mc.evidence_dir("demo", "2a")
+            meta = evidence(root)
+            f = mc._load(str(ev / "c1.findings.json"))
+            f["findings"].append({"id": "R9", "severity": "S1", "paths": ["sugyot[0].argumentFlow[1].text"], "problem": "real"})
+            mc._dump(f, str(ev / "c1.findings.json"))
+            _, problems = mc.build_record("demo", "2a", meta)
+            check(any("no lead ruling" in x for x in problems), "a reviewer S1 that is not a planted error needs a written ruling")
+            meta = evidence(root, rulings={"c1": {"R9": {"verdict": "CONFIRMED", "reason": "The page does say two things here."}}})
+            mc._dump(f, str(ev / "c1.findings.json"))
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and state(rec) == "INCOMPLETE", "a confirmed S1 on the final page blocks")
+            meta = evidence(root, rulings={"c1": {"R9": {"verdict": "REJECTED", "reason": "short"}}})
+            mc._dump(f, str(ev / "c1.findings.json"))
+            check(any("reason" in x for x in mc.build_record("demo", "2a", meta)[1]), "a ruling needs a real reason")
+
+            meta = evidence(root)
+            key = mc._load(str(ev / "c1.key.json"))
+            catch_all = {"reviewId": "c1", "pageReading": "x", "findings": [
+                {"id": "F1", "severity": "S1", "paths": [s["paths"][0] for s in key["seeds"]], "problem": "everything is wrong"}]}
+            check(mc.score_seeds(key, catch_all)["caught"] == 0 and mc.score_seeds(key, catch_all)["catchAllFindingIds"] == ["F1"],
+                  "one finding spread over every planted error catches none")
+            check(abs(mc.wilson_lower(87, 90) - 0.92) < 0.02, "one-sided lower bound")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
+def test_stock_ledger() -> None:
+    def topic(n_quotes: int, n_claims: int) -> dict:
+        return {"topics": [{"sugyaId": "t1", "entries": [
+            {"path": f"f{i}", "claims": [{"claim": f"claim number {i % n_claims}", "hebrew": {"src": "g", "lines": 1, "quote": "מלה " + "א" * (1 + i % n_quotes)}}]}
+            for i in range(20)]}]}
+
+    check(mc._stock_problems(topic(20, 20)) == [], "a ledger with its own quote and claim per field passes")
+    check(any("same quote" in x for x in mc._stock_problems(topic(1, 20))), "one quote for every field is a stock answer")
+    check(any("same claim text" in x for x in mc._stock_problems(topic(20, 1))), "one claim text for every field is a stock answer")
+    notes = {"topics": [{"sugyaId": "t1", "entries": [{"path": f"m{i}", "class": "METADATA", "note": "stock note twelve chars"} for i in range(6)]}]}
+    check(any("metadata note" in x for x in mc._stock_problems(notes)), "one note for every metadata field is a stock answer")
 
 
 def test_lints() -> None:
@@ -195,6 +274,6 @@ def test_live_smoke() -> None:
 
 
 if __name__ == "__main__":
-    for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_lints, test_live_smoke):
+    for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")
