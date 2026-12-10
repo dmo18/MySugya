@@ -1,0 +1,169 @@
+{
+ "daf": "10b",
+ "myReadingOfThePage": "Lines 1-2 finish the objection begun on 10a (introduced there by 'eitivei Abaye'): one cannot say Rabbi Yehuda obligates the festival sukka only rabbinically, because for ma'aser that would lead a person to separate from obligated produce for exempt produce and the reverse. Lines 2-6: 'Rather, Abaye said': in the seven all agree it (feminine, the chamber) is obligated; they differ about the rest of the year, the Rabbis decreeing the rest of the year on account of the seven and Rabbi Yehuda not decreeing. Rashi: the seven are the days of separation, Rabbi Yehuda agrees then 'like the sukka', and for Rabbi Yehuda the chamber nevertheless had a mezuza all year so that all who know it treat it as a full dwelling and not say the priest is confined in a prison during the seven days. Lines 6-7: Rava said to him, but it teaches 'the festival sukka on the festival'; Rashi: and the Rabbis exempt, so in the seven too someone exempts. Lines 7-9: 'Rather, Rava said': the rest of the year all agree it is exempt; they differ in the seven; the sukka has its own reason and the chamber its own reason. Rashi: the dispute is in both chamber and sukka, and whoever exempts in one obligates in the other, the positions are switched. Lines 10-13: sukka: Rabbi Yehuda follows his view that a sukka needs to be a permanent dwelling and so it is obligated in mezuza; the Rabbis follow theirs that it needs to be a temporary dwelling and so it is not. Rashi: Rabbi Yehuda said so in Sukka 7b and validated a sukka above twenty amot, which can only be built with permanent walls, so it counts as a house for mezuza too. Lines 13-18 (first word): chamber: the Rabbis hold a dwelling against one's will is called a dwelling; Rabbi Yehuda holds it is not, and it was the Rabbis who instituted (the mezuza) for it so that people not say the High Priest is confined in a prison house; 'ha-asurin' is the first word of line 18. Lines 18-19: a new unit opens, 'who taught that which the Rabbis taught: All', and the amud ends on that single word; the baraita and its discussion are on 11a. Natural boundaries: one unit for lines 1-17 plus the first word of 18, and a new unit from 'man tana' on line 18. No verse is cited on this amud and nothing is decided as halacha.",
+ "counts": {
+  "authoredFieldsChecked": 60,
+  "rashiEntriesChecked": 21,
+  "segmentsChecked": 8
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "sourceRef",
+   "path": "sugyot[0].argumentFlow[0,2,4].sourceRefs and sugyot[1].argumentFlow[0].sourceRefs[0]",
+   "severity": "B",
+   "checklistItem": 11,
+   "confidence": "high",
+   "quote": "step-01: lineId yoma-010b-l02, vilnaLine 2, 'Concern concludes before Abaye's proposal begins'; step-03: lineId yoma-010b-l07, vilnaLine 7, 'The cited wording completes the objection'; step-05: lineId yoma-010b-l13, vilnaLine 13, 'The Rabbis' conclusion: not obligated in mezuza'; s02 step-01: lineId yoma-010b-l18, vilnaLine 18, 'The completing word of the prior phrase, a prison house, physically opens this line'",
+   "hebrewEvidence": "Vilna l2 'ומן הפטור על החיוב' is inside segment yoma-010b-l01; Vilna l7 'קתני' is inside segment yoma-010b-l06 (segment l07 is 'אלא אמר רבא...'); Vilna l13 'עראי בעינן ולא מיחייבא במזוזה' is inside segment yoma-010b-l10 (segment l13 is 'ולשכה טעמא לחוד...'); Vilna l18 'האסורין' is inside segment yoma-010b-l13 (segment l18 is only 'מאן תנא להא דתנו רבנן').",
+   "problem": "In four sourceRefs the vilnaLine is right but the lineId names the NEXT segment, because a segment's tail spills onto the Vilna line where the next segment starts. If the app highlights by lineId, it will highlight Abaye's answer for the tithe concern, Rava's answer for Rava's objection, the chamber reason for the Rabbis' sukka conclusion, and the 'who is the tanna' question for the word 'ha-asurin'.",
+   "suggestedFix": "Keep the vilnaLine values; change lineId to yoma-010b-l01 (s01 step-01 ref 2), yoma-010b-l06 (step-03 ref 2), yoma-010b-l10 (step-05 ref 4), yoma-010b-l13 (s02 step-01 ref 1)."
+  },
+  {
+   "id": "F2",
+   "layer": "authored",
+   "path": "sugyot[0].argumentFlow[0].speaker",
+   "severity": "B",
+   "checklistItem": 6,
+   "confidence": "medium",
+   "quote": "\"speaker\": \"Gemara\" (step-01, 'The amud opens with the end of an objection')",
+   "hebrewEvidence": "10a l45-48 (previousDafTail): 'איתיביה אביי ... איתיביה אביי סוכת החג בחג ... וכי תימא מדרבנן ... אלא מעשר מי איכא למימר מדרבנן דילמא' continuing 10b l1-2 'אתי לאפרושי מן החיוב על הפטור ומן הפטור על החיוב'",
+   "problem": "Line 1 is the tail of the objection introduced by 'איתיביה אביי' on 10a, so the speaker is Abaye, not the anonymous Gemara. The write-up's own prerequisiteKnowledge calls it 'Abaye's challenge', so the fields disagree with each other. (It is possible to read the 'וכי תימא' rebuttal as the stam's expansion of Abaye's objection, hence medium.)",
+   "suggestedFix": "speaker: \"Abaye\" (or 'Abaye (objection continued from 10a)')."
+  },
+  {
+   "id": "F3",
+   "layer": "authored",
+   "path": "sugyot[0].argumentFlow[4].speaker and [5].speaker versus takeaway/quizSeeds[1]/title",
+   "severity": "C",
+   "checklistItem": 6,
+   "confidence": "medium",
+   "quote": "step-05 and step-06 \"speaker\": \"Gemara\"; but quizSeeds[1]: 'What are the two separate reasons Rava gives', takeaway: 'Rava gives the sukka and the chamber separate reasons', title: 'Rava's two separate reasons'",
+   "hebrewEvidence": "l7-10: 'אלא אמר רבא ... כי פליגי בשבעה וסוכה טעמא לחוד ולשכה טעמא לחוד סוכה טעמא לחוד רבי יהודה לטעמיה...' (no change of speaker is marked)",
+   "problem": "The write-up is inconsistent about the layer of lines 10-17: the flow steps label the elaboration as the anonymous Gemara while every prose field credits Rava. The Hebrew marks no new speaker after 'אמר רבא'; the displayed Steinsaltz English inserts 'The Gemara explains'. Pick one and use it throughout.",
+   "suggestedFix": "Either set speaker to \"Rava\" in steps 05 and 06, or keep \"Gemara\" and word the prose as 'the Gemara spells out the two reasons Rava named'."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "path": "rashi-yoma-010b-020",
+   "severity": "C",
+   "checklistItem": null,
+   "confidence": "high",
+   "quote": "therefore it is also considered a significant house regarding mezuza.",
+   "hebrewEvidence": "Rashi: 'הלכך בית חשיבא נמי לענין מזוזה'",
+   "problem": "'חשיבא' here is the verb 'is reckoned/counts as'; the English translates it twice ('considered' and 'significant') and so adds an adjective Rashi does not use. Rashi says only that it counts as a house for mezuza too.",
+   "suggestedFix": "therefore it counts as a house for the matter of mezuza as well."
+  },
+  {
+   "id": "F5",
+   "layer": "segmentEn",
+   "path": "segment yoma-010b-l02 (en, editorial plain text)",
+   "severity": "C",
+   "checklistItem": 2,
+   "confidence": "medium",
+   "quote": "and Rabbi Yehuda holds: We do not issue that decree, and there is no obligation to affix a mezuza to the chamber the rest of the year.",
+   "hebrewEvidence": "Rashi lines 006-010 shown under the same segment: 'ור' יהודה סבר לא גזרינן אלא לשכת פרהדרין בשאר ימות השנה היה לה מזוזה כדי שתהא מוחזקת לכל יודעיה כבית דירה גמורה שלא יאמרו על הכהן בשבעת ימי הפרישה בבית האסורין חבוש'",
+   "problem": "The displayed English's editorial ending ('no obligation ... the rest of the year') sits directly above Rashi, who says that for Rabbi Yehuda the chamber DID have a mezuza the rest of the year, only not through the seven-day decree but so that it be known as a full dwelling and people not say the priest is jailed. A learner sees two statements that look contradictory. The authored fields report only 'Rabbi Yehuda does not decree', which is true to the Gemara but leaves this Rashi point out everywhere.",
+   "suggestedFix": "Leave Sefaria's text; add to step-02 (and shortSummary): 'Rashi: for Rabbi Yehuda the chamber still had a mezuza the rest of the year, not by that decree but so that all who know it take it for a full dwelling and not say the priest is confined in a prison house during the seven days.'"
+  },
+  {
+   "id": "F6",
+   "layer": "authored",
+   "path": "sugyot[0].argumentFlow[5].sourceRefs[4].note and sugyot[0].lineRange",
+   "severity": "C",
+   "checklistItem": 9,
+   "confidence": "high",
+   "quote": "vilnaLine 17, note: \"The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in a prison house'\"; lineRange endVilnaLine 17",
+   "hebrewEvidence": "l17 'שלא יאמרו כהן גדול חבוש בבית' / l18 'האסורין מאן תנא להא דתנו רבנן'",
+   "problem": "Line 17 ends at 'בבית'; the word 'האסורין' that completes 'prison house' is the first word of line 18, which belongs to sugya 2's range. Sugya 1 therefore quotes a word outside its own lineRange (sugya 2 does acknowledge this). Unavoidable with whole-line ranges, but the note should say so.",
+   "suggestedFix": "Note: \"'so that they should not say the High Priest is imprisoned in the house of' (the phrase's last word, ha-asurin, opens line 18)\"."
+  },
+  {
+   "id": "F7",
+   "layer": "segmentEn",
+   "path": "segment yoma-010b-l19",
+   "severity": "C",
+   "checklistItem": null,
+   "confidence": "high",
+   "quote": "\"en\": \"\", \"en_lit\": \"\" (sefaria_ref Yoma.11a.1)",
+   "hebrewEvidence": "l19 'כל' (first word of 'כל השערים שהיו שם לא היה להם מזוזה', 11a l1)",
+   "problem": "The last Hebrew word on the amud is shown with no English at all, although the write-up repeatedly tells the learner it means 'All'. A blank English cell under a Hebrew word looks like a rendering fault.",
+   "suggestedFix": "Show 'All' (marked as the first word of the baraita that continues on 11a)."
+  },
+  {
+   "id": "F8",
+   "layer": "authored",
+   "path": "sugyot[1].misconceptions[1]",
+   "severity": "C",
+   "checklistItem": 12,
+   "confidence": "medium",
+   "quote": "An anonymous baraita's tanna is left permanently unidentified once the daf ends mid-question. / The Gemara's question and the baraita's quotation simply continue beyond this daf; nothing here suggests the inquiry is abandoned.",
+   "hebrewEvidence": "l18-19 'מאן תנא להא דתנו רבנן כל'",
+   "problem": "This is not a learner error about anything the lines say; it is an invented error about page layout, and the correction is an argument from silence. It adds nothing from the page.",
+   "suggestedFix": "Drop this pair (the first misconception pair already covers the only real point)."
+  },
+  {
+   "id": "F9",
+   "layer": "authored",
+   "path": "sugyot[1].quizSeeds[1]",
+   "severity": "C",
+   "checklistItem": 12,
+   "confidence": "medium",
+   "quote": "What does line 18 do before it opens the new attribution question? / It supplies the word completing the previous sugya's phrase, finishing 'a prison house' with 'the prisoners.'",
+   "hebrewEvidence": "l18 'האסורין מאן תנא להא דתנו רבנן'",
+   "problem": "Factually correct, but it tests the Vilna line break, not any content or distinction of the sugya.",
+   "suggestedFix": "Drop, or replace with: 'Whose teaching does the Gemara begin to ask about at the end of 10b?' / 'A baraita introduced by tanu rabbanan; only its first word, All, is on 10b.'"
+  },
+  {
+   "id": "F10",
+   "layer": "authored",
+   "path": "sugyot[1].difficulty",
+   "severity": "C",
+   "checklistItem": 12,
+   "confidence": "medium",
+   "quote": "\"difficulty\": \"intermediate\"",
+   "hebrewEvidence": "l18-19 'מאן תנא להא דתנו רבנן כל' (six words, no argument)",
+   "problem": "A two-line transition with no reasoning is labelled the same difficulty as the Abaye/Rava sugya.",
+   "suggestedFix": "Use the lowest difficulty value the schema allows."
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "path": "sugyot[1].lineRange",
+   "severity": "C",
+   "checklistItem": null,
+   "confidence": "medium",
+   "quote": "\"startVilnaLine\": 18, \"endVilnaLine\": 19",
+   "hebrewEvidence": "l18 'האסורין מאן תנא להא דתנו רבנן', l19 'כל'; 11a l1-3 'כל השערים שהיו שם לא היה להם מזוזה חוץ משער ניקנור ... לימא רבנן היא ולא ר' יהודה'",
+   "problem": "The boundary itself is right (a new topic does begin at 'מאן תנא' on line 18, and ranges cover lines 1-19 with no gap or overlap). But the result is a full sugya record whose entire content is six words; all its learning fields can only repeat 'the question is opened and continues on 11a'. Not an accuracy error, a structural observation for the owner.",
+   "suggestedFix": "No change required for accuracy; consider presenting lines 18-19 as a short 'continues on 11a' stub."
+  },
+  {
+   "id": "F12",
+   "layer": "authored",
+   "path": "glossary[2].he",
+   "severity": "C",
+   "checklistItem": null,
+   "confidence": "medium",
+   "quote": "תָּנוּ רַבָּנָן",
+   "hebrewEvidence": "segment yoma-010b-l18: 'דְּתָנוּ רַבָּנַן'",
+   "problem": "Glossary vocalizes the last syllable with a qamats; the page's own pointed text (and the usual form) has patach: רַבָּנַן.",
+   "suggestedFix": "תָּנוּ רַבָּנַן"
+  },
+  {
+   "id": "F13",
+   "layer": "authored",
+   "path": "glossary[1].he and .translit",
+   "severity": "C",
+   "checklistItem": null,
+   "confidence": "medium",
+   "quote": "דִּירָה בְּעַל כָּרְחָהּ / Dira B'al Korcha",
+   "hebrewEvidence": "segment yoma-010b-l13: 'דִּירָה בְּעַל כׇּרְחָהּ'",
+   "problem": "Minor: the page points the kaf with qamats qatan (כׇּ) while the glossary uses a plain qamats; the transliteration 'B'al' drops the vowel of בְּעַל and can be misread as 'ba'al', and the final he is dropped.",
+   "suggestedFix": "דִּירָה בְּעַל כׇּרְחָהּ / Dira Be'al Korchah"
+  }
+ ],
+ "cleanAreas": "No severity A error found. Compared against the Hebrew and found accurate: the daf summary; all sugya 1 display and learning strings (Abaye's and Rava's positions, the direction of Rava's objection, 'exempt the rest of the year', the two separate reasons, who holds which side for sukka and for chamber, the rabbinic enactment and its prison reason); every place a detail is credited to Rashi (seven days of separation, the Rabbis exempt so someone exempts in the seven, both chamber and sukka) is really in Rashi; both sugya 1 quiz answers and both misconception pairs; finalRuling null on both sugyot is correct (nothing is decided); step types and order in both flows, with no real move missing or invented; prerequisiteKnowledge matches the 10a tail and is labelled as background; sugya 2's statements about what is and is not on 10b, including 'ha-asurin' opening line 18. Rashi English lines 001-019 and 021 are faithful (021 is an honest note, not a translation); Rashi links all sit under the segment whose words they explain, including the three boundary lines linked to two segments. Segments l01, l06, l07, l10, l13, l18 English and all en_lit extracts match their Hebrew; no enCorrected segments on this page. lineRanges cover lines 1-19 without gap or overlap.",
+ "notChecked": "I could not check from the packet whether the Rashi set is complete against the printed Vilna page (for example whether a comment on the chamber reason or on 'man tana' is missing), nor the exact Vilna wording of Rashi (for example 'גבוה' versus 'גבוהה מעשרים אמה'), nor the Sukka 7b cross-reference beyond my own recollection that it is right. Visual rendering in the app was not part of this packet. tosafot arrays are empty and were not assessed. topicTags and visualizableElements were checked only for consistency with the lines."
+}

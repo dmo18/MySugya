@@ -111,6 +111,8 @@ This section governs learning-enrichment meaning. It is separate from source pro
 
 A record is semantically trusted only when the live registry computes it as `CERTIFIED`. The stored label is insufficient by itself. Certification requires both the exact live `sourceFingerprint` and `semanticFingerprint`, a source-first first pass, and an independent source-first second pass with a different review id and `CONFIRMED` verdict.
 
+Certificates issued by a run the owner does not trust (see `scripts/semantic_trust_policy.json`; for Yoma only `rv3` review ids are trusted) compute as `CERTIFIED_LEGACY_UNTRUSTED`, never as `CERTIFIED`, and need a fresh source-first review.
+
 Missing records are `UNCERTIFIED`. A changed source, boundary, line map, Sefaria mapping, daf summary, or authored semantic field makes a prior certificate `STALE` automatically.
 
 ### Current Yoma bootstrap state

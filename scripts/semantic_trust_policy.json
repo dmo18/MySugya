@@ -1,0 +1,12 @@
+{
+ "_comment": "Owner trust policy for semantic certificates. A module listed here counts a certificate as CERTIFIED in status, the campaign queue and --strict only when its firstPass, secondPass and finalAudit review ids all start with a trusted prefix. Everything else reports as CERTIFIED_LEGACY_UNTRUSTED: its fingerprints still bind for the ratchet, but it is not trusted and must be re-reviewed from the source. Add a prefix only by owner decision.",
+ "modules": {
+  "yoma": {
+   "trustedReviewIdPrefixes": [
+    "rv3"
+   ],
+   "ownerDecision": "2026-11-19: assume nothing is certified; every daf from 2a is re-validated from the Hebrew. Certificates from earlier runs (11a to 18a) are not trusted.",
+   "reference": "docs/PLAN.md, section Owner redirect"
+  }
+ }
+}
