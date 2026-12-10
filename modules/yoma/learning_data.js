@@ -6695,7 +6695,7 @@ const DAF_CONTENT = {
         daf: "3b",
         vilnaLine: 49,
         he: "לטומאת",
-        en: "'Concerning the impurity of' - the comment breaks off here at the end of the amud and continues on the next amud.",
+        en: "'Concerning the impurity of' - the printed catchword: the first word of Rashi on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
