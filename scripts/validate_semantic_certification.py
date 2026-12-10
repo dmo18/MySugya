@@ -380,6 +380,104 @@ def changed_semantic_sugyot(module: str, base: str, migration_kinds: set[str] | 
     return changed
 
 
+def active_manifest(base: str, name: str) -> Dict[str, Any] | None:
+    """A manifest file that this branch added or changed relative to base.
+
+    A manifest left on main by an earlier pull request is identical at base
+    and head and must not keep authorizing anything."""
+    path = sc.REPO / name
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if not isinstance(data, dict) or data == load_json_at(base, name):
+        return None
+    return data
+
+
+def declared_structure_change(base: str) -> Dict[str, Any] | None:
+    """The sugyaStructure block of this branch's semantic repair manifest, if any."""
+    data = active_manifest(base, ".semantic-repair-manifest.json")
+    block = data.get("sugyaStructure") if data else None
+    if not isinstance(block, dict):
+        return None
+    return {"module": data.get("module"), "daf": data.get("daf"),
+            "removed": set(block.get("removedSugyaIds") or [])}
+
+
+def authorized_certification_dafs(module: str, base: str) -> set[str]:
+    """The daf this pull request declares it is certifying or repairing."""
+    out: set[str] = set()
+    semantic = active_manifest(base, ".semantic-repair-manifest.json")
+    if semantic and semantic.get("module") == module and isinstance(semantic.get("daf"), str):
+        out.add(semantic["daf"])
+    worker = active_manifest(base, ".worker-manifest.json")
+    if worker and worker.get("module") == module:
+        out.update(t for t in (worker.get("targets") or []) if isinstance(t, str))
+    return out
+
+
+def undeclared_certification_failures(module: str, base: str, base_reg: Any, registry: Dict[str, Any],
+                                      details: Dict[str, Dict[str, Any]]) -> list[str]:
+    """Process review C3 (self-attested certificates), cheap floor only.
+
+    A certificate that is new or rewritten in this pull request and computes
+    as CERTIFIED must belong to a daf the pull request declares in its own
+    manifest. This stops certificates for many pages (or for a page the pull
+    request says nothing about) from riding along with every gate green. It
+    does NOT prove that a review took place; nothing in this repository can.
+    """
+    old_records = (base_reg.get("records") or {}) if isinstance(base_reg, dict) else {}
+    allowed = authorized_certification_dafs(module, base)
+    stray: Dict[str, list[str]] = {}
+    for sid, record in (registry.get("records") or {}).items():
+        if record == old_records.get(sid):
+            continue
+        d = details.get(sid) or {}
+        if d.get("state") == "CERTIFIED" and d.get("daf") not in allowed:
+            stray.setdefault(str(d.get("daf")), []).append(sid)
+    if not stray:
+        return []
+    listing = "; ".join(f"{daf}: {len(ids)}" for daf, ids in sorted(stray.items()))
+    return [
+        "new or rewritten certificates compute as CERTIFIED on pages this pull request does not declare "
+        f"({listing}). A pull request may certify only the daf named in its own semantic repair manifest "
+        f"(or worker manifest targets); declared here: {sorted(allowed) or 'none'}"
+    ]
+
+
+def removed_sugya_failures(module: str, base: str, sid: str, current: Dict[str, Any], registry: Dict[str, Any]) -> list[str]:
+    """A sugya may leave the corpus only through a declared topic structure
+    change on its own daf, with its registry record retired and every topic
+    that remains on that daf freshly CERTIFIED in the same pull request
+    (process review R1-02). semantic_repair_scope_v2.py proves separately
+    that the source text is unchanged."""
+    declared = declared_structure_change(base)
+    old = base_sugya_map(module, base).get(sid)
+    old_daf = old[0] if old else None
+    if not (declared and declared["module"] == module and sid in declared["removed"] and declared["daf"] == old_daf):
+        return [
+            f"{sid}: sugya removed without a declared topic structure change; use "
+            "make_semantic_repair_manifest.py --structure-change (docs/operator-recipes.md)"
+        ]
+    out: list[str] = []
+    if sid in (registry.get("records") or {}):
+        out.append(f"{sid}: removed from the corpus but its registry record remains; run semantic_review_state.py retire --sugya {sid}")
+    remaining = [(s, v) for s, v in current.items() if v[0] == old_daf]
+    if not remaining:
+        out.append(f"{sid}: removing it would leave {old_daf} with no topic")
+    for other, (daf, doc, sugya) in remaining:
+        effective, problems = certificate_status(module, daf, doc, sugya, registry["records"].get(other))
+        if effective != "CERTIFIED":
+            out.append(
+                f"{other}: the topic set of {daf} changed, so every topic on it must carry a fresh certificate, "
+                f"but this one is {effective} ({'; '.join(problems)})"
+            )
+    return out
+
+
 def print_status(module: str) -> tuple[Dict[str, int], Dict[str, Dict[str, Any]]]:
     counts, details = corpus_status(module)
     total = sum(v for k, v in counts.items() if k != "ORPHANED_RECORD")
@@ -451,8 +549,21 @@ def main() -> None:
         current = load_corpus(args.module)
         for sid, why in changed:
             if sid not in current:
-                failures.append(f"{sid}: {why}; semantic deletion requires an explicit certified replacement/removal process")
+                failures.extend(removed_sugya_failures(args.module, args.base, sid, current, registry))
                 continue
+            if why == "sugya added":
+                # A new topic changes how its page is divided, so the whole
+                # page is re-certified, not only the new topic.
+                for other, (o_daf, o_doc, o_sugya) in current.items():
+                    if o_daf != current[sid][0] or other == sid:
+                        continue
+                    o_state, o_problems = certificate_status(args.module, o_daf, o_doc, o_sugya, registry["records"].get(other))
+                    message = (
+                        f"{other}: the topic set of {o_daf} changed, so every topic on it must carry a fresh "
+                        f"certificate, but this one is {o_state} ({'; '.join(o_problems)})"
+                    )
+                    if o_state != "CERTIFIED" and message not in failures:
+                        failures.append(message)
             daf, doc, sugya = current[sid]
             effective, problems = certificate_status(
                 args.module, daf, doc, sugya, registry["records"].get(sid)
@@ -466,6 +577,8 @@ def main() -> None:
         # A base CERTIFIED record must not be weakened even if no learning
         # payload changed, for example by deleting only its registry entry.
         base_reg = load_json_at(args.base, f"docs/reports/data/{args.module}-semantic-certifications.json")
+        if not migration_kinds:
+            failures.extend(undeclared_certification_failures(args.module, args.base, base_reg, registry, details))
         if isinstance(base_reg, dict):
             current_corpus = load_corpus(args.module)
             for sid, old_record in (base_reg.get("records") or {}).items():

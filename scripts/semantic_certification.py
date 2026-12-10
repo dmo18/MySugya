@@ -458,6 +458,25 @@ def load_corpus(module: str) -> Dict[str, Tuple[str, Dict[str, Any], Dict[str, A
     return out
 
 
+def line_range_defect(module: str, daf: str, sugya: Dict[str, Any]) -> str | None:
+    """Describe a lineRange that runs past the end of the raw page, or None.
+
+    A range past the page end is a real boundary defect in the write-up. It
+    must be reviewable (so a first pass can record REPAIR_REQUIRED on the
+    page as found) and it must never be certifiable. See R1-01 in
+    docs/reports/process-review-2026-12-10.md.
+    """
+    raw_path = raw_dir(module) / f"{daf}.json"
+    if not raw_path.exists():
+        return None
+    lines = json.loads(raw_path.read_text(encoding="utf-8")).get("lines") or []
+    lr = sugya.get("lineRange") or {}
+    start, end = lr.get("startVilnaLine"), lr.get("endVilnaLine")
+    if isinstance(start, int) and isinstance(end, int) and 1 <= start <= end and end > len(lines):
+        return f"{sugya.get('id')}: lineRange {start}-{end} exceeds raw {daf} line count {len(lines)}"
+    return None
+
+
 def source_payload(module: str, daf: str, sugya: Dict[str, Any]) -> Dict[str, Any]:
     raw_path = raw_dir(module) / f"{daf}.json"
     if not raw_path.exists():
@@ -469,19 +488,25 @@ def source_payload(module: str, daf: str, sugya: Dict[str, Any]) -> Dict[str, An
     end = lr.get("endVilnaLine")
     if not isinstance(start, int) or not isinstance(end, int) or start < 1 or end < start:
         raise ValueError(f"{sugya.get('id')}: invalid lineRange {lr!r}")
-    if end > len(lines):
-        raise ValueError(
-            f"{sugya.get('id')}: lineRange {start}-{end} exceeds raw {daf} line count {len(lines)}"
-        )
-    return {
+    payload = {
         "module": module,
         "daf": daf,
         "sugyaId": sugya.get("id"),
         "lineRange": lr,
         "lineMap": sugya.get("lines") or [],
         "sefariaRefs": sugya.get("sefariaRefs") or [],
-        "rawHebrew": lines[start - 1 : end],
     }
+    if end > len(lines):
+        # A range past the page end is a boundary defect, not a reason to
+        # crash every tool. Hash the whole raw page with a marker (the same
+        # shape the ratchet uses in source_payload_or_invalid) so a first
+        # pass can bind REPAIR_REQUIRED to the page as found and the later
+        # range fix is a real fingerprint change. certificate_status refuses
+        # every state except REPAIR_REQUIRED and BLOCKED for such a record.
+        payload["rawHebrew"] = {"invalidRange": True, "rawLineCount": len(lines), "rawLines": lines}
+    else:
+        payload["rawHebrew"] = lines[start - 1 : end]
+    return payload
 
 
 # Daf-level keys that are never authored semantic content: identity/
@@ -990,6 +1015,13 @@ def certificate_status(module: str, daf: str, daf_doc: Dict[str, Any], sugya: Di
     current_source, current_semantic = fingerprints(module, daf, daf_doc, sugya)
     first = record.get("firstPass")
     second = record.get("secondPass")
+
+    # A lineRange past the end of the page can only ever be recorded as a
+    # defect. Any other state on such a record is invalid, so it can never
+    # compute as verified, pending or certified.
+    range_defect = line_range_defect(module, daf, sugya)
+    if range_defect and state not in {"REPAIR_REQUIRED", "BLOCKED"}:
+        return "INVALID", [f"{range_defect}; only REPAIR_REQUIRED or BLOCKED may be recorded until the range is fixed"]
 
     # Non-certified states still need enough valid state to route the autonomous
     # queue safely. Historical findings with no reviewed fingerprints are kept as

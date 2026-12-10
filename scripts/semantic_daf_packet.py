@@ -14,7 +14,7 @@ import json
 import re
 from typing import Any, Dict
 
-from semantic_certification import certificate_status, fingerprints, load_corpus, load_registry, raw_dir
+from semantic_certification import certificate_status, fingerprints, line_range_defect, load_corpus, load_registry, raw_dir
 
 
 def rashi_for_sugya(doc: Dict[str, Any], sugya: Dict[str, Any]) -> list[Dict[str, Any]]:
@@ -62,6 +62,12 @@ def build_packet(module: str, daf: str, second_pass: bool) -> Dict[str, Any]:
                 if k not in {"lines", "sefariaRefs", "review", "rashiTranslations"}
             },
         }
+        defect = line_range_defect(module, daf, sugya)
+        if defect:
+            item["boundaryDefect"] = (
+                f"{defect}. The declared range runs past the end of this page, so this record cannot be "
+                "verified as it stands: record REPAIR_REQUIRED and fix the range in the repair."
+            )
         if not second_pass and registry["records"].get(sid):
             item["existingReviewRecord"] = registry["records"][sid]
         sugyot.append(item)
