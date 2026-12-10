@@ -842,6 +842,27 @@ body::before {
 .vp-head-title { font-size: 1.15em; letter-spacing: 0.04em; }
 .vp-head-title i { display: inline-block; width: 1.4em; }
 .vp-head-amud { font-size: 0.7em; font-weight: 500; color: var(--ink-mute); }
+.vp-wording {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: -0.2em 0 0.6em;
+  font-family: var(--ff-mono);
+  font-weight: 400;
+}
+.vp-wording button {
+  font: inherit;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--rule-strong);
+  background: none;
+  color: var(--ink-mute);
+  padding: 3px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.vp-wording button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .vp-body { display: flow-root; }
 /* Rashi takes the inner margin: right on amud alef, left on amud bet. */
 .vp-rashi { float: right; }
@@ -3026,6 +3047,32 @@ html.on-landing, html.on-landing body {
   text-transform: uppercase;
   white-space: nowrap;
 }
+.sugya-unchecked {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  border: 1px solid #b45309;
+  border-radius: 8px;
+  background: rgba(180, 83, 9, 0.08);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.sugya-unchecked-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #b45309;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sugya-unchecked-text { flex: 1 1 240px; }
 .sugya-level--advanced { background: var(--accent); color: var(--bg-card, #fff); }
 .sugya-level--intro { border-style: dashed; }
 .sugya-tags {

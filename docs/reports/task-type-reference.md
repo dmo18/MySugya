@@ -42,6 +42,25 @@ Repair source-proven semantic defects recorded in the merged Yoma tail-enrichmen
   - the removed concepts field would be repaired or recreated
   - target does not become enrichment-contract clean
 
+## chapter-table-correction
+
+Correct the chapter (perek) table of a module: the PERAKIM block (chapter names, topics, start and end daf) and the per-daf `perek:` number in the daf index of modules/<module>/source_store.js, plus the regenerated learning_data.js. This is project-authored navigation metadata, not Gemara text. The scope check proves that nothing else in source_store.js changed: with the PERAKIM block and every `perek: N` number masked, the file must be byte-identical to the base. Every change must be backed by outside witnesses named in the PR (the Sefaria chapter index and the hadran lines printed on the pages). Never changes he/en text, daf topics, enrichment, Rashi, talmuddev or daftexts.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/process-review-2026-12-10.md, package.json, package-lock.json, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:offline:yoma
+- stop conditions:
+  - an entry is not backed by a source-first audit of the sugya's own lines
+  - the change would add or alter any learner-facing text instead of hiding it
+  - any learning JSON, certificate, or source file would need to change
+  - any file outside the allowed set would need to change
+
 ## deployment-verify
 
 Verify main deploy workflows and live site after a merge. Read-only: no file changes permitted at all.
