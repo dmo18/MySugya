@@ -7,9 +7,15 @@ from semantic_daf_packet import build_packet
 from semantic_self_heal import action_for, ordered_details
 
 
+# The topic count is whatever the generated coverage file says, so a declared
+# topic structure change (split or merge) does not need a test edit.
+import json as _json
+from pathlib import Path as _Path
+EXPECTED_SUGYOT = _json.loads((_Path(__file__).resolve().parent.parent / "modules/yoma/coverage.json").read_text(encoding="utf-8"))["sugyaCount"]
+
 def main() -> None:
     corpus = load_corpus("yoma")
-    assert len(corpus) == 492
+    assert len(corpus) == EXPECTED_SUGYOT
 
     packet = build_packet("yoma", "42a", False)
     assert packet["daf"] == "42a"
@@ -27,7 +33,7 @@ def main() -> None:
     )
 
     counts, _details = corpus_status("yoma")
-    assert sum(v for k, v in counts.items() if k != "ORPHANED_RECORD") == 492
+    assert sum(v for k, v in counts.items() if k != "ORPHANED_RECORD") == EXPECTED_SUGYOT
 
     # The live registry legitimately gains CERTIFIED records as the campaign
     # progresses daf by daf, so asserting a fixed snapshot count (or that any

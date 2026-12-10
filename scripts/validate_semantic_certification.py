@@ -380,6 +380,52 @@ def changed_semantic_sugyot(module: str, base: str, migration_kinds: set[str] | 
     return changed
 
 
+def declared_structure_change() -> Dict[str, Any] | None:
+    """The sugyaStructure block of this branch's semantic repair manifest, if any."""
+    path = sc.REPO / ".semantic-repair-manifest.json"
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    block = data.get("sugyaStructure") if isinstance(data, dict) else None
+    if not isinstance(block, dict):
+        return None
+    return {"module": data.get("module"), "daf": data.get("daf"),
+            "removed": set(block.get("removedSugyaIds") or [])}
+
+
+def removed_sugya_failures(module: str, base: str, sid: str, current: Dict[str, Any], registry: Dict[str, Any]) -> list[str]:
+    """A sugya may leave the corpus only through a declared topic structure
+    change on its own daf, with its registry record retired and every topic
+    that remains on that daf freshly CERTIFIED in the same pull request
+    (process review R1-02). semantic_repair_scope_v2.py proves separately
+    that the source text is unchanged."""
+    declared = declared_structure_change()
+    old = base_sugya_map(module, base).get(sid)
+    old_daf = old[0] if old else None
+    if not (declared and declared["module"] == module and sid in declared["removed"] and declared["daf"] == old_daf):
+        return [
+            f"{sid}: sugya removed without a declared topic structure change; use "
+            "make_semantic_repair_manifest.py --structure-change (docs/operator-recipes.md)"
+        ]
+    out: list[str] = []
+    if sid in (registry.get("records") or {}):
+        out.append(f"{sid}: removed from the corpus but its registry record remains; run semantic_review_state.py retire --sugya {sid}")
+    remaining = [(s, v) for s, v in current.items() if v[0] == old_daf]
+    if not remaining:
+        out.append(f"{sid}: removing it would leave {old_daf} with no topic")
+    for other, (daf, doc, sugya) in remaining:
+        effective, problems = certificate_status(module, daf, doc, sugya, registry["records"].get(other))
+        if effective != "CERTIFIED":
+            out.append(
+                f"{other}: the topic set of {daf} changed, so every topic on it must carry a fresh certificate, "
+                f"but this one is {effective} ({'; '.join(problems)})"
+            )
+    return out
+
+
 def print_status(module: str) -> tuple[Dict[str, int], Dict[str, Dict[str, Any]]]:
     counts, details = corpus_status(module)
     total = sum(v for k, v in counts.items() if k != "ORPHANED_RECORD")
@@ -451,7 +497,7 @@ def main() -> None:
         current = load_corpus(args.module)
         for sid, why in changed:
             if sid not in current:
-                failures.append(f"{sid}: {why}; semantic deletion requires an explicit certified replacement/removal process")
+                failures.extend(removed_sugya_failures(args.module, args.base, sid, current, registry))
                 continue
             daf, doc, sugya = current[sid]
             effective, problems = certificate_status(

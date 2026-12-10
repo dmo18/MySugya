@@ -25,6 +25,12 @@ def main() -> None:
                     help="line id renamed by a printed line renumbering; repeat for each id")
     ap.add_argument("--catchword-row", type=int, metavar="VILNA_LINE",
                     help="the PR also adds the page's missing printed catchword row at this Vilna line (needs --authorize and --approval)")
+    ap.add_argument("--structure-change", action="store_true",
+                    help="the topic set of this daf changes (split, merge or removal); run AFTER editing the learning file "
+                         "and source store; needs --all-sugyot, --authorize sugyaStructureChange, --reason and the ids")
+    ap.add_argument("--add-sugya", action="append", default=[], metavar="ID", help="sugya id that is new on this daf")
+    ap.add_argument("--remove-sugya", action="append", default=[], metavar="ID", help="sugya id that leaves this daf")
+    ap.add_argument("--reason", help="why the topic division changes, from the source (40+ characters)")
     ap.add_argument("--authorize", action="append", default=[])
     ap.add_argument("--approval", help="who approved the catchword row and when (the owner's decision, quoted or dated)")
     ap.add_argument("--out", default=".semantic-repair-manifest.json")
@@ -87,6 +93,28 @@ def main() -> None:
         }
         data["policy"]["rawSourceImmutable"] = "Hebrew and English letter for letter; segment placement only (segmentPlacement)"
         data["policy"]["rashiTranslationsImmutable"] = "except linkedGemaraLineIds that follow a declared line id rename"
+    if args.structure_change or args.add_sugya or args.remove_sugya:
+        if "sugyaStructureChange" not in args.authorize or not (args.reason and len(args.reason.strip()) >= 40):
+            raise SystemExit("--structure-change needs --authorize sugyaStructureChange and --reason (40+ characters, from the source)")
+        if args.type != "semantic-daf-repair" or ids != daf_ids:
+            raise SystemExit("--structure-change needs --type semantic-daf-repair and --all-sugyot")
+        if args.catchword_row is not None or args.placement_change or args.rename_line_id:
+            raise SystemExit("a structure change may not share a pull request with a catchword row or a placement fix")
+        if not (args.add_sugya or args.remove_sugya):
+            raise SystemExit("--structure-change needs at least one --add-sugya or --remove-sugya")
+        missing = sorted(set(args.add_sugya) - set(daf_ids))
+        if missing:
+            raise SystemExit(f"--add-sugya ids are not on {args.daf} yet (edit the learning file first): {missing}")
+        still = sorted(set(args.remove_sugya) & set(corpus))
+        if still:
+            raise SystemExit(f"--remove-sugya ids are still in the corpus (edit the learning file first): {still}")
+        data["sugyaStructure"] = {
+            "authorization": "sugyaStructureChange",
+            "reason": args.reason.strip(),
+            "addedSugyaIds": sorted(args.add_sugya),
+            "removedSugyaIds": sorted(args.remove_sugya),
+        }
+        data["policy"]["rawSourceImmutable"] = "Hebrew and English letter for letter, same segments in the same order; topic grouping only (sugyaStructure)"
     Path(args.out).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {args.out}: {args.type} {args.daf}, {len(ids)} sugya(s)")
 

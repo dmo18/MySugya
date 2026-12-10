@@ -143,8 +143,25 @@ def main() -> None:
     final_audit_cmd.add_argument("--audit-file", required=True, help="JSON file with dafBoundary, fieldInventory, boundaryLeakageSweep, staleContentSweep")
     final_audit_cmd.add_argument("--commit-ref", default="HEAD")
 
+    retire = sub.add_parser("retire", help="delete the registry record of a sugya id that no longer exists in the corpus")
+    retire.add_argument("--module", default="yoma")
+    retire.add_argument("--sugya", required=True)
+
     args = ap.parse_args()
     module, sid = args.module, args.sugya
+    if args.cmd == "retire":
+        # Only for a topic structure change (split, merge, removal): the id
+        # has left the learning file, so its record would be an orphan. A
+        # record whose sugya still exists can never be deleted here.
+        if sid in load_corpus(module):
+            raise SystemExit(f"{sid} still exists in the corpus; retire only removes records of ids that have left it")
+        registry = load_registry(module)
+        if sid not in registry.get("records", {}):
+            raise SystemExit(f"{sid} has no registry record")
+        del registry["records"][sid]
+        write_registry(module, registry)
+        print(f"Retired registry record of removed sugya {sid}")
+        return
     daf, doc, sugya = get_target(module, sid)
     source_fp, semantic_fp = fingerprints(module, daf, doc, sugya)
     registry = load_registry(module)

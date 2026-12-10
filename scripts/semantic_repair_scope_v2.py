@@ -79,6 +79,128 @@ def load_segment_placement(data: Dict[str, Any]) -> Dict[str, Any] | None:
     return {"approval": approval, "changes": changes, "lineIdRenames": dict(renames)}
 
 
+SUGYA_STRUCTURE_AUTHORIZATION = "sugyaStructureChange"
+
+
+def load_sugya_structure(data: Dict[str, Any]) -> Dict[str, Any] | None:
+    """Validate the optional sugyaStructure block (process review R1-02).
+
+    A whole-daf review may find that the page should be divided into
+    different topics: one topic split in two, two merged, one removed. This
+    block is the one legal door for that. The topic set of ONE daf may
+    change; every topic on the daf is then re-certified in the same pull
+    request. Not one letter of Hebrew or English may change and no segment
+    may move, appear or disappear; sugya_structure_errors proves that.
+    """
+    block = data.get("sugyaStructure")
+    if block is None:
+        return None
+    if not isinstance(block, dict):
+        raise ValueError("sugyaStructure must be an object")
+    if data["type"] != "semantic-daf-repair":
+        raise ValueError("sugyaStructure is only valid on a semantic-daf-repair manifest")
+    if "catchwordRow" in data or "segmentPlacement" in data:
+        raise ValueError("sugyaStructure may not share a pull request with catchwordRow or segmentPlacement")
+    if block.get("authorization") != SUGYA_STRUCTURE_AUTHORIZATION:
+        raise ValueError(f"sugyaStructure.authorization must be {SUGYA_STRUCTURE_AUTHORIZATION}")
+    reason = block.get("reason")
+    if not isinstance(reason, str) or len(reason.strip()) < 40:
+        raise ValueError("sugyaStructure.reason must explain from the source why the topic division changes (40+ characters)")
+    out = {"reason": reason.strip()}
+    for key in ("addedSugyaIds", "removedSugyaIds"):
+        ids = block.get(key, [])
+        if not isinstance(ids, list) or not all(isinstance(i, str) and i for i in ids) or len(set(ids)) != len(ids):
+            raise ValueError(f"sugyaStructure.{key} must be a list of unique sugya ids")
+        out[key] = set(ids)
+    if not out["addedSugyaIds"] and not out["removedSugyaIds"]:
+        raise ValueError("sugyaStructure must add or remove at least one sugya id")
+    if out["addedSugyaIds"] & out["removedSugyaIds"]:
+        raise ValueError("a sugya id may not be both added and removed")
+    return out
+
+
+def _segment_lines_verbatim(block: list[str]) -> list[str]:
+    out: list[str] = []
+    for line in block:
+        stripped = line.strip()
+        if stripped.startswith("{ kind:") or stripped.startswith("vilna_line:") or (
+            stripped.startswith("{ id:") and " kind: " in stripped and ' he: "' in stripped
+        ):
+            out.append(stripped)
+    return out
+
+
+def sugya_structure_source_errors(old_text: str | None, new_text: str, daf: str) -> list[str]:
+    """Prove a source store change only regroups one daf's segments into topics."""
+    if old_text is None:
+        return ["source store is missing at the base"]
+    old = _split_source_store(old_text, daf)
+    new = _split_source_store(new_text, daf)
+    if old is None or new is None:
+        return [f"cannot find the {daf} block in the source store"]
+    errors: list[str] = []
+    if old[0] != new[0] or old[2] != new[2]:
+        errors.append(f"source store changed outside the {daf} block")
+    if _segment_lines_verbatim(old[1]) != _segment_lines_verbatim(new[1]):
+        errors.append(
+            "source store segment text, printed line numbers, display breaks or order changed; a structure "
+            "change may only regroup the same segments under a different set of topic headers"
+        )
+    if old[1] == new[1]:
+        errors.append("sugyaStructure is declared but the source store topic grouping did not change")
+    return errors
+
+
+def sugya_structure_learning_errors(module: str, daf: str, structure: Dict[str, Any], old_ids: set, new_doc: Dict[str, Any],
+                                    targets: set) -> list[str]:
+    """Check the learning file after a declared topic set change."""
+    errors: list[str] = []
+    sugyot = [s for s in new_doc.get("sugyot", []) if isinstance(s, dict)]
+    new_ids = {s.get("id") for s in sugyot}
+    if new_ids - old_ids != structure["addedSugyaIds"]:
+        errors.append(f"added sugya ids {sorted(new_ids - old_ids)} do not match sugyaStructure.addedSugyaIds {sorted(structure['addedSugyaIds'])}")
+    if old_ids - new_ids != structure["removedSugyaIds"]:
+        errors.append(f"removed sugya ids {sorted(old_ids - new_ids)} do not match sugyaStructure.removedSugyaIds {sorted(structure['removedSugyaIds'])}")
+    if targets != new_ids:
+        errors.append("the topic set changed, so every sugya on the daf must be included in the manifest")
+    prefixes = {i.rsplit("-s", 1)[0] for i in old_ids if "-s" in i}
+    for sid in sorted(structure["addedSugyaIds"]):
+        if len(prefixes) == 1 and not re.fullmatch(re.escape(next(iter(prefixes))) + r"-s\d{2}", sid):
+            errors.append(f"{sid}: a new sugya id must follow this daf's pattern {next(iter(prefixes))}-sNN")
+    numbers = [s.get("sugyaNumber") for s in sugyot]
+    if numbers != list(range(1, len(sugyot) + 1)):
+        errors.append(f"sugyaNumber must run 1..{len(sugyot)} in order, got {numbers}")
+    raw_path = ROOT / "modules" / module / "assets" / "talmuddev" / f"{daf}.json"
+    page_lines = len(json.loads(raw_path.read_text(encoding="utf-8")).get("lines") or []) if raw_path.exists() else 0
+    previous_end = 0
+    for s in sugyot:
+        lr = s.get("lineRange") or {}
+        start, end = lr.get("startVilnaLine"), lr.get("endVilnaLine")
+        if not (isinstance(start, int) and isinstance(end, int) and 1 <= start <= end <= page_lines):
+            errors.append(f"{s.get('id')}: lineRange {lr} is not inside the page (1..{page_lines})")
+            continue
+        if start < previous_end:
+            errors.append(f"{s.get('id')}: lineRange starts at {start}, before the previous topic ends ({previous_end})")
+        previous_end = end
+    # A removed id must not be left dangling anywhere else in the module.
+    assets = ROOT / "modules" / module / "assets"
+    own = assets / "learning" / module / f"{daf}.learning.json"
+    for sid in sorted(structure["removedSugyaIds"]):
+        needle = f'"{sid}"'
+        for path in sorted(assets.rglob("*.json")):
+            if path == own:
+                continue
+            try:
+                if needle in path.read_text(encoding="utf-8"):
+                    errors.append(
+                        f"{sid}: removed, but still referenced in {path.relative_to(ROOT)}; keep this id for the "
+                        "surviving topic, or clear that reference first in its own pull request"
+                    )
+            except OSError:
+                continue
+    return errors
+
+
 def _split_source_store(text: str, daf: str) -> tuple[str, list[str], str] | None:
     """Return (text before the daf block, the block's lines, text after)."""
     lines = text.split("\n")
@@ -274,6 +396,12 @@ def main() -> None:
         print(f"SEMANTIC SCOPE FAIL: {exc}")
         sys.exit(1)
 
+    try:
+        structure = load_sugya_structure(manifest)
+    except ValueError as exc:
+        print(f"SEMANTIC SCOPE FAIL: {exc}")
+        sys.exit(1)
+
     module = manifest["module"]
     daf = manifest["daf"]
     targets = set(manifest["sugyaIds"])
@@ -296,6 +424,7 @@ def main() -> None:
             or path.startswith(allowed_data_prefix)
             or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
             or (path == f"modules/{module}/source_store.js" and placement is not None)
+            or (path == f"modules/{module}/source_store.js" and structure is not None)
             or (path == RASHI_INVENTORY and placement is not None and placement["lineIdRenames"])
         )
         if not allowed:
@@ -332,8 +461,16 @@ def main() -> None:
             new_inv = json.loads((ROOT / RASHI_INVENTORY).read_text(encoding="utf-8"))
             if _apply_renames(old_inv, placement["lineIdRenames"]) != new_inv:
                 errors.append(f"{RASHI_INVENTORY}: changed beyond the declared line id renames")
+    if structure is not None:
+        if source_store not in files:
+            errors.append("sugyaStructure is declared but the source store did not change")
+        else:
+            old_store = run("git", "show", f"{args.base}:{source_store}")
+            new_store = (ROOT / source_store).read_text(encoding="utf-8")
+            errors.extend(sugya_structure_source_errors(
+                old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
     for path in files:
-        if path == source_store and (catchword_row or placement is not None):
+        if path == source_store and (catchword_row or placement is not None or structure is not None):
             continue
         if path.startswith(protected_prefixes):
             errors.append(f"{path}: protected from semantic repair PRs")
@@ -367,13 +504,19 @@ def main() -> None:
             new_map = sugya_map(new_doc)
             old_ids = set(old_map)
             new_ids = set(new_map)
-            if old_ids != new_ids:
-                errors.append("sugya id set changed; use a dedicated structural escalation")
+            if structure is not None:
+                errors.extend(sugya_structure_learning_errors(module, daf, structure, old_ids, new_doc, targets))
+            elif old_ids != new_ids:
+                errors.append(
+                    "sugya id set changed; a split, merge or removal needs a sugyaStructure block "
+                    "(make_semantic_repair_manifest.py --structure-change, see docs/operator-recipes.md)"
+                )
             unknown = targets - new_ids
             if unknown:
                 errors.append(f"manifest names unknown sugya ids: {sorted(unknown)}")
 
-            for sid in sorted(old_ids | new_ids):
+            declared_removed = structure["removedSugyaIds"] if structure is not None else set()
+            for sid in sorted((old_ids | new_ids) - declared_removed):
                 if sid not in targets and old_map.get(sid) != new_map.get(sid):
                     errors.append(f"{sid}: sibling changed but is absent from manifest")
 
@@ -434,6 +577,10 @@ def main() -> None:
         print("OK: owner-approved segment placement; source store Hebrew and English are unchanged letter for letter")
         for change in placement["changes"]:
             print(f"  placement: {change}")
+    if structure is not None:
+        print("OK: topic set change; source store segments are unchanged letter for letter and in the same order")
+        print(f"  added: {sorted(structure['addedSugyaIds'])}  removed: {sorted(structure['removedSugyaIds'])}")
+        print(f"  reason: {structure['reason']}")
     print("Meaning is not certified by this scope check. The semantic certification ratchet must pass separately.")
 
 
