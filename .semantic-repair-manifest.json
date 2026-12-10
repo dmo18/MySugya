@@ -2,25 +2,27 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "2b",
+  "daf": "5b",
   "sugyaIds": [
-    "yoma-002b-s01",
-    "yoma-002b-s02",
-    "yoma-002b-s03",
-    "yoma-002b-s04",
-    "yoma-002b-s05"
+    "yoma-005b-s01",
+    "yoma-005b-s02"
   ],
-  "firstReviewId": "mc1-2b-d1",
+  "firstReviewId": "rv3i-first-5b",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": "except the one catchword row named in catchwordRow",
-    "rashiTranslationsImmutable": true,
+    "rawSourceImmutable": "Hebrew and English letter for letter; segment placement only (segmentPlacement)",
+    "rashiTranslationsImmutable": "except linkedGemaraLineIds that follow a declared line id rename",
     "certificationRegistryRequired": true
   },
-  "catchwordRow": {
-    "vilnaLine": 30,
-    "authorization": "ownerApprovedCatchwordRow",
-    "approval": "Owner (D) chose 'Approve adding the 2b row' on a decision card, 2026-12-10 04:29 UTC, and 'Allow one catchword row per PR', 2026-12-10 12:10 UTC."
+  "segmentPlacement": {
+    "authorization": "ownerApprovedSegmentPlacement",
+    "approval": "D approved both placement fixes on a decision card in the project thread, 2026-12-10 12:10 UTC (Approve both placement fixes).",
+    "changes": [
+      "The segment that opens with amar Abaye begins in the middle of printed line 25, not on line 24: its printed line number changes from 24 to 25 and the display break after amar is removed."
+    ],
+    "lineIdRenames": {
+      "yoma-005b-l24": "yoma-005b-l25"
+    }
   }
 }

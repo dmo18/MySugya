@@ -8115,7 +8115,7 @@ const DAF_CONTENT = {
   "4b": {
     canonicalRef: "Yoma 4b",
     daf: "4b",
-    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends at the first word of the answer, which continues on the next amud.",
+    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends at the first word of the answer, which continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004b-s01",
@@ -8326,16 +8326,16 @@ const DAF_CONTENT = {
         sugyaNumber: 2,
         lineRange: {
           startLineId: "yoma-004b-l10",
-          endLineId: "yoma-004b-l27",
+          endLineId: "yoma-004b-l25",
           startVilnaLine: 10,
-          endVilnaLine: 28
+          endVilnaLine: 27
         },
         display: {
           title: "Sixth or seventh of the month and the forty days to 17 Tammuz",
           oneLine: "R. Yosi HaGalili follows the first tanna (the Torah was given on the sixth of the month) and R. Akiva follows R. Yosi (the seventh). R. Akiva's count reaches the breaking of the tablets on 17 Tammuz; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty on the mountain include the six.",
           shortSummary: "The Gemara asks what R. Yosi HaGalili and R. Akiva disagree about and ties it to a baraita: the first tanna says the Torah was given on the sixth of the month; R. Yosi says on the seventh. The text then explains the ascent on each view: on the sixth view Moses went up on the seventh; on the seventh view, given on the seventh and he went up on the seventh. R. Yosi HaGalili follows the first tanna, so the six days of cloud covered Moses after the Ten Commandments and the seventh-day call was to receive the rest of the Torah; had the passage begun from Rosh Chodesh, the seventh-day call could not be for the Ten Commandments, which were received on the sixth. R. Akiva follows R. Yosi. For R. Akiva, 24 days of Sivan and 16 of Tammuz complete the forty days, and on 17 Tammuz Moses came down and broke the tablets. For R. Yosi HaGalili, six days of separation and forty on the mountain would leave the tablets unbroken until 23 Tammuz; he answers that the forty include the six.",
           whats: "The Gemara asks: about what do R. Yosi HaGalili and R. Akiva disagree? About the dispute of the tannaim in a baraita: the first tanna says the Torah was given to Israel on the sixth of the month; R. Yosi says on the seventh. The one who says the sixth holds it was given on the sixth and Moses went up on the seventh; the one who says the seventh holds it was given on the seventh and he went up on the seventh, as it is written 'and He called to Moses on the seventh day.' R. Yosi HaGalili holds like the first tanna, therefore the passage 'the glory of the Lord abode on Mount Sinai and the cloud covered him six days' was an event after the Ten Commandments: the cloud covered Moses, and 'He called to Moses on the seventh day' was to receive the rest of the Torah. For if 'the glory abode' were from Rosh Chodesh, with the cloud covering the mountain and the seventh-day call being to receive the Ten Commandments, they had already received them on the sixth, and the cloud had departed from the sixth. R. Akiva holds like R. Yosi that the Torah was given on the seventh of the month; Rashi explains that the seventh day is therefore the seventh of the month. Granted according to R. Akiva, it works out that the tablets were broken on 17 Tammuz: 24 days of Sivan and 16 of Tammuz complete the forty days he was on the mountain, and on 17 Tammuz he came down and broke the tablets (Rashi: six days of Sivan had passed and he went up on the seventh). But according to R. Yosi HaGalili, who says six days of separation and forty of the mountain, the tablets would not have been broken until 23 Tammuz. R. Yosi HaGalili can answer: the forty of the mountain are together with the six of separation.",
-          hint: "How does each dating of the giving of the Torah account for the tablets being broken on 17 Tammuz?"
+          hint: "Why does the breaking of the tablets on 17 Tammuz fit R. Akiva's count, and what does R. Yosi HaGalili answer about his six days of separation?"
         },
         learning: {
           learnerQuestion: "How does the date of 17 Tammuz, when the tablets were broken, bear on the dispute over whether the Torah was given on the sixth or the seventh of the month?",
@@ -8349,10 +8349,10 @@ const DAF_CONTENT = {
           reasoningPattern: {
             id: "calendar_arithmetic_proof",
             category: "logical",
-            notes: "The Gemara checks each dating against the date the tablets were broken, 17 Tammuz. One count reaches it directly; the other is reconciled by stating that the six days of separation fall within the forty."
+            notes: "The Gemara checks each tanna's count against the date the tablets were broken, 17 Tammuz. One count reaches it directly; the other is reconciled by stating that the six days of separation fall within the forty."
           },
           ahaMoment: "The arithmetic is spelled out on the page: 24 days of Sivan plus 16 of Tammuz make forty, and Moses came down on 17 Tammuz. Put six days of separation before the forty and the breaking moves to 23 Tammuz, which is why the answer for R. Yosi HaGalili counts the six within the forty.",
-          learningBlocker: "A learner may not see why 17 Tammuz matters. The Gemara takes it as the day Moses came down and broke the tablets after forty days on the mountain, so each dating has to reach it.",
+          learningBlocker: "A learner may not see why 17 Tammuz matters. The Gemara takes it as the day Moses came down and broke the tablets after forty days on the mountain, so each tanna's count has to reach it.",
           memoryAnchor: "R. Akiva: up on 7 Sivan, 24 days of Sivan + 16 of Tammuz = 40, down and the tablets broken on 17 Tammuz. R. Yosi HaGalili: 6 + 40 would be 23 Tammuz, so the 6 are inside the 40."
         },
         lines: [
@@ -8367,10 +8367,7 @@ const DAF_CONTENT = {
             sefaria_ref: "Yoma.4b.5", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-004b-l25", kind: "gemara", he: "אֶלָּא לְרַבִּי יוֹסֵי הַגְּלִילִי, דְּאָמַר: שִׁשָּׁה דִפְרִישָׁה וְאַרְבְּעִין דְּהַר, עַד עֶשְׂרִין\nוּתְלָת בְּתַמּוּז לָא אִתַּבּוּר לוּחוֹת! אָמַר לְךָ רַבִּי יוֹסֵי הַגְּלִילִי: אַרְבְּעִין דְּהַר\nבַּהֲדֵי שִׁשָּׁה דִפְרִישָׁה.",
             vilna_line: 25, en: "<b>However, according to Rabbi Yosei HaGelili, who said:</b> There were <b>six</b> days <b>of sequestering</b> after the Torah was given and an additional <b>forty</b> days <b>that</b> Moses was on the <b>mountain, the tablets were not shattered until the twenty-third of Tammuz,</b> contrary to the standard tradition. <b>Rabbi Yosei HaGelili</b> could have <b>said to you: The forty</b> days <b>that</b> Moses was on the <b>mountain include the six</b> days <b>of sequestering.</b>", en_lit: "However, according to Rabbi Yosei HaGelili, who said: six of sequestering forty that mountain, the tablets were not shattered until the twenty-third of Tammuz, Rabbi Yosei HaGelili said to you: The forty that mountain include the six of sequestering.",
-            sefaria_ref: "Yoma.4b.6", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-004b-l27", kind: "gemara", he: "אָמַר מָר: ״וַיִּקְרָא אֶל מֹשֶׁה״ — מֹשֶׁה וְכׇל יִשְׂרָאֵל עוֹמְדִין,\nמְסַיַּיע לֵיהּ לְרַבִּי אֶלְעָזָר. דְּאָמַר רַבִּי אֶלְעָזָר: ״וַיִּקְרָא אֶל מֹשֶׁה״ — מֹשֶׁה וְכׇל יִשְׂרָאֵל עוֹמְדִין,\nוְלֹא בָּא הַכָּתוּב אֶלָּא לַחְלֹק לוֹ כָּבוֹד לְמֹשֶׁה.",
-            vilna_line: 27, en: "§ <b>The Master said</b> in that <i>baraita</i> cited above that when the Torah says: <b>\"And He called to Moses,\"</b> it means that <b>Moses and all of the Jewish people were standing</b> and listening. The Gemara suggests that this <b>supports</b> the opinion of <b>Rabbi Elazar, as Rabbi Elazar said</b> that when the Torah says: <b>\"And He called to Moses,\"</b> it means that <b>Moses and all of the Jewish people were standing</b> and listening <b>and the verse comes only to accord deference to Moses.</b> From Rabbi Elazar's statement it is clear that all of Israel heard the voice of God.", en_lit: "The Master said “And He called to Moses,” Moses and all of the Jewish people were standing supports Rabbi Elazar, as Rabbi Elazar said “And He called to Moses,” Moses and all of the Jewish people were standing and the verse comes only to accord deference to Moses.",
-            sefaria_ref: "Yoma.4b.7", commentaries: { rashi: [], tosafot: [] } }
+            sefaria_ref: "Yoma.4b.6", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {
@@ -8496,8 +8493,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The sixth-or-seventh dispute is a minor detail with no consequences.",
-            correction: "The one-day difference determines whether the forty-day count reaches 17 Tammuz directly or only when the six days of separation are counted within the forty. R. Akiva's seventh-of-Sivan count reaches 17 Tammuz directly; for R. Yosi HaGalili, six plus forty would reach 23 Tammuz, so the Gemara answers that the forty include the six.",
+            misconception: "The difficulty for R. Yosi HaGalili comes from his holding that the Torah was given on the sixth.",
+            correction: "The Gemara's challenge is to his six days of separation: six of separation and forty on the mountain would mean the tablets were not broken until 23 Tammuz. R. Yosi HaGalili answers that the forty on the mountain are together with the six of separation. For R. Akiva the count from 7 Sivan reaches 17 Tammuz: twenty-four days of Sivan and sixteen of Tammuz complete the forty.",
             correctedByStepId: "step-07"
           }
         ],
@@ -8565,16 +8562,16 @@ const DAF_CONTENT = {
         daf: "4b",
         sugyaNumber: 3,
         lineRange: {
-          startLineId: "yoma-004b-l29",
+          startLineId: "yoma-004b-l27",
           endLineId: "yoma-004b-l36",
           startVilnaLine: 27,
           endVilnaLine: 41
         },
         display: {
           title: "Moses and all Israel standing, yet a voice to him alone; Moses brought into the cloud; calling before speaking; 'lemor'",
-          oneLine: "The baraita's 'He called to Moses' - Moses and all Israel were standing - supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection: 'a voice to him, a voice unto him' - Moses heard and all Israel did not. Answer: one is at Sinai and one at the Tent of Meeting, or alternatively, one is the calling and one is the speaking. A contradiction between verses (Moses could not enter the Tent because the cloud dwelt on it, yet Moses came into the cloud) teaches that the Holy One took hold of Moses and brought him into the cloud; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. 'He called... and spoke' teaches that a person should not say something to another unless he calls him, supporting R. Chanina. From 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until told 'go, say it.'",
-          shortSummary: "The Master's statement in the baraita, that when He called to Moses, Moses and all Israel were standing, supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection is raised from 'a voice to him, a voice unto him': Moses heard and all Israel did not hear. Two answers are given: the standing of all Israel refers to Sinai and the voice to him alone to the Tent of Meeting, or the standing of all Israel refers to the calling and the voice to him alone to the speaking. Next, R. Zerika raised a contradiction between verses before R. Elazar (some say R. Zerika reported that R. Elazar raised it): it is written 'Moses could not come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'Moses came into the midst of the cloud.' This teaches that the Holy One took hold of Moses and brought him into the cloud. The school of R. Yishmael taught that 'into the midst' here matches 'the children of Israel came into the midst of the sea,' where there was a path, as the water was a wall for them; so here too there was a path. From 'He called to Moses and spoke,' the Torah teaches etiquette: a person should not say something to another unless he calls him, which supports R. Chanina. Finally Rabba (the printed text adds a parenthetical alternative chain of names) derives from 'lemor' that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'",
-          whats: "The Master said in the baraita: 'And He called to Moses' - Moses and all Israel were standing. This supports R. Elazar, who said: 'And He called to Moses' - Moses and all Israel were standing, and the verse came only to give honor to Moses. An objection is raised: 'a voice to him, a voice unto him' - Moses heard and all Israel did not hear. Rashi explains that this refers to the verse about Moses coming into the Tent of Meeting and hearing the voice speaking unto him: the verse says 'unto him' to teach that the voice was drawn to him alone, and once the Mishkan was erected the voice was not heard by Israel. The Gemara answers: no difficulty, this (all Israel standing) is at Sinai and this (Moses alone hearing) is at the Tent of Meeting; and if you wish, say: no difficulty, this is the calling and this is the speaking. These are two alternative answers. R. Zerika raised a contradiction between verses before R. Elazar, and some say R. Zerika said that R. Elazar raised it: it is written 'And Moses was not able to come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'And Moses came into the midst of the cloud.' This teaches that the Holy One, blessed be He, took hold of Moses and brought him into the cloud. The school of R. Yishmael taught: 'into the midst' is stated here, and 'into the midst' is stated there, 'and the children of Israel came into the midst of the sea'; just as there it was a path, as it is written 'and the water was a wall for them,' so here too it was a path. 'And He called to Moses and spoke': why does the verse put calling before speaking? The Torah teaches etiquette, that a person should not say something to another unless he calls him. This supports R. Chanina, who said the same. On 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said, 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains: 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
+          oneLine: "The baraita's 'He called to Moses' - Moses and all Israel were standing - supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection: 'a voice to him, a voice unto him' - Moses heard and all Israel did not. Answer: one is at Sinai and one at the Tent of Meeting, or alternatively, one is the calling and one is the speaking. A contradiction between verses (Moses could not enter the Tent because the cloud dwelt on it, yet Moses came into the cloud) teaches that the Holy One took hold of Moses and brought him into the cloud; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. 'He called... and spoke' teaches that a person should not say something to another unless he calls him, supporting R. Chanina. From 'lemor', R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.'",
+          shortSummary: "The Master's statement in the baraita, that when He called to Moses, Moses and all Israel were standing, supports R. Elazar, who says the same and that the verse came only to give honor to Moses. An objection is raised from 'a voice to him, a voice unto him': Moses heard and all Israel did not hear. Two answers are given: the standing of all Israel refers to Sinai and the voice to him alone to the Tent of Meeting, or the standing of all Israel refers to the calling and the voice to him alone to the speaking. Next, R. Zerika raised a contradiction between verses before R. Elazar (some say R. Zerika reported that R. Elazar raised it): it is written 'Moses could not come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'Moses came into the midst of the cloud.' This teaches that the Holy One took hold of Moses and brought him into the cloud. The school of R. Yishmael taught that 'into the midst' here matches 'the children of Israel came into the midst of the sea,' where there was a path, as the water was a wall for them; so here too there was a path. From 'He called to Moses and spoke,' the Torah teaches etiquette: a person should not say something to another unless he calls him, which supports R. Chanina. Finally R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives from 'lemor' that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'",
+          whats: "The Master said in the baraita: 'And He called to Moses' - Moses and all Israel were standing. This supports R. Elazar, who said: 'And He called to Moses' - Moses and all Israel were standing, and the verse came only to give honor to Moses. An objection is raised: 'a voice to him, a voice unto him' - Moses heard and all Israel did not hear. Rashi explains that this refers to the verse about Moses coming into the Tent of Meeting and hearing the voice speaking unto him: the verse says 'unto him' to teach that the voice was drawn to him alone, and once the Mishkan was erected the voice was not heard by Israel. The Gemara answers: no difficulty, this (all Israel standing) is at Sinai and this (Moses alone hearing) is at the Tent of Meeting; and if you wish, say: no difficulty, this is the calling and this is the speaking. These are two alternative answers. R. Zerika raised a contradiction between verses before R. Elazar, and some say R. Zerika said that R. Elazar raised it: it is written 'And Moses was not able to come into the Tent of Meeting because the cloud dwelt on it,' and it is written 'And Moses came into the midst of the cloud.' This teaches that the Holy One, blessed be He, took hold of Moses and brought him into the cloud. The school of R. Yishmael taught: 'into the midst' is stated here, and 'into the midst' is stated there, 'and the children of Israel came into the midst of the sea'; just as there it was a path, as it is written 'and the water was a wall for them,' so here too it was a path. 'And He called to Moses and spoke': why does the verse put calling before speaking? The Torah teaches etiquette, that a person should not say something to another unless he calls him. This supports R. Chanina, who said the same. On 'lemor', R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said, 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains: 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
           hint: "How do the two answers reconcile 'Moses and all Israel were standing' with 'Moses heard and all Israel did not hear,' and what is derived from 'He called... and spoke' and from 'lemor'?"
         },
         learning: {
@@ -8584,7 +8581,7 @@ const DAF_CONTENT = {
           resolution: "The support for R. Elazar stands with two alternative answers to the objection: all Israel stood at Sinai and the voice to Moses alone was at the Tent of Meeting, or all Israel stood at the calling and the voice to Moses alone was at the speaking. Moses came into the cloud because the Holy One took hold of him and brought him in; the school of R. Yishmael taught that there was a path, as in the sea. The sugya then derives calling before speaking, and from 'lemor' that repeating what one was told requires permission.",
           takeaway: {
             type: "legal_principle",
-            text: "From 'He called to Moses and spoke' the Torah teaches etiquette: a person should not say something to another unless he calls him, as R. Chanina also said. From 'lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'"
+            text: "From 'He called to Moses and spoke' the Torah teaches etiquette: a person should not say something to another unless he calls him, as R. Chanina also said. From 'lemor', R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.'"
           },
           reasoningPattern: {
             id: "distinction_and_derivation",
@@ -8592,10 +8589,13 @@ const DAF_CONTENT = {
             notes: "The sugya notes a support for R. Elazar, answers an objection to it with two alternative 'no difficulty' distinctions, resolves a contradiction between verses, and derives two norms from the wording 'He called to Moses and spoke... lemor.'"
           },
           ahaMoment: "Rashi reads 'lemor' as 'lo emor', 'do not say': the word that introduces a message is read as withholding permission to repeat it until the speaker grants it.",
-          learningBlocker: "A learner may read 'lemor' only as 'saying' and miss that Rabba (the printed text adds a parenthetical alternative chain of names) derives from it that repeating requires permission. A learner may also merge the two answers to the objection into one claim, when the Gemara offers them as alternatives ('and if you wish, say').",
+          learningBlocker: "A learner may read 'lemor' only as 'saying' and miss the teaching derived from it here, that one who is told something may not repeat it until told 'go, say it'. A learner may also merge the two answers to the objection into one claim, when the Gemara offers them as alternatives ('and if you wish, say').",
           memoryAnchor: "Vayikra, then vayedaber: call first, then speak. 'Lemor' - Rashi: lo emor, do not say, until told 'go, say it.'"
         },
         lines: [
+          { id: "yoma-004b-l27", kind: "gemara", he: "אָמַר מָר: ״וַיִּקְרָא אֶל מֹשֶׁה״ — מֹשֶׁה וְכׇל יִשְׂרָאֵל עוֹמְדִין,\nמְסַיַּיע לֵיהּ לְרַבִּי אֶלְעָזָר. דְּאָמַר רַבִּי אֶלְעָזָר: ״וַיִּקְרָא אֶל מֹשֶׁה״ — מֹשֶׁה וְכׇל יִשְׂרָאֵל עוֹמְדִין,\nוְלֹא בָּא הַכָּתוּב אֶלָּא לַחְלֹק לוֹ כָּבוֹד לְמֹשֶׁה.",
+            vilna_line: 27, en: "§ <b>The Master said</b> in that <i>baraita</i> cited above that when the Torah says: <b>\"And He called to Moses,\"</b> it means that <b>Moses and all of the Jewish people were standing</b> and listening. The Gemara suggests that this <b>supports</b> the opinion of <b>Rabbi Elazar, as Rabbi Elazar said</b> that when the Torah says: <b>\"And He called to Moses,\"</b> it means that <b>Moses and all of the Jewish people were standing</b> and listening <b>and the verse comes only to accord deference to Moses.</b> From Rabbi Elazar's statement it is clear that all of Israel heard the voice of God.", en_lit: "The Master said “And He called to Moses,” Moses and all of the Jewish people were standing supports Rabbi Elazar, as Rabbi Elazar said “And He called to Moses,” Moses and all of the Jewish people were standing and the verse comes only to accord deference to Moses.",
+            sefaria_ref: "Yoma.4b.7", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-004b-l29", kind: "gemara", he: "מֵיתִיבִי: ״קוֹל לוֹ״, ״קוֹל אֵלָיו״ — מֹשֶׁה\nשָׁמַע וְכׇל יִשְׂרָאֵל לֹא שָׁמְעוּ! לָא קַשְׁיָא: הָא — בְּסִינַי, הָא — בְּאֹהֶל מוֹעֵד. וְאִי בָּעֵית\nאֵימָא, לָא קַשְׁיָא: הָא — בִּקְרִיאָה, הָא — בְּדִבּוּר.",
             vilna_line: 29, en: "The Gemara <b>raises an objection:</b> The Torah states: \"And when Moses went into the Tent of Meeting that He might speak with him, then he heard the voice speaking unto him from above the Ark cover that was upon the Ark of the Testimony, from between the two cherubs; and He spoke unto him\" (Numbers 7:89). The Torah could have said: He heard the <b>voice</b> speaking <b>to</b> him; however, instead the verse said: He heard the <b>voice</b> speaking <b>unto</b> him, indicating that the voice reached him alone. <b>Moses</b> alone <b>heard</b> God's voice <b>and all of the Jewish people did not hear</b> it. The Gemara answers: This is <b>not difficult. This</b> case, where everyone heard God's voice, was <b>at Sinai. That</b> case, where Moses alone heard God's voice, was <b>at</b> the <b>Tent of Meeting. Or if you wish, say</b> instead an alternative resolution. This is <b>not difficult;</b> when God addressed Moses by <b>calling</b> to him, everyone heard; that which God subsequently communicated by <b>speaking,</b> Moses alone heard.", en_lit: "raises an objection: voice to voice unto Moses heard and all of the Jewish people did not hear not difficult. This at Sinai. That at Tent of Meeting. Or if you wish, say not difficult; calling speaking,",
             sefaria_ref: "Yoma.4b.8", commentaries: { rashi: [], tosafot: [] } },
@@ -8725,8 +8725,8 @@ const DAF_CONTENT = {
             id: "step-08",
             type: "derivation",
             label: "'Lemor': one who is told something may not repeat it until told 'go, say it'",
-            speaker: "Rabba",
-            text: "Rabba (the printed text adds a parenthetical alternative chain of names) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said: 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
+            speaker: "R. Musya, in the name of R. Musya the Great",
+            text: "R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) said: from where is it derived that one who says something to another, the other is under 'do not say' until he tells him 'go, say it'? As it is said: 'And the Lord spoke to him from the Tent of Meeting, lemor.' Rashi explains 'lemor' as 'lo emor', do not say the matter unless he gives permission.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8755,7 +8755,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "'Lemor' simply means 'say it' - a command to transmit the message.",
-            correction: "Rabba (the printed text adds a parenthetical alternative chain of names) derives from 'lemor' in this verse that one who is told something is under 'do not say' until he is told 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say the matter unless permission is given.",
+            correction: "R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives from 'lemor' in this verse that one who is told something is under 'do not say' until he is told 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say the matter unless permission is given.",
             correctedByStepId: "step-08"
           }
         ],
@@ -8778,7 +8778,7 @@ const DAF_CONTENT = {
             item: "Two-path diagram: the baraita's 'Moses and all Israel were standing' against the objection 'Moses heard and all Israel did not hear', answered two alternative ways - path A (Sinai vs. the Tent of Meeting) and path B (the calling vs. the speaking)"
           },
           {
-            item: "Word study: 'lemor' with Rashi's reading 'lo emor' and the rule of Rabba (the printed text adds a parenthetical alternative chain of names): do not repeat what you were told until told 'go, say it'"
+            item: "Word study: 'lemor' with Rashi's reading 'lo emor' and the rule of R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses): do not repeat what you were told until told 'go, say it'"
           }
         ],
         quizSeeds: [
@@ -8795,7 +8795,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What is derived from the word 'lemor'?",
-            answer: "Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say it unless permission is given.",
+            answer: "R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something is under 'do not say' until the speaker tells him 'go, say it.' Rashi reads 'lemor' as 'lo emor', do not say it unless permission is given.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8844,7 +8844,7 @@ const DAF_CONTENT = {
           hint: "How does Reish Lakish's unanswered challenge to R. Yochanan show which side of the dispute with R. Chanina R. Yochanan holds?"
         },
         learning: {
-          learnerQuestion: "How do we know which of R. Yochanan and R. Chanina is the strict opinion, when the dispute itself doesn't say which sage held which side?",
+          learnerQuestion: "How do we know which of R. Yochanan and R. Chanina holds that everything written in the inauguration is indispensable, when the dispute itself doesn't say which sage held which side?",
           coreTension: "A transmitted dispute states two positions on inauguration invalidation without saying which sage holds which. The Gemara must infer who holds which view from an earlier, separate exchange and from a silence in it.",
           coreMove: "Reish Lakish's challenge to R. Yochanan assumed that in the inauguration everything written is indispensable, and R. Yochanan gave no answer. The Gemara matches that to one side of the separately cited R. Yochanan/R. Chanina dispute and concludes that R. Yochanan holds it; the other side remains for R. Chanina.",
           resolution: "R. Yochanan is identified as the one who says everything written in the inauguration is indispensable. R. Chanina therefore holds that only what is indispensable for later generations is indispensable in the inauguration. The Gemara then asks what the difference between them is, and the answer continues on the next amud.",
@@ -9056,7 +9056,7 @@ const DAF_CONTENT = {
       {
         he: "לֵאמֹר",
         translit: "Lemor",
-        en: "Literally 'saying.' From 'and the Lord spoke to him from the Tent of Meeting, lemor', Rabba (the printed text adds a parenthetical alternative chain of names) derives that one who is told something may not repeat it until the speaker tells him 'go, say it'; Rashi reads it as 'lo emor', do not say."
+        en: "Literally 'saying.' From 'and the Lord spoke to him from the Tent of Meeting, lemor', R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until the speaker tells him 'go, say it'; Rashi reads it as 'lo emor', do not say."
       },
       {
         he: "עִכּוּב",
@@ -11100,7 +11100,7 @@ const DAF_CONTENT = {
   "5b": {
     canonicalRef: "Yoma 5b",
     daf: "5b",
-    summary: "5b opens in the middle of a question carried over from the previous amud: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: 'this section' is the command passage of the milu'im, Ve'ata tetzaveh, and the unwritten matter is, for example, placing the Urim and Tumim in the breastplate, not written in the milu'im command passage but written in the performance passage, Tzav.) Rav Nachman bar Yitzchak answers with a gezerah shavah 'petach' - 'petach'; Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' as indispensability; Rav Ashi cites 'ki chen tzuveiti' as indispensability. A baraita follows that glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tzuveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita was placed here because Rav Ashi expounded 'ki chen tzuveiti', and that its verses are from the eighth day, not the milu'im verse. R. Yosei bar Chanina says the trousers are not written in the passage, and 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah; the Gemara accepts this for the trousers, which are written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar' that even the reading of the passage, even speech, is indispensable. The Gemara then asks how he dressed them; after setting aside 'what was, was' and the future (Moses will be with them), it explains the question as a way to understand the verses. The sons of R. Chiya and R. Yochanan dispute whether it was Aaron and afterward his sons or Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron came first, since in both command and performance Aaron precedes; they disagree about the belt. Each view cites its verses, and the Gemara challenges the at-once view from 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
+    summary: "5b opens in the middle of a question carried over from the previous amud: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: 'this section' is the command passage of the milu'im, Ve'ata tetzaveh, and the unwritten matter is placing the Urim and Tumim in the breastplate, not written in the milu'im command passage but written in the performance passage, Tzav.) Rav Nachman bar Yitzchak answers with a gezerah shavah 'petach' - 'petach'; Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' as indispensability; Rav Ashi cites 'ki chen tzuveiti' as indispensability. A baraita follows that glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita was placed here because Rav Ashi expounded 'ki chen tzuveiti', and that its verses are from the eighth day, not the milu'im verse. R. Yosei bar Chanina says the trousers are not written in the passage, and 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah; the Gemara accepts this for the trousers, which are written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar' that even the reading of the passage, even speech, is indispensable. The Gemara then asks how he dressed them; after objecting that 'what was, was', and that in the future Moses will be with them, it explains the question as a way to understand the verses. The sons of R. Chiya and R. Yochanan dispute whether it was Aaron and afterward his sons or Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron came first, since in both command and performance Aaron precedes; they disagree about the belt. Each view cites its verses, and the Gemara challenges the at-once view from 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
     sugyot: [
       {
         id: "yoma-005b-s01",
@@ -11115,9 +11115,9 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Indispensability of matters not written in the command passage; the baraita on three phrases; trousers, tenth of the ephah, and the reading of the passage",
-          oneLine: "Three Amoraim give sources that a matter not written in this section is also indispensable; a baraita glosses 'ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem'; R. Yosei bar Chanina includes the trousers and the tenth of the ephah; R. Yochanan says even the reading of the passage is indispensable.",
-          shortSummary: "The Gemara asks: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is, for example, the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.) Rav Nachman bar Yitzchak learns it from a gezerah shavah 'petach' - 'petach'. Rav Mesharshiya: 'ushmartem et mishmeret Hashem' - indispensable. Rav Ashi: 'ki chen tzuveiti' - indispensable. A baraita then glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tzuveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita appears here because Rav Ashi expounded 'ki chen tzuveiti', and that it refers to verses of the eighth day. R. Yosei bar Chanina: the trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah. The Gemara: the trousers are written in the matter of the garments, but the tenth of the ephah, from where? It is learned 'zeh' - 'zeh' from 'zeh korban Aharon uvanav'. R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
-          whats: "The sugya asks for the source that a matter not written in 'this section' is also indispensable. Rashi identifies the section as the command passage of the milu'im (Ve'ata tetzaveh) and gives as an example the placing of the Urim and Tumim in the breastplate, which is not written in the milu'im command passage but written in the performance passage (Tzav). Rav Nachman bar Yitzchak derives it from a gezerah shavah on 'petach'; Rashi explains that 'petach ohel moed' is extra in the command passage and also appears in the performance passage. Rav Mesharshiya cites 'ushmartem et mishmeret Hashem'; Rashi explains that indispensability is then written in the performance passage itself, so no gezerah shavah is needed. Rav Ashi cites 'ki chen tzuveiti'. A baraita glosses three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. According to Rashi, these are verses of the eighth day: the first about eating the mincha while onenim over Nadav and Avihu, the second said when Moses found that the sin-offering goat had been burned, the third about the thigh and breast. R. Yosei bar Chanina states that the trousers are not written in the passage and that 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. The Gemara accepts the trousers, written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' that even the reading of the passage is indispensable: even speech is indispensable.",
+          oneLine: "Three Amoraim give sources that a matter not written in this section is also indispensable; a baraita glosses 'ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem'; R. Yosei bar Chanina includes the trousers and the tenth of the ephah; R. Yochanan says even the reading of the passage is indispensable.",
+          shortSummary: "The Gemara asks: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.) Rav Nachman bar Yitzchak learns it from a gezerah shavah 'petach' - 'petach'. Rav Mesharshiya: 'ushmartem et mishmeret Hashem' - indispensable. Rav Ashi: 'ki chen tzuveiti' - indispensable. A baraita then glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita appears here because Rav Ashi expounded 'ki chen tzuveiti', and that it refers to verses of the eighth day. R. Yosei bar Chanina: the trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah. The Gemara: the trousers are written in the matter of the garments, but the tenth of the ephah, from where? It is learned 'zeh' - 'zeh' from 'zeh korban Aharon uvanav'. R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
+          whats: "The sugya asks for the source that a matter not written in 'this section' is also indispensable. Rashi identifies the section as the command passage of the milu'im (Ve'ata tetzaveh) and gives as an example the placing of the Urim and Tumim in the breastplate, which is not written in the milu'im command passage but written in the performance passage (Tzav). Rav Nachman bar Yitzchak derives it from a gezerah shavah on 'petach'; Rashi explains that 'petach ohel moed' is extra in the command passage and also appears in the performance passage. Rav Mesharshiya cites 'ushmartem et mishmeret Hashem'; Rashi explains that indispensability is then written in the performance passage itself, so no gezerah shavah is needed. Rav Ashi cites 'ki chen tzuveiti'. A baraita glosses three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. According to Rashi, these are verses of the eighth day: the first about eating the mincha while onenim over Nadav and Avihu, the second said when Moses found that the sin-offering goat had been burned, the third about the thigh and breast. R. Yosei bar Chanina states that the trousers are not written in the passage and that 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. The Gemara accepts the trousers, written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' that even the reading of the passage is indispensable: even speech is indispensable.",
           hint: "Which source does each Amora give for a matter not written in this section, and how does the tenth of the ephah come to be included through 've-zeh hadavar'?"
         },
         learning: {
@@ -11164,7 +11164,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A matter not written in this section",
             speaker: "Gemara",
-            text: "Granted for a matter written in this section; a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is, for example, the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.)",
+            text: "Granted for a matter written in this section; a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -11224,13 +11224,13 @@ const DAF_CONTENT = {
             type: "digression",
             label: "Baraita on three phrases",
             speaker: "Baraita",
-            text: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. (Rashi: the baraita is placed here because Rav Ashi expounded 'ki chen tzuveiti'; its verses are of the eighth day, about the mincha, the burned sin-offering goat, and the thigh and breast.)",
+            text: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. (Rashi: the baraita is placed here because Rav Ashi expounded 'ki chen tzuveiti'; its verses are of the eighth day, about the mincha, the burned sin-offering goat, and the thigh and breast.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-005b-l05",
                 vilnaLine: 5,
-                note: "The baraita on 'ki chen tzuveiti', 'ka'asher tzuveiti', 'ka'asher tziva Hashem'"
+                note: "The baraita on 'ki chen tzuveiti', 'ka'asher tziveiti', 'ka'asher tziva Hashem'"
               }
             ]
           },
@@ -11312,7 +11312,7 @@ const DAF_CONTENT = {
             correction: "Only Rav Nachman bar Yitzchak cites a gezerah shavah ('petach' - 'petach'). Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' and Rav Ashi cites 'ki chen tzuveiti', each as indispensability; Rashi adds on Rav Mesharshiya that no gezerah shavah is needed."
           },
           {
-            misconception: "'Ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem' receive the same gloss in the baraita.",
+            misconception: "'Ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem' receive the same gloss in the baraita.",
             correction: "The baraita glosses each differently: in aninut they shall eat it; at the time of the event he said it to them; and I do not say it on my own. Rashi locates these phrases in the verses of the eighth day."
           },
           {
@@ -11328,7 +11328,7 @@ const DAF_CONTENT = {
           },
           {
             type: "sequence",
-            item: "The baraita's three phrases with the gloss under each: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - not on my own I say it"
+            item: "The baraita's three phrases with the gloss under each: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - not on my own I say it"
           },
           {
             type: "text",
@@ -11348,12 +11348,12 @@ const DAF_CONTENT = {
           },
           {
             type: "short_answer",
-            question: "How does the baraita gloss 'ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem'?",
-            answer: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own."
+            question: "How does the baraita gloss 'ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem'?",
+            answer: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own."
           },
           {
             type: "multiple_choice",
-            question: "From which verse do R. Yochanan and R. Shimon ben Yochai learn that even the reading of the passage is indispensable?",
+            question: "From which verse does R. Yochanan, in the name of R. Shimon ben Yochai, learn that even the reading of the passage is indispensable?",
             answer: "'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
             distractors: [
               "The gezerah shavah 'petach' - 'petach'",
@@ -11377,7 +11377,7 @@ const DAF_CONTENT = {
           "leviticus",
           "moses",
           "priestly-vestments",
-          "aninus"
+          "aninut"
         ],
         review: {
           learning: "ai_generated",
@@ -11393,7 +11393,7 @@ const DAF_CONTENT = {
         sugyaNumber: 2,
         lineRange: {
           startLineId: "yoma-005b-l19",
-          endLineId: "yoma-005b-l24",
+          endLineId: "yoma-005b-l25",
           startVilnaLine: 19,
           endVilnaLine: 34
         },
@@ -11402,7 +11402,7 @@ const DAF_CONTENT = {
           oneLine: "'How did he dress them?' is asked to understand the verses; the sons of R. Chiya and R. Yochanan dispute Aaron-then-sons versus at once, Abaye limits the dispute to the belt, and the Gemara challenges the at-once view as the amud ends.",
           shortSummary: "The Gemara asks how he dressed them, and objects: what was, was. Rather, how will he dress them in the future? Objection: in the future too, when Aaron and his sons come, Moses is with them. Rather, the question is asked to understand the verses (Rashi: so that they do not contradict each other). The sons of R. Chiya and R. Yochanan disagree: one says Aaron and afterward his sons, one says Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron and afterward his sons, since in both the command and the performance Aaron comes first; they disagree about the belt. The Aaron-first view cites 'vayachgor oto ba'avnet' and afterward 'vayachgor otam avnet'; the at-once view cites 'vechagarta otam'. The Gemara challenges the at-once view: is it not written 'vayachgor oto ba'avnet' and afterward 'vayachgor otam avnet'? The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
           whats: "The Gemara asks how Moses dressed Aaron and his sons (Rashi: the order of the garments for the father and the sons). It rejects the question as about the past ('what was, was') and as about the future ('when Aaron and his sons come, Moses is with them'), and concludes that it is asked to understand the verses; Rashi explains: so that the verses do not contradict each other. The sons of R. Chiya and R. Yochanan dispute: Aaron and afterward his sons, or Aaron and his sons at once. Abaye says that for the tunic and mitre all agree Aaron came first, because in both the command and the performance Aaron comes first; the dispute is about the belt. The Aaron-first view cites 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'; the at-once view cites 'vechagarta otam'. Rashi places 'vechagarta otam avnet Aharon uvanav' in the command passage and 'vayachgor oto ba'avnet' in the performance passage, and says the at-once view follows the command. The Gemara then challenges the at-once view with 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' before the answer; the discussion continues on the next amud.",
-          hint: "After setting aside 'what was, was' and the future, why does the Gemara still ask how he dressed them, and which garment remains in dispute according to Abaye?"
+          hint: "After the objections 'what was, was' and that in the future Moses is with them, why does the Gemara still ask how he dressed them, and which garment remains in dispute according to Abaye?"
         },
         learning: {
           learnerQuestion: "If 'what was, was', why does the Gemara still ask how Moses dressed Aaron and his sons?",
@@ -11429,8 +11429,8 @@ const DAF_CONTENT = {
           { id: "yoma-005b-l22", kind: "gemara", he: "אֶלָּא: כֵּיצַד הִלְבִּישָׁן לְמִיסְבַּר קְרָאֵי.\nפְּלִיגִי בָּהּ בְּנֵי רַבִּי חִיָּיא וְרַבִּי יוֹחָנָן. חַד אָמַר:\nאַהֲרֹן וְאַחַר כָּךְ בָּנָיו, וְחַד אָמַר: אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת.",
             vilna_line: 22, en: "<b>Rather,</b> the question is: <b>How</b> did Moses <b>dress them?</b> The Gemara seeks <b>to explain the verses</b> on this topic, as they appear somewhat contradictory. The Gemara responds: <b>The sons of Rabbi Ḥiyya and Rabbi Yoḥanan disagree with regard to</b> this matter. <b>One said:</b> Moses dressed <b>Aaron</b> first <b>and afterward</b> Moses dressed <b>his sons; and one said:</b> Moses dressed <b>Aaron and his sons simultaneously,</b> i.e., consecutively from one to the next, without interruption, to avoid changing the order prescribed in the verses.", en_lit: "Rather, How dress them? to explain the verses The sons of Rabbi Ḥiyya and Rabbi Yoḥanan disagree with regard to One said: Aaron and afterward his sons; and one said: Aaron and his sons simultaneously,",
             sefaria_ref: "Yoma.5b.8", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-005b-l24", kind: "gemara", he: "אָמַר\nאַבָּיֵי: בְּכֻתּוֹנֶת וּמִצְנֶפֶת כּוּלֵּי\nעָלְמָא לָא פְּלִיגִי דְּאַהֲרֹן וְאַחַר כָּךְ בָּנָיו. דְּבֵין\nבְּצַוּוֹאָה וּבֵין בַּעֲשִׂיָּה אַהֲרֹן קָדֵים. כִּי פְּלִיגִי\nבְּאַבְנֵט. מַאן דְּאָמַר אַהֲרֹן וְאַחַר כָּךְ בָּנָיו,\nדִּכְתִיב: ״וַיַּחְגּוֹר אוֹתוֹ בָּאַבְנֵט״, וַהֲדַר כְּתִיב:\n״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״. וּמַאן דְּאָמַר אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת, דִּכְתִיב: ״וְחָגַרְתָּ אוֹתָם״. וּלְמַאן\nדְּאָמַר אַהֲרֹן וּבָנָיו בְּבַת אַחַת, הָכְתִיב: ״וַיַּחְגּוֹר\nאוֹתוֹ בְּאַבְנֵט״ וַהֲדַר כְּתִיב: ״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״!",
-            vilna_line: 24, en: "<b>Abaye said:</b> With regard to the <b>tunic and mitre everyone agrees that</b> Moses dressed <b>Aaron and afterward his sons, as both in</b> the portion of <b>the command</b> concerning the inauguration <b>and in</b> the portion of <b>the implementation,</b> mention of <b>Aaron precedes</b> mention of his sons. <b>When they disagree,</b> it is <b>with regard to the belt.</b> The Gemara elaborates. The <b>one who said:</b> Moses dressed <b>Aaron and afterward his sons</b> derives it from that <b>which is written: \"And he girded him with the belt\"</b> (Leviticus 8:7), <b>and then it is written: \"And he girded them with belts\"</b> (Leviticus 8:13). Moses first dressed Aaron in all of the garments, including the belt, and then Moses dressed Aaron's sons. <b>And</b> the <b>one who said:</b> Moses dressed <b>Aaron and his sons, simultaneously</b> derives it from that <b>which is</b> subsequently <b>written: \"And gird them</b> with belts, Aaron and his sons\" (Exodus 29:9), indicating that Moses girded them all with belts simultaneously. The Gemara asks: <b>And</b> according <b>to the one who says:</b> Moses dressed <b>Aaron and his sons simultaneously, isn't it written: He girded him with the belt, and then it is written: He girded them with belts,</b> clearly indicating that he dressed Aaron and then his sons?", en_lit: "Abaye said: tunic and mitre everyone agrees that Aaron and afterward his sons, as both in the command and in the implementation, Aaron precedes When they disagree, with regard to the belt. one who said: Aaron and afterward his sons which is written: “And he girded him with the belt” and then it is written: “And he girded them with belts” And one who said: Aaron and his sons, simultaneously which is written: “And gird them And to the one who says: Aaron and his sons simultaneously, isn’t it written: He girded him with the belt, and then it is written: He girded them with belts,",
+          { id: "yoma-005b-l25", kind: "gemara", he: "אָמַר אַבָּיֵי: בְּכֻתּוֹנֶת וּמִצְנֶפֶת כּוּלֵּי\nעָלְמָא לָא פְּלִיגִי דְּאַהֲרֹן וְאַחַר כָּךְ בָּנָיו. דְּבֵין\nבְּצַוּוֹאָה וּבֵין בַּעֲשִׂיָּה אַהֲרֹן קָדֵים. כִּי פְּלִיגִי\nבְּאַבְנֵט. מַאן דְּאָמַר אַהֲרֹן וְאַחַר כָּךְ בָּנָיו,\nדִּכְתִיב: ״וַיַּחְגּוֹר אוֹתוֹ בָּאַבְנֵט״, וַהֲדַר כְּתִיב:\n״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״. וּמַאן דְּאָמַר אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת, דִּכְתִיב: ״וְחָגַרְתָּ אוֹתָם״. וּלְמַאן\nדְּאָמַר אַהֲרֹן וּבָנָיו בְּבַת אַחַת, הָכְתִיב: ״וַיַּחְגּוֹר\nאוֹתוֹ בְּאַבְנֵט״ וַהֲדַר כְּתִיב: ״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״!",
+            vilna_line: 25, en: "<b>Abaye said:</b> With regard to the <b>tunic and mitre everyone agrees that</b> Moses dressed <b>Aaron and afterward his sons, as both in</b> the portion of <b>the command</b> concerning the inauguration <b>and in</b> the portion of <b>the implementation,</b> mention of <b>Aaron precedes</b> mention of his sons. <b>When they disagree,</b> it is <b>with regard to the belt.</b> The Gemara elaborates. The <b>one who said:</b> Moses dressed <b>Aaron and afterward his sons</b> derives it from that <b>which is written: \"And he girded him with the belt\"</b> (Leviticus 8:7), <b>and then it is written: \"And he girded them with belts\"</b> (Leviticus 8:13). Moses first dressed Aaron in all of the garments, including the belt, and then Moses dressed Aaron's sons. <b>And</b> the <b>one who said:</b> Moses dressed <b>Aaron and his sons, simultaneously</b> derives it from that <b>which is</b> subsequently <b>written: \"And gird them</b> with belts, Aaron and his sons\" (Exodus 29:9), indicating that Moses girded them all with belts simultaneously. The Gemara asks: <b>And</b> according <b>to the one who says:</b> Moses dressed <b>Aaron and his sons simultaneously, isn't it written: He girded him with the belt, and then it is written: He girded them with belts,</b> clearly indicating that he dressed Aaron and then his sons?", en_lit: "Abaye said: tunic and mitre everyone agrees that Aaron and afterward his sons, as both in the command and in the implementation, Aaron precedes When they disagree, with regard to the belt. one who said: Aaron and afterward his sons which is written: “And he girded him with the belt” and then it is written: “And he girded them with belts” And one who said: Aaron and his sons, simultaneously which is written: “And gird them And to the one who says: Aaron and his sons simultaneously, isn’t it written: He girded him with the belt, and then it is written: He girded them with belts,",
             sefaria_ref: "Yoma.5b.9", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
@@ -11503,7 +11503,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 25,
                 note: "Abaye limits the dispute to the belt"
               }
@@ -11518,7 +11518,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 28,
                 note: "The verses cited for each view"
               }
@@ -11533,7 +11533,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 31,
                 note: "Challenge to the at-once view; the answer continues on the next amud"
               }
@@ -11551,7 +11551,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The Gemara asks how Moses dressed them only out of historical interest.",
-            correction: "The Gemara rejects 'what was, was' and the future reason, and says the question is asked to understand the verses (Rashi: so that they do not contradict each other)."
+            correction: "The Gemara objects 'what was, was', also rejects reading it as a question about the future, and says the question is asked to understand the verses (Rashi: so that they do not contradict each other)."
           },
           {
             misconception: "All garments are disputed.",
@@ -11617,12 +11617,12 @@ const DAF_CONTENT = {
       },
       {
         he: "עֲשִׂירִית הָאֵיפָה",
-        translit: "Asiris HaEifah",
+        translit: "Asirit HaEifah",
         en: "A tenth of an ephah. R. Yosei bar Chanina includes it through 've-zeh hadavar'; the Gemara links it by gezerah shavah 'zeh' - 'zeh' to 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah'. Rashi: priests bring it on the day of their initiation, even an ordinary priest, and the Kohen Gadol every day."
       },
       {
         he: "אֲנִינוּת",
-        translit: "Aninus",
+        translit: "Aninut",
         en: "The state of an onen, a mourner. The baraita says of 'ki chen tzuveiti': they shall eat it in aninut. Rashi: they were onenim over Nadav and Avihu, sacred food is forbidden to an onen by a kal vachomer from ma'aser, and Moses told them to eat the mincha, so he had to say 'ki chen tzuveiti'."
       },
       {
@@ -12510,7 +12510,7 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "yoma-005b-l22",
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12524,7 +12524,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12538,7 +12538,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12552,7 +12552,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12566,7 +12566,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12580,7 +12580,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12594,7 +12594,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       }
     ],
