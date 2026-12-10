@@ -1106,6 +1106,51 @@ def certificate_status(module: str, daf: str, daf_doc: Dict[str, Any], sugya: Di
     return ("CERTIFIED" if not problems else "STALE"), problems
 
 
+TRUST_POLICY_PATH = REPO / "scripts" / "semantic_trust_policy.json"
+LEGACY_UNTRUSTED_STATE = "CERTIFIED_LEGACY_UNTRUSTED"
+
+
+def load_trust_policy(module: str) -> Dict[str, Any] | None:
+    """Owner trust policy for a module, or None when the module has none.
+
+    A module without an entry trusts every structurally valid certificate
+    (the historical behaviour). A module with an entry trusts only
+    certificates whose three review ids all start with a listed prefix.
+    """
+    try:
+        data = json.loads(TRUST_POLICY_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    entry = (data.get("modules") or {}).get(module)
+    if not isinstance(entry, dict):
+        return None
+    prefixes = entry.get("trustedReviewIdPrefixes")
+    if not isinstance(prefixes, list) or not prefixes or not all(isinstance(p, str) and p for p in prefixes):
+        return None
+    return entry
+
+
+def certificate_trusted(module: str, record: Any) -> bool:
+    """True when the owner trust policy accepts this certificate's run.
+
+    This never upgrades anything: it is consulted only for a record that
+    `certificate_status` already computes as CERTIFIED, and can only report
+    it as less than certified.
+    """
+    policy = load_trust_policy(module)
+    if policy is None:
+        return True
+    if not isinstance(record, dict):
+        return False
+    prefixes = tuple(policy["trustedReviewIdPrefixes"])
+    for block_name in ("firstPass", "secondPass", "finalAudit"):
+        block = record.get(block_name)
+        review_id = block.get("reviewId") if isinstance(block, dict) else None
+        if not isinstance(review_id, str) or not review_id.startswith(prefixes):
+            return False
+    return True
+
+
 def corpus_status(module: str) -> Tuple[Dict[str, int], Dict[str, Dict[str, Any]]]:
     registry = load_registry(module)
     corpus = load_corpus(module)
@@ -1113,6 +1158,16 @@ def corpus_status(module: str) -> Tuple[Dict[str, int], Dict[str, Dict[str, Any]
     details: Dict[str, Dict[str, Any]] = {}
     for sid, (daf, doc, sugya) in corpus.items():
         effective, problems = certificate_status(module, daf, doc, sugya, registry["records"].get(sid))
+        if effective == "CERTIFIED" and not certificate_trusted(module, registry["records"].get(sid)):
+            # The fingerprints still bind (so the ratchet keeps protecting the
+            # payload from unreviewed edits), but the owner does not trust the
+            # run that issued this certificate. Status, the campaign queue and
+            # --strict must never count it as certified.
+            effective = LEGACY_UNTRUSTED_STATE
+            problems = [
+                "certificate was issued by a review run the owner trust policy does not accept "
+                "(scripts/semantic_trust_policy.json); a fresh source-first review cycle is required"
+            ]
         counts[effective] = counts.get(effective, 0) + 1
         details[sid] = {"daf": daf, "state": effective, "problems": problems}
     orphaned = sorted(set(registry["records"]) - set(corpus))

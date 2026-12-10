@@ -584,18 +584,140 @@ function ShareButton({ sugya, title }) {
 // =============================================================================
 // LEARNING LAYER COMPONENTS (v1.0 schema fields)
 // =============================================================================
-function ArgumentFlowPanel({ steps, hideLabel = false }) {
+// Schema values that are slugs or snake_case ids ("legal_principle",
+// "kohen-gadol") read as plain words on screen. Display only: the stored
+// value is never changed, and a value that is already a label passes through.
+function humanizeSlug(v) {
+  return String(v == null ? "" : v).replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim();
+}
+
+const DIFFICULTY_LABELS = { intro: "Intro", intermediate: "Intermediate", advanced: "Advanced" };
+
+// Line lookup for source references. Built once per module from the loaded
+// data: line id -> { daf, vilnaStart }, and Sefaria segment ref -> line id.
+let LINE_INDEX = null;
+function lineIndex() {
+  if (LINE_INDEX) return LINE_INDEX;
+  const byId = new Map();
+  const bySefariaRef = new Map();
+  for (const [dafId, c] of Object.entries(DAF_CONTENT)) {
+    for (const s of (c.sugyot || [])) {
+      for (const l of (s.lines || [])) {
+        if (!l || !l.id) continue;
+        byId.set(l.id, { daf: s.daf || dafId, vilnaStart: l.vilna_line });
+        if (l.sefaria_ref && !bySefariaRef.has(l.sefaria_ref)) bySefariaRef.set(l.sefaria_ref, l.id);
+      }
+    }
+  }
+  LINE_INDEX = { byId, bySefariaRef };
+  return LINE_INDEX;
+}
+
+// Normalizes one sourceRefs entry (all three legal shapes in
+// shared/schema_map.js) to { key, label, note, lineId, daf } or null.
+// Nothing is invented: a ref that names no resolvable line still shows its
+// own text, it just is not clickable.
+function resolveSourceRef(ref, currentDaf) {
+  const idx = lineIndex();
+  if (typeof ref === "string") {
+    const text = ref.trim();
+    if (!text) return null;
+    const lineId = idx.bySefariaRef.get(text) || null;
+    const hit = lineId ? idx.byId.get(lineId) : null;
+    return { key: "s:" + text, label: text.replace(/\./g, " ").replace(/ (\d+)$/, ":$1"), note: "", lineId, daf: hit ? hit.daf : null, vilnaLine: null };
+  }
+  if (!ref || typeof ref !== "object") return null;
+  if (ref.refType === "crossDaf") {
+    if (!ref.targetDaf) return null;
+    const n = ref.targetVilnaLine;
+    return {
+      key: "x:" + ref.targetDaf + ":" + (ref.targetLineId || "") + ":" + (n == null ? "" : n),
+      label: TRACTATE_META.title + " " + ref.targetDaf + (n == null ? "" : ", line " + n),
+      note: typeof ref.note === "string" ? ref.note.trim() : "",
+      lineId: ref.targetLineId || null, daf: ref.targetDaf, vilnaLine: n == null ? null : n,
+    };
+  }
+  if (!ref.lineId && ref.vilnaLine == null) return null;
+  const hit = ref.lineId ? idx.byId.get(ref.lineId) : null;
+  return {
+    key: "l:" + (ref.lineId || "") + ":" + (ref.vilnaLine == null ? "" : ref.vilnaLine),
+    label: ref.vilnaLine == null ? "Source line" : "Line " + ref.vilnaLine,
+    note: typeof ref.note === "string" ? ref.note.trim() : "",
+    // A lineId that names no line in the loaded data is shown as plain text,
+    // never as a link that goes nowhere.
+    lineId: hit ? ref.lineId : null, daf: hit ? hit.daf : currentDaf, vilnaLine: ref.vilnaLine == null ? null : ref.vilnaLine,
+  };
+}
+
+// Scroll the reader to a Gemara line on this page and flash it briefly.
+// Touches no layout: it only toggles a transient class on the line.
+function jumpToLine(lineId, vilnaLine) {
+  if (!lineId) return;
+  let target = null;
+  for (const el of document.querySelectorAll("[data-gemara-line-id]")) {
+    if (el.getAttribute("data-gemara-line-id") === lineId) { target = el; break; }
+  }
+  if (!target) return;
+  const hit = lineIndex().byId.get(lineId);
+  const rows = target.querySelectorAll(".vilna-row");
+  const rowIdx = hit && vilnaLine != null && hit.vilnaStart != null ? vilnaLine - hit.vilnaStart : -1;
+  const row = rowIdx >= 0 && rowIdx < rows.length ? rows[rowIdx] : null;
+  (row || target).scrollIntoView({ behavior: "smooth", block: "center" });
+  target.classList.add("line-ref-flash");
+  setTimeout(() => target.classList.remove("line-ref-flash"), 2200);
+}
+
+// "Source" links under an argument step or quiz question: which Gemara line
+// the statement rests on (sourceRefs). Same-page refs jump to the line;
+// refs to another daf open that daf.
+function SourceRefs({ refs, currentDaf, field }) {
+  if (!Array.isArray(refs) || !refs.length) return null;
+  const seen = new Set();
+  const items = [];
+  for (const r of refs) {
+    const item = resolveSourceRef(r, currentDaf);
+    if (!item || seen.has(item.key + "|" + item.note)) continue;
+    seen.add(item.key + "|" + item.note);
+    items.push(item);
+  }
+  if (!items.length) return null;
+  return (
+    <span className="src-refs" data-field={field}>
+      <span className="src-refs-label">Source</span>
+      {items.map(item => {
+        const samePage = item.lineId && item.daf === currentDaf;
+        const otherPage = item.daf && item.daf !== currentDaf;
+        return (
+          <span key={item.key + "|" + item.note} className="src-ref">
+            {samePage ? (
+              <button type="button" className="src-ref-link" data-ref-line-id={item.lineId} onClick={() => jumpToLine(item.lineId, item.vilnaLine)}
+                title="Go to this line on the page">{item.label}</button>
+            ) : otherPage ? (
+              <a className="src-ref-link" href={"?module=" + encodeURIComponent(TRACTATE_META.id) + "&daf=" + encodeURIComponent(item.daf)}>{item.label}</a>
+            ) : (
+              <span className="src-ref-text">{item.label}</span>
+            )}
+            {item.note && <span className="src-ref-note">{item.note}</span>}
+          </span>
+        );
+      })}
+    </span>
+  );
+}
+
+function ArgumentFlowPanel({ steps, hideLabel = false, currentDaf }) {
   if (!steps || !steps.length) return null;
   return (
     <div className="learn-panel learn-args">
       {!hideLabel && <span className="learn-label">Argument flow</span>}
       <ol className="arg-steps">
-        {steps.map(step => (
-          <li key={step.id} className={"arg-step arg-step--" + step.type}>
+        {steps.map((step, i) => (
+          <li key={step.id + ":" + i} className={"arg-step arg-step--" + step.type} data-step-id={step.id}>
             <span className="arg-type">{step.type}</span>
             {step.label && <strong className="arg-label">{step.label}</strong>}
             {step.speaker && <em className="arg-speaker">{step.speaker}</em>}
             <span className="arg-text">{step.text}</span>
+            <SourceRefs refs={step.sourceRefs} currentDaf={currentDaf} field="argumentFlow.sourceRefs" />
           </li>
         ))}
       </ol>
@@ -627,7 +749,7 @@ function useMediaQuery(query) {
   return matches;
 }
 
-function ArgumentFlowDisclosure({ steps }) {
+function ArgumentFlowDisclosure({ steps, currentDaf }) {
   const isMobile = useMediaQuery("(max-width: 720px)");
   const [open, setOpen] = useState(() => (
     typeof window !== "undefined" && typeof window.matchMedia === "function"
@@ -648,7 +770,7 @@ function ArgumentFlowDisclosure({ steps }) {
     >
       <summary>Argument flow</summary>
       <div className="argument-flow-disclosure-content">
-        <ArgumentFlowPanel steps={steps} hideLabel />
+        <ArgumentFlowPanel steps={steps} hideLabel currentDaf={currentDaf} />
       </div>
     </details>
   );
@@ -671,14 +793,38 @@ function deriveFallbackTitle(display, learning) {
   return snippet.trim() + "...";
 }
 
-function SugyaWhats({ whats }) {
-  if (!whats) return null;
+function SugyaWhats({ whats, shortSummary }) {
+  if (!whats && !shortSummary) return null;
   return (
-    <div className="sugya-whats">
-      <span className="label">What's happening</span>
-      <p>{whats}</p>
-    </div>
+    <>
+      {shortSummary && (
+        <div className="sugya-whats sugya-short">
+          <span className="label">In short</span>
+          <p data-field="display.shortSummary">{shortSummary}</p>
+        </div>
+      )}
+      {whats && (
+        <div className="sugya-whats">
+          <span className="label">What's happening</span>
+          <p>{whats}</p>
+        </div>
+      )}
+    </>
   );
+}
+
+// alternateAngles entries are either a plain string or { angle, text } (the
+// legacy keys desc/description hold the same text). Returns { angle, text }.
+function normalizeAngles(list) {
+  const out = [];
+  for (const a of (Array.isArray(list) ? list : [])) {
+    if (typeof a === "string") { if (a.trim()) out.push({ angle: "", text: a.trim() }); continue; }
+    if (!a || typeof a !== "object") continue;
+    const text = [a.text, a.desc, a.description].find(v => typeof v === "string" && v.trim());
+    const angle = typeof a.angle === "string" ? a.angle.trim() : "";
+    if (text || angle) out.push({ angle, text: text ? text.trim() : "" });
+  }
+  return out;
 }
 
 // Sugyot enriched before the canonical display/learning schema landed (see
@@ -687,9 +833,15 @@ function SugyaWhats({ whats }) {
 // takeaway. hasCanonicalCore distinguishes the two shapes so the panel can show
 // real legacy content under honest labels instead of going blank while those
 // sugyot await a backfill pass.
-function LearningPanel({ learning, display, finalRuling, misconceptions }) {
+function LearningPanel({ learning, display, finalRuling, misconceptions, sugya }) {
   if (!learning) return null;
-  const { learnerQuestion, coreTension, takeaway, ahaMoment, memoryAnchor, summary, openQuestion } = learning;
+  const { learnerQuestion, coreTension, coreMove, resolution, takeaway, ahaMoment, learningBlocker, memoryAnchor, reasoningPattern, summary, openQuestion } = learning;
+  const sg = sugya || {};
+  const prereqs = (Array.isArray(sg.prerequisiteKnowledge) ? sg.prerequisiteKnowledge : []).filter(p => typeof p === "string" && p.trim());
+  const learnFirst = resolveRelatedSugyot(sg.requiresUnderstanding, sg.id);
+  const angles = normalizeAngles(sg.alternateAngles).concat(normalizeAngles(learning.alternateAngles));
+  const pattern = reasoningPattern && typeof reasoningPattern === "object" && (reasoningPattern.id || reasoningPattern.notes) ? reasoningPattern : null;
+  const stepById = new Map((Array.isArray(sg.argumentFlow) ? sg.argumentFlow : []).map((st, i) => [st.id, { n: i + 1, label: st.label }]));
   const hasCanonicalCore = !!learnerQuestion || !!(takeaway && takeaway.text);
   const hasFallbackContent = !!ahaMoment || !!memoryAnchor || !!summary || !!openQuestion;
   const ruling = typeof finalRuling === "string" ? finalRuling.trim() : "";
@@ -697,6 +849,28 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
   if (!hasCanonicalCore && !hasFallbackContent && !ruling && !mistakes.length) return null;
   return (
     <div className={"learn-panel learn-meta" + (hasCanonicalCore ? "" : " learn-panel-fallback")}>
+      {(prereqs.length > 0 || learnFirst.length > 0) && (
+        <div className="learn-row learn-prereq">
+          <span className="learn-label">Before you start</span>
+          {prereqs.length > 0 && (
+            <ul className="learn-list" data-field="prerequisiteKnowledge">
+              {prereqs.map((p, i) => <li key={i}>{p}</li>)}
+            </ul>
+          )}
+          {learnFirst.length > 0 && (
+            <ul className="learn-list learn-first" data-field="requiresUnderstanding">
+              {learnFirst.map(r => (
+                <li key={r.id}>
+                  <span className="learn-first-lead">Learn first: </span>
+                  <a data-sugya-id={r.id} href={"?module=" + encodeURIComponent(TRACTATE_META.id) + "&daf=" + encodeURIComponent(r.daf) + "#" + encodeURIComponent(r.id)}>
+                    <span className="related-daf">{TRACTATE_META.title} {r.daf}</span> {r.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
       {learnerQuestion && (
         <div className="learn-row">
           <span className="learn-label">Learner question</span>
@@ -709,9 +883,24 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
           <p>{coreTension}</p>
         </div>
       )}
+      {coreMove && (
+        <div className="learn-row">
+          <span className="learn-label">Key move</span>
+          <p data-field="learning.coreMove">{coreMove}</p>
+        </div>
+      )}
+      {resolution && (
+        <div className="learn-row">
+          <span className="learn-label">Resolution</span>
+          <p data-field="learning.resolution">{resolution}</p>
+        </div>
+      )}
       {takeaway && takeaway.text && (
         <div className="learn-row learn-takeaway">
-          <span className="learn-label">Takeaway</span>
+          <span className="learn-label">
+            Takeaway
+            {takeaway.type && <span className="learn-kind" data-field="learning.takeaway.type" data-value={takeaway.type}>{humanizeSlug(takeaway.type)}</span>}
+          </span>
           <p>{takeaway.text}</p>
         </div>
       )}
@@ -719,6 +908,12 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
         <div className="learn-row learn-ruling">
           <span className="learn-label">Bottom line</span>
           <p>{ruling}</p>
+        </div>
+      )}
+      {learningBlocker && (
+        <div className="learn-row learn-blocker">
+          <span className="learn-label">Watch out</span>
+          <p data-field="learning.learningBlocker">{learningBlocker}</p>
         </div>
       )}
       {mistakes.length > 0 && (
@@ -729,6 +924,11 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
               <li key={i} className="learn-mistake">
                 <p className="learn-mistake-wrong"><strong>Not quite:</strong> {m.misconception}</p>
                 <p className="learn-mistake-right"><strong>Actually:</strong> {m.correction}</p>
+                {m.correctedByStepId && stepById.has(m.correctedByStepId) && (
+                  <p className="learn-mistake-step" data-field="misconceptions.correctedByStepId" data-value={m.correctedByStepId}>
+                    See argument step {stepById.get(m.correctedByStepId).n}{stepById.get(m.correctedByStepId).label ? ": " + stepById.get(m.correctedByStepId).label : ""}
+                  </p>
+                )}
               </li>
             ))}
           </ul>
@@ -744,6 +944,33 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
         <div className="learn-row">
           <span className="learn-label">Memory anchor</span>
           <p>{memoryAnchor}</p>
+        </div>
+      )}
+      {pattern && (
+        <div className="learn-row learn-pattern" data-field="learning.reasoningPattern">
+          <span className="learn-label">
+            Reasoning pattern
+            {pattern.category && <span className="learn-kind" data-part="category" data-value={pattern.category}>{humanizeSlug(pattern.category)}</span>}
+          </span>
+          <p>
+            {pattern.id && <strong className="learn-pattern-name" data-part="id" data-value={pattern.id}>{humanizeSlug(pattern.id)}</strong>}
+            {pattern.id && pattern.notes ? ". " : ""}
+            {pattern.notes && <span data-part="notes">{pattern.notes}</span>}
+          </p>
+        </div>
+      )}
+      {angles.length > 0 && (
+        <div className="learn-row learn-angles" data-field="alternateAngles">
+          <span className="learn-label">{angles.length === 1 ? "Another angle" : "Other angles"}</span>
+          <ul className="learn-list">
+            {angles.map((a, i) => (
+              <li key={i}>
+                {a.angle && <strong className="learn-angle-name">{a.angle}</strong>}
+                {a.angle && a.text ? ": " : ""}
+                {a.text && <span className="learn-angle-text">{a.text}</span>}
+              </li>
+            ))}
+          </ul>
         </div>
       )}
       {!hasCanonicalCore && summary && (
@@ -794,7 +1021,18 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
   // Related sugyot: only ids that resolve to a sugya in this tractate.
   const relatedLinks = useMemo(() => resolveRelatedSugyot(sugya.relatedSugyot, sugya.id), [sugya.relatedSugyot, sugya.id]);
 
-  const hasUnderstanding = !!whats || !!learning;
+  const shortSummary = typeof display.shortSummary === "string" ? display.shortSummary.trim() : "";
+  const difficulty = typeof sugya.difficulty === "string" ? sugya.difficulty.trim() : "";
+  const topicTags = useMemo(() => {
+    const seen = new Set();
+    return (Array.isArray(sugya.topicTags) ? sugya.topicTags : []).filter(t => {
+      if (typeof t !== "string" || !t.trim() || seen.has(t)) return false;
+      seen.add(t);
+      return true;
+    });
+  }, [sugya.topicTags]);
+
+  const hasUnderstanding = !!whats || !!shortSummary || !!learning;
 
   return (
     <article className="sugya" id={sugya.id}>
@@ -809,10 +1047,26 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
 
         {oneLine && <p className="sugya-one-line">{oneLine}</p>}
 
+        {(difficulty || topicTags.length > 0) && (
+          <div className="sugya-meta">
+            {difficulty && (
+              <span className={"sugya-level sugya-level--" + difficulty} data-field="difficulty" data-value={difficulty}
+                title="Intended learner level for this sugya">
+                {DIFFICULTY_LABELS[difficulty] || humanizeSlug(difficulty)}
+              </span>
+            )}
+            {topicTags.length > 0 && (
+              <ul className="sugya-tags" data-field="topicTags" aria-label="Topics">
+                {topicTags.map(t => <li key={t} className="sugya-tag" data-value={t}>{humanizeSlug(t)}</li>)}
+              </ul>
+            )}
+          </div>
+        )}
+
         <div className="desktop-understanding">
-          <SugyaWhats whats={whats} />
+          <SugyaWhats whats={whats} shortSummary={shortSummary} />
           {learning && (
-            <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} />
+            <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} sugya={sugya} />
           )}
         </div>
 
@@ -869,16 +1123,16 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
           <details className="mobile-understanding">
             <summary>Understand this sugya</summary>
             <div className="mobile-understanding-content">
-              <SugyaWhats whats={whats} />
+              <SugyaWhats whats={whats} shortSummary={shortSummary} />
               {learning && (
-                <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} />
+                <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} sugya={sugya} />
               )}
             </div>
           </details>
         )}
 
         {sugya.argumentFlow && sugya.argumentFlow.length > 0 && (
-          <ArgumentFlowDisclosure steps={sugya.argumentFlow} />
+          <ArgumentFlowDisclosure steps={sugya.argumentFlow} currentDaf={sugya.daf} />
         )}
 
 
@@ -923,7 +1177,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
             >
               <ol className="stories-list quiz-list">
                 {quizItems.map((q, i) => (
-                  <QuizItem key={sugya.id + "-q" + i} q={q} />
+                  <QuizItem key={sugya.id + "-q" + i} q={q} currentDaf={sugya.daf} />
                 ))}
               </ol>
             </Chip>
@@ -957,7 +1211,9 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
               <div className="scenes-list">
                 {visualScenes.map((s, i) => (
                   <div key={i} className="scene-item">
+                    {s.label && s.label !== (s.item || s.description) && <p className="scene-label" data-field="visualizableElements.label">{s.label}</p>}
                     <p className="scene-desc">{s.item || s.description}</p>
+                    {s.type && <span className="scene-type" data-field="visualizableElements.type" data-value={s.type}>{humanizeSlug(s.type)}</span>}
                     {s.role && <span className="scene-role">{s.role}</span>}
                     {s.priority && <span className="scene-priority">Priority: {s.priority}</span>}
                   </div>
@@ -997,13 +1253,35 @@ function resolveRelatedSugyot(ids, selfId) {
   return out;
 }
 
-function QuizItem({ q }) {
+const QUIZ_TYPE_LABELS = { multiple_choice: "Multiple choice", short_answer: "Short answer", factual: "Recall", conceptual: "Concept" };
+
+function QuizItem({ q, currentDaf }) {
   const [shown, setShown] = useState(false);
+  // Multiple choice: the authored answer and distractors in a stable,
+  // alphabetical order so the answer's position gives nothing away.
+  const choices = useMemo(() => {
+    const d = (Array.isArray(q.distractors) ? q.distractors : []).filter(x => typeof x === "string" && x.trim());
+    if (!d.length) return [];
+    return [q.answer, ...d].sort((a, b) => a.localeCompare(b));
+  }, [q]);
   return (
     <li className="story-item quiz-item">
-      <p className="story-q"><strong>Q:</strong> {q.question}</p>
+      <p className="story-q">
+        <strong>Q:</strong> {q.question}
+        {q.type && <span className="quiz-kind" data-field="quizSeeds.type" data-value={q.type}>{QUIZ_TYPE_LABELS[q.type] || humanizeSlug(q.type)}</span>}
+      </p>
+      {choices.length > 0 && (
+        <ul className="quiz-choices" data-field="quizSeeds.distractors">
+          {choices.map((c, i) => (
+            <li key={i} className={"quiz-choice" + (shown && c === q.answer ? " is-answer" : "")}>{c}</li>
+          ))}
+        </ul>
+      )}
       {shown ? (
-        <p className="story-a"><strong>A:</strong> {q.answer}</p>
+        <>
+          <p className="story-a"><strong>A:</strong> {q.answer}</p>
+          <SourceRefs refs={q.sourceRefs} currentDaf={currentDaf} field="quizSeeds.sourceRefs" />
+        </>
       ) : (
         <button type="button" className="quiz-reveal" onClick={() => setShown(true)}>
           Show answer
