@@ -726,6 +726,59 @@
         "any file outside the allowed set would need to change"
       ]
     },
+    "ruling-hold": {
+      "description": "Withhold audited, unsupported finalRuling texts from display, as an overlay. Adds, updates, or removes entries in modules/<module>/assets/ruling_holds.json (sugyaId, the exact audited ruling text, verdict REMOVE or FIX, checklist item, source evidence) and the regenerated learning_data.js, whose TRACTATE_META.rulingHolds lists the held sugya ids. The learning JSON, its semantic fingerprints, and every certificate stay untouched: a finalRuling edit is still possible only inside a daf's full two-pass certification. A hold binds to the exact text it was audited against and lapses by itself when a certification rewrites the field. Hide-only: a hold can never add or change learner-facing text. Every entry must come from a source-first audit of the sugya's own Hebrew lines and Rashi under docs/reports/semantic-nothing-beyond-the-page.md, recorded in docs/reports/data/<module>-ruling-audit.json.",
+      "workerRole": "bounded-implementation-worker",
+      "escalationRole": "project-lead",
+      "lifecycle": "pr",
+      "requiresTarget": false,
+      "paused": false,
+      "allowedFiles": [
+        "modules/<module>/assets/ruling_holds.json",
+        "modules/<module>/learning_data.js",
+        "modules/<module>/coverage.json",
+        "VERSION",
+        "docs/rashi-audit-backlog.md",
+        "docs/reports/ruling-audit*.md",
+        "docs/reports/data/<module>-ruling-audit.json",
+        "package.json",
+        "package-lock.json",
+        ".worker-manifest.json"
+      ],
+      "allowedJsonPaths": [],
+      "forbiddenFiles": [
+        ".github/workflows/*",
+        "scripts/*",
+        "modules/yoma/scripts/*.py",
+        "githooks/*",
+        "modules/yoma/assets/learning/*",
+        "modules/yoma/assets/talmuddev/*",
+        "modules/yoma/assets/daftexts/*",
+        "modules/yoma/scripts/allowlists/*",
+        "modules/yoma/source_store.js",
+        "modules/yoma/assets/literal_en/*"
+      ],
+      "allowlistPolicy": "forbidden",
+      "structurePolicy": "forbidden",
+      "mechanicalTier": false,
+      "requiredValidators": [
+        "validate:offline:yoma"
+      ],
+      "generationCommands": [
+        "cd modules/yoma && python3 scripts/build_learning_data.py",
+        "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+      ],
+      "buildTestCommands": [
+        "npm run build",
+        "npm test"
+      ],
+      "escalationTriggers": [
+        "an entry is not backed by a source-first audit of the sugya's own lines",
+        "the change would add or alter any learner-facing text instead of hiding it",
+        "any learning JSON, certificate, or source file would need to change",
+        "any file outside the allowed set would need to change"
+      ]
+    },
     "gemara-layout-repair": {
       "description": "Owner-approved correction of a proven error in one Gemara line of the raw Vilna page layout (modules/<module>/assets/talmuddev/<daf>.json key \"lines\" and the matching modules/<module>/assets/daftexts/<daf>.txt line), confirmed by the live Sefaria Hebrew and at least 2 further blind outside sources. Because rawHebrew is part of each sugya's source fingerprint, the PR must also carry a fresh two-pass source-first certificate (independent second pass plus final whole-record audit, recorded only with scripts/semantic_review_state.py) for every sugya whose lineRange covers the corrected line, so the certification ratchet stays green. One daf per PR. Never changes learning content, Rashi, source_store.js or the literal layer.",
       "workerRole": "bounded-implementation-worker",
