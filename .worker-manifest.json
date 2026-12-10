@@ -1,5 +1,5 @@
 {
- "type": "docs-tooling",
+ "type": "vilna-line-breaks",
  "module": "yoma",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
@@ -9,52 +9,56 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
+ "authorizations": [
+  "ownerApprovedLineBreaks"
+ ],
  "maxBatch": null,
  "allowedFiles": [
-  "docs/*",
-  "scripts/*",
-  "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
-  ".github/workflows/*",
-  "githooks/*",
+  "modules/<module>/source_store.js",
+  "modules/<module>/learning_data.js",
+  "modules/<module>/coverage.json",
+  "VERSION",
   "package.json",
   "package-lock.json",
-  "VERSION",
-  "README.md",
-  "CLAUDE.md",
-  "SOURCES.md",
-  "tests/*",
-  "playwright.config.js",
-  ".gitignore",
-  ".worker-manifest.json",
-  ".worker-queue.json"
+  "docs/rashi-audit-backlog.md",
+  "docs/reports/vilna-line-breaks-*.md",
+  ".worker-manifest.json"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
+  ".github/workflows/*",
+  "scripts/*",
+  "modules/yoma/scripts/*.py",
+  "githooks/*",
   "modules/yoma/assets/learning/*",
   "modules/yoma/assets/talmuddev/*",
   "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  "modules/yoma/scripts/allowlists/*",
+  "modules/yoma/assets/literal_en/*"
  ],
- "allowlistPolicy": "restructure-with-env",
- "structurePolicy": "not-applicable",
+ "allowlistPolicy": "forbidden",
+ "structurePolicy": "forbidden",
  "requiredValidators": [
+  "check:line-breaks-only",
+  "validate:yoma",
+  "validate:en:yoma",
+  "validate:daftext:yoma",
   "validate:offline:yoma"
  ],
- "generationCommands": [],
+ "generationCommands": [
+  "python3 scripts/vilna_break_audit.py --module yoma --apply",
+  "cd modules/yoma && python3 scripts/build_learning_data.py",
+  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+ ],
  "buildTestCommands": [
   "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
+  "npm test"
  ],
  "escalationTriggers": [
-  "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "a break cannot be confirmed on a scan of the printed page",
+  "the fix would need a vilna_line label, line id, lineRange or any character to change",
+  "a page with a MEASURED assurance record would become stale",
+  "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
