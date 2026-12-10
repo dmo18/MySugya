@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-2b-d2",
+ "daf": "2b",
+ "pageReading": "L1-4: Continuing 2a. 'And say tzivah is the tzivah of Yom Kippur (va-ya'as ka'asher tzivah)?' Answer: tzivah before performance is derived from tzivah before performance, not tzivah after performance from tzivah before. L4-6: 'And say tzivah of the offerings (be-yom tzavoto)?' Rashi: every kohen serving would need separation for communal offerings. Answer: tzivah from tzivah, not tzavoto from tzivah. L7-11: 'What difference does it make? The school of R. Yishmael taught ve-shav ha-kohen / u-va ha-kohen, this is returning, this is coming' (two verbs; Rashi: gezerah shavah, both remove, scrape, plaster). Answer: only where nothing similar exists; where something similar exists we learn from the similar. L11-16: 'le-khaper - these are the acts of Yom Kippur. And say atonement of offerings?' (Rashi: e.g. individual offerings, ve-khipper alav ha-kohen). 'Do we know which kohen will happen to serve?' (Rashi: lottery). 'They say: why not, require the whole mishmeret beit av' (Rashi: each beit av separates seven days before its day). Answer: fixed time from fixed time (Rashi: Yom Kippur from milu'im, Exodus 40, eighth day of milu'im), excluding offerings which are every day. L16-19: 'And say Festivals?' Once a year from once a year (Rashi: milu'im were once in the year), excluding Festivals. L19-23: 'And say one Festival; and if you say we do not know which, Pesach since Scripture opens with it or Sukkot since its mitzvot are many (Rashi: sukkah, lulav, aravah, water libation)'. Rather: seven for one day from seven for one day (Rashi: for the eighth day alone), not seven for seven. L23-26: 'And say Shemini, which is seven for one day?' (Rashi: Atzeret). No sanctity before it from no sanctity before it. L26-27: 'Is it not a kal va-chomer?' Rav Mesharshiyya: no, 'ha-zeh' is written, ka-zeh (Rashi: only for its like). L28-29: Rav Ashi: is there a case where the primary Festival needs no separation and its secondary does? And even for the view that Shemini is a Festival of its own, that is only regarding... (sentence left open). L30 is the catchword of 3a; the last Rashi entry ('le-inyan') is likewise the catchword. No ruling is stated on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (reversed term)",
+   "quote": "such as communal offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "Rashi says 'individual offerings' (korbanot yachid), where 'and the priest shall atone for him' is written; the English says communal offerings.",
+   "fix": "it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi misreported (reversed term)",
+   "quote": "to separate for the individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לקרבנות ציבור"
+   },
+   "problem": "Rashi on 'tzavoto of the offerings' says every kohen serving in the Mikdash would need separation for the communal offerings, not individual offerings.",
+   "fix": "Rashi: this would require every kohen who serves in the Mikdash to separate for the communal offerings."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (two lines exchanged)",
+   "quote": "A matter fixed to it a time - Yom Kippur is derived from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לכולה משמרת בית אב"
+   },
+   "problem": "The English of entries n=9 and n=15 is exchanged. Line 9 ends the corrected reading 'separation for the whole watch of the beit av'; line 15 is the heading 'a matter that has a fixed time - Yom Kippur, from a matter'.",
+   "fix": "rashi[9].en: \"require separation for the entire patrilineal family of the watch?'\"; rashi[15].en: \"A matter that has a fixed time - Yom Kippur, from a matter\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (two lines exchanged)",
+   "quote": "everywhere, or to the Festival of Sukkot, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "פעם אחת בשנה. מלואים"
+   },
+   "problem": "The English of entries n=19 and n=23 is exchanged. Line 19 is 'that occurs once a year - the inauguration'; line 23 is 'everywhere, or of the Festival of Sukkot, since'.",
+   "fix": "rashi[19].en: \"That occurs once a year - the inauguration\"; rashi[23].en: \"everywhere, or to the Festival of Sukkot, since\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword",
+   "quote": "the comment breaks off here at the end of the amud and continues on the next amud",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא הצריך פרישה אלא לדוגמתו:"
+   },
+   "problem": "The last Rashi entry is only the catchword (the first word of the first Rashi line of 3a). The previous Rashi line closes with a colon, so no comment breaks off here.",
+   "fix": "'Regarding' - [catchword: the first word of Rashi on the next amud]"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different verbs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ושב הכהן ובא הכהן"
+   },
+   "problem": "The school of Rabbi Yishmael pairs two verbs, 've-shav' and 'u-va' ('this is returning, this is coming'), not three. The page summary itself says two.",
+   "fix": "two different verbs (and 'two entirely different verbs', 'any two different words')"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three tests - a fixed time, and once a year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "שקבוע לו זמן"
+   },
+   "problem": "The topic has two tests (a fixed time, lines 14-15; once a year, lines 17-18). The text says three and then lists two.",
+   "fix": "two tests - a fixed time, and once a year"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Offerings are excluded because a matter with a fixed time is derived from a matter with a fixed time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לאפוקי קרבנות דכל יומא איתנהו"
+   },
+   "problem": "The lines are a step in an exegetical exclusion of candidates, not a halachic decision; nothing on lines 11-19 states a ruling. The field also repeats the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דנין צוה דלפני עשיה מצוה דלפני עשיה"
+   },
+   "problem": "Nothing on lines 1-6 speaks about later generations or an accepted practice; the Gemara only states the pairing rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+   "quote": "The Gemara states that Yom Kippur is derived from the milu'im, which had a fixed time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "יוה\"כ מדבר"
+   },
+   "problem": "The Gemara only says 'a matter with a fixed time from a matter with a fixed time'. The identification with Yom Kippur and the milu'im, the verse about the first of the month and the eighth day are Rashi (printed lines 15-18), as the other fields of this topic correctly say.",
+   "fix": "Rashi explains that Yom Kippur is derived from the milu'im, which had a fixed time ..."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker / S2 same-screen contradiction",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר רב משרשיא לא הזה כתיב כזה"
+   },
+   "problem": "The answer is said by Rav Mesharshiyya by name, as the step's own label and text say; the speaker field credits the anonymous Gemara (step 5 names Rav Ashi). In doubt between S1 and S2 because the text of the step names him correctly; the lower level is chosen.",
+   "fix": "speaker: Rav Mesharshiyya"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "you cannot say there is no separation for them; rather, one could say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אינך יכול לומר"
+   },
+   "problem": "Rashi's words are a question: 'Why not, in astonishment: can you not say separation for them? One can say, for every beit av...'. The English adds a negation ('there is no separation') and 'rather'; the sense reached is the same.",
+   "fix": "rashi[10].en: \"'Why not' in astonishment: can you not say\"; rashi[11].en: \"separation for them? One can say, for every patrilineal\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (word moved across the printed line)",
+   "quote": "For one day - for the eighth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בשביל יום"
+   },
+   "problem": "The word 'eighth' stands on the next printed line (26); line 25 ends 'for the ... day'. Minor.",
+   "fix": "rashi[25].en: \"and the water libation. For one day - for the\"; rashi[26].en: \"eighth day alone. And say the eighth - Atzeret.\""
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1]",
+    "sugyot[0].quizSeeds[0].sourceRefs[2]",
+    "sugyot[2].argumentFlow[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[3].sourceRefs[1]",
+    "sugyot[2].quizSeeds[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[5].sourceRefs[1]",
+    "sugyot[2].quizSeeds[1].sourceRefs[2]",
+    "sugyot[3].argumentFlow[0].sourceRefs[2]",
+    "sugyot[3].argumentFlow[1].sourceRefs[1]",
+    "sugyot[3].quizSeeds[0].sourceRefs[1]",
+    "sugyot[3].quizSeeds[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "lineId of the segment that begins later on the same Vilna line",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "צוה דלאחר עשיה"
+   },
+   "problem": "In each of these links the Vilna line is right but the cited words belong to the segment that ends on that line, while the link names the segment that begins later on it (for example line 4 'tzivah after performance' belongs to segment l01, link names l04; line 12 'kapparah de-korbanot' belongs to l11; line 16 'de-khol yoma itnehu' to l12; line 19 'pa'am achat ba-shanah ninhu' to l16; line 22 'u-merubbah mitzvato' to l19; line 23 end of the seven-for-seven clause to l22).",
+   "fix": "Tooling convention per P2; point to the earlier segment when the checker allows."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 165,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters of the Gemara and Rashi against a printed Vilna (outside the packet).",
+  "Verse references given in the shown English and the write-up (Leviticus 16:34, 7:38, 14:39, 14:44, 8:34) could not be verified from the page itself.",
+  "The shown English (Sefaria) contains editorial expansions, for example 'after seven days' on the shav/ba analogy where Rashi on the page gives 'removes, scrapes and plasters', and 'a one-time event' for the inauguration where Rashi says once in the year; owner layer, not filed as findings.",
+  "relatedSugyot, requiresUnderstanding ids and difficulty labels were read but cannot be tested against the Hebrew."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "2b",
+ "candidateFingerprint": "e01853203702a546b062af1ebe0436194f8710c8afbfaaa2bed496181729b74e",
+ "layerFingerprints": {
+  "writeup": "b0d98254d58c63ab8e381a3b2e25e03fe11d270cee472ba63d593039dbede4c1",
+  "rashiEn": "01de476f6745b8ece87634c4f84c2f1628ee3059a1c139279e3c8efe0f75eb15",
+  "rashiLink": "ff66f3fd46fc1f5c59a26e7aa8eec1ae29389ba913cd91f901862e0dbb002e15",
+  "segmentEn": "40a869aeaf289ea7fa6af204ab1ad8088c11b63dd2ed08c4c3d9a01c6510c9a1",
+  "layout": "872c48fa48763a6b9514f01eff2301982d61692f1fd510dc68a956267fbba338",
+  "rashiHe": "444620c2c9f7545778db7c04da9bb732f4947eda2ff5bc0fba4d14f1b76743ae"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-2b-d1",
+   "contextId": "isolated-agent-folder-mc1-2b-d1",
+   "role": "discovery",
+   "candidateFingerprint": "94e8caa01a9bcd696075bd21ef830a259e2128c14bbbaff36ef53477e43556cb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "9f48051bced675e4fed07bde2f6ebd443d1877d8d7318c72d5951e160a45b8cb",
+    "key": "924cf262e67380a77e72a8afe960583c3ff69d84ad99bf2c0e3b501899d164db"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-d2",
+   "contextId": "isolated-agent-folder-mc1-2b-d2",
+   "role": "discovery",
+   "candidateFingerprint": "94e8caa01a9bcd696075bd21ef830a259e2128c14bbbaff36ef53477e43556cb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "8771a25eb6a8a9e08558b2d89a0bea274ea29348e7f71ac96f722905f8ca1f86",
+    "key": "367e7dc672f731080e11fb133be71218c929fbb0394a55f50fae26e651817a82"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-c1",
+   "contextId": "agent-a598519fa55673598",
+   "role": "confirmation",
+   "candidateFingerprint": "029459e385bacb63aa2d8680ccbc7976e218b1e62413a6fd30bbd32eeb481ebe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "cf4d98bd55c1d007a7d89b5162ee9ad095964492c0d98e41ccd893893da2c100",
+    "key": "bd04385db45a75b0a863105a0f55b66f666a4641cb512c51d74ebbd3acf07f52"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-c2",
+   "contextId": "agent-a08c5fed117b195fb",
+   "role": "confirmation",
+   "candidateFingerprint": "029459e385bacb63aa2d8680ccbc7976e218b1e62413a6fd30bbd32eeb481ebe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "0d2ffdf665cbe879ab49f42cec18096af029845038a32ce66b761b151b841d05",
+    "key": "be18e6fa85f0a7c0d8eae6322746b65dbc25050b2d4d7606f0bfa6af9f4d81a9"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-recheck",
+   "contextId": "agent-ac2551a8f545e63c6",
+   "role": "blind-recheck",
+   "candidateFingerprint": "029459e385bacb63aa2d8680ccbc7976e218b1e62413a6fd30bbd32eeb481ebe",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+   },
+   "evidence": {
+    "findings": "54338e7543fadc7c9d1c7f29a5bc9e83a0128f6363081a3076029e6f806d4fab"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-c3",
+   "contextId": "agent-ab4a25b51f650e5f4",
+   "role": "confirmation",
+   "candidateFingerprint": "e01853203702a546b062af1ebe0436194f8710c8afbfaaa2bed496181729b74e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "4ecb16295581d3229abc53dcf87bdf0caa852632aea16197990f9bf4ead2c428",
+    "key": "82117e38cd3a13345c8783d62cc50196d546f1362763be4640daa0634fa4d105"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-c4",
+   "contextId": "agent-a6a5850ec16a51e4b",
+   "role": "confirmation",
+   "candidateFingerprint": "e01853203702a546b062af1ebe0436194f8710c8afbfaaa2bed496181729b74e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "d623945de63147bcec3063882503ae82a22fd17debd42ceb60b6f1857312e07e",
+    "key": "c50ee46f4430ceb7dea9ee8c2911d411b291a0e06bdab6da6cf8fbfa395332af"
+   }
+  },
+  {
+   "reviewId": "mc1-2b-ledger2",
+   "contextId": "agent-adc3d91e4f3b62c76",
+   "role": "ledger",
+   "candidateFingerprint": "e01853203702a546b062af1ebe0436194f8710c8afbfaaa2bed496181729b74e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b03022ad2ed9923a520ee4403a68d2c8579d7fc3f23696402982cfd258e75469"
+   },
+   "ledgerEntries": 241,
+   "ledgerClaims": 500,
+   "ledgerCheck": "PASS"
+  },
+  {
+   "reviewId": "mc1-2b-recheck2",
+   "contextId": "agent-ac28ab0ff80c9f47c",
+   "role": "blind-recheck",
+   "candidateFingerprint": "e01853203702a546b062af1ebe0436194f8710c8afbfaaa2bed496181729b74e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "becc2488fdfbb406af43b017c694068523d4c7c2335e8140978e2fdc217d2c7b"
+   }
+  }
+ ],
+ "adjudicationSha256": "79d9ca286ce684a60f7b5661e97db95057f59918aada7f7ab2bd94ff01bdd3df",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 6
+ },
+ "leadFindingsBeforeRepair": [
+  {
+   "severity": "S3",
+   "paths": [
+    "sugyot[3]"
+   ],
+   "problem": "'A Festival lasts seven days' reworded to 'Passover and Sukkot each last seven days'; neither discovery reviewer flagged it; found by the independent audit.",
+   "foundBy": "independent audit"
+  },
+  {
+   "severity": "S3",
+   "paths": [
+    "sugyot[4].argumentFlow"
+   ],
+   "problem": "Rav Ashi's answer lacked its second half; step extended. Found by the independent audit.",
+   "foundBy": "independent audit"
+  }
+ ],
+ "ownerLayerFlags": [
+  "Rashi entries 25-26 read 'for the eighth day alone' under the lemma 'for one day'; a reviewer recalls the print as 'for one day alone'. Rashi Hebrew is a protected layer; flagged for the owner, not changed."
+ ],
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The first ledger (mc1-2b-ledger) was written for the second version of the page and is not kept; the ledger here is for the final page.",
+  "The final page adds the printed catchword row (line 30), approved by the owner on 2026-12-10."
+ ]
+}

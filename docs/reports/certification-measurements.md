@@ -8,16 +8,16 @@ are measured or rechecked. Numbers only, with what they do not show.
 
 | Review | Page | Planted | Reported S1/S2 | Reported S3 | Missed |
 |---|---|---|---|---|---|
-| mc1-2b-d1 | 2b | 10 | 9 | 0 | 1 |
+| mc1-2b-d1 | 2b | 10 | 9 | 1 | 0 |
 | mc1-2b-d2 | 2b | 10 | 10 | 0 | 0 |
 | mc1-6b-d1 | 6b | 10 | 9 | 1 | 0 |
 | mc1-6b-d2 | 6b | 10 | 10 | 0 | 0 |
 | mc1-8b-d1 | 8b | 10 | 10 | 0 | 0 |
 | mc1-8b-d2 | 8b | 10 | 10 | 0 | 0 |
 | mc1-4b-bench | 4b at 84ffd15 | 10 | 10 | 0 | 0 |
-| mc1-5b-bench | 5b at 84ffd15 | 10 | 9 | 0 | 1 |
+| mc1-5b-bench | 5b at 84ffd15 | 10 | 9 | 1 | 0 |
 | mc1-10a-bench | 10a at 84ffd15 | 10 | 10 | 0 | 0 |
-| Total | | 90 | 87 | 1 | 2 |
+| Total | | 90 | 87 | 3 | 0 |
 
 Against real, previously audited errors (round 1): all four known false
 statements on the benchmark pages were found. Of the audit's known misleading
@@ -78,8 +78,8 @@ defect.
 - Not checked on any page: the Hebrew letters against a printed Vilna page
   (apart from single rows checked by eye for a specific question), the shown
   Sefaria English, and whether ids pointing to other amudim resolve rightly.
-- 2b's numbers are for its final candidate, which is not shipped yet (it
-  waits on a guard decision about its last printed row).
+- 2b shipped with its final candidate, including the printed catchword row
+  the owner approved (line 30).
 - Three pages are a small sample. The other pages of 2a to 10b hold `rv3`
   certificates and are not measured.
 
