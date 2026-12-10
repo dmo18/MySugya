@@ -1,5 +1,5 @@
 {
- "type": "vilna-line-breaks",
+ "type": "tosafot-layer",
  "module": "yoma",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
@@ -10,18 +10,16 @@
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
  "authorizations": [
-  "ownerApprovedLineBreaks"
+  "ownerApprovedTosafotLayer"
  ],
  "maxBatch": null,
  "allowedFiles": [
-  "modules/<module>/source_store.js",
-  "modules/<module>/learning_data.js",
-  "modules/<module>/coverage.json",
+  "modules/<module>/assets/tosafot/*.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
-  "docs/reports/vilna-line-breaks-*.md",
+  "docs/reports/tosafot-layer-*.md",
   ".worker-manifest.json"
  ],
  "allowedJsonPaths": [],
@@ -34,30 +32,26 @@
   "modules/yoma/assets/talmuddev/*",
   "modules/yoma/assets/daftexts/*",
   "modules/yoma/scripts/allowlists/*",
+  "modules/yoma/source_store.js",
+  "modules/yoma/learning_data.js",
   "modules/yoma/assets/literal_en/*"
  ],
  "allowlistPolicy": "forbidden",
  "structurePolicy": "forbidden",
  "requiredValidators": [
-  "check:line-breaks-only",
-  "validate:yoma",
-  "validate:en:yoma",
-  "validate:daftext:yoma",
+  "validate:tosafot:yoma",
   "validate:offline:yoma"
  ],
  "generationCommands": [
-  "python3 scripts/vilna_break_audit.py --module yoma --apply",
-  "cd modules/yoma && python3 scripts/build_learning_data.py",
-  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+  "cd modules/yoma && python3 scripts/fetch_tosafot.py --all"
  ],
  "buildTestCommands": [
   "npm run build",
   "npm test"
  ],
  "escalationTriggers": [
-  "a break cannot be confirmed on a scan of the printed page",
-  "the fix would need a vilna_line label, line id, lineRange or any character to change",
-  "a page with a MEASURED assurance record would become stale",
+  "the word agreement with the second source falls below 99 percent",
+  "hand edits to a Tosafot file would be needed",
   "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
