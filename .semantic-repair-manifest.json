@@ -2,21 +2,25 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "9b",
+  "daf": "2b",
   "sugyaIds": [
-    "yoma-009b-s01",
-    "yoma-009b-s02",
-    "yoma-009b-s03",
-    "yoma-009b-s04",
-    "yoma-009b-s05",
-    "yoma-009b-s06"
+    "yoma-002b-s01",
+    "yoma-002b-s02",
+    "yoma-002b-s03",
+    "yoma-002b-s04",
+    "yoma-002b-s05"
   ],
-  "firstReviewId": "rv3i-first-9b",
+  "firstReviewId": "mc1-2b-d1",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": true,
+    "rawSourceImmutable": "except the one catchword row named in catchwordRow",
     "rashiTranslationsImmutable": true,
     "certificationRegistryRequired": true
+  },
+  "catchwordRow": {
+    "vilnaLine": 30,
+    "authorization": "ownerApprovedCatchwordRow",
+    "approval": "Owner (D) chose 'Approve adding the 2b row' on a decision card, 2026-12-10 04:29 UTC, and 'Allow one catchword row per PR', 2026-12-10 12:10 UTC."
   }
 }
