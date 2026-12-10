@@ -146,6 +146,10 @@ await build({
 for (const file of ['styles.css', 'favicon.svg', 'daf.html']) {
   await cp(join(root, file), join(dist, file));
 }
+// Self-hosted Hebrew typefaces (Frank Ruhl Libre for the Gemara, Noto Rashi
+// Hebrew for Rashi script). styles.css loads them by relative URL, so the
+// page never depends on a third-party font host.
+await cp(join(root, 'fonts'), join(dist, 'fonts'), { recursive: true });
 if (searchRootAbs) {
   // An isolated build of a module resolved outside modules/ (the Step 5/6
   // fixture) can never appear in the real, committed manifest.js - that

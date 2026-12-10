@@ -44,6 +44,7 @@ MySugya/
   tweaks-panel.jsx              Universal settings panel
   styles.css                    Universal styles
   favicon.svg                   MySugya mark
+  fonts/                        Self-hosted Hebrew typefaces (Frank Ruhl Libre, Noto Rashi Hebrew; OFL)
   manifest.js                   Module registry
   daf.html                      Legacy redirect shim
   VERSION                       Canonical repository version
@@ -252,7 +253,7 @@ Four Playwright specs run:
 - `tests/browser/yoma-smoke.spec.js` - Yoma 2a rendering, Rashi display, previous navigation, mobile overflow, dark mode.
 - `tests/browser/runtime-guards.spec.js` - Landing page featured preview load, unknown module fallback to landing, invalid daf fallback to first daf, clipboard rejection caught without crash.
 - `tests/browser/rashi-association.spec.js` - Rashi linked-association rendering (the only renderer): every declared `linkedGemaraLineIds` association renders under exactly its declared targets with exact text, multi-link comments appear under every target, authorized boundary entries render nowhere, and a leftover `?rashiAssoc` value of any kind (including the retired `legacy`) is ignored and still renders linked. Scope defaults to daf 2a; the sharded workflow runs it across all 173 daf.
-- `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot.
+- `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot, and the Vilna layout (Mishnah/Gemara labels, justified printed lines in the study view, and the Vilna page view with Rashi on the inner margin).
 
 Node unit tests run by `npm test` (not Playwright): `tests/unit/rashi-association.test.mjs` and `tests/unit/rashi-browser-shards.test.mjs`.
 
@@ -376,6 +377,12 @@ Legacy renderer retirement policy: `docs/reports/legacy-renderer-retirement-poli
 Next-tractate prerequisites: `docs/reports/next-tractate-roadmap.md`.
 
 `npm run audit:rashi-renderer-readiness:yoma` reports mechanically-checked readiness across 8 conditions (ratchets, referential integrity, the boundary-authorization registry at `modules/yoma/scripts/allowlists/rashi_boundary_authorizations.json`, semantic-drift classification, and a sharded 173-daf browser-association CI artifact). It never hardcodes a pass. Current status and full detail: `docs/reports/rashi-association-audit.md` and `docs/rashi-audit-backlog.md`.
+
+---
+
+## Vilna layout (rendering only)
+
+The app draws the printed Vilna lines from data it already has: the `\n` breaks inside each `he` and each segment's `vilna_line`. `useVilnaLayout` in `app.jsx` measures every printed row in the bundled typeface and groups rows into runs of one column width, so the study view sets each whole printed line to its justified measure. The "Vilna page" view (the `pageView` tweak, off by default, switched from the daf header) lays the daf out as the page: Gemara rows one per printed line, Rashi as one column in Rashi script on the inner margin (right on amud alef, left on amud bet), a closing run of the widest lines spanning the page, and the English beside it. Tosafot stays out of scope. The page shape is derived from measured line lengths, not from scan geometry, so it approximates the printed shape. Authorized Rashi boundary entries render nowhere in either view. None of this reads or changes protected source text; a wrong break or line number is a data error to flag, never something to paper over in the renderer.
 
 ---
 

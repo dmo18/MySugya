@@ -189,6 +189,8 @@ const LINE_TAGS = {
   proof:      { en: "Proof",      he: "רְאָיָה" },
   conclusion: { en: "Conclusion", he: "מַסְקָנָא" },
   mishnah:    { en: "Mishnah",    he: "מִשְׁנָה" },
+  mishna:     { en: "Mishnah",    he: "מִשְׁנָה" },
+  gemara:     { en: "Gemara",     he: "גְּמָרָא" },
   aside:      { en: "Aside",      he: "אַגַּב" },
 };
 
@@ -346,7 +348,184 @@ function untranslatedLineNote(line, isLastLineOfDaf) {
   return null;
 }
 
-function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive, note }) {
+// =============================================================================
+// VILNA PAGE GEOMETRY
+// =============================================================================
+// The printed Vilna column is a justified block: every line runs the full
+// width of the column, and the column itself changes width down the page.
+// The data carries the printed line breaks (a "\n" inside `he`) and the
+// printed line number of each segment's first row (`vilna_line`). The
+// helpers below turn that into printed rows, measure each row in the real
+// typeface, and group rows into runs of equal column width ("zones") so the
+// app can set each row to its printed measure.
+
+const VILNA_SECTION_MARKERS = new Set(["גמ׳", "גמ'", "מתני׳", "מתני'"]);
+
+// One segment's Hebrew as printed rows of { text, strong } runs. <big> and
+// <strong> mark the enlarged opening word of a chapter and may span a row
+// break. The first row's section marker (גמ׳ / מתני׳) is bold in print.
+function heRowRuns(he, showNekudot) {
+  const rows = [[]];
+  let strong = 0;
+  String(he || "").split(/(<[^>]+>|\n)/).forEach(tok => {
+    if (!tok) return;
+    if (tok === "\n") { rows.push([]); return; }
+    if (tok[0] === "<") {
+      if (/^<(big|strong)\b/i.test(tok)) strong++;
+      else if (/^<\/(big|strong)>/i.test(tok)) strong = Math.max(0, strong - 1);
+      return;
+    }
+    rows[rows.length - 1].push({ text: showNekudot ? tok : stripNekudot(tok), strong: strong > 0 });
+  });
+  const first = rows[0];
+  if (first.length && !first[0].strong) {
+    const m = first[0].text.match(/^(\s*)(\S+)([\s\S]*)$/);
+    if (m && VILNA_SECTION_MARKERS.has(stripNekudot(m[2]))) {
+      rows[0] = [{ text: m[1] + m[2], strong: true }, { text: m[3], strong: false }, ...first.slice(1)];
+    }
+  }
+  return rows;
+}
+
+function runsText(runs) { return runs.map(r => r.text).join("").replace(/\s+/g, " ").trim(); }
+
+// Every printed Gemara row of a daf, in order. A printed row that two
+// segments share (one ends mid-line, the next begins there) has two pieces.
+function buildVilnaRows(sugyot, showNekudot) {
+  const byNum = new Map();
+  (sugyot || []).forEach((s, si) => (s.lines || []).filter(Boolean).forEach(l => {
+    if (l.vilna_line == null) return;
+    heRowRuns(l.he, showNekudot).forEach((runs, i) => {
+      const n = l.vilna_line + i;
+      if (!byNum.has(n)) byNum.set(n, { n, pieces: [] });
+      byNum.get(n).pieces.push({ lineId: l.id, sugyaIdx: si, rowIdx: i, runs, text: runsText(runs) });
+    });
+  }));
+  return [...byNum.values()].sort((a, b) => a.n - b.n).map(r => ({ ...r, text: r.pieces.map(p => p.text).join(" ") }));
+}
+
+let _vilnaMeasureCtx = null;
+// Natural width of each string in em of the given typeface, or null when the
+// browser cannot measure (no canvas). Callers fall back to ragged rows.
+function measureRowsEm(texts, fontFamily, weight) {
+  try {
+    if (!_vilnaMeasureCtx) _vilnaMeasureCtx = document.createElement("canvas").getContext("2d");
+    const ctx = _vilnaMeasureCtx;
+    if (!ctx) return null;
+    ctx.font = `${weight} 100px ${fontFamily}`;
+    return texts.map(t => ctx.measureText(t).width / 100);
+  } catch (e) { return null; }
+}
+
+function medianOf(xs) {
+  const a = xs.slice().sort((x, y) => x - y);
+  return a.length ? a[Math.floor(a.length / 2)] : 0;
+}
+
+// Group consecutive rows into zones of one column width. Returns, per row,
+// { w, justify }: `w` is the measure to set the row to and `justify` says
+// whether the row fills it (a short closing row or catchword does not). A
+// single over-long row (the digital text spells out what print abbreviates)
+// is set slightly smaller, by `scale`, so it still occupies one printed line.
+function vilnaZones(ws) {
+  const n = ws.length, out = new Array(n);
+  const med = medianOf(ws.filter(w => w > 0));
+  let i = 0;
+  while (i < n) {
+    if (ws[i] < 0.5 * med) { out[i] = { w: null, justify: false, zone: i }; i++; continue; }
+    const members = [i];
+    let ref = ws[i], j = i + 1;
+    for (; j < n; j++) {
+      const r = ws[j] / ref;
+      if (r >= 0.72 && r <= 1.25) { members.push(j); ref = medianOf(members.map(k => ws[k])); continue; }
+      const nx = j + 1 < n ? ws[j + 1] / ref : null;
+      const wide = r > 1.4 && (nx == null || nx > 1.4);
+      const narrow = r < 0.72 && r > 0.45 && nx != null && nx < 0.72 && nx > 0.45 && Math.abs(nx - r) < 0.15;
+      if (wide || narrow) break;
+    }
+    const zoneW = Math.max(...members.map(k => ws[k]));
+    const inZone = new Set(members);
+    for (let k = i; k < j; k++) {
+      out[k] = inZone.has(k) ? { w: zoneW, justify: true, zone: i }
+        : ws[k] < ref ? { w: zoneW, justify: false, zone: i }
+        : overlongRow(ws[k], zoneW, i);
+    }
+    i = j;
+  }
+  // A very short row (a boxed opening word, a catchword, the tail of a line)
+  // sits inside the column it belongs to: the one before it, else after it.
+  for (let k = 0; k < n; k++) if (out[k].w == null) out[k].w = k > 0 ? out[k - 1].w : null;
+  for (let k = n - 1; k >= 0; k--) if (out[k].w == null) out[k].w = k < n - 1 ? out[k + 1].w : ws[k];
+  return out;
+}
+
+function overlongRow(natural, zoneW, zone) {
+  const scale = Math.max(0.8, zoneW / natural);
+  return { w: natural * scale, justify: true, scale, zone };
+}
+
+// CSS for a measured row: its printed measure in em, and the reduced size of
+// an over-long row (the em width is restated in the row's own smaller em).
+function vilnaRowStyle(w, scale) {
+  if (w == null) return undefined;
+  if (!scale || scale >= 1) return { width: w.toFixed(3) + "em" };
+  return { width: (w / scale).toFixed(3) + "em", fontSize: scale.toFixed(4) + "em" };
+}
+
+// True once the self-hosted Hebrew faces are loaded, so rows are measured in
+// the typeface they are drawn in.
+function useHebrewFontsReady() {
+  const [ready, setReady] = useState(0);
+  useEffect(() => {
+    let live = true;
+    const fonts = document.fonts;
+    if (!fonts || !fonts.load) { setReady(1); return; }
+    Promise.all([
+      fonts.load('500 20px "Frank Ruhl Libre"', "אבג"),
+      fonts.load('700 20px "Frank Ruhl Libre"', "אבג"),
+      fonts.load('400 20px "Noto Rashi Hebrew"', "אבג"),
+    ]).catch(() => null).then(() => { if (live) setReady(1); });
+    return () => { live = false; };
+  }, []);
+  return ready;
+}
+
+function cssFontVar(name, fallback) {
+  try {
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+  } catch (e) { return fallback; }
+}
+
+// Printed-measure layout for a daf's Gemara rows: per row { n, pieces, w,
+// justify }, plus a lookup of each segment row's placement for the study
+// view ("lineId:rowIdx" -> { w, mode }). `mode` is "full" for a whole
+// printed line, "head"/"tail" for the first/second part of a shared line.
+function useVilnaLayout(sugyot, showNekudot) {
+  const fontsReady = useHebrewFontsReady();
+  return useMemo(() => {
+    const rows = buildVilnaRows(sugyot, showNekudot);
+    const ws = fontsReady ? measureRowsEm(rows.map(r => r.text), cssFontVar("--ff-hebrew", "serif"), 500) : null;
+    const zones = ws ? vilnaZones(ws) : null;
+    const place = new Map();
+    rows.forEach((r, i) => {
+      r.w = zones ? zones[i].w * 1.015 : null;
+      r.scale = zones ? zones[i].scale || 1 : 1;
+      r.justify = zones ? zones[i].justify : false;
+      r.zone = zones ? zones[i].zone : 0;
+      r.pieces.forEach((p, pi) => {
+        const mode = r.pieces.length === 1 ? (r.justify ? "full" : "short") : pi === 0 ? "head" : pi === r.pieces.length - 1 ? "tail" : "mid";
+        place.set(p.lineId + ":" + p.rowIdx, { w: r.w, mode, scale: r.scale });
+      });
+    });
+    return { rows, place, measured: !!zones };
+  }, [sugyot, showNekudot, fontsReady]);
+}
+
+function HeRuns({ runs }) {
+  return runs.map((r, i) => r.strong ? <strong key={i} className="vilna-strong">{r.text}</strong> : <React.Fragment key={i}>{r.text}</React.Fragment>);
+}
+
+function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive, note, vilnaPlace }) {
   const tag = LINE_TAGS[line.kind] || LINE_TAGS.aside;
   const heRaw = stripHtml(line.he);
   const heText = showNekudot ? heRaw : stripNekudot(heRaw);
@@ -360,14 +539,18 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
       </div>
       {hasVilna ? (
         <div className="line-he" lang="he" dir="rtl">
-          {heText.split("\n").map((row, i) => (
-            <div key={i} className="vilna-row">
-              <span className="vilna-row-text">{row}</span>
-              {showVilnaLines && (
-                <span className="vilna-row-num" title="Vilna column line">{line.vilna_line + i}</span>
-              )}
-            </div>
-          ))}
+          {heRowRuns(line.he, showNekudot).map((runs, i) => {
+            const pl = vilnaPlace ? vilnaPlace.get(line.id + ":" + i) : null;
+            const sized = pl && pl.w != null;
+            return (
+              <div key={i} className="vilna-row" data-vmode={sized ? pl.mode : undefined}>
+                <span className="vilna-row-text" style={sized ? { "--vw": (pl.w / (pl.scale || 1)).toFixed(3), "--vs": (pl.scale || 1).toFixed(4) } : undefined}><HeRuns runs={runs}/></span>
+                {showVilnaLines && (
+                  <span className="vilna-row-num" title="Vilna column line">{line.vilna_line + i}</span>
+                )}
+              </div>
+            );
+          })}
         </div>
       ) : (
         <p className="line-he" lang="he" dir="rtl">{heText}</p>
@@ -403,6 +586,180 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
         </p>
       )}
     </div>
+  );
+}
+
+// =============================================================================
+// VILNA PAGE VIEW — the daf laid out as the printed page: the Gemara column
+// in square letters with Rashi beside it in Rashi script, each row one
+// printed line. English sits where the page prints Tosafot (out of scope).
+// =============================================================================
+function ViewSwitch({ pageView, onChange }) {
+  return (
+    <div className="view-switch" role="group" aria-label="Page layout">
+      <button type="button" className="view-switch-btn" aria-pressed={!pageView} onClick={() => onChange(false)}>Study view</button>
+      <button type="button" className="view-switch-btn" aria-pressed={pageView} onClick={() => onChange(true)}>Vilna page</button>
+    </div>
+  );
+}
+
+const PEREK_ORDINALS_HE = ["", "ראשון", "שני", "שלישי", "רביעי", "חמישי", "ששי", "שביעי", "שמיני", "תשיעי", "עשירי", "אחד עשר", "שנים עשר"];
+const RASHI_SCALE = 0.74;
+const RASHI_LINE_HEIGHT = 1.42;
+
+function VilnaPage({ daf, perek, content, tweaks, layout, linkedRashiMap }) {
+  const [sel, setSel] = useState(null);
+  const enRef = useRef(null);
+  useEffect(() => { setSel(null); }, [daf]);
+  const fontsReady = useHebrewFontsReady();
+  const amudB = /b$/.test(daf);
+  const dafNum = parseInt(daf, 10);
+
+  const segments = useMemo(() => {
+    const out = [];
+    (content.sugyot || []).forEach((s, si) => (s.lines || []).filter(Boolean).forEach(l => out.push({ line: l, sugya: s, sugyaIdx: si })));
+    return out;
+  }, [content.sugyot]);
+
+  // Rashi rows: one per printed Rashi line, measured in Rashi script. An
+  // authorized boundary entry declares no target and renders nowhere.
+  const rashiRows = useMemo(() => {
+    const entries = (content.rashiLines || []).filter(r => (r.linkedGemaraLineIds || []).length > 0);
+    const ws = fontsReady ? measureRowsEm(entries.map(r => r.he), cssFontVar("--ff-rashi", "serif"), 400) : null;
+    const zones = ws ? vilnaZones(ws) : null;
+    return entries.map((r, i) => ({
+      r,
+      w: zones ? zones[i].w * 1.015 : null,
+      natural: ws ? ws[i] : null,
+      scale: zones ? zones[i].scale || 1 : 1,
+      justify: zones ? zones[i].justify : false,
+    }));
+  }, [content.rashiLines, fontsReady]);
+
+  // Page shape. The printed Gemara column changes width down the page:
+  // most rows sit beside Rashi, and a closing run of the widest rows spans
+  // the page once the commentary has ended. Rashi is one continuous column
+  // on the inner margin; each Gemara row is placed against it.
+  const shape = useMemo(() => {
+    const rows = layout.rows;
+    const rashiW = medianOf(rashiRows.filter(rr => rr.justify && rr.scale === 1).map(rr => rr.w)) || null;
+    if (!layout.measured || !rashiW) return null;
+    let leadWide = 0;
+    while (leadWide < rashiRows.length && rashiRows[leadWide].w > rashiW * 1.3) leadWide++;
+    const zoneW = new Map(), zoneN = new Map();
+    rows.forEach(r => {
+      zoneN.set(r.zone, (zoneN.get(r.zone) || 0) + 1);
+      if (r.justify && r.scale === 1) zoneW.set(r.zone, Math.max(zoneW.get(r.zone) || 0, r.w));
+    });
+    const major = [...zoneW.keys()].filter(z => zoneN.get(z) >= 3);
+    const widths = (major.length ? major : [...zoneW.keys()]).map(z => zoneW.get(z));
+    const minZ = Math.min(...widths), maxZ = Math.max(...zoneW.values());
+    const rashiSide = rashiW * RASHI_SCALE + 1.2;
+    const hasFull = maxZ >= minZ + 0.8 * rashiSide;
+    const full = new Set();
+    rows.forEach(r => { if (hasFull && (zoneW.get(r.zone) || r.w) >= 0.93 * maxZ) full.add(r.n); });
+    const sideMax = Math.max(0, ...rows.filter(r => !full.has(r.n)).map(r => r.w));
+    const pageW = Math.max(maxZ, sideMax + rashiSide);
+    return { rashiW, rashiSide, leadWide, full, pageW };
+  }, [layout, rashiRows]);
+
+  const select = (lineId) => {
+    setSel(cur => cur === lineId ? null : lineId);
+    const box = enRef.current;
+    const target = box && box.querySelector('[data-en-for="' + lineId + '"]');
+    if (box && target && box.scrollHeight > box.clientHeight) box.scrollTop = target.offsetTop - box.offsetTop - 8;
+  };
+  const selRashi = sel ? (linkedRashiMap?.get(sel) || []) : [];
+  const selRashiIds = new Set(selRashi.map(r => r.id));
+  // Page width in em of the Gemara face, so the whole page scales to fit a
+  // narrow screen the way a page image would.
+  const pageEm = shape ? shape.pageW + 3.4 : null;
+  const innerSide = amudB ? "marginLeft" : "marginRight";
+
+  const lastRowN = layout.rows.length ? layout.rows[layout.rows.length - 1].n : null;
+  const gemRow = (r) => (
+    <div key={r.n} className="vp-row" data-justify={r.justify ? "1" : "0"} data-vilna-row={r.n}
+      data-initial={r.n === 1 && !r.justify && r.pieces.length === 1 && r.pieces[0].runs.every(x => x.strong) ? "1" : undefined}
+      data-catchword={r.n === lastRowN && !r.justify && r.n > 1 ? "1" : undefined}
+      data-full={shape && shape.full.has(r.n) ? "1" : undefined}
+      style={shape ? { ...vilnaRowStyle(r.w, r.scale), [innerSide]: shape.full.has(r.n) ? 0 : (shape.rashiSide / (r.scale || 1)).toFixed(3) + "em" } : undefined}>
+      {r.pieces.map((p, pi) => (
+        <React.Fragment key={p.lineId + ":" + p.rowIdx}>
+          {pi > 0 ? " " : null}
+          <span className={"vp-piece" + (sel === p.lineId ? " is-sel" : "")} data-gemara-line-id={p.lineId} onClick={() => select(p.lineId)}>
+            <HeRuns runs={p.runs}/>
+          </span>
+        </React.Fragment>
+      ))}
+      {tweaks.vilnaLines && <span className="vp-num" aria-hidden="true">{r.n}</span>}
+    </div>
+  );
+
+  return (
+    <section className="vpage-wrap" data-amud={amudB ? "b" : "a"} data-testid="vilna-page">
+      <div className="vpage" lang="he" dir="rtl" style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
+        <div className="vp-head">
+          <span className="vp-head-daf">{hebrewNum(dafNum)}</span>
+          <span className="vp-head-title">
+            {stripNekudot(perek.name_he || "")}<i/>פרק {PEREK_ORDINALS_HE[perek.n] || perek.n}<i/>{stripNekudot(TRACTATE_META.title_he || "")}
+          </span>
+          <span className="vp-head-amud">{amudB ? "ע״ב" : "ע״א"}</span>
+        </div>
+        <div className="vp-body">
+          <div className="vp-rashi" style={shape ? { width: shape.rashiW.toFixed(3) + "em" } : undefined}>
+            {rashiRows.map(({ r, w, justify, scale }, i) => {
+              const lead = shape && i < shape.leadWide;
+              const st = shape ? vilnaRowStyle(w, scale) : undefined;
+              return (
+                <div key={r.id}
+                  className={"vp-rashi-row" + (selRashiIds.has(r.id) ? " is-linked" : "")}
+                  data-justify={justify ? "1" : "0"}
+                  data-lead={lead ? "1" : undefined}
+                  data-vp-rashi-id={r.id}
+                  style={lead && amudB ? { ...st, marginRight: (shape.rashiW - w).toFixed(3) + "em" } : st}
+                  onClick={() => select(r.linkedGemaraLineIds[0])}
+                >{r.he}</div>
+              );
+            })}
+          </div>
+          {shape && shape.leadWide > 0 && layout.rows.length > 0 && !shape.full.has(layout.rows[0].n) && (
+            <div className="vp-lead-gap" style={{ height: (shape.leadWide * RASHI_SCALE * RASHI_LINE_HEIGHT + 0.3).toFixed(3) + "em" }}/>
+          )}
+          {layout.rows.map(gemRow)}
+        </div>
+      </div>
+
+      <aside className="vpage-en" ref={enRef} aria-label="English translation">
+        <p className="vpage-en-hint">Tap any Hebrew line to find its English and its Rashi.</p>
+        {segments.map(({ line, sugya, sugyaIdx }, i) => {
+          const newSugya = i === 0 || segments[i - 1].sugyaIdx !== sugyaIdx;
+          const isSel = sel === line.id;
+          const note = untranslatedLineNote(line, i === segments.length - 1);
+          return (
+            <React.Fragment key={line.id}>
+              {newSugya && <h4 className="vpage-en-sugya">{String(sugyaIdx + 1).padStart(2, "0")} · {sugya.display?.title || "Sugya " + (sugyaIdx + 1)}</h4>}
+              <div className={"vpage-en-seg" + (isSel ? " is-sel" : "")} data-en-for={line.id} onClick={() => select(line.id)}>
+                {tweaks.vilnaLines && line.vilna_line != null && <span className="vpage-en-num">{line.vilna_line}</span>}
+                {note
+                  ? <span className="line-note">{note}</span>
+                  : <span dangerouslySetInnerHTML={{__html: tweaks.boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
+                {isSel && selRashi.length > 0 && (
+                  <div className="vpage-en-rashi" onClick={e => e.stopPropagation()}>
+                    <p className="vpage-en-rashi-label">Rashi on this passage</p>
+                    {selRashi.map(r => (
+                      <div key={r.id} className="vpage-en-rashi-item">
+                        <p className="vpage-en-rashi-he" lang="he" dir="rtl">{r.he}</p>
+                        {r.en && <p className="vpage-en-rashi-en"><span dangerouslySetInnerHTML={{__html: enHtml(r.en)}}/></p>}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </React.Fragment>
+          );
+        })}
+      </aside>
+    </section>
   );
 }
 
@@ -754,7 +1111,7 @@ function LearningPanel({ learning, display, finalRuling, misconceptions }) {
 // =============================================================================
 // SUGYA
 // =============================================================================
-function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
+function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPlace }) {
   const [nusachOpen, setNusachOpen] = useState(false);
   const [learnOpen, setLearnOpen]   = useState(false);
   const [storiesOpen, setStoriesOpen] = useState(false);
@@ -828,6 +1185,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
                   onRashiToggle={() => setActiveRashiLine(activeRashiLine === toggleKey ? null : toggleKey)}
                   rashiActive={activeRashiLine === toggleKey}
                   note={untranslatedLineNote(line, !!lastLineId && line.id === lastLineId)}
+                  vilnaPlace={vilnaPlace}
                 />
                 {linkedRashiEntries && activeRashiLine === line.id && (
                   <div className="rashi-inline">
@@ -1461,12 +1819,14 @@ function App() {
     return last.length ? last[last.length - 1].id : null;
   }, [content?.sugyot]);
 
+  const vilnaLayout = useVilnaLayout(content?.sugyot, tweaks.nekudot);
+
   const renderedSugyot = useMemo(() => {
     if (!content?.sugyot) return null;
     return content.sugyot.map((s, i) => (
-      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap} lastLineId={lastLineId}/>
+      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap} lastLineId={lastLineId} vilnaPlace={vilnaLayout.place}/>
     ));
-  }, [content?.sugyot, linkedRashiMap, tweaks, lastLineId]);
+  }, [content?.sugyot, linkedRashiMap, tweaks, lastLineId, vilnaLayout]);
 
   return (
     <div className="app">
@@ -1501,7 +1861,17 @@ function App() {
               isCompleted={isCompleted}
               onComplete={toggleCompleted}
             />
-            {renderedSugyot}
+            <ViewSwitch pageView={!!tweaks.pageView} onChange={v => setTweak("pageView", v)}/>
+            {tweaks.pageView ? (
+              <VilnaPage
+                daf={currentDaf}
+                perek={perek}
+                content={content}
+                tweaks={tweaks}
+                layout={vilnaLayout}
+                linkedRashiMap={linkedRashiMap}
+              />
+            ) : renderedSugyot}
             <Glossary items={content.glossary}/>
           </>
         ) : (
@@ -1543,6 +1913,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "showEnglish": true,
   "boldLiteral": true,
   "vilnaLines": true,
+  "pageView": false,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
@@ -1575,6 +1946,7 @@ function MySugyaTweaksPanel({ tweaks, setTweak }) {
         )}
         <TweakToggle label="Nekudot (vowel marks)" value={tweaks.nekudot} onChange={v => setTweak("nekudot", v)}/>
         <TweakToggle label="Vilna line numbers" value={tweaks.vilnaLines} onChange={v => setTweak("vilnaLines", v)}/>
+        <TweakToggle label="Vilna page view" value={!!tweaks.pageView} onChange={v => setTweak("pageView", v)}/>
       </TweakSection>
 
       <TweakSection label="Position indicators">

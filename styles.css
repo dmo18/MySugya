@@ -2,6 +2,35 @@
    My Sugya — Theme tokens + base styles
    ============================================ */
 
+/* Self-hosted Hebrew typefaces (SIL Open Font License, see fonts/). Frank
+   Ruhl Libre is the square letter of the printed Gemara; Noto Rashi Hebrew
+   is the Rashi script the Vilna page sets its commentary in. */
+@font-face {
+  font-family: "Frank Ruhl Libre"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/frank-ruhl-libre-hebrew-400-normal.woff2") format("woff2");
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: "Frank Ruhl Libre"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("fonts/frank-ruhl-libre-hebrew-500-normal.woff2") format("woff2");
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: "Frank Ruhl Libre"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/frank-ruhl-libre-hebrew-700-normal.woff2") format("woff2");
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: "Noto Rashi Hebrew"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/noto-rashi-hebrew-hebrew-400-normal.woff2") format("woff2");
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: "Noto Rashi Hebrew"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/noto-rashi-hebrew-hebrew-700-normal.woff2") format("woff2");
+  unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+
 :root {
   /* base typography scale (mutable via Tweaks) */
   --fs-hebrew: 1.4rem;
@@ -9,6 +38,7 @@
 
   /* type families */
   --ff-hebrew: "Frank Ruhl Libre", "David Libre", "Noto Serif Hebrew", "Times New Roman", serif;
+  --ff-rashi: "Noto Rashi Hebrew", "Frank Ruhl Libre", "Noto Serif Hebrew", serif;
   --ff-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --ff-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --ff-display: "Inter", "Inter Tight", system-ui, sans-serif;
@@ -733,6 +763,193 @@ body::before {
 
 .vilna-row-text {
   flex: 1;
+}
+/* Printed measure: once a row has been measured it is set to the width of
+   its printed column, and a whole printed line fills it edge to edge as it
+   does on the Vilna page. A row that two segments share keeps each part on
+   its own side of the column. */
+.vilna-row[data-vmode] { contain: inline-size; }
+.vilna-row[data-vmode] .vilna-row-text {
+  flex: none;
+  /* --vw is the printed measure in em and --vs the reduced size of an
+     over-long line. On a narrow screen the line shrinks to stay one line. */
+  font-size: min(calc(var(--vs, 1) * 1em), calc((100vw - 104px) / var(--vw)));
+  width: calc(var(--vw) * 1em);
+  white-space: nowrap;
+}
+.vilna-row[data-vmode="full"] .vilna-row-text { text-align: justify; text-align-last: justify; }
+.vilna-row[data-vmode="tail"] .vilna-row-text { text-align: left; }
+.vilna-strong { font-weight: 700; }
+.line[data-kind="mishna"] .line-marker { background: var(--ink); width: 4px; }
+.line[data-kind="mishna"] .line-tag { color: var(--ink); }
+
+/* ----- VIEW SWITCH ----- */
+.view-switch {
+  display: inline-flex;
+  margin: 0 0 28px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  padding: 3px;
+  background: var(--bg-card);
+}
+.view-switch-btn {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 0;
+  background: none;
+  color: var(--ink-mute);
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.view-switch-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* ----- VILNA PAGE VIEW ----- */
+.vpage-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 48px;
+}
+.vpage-wrap[data-amud="a"] { flex-direction: row-reverse; }
+.vpage {
+  flex: none;
+  box-sizing: border-box;
+  /* --vp-em is the page width in em; the page shrinks to fit the screen. */
+  font-size: min(var(--fs-hebrew), calc(min(100vw, 1280px) * 0.66 / var(--vp-em, 40)));
+  font-family: var(--ff-hebrew);
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--bg-card);
+  border: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow-card);
+  padding: 1em 1.6em 1.4em;
+  line-height: 1.5;
+}
+.vp-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 0.25em;
+  margin-bottom: 0.8em;
+  font-weight: 700;
+}
+.vpage-wrap[data-amud="b"] .vp-head { flex-direction: row-reverse; }
+.vp-head-daf { font-size: 1.5em; line-height: 1; }
+.vp-head-title { font-size: 1.15em; letter-spacing: 0.04em; }
+.vp-head-title i { display: inline-block; width: 1.4em; }
+.vp-head-amud { font-size: 0.7em; font-weight: 500; color: var(--ink-mute); }
+.vp-body { display: flow-root; }
+/* Rashi takes the inner margin: right on amud alef, left on amud bet. */
+.vp-rashi { float: right; }
+.vpage-wrap[data-amud="b"] .vp-rashi { float: left; }
+.vp-row[data-full="1"] { clear: both; }
+.vp-row {
+  position: relative;
+  max-width: 100%;
+  cursor: pointer;
+}
+.vpage-wrap[data-amud="a"] .vp-row { margin-left: auto; }
+.vpage-wrap[data-amud="b"] .vp-row { margin-right: auto; }
+.vp-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
+.vp-row[data-justify="0"] { text-align: start; }
+/* The enlarged opening word of a chapter, set in its own panel in print. */
+.vp-row[data-initial="1"] {
+  text-align: center;
+  font-weight: 700;
+  border: 3px double var(--ink);
+  box-sizing: border-box;
+  margin-bottom: 0.3em;
+}
+.vp-row[data-initial="1"] .vp-piece { font-size: 1.7em; line-height: 1.5; }
+/* The catchword at the foot of the page sits at the end of the column. */
+.vp-row[data-catchword="1"] { text-align: end; }
+
+.vp-piece { border-radius: 3px; transition: background 120ms var(--motion); }
+.vp-piece:hover { background: var(--tint-strong); }
+.vp-piece.is-sel { background: rgba(201, 139, 58, 0.28); }
+.vpage-wrap[data-amud="b"] .vp-num { left: auto; right: -2.6em; }
+.vp-num {
+  position: absolute;
+  left: -2.6em;
+  top: 0.55em;
+  font-family: var(--ff-mono);
+  font-size: 0.4em;
+  font-weight: 400;
+  color: var(--ink-faint);
+  direction: ltr;
+  user-select: none;
+  line-height: 1;
+}
+.vp-rashi {
+  font-family: var(--ff-rashi);
+  font-weight: 400;
+  font-size: 0.74em;
+  line-height: 1.42;
+}
+.vp-rashi-row[data-lead="1"] { white-space: nowrap; position: relative; z-index: 1; }
+.vp-rashi-row { cursor: pointer; border-radius: 3px; max-width: 100%; }
+.vp-rashi-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
+.vp-rashi-row:hover { background: var(--tint-strong); }
+.vp-rashi-row.is-linked { background: rgba(201, 139, 58, 0.22); }
+
+.vpage-en {
+  flex: 1;
+  min-width: 0;
+  position: sticky;
+  top: 72px;
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  padding: 4px 6px 24px;
+  font-family: var(--ff-sans);
+  font-size: calc(var(--fs-english) * 0.94);
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.vpage-en-hint { margin: 0 0 10px; font-size: 0.82em; color: var(--ink-mute); }
+.vpage-en-sugya {
+  margin: 18px 0 6px;
+  font-family: var(--ff-display);
+  font-size: 0.9em;
+  font-weight: 600;
+  color: var(--ink);
+}
+.vpage-en-seg {
+  padding: 8px 10px;
+  border-radius: var(--r-sm);
+  border-left: 3px solid transparent;
+  cursor: pointer;
+}
+.vpage-en-seg:hover { background: var(--tint); }
+.vpage-en-seg.is-sel { background: rgba(201, 139, 58, 0.14); border-left-color: #c98b3a; }
+.vpage-en-seg b { color: var(--ink); font-weight: 600; }
+.vpage-en-seg a { color: var(--accent); }
+.vpage-en-num {
+  font-family: var(--ff-mono);
+  font-size: 0.7em;
+  color: var(--ink-faint);
+  margin-right: 8px;
+}
+.vpage-en-rashi { margin-top: 10px; padding: 10px 12px; background: var(--bg-card); border-radius: var(--r-sm); cursor: default; }
+.vpage-en-rashi-label {
+  margin: 0 0 6px;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.vpage-en-rashi-item + .vpage-en-rashi-item { margin-top: 8px; }
+.vpage-en-rashi-he { margin: 0; font-family: var(--ff-rashi); font-size: 1.1em; color: var(--ink); text-align: right; }
+.vpage-en-rashi-en { margin: 2px 0 0; font-style: italic; font-size: 0.95em; }
+@media (max-width: 1000px) {
+  .vpage-wrap, .vpage-wrap[data-amud="a"] { flex-direction: column; align-items: center; }
+  .vpage-en { position: static; max-height: none; overflow: visible; width: 100%; }
+  .vp-num { display: none; }
+  .vpage { font-size: min(var(--fs-hebrew), calc((100vw - 34px) / var(--vp-em, 40))); padding: 0.8em 1em 1.2em; }
 }
 
 .vilna-row-num {
