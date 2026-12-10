@@ -29,3 +29,17 @@ if lock_path.exists():
     lock_path.write_text(json.dumps(lock, indent=2) + "\n")
 
 print(f"synced platform to v{ver}")
+
+# The generated Rashi audit doc embeds VERSION, and an offline gate
+# (check:rashi-docs) fails when it lags. Regenerate it here so a version
+# bump is one command instead of a remembered second step.
+import subprocess
+
+for module_dir in sorted((root / "modules").glob("*/")):
+    gen = module_dir / "scripts" / "generate_rashi_docs.py"
+    if gen.exists():
+        r = subprocess.run([sys.executable, "scripts/generate_rashi_docs.py"], cwd=str(module_dir))
+        if r.returncode != 0:
+            print(f"ERROR: {gen} failed; run it by hand from {module_dir}", file=sys.stderr)
+            sys.exit(r.returncode)
+        print(f"regenerated Rashi docs for {module_dir.name}")

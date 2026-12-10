@@ -6,7 +6,10 @@ __pycache__/
 .claude/
 
 dist/
-assets/
+# Root build output only. An unanchored "assets/" also matched
+# modules/<id>/assets/, so new module data files were silently left out of
+# commits.
+/assets/
 
 # Phase 3 Step 5 fixture: the root-level assets/ rule above also matches
 # any assets/ directory by name at any depth; explicitly re-include the

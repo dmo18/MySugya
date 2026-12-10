@@ -2,6 +2,8 @@
 
 This is the autonomous execution contract for repairing and certifying the MySugya learning corpus. Read `docs/semantic-self-heal.md` first, including the "Schema 2.0: mandatory final whole-record audit" section. Do not rely on prior completion reports, legacy `reviewed` fields, or previous conversational context as evidence of semantic correctness.
 
+> **Read `docs/certification-standard.md` first.** Since 2026-12-10 the process in this document is necessary and not sufficient: a page is finished only when it also has a `MEASURED` assurance record (fixed severity bar, planted-error test, two clean reviews of the final page, claim ledger with program-checked Hebrew quotes). Where the two documents differ on process, the standard wins.
+
 ## Mission
 
 Process Yoma from 2a through 88a until every one of the 492 sugyot is freshly source-first `CERTIFIED` under certification schema 2.0 at the same commit, all existing gates are green, and the semantic registry has `strictMode: true`.

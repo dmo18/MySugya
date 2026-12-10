@@ -135,6 +135,11 @@ def all_content_prefixes():
         d = module_resolver.resolve_module(key)
         prefixes.add(d["paths"]["sourceAssetsRoot"] + "/")
         prefixes.add(d["paths"]["generatedAssetsRoot"] + "/")
+        # The source store holds the Gemara Hebrew and English the learner
+        # reads. It lives outside the assets root, so without this entry a
+        # PR could change displayed source text with no manifest at all.
+        if d["paths"].get("sourceStore"):
+            prefixes.add(d["paths"]["sourceStore"])
     return tuple(sorted(prefixes))
 
 RASHI_TYPES = {"rashi-repair", "rashi-reconstruction", "rashi-realignment",
@@ -166,6 +171,14 @@ ZERO_ANCHOR_ATTESTATION_KEYS = (
 # paths rather than generalized per-module, matching the existing pattern
 # in this file (see all_content_prefixes/RASHI_TYPES comments).
 AUDIT_RECORD_TASK_TYPE = "audited-sugya-enrichment-repair"
+# Types whose only mutable paths are inside the semantic payload. Since the
+# certification ratchet runs on every PR, a PR of one of these types can
+# pass its own verifier and then never merge (process review 2026-12-10,
+# R1-04 / R3-01 / E2-05). Preflight refuses them up front.
+RATCHET_DEAD_END_TYPES = frozenset({
+    "glossary-edit", "summary-edit", "learning-copy-edit", "quiz-edit",
+    "display-only-edit", "gemara-learning", "structural-repair",
+})
 AUDIT_PATH = REPO / "docs" / "reports" / "data" / "yoma-tail-enrichment-audit.json"
 REPAIR_QUEUE_PATH = REPO / "docs" / "reports" / "data" / "yoma-tail-enrichment-repair-queue.json"
 REPAIR_PROGRESS_PATH = REPO / "docs" / "reports" / "data" / "yoma-tail-enrichment-repair-progress.json"
@@ -1505,6 +1518,15 @@ def cmd_preflight(opts):
     errors, notes = [], []
     if m.get("paused"):
         errors.append(f"task type {m['type']!r} is PAUSED; requires explicit unpausing (registry change)")
+    if m["type"] in RATCHET_DEAD_END_TYPES:
+        # Fail here, in seconds, instead of after a PR and a CI round.
+        errors.append(
+            f"task type {m['type']!r} cannot merge on its own: it edits fields inside a sugya's "
+            "semantic payload, and the certification ratchet (CI, every pull request) rejects any "
+            "changed sugya that is not freshly CERTIFIED in the same PR, while this type may not "
+            "touch the certification registry. Make the change as part of that daf's "
+            "certification or repair instead (scripts/make_semantic_repair_manifest.py, "
+            "docs/operator-recipes.md, 'Which path for which change').")
     for req in spec.get("requiredAuthorizations", []):
         if req not in m.get("authorizations", []):
             errors.append(f"task type {m['type']!r} requires the explicit --authorize {req} "
@@ -1546,7 +1568,18 @@ def cmd_preflight(opts):
               f"daf currently carry a concepts key; worker:verify requires exactly this many "
               f"deletions, zero remaining, and no other field changed")
 
-    dirty = sh(["git", "status", "--porcelain"]).stdout.strip()
+    # The manifest being checked is a tracked file that SOP step 1 has just
+    # rewritten. Counting it as "dirty" made step 2 fail on step 1's own
+    # output, and the suggested stash then validated the previous PR's
+    # manifest instead. Ignore that one path; anything else is still dirty.
+    try:
+        manifest_rel = Path(opts.manifest).resolve().relative_to(REPO).as_posix()
+    except ValueError:
+        manifest_rel = None
+    dirty = "\n".join(
+        l for l in sh(["git", "status", "--porcelain"]).stdout.splitlines()
+        if l.strip() and l[3:].strip().strip('"') != manifest_rel
+    ).strip()
     branch = sh(["git", "rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
     hooks = sh(["git", "config", "core.hooksPath"]).stdout.strip()
     version = (REPO / "VERSION").read_text().strip()
@@ -3254,8 +3287,13 @@ def cmd_ci_check(opts):
             print("CI MANIFEST CHECK FAILED:\n")
             print("  ERROR  module content changed but no .worker-manifest.json is part of this PR.")
             print("  Generate one, e.g.:")
-            print("    npm run worker:manifest -- --type rashi-repair --module yoma --range <daf> --out .worker-manifest.json")
-            print("  and commit it with the content change.")
+            print("    npm run worker:manifest -- --type <task type> --module yoma --range <daf> --out .worker-manifest.json")
+            print("  and commit it with the content change. Pick the type from")
+            print("  docs/reports/task-type-reference.md (source text: source-correction).")
+            print("  If this is a semantic write-up repair, the PR must instead change")
+            print("  .semantic-repair-manifest.json: a manifest byte-identical to the one on")
+            print("  main does not count, so use a new first review id for each new repair")
+            print("  round on a daf (scripts/make_semantic_repair_manifest.py --review-id).")
             sys.exit(1)
         # workflow-only change without manifest: require docs-tooling manifest
         print("CI MANIFEST CHECK FAILED:\n")

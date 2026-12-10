@@ -65,7 +65,10 @@ def git_json(ref: str, path: str) -> Any | None:
 
 
 def changed_files(base: str) -> list[str]:
-    p = run("git", "diff", "--name-only", base, "HEAD")
+    # Three-dot: files changed on this branch since it left the base, not
+    # everything that differs from the base tip. A two-dot diff blames the
+    # PR for files other PRs landed on main after this branch was cut.
+    p = run("git", "diff", "--name-only", f"{base}...HEAD")
     if p.returncode != 0:
         raise RuntimeError(p.stderr or "git diff failed")
     return [line.strip() for line in p.stdout.splitlines() if line.strip()]

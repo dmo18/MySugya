@@ -1,0 +1,282 @@
+# Certification standard (measured certification)
+
+Standard version: 1.1 (1.0 plus the stop rule, the S3 rule and evidence-backed
+records). Owner request, 2026-12-10: "Every time you certify and
+then I ask you to check again, you find more errors. Find the cause and fix it
+permanently."
+
+The cause is recorded in `docs/reports/certification-root-cause-2026-12.md`.
+This document is the fix. It applies on top of `docs/semantic-self-heal.md`
+(the schema-2.0 registry and its CI ratchet stay in force) and it wins where
+the two differ on process. Tooling: `scripts/measured_cert.py`. Reviewer
+instructions: `docs/certification-reviewer-brief.md`.
+
+## What a certificate means, and what it never means
+
+A certificate is a measurement, not a promise. It says:
+
+1. which layers of the page were checked,
+2. against which fixed, written bar,
+3. by how many independent reviewers who each proved, on that same page, that
+   they catch planted errors,
+4. and what chance remains that an error above the bar is still there.
+
+Nobody may describe a page as "perfect", "error free" or "fully verified".
+The honest sentence is: "Measured at standard 1.1: no known error above the
+bar, N clean reviews, planted-error catch rate X of Y."
+
+Zero errors cannot be promised for text this size. A bounded, published rate
+can, and a page that passes must also pass an equally strict recheck at about
+that rate. If rechecks find more than the published rate predicts, the process
+itself is failing and must be fixed before more pages are certified.
+
+## Layers
+
+Every amud has these layers. A certificate covers all of them or says which
+one it does not cover.
+
+| Layer | What it is | Who may change it |
+|---|---|---|
+| `writeup` | page summary, glossary, every authored topic field | certification repair |
+| `rashiEn` | Rashi helper English | certification repair (`rashi-translation-review`) |
+| `rashiLink` | which Gemara line each Rashi line shows under | certification repair (Rashi task types) |
+| `sourceRef` | source line links on steps and quiz answers | certification repair |
+| `lineRange` | which lines each topic owns | certification repair |
+| `segmentEn` | the Gemara English shown (Sefaria, plus owner-approved corrections) | owner only |
+| `layout` | Hebrew segments, their line breaks and topic placement | owner only |
+
+Findings in the two owner-only layers never get fixed by a reviewer. They are
+listed in the certificate as "flagged for the owner" and do not block it.
+
+## Severity: the fixed bar
+
+Every finding gets exactly one level. The test questions are applied in order.
+
+**S1, false.** Would a learner who trusts this text state something that the
+Hebrew on the page (or the Rashi on those lines) contradicts? Wrong speaker,
+wrong number, wrong direction of an argument, wrong ruling, a mistranslation
+that changes the meaning, a quotation whose grammatical form changes its
+sense, a Rashi line whose English says the opposite of the Hebrew.
+
+**S2, misleading or beyond the page.** Not contradicted, but would a learner
+come away believing the page says something it does not say? An added reason,
+a single case turned into a general rule, an undecided dispute presented as
+decided, the wrong layer (Mishnah, baraita, Gemara, Rashi) credited, a claim
+that rests on lines outside the topic's range or on another amud, a Rashi
+line shown under a Gemara line it does not explain, two parts of the same
+screen contradicting each other. The twelve rules of
+`docs/reports/semantic-nothing-beyond-the-page.md` name the kinds.
+
+**S3, minor.** Everything else that could be better but would not change what
+a careful learner believes about the page: wording, emphasis, a step type or
+tag that fits loosely, a secondary detail left out, a strawman misconception,
+a source link that lands on the right Vilna line but the neighbouring segment,
+transliteration style.
+
+**Not a finding.** A reading that Rashi on the page supports; a tool
+convention listed under Precedents; anything the reviewer "remembers" from
+another edition or commentary but cannot show on the page.
+
+### The bar
+
+A page passes when there is **no confirmed S1 and no confirmed S2** in the
+five layers we author. S3 findings are logged in the certificate and fixed in
+batches. They never fail a page and never reopen a certificate. This is what
+stops a recheck from "finding more errors" simply by being pickier than the
+last one.
+
+### Confirmed
+
+Reviewers propose a severity. The lead sets it, and may raise or lower it with
+a written reason. A finding counts only when both hold:
+
+- the reviewer quoted the Hebrew words it rests on and the program found
+  those words on the cited lines (`measured_cert.py check-findings`), and
+- the lead adjudicated it against the page and this standard and recorded
+  CONFIRMED with the severity and, where one applies, the precedent.
+
+An adjudication may reject a finding only with a written reason that cites
+the Hebrew or a precedent. Rejections are published with the certificate.
+
+## Precedents
+
+Recurring questions get one written answer, used by every reviewer and every
+recheck from then on. A new kind of question is decided once by the lead,
+added here in the same pull request, and applies to all later pages.
+
+- **P1 Catchword.** The Vilna prints the first word of the next amud at the
+  foot of the page. A last Gemara line or last Rashi entry that is only that
+  word is the catchword. Its presence is not a finding. Rashi helper English
+  that says a comment "breaks off" there when the previous Rashi line ends
+  with a closing colon is S2. In the write-up, saying that a sentence or a
+  citation is cut off at the end of the page and continues is fine. Saying
+  what the continuation is (a reason, an answer, a response) is S2, because
+  only the next amud shows that.
+- **P2 Source link on a shared line.** When the Vilna line is right and the
+  link names the segment that begins later on that same line, it is S3 (the
+  source-reference checker requires that id; tooling debt, see the root-cause
+  report). A wrong Vilna line is S2.
+- **P3 Bottom line.** `finalRuling` may hold only a ruling that the topic's
+  own lines state in so many words (a Mishnah's rule, an amora's "therefore"),
+  named as that source's ruling. It must be empty when the topic's
+  `learning.resolution` says the discussion is unresolved or cut off on this
+  amud, and when the topic is narrative or purely analytical. One side of an
+  undecided dispute, or a ruling the write-up derives itself, is S2.
+- **P4 Types and tags.** A step type, takeaway type or topic tag that fits
+  loosely is S3. One that claims a resolution the page does not reach is S2.
+- **P5 Entailed inference.** Something that follows logically but is not
+  stated: S3 when worded as the write-up's inference, S2 when put in the
+  mouth of the Gemara or a named speaker.
+- **P6 Transliteration.** A transliteration that changes the meaning through
+  its grammatical form or its word (active for passive, one name for
+  another) is S1. A variant form with the same sense (mishmar for the
+  printed mishmeret, an absolute form for a construct) is S3. Spelling
+  style is not a finding. Reviewers must read quoted words in the pointed
+  segment text, not only in the unpointed Vilna line.
+- **P7 Rashi helper English.** It translates what that printed line says.
+  A correct clarification in square brackets is fine. Without brackets: a
+  correct clarifying word, or a correct verse number added to Rashi's chapter
+  reference, is S3. An added fact that the line does not contain (a reason,
+  a case, a ruling) is S2. Anything added that is wrong is S1. A line may
+  start or stop mid sentence, because entries follow the printed lines.
+- **P8 Names and titles.** A speaker must be named as the Hebrew names them.
+  A title such as "the Great" is not the amora Rabba (S1).
+- **P9 Background from the previous amud.** Allowed only as a
+  background-only `prerequisiteKnowledge` item on a topic that starts at
+  line 1 (see the continuation rule in `docs/semantic-self-heal.md`).
+- **P10 Same-screen agreement.** When the write-up and the English shown for
+  the same lines disagree, the reviewer decides from the Hebrew which is
+  wrong and files the finding on that layer.
+- **P11 Line range edges.** Two neighbouring topics may share one Vilna line
+  when the break falls mid line. A topic that owns a whole line with none of
+  its words on it is S2. A topic whose last word or two stand at the head of
+  the next topic's first line, without the range declaring the shared line,
+  is S3: a coordinate point, not a claim that rests outside the range.
+
+## The process for one amud
+
+1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing
+   gates. They cost nothing and catch the defect classes already seen.
+2. **Discovery, two blind reviewers.** Each gets its own packet
+   (`measured_cert.py packet` then `seed`): everything the reader sees, the
+   pointed Hebrew, the Vilna lines, Rashi Hebrew and English, the write-up,
+   five lines of the neighbouring amudim, and about ten planted errors it is
+   not told the location of. No certificate state, no earlier review.
+3. **Adjudication.** The lead scores the planted errors
+   (`measured_cert.py score`), removes them, and confirms or rejects every
+   other finding against the Hebrew. Every reviewer S1 or S2 that is not a
+   planted error gets a written ruling (CONFIRMED, REJECTED or SPILLOVER, with
+   the reason) in `evidence/<daf>/adjudication.json`;
+   `measured_cert.py adjudication-template` lists them. An S3 with no ruling
+   counts as logged.
+4. **Repair** every confirmed S1 and S2 in one pass, with the cheap S3s.
+5. **Confirmation, two fresh blind reviewers** on the repaired page, new
+   planted errors, new contexts. A separate auditor with a clean, unseeded
+   packet writes the claim ledger (`docs/certification-ledger-brief.md`).
+   Certification needs **two clean, valid reviews of the exact final page**.
+   A confirmed S1 or S2 means repair and two new reviewers. The count never
+   carries over an edit. The stop rule below limits how often.
+6. **Claim ledger.** For every authored field the ledger lists its claims,
+   each with the Hebrew words that support it and the line they stand on.
+   `measured_cert.py ledger-check` verifies every quote is really on that
+   line and inside the topic's range. Background items may quote the previous
+   amud by its own line numbers. A defect the ledger auditor records fails
+   the check until it is repaired or the lead rules it S3 or not a defect,
+   with the reason kept in the ledger. A quote given by segment must be a
+   segment of that topic. A ledger that rests most of a topic on one quote,
+   one claim text or one note fails as a stock answer. The schema-2.0 final
+   audit is derived from the checked ledger, so it can no longer be filled
+   with a stock note.
+7. **Record.** `measured_cert.py record` assembles the assurance record
+   `docs/reports/data/semantic-assurance/<module>/<daf>.json` from the
+   evidence kept beside it: each reviewer's findings file and seed key and the
+   lead's rulings under `evidence/<daf>/`, and the ledger under `ledgers/`.
+   No number in a record is typed. `measured_cert.py validate` rescores the
+   planted errors, recounts the confirmed findings, checks that the planted
+   errors were planted in this very page, runs the ledger check again and
+   requires the registry to show every topic `CERTIFIED`. States: `MEASURED`,
+   `STALE` (a covered layer changed), `INCOMPLETE` or `INVALID`. `validate`
+   fails on `INVALID`, on `INCOMPLETE`, and when more than one page carries
+   `mc1` certificates without a `MEASURED` record (one page may be in flight:
+   the certificates land in a content pull request and the record in the next
+   docs pull request). `validate --strict` also fails on any `STALE` or
+   missing record; it is the completion gate.
+
+### Rules that make the result stable
+
+- **A review is valid only if it caught at least 75% of at least 8 planted
+  errors.** A reviewer who misses planted errors cannot vouch for a page.
+- **Stopping rule.** Two clean valid reviews of the same final page, never
+  "the first reviewer who says clean".
+- **Stop rule for a page that does not settle.** At most four versions of one
+  page go in front of reviewers: the page as found and three repaired
+  candidates. If the third repaired candidate still has a confirmed S1 or S2,
+  the page is held: its open findings go to the owner, the registry keeps its
+  honest state, and work moves to the next page. A held page is taken up
+  again only on the owner's written go-ahead, quoted in the record
+  (`roundLimitWaiver`). This is the only round limit; older ones in plans and
+  status notes no longer apply. A reviewer who fails the planted-error test
+  is replaced by a fresh reviewer on the same candidate and does not use up a
+  version.
+- **S3 findings wait for the next real change.** Fixing an S3 changes the page,
+  and a changed page needs the full measurement again. So a logged S3 on a
+  measured page is not fixed alone. It is fixed when the page is opened for
+  another reason (a confirmed S1 or S2, a source correction, an owner
+  request), together with every other S3 logged for that page, and the page is
+  then measured once. The owner may ask for an S3 batch at any time.
+- **One finding cannot catch every planted error.** A finding whose paths
+  reach more than two planted errors is a catch-all and catches none.
+- **Same bar for every recheck.** A later audit uses this standard, these
+  precedents and the same confirmation rule. Its S3 findings are logged; only
+  a confirmed S1 or S2 reopens the page.
+- **Every repair is reviewed as new text.** Two fresh reviewers read the
+  whole page after any change, because repairs are where new errors enter.
+- **Reviewers see the pointed Hebrew and the English shown on screen**, so
+  two parts of the screen cannot contradict each other unnoticed.
+
+## Planted errors
+
+`measured_cert.py seed` plants about ten errors per packet from a fixed
+catalogue: a speaker changed on one step, two sages exchanged through a whole
+topic, a number changed through a whole topic, a reversed term (pure for
+impure), a wrong layer, a bottom line filled in, a sentence about later
+practice added, Rashi English exchanged between two lines or reversed. The
+key stays with the lead. The lead reads the key before use and re-rolls a
+plant that does not produce a real error.
+
+Short pages have fewer places to plant. The seeder then plants more than one
+error of a kind and fills from whichever layer has room; `seed` fails when it
+cannot plant eight, and the lead tries another `--rng` value. Every Yoma amud
+can take at least eight for some value.
+
+Planted errors are cruder than real ones, so the catch rate is an upper
+estimate of how well reviewers catch real errors. Two further measurements
+keep it honest: the catch rate against real, previously audited errors
+(benchmark pages), and what blind rechecks of measured pages actually find.
+Both are published in `docs/reports/certification-measurements.md` and
+updated as pages are measured.
+
+## Published numbers
+
+Each record publishes, and every status message to the owner quotes:
+
+- planted errors caught and planted, for this page and pooled for the module,
+- the number of clean valid reviews of the final page,
+- the chance that an error of the planted kinds survived all of them
+  (`(1 - r)^k`, with `r` the one-sided 95% lower bound of the pooled catch
+  rate and `k` the clean reviews), with the caveat that real errors can be
+  subtler,
+- confirmed S3 findings left open, and findings flagged for the owner in the
+  protected layers,
+- what was not checked.
+
+## What this standard does not do
+
+- It does not check the Hebrew letters against a printed Vilna. That is the
+  job of `scripts/external_source_check.py` and the owner-approved source
+  correction types.
+- It does not prove reviewer independence. All reviewers are the same model
+  family and can share a blind spot. Planted errors and the pointed text
+  reduce that risk and do not remove it.
+- It does not certify the pages measured before it. A page is `MEASURED`
+  only when it has its own assurance record.

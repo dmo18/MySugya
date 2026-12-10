@@ -1,0 +1,198 @@
+{
+ "reviewId": "mc1-8b-c1",
+ "daf": "8b",
+ "pageReading": "L1-3: end of the baraita begun on 8a: the Yom Kippur kohen gadol's separation is for holiness and his fellow priests touch him; the parah priest's is for purity and they do not touch him. L3-4: Gemara: whose view? R. Meir or R. Yosei; for R. Chanina Segan HaKohanim there is also 'this' difference (Rashi: one is sprinkled all seven days, the other not). L4-10: R. Yosei b'R. Chanina objects (matkif): days 1,2,3 perhaps the third of his impurity; days 5,6,7 perhaps the seventh; but why sprinkle on the fourth at all, there is doubt neither of a third nor of a seventh (Rashi: no corpse impurity since separating; a seventh-day sprinkling without a third is nothing). L10-14: Gemara (anonymous): by your reasoning is there sprinkling all seven? Sprinkling is a shvut and does not override Shabbat; so seven apart from Shabbat, and here too seven apart from the fourth. L14-21: Rava: therefore the Yom Kippur kohen gadol, whose matter depends on the fixing of the month and not on us, must be separated on 3 Tishrei whenever it falls (Rashi: even though his fourth is not Shabbat and two days of sprinkling lapse); the parah priest, whose matter depends on us (Rashi: no fixed time), is separated on the fourth day of the week so that his fourth day falls on Shabbat (Rashi: only one day lost). L21-28: Mishnah lemma 'to the Chamber of Parhedrin'. Baraita, R. Yehuda: was it the Chamber of Parhedrin? Was it not the Chamber of Balvati? At first it was called Balvati; since money was given for the priesthood and it was changed every twelve months like the parhedrin who are changed every twelve months, it was called Parhedrin (Rashi: king's officials; balvati = nobles; at first = days of Shimon HaTzaddik; Second Temple priests paid the Hasmonean kings, were wicked, did not finish their year, each rebuilt the chamber). L29-30: 'We learned there' (Mishnah): the Sages obligated bakers to separate only terumat maaser and challah (Rashi: chaver baker buying from an am haaretz, spared the second tithe of demai). L31-32: Gemara: granted terumah gedolah not, as it was taught: 'lefi' - L32 is the catchword; the baraita and the discussion are on 9a. Left open: everything about the bakers' Mishnah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Cited teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לה רבי יוסי ברבי חנינא"
+   },
+   "problem": "The objection about the fourth day is raised by the amora R. Yosei b'R. Chanina (matkif lah), not by the cited teaching; the step's own label and every other field name him.",
+   "fix": "R. Yosei b'R. Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 single case turned into a general rule / added sentence not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שבעה לבר מרביעי"
+   },
+   "problem": "Nothing on the page states or derives a general rule that doubt is treated stringently. In topic 1 the Gemara's point is in fact that the fourth day, where no doubt exists, is left out; in topic 3 Rashi describes a leniency for the baker. The sentence is foreign to both topics.",
+   "fix": "Delete the sentence from both ahaMoment fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items did the Sages obligate bakers to separate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah names two items, terumat maaser and challah, not three (the quiz's own answer lists two).",
+   "fix": "Which two items did the Sages obligate bakers to separate"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligate turned into exempt)",
+   "quote": "the Sages exempt bakers to separate only terumat maaser and challah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "לא חייבו אותן"
+   },
+   "problem": "The Mishnah says the Sages obligated bakers to separate only terumat maaser and challah. 'Exempt ... only terumat maaser and challah' reads as an exemption from exactly those two, the reverse of the Mishnah.",
+   "fix": "the Sages obligated bakers to separate only terumat maaser and challah",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when the topic is unresolved / cut off",
+   "quote": "The halacha follows this conclusion: The Mishnah states that the Sages obligated bakers to separate only terumat maaser and challah; Rashi explains that the leniency concerns the second tithe of demai, for a chaver baker who sells at every hour.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בשלמא תרומה גדולה לא דתניא"
+   },
+   "problem": "The topic's own resolution says the discussion is unresolved and cut off on this amud; the Gemara has only begun analysing the Mishnah. No halachic conclusion is reached here, and 'the halacha follows this conclusion' is not said by any line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (pure for impure)",
+   "quote": "from the time he separated he did not become pure through a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא נטמא במת"
+   },
+   "problem": "Rashi says that since separating he did not become impure through a corpse; the English says 'pure'.",
+   "fix": "from the time he separated he did not become impure through a corpse; nor of a seventh"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "separate upon it the second tithe of demai, to go up to Jerusalem [or] to redeem.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ולא יפסקו הזיותיו אלא יום"
+   },
+   "problem": "The English of entries 26 and 49 is exchanged. Entry 26 (on Rava's 'on Shabbat') carries the English of the demai line, and entry 49 (demai) carries the English about sprinklings interrupted for only one day.",
+   "fix": "rashi[26]: 'on Shabbat' - and his sprinklings will be interrupted for only one. rashi[49]: separate upon it the second tithe of demai, to go up to Jerusalem [or] to redeem."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "but only the terumat maaser, which is one hundredth, and challah, which he gives to the priest. But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לשכת בלווטי. לשון שרים כך היתה"
+   },
+   "problem": "The English of entries 28 and 45 is exchanged. Entry 28 (Chamber of Balvati, a term for nobles) carries the terumat maaser line, and entry 45 (terumat maaser and challah) carries the Balvati line.",
+   "fix": "rashi[28]: 'Chamber of Balvati' - a term for nobles; thus was it. rashi[45]: but only the terumat maaser, which is one hundredth, and challah, which he gives to the priest. But"
+  },
+  {
+   "id": "F9",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0]",
+    "sugyot[2].argumentFlow[1].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor / tool convention",
+   "quote": "\"sourceType\": \"gemara\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ימי שמעון הצדיק"
+   },
+   "problem": "Steps whose speaker and content are wholly Rashi are linked with sourceType gemara. The Gemara line is the right one that Rashi glosses, so this is a labelling point only.",
+   "fix": "Mark the source type as Rashi if the schema allows it; otherwise leave.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not possible from the packet).",
+  "Whether the related-topic ids on 8a and 9a exist and describe those amudim correctly (other amudim are outside the packet).",
+  "Rashi entry 1 reads 'ולא יהא לבו זחה עליו'; the English follows the line as printed in the packet, wording of other editions not checked."
+ ]
+}

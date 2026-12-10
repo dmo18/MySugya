@@ -176,7 +176,12 @@ def main():
     total = sum(len(v) for v in by_daf.values())
     print(f"Cross-checking {total} en: fields across {len(by_daf)} daf...\n")
 
+    if total == 0:
+        print("ERROR: nothing to validate (unknown daf id or empty data).")
+        sys.exit(1)
+
     errors = []
+    unverified = []  # daf not compared with live Sefaria (skipped or fallback)
     for daf_id in sorted(by_daf, key=lambda x: (int(x[:-1]), x[-1])):
         print(f"  {daf_id:4s}", end=" ", flush=True)
         try:
@@ -185,8 +190,10 @@ def main():
                 print("LIVE no_proxy", end=" ")
             elif source.startswith("source_store"):
                 print(f"FALLBACK {source}", end=" ")
+                unverified.append(daf_id)
         except Exception as e:
             print(f"SKIP ({e})")
+            unverified.append(daf_id)
             continue
         time.sleep(0.3)
 
@@ -222,6 +229,13 @@ def main():
             if exp:
                 print(f"    sefaria:  {exp}")
             print()
+        sys.exit(1)
+    if unverified:
+        # The data is built from the source store, so a fallback comparison
+        # cannot fail. It is not a Sefaria verification and must not pass.
+        print(f"NOT VERIFIED: Sefaria was unreachable for {len(unverified)} daf "
+              f"({', '.join(unverified[:10])}{' ...' if len(unverified) > 10 else ''}). "
+              "Retry with network access.")
         sys.exit(1)
     print(f"✅  All {total} en: fields line up with their he: segments.")
 

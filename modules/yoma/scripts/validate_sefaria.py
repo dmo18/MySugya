@@ -233,8 +233,14 @@ def main():
     total_fields = sum(len(v) for v in by_daf.values())
     print(f"Validating {total_fields} he: fields across {len(by_daf)} daf...\n")
 
+    if total_fields == 0:
+        print("ERROR: nothing to validate (unknown daf id or empty data). "
+              "Pass daf ids like 2a 2b, or no arguments for the whole tractate.")
+        sys.exit(1)
+
     errors   = []   # (daf, lineno, reason, text)
     skipped  = []   # daf ids that couldn't be fetched
+    fallback = []   # daf ids compared only with our own source store
 
     for daf_id in sorted(by_daf.keys(), key=lambda x: (int(x[:-1]), x[-1])):
         print(f"  {daf_id:4s}  fetching...", end=" ", flush=True)
@@ -243,6 +249,7 @@ def main():
 
         if err and source == "source_store":
             print(f"FALLBACK source_store ({err})", end=" ")
+            fallback.append(daf_id)
         elif err:
             print(f"SKIP ({err})")
             skipped.append(daf_id)
@@ -281,7 +288,21 @@ def main():
             print()
         sys.exit(1)
 
-    # Write stamp: sha256 of learning_data.js so pre-commit can verify validation is current
+    if fallback:
+        # learning_data.js is built from the source store, so this comparison
+        # cannot fail. It is not a Sefaria verification and must not pass.
+        print(f"NOT VERIFIED: Sefaria was unreachable for {len(fallback)} daf "
+              f"({', '.join(fallback[:10])}{' ...' if len(fallback) > 10 else ''}). "
+              "They were compared only with this repository's own source store, "
+              "which proves nothing. Stamp NOT written. Retry with network access.")
+        sys.exit(1)
+
+    if target_daf:
+        print(f"OK: all {total_fields} he: fields verified for {len(by_daf)} daf. "
+              "Partial run, so no whole-tractate stamp is written.")
+        return
+
+    # Write stamp: sha256 of learning_data.js (records a full live run)
     data_hash = hashlib.sha256(content.encode("utf-8")).hexdigest()
     with open(STAMP_FILE, "w") as f:
         f.write(data_hash + "\n")

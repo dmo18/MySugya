@@ -230,6 +230,421 @@ TRACTATE_META.enCorrections = {
     "reason": "The Hebrew says whatever day the third of Tishrei falls on; 'on a weekday' is not in the text."
   }
 };  // owner-approved, see assets/en_corrections.json
+TRACTATE_META.rulingHolds = [
+  "yoma-020a-s01",
+  "yoma-020a-s03",
+  "yoma-020b-s01",
+  "yoma-020b-s02",
+  "yoma-020b-s03",
+  "yoma-021a-s01",
+  "yoma-021a-s02",
+  "yoma-021b-s01",
+  "yoma-021b-s02",
+  "yoma-021b-s03",
+  "yoma-022a-s01",
+  "yoma-022a-s02",
+  "yoma-022b-s01",
+  "yoma-022b-s02",
+  "yoma-022b-s03",
+  "yoma-022b-s04",
+  "yoma-023a-s01",
+  "yoma-023a-s02",
+  "yoma-023a-s03",
+  "yoma-023b-s01",
+  "yoma-023b-s02",
+  "yoma-024a-s01",
+  "yoma-024a-s02",
+  "yoma-024a-s03",
+  "yoma-024b-s01",
+  "yoma-024b-s02",
+  "yoma-025a-s01",
+  "yoma-025a-s02",
+  "yoma-025b-s01",
+  "yoma-025b-s03",
+  "yoma-026a-s01",
+  "yoma-026a-s02",
+  "yoma-026a-s03",
+  "yoma-026a-s04",
+  "yoma-026b-s01",
+  "yoma-026b-s02",
+  "yoma-027a-s01",
+  "yoma-027b-s01",
+  "yoma-027b-s02",
+  "yoma-028a-s01",
+  "yoma-028b-s01",
+  "yoma-028b-s02",
+  "yoma-028b-s03",
+  "yoma-028b-s04",
+  "yoma-029a-s01",
+  "yoma-029a-s02",
+  "yoma-029b-s01",
+  "yoma-030a-s01",
+  "yoma-030a-s02",
+  "yoma-030b-s01",
+  "yoma-031a-s01",
+  "yoma-031a-s02",
+  "yoma-031b-s01",
+  "yoma-031b-s02",
+  "yoma-031b-s03",
+  "yoma-032a-s01",
+  "yoma-032a-s02",
+  "yoma-032b-s01",
+  "yoma-032b-s02",
+  "yoma-033a-s01",
+  "yoma-033a-s02",
+  "yoma-033b-s01",
+  "yoma-033b-s02",
+  "yoma-034b-s01",
+  "yoma-034b-s02",
+  "yoma-034b-s03",
+  "yoma-035a-s01",
+  "yoma-035a-s02",
+  "yoma-035a-s03",
+  "yoma-035b-s01",
+  "yoma-035b-s02",
+  "yoma-036a-s01",
+  "yoma-036a-s02",
+  "yoma-036b-s01",
+  "yoma-036b-s02",
+  "yoma-036b-s03",
+  "yoma-037a-s01",
+  "yoma-037a-s02",
+  "yoma-037a-s03",
+  "yoma-037a-s04",
+  "yoma-037a-s05",
+  "yoma-037a-s06",
+  "yoma-037b-s01",
+  "yoma-037b-s02",
+  "yoma-037b-s03",
+  "yoma-038a-s01",
+  "yoma-038a-s02",
+  "yoma-038a-s03",
+  "yoma-038a-s04",
+  "yoma-038b-s01",
+  "yoma-038b-s02",
+  "yoma-038b-s03",
+  "yoma-038b-s04",
+  "yoma-039a-s01",
+  "yoma-039a-s02",
+  "yoma-039b-s01",
+  "yoma-039b-s02",
+  "yoma-039b-s03",
+  "yoma-039b-s04",
+  "yoma-040a-s01",
+  "yoma-040b-s01",
+  "yoma-041a-s01",
+  "yoma-041a-s02",
+  "yoma-041b-s01",
+  "yoma-041b-s02",
+  "yoma-042a-s01",
+  "yoma-042b-s01",
+  "yoma-043a-s01",
+  "yoma-043b-s01",
+  "yoma-043b-s02",
+  "yoma-044a-s01",
+  "yoma-044b-s01",
+  "yoma-044b-s02",
+  "yoma-044b-s03",
+  "yoma-044b-s04",
+  "yoma-044b-s05",
+  "yoma-044b-s06",
+  "yoma-045a-s01",
+  "yoma-045a-s02",
+  "yoma-045a-s03",
+  "yoma-045a-s04",
+  "yoma-045a-s05",
+  "yoma-045a-s06",
+  "yoma-045b-s01",
+  "yoma-046a-s01",
+  "yoma-046b-s01",
+  "yoma-047a-s01",
+  "yoma-047a-s02",
+  "yoma-047a-s03",
+  "yoma-047a-s04",
+  "yoma-047a-s05",
+  "yoma-047a-s06",
+  "yoma-047b-s01",
+  "yoma-047b-s02",
+  "yoma-047b-s03",
+  "yoma-047b-s04",
+  "yoma-048a-s01",
+  "yoma-048a-s02",
+  "yoma-048a-s03",
+  "yoma-048a-s04",
+  "yoma-048a-s05",
+  "yoma-048b-s01",
+  "yoma-048b-s02",
+  "yoma-049a-s01",
+  "yoma-049a-s02",
+  "yoma-049a-s03",
+  "yoma-049b-s01",
+  "yoma-049b-s02",
+  "yoma-050a-s01",
+  "yoma-050a-s02",
+  "yoma-050a-s03",
+  "yoma-050b-s01",
+  "yoma-050b-s02",
+  "yoma-051a-s01",
+  "yoma-051a-s02",
+  "yoma-051b-s01",
+  "yoma-051b-s02",
+  "yoma-051b-s03",
+  "yoma-052a-s01",
+  "yoma-052a-s02",
+  "yoma-052b-s01",
+  "yoma-052b-s03",
+  "yoma-052b-s04",
+  "yoma-053a-s01",
+  "yoma-053a-s03",
+  "yoma-053a-s04",
+  "yoma-053a-s05",
+  "yoma-053b-s01",
+  "yoma-053b-s02",
+  "yoma-053b-s03",
+  "yoma-053b-s04",
+  "yoma-053b-s05",
+  "yoma-054a-s01",
+  "yoma-054a-s02",
+  "yoma-054b-s01",
+  "yoma-054b-s02",
+  "yoma-054b-s03",
+  "yoma-055a-s01",
+  "yoma-055a-s02",
+  "yoma-055a-s03",
+  "yoma-055a-s04",
+  "yoma-055b-s01",
+  "yoma-056a-s01",
+  "yoma-056b-s01",
+  "yoma-056b-s02",
+  "yoma-056b-s03",
+  "yoma-057a-s01",
+  "yoma-057a-s02",
+  "yoma-057b-s01",
+  "yoma-057b-s02",
+  "yoma-058a-s01",
+  "yoma-058a-s02",
+  "yoma-058a-s03",
+  "yoma-058b-s01",
+  "yoma-058b-s02",
+  "yoma-058b-s03",
+  "yoma-059a-s01",
+  "yoma-059a-s02",
+  "yoma-059a-s03",
+  "yoma-059a-s04",
+  "yoma-059a-s05",
+  "yoma-059a-s06",
+  "yoma-059a-s07",
+  "yoma-059a-s08",
+  "yoma-059b-s01",
+  "yoma-060a-s01",
+  "yoma-060a-s02",
+  "yoma-060b-s01",
+  "yoma-060b-s02",
+  "yoma-061a-s01",
+  "yoma-061a-s02",
+  "yoma-061a-s03",
+  "yoma-061a-s04",
+  "yoma-061b-s01",
+  "yoma-061b-s02",
+  "yoma-061b-s03",
+  "yoma-062a-s01",
+  "yoma-062a-s02",
+  "yoma-062b-s01",
+  "yoma-062b-s02",
+  "yoma-063a-s01",
+  "yoma-063a-s02",
+  "yoma-063a-s03",
+  "yoma-063b-s01",
+  "yoma-064a-s01",
+  "yoma-064a-s02",
+  "yoma-064b-s01",
+  "yoma-065a-s01",
+  "yoma-065a-s02",
+  "yoma-065b-s01",
+  "yoma-066a-s01",
+  "yoma-066a-s02",
+  "yoma-066b-s01",
+  "yoma-066b-s02",
+  "yoma-066b-s03",
+  "yoma-066b-s04",
+  "yoma-067a-s01",
+  "yoma-067a-s02",
+  "yoma-067a-s03",
+  "yoma-067b-s01",
+  "yoma-067b-s02",
+  "yoma-067b-s03",
+  "yoma-067b-s04",
+  "yoma-068a-s01",
+  "yoma-068a-s02",
+  "yoma-068b-s01",
+  "yoma-068b-s02",
+  "yoma-069a-s01",
+  "yoma-069a-s02",
+  "yoma-069a-s03",
+  "yoma-069a-s04",
+  "yoma-069b-s01",
+  "yoma-069b-s02",
+  "yoma-069b-s03",
+  "yoma-070a-s01",
+  "yoma-070a-s02",
+  "yoma-070a-s03",
+  "yoma-070a-s04",
+  "yoma-070a-s05",
+  "yoma-070a-s06",
+  "yoma-070b-s01",
+  "yoma-070b-s02",
+  "yoma-070b-s03",
+  "yoma-071a-s01",
+  "yoma-071a-s02",
+  "yoma-071b-s01",
+  "yoma-071b-s02",
+  "yoma-071b-s03",
+  "yoma-072a-s01",
+  "yoma-072a-s03",
+  "yoma-072b-s01",
+  "yoma-072b-s02",
+  "yoma-072b-s03",
+  "yoma-072b-s04",
+  "yoma-073a-s01",
+  "yoma-073a-s02",
+  "yoma-073b-s01",
+  "yoma-073b-s02",
+  "yoma-073b-s03",
+  "yoma-074a-s01",
+  "yoma-074a-s02",
+  "yoma-074a-s03",
+  "yoma-074b-s01",
+  "yoma-074b-s03",
+  "yoma-074b-s04",
+  "yoma-075a-s01",
+  "yoma-075a-s02",
+  "yoma-075a-s03",
+  "yoma-075a-s04",
+  "yoma-075a-s05",
+  "yoma-075b-s01",
+  "yoma-075b-s02",
+  "yoma-076a-s01",
+  "yoma-076a-s02",
+  "yoma-076a-s03",
+  "yoma-076b-s01",
+  "yoma-076b-s02",
+  "yoma-077a-s02",
+  "yoma-077a-s03",
+  "yoma-077a-s04",
+  "yoma-077b-s01",
+  "yoma-077b-s02",
+  "yoma-077b-s03",
+  "yoma-077b-s04",
+  "yoma-078a-s01",
+  "yoma-078a-s02",
+  "yoma-078a-s03",
+  "yoma-078a-s04",
+  "yoma-078a-s05",
+  "yoma-078b-s01",
+  "yoma-078b-s02",
+  "yoma-078b-s03",
+  "yoma-078b-s04",
+  "yoma-079a-s01",
+  "yoma-079b-s01",
+  "yoma-080a-s01",
+  "yoma-080a-s02",
+  "yoma-080a-s03",
+  "yoma-080b-s01",
+  "yoma-080b-s02",
+  "yoma-080b-s03",
+  "yoma-081a-s01",
+  "yoma-081a-s02",
+  "yoma-081a-s03",
+  "yoma-081a-s04",
+  "yoma-081b-s01",
+  "yoma-081b-s02",
+  "yoma-082a-s01",
+  "yoma-082a-s02",
+  "yoma-082a-s03",
+  "yoma-082a-s04",
+  "yoma-082b-s01",
+  "yoma-082b-s02",
+  "yoma-083a-s02",
+  "yoma-083a-s03",
+  "yoma-083a-s04",
+  "yoma-083a-s05",
+  "yoma-083b-s01",
+  "yoma-083b-s02",
+  "yoma-083b-s04",
+  "yoma-084a-s01",
+  "yoma-084a-s02",
+  "yoma-084a-s03",
+  "yoma-084b-s01",
+  "yoma-084b-s02",
+  "yoma-084b-s03",
+  "yoma-084b-s04",
+  "yoma-085a-s01",
+  "yoma-085a-s02",
+  "yoma-085a-s03",
+  "yoma-085a-s04",
+  "yoma-085a-s05",
+  "yoma-085a-s06",
+  "yoma-085b-s01",
+  "yoma-085b-s02",
+  "yoma-085b-s03",
+  "yoma-085b-s04",
+  "yoma-086a-s01",
+  "yoma-086a-s02",
+  "yoma-086a-s03",
+  "yoma-086a-s04",
+  "yoma-086b-s01",
+  "yoma-086b-s02",
+  "yoma-086b-s03",
+  "yoma-086b-s04",
+  "yoma-086b-s05",
+  "yoma-087a-s01",
+  "yoma-087a-s02",
+  "yoma-087a-s03",
+  "yoma-087a-s04",
+  "yoma-087a-s05",
+  "yoma-087b-s01",
+  "yoma-087b-s02",
+  "yoma-087b-s03",
+  "yoma-088a-s01",
+  "yoma-088a-s02",
+  "yoma-12b-s01",
+  "yoma-12b-s03",
+  "yoma-13a-s01",
+  "yoma-13a-s02",
+  "yoma-13a-s03",
+  "yoma-13b-s01",
+  "yoma-13b-s02",
+  "yoma-13b-s03",
+  "yoma-14a-s01",
+  "yoma-14a-s02",
+  "yoma-14a-s03",
+  "yoma-14b-s01",
+  "yoma-14b-s02",
+  "yoma-14b-s03",
+  "yoma-15a-s01",
+  "yoma-15a-s02",
+  "yoma-15a-s03",
+  "yoma-15b-s01",
+  "yoma-15b-s02",
+  "yoma-15b-s03",
+  "yoma-15b-s04",
+  "yoma-16a-s01",
+  "yoma-16a-s02",
+  "yoma-16b-s01",
+  "yoma-17a-s01",
+  "yoma-17b-s02",
+  "yoma-18a-s01",
+  "yoma-18a-s02",
+  "yoma-18a-s03",
+  "yoma-18b-s01",
+  "yoma-18b-s02",
+  "yoma-19a-s01",
+  "yoma-19a-s02",
+  "yoma-19a-s03",
+  "yoma-19b-s01",
+  "yoma-19b-s02",
+  "yoma-19b-s03"
+];  // audited rulings withheld from display, see assets/ruling_holds.json
 const PERAKIM = [
   { n: 1, name_he: "שִׁבְעַת יָמִים", name_en: "Shivat Yamim", topic: "The seven-day separation of the Kohen Gadol", start: "2a", end: "21b" },
   { n: 2, name_he: "בָּרִאשׁוֹנָה", name_en: "Barishonah", topic: "The lottery system for the daily service", start: "22a", end: "28a" },
@@ -427,7 +842,7 @@ const DAF_CONTENT = {
   "2a": {
     canonicalRef: "Yoma 2a",
     daf: "2a",
-    summary: "Tractate Yoma opens with the Mishnah's rule that seven days before Yom Kippur the Kohen Gadol is separated from his home to the Chamber of Parhedrin, and another kohen is prepared in case he becomes disqualified; Rabbi Yehuda wants another wife prepared too, lest his wife die, since 'his house' in the verse means his wife, but the Sages answer that if so there is no end to the matter. The Gemara cites a parallel Mishnah taught elsewhere: the kohen who burns the parah adumah is likewise separated seven days beforehand, to the chamber facing the Bira to the northeast, called the Chamber of the Stone House; the Gemara explains the name: all the parah's acts were done with dung, stone, and earth vessels. The reason for those vessels is that a tevul yom is fit for the parah (they would make the kohen tamei and immerse him, to refute the Sadducees who required sunset), so the Sages required vessels that cannot become impure, so that people would not treat the parah lightly. The chamber is in the northeast as a distinguishing sign: the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting. Rabbi Yochanan explains 'Bira' as a specific place on the Temple Mount, and Reish Lakish as the whole Temple. Finally, Rabbi Yochanan derives both separations from the verse 'as was done this day, the Lord commanded to do, to atone for you' (which Rashi places at the milu'im, the inauguration): 'to do' is the parah and 'to atone' is Yom Kippur. When the Gemara asks why the whole verse should not refer to Yom Kippur, it answers with a verbal analogy on 'tzivah' linking the verse to the parah statute. The daf ends as the Gemara begins a further challenge ('ve'eima'), which continues on the next daf.",
+    summary: "Tractate Yoma opens with the Mishnah's rule that seven days before Yom Kippur the Kohen Gadol is separated from his home to the Chamber of Parhedrin, and another kohen is prepared in case he becomes disqualified; Rabbi Yehuda wants another wife prepared too, lest his wife die, since 'his house' in the verse means his wife, but the Sages answer that if so there is no end to the matter. The Gemara cites a parallel Mishnah taught elsewhere: the kohen who burns the parah adumah is likewise separated seven days beforehand, to the chamber facing the Bira to the northeast, called the Chamber of the Stone House; the Gemara explains the name: all the parah's acts were done with dung, stone, and earth vessels. The reason for those vessels is that a tevul yom is fit for the parah (they would make the kohen tamei and immerse him, to refute the Sadducees who required sunset), so the Sages required vessels that cannot become impure, so that people would not treat the parah lightly. The chamber is in the northeast as a distinguishing sign: the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting. Rabbi Yochanan explains 'Bira' as a specific place on the Temple Mount, and Reish Lakish as the whole Temple. Finally, Rabbi Yochanan derives both separations from the verse 'as was done this day, the Lord commanded to do, to atone for you' (which Rashi places at the milu'im, the inauguration): 'to do' is the parah and 'to atone' is Yom Kippur. When the Gemara asks why the whole verse should not refer to Yom Kippur, it answers with a verbal analogy on 'tzivah' linking the verse to the parah statute. The daf ends as the Gemara begins a further challenge ('ve'eima'), which continues on the next amud.",
     sugyot: [
       {
         id: "yoma-002a-s01",
@@ -622,7 +1037,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Which kohen does the cited Mishnah separate from his home for seven days, and where was he housed?",
-          coreTension: "The cited Mishnah names the chamber the Stone House, yet the Gemara explains that all the parah's acts were done with dung, stone, and earth vessels.",
+          coreTension: "The cited Mishnah calls the chamber the Stone House, and the Gemara asks why and answers: because all the parah's acts were done with dung, stone, and earth vessels.",
           coreMove: "The Gemara cites a Mishnah taught elsewhere about the kohen who burns the parah and explains his chamber's name.",
           resolution: "The Gemara cites a Mishnah taught elsewhere, which separates the kohen who burns the parah from his house for seven days.",
           takeaway: {
@@ -811,7 +1226,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-002a-l14",
-                vilnaLine: 15
+                vilnaLine: 14
               }
             ]
           },
@@ -1061,7 +1476,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The Sages instituted that the parah kohen's chamber be to the northeast as a distinguishing sign, since the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
@@ -1171,7 +1586,7 @@ const DAF_CONTENT = {
           {
             id: "person.reish_lakish",
             label: "Reish Lakish",
-            scope: "local"
+            scope: "global"
           },
           {
             id: "place.temple_mount",
@@ -1306,9 +1721,9 @@ const DAF_CONTENT = {
           },
           {
             id: "step-02",
-            type: "proof",
+            type: "answer",
             label: "Leviticus 8:34 split",
-            speaker: "Rabbi Yochanan (via Rabbi Manyomi bar Chilkiya, citing Rabbi Machsiya bar Idi)",
+            speaker: "Rabbi Yochanan (via Rav Minyomi bar Chilkiya, citing Rabbi Machseya bar Idi)",
             text: "'As was done this day, the Lord commanded to do, to atone for you': 'to do' refers to the acts of the parah, and 'to atone' refers to the acts of Yom Kippur.",
             sourceRefs: [
               {
@@ -1337,7 +1752,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Gezerah shavah: tzivah/tzivah",
             speaker: "Gemara",
-            text: "Derive it via verbal analogy: 'tzivah' in Lev 8:34 and 'tzivah' in Num 19:2 (the heifer statute). Just as there (Num 19) is the heifer, so here (Lev 8) refers to the heifer. And just as here (Lev 8) requires sequestration, so too there (Num 19) requires sequestration.",
+            text: "Derive it via verbal analogy: 'tzivah' in Lev 8:34 and 'tzivah' in Num 19:2 (the parah statute). Just as there (Num 19) it is the parah, so here (Lev 8) it is the parah. And just as here (Lev 8) there is separation, so too there (Num 19) there is separation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -1408,8 +1823,8 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-002a-l32",
-                vilnaLine: 32
+                lineId: "yoma-002a-l34",
+                vilnaLine: 34
               }
             ]
           },
@@ -6288,7 +6703,7 @@ const DAF_CONTENT = {
   "4a": {
     canonicalRef: "Yoma 4a",
     daf: "4a",
-    summary: "The amud opens with the last words of a clause from the previous amud, 'for the impurity of his house,' which Rashi explains as concern that the High Priest's wife might see blood during relations and leave him impure for seven days. Rabbi Yochanan tells Reish Lakish that his own derivation from the inauguration (milu'im) accounts for the baraita that both the Yom Kippur priest and the priest of the parah are sprinkled upon all seven days, since there was sprinkling at the inauguration, while at Sinai there was none. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; Rabbi Yochanan answers with Rabbi Chiyya's teaching that water entered in place of blood and repeats his question, and Reish Lakish answers that the sprinkling is merely a stringency (ma'alah). A baraita supporting Rabbi Yochanan reads 'With this (bezot) Aaron shall come into the holy' as referring to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples, excluding Sadducees. From here the baraita states that seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber and the priest who burns the parah to the chamber facing the bira at the northeast, both sprinkled upon all seven days; water entered in place of blood; and the verse 'as he did this day... to do... to atone' refers to the acts of the parah and of Yom Kippur. The Gemara explains that 'bezot' teaches both the offerings and this, since the verse could have said 'bezeh' or 'be'eleh', and that the additional verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. A baraita supporting Reish Lakish states that Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity; Rabbi Yose HaGelili places 'And the glory of the Lord dwelt on Mount Sinai' after the Ten Commandments, while Rabbi Akiva says it was from Rosh Chodesh, and his statement continues on the next amud.",
+    summary: "The amud opens with the last words of a clause from the previous amud, 'for the impurity of his house,' which Rashi explains as concern that the High Priest's wife might see blood during relations and leave him impure for seven days. Rabbi Yochanan tells Reish Lakish that his own derivation from the inauguration (milu'im) accounts for the baraita that both the Yom Kippur priest and the priest of the parah are sprinkled upon all seven days, since there was sprinkling at the inauguration, while at Sinai there was none. Reish Lakish objects that the inauguration sprinkling was blood and here it is water; Rabbi Yochanan answers with Rabbi Chiyya's teaching that water entered in place of blood and repeats his question, and Reish Lakish answers that the sprinkling is merely a stringency (ma'alah). A baraita supporting Rabbi Yochanan reads 'With this (bezot) Aaron shall come into the holy' as referring to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples, which the Gemara glosses as excluding Sadducees. From here the baraita states that seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber and the priest who burns the parah to the chamber facing the bira at the northeast, both sprinkled upon all seven days; water entered in place of blood; and the verse 'as he did this day... to do... to atone' refers to the acts of the parah and of Yom Kippur. The Gemara explains that 'bezot' teaches both the offerings and this, since the verse could have said 'bezeh' or 'be'eleh', and that the additional verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. A baraita supporting Reish Lakish states that Moses went up, was covered, and was sanctified in the cloud to receive the Torah for Israel in sanctity; Rabbi Yose HaGelili places 'And the glory of the Lord dwelt on Mount Sinai' after the Ten Commandments, while Rabbi Akiva says it was from Rosh Chodesh, and his statement continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004a-s01",
@@ -6486,7 +6901,7 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Split contrast: the inauguration (sprinkling with blood) and the separated priests (sprinkling with water), linked by 'water entered in place of blood'; beside it Sinai, with no sprinkling, labeled 'merely a ma'alah'"
+            item: "Split contrast: the inauguration (sprinkling with blood) and the separated priests (sprinkling with water), linked by 'water entered in place of blood'; beside it Sinai with no sprinkling, and the priests' sprinkling labeled 'merely a ma'alah'"
           },
           {
             item: "Two vessels: one with blood (inauguration) and one with water (the separated priests), linked by R. Chiyya's teaching"
@@ -6551,10 +6966,10 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Baraitot for Both Opinions; Bezot's Double Meaning; Moses in the Cloud",
-          oneLine: "A baraita supports R. Yochanan: 'bezot' refers to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples (excluding Sadducees). The Gemara explains that 'bezot' teaches two things and why a second verse is cited. A baraita supports Reish Lakish: Moses was sanctified in the cloud to receive the Torah; R. Yose HaGelili places this after the Ten Commandments, and R. Akiva's view ('from Rosh Chodesh') continues on the next amud.",
-          shortSummary: "The Gemara cites a baraita for each side. For R. Yochanan: 'With this (bezot) Aaron shall come into the holy' means with what is stated in the inauguration section, where Aaron separated seven days and served one day and Moses trained him all seven days. So too for the generations, the High Priest separates seven days and two Torah scholars from Moses' disciples, excluding Sadducees, train him. From here: the High Priest and the parah priest are separated seven days and sprinkled upon, water having entered in place of blood, and 'to do' and 'to atone' refer to the acts of the parah and of Yom Kippur. The Gemara asks that 'bezot' is needed for the offerings and answers that the verse could have said 'bezeh' or 'be'eleh', so two things are learned; the second verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. For Reish Lakish: Moses went up, was covered, and was sanctified in the cloud; R. Yose HaGelili places 'the glory of the Lord dwelt' after the Ten Commandments, and R. Akiva begins 'from Rosh Chodesh', continuing on the next amud.",
-          whats: "The Gemara presents two baraitot, one supporting each side of the dispute over the source of the seven-day separation. The baraita for R. Yochanan reads 'With this (bezot) Aaron shall come into the holy' as 'with what is stated in the section', the section of the inauguration. There Aaron separated seven days and served one day (Rashi: the eighth-day service), and Moses instructed him all seven days to train him in the service. So too for the generations the High Priest separates seven and serves one day, and two Torah scholars from the disciples of Moses, to exclude Sadducees, train him all seven days. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service. From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and the priest who burns the parah to the chamber facing the bira, northeast, and both are sprinkled upon all seven days from all the chata'ot that were there; if you object that the inauguration used blood and here water, water entered in place of blood. The baraita adds the verse 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' the acts of Yom Kippur. The Gemara objects that 'bezot' is needed for its own content, the bull for a sin offering and the ram for a burnt offering, and answers: for the offering alone the verse would say 'bezeh' or 'be'eleh'; why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, so the feminine form is used for the matter of the inauguration and the separation. The Gemara then explains the additional verse: lest one say only the first Yom Kippur needs separation, as found at the inauguration, or only the first High Priest, come hear: 'As he did'. The baraita for Reish Lakish: Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was an event after the Ten Commandments, at the beginning of the forty days, in the words of R. Yose HaGelili; Rashi explains that these were the six days of the cloud. R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh; his statement continues on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
-          hint: "Why does the baraita specify that the two scholars who train the High Priest must be 'students of Moses' and explicitly exclude Sadducees from this role?"
+          oneLine: "A baraita supports R. Yochanan: 'bezot' refers to the inauguration, where Aaron separated seven days and served one while Moses trained him; so too for the generations the High Priest separates seven days and is trained by two Torah scholars from Moses' disciples (which the Gemara glosses as excluding Sadducees). The Gemara explains that 'bezot' teaches two things and why a second verse is cited. A baraita supports Reish Lakish: Moses was sanctified in the cloud to receive the Torah; R. Yose HaGelili places this after the Ten Commandments, and R. Akiva's view ('from Rosh Chodesh') continues on the next amud.",
+          shortSummary: "The Gemara cites a baraita for each side. For R. Yochanan: 'With this (bezot) Aaron shall come into the holy' means with what is stated in the inauguration section, where Aaron separated seven days and served one day and Moses trained him all seven days. So too for the generations, the High Priest separates seven days and two Torah scholars from Moses' disciples, which the Gemara glosses as excluding Sadducees, train him. From here: the High Priest and the parah priest are separated seven days and sprinkled upon, water having entered in place of blood, and 'to do' and 'to atone' refer to the acts of the parah and of Yom Kippur. The Gemara asks that 'bezot' is needed for the offerings and answers that the verse could have said 'bezeh' or 'be'eleh', so two things are learned; the second verse answers the thought that only the first Yom Kippur or the first High Priest needed separation. For Reish Lakish: Moses went up, was covered, and was sanctified in the cloud; R. Yose HaGelili places 'the glory of the Lord dwelt' after the Ten Commandments, and R. Akiva begins 'from Rosh Chodesh', continuing on the next amud.",
+          whats: "The Gemara presents two baraitot, one supporting each side of the dispute over the source of the seven-day separation. The baraita for R. Yochanan reads 'With this (bezot) Aaron shall come into the holy' as 'with what is stated in the section', the section of the inauguration. There Aaron separated seven days and served one day (Rashi: the eighth-day service), and Moses instructed him all seven days to train him in the service. So too for the generations the High Priest separates seven and serves one day, and two Torah scholars from the disciples of Moses, which the Gemara glosses as excluding Sadducees, train him all seven days. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service. From here they said: seven days before Yom Kippur the High Priest is separated from his house to the Parhedrin chamber, and the priest who burns the parah to the chamber facing the bira, northeast, and both are sprinkled upon all seven days from all the chata'ot that were there; if you object that the inauguration used blood and here water, water entered in place of blood. The baraita adds the verse 'As he did this day, the Lord commanded to do, to atone for you': 'to do' is the acts of the parah, 'to atone' the acts of Yom Kippur. The Gemara objects that 'bezot' is needed for its own content, the bull for a sin offering and the ram for a burnt offering, and answers: for the offering alone the verse would say 'bezeh' or 'be'eleh'; why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not; Rashi adds that it points to the inauguration matter, and that perishah (separation) is a feminine word. The Gemara then explains the additional verse: lest one say only the first Yom Kippur needs separation, as found at the inauguration, or only the first High Priest, come hear: 'As he did'. The baraita for Reish Lakish: Moses went up in the cloud, was covered in the cloud, and was sanctified in the cloud, to receive the Torah for Israel in sanctity, as it says 'And the glory of the Lord dwelt on Mount Sinai'. This was an event after the Ten Commandments, at the beginning of the forty days, in the words of R. Yose HaGelili; Rashi explains that these were the six days of the cloud. R. Akiva says: 'And the glory of the Lord dwelt' - from Rosh Chodesh; his statement continues on the next amud. Rashi explains that for R. Akiva this was before the Ten Commandments.",
+          hint: "Why does the verse say 'bezot' rather than 'bezeh' or 'be'eleh', and what does the Gemara learn from that?"
         },
         learning: {
           learnerQuestion: "How can the single word 'bezot' refer both to the offerings named in its own verse and to the inauguration section?",
@@ -6571,7 +6986,7 @@ const DAF_CONTENT = {
             notes: "The Gemara reads the form 'bezot', where 'bezeh' or 'be'eleh' would have served for the offerings, as teaching two things. Rashi explains the point as gender: 'bezot' is feminine and bull and ram are not."
           },
           ahaMoment: "The word that seems to belong only to its own verse's offerings is the very word the baraita uses to point to the inauguration: because the verse said 'bezot' and not 'bezeh' or 'be'eleh', the Gemara learns two things from it.",
-          learningBlocker: "The sugya interleaves layers: a baraita for R. Yochanan (lines 9-28), the Gemara's analysis of that baraita (lines 28-35), and a separate baraita for Reish Lakish (lines 35-41). Students may attribute the 'bezot' analysis to the baraita itself, or think it concerns the Reish Lakish baraita.",
+          learningBlocker: "The sugya interleaves layers: the two headers (lines 9-11), a baraita for R. Yochanan (lines 11-28), the Gemara's analysis of that baraita (lines 28-35), and a separate baraita for Reish Lakish (lines 35-41). Students may attribute the 'bezot' analysis to the baraita itself, or think it concerns the Reish Lakish baraita.",
           memoryAnchor: "Bezot, not bezeh or be'eleh: one word, two teachings. Rashi: bezot is feminine, bull and ram are not."
         },
         lines: [
@@ -6639,7 +7054,7 @@ const DAF_CONTENT = {
             type: "application",
             label: "Two Torah scholars from Moses' disciples (not Sadducees) train the High Priest for the generations",
             speaker: "Baraita",
-            text: "So too for the generations, the High Priest separates seven days and serves one day, and two Torah scholars from the disciples of Moses - to exclude Sadducees - instruct him all seven days to train him in the service. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service.",
+            text: "So too for the generations, the High Priest separates seven days and serves one day, and two Torah scholars from the disciples of Moses, which the Gemara glosses as excluding Sadducees, instruct him all seven days to train him in the service. Rashi explains the exclusion: the Sadducees altered the Yom Kippur incense service.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6690,7 +7105,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Bezeh or be'eleh would have sufficed; bezot teaches two things",
             speaker: "Gemara",
-            text: "They answer: if it were for the offering alone, the verse would say 'bezeh' or 'be'eleh'. Why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not, so the feminine form is used for the matter of the inauguration and the separation.",
+            text: "They answer: if it were for the offering alone, the verse would say 'bezeh' or 'be'eleh'. Why 'bezot'? Learn two things from it. Rashi explains that 'bezot' is feminine while bull and ram are not; Rashi adds that it points to the inauguration matter, and that perishah (separation) is a feminine word.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6726,7 +7141,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-004a-l35",
                 vilnaLine: 35,
-                note: "Baraita for RL; R. Yosi HaGalili's dating"
+                note: "Baraita for RL; R. Yose HaGelili's dating"
               }
             ]
           },
@@ -6764,7 +7179,7 @@ const DAF_CONTENT = {
           },
           {
             id: "person.rabbi_yosi_hagalili",
-            label: "R. Yosi HaGalili",
+            label: "R. Yose HaGelili",
             scope: "global"
           },
           {
@@ -6819,8 +7234,8 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Why does the baraita specify that the two scholars who train the Kohen Gadol must be 'students of Moses' and not Sadducees?",
-            answer: "The baraita says only 'two Torah scholars from the disciples of Moses - to exclude Sadducees' and gives no reason. Rashi explains that the Sadducees altered the Yom Kippur incense service, placing the incense on the fire outside and then bringing it in.",
+            question: "Whom does the phrase 'from the disciples of Moses' exclude, and what reason does Rashi give?",
+            answer: "The Gemara glosses the baraita's phrase as excluding Sadducees (le'afukei Tzadukin) and gives no reason. Rashi explains that the Sadducees altered the Yom Kippur incense service, placing the incense on the fire outside and then bringing it in.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -6874,12 +7289,12 @@ const DAF_CONTENT = {
       },
       {
         he: "צַדּוּקִין",
-        translit: "Tzedukim",
-        en: "Sadducees. The baraita requires that the High Priest be trained all seven days by two Torah scholars from the disciples of Moses, 'to exclude Sadducees'. Rashi explains that the Sadducees altered the Yom Kippur incense service."
+        translit: "Tzadukin",
+        en: "Sadducees. The baraita requires that the High Priest be trained all seven days by two Torah scholars from the disciples of Moses, and the Gemara glosses this as 'to exclude Sadducees' (le'afukei Tzadukin). Rashi explains that the Sadducees altered the Yom Kippur incense service."
       },
       {
         he: "מַעֲלָה בְּעָלְמָא",
-        translit: "Maaleh b'alma",
+        translit: "Ma'alah b'alma",
         en: "Merely a stringency. Reish Lakish's answer when asked how the sprinkling fits his derivation from Sinai, where there was no sprinkling. Rashi explains: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina."
       },
       {
@@ -9511,7 +9926,7 @@ const DAF_CONTENT = {
   "5a": {
     canonicalRef: "Yoma 5a",
     daf: "5a",
-    summary: "The amud opens with the answer to the question what differs between two positions on the milu'im (inauguration): the one who says everything written in them holds back (is indispensable) in them, and the one who says a matter that does not hold back for generations does not hold back in them. Rav Yosef names semikha (leaning on the offering). That it does not hold back for generations is shown from a baraita on 'and he shall lean... and it shall be accepted': does semikha atone? Atonement is only through blood ('for the blood atones by the soul'); rather, if he made semikha remnants of a mitzva, Scripture considers him as though he did not atone, and he atoned. Rav Nachman bar Yitzchak names tenufah (waving), with a parallel baraita on 'for waving, to atone'. Rav Pappa names the separation of seven days; for generations it does not hold back, since the teaching says 'they prepare' and does not say 'they separate'. Ravina names ribui seven and anointing seven. For generations, a baraita on 'and the priest who shall be anointed and who shall be consecrated' teaches that besides one increased seven and anointed seven, one increased seven and anointed one day, or increased one day and anointed seven, is also included ('in any case'). The Gemara then asks the source that anointing seven is required ab initio and gives two answers: since a verse was needed to exclude it, or from the juxtaposition of anointing to ribui in 'and the holy garments of Aaron shall be for his sons after him, to be anointed in them and to be consecrated in them'. Asked the reason of the one who says everything written holds back, R. Yitzchak bar Bisna cites 'and so shall you do to Aaron and his sons, thus': 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'), and the sentence continues on the next amud.",
+    summary: "The amud opens with the answer to the question what differs between two positions on the milu'im (inauguration): the one who says everything written in them holds back (is indispensable) in them, and the one who says a matter that does not hold back for generations does not hold back in them. Rav Yosef names semikha (leaning on the offering). That it does not hold back for generations is shown from a baraita on 'and he shall lean... and it shall be accepted': does semikha atone? Atonement is only through blood ('for the blood atones by the soul'); rather, if he made semikha remnants of a mitzva, Scripture considers him as though he did not atone, and he atoned. Rav Nachman bar Yitzchak names tenufah (waving), with a parallel baraita on 'for waving, to atone'. Rav Pappa names the separation of seven days; for generations it does not hold back, since the teaching says 'they prepare' and does not say 'they separate'. Ravina names ribui seven and anointing seven. For generations, a baraita on 'and the priest who shall be anointed and who shall be consecrated' teaches that besides one increased seven and anointed seven, one increased seven and anointed one day, or increased one day and anointed seven, is also included ('in any case'). The Gemara then asks the source that anointing seven is required ab initio and gives two answers: since a verse was needed to exclude it, or from the juxtaposition of anointing to ribui in 'and the holy garments of Aaron shall be for his sons after him, to be anointed in them and to be consecrated in them'. Asked the reason of the one who says everything written holds back, R. Yitzchak bar Bisna cites 'and you shall do to Aaron and his sons thus': 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'), and the sentence continues on the next amud.",
     sugyot: [
       {
         id: "yoma-005a-s01",
@@ -9803,13 +10218,13 @@ const DAF_CONTENT = {
         display: {
           title: "Ribui seven and anointing seven; R. Yitzchak bar Bisna: 'thus' denotes indispensability",
           oneLine: "Ravina names ribui seven and anointing seven as the difference; a baraita includes one increased seven and anointed one day, or increased one day and anointed seven; the Gemara gives two sources that anointing seven is required ab initio; R. Yitzchak bar Bisna derives 'everything written holds back' from 'thus', and the Gemara begins 'tinach kol milta' as the amud ends.",
-          shortSummary: "Ravina: ribui seven and anointing seven are the difference between the two positions. For generations, a baraita on 'and the priest who shall be anointed and who shall be consecrated': from 'seven days the priest in his stead from his sons shall wear them' I know only one increased seven and anointed seven; increased seven and anointed one day, or increased one day and anointed seven, is included by 'who shall be anointed and who shall be consecrated' - in any case. Anointing seven ab initio is derived either from the fact that a verse was needed to exclude it, or from the juxtaposition of anointing to ribui in 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them'. R. Yitzchak bar Bisna gives the reason of the one who says everything written holds back: 'and so shall you do to Aaron and his sons, thus' - 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'); the sentence continues on the next amud.",
-          whats: "Ravina says ribui seven and anointing seven are the difference: for the one who says everything written in them holds back, they hold back; for the one who says a matter that does not hold back for generations does not hold back in them, they do not. Rashi explains ribui seven as serving as High Priest seven consecutive days when appointed, wearing the eight garments (ribui: the increased garments, eight against an ordinary priest's four), and anointing seven as putting the anointing oil on his head and between his eyelashes seven consecutive days. For generations, a baraita: 'and the priest who shall be anointed and who shall be consecrated to serve in his father's stead shall atone' - why is this stated? Since it says 'seven days the priest in his stead from his sons shall wear them', I know only one increased seven and anointed seven; one increased seven and anointed one day, or increased one day and anointed seven, from where? The verse says 'who shall be anointed and who shall be consecrated' - in any case. Rashi places the verse in the Yom Kippur passage and explains the question: if it came to teach that the service is by the High Priest, the whole passage already speaks of Aaron; and 'I know only' means only such a one would be fit to enter on Yom Kippur. The Gemara asks: we found ribui seven ab initio; anointing seven ab initio, from where? If you wish, say: since a verse was needed to exclude it. If you wish, say: the verse 'and the holy garments of Aaron shall be for his sons after him, to be anointed in them and to be consecrated in them' juxtaposes anointing to ribui: as ribui is seven, so anointing is seven. Then the Gemara asks the reason of the one who says everything written in them holds back. R. Yitzchak bar Bisna: the verse says 'and so shall you do to Aaron and his sons, thus' - 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'), and the amud ends mid-sentence; the discussion continues on the next amud.",
+          shortSummary: "Ravina: ribui seven and anointing seven are the difference between the two positions. For generations, a baraita on 'and the priest who shall be anointed and who shall be consecrated': from 'seven days the priest in his stead from his sons shall wear them' I know only one increased seven and anointed seven; increased seven and anointed one day, or increased one day and anointed seven, is included by 'who shall be anointed and who shall be consecrated' - in any case. Anointing seven ab initio is derived either from the fact that a verse was needed to exclude it, or from the juxtaposition of anointing to ribui in 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them'. R. Yitzchak bar Bisna gives the reason of the one who says everything written holds back: 'and you shall do to Aaron and his sons thus' - 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'); the sentence continues on the next amud.",
+          whats: "Ravina says ribui seven and anointing seven are the difference: for the one who says everything written in them holds back, they hold back; for the one who says a matter that does not hold back for generations does not hold back in them, they do not. Rashi explains ribui seven as serving as High Priest seven consecutive days when appointed, wearing the eight garments (ribui: the increased garments, eight against an ordinary priest's four), and anointing seven as putting the anointing oil on his head and between his eyelashes seven consecutive days. For generations, a baraita: 'and the priest who shall be anointed and who shall be consecrated to serve in his father's stead shall atone' - why is this stated? Since it says 'seven days the priest in his stead from his sons shall wear them', I know only one increased seven and anointed seven; one increased seven and anointed one day, or increased one day and anointed seven, from where? The verse says 'who shall be anointed and who shall be consecrated' - in any case. Rashi places the verse in the Yom Kippur passage and explains the question: if it came to teach that the service is by the High Priest, the whole passage already speaks of Aaron; and 'I know only' means only such a one would be fit to enter on Yom Kippur. The Gemara asks: we found ribui seven ab initio; anointing seven ab initio, from where? If you wish, say: since a verse was needed to exclude it. If you wish, say: the verse 'and the holy garments of Aaron shall be for his sons after him, to be anointed in them and to be consecrated in them' juxtaposes anointing to ribui: as ribui is seven, so anointing is seven. Then the Gemara asks the reason of the one who says everything written in them holds back. R. Yitzchak bar Bisna: the verse says 'and you shall do to Aaron and his sons thus' - 'thus' denotes indispensability. The Gemara begins 'tinach kol milta' ('this is well for every matter...'), and the amud ends mid-sentence; the discussion continues on the next amud.",
           hint: "If 'seven days... shall wear them' covers only one increased seven and anointed seven, which other cases does the baraita include from 'who shall be anointed and who shall be consecrated'?"
         },
         learning: {
           learnerQuestion: "What does the baraita include with 'in any case', and how does the Gemara know that anointing seven is still required ab initio?",
-          coreTension: "The baraita includes one increased seven and anointed one day, and one increased one day and anointed seven; yet the Gemara still asks for a source that anointing seven is required ab initio.",
+          coreTension: "The baraita includes one increased seven and anointed one day, and one increased one day and anointed seven. The Gemara then asks: we found ribui seven ab initio; from where is anointing seven ab initio?",
           coreMove: "Two alternative answers: since a verse was needed to exclude it, anointing seven is required ab initio; or the verse 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them' juxtaposes anointing to ribui, so as ribui is seven, anointing is seven.",
           resolution: "Anointing seven is required ab initio, by either answer, though the baraita includes the one-day cases. R. Yitzchak bar Bisna then derives 'everything written holds back' from 'thus'; the Gemara's next sentence, beginning 'tinach kol milta', continues on the next amud.",
           takeaway: {
@@ -9819,10 +10234,10 @@ const DAF_CONTENT = {
           reasoningPattern: {
             id: "scope_of_kachah",
             category: "hermeneutical",
-            notes: "R. Yitzchak bar Bisna reads the word 'thus' in 'and so shall you do to Aaron and his sons, thus' as denoting indispensability. The Gemara begins a response with 'tinach kol milta' as the amud ends."
+            notes: "R. Yitzchak bar Bisna reads the word 'thus' in 'and you shall do to Aaron and his sons thus' as denoting indispensability. The Gemara begins a response with 'tinach kol milta' as the amud ends."
           },
           ahaMoment: "The baraita's 'in any case' includes one-day cases, and the Gemara still requires anointing seven ab initio: in its first answer, the very need for a verse to exclude it shows it is required ab initio.",
-          learningBlocker: "Learners may read the baraita's 'in any case' as removing any seven-day requirement. The Gemara still requires anointing seven ab initio, and the baraita's cases each keep seven days of one of the two.",
+          learningBlocker: "Learners may read the baraita's 'in any case' as removing any seven-day requirement. The Gemara still requires anointing seven ab initio.",
           memoryAnchor: "Ravina: ribui seven, anointing seven. Baraita: 7+7 from 'shall wear them'; 7+1 and 1+7 from 'who shall be anointed and who shall be consecrated' - in any case. 'Thus' denotes indispensability; then 'tinach kol milta...' and the amud ends."
         },
         lines: [
@@ -9932,7 +10347,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "R. Yitzchak bar Bisna: 'thus' denotes indispensability",
             speaker: "R. Yitzchak bar Bisna",
-            text: "Asked the reason of the one who says everything written in them holds back, R. Yitzchak bar Bisna cites 'and so shall you do to Aaron and his sons, thus': 'thus' denotes indispensability.",
+            text: "Asked the reason of the one who says everything written in them holds back, R. Yitzchak bar Bisna cites 'and you shall do to Aaron and his sons thus': 'thus' denotes indispensability.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -9991,9 +10406,9 @@ const DAF_CONTENT = {
             correctedByStepId: "step-06"
           },
           {
-            misconception: "The baraita includes a High Priest who was neither increased seven nor anointed seven.",
-            correction: "The baraita's cases are increased seven and anointed seven, increased seven and anointed one day, and increased one day and anointed seven; each keeps seven days of one of the two.",
-            correctedByStepId: "step-02"
+            misconception: "Because the baraita includes the one-day cases, anointing seven is not required at all.",
+            correction: "The Gemara asks from where anointing seven is required ab initio and gives a source: from the need for a verse to exclude it, or from its juxtaposition to ribui.",
+            correctedByStepId: "step-04"
           }
         ],
         relatedSugyot: [
@@ -10033,7 +10448,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What source does R. Yitzchak bar Bisna give for the one who says everything written in the milu'im holds back?",
-            answer: "The verse 'and so shall you do to Aaron and his sons, thus': 'thus' denotes indispensability.",
+            answer: "The verse 'and you shall do to Aaron and his sons thus': 'thus' denotes indispensability.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -10091,13 +10506,13 @@ const DAF_CONTENT = {
         en: "Waving. Rav Nachman bar Yitzchak names it as a difference between the two positions on the milu'im. A baraita on 'for waving, to atone' teaches, as for semikha, that if he made tenufah remnants of a mitzva, Scripture considers him as though he did not atone, and he atoned."
       },
       {
-        he: "שִׁיָּרֵי מִצְוָה",
-        translit: "Shiyarei Mitzva",
+        he: "שְׁיָרֵי מִצְוָה",
+        translit: "Sheyarei Mitzva",
         en: "Remnants of a mitzva. The baraitot on semikha and tenufah say: if he made the act remnants of a mitzva, Scripture considers him as though he did not atone, and he atoned. Rashi explains it as not bothering to count the act as a mitzva and not doing it, and 'as though he did not atone' as not in the choicest way."
       },
       {
-        he: "רִיבּוּי בְגָדִים / מְשִׁיחָה",
-        translit: "Rivui Begadim / Meshicha",
+        he: "רִיבּוּי שִׁבְעָה / מְשִׁיחָה שִׁבְעָה",
+        translit: "Ribui Shiv'a / Meshicha Shiv'a",
         en: "Ribui seven and anointing seven, named by Ravina as a difference between the two positions on the milu'im. Rashi: ribui seven is serving seven consecutive days in the High Priest's eight garments when appointed; anointing seven is putting the anointing oil on his head and between his eyelashes seven consecutive days. A baraita includes one increased seven and anointed one day, or increased one day and anointed seven; anointing seven ab initio is derived from the need for a verse to exclude it, or from its juxtaposition to ribui."
       }
     ],
@@ -13843,7 +14258,7 @@ const DAF_CONTENT = {
   "6b": {
     canonicalRef: "Yoma 6b",
     daf: "6b",
-    summary: "6b opens by closing a challenge carried over from the previous amud: the comparison is not about immersion but about their tumah, and the baraita needed its latter clause, that a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. A baraita taught by Rabbi Chiyya then lists zav, zavah, metzora, metzoraat, bo'el niddah and tamei met as immersing by day, and niddah and yoledet at night, and the Gemara declares a refutation (teyuvta). The Gemara next asks: before you separate him from the tumah of his house, separate him from tumat hamet! Rav Tachlifa, in the name of Rava, says this indicates that tumat hamet is hutra (permitted) in the tzibbur; Ravina answers that even if it is dechuya (overridden), tumat hamet is not common while the tumah of his house is common. It was then stated that Rav Nachman holds tumat hamet is hutra in the tzibbur and Rav Sheshet holds it is dechuya. Where a beit av has both pure and impure priests, all agree the pure serve and the impure do not; they disagree whether to seek out and bring pure priests from another beit av: Rav Nachman says we do not seek, Rav Sheshet says we seek. Some say Rav Nachman disagrees even where the beit av has both pure and impure, and holds the impure also serve; his reason begins with the last word of the amud and continues on the next amud.",
+    summary: "6b opens by closing a challenge carried over from the previous amud: the comparison is not about immersion but about their tumah, and the baraita needed its latter clause, that a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. A baraita taught by Rabbi Chiyya then lists zav, zavah, metzora, metzoraat, bo'el niddah and tamei met as immersing by day, and niddah and yoledet at night, and the Gemara declares a refutation (teyuvta). The Gemara next asks: before you separate him from the tumah of his house, separate him from tumat hamet! Rav Tachlifa, in the name of Rava, says this indicates that tumat hamet is hutra (permitted) in the tzibbur; Ravina answers that even if it is dechuya (overridden), tumat hamet is not common while the tumah of his house is common. It was then stated that Rav Nachman holds tumat hamet is hutra in the tzibbur and Rav Sheshet holds it is dechuya. Where a beit av has both pure and impure priests, all agree the pure serve and the impure do not; they disagree whether to seek out and bring pure priests from another beit av: Rav Nachman says we do not seek, Rav Sheshet says we seek. Some say Rav Nachman disagrees even where the beit av has both pure and impure, and holds the impure also serve; the passage continues on the next amud.",
     sugyot: [
       {
         id: "yoma-006b-s01",
@@ -13854,13 +14269,13 @@ const DAF_CONTENT = {
           startLineId: "yoma-006b-l01a",
           endLineId: "yoma-006b-l11",
           startVilnaLine: 1,
-          endVilnaLine: 13
+          endVilnaLine: 14
         },
         display: {
           title: "Bo'el niddah's tumah and immersion; why not separate him from tumat hamet?",
           oneLine: "The comparison is about tumah, not immersion; Rabbi Chiyya's baraita puts bo'el niddah among the daytime immersers (teyuvta); then the Gemara asks why he is not separated from tumat hamet, answered by Rav Tachlifa (hutra) and Ravina (even if dechuya, it is not common).",
           shortSummary: "The Gemara asks whether the comparison is about immersion, and answers: no, it is about their tumah, and the baraita needed its latter clause: a bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi explains that a tamei met defiles only by his own contact. Come hear: Rabbi Chiyya taught that zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day, while niddah and yoledet immerse at night. The Gemara declares a refutation (teyuvta). The Gemara then asks: before you separate him from the tumah of his house, separate him from tumat hamet! (Rashi: so that people do not come and go near him, lest someone die near him.) Rav Tachlifa, father of Rav Huna, in the name of Rava: this says that tumat hamet is hutra (permitted) in the tzibbur. Ravina: even if you say it is dechuya (overridden) in the tzibbur, tumat hamet is not common, while the tumah of his house is common.",
-          whats: "Two moves. First, lines 1-7 finish a challenge carried over from the previous amud. The Gemara rejects reading the comparison as about immersion and says it concerns their tumah; what the baraita needed was its latter clause, the one stringency of a bo'el niddah: he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rabbi Chiyya's baraita then names bo'el niddah among those who immerse by day, and the Gemara calls it a teyuvta. Second, lines 7-13 ask why he is separated from the tumah of his house but not from tumat hamet. Rav Tachlifa in the name of Rava reads this as saying tumat hamet is hutra in the tzibbur; Rashi supports this from 'a man is pushed aside, but the community is not', noting that on Yom Kippur all is a communal offering and even his own offering overrides tumah because its time is fixed and the communal offering depends on it. Ravina offers another explanation that works even if tumat hamet is only dechuya: it is not common, while the tumah of his house is common.",
+          whats: "Two moves. First, lines 1-7 finish a challenge carried over from the previous amud. The Gemara rejects reading the comparison as about immersion and says it concerns their tumah; what the baraita needed was its latter clause, the one stringency of a bo'el niddah: he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rabbi Chiyya's baraita then names bo'el niddah among those who immerse by day, and the Gemara calls it a teyuvta. Second, lines 7-14 ask why he is separated from the tumah of his house but not from tumat hamet. Rav Tachlifa in the name of Rava reads this as saying tumat hamet is hutra in the tzibbur; Rashi supports this from 'a man is pushed aside, but the community is not', noting that on Yom Kippur all is a communal offering and even his own offering overrides tumah because its time is fixed and his offering depends on him. Ravina offers another explanation that works even if tumat hamet is only dechuya: it is not common, while the tumah of his house is common.",
           hint: "Why is he separated from the tumah of his house but not from tumat hamet, and what two explanations does the Gemara give?"
         },
         learning: {
@@ -13976,7 +14391,7 @@ const DAF_CONTENT = {
           },
           {
             id: "step-06",
-            type: "counter_objection",
+            type: "answer",
             label: "Ravina: even if dechuya, tumat hamet is not common",
             speaker: "Ravina",
             text: "Even if you say tumat hamet is dechuya in the tzibbur, the missing separation is explained: tumat hamet is not common, while the tumah of his house is common.",
@@ -13991,7 +14406,7 @@ const DAF_CONTENT = {
           }
         ],
         conceptRefs: [
-          "teyvuta",
+          "teyuvta",
           "mishkav-umoshav",
           "hutrah-dchuya"
         ],
@@ -14087,15 +14502,15 @@ const DAF_CONTENT = {
         display: {
           title: "Rav Nachman vs. Rav Sheshet: hutrah or dchuya for tumas meit in tzibbur?",
           oneLine: "Rav Nachman: tumat hamet is hutra in the tzibbur; Rav Sheshet: dechuya. All agree the pure of the serving beit av serve; they dispute whether to seek pure priests from another beit av. Some say Rav Nachman lets the impure serve even alongside the pure.",
-          shortSummary: "It was stated: regarding tumat hamet, Rav Nachman says it is hutra (permitted) in the tzibbur, and Rav Sheshet says it is dechuya (overridden) in the tzibbur. Where there are impure and pure priests in that beit av (Rashi: the one serving that day), all agree the pure serve and the impure do not. They disagree about seeking out and bringing pure priests from another beit av: Rav Nachman says it is heter in the tzibbur and we do not seek; Rav Sheshet says it is dechuya and we seek. Some say that even where there are pure and impure in that beit av, Rav Nachman disagrees and says the impure also serve. His reason begins with the last word of the amud ('de-khol') and continues on the next amud.",
-          whats: "The Gemara reports the dispute and then fixes its scope. Shared ground: in a beit av that has both pure and impure priests, the pure serve and the impure do not; Rashi adds that all agree the pure perform that day's tamid offerings even though they are communal offerings. Point of dispute: seeking out pure priests from another beit av. Rav Nachman (heter) does not seek; Rav Sheshet (dechuya) seeks. A second version (ika de-amrei) widens the dispute: Rav Nachman disagrees even within a mixed beit av and says the impure also serve. The amud ends as his reason begins.",
+          shortSummary: "It was stated: regarding tumat hamet, Rav Nachman says it is hutra (permitted) in the tzibbur, and Rav Sheshet says it is dechuya (overridden) in the tzibbur. Where there are impure and pure priests in that beit av (Rashi: the one serving that day), all agree the pure serve and the impure do not. They disagree about seeking out and bringing pure priests from another beit av: Rav Nachman says it is heter in the tzibbur and we do not seek; Rav Sheshet says it is dechuya and we seek. Some say that even where there are pure and impure in that beit av, Rav Nachman disagrees and says the impure also serve. The passage continues on the next amud.",
+          whats: "The Gemara reports the dispute and then fixes its scope. Shared ground: in a beit av that has both pure and impure priests, the pure serve and the impure do not; Rashi adds that all agree the pure perform that day's tamid offerings even though they are communal offerings. Point of dispute: seeking out pure priests from another beit av. Rav Nachman (heter) does not seek; Rav Sheshet (dechuya) seeks. A second version (ika de-amrei) widens the dispute: Rav Nachman disagrees even within a mixed beit av and says the impure also serve. The amud ends there, and the passage continues on the next amud.",
           hint: "Where do Rav Nachman and Rav Sheshet agree, where do they disagree, and how does the 'some say' version change Rav Nachman's position?"
         },
         learning: {
           learnerQuestion: "What practical difference does the Gemara attach to calling tumat hamet in the tzibbur hutra or dechuya?",
           coreTension: "Both positions accept service in tumah in the tzibbur. The question is whether pure priests must still be sought: Rav Nachman (hutra) says no, Rav Sheshet (dechuya) says yes.",
           coreMove: "The Gemara narrows the dispute: within the serving beit av all agree the pure serve, and the dispute is about bringing pure priests from another beit av. A second version then extends Rav Nachman's view to the mixed beit av.",
-          resolution: "The dispute is not decided on this amud. In the first version the two disagree only about seeking from another beit av; in the second version Rav Nachman lets the impure serve even within a mixed beit av, with his reason continuing on the next amud.",
+          resolution: "The dispute is not decided on this amud. In the first version the two disagree only about seeking from another beit av; in the second version Rav Nachman lets the impure serve even within a mixed beit av. The passage continues on the next amud.",
           takeaway: {
             type: "open_question",
             text: "Rav Nachman (hutra: we do not seek) and Rav Sheshet (dechuya: we seek) differ over bringing pure priests from another beit av; in the second version Rav Nachman also lets the impure serve alongside the pure in the same beit av."
@@ -14182,7 +14597,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-006b-l20",
-                vilnaLine: 20,
+                vilnaLine: 21,
                 note: "Rav Sheshet's ruling"
               }
             ]
@@ -14192,7 +14607,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Some say: Rav Nachman lets the impure serve even alongside the pure",
             speaker: "Ika de-amrei (some say)",
-            text: "Even where there are pure and impure priests in that beit av, Rav Nachman disagrees and says the impure also serve. His reason begins with 'de-khol' at the end of the amud and continues on the next amud.",
+            text: "Even where there are pure and impure priests in that beit av, Rav Nachman disagrees and says the impure also serve. The passage continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -14249,7 +14664,7 @@ const DAF_CONTENT = {
           {
             type: "short_answer",
             question: "In the second version (ikka de-amrei) of the dispute, how does Rav Nachman's position go further than in the first version?",
-            answer: "In the second version Rav Nachman holds that even where the beit av has both pure and impure priests, the impure also serve. His reason begins at the end of the amud and continues on the next amud."
+            answer: "In the second version Rav Nachman holds that even where the beit av has both pure and impure priests, the impure also serve. The passage continues on the next amud."
           }
         ],
         finalRuling: "",
@@ -14276,12 +14691,12 @@ const DAF_CONTENT = {
       {
         he: "הוּתְּרָה / דְּחוּיָה",
         translit: "Hutrah / Dchuya",
-        en: "Hutra: permitted. Dechuya: overridden. Rav Nachman holds tumat hamet is hutra in the tzibbur, Rav Sheshet that it is dechuya. Rashi explains dechuya as permitted with difficulty, not a full permission, so whatever can be sought out is sought out so that the service is done in purity; Rashi grounds hutra in the verse wording 'a man is pushed aside, but the community is not pushed aside'."
+        en: "Hutra: permitted. Dechuya: overridden. Rav Nachman holds tumat hamet is hutra in the tzibbur, Rav Sheshet that it is dechuya. Rashi explains dechuya as permitted with difficulty, not a full permission, so whatever can be sought out is sought out so that the service is done in purity; Rashi grounds hutra in what he cites as written: 'a man is pushed aside, but the community is not pushed aside'."
       },
       {
         he: "בֵּית אָב",
         translit: "Beit av",
-        en: "A priestly family group; Rashi explains 'that beit av' as the one that serves on that day. All agree its pure priests serve and its impure ones do not; the dispute is whether to seek out and bring pure priests from another beit av."
+        en: "A priestly family group; Rashi explains 'that beit av' as the one that serves on that day. In the first version all agree its pure priests serve and its impure ones do not, and the dispute is whether to seek out and bring pure priests from another beit av. In the second version (some say) Rav Nachman disagrees even there and says the impure also serve."
       },
       {
         he: "תְּיוּבְתָּא",
@@ -14343,7 +14758,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 4,
         he: "אב הטומאה לטמא אדם וכלים אבל בועל נדה כתיב ביה (ויקרא טו)",
-        en: "a father of impurity that renders persons and vessels impure. But regarding a bo'el niddah it is written (Leviticus 15:24):",
+        en: "a father of impurity that renders persons and vessels impure. But regarding a bo'el niddah it is written (Leviticus 15):",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14526,7 +14941,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 17,
         he: "שמא ימות מת עליו: הותרה היא",
-        en: "lest a dead person die upon him. 'It is fully permitted for the community' -",
+        en: "lest a dead person die upon him. 'It is permitted",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14540,7 +14955,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 18,
         he: "בציבור. כדכתיב איש נדחה ואין ציבור",
-        en: "as it is written: an individual whose offering is postponed for impurity is postponed, but the community",
+        en: "for the community' - as it is written: 'a man' is postponed, but the community",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14596,7 +15011,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 22,
         he: "תלוי בו: דחויה היא בציבור. אף",
-        en: "depends upon him. 'It is only overridden for the community' - even",
+        en: "depends upon him. 'It is [only] overridden for the community' - even",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14653,7 +15068,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 26,
         he: "בטהרה: בההוא בית אב. שעובד באותו",
-        en: "in purity. 'In that priestly division' - the one serving on that particular",
+        en: "in purity. 'In that beit av [priestly family]' - the one serving on that particular",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14668,7 +15083,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 27,
         he: "יום דכולי עלמא טהורין עבדי תמידים",
-        en: "day: everyone agrees that if pure priests are available, they perform the daily offerings",
+        en: "day: everyone agrees that the pure ones perform the daily offerings",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14696,7 +15111,7 @@ const DAF_CONTENT = {
         daf: "6b",
         vilnaLine: 29,
         he: "כל",
-        en: "'All' - the comment breaks off here at the end of the amud and continues on the next amud.",
+        en: "'All' - the printed catchword: the first word of Rashi on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -14716,7 +15131,7 @@ const DAF_CONTENT = {
   "7a": {
     canonicalRef: "Yoma 7a",
     daf: "7a",
-    summary: "7a opens on the last words of Rav Nachman's statement that the Torah permitted all corpse impurity in the community (line 1). Rav Sheshet then cites a baraita as the source for his own view: if the omer meal-offering became impure in the priest's hand, he says so and another is brought in its place; only if there is no other do they tell him 'be clever and keep silent' (lines 2-6). Rav Nachman replies that he concedes where there are remnants for eating (lines 7-8); Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, so for a meal-offering whose remnants are eaten one seeks to act in purity. An objection (מיתיבי) cites the same rule for the meal-offerings of bulls, rams, and lambs and asks whether these are not the offerings of the festival (lines 8-12). The Gemara answers in Rav Nachman's name ('Rav Nachman would tell you'): the bulls are the bull for idolatry, communal but with no fixed time; the rams are Aaron's ram, which has a fixed time but is an individual's; the lambs are the lamb brought with the omer, where there are remnants for eating (lines 12-17). A second objection cites the rule that impure blood sprinkled unwittingly is accepted and deliberately is not; the Gemara answers that this concerns an individual (lines 17-19). A third challenge (ת״ש) cites the baraita that the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community', and asks why it would be needed if impurity were heter (permitted) in the community (lines 19-23). The Gemara answers for Rav Nachman that 'the tzitz effects acceptance' refers to the individual, or alternatively that for the community it refers to offerings with no fixed time (lines 23-26). A further objection cites 'And Aaron shall bear the iniquity of the holy things': which iniquity does he bear? If the iniquity of piggul, it is already said 'it shall not be accepted'; if the iniquity of notar, it is already said 'it shall not be reckoned' (lines 26-29). The amud ends mid-sentence on the word 'הא' (line 30); the objection continues on the next amud.",
+    summary: "7a opens on the last words of Rav Nachman's statement that the Torah permitted all corpse impurity in the community (line 1). Rav Sheshet then cites a baraita as the source for his own view: if the omer meal-offering became impure in the priest's hand, he says so and another is brought in its place; only if there is no other do they tell him 'be clever and keep silent' (lines 2-6). Rav Nachman replies that he concedes where there are remnants for eating (lines 7-8); Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, so for a meal-offering whose remnants are eaten one seeks to act in purity. An objection (מיתיבי) cites the same rule for the meal-offerings of bulls, rams, and lambs and asks whether these are not the offerings of the festival (lines 8-12). The Gemara answers on Rav Nachman's behalf ('Rav Nachman would tell you'): the bulls are the bull for idolatry, communal but with no fixed time; the rams are Aaron's ram, which has a fixed time but is an individual's; the lambs are the lamb brought with the omer, where there are remnants for eating (lines 12-17). A second objection cites the rule that impure blood sprinkled unwittingly is accepted and deliberately is not; the Gemara answers that this concerns an individual (lines 17-19). A third challenge (ת״ש) cites the baraita that the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community', and asks why it would be needed if impurity were heter (permitted) in the community (lines 19-23). The Gemara answers for Rav Nachman that 'the tzitz effects acceptance' refers to the individual, or alternatively that for the community it refers to offerings with no fixed time (lines 23-26). A further objection cites 'And Aaron shall bear the iniquity of the holy things': which iniquity does he bear? If the iniquity of piggul, it is already said 'it shall not be accepted'; if the iniquity of notar, it is already said 'it shall not be reckoned' (lines 26-29). The amud ends mid-sentence on the word 'הא' (line 30); the objection continues on the next amud.",
     sugyot: [
       {
         id: "yoma-007a-s01",
@@ -14732,7 +15147,7 @@ const DAF_CONTENT = {
         display: {
           title: "Rav Sheshet's omer proof, the objections raised against Rav Nachman's view that corpse impurity is permitted in the community, and an unfinished objection from 'And Aaron shall bear'",
           oneLine: "Rav Sheshet cites the omer baraita for his view; Rav Nachman concedes where there are remnants for eating, and the Gemara answers the meal-offering, blood-sprinkling, and tzitz baraitot on his behalf by case distinctions; a further objection, whose target the amud does not state, cites 'And Aaron shall bear the iniquity of the holy things', excludes piggul and notar and breaks off mid-sentence at 'הא'.",
-          shortSummary: "Rav Sheshet's source: if the omer meal-offering became impure, the priest says so and another is brought in its place; only if there is no other is he told 'be clever and keep silent'. Rav Nachman: I concede where there are remnants for eating (Rashi: a communal offering brought in impurity is still not eaten in impurity). Objection (מיתיבי): the same rule is taught for the meal-offerings of bulls, rams, and lambs - are these not those of the festival? Answered in Rav Nachman's name: the bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, but an individual's), and the lamb with the omer (remnants for eating). Objection: impure blood sprinkled unwittingly is accepted, deliberately it is not. Answer: that baraita concerns an individual. Challenge (ת״ש): the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community' - if impurity is heter in the community, why does it need acceptance? Answered in Rav Nachman's name: the tzitz clause refers to the individual; or, for the community, to offerings with no fixed time. A further objection (מיתיבי), whose target this amud does not state: 'And Aaron shall bear the iniquity of the holy things' - which iniquity does he bear? Not piggul ('it shall not be accepted' is already said), not notar ('it shall not be reckoned' is already said). The text breaks off mid-sentence at 'הא'; the objection continues on the next amud, and its target and outcome are not stated here.",
+          shortSummary: "Rav Sheshet's source: if the omer meal-offering became impure, the priest says so and another is brought in its place; only if there is no other is he told 'be clever and keep silent'. Rav Nachman: I concede where there are remnants for eating (Rashi: a communal offering brought in impurity is still not eaten in impurity). Objection (מיתיבי): the same rule is taught for the meal-offerings of bulls, rams, and lambs - are these not those of the festival? Answered on Rav Nachman's behalf: the bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, but an individual's), and the lamb with the omer (remnants for eating). Objection: impure blood sprinkled unwittingly is accepted, deliberately it is not. Answer: that baraita concerns an individual. Challenge (ת״ש): the tzitz effects acceptance for impure blood, flesh, and fat 'whether for an individual or for the community' - if impurity is heter in the community, why does it need acceptance? Answered on Rav Nachman's behalf: the tzitz clause refers to the individual; or, for the community, to offerings with no fixed time. A further objection (מיתיבי), whose target this amud does not state: 'And Aaron shall bear the iniquity of the holy things' - which iniquity does he bear? Not piggul ('it shall not be accepted' is already said), not notar ('it shall not be reckoned' is already said). The text breaks off mid-sentence at 'הא'; the objection continues on the next amud, and its target and outcome are not stated here.",
           whats: "Most of the amud is a series of challenges to the view, completed on line 1 and called 'heter' on line 23, that corpse impurity in the community is permitted. Rav Sheshet cites the omer baraita (another is brought in its place), and Rav Nachman concedes cases where there are remnants for eating. The Gemara then raises baraitot on the meal-offerings of bulls, rams, and lambs, on impure blood sprinkled deliberately, and on the tzitz effecting acceptance 'for the community'; each is answered on Rav Nachman's behalf by identifying its case as one with no fixed time, an individual's offering, or one with remnants for eating. Rashi frames what the objections aim to show as dechuya: impurity in the community is only overridden. A further objection, whose target the amud does not state, cites 'And Aaron shall bear the iniquity of the holy things', asks which iniquity he bears, excludes piggul and notar, and is cut off mid-sentence at the end of the amud.",
           hint: "Which feature of each case - no fixed time, an individual's offering, or remnants for eating - is used to answer each baraita cited against Rav Nachman?"
         },
@@ -14752,7 +15167,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The baraita's 'bulls, rams, and lambs' is not read as one group: the Gemara, answering for Rav Nachman, assigns each word to a different offering - the bull for idolatry (communal, no fixed time), Aaron's ram (fixed time, but an individual's), and the lamb brought with the omer (remnants for eating) - so that none is the festival offering the objection assumed (lines 11-17).",
           learningBlocker: "Rav Nachman's own word on line 7 is 'I concede' (מודינא), while the answers to the meal-offering and tzitz baraitot are introduced as 'Rav Nachman would tell you' (אמר לך רב נחמן), the Gemara answering on his behalf, and the answer to the blood baraita is unattributed. Students may treat all the answers as his own statements, or read the concession as giving up his view; on the page it is limited to cases where there are remnants for eating.",
-          memoryAnchor: "Line 1: the Torah permitted corpse impurity in the community (Rav Nachman). Rav Sheshet: omer - another is brought. Rav Nachman: I concede where remnants are eaten. Bulls/rams/lambs = idolatry bull (no fixed time), Aaron's ram (individual), omer lamb (remnants). Blood sprinkled deliberately = individual. Tzitz 'for the community' = individual, or communal with no fixed time. Last: which iniquity does Aaron bear? Not piggul, not notar - 'הא', continued on the next amud."
+          memoryAnchor: "Line 1: the Torah permitted corpse impurity in the community (Rav Nachman). Rav Sheshet: omer - another is brought. Rav Nachman: I concede where remnants are eaten. Bulls/rams/lambs = idolatry bull (no fixed time), Aaron's ram (individual), omer lamb (remnants). Blood sprinkled deliberately = individual. Tzitz baraita: 'effects acceptance' is said of the individual, or of communal offerings with no fixed time. Last: which iniquity does Aaron bear? Not piggul, not notar - 'הא', continued on the next amud."
         },
         lines: [
           { id: "yoma-007a-l01", kind: "gemara", he: "דְּכֹל טוּמְאַת מֵת בְּצִיבּוּר רַחֲמָנָא שַׁרְיַיהּ.",
@@ -14851,14 +15266,14 @@ const DAF_CONTENT = {
             id: "step-04",
             type: "answer",
             label: "Answered for Rav Nachman: bulls, rams, and lambs are three other offerings",
-            speaker: "Gemara (in Rav Nachman's name)",
+            speaker: "Gemara (on Rav Nachman's behalf)",
             text: "'Rav Nachman would tell you': no. The bulls are the bull for idolatry: even though it is communal, since it has no fixed time, we seek another. The rams are Aaron's ram: even though it has a fixed time, since it is an individual's, we seek another. The lambs are the lamb brought with the omer, where there are remnants for eating. Rashi: Aaron's ram is that of Yom Kippur, and the meal-offering meant with the lambs is the omer offering itself, whose remnants are eaten, not the libation meal-offering, which is wholly burned.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-007a-l12",
                 vilnaLine: 12,
-                note: "The answer given in Rav Nachman's name"
+                note: "The answer given on Rav Nachman's behalf"
               }
             ]
           },
@@ -14911,7 +15326,7 @@ const DAF_CONTENT = {
             id: "step-08",
             type: "answer",
             label: "Answered for Rav Nachman: the individual, or communal offerings with no fixed time",
-            speaker: "Gemara (in Rav Nachman's name)",
+            speaker: "Gemara (on Rav Nachman's behalf)",
             text: "'Rav Nachman would tell you': when it teaches 'the tzitz effects acceptance', that refers to the individual. Alternatively: even say it refers to the community, it speaks of those offerings that have no fixed time. Rashi: in the first answer, the community clause teaches only that the communal offering is valid, not through the tzitz but because impurity is heter for it; in the second, for offerings with no fixed time impurity is not overridden, so the tzitz effects acceptance for them.",
             sourceRefs: [
               {
@@ -14980,7 +15395,7 @@ const DAF_CONTENT = {
           },
           {
             type: "sequence",
-            item: "The answer in Rav Nachman's name splitting 'bulls, rams, and lambs' into three offerings: the bull for idolatry (no fixed time), Aaron's ram (individual), the lamb with the omer (remnants for eating)"
+            item: "The answer on Rav Nachman's behalf splitting 'bulls, rams, and lambs' into three offerings: the bull for idolatry (no fixed time), Aaron's ram (individual), the lamb with the omer (remnants for eating)"
           },
           {
             type: "text",
@@ -14990,11 +15405,11 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             type: "multiple_choice",
-            question: "Rav Nachman concedes a case in which another offering is brought. What condition does he state for this concession?",
+            question: "In his own reply to Rav Sheshet's omer proof (line 7, 'I concede'), what condition does Rav Nachman state?",
             answer: "'Where there are remnants for eating' (line 7). Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, so for a meal-offering whose remnants are eaten one seeks to act in purity.",
             distractors: [
-              "Where the offering is an individual's",
-              "Where the offering has no fixed time",
+              "Where the priest became impure unwittingly",
+              "Where the offering is of the festival",
               "Where the priest himself is impure"
             ]
           },
@@ -18196,7 +18611,7 @@ const DAF_CONTENT = {
             answer: "After the Gemara says 'Granted, terumah gedolah not, as it was taught:' and the first word of the citation, 'lefi'; the rest continues on the next amud."
           }
         ],
-        finalRuling: "Mishnah: the Sages obligated bakers to separate only terumat maaser and challah.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -18817,7 +19232,7 @@ const DAF_CONTENT = {
         daf: "8b",
         vilnaLine: 42,
         he: "מחלפן בכל שנה ושנה חזרו לקרות",
-        en: "replaces every single year; they went back to calling it",
+        en: "replaces every single year; they came to call it",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -18930,7 +19345,7 @@ const DAF_CONTENT = {
         daf: "8b",
         vilnaLine: 50,
         he: "לפי",
-        en: "'Because' - the comment breaks off here at the end of the amud and continues on the next amud.",
+        en: "'Because' - the printed catchword: the first word of Rashi on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -18984,8 +19399,8 @@ const DAF_CONTENT = {
             category: "practical",
             notes: "Each gift gets its own reason on the page: the baraita's report for terumah gedolah, the burden-of-proof principle for maaser rishon and maaser ani, and Ulla's account of the parhedrin for maaser sheni."
           },
-          ahaMoment: "The Gemara does not reuse the burden-of-proof answer for maaser sheni. Rashi explains why: maaser sheni goes to no Levite or poor man, since its owners eat it themselves in Jerusalem, so it needs Ulla's separate reason about the parhedrin.",
-          learningBlocker: "Do not read the baraita as saying terumat maaser was reliably separated. The line says only that people separated terumah gedolah; Rashi explains that terumat maaser within maaser rishon must still be given to a kohen because eating it carries a prohibition and death penalty.",
+          ahaMoment: "The Gemara does not reuse the burden-of-proof answer for maaser sheni. Rashi on the challenge: maaser sheni carries the prohibition 'you may not eat within your gates,' and they lose nothing by separating it, since they themselves then eat it in Jerusalem. Ulla then gives a different reason, about the parhedrin.",
+          learningBlocker: "Do not read the baraita as saying terumat maaser was reliably separated. The line says only that people separated terumah gedolah; Rashi explains that terumat maaser within maaser rishon must still be given to a kohen because, in Rashi's words, there is a prohibition and a sin liable to death in eating it.",
           memoryAnchor: "Only terumah gedolah was being separated. Maaser rishon and maaser ani: the one who extracts bears the burden of proof. Maaser sheni: Ulla - the parhedrin beat them all year, so the Rabbis did not burden them."
         },
         lines: [
@@ -19162,24 +19577,24 @@ const DAF_CONTENT = {
           title: "First vs. Second Temple: 18 High Priests vs. 300+",
           oneLine: "Rabbah bar bar Chana in R. Yochanan's name applies Proverbs 10:27 to the Temples: the First stood 410 years with only 18 High Priests, the Second stood 420 years with more than 300, and after the long tenures are removed each of the rest did not complete his year.",
           shortSummary: "Rabbah bar bar Chana in R. Yochanan's name: 'The fear of the Lord adds days, but the years of the wicked will be shortened.' 'The fear of the Lord adds days' is the First Temple, which stood 410 years and in which only 18 High Priests served. 'The years of the wicked will be shortened' is the Second Temple, which stood 420 years and in which more than 300 High Priests served. Remove from them the 40 years Shimon HaTzaddik served, the 80 Yochanan the High Priest served, the 10 Yishmael ben Pavi served, and some say the 11 R. Elazar ben Charsom served; from then on, go and calculate: each one did not complete his year.",
-          whats: "R. Yochanan reads the two halves of the verse as the two Temples and shows the second half in the High Priests' tenures: the Second Temple stood longer, yet apart from a few long tenures its High Priests did not complete a year each.",
+          whats: "R. Yochanan reads the two halves of the verse as the two Temples and shows the second half in the High Priests' tenures: apart from the named tenures, the Second Temple's High Priests did not complete a year each.",
           hint: "How does the number of High Priests serving each Temple period illustrate the two halves of the Proverbs verse?"
         },
         learning: {
           learnerQuestion: "Why does R. Yochanan contrast 18 High Priests in 410 years with more than 300 in 420 years?",
-          coreTension: "The Second Temple stood ten years longer than the First, yet it is the one identified with 'the years of the wicked will be shortened.' The statement locates the shortening in the High Priests: more than 300 served in it, against 18 in the First Temple.",
+          coreTension: "The statement assigns 'adds days' to the First Temple (410 years, only 18 High Priests) and 'shortened' to the Second (420 years, more than 300 High Priests).",
           coreMove: "The statement removes the long tenures - Shimon HaTzaddik's 40 years, Yochanan the High Priest's 80, Yishmael ben Pavi's 10, and some say R. Elazar ben Charsom's 11 - and says that, calculating from then on, each remaining High Priest did not complete his year.",
           resolution: "After removing the tenures of Shimon HaTzaddik, Yochanan the High Priest, Yishmael ben Pavi, and (some say) R. Elazar ben Charsom, each remaining High Priest did not complete his year.",
           takeaway: {
             type: "conceptual",
-            text: "The Proverbs contrast is illustrated through tenure: the First Temple's few High Priests served for long periods, whereas the Second Temple's many remaining High Priests did not complete a year."
+            text: "The Proverbs contrast is illustrated through the High Priests: in the First Temple only 18 served in 410 years, whereas in the Second Temple, apart from the tenures removed, each did not complete his year."
           },
           reasoningPattern: {
             id: "verse-applied-to-history",
             category: "aggadic",
             notes: "The two halves of Proverbs 10:27 are assigned to the First and Second Temples, and the second half is shown through the count of High Priests and their tenures."
           },
-          ahaMoment: "The verse's 'adds days' and 'shortened' are measured here not by how long each Temple stood but by how long its High Priests served.",
+          ahaMoment: "The statement shows the verse's 'shortened' in the High Priests of the Second Temple: after the named tenures are removed, each did not complete his year.",
           learningBlocker: "The text introduces R. Elazar ben Charsom's 11 years with 'and some say,' after Yishmael ben Pavi's 10; do not present it as an undisputed fourth tenure.",
           memoryAnchor: "First Temple: 410 years, 18 High Priests. Second Temple: 420 years, over 300. Remove 40 (Shimon HaTzaddik), 80 (Yochanan), 10 (Yishmael ben Pavi), and some say 11 (R. Elazar ben Charsom); each of the rest did not complete his year."
         },
@@ -19197,13 +19612,19 @@ const DAF_CONTENT = {
             type: "exposition",
             label: "Proverbs verse mapped onto Temple history",
             speaker: "Rabbah bar bar Chana in R. Yochanan's name",
-            text: "'Yirat Hashem tosif yamim' (fear of God adds days) = the First Temple, which stood 410 years with only 18 High Priests. 'Shnot resha'im tikatzornah' (years of the wicked will be shortened) = the Second Temple, which stood 420 years with over 300 High Priests.",
+            text: "'Yirat Hashem tosif yamim' (fear of God adds days) = the First Temple, which stood 410 years with only 18 High Priests. 'U'shnot resha'im tiktzornah' (years of the wicked will be shortened) = the Second Temple, which stood 420 years with over 300 High Priests.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009a-l08",
                 vilnaLine: 8,
                 note: "Proverbs verse applied to Temple history"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-009a-l13",
+                vilnaLine: 13,
+                note: "The Second Temple half of the statement"
               }
             ]
           },
@@ -19224,7 +19645,6 @@ const DAF_CONTENT = {
           }
         ],
         conceptRefs: [
-          "temple-destruction",
           "high-priest-history"
         ],
         requiresUnderstanding: [],
@@ -19300,10 +19720,10 @@ const DAF_CONTENT = {
           endVilnaLine: 22
         },
         display: {
-          title: "Shiloh destroyed for two sins; the statement on Eli's sons breaks off",
+          title: "Shiloh destroyed for two sins; the sentence about Eli's sons breaks off",
           oneLine: "R. Yochanan ben Torta says Shiloh was destroyed for gilui arayot and bizayon kodashim; the Gemara cites 1 Samuel 2:22 for gilui arayot and begins, 'even though' R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, 'since they delayed' - where the amud ends.",
           shortSummary: "R. Yochanan ben Torta: why was Shiloh destroyed? Because two things were in it, gilui arayot and bizayon kodashim. Gilui arayot, as it is written: 'And Eli was very old, and he heard all that his sons did to all Israel, and that they lay with the women who assembled at the entrance of the Tent of Meeting.' The Gemara continues: and even though R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is only mistaken, since they delayed - and the amud ends mid-sentence. What they delayed, and the source for bizayon kodashim, are not reached on 9a; the discussion continues on the next amud.",
-          whats: "Only R. Yochanan ben Torta's two causes and the verse for the first of them are complete on 9a. The Gemara then begins to cite R. Shmuel bar Nachmani's statement about Eli's sons with 'even though,' but the sentence breaks off after 'since they delayed.'",
+          whats: "Only R. Yochanan ben Torta's two causes and the verse for the first of them are complete on 9a. The Gemara then cites R. Shmuel bar Nachmani's statement about Eli's sons with 'even though,' and its own sentence breaks off after 'since they delayed.'",
           hint: "By the time 9a ends, has the Gemara explained what Eli's sons actually delayed - or has it only said that they did?"
         },
         learning: {
@@ -19422,7 +19842,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What were the two sins for which Shiloh was destroyed, according to R. Yochanan ben Torta?",
-            answer: "Giluy arayot (sexual immorality) and bizayon kodashim (degradation of sacred offerings)."
+            answer: "Gilui arayot (sexual immorality) and bizayon kodashim (degradation of sacred offerings)."
           },
           {
             question: "By the end of 9a, has the Gemara explained what Eli's sons delayed?",
@@ -19451,11 +19871,11 @@ const DAF_CONTENT = {
       {
         he: "דְּמַאי",
         translit: "Dema'i",
-        en: "Produce whose tithing is in doubt. Rashi on line 1 identifies the one who 'sent and saw' as Yochanan the High Priest, who decreed concerning dema'i; Rashi on lines 2-4 speaks of produce bought from an am ha'aretz who may not have tithed."
+        en: "Produce whose tithing is in doubt. Rashi on line 1 identifies the one who 'sent and saw' as Yochanan the High Priest, who decreed concerning dema'i; Rashi on 'hamotzi mechaveiro' (Gemara lines 3-4) speaks of produce bought from an am ha'aretz who may not have tithed."
       },
       {
-        he: "הַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה",
-        translit: "Hamotzi m'chaveiro alav hara'ayah",
+        he: "הַמּוֹצִיא מֵחֲבֵירוֹ עָלָיו הָרְאָיָה",
+        translit: "Hamotzi mechaveiro alav hare'ayah",
         en: "One who extracts from his fellow bears the burden of proof. Rashi applies it here: the buyer may tell the Levite and the poor man to bring proof that the am ha'aretz from whom he bought did not tithe."
       }
     ],
@@ -19726,7 +20146,7 @@ const DAF_CONTENT = {
   "9b": {
     canonicalRef: "Yoma 9b",
     daf: "9b",
-    summary: "9b opens by completing the account of Eli's sons: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim (degradation of offerings) is shown from the verse about the priest's servant demanding raw meat before the fat was burned. The First Temple is then said to have been destroyed for three sins, idolatry, sexual immorality, and bloodshed, each supported by its own verse. The Second Temple, whose people engaged in Torah, mitzvot, and kindness, was destroyed for sinat chinam (baseless hatred), which is declared equal to those three sins together. The First Temple generation is described as wicked yet trusting in God, and three decrees are matched to its three sins. A challenge that the First Temple also had sinat chinam is answered by locating it among the princes of Israel. R. Yochanan and R. Elazar state that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not. R. Yochanan prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under foreign rule, and R. Yochanan answers that the Temple was restored to the earlier ones and not to the later ones; R. Elazar, when asked, also points to the Temple. Finally, Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba explains sasmagor as the bat kol. The Gemara questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced. R. Yochanan rejects Reish Lakish's reason: even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple. He cites 'May God enlarge Yefet, and he shall dwell in the tents of Shem'; the exposition that follows is cut off at the end of the amud and continues on 10a.",
+    summary: "9b opens by completing the account of Eli's sons: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim (degradation of offerings) is shown from the verse about the priest's servant demanding raw meat before the fat was burned. The First Temple is then said to have been destroyed for three sins, idolatry, sexual immorality, and bloodshed, each supported by its own verse. The Second Temple, whose people engaged in Torah, mitzvot, and kindness, was destroyed for sinat chinam (baseless hatred), which is declared equal to those three sins together. The First Temple generation is described as wicked yet trusting in God, and three decrees are matched to its three sins. A challenge that the First Temple also had sinat chinam is answered by locating it among the princes of Israel. R. Yochanan and R. Elazar state that the earlier ones, whose sin was revealed, had their end revealed, while the later ones, whose sin was not revealed, did not. R. Yochanan prefers the earlier generations, Reish Lakish argues that the later ones are greater because they engage in Torah under foreign rule, and R. Yochanan answers that the Temple was restored to the earlier ones and not to the later ones; R. Elazar, when asked, also points to the Temple. Finally, Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba explains sasmagor as the bat kol. The Gemara questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced. R. Yochanan rejects the reason given in the incident: even had all gone up in Ezra's days, the Shechina would not have rested in the Second Temple. He cites 'May God enlarge Yefet, and he shall dwell in the tents of Shem'; the exposition that follows is cut off at the end of the amud and continues on 10a.",
     sugyot: [
       {
         id: "yoma-009b-s01",
@@ -19887,11 +20307,11 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "The passage charges the First Temple generation with idolatry, sexual immorality, and bloodshed - what specific verse proves each of these three sins?",
           coreTension: "The Gemara names three sins for the First Temple's destruction and brings a verse for each. How does it derive idolatry, sexual immorality, and bloodshed from Scripture, and how is each phrase of the daughters-of-Zion verse used in the sexual-immorality proof?",
-          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for stretching' as a bed too short for two companions to rule over it together; Rashi identifies the second companion as the idol Manasseh set up in the Sanctuary. R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow for gathering': a molten image became a rival to the One who gathers the waters of the sea as a heap. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as myrrh and balsam placed in their shoes and sprayed on young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
-          resolution: "The three-sin charge is grounded: idolatry from the narrow-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
+          coreMove: "For idolatry, R. Yonatan reads 'the bed is too short for stretching' as a bed too short for two companions to rule over it together; Rashi explains 'two companions' by reference to the image that Manasseh set up in the Sanctuary. R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow for gathering': a molten image became a rival to the One who gathers the waters of the sea as a heap. For sexual immorality, the Gemara expounds Isaiah's description of the daughters of Zion phrase by phrase, with R. Yitzchak interpreting the final phrase as myrrh and balsam placed in their shoes and sprayed on young men. For bloodshed, the cited verse states that Manasseh shed very much innocent blood.",
+          resolution: "The three-sin charge is grounded: idolatry from the too-short-bed verse, sexual immorality from the daughters-of-Zion catalogue including R. Yitzchak's exposition of its final phrase, and bloodshed from the verse stating that Manasseh shed very much innocent blood, until he filled Jerusalem from end to end.",
           takeaway: {
             type: "conceptual",
-            text: "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages: the narrow bed for idolatry, the daughters of Zion for immorality, and the verse stating that Manasseh shed very much innocent blood for bloodshed."
+            text: "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages: the too-short bed for idolatry, the daughters of Zion for immorality, and the verse stating that Manasseh shed very much innocent blood for bloodshed."
           },
           reasoningPattern: {
             id: "independent-verse-per-charge",
@@ -19900,7 +20320,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "R. Yonatan wept over the verse: the One of whom it is written that He gathers the waters of the sea as a heap had a molten image made His rival.",
           learningBlocker: "R. Yitzchak is interpreting the final phrase of the daughters-of-Zion verse, 'with their feet they would tinkle.' His perfume account belongs to the phrase-by-phrase exposition itself.",
-          memoryAnchor: "Three sins, three proofs: a bed too narrow for two (idolatry), the daughters of Zion's provocative walk (immorality), and Manasseh shedding very much innocent blood (bloodshed)."
+          memoryAnchor: "Three sins, three proofs: a bed too short for two (idolatry), the daughters of Zion's provocative walk (immorality), and Manasseh shedding very much innocent blood (bloodshed)."
         },
         lines: [
           { id: "yoma-009b-l10", kind: "gemara", he: "מִקְדָּשׁ רִאשׁוֹן מִפְּנֵי מָה חָרַב — מִפְּנֵי שְׁלֹשָׁה\nדְּבָרִים שֶׁהָיוּ בּוֹ: עֲבוֹדָה זָרָה, וְגִלּוּי עֲרָיוֹת, וּשְׁפִיכוּת דָּמִים. עֲבוֹדָה זָרָה, דִּכְתִיב:\n״כִּי קָצַר הַמַּצָּע מֵהִשְׂתָּרֵעַ״.",
@@ -19931,7 +20351,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l10",
                 vilnaLine: 10,
-                note: "Three cardinal sins of First Temple era"
+                note: "Three sins named for the First Temple"
               }
             ]
           },
@@ -19940,7 +20360,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Idolatry: the bed too short for two",
             speaker: "R. Yonatan",
-            text: "'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains that the second companion is the idol Manasseh set up in the Sanctuary. On 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse: a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap.",
+            text: "'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains 'two companions' by reference to the image that Manasseh set up in the Sanctuary. On 'and the cover is too narrow for gathering,' R. Shmuel bar Nachmani reports that R. Yonatan wept when he reached this verse: a molten image became a rival to the One of whom it is written that He gathers the waters of the sea as a heap.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20084,7 +20504,7 @@ const DAF_CONTENT = {
             notes: "The Gemara states that sinat chinam is weighed against the three sins together but does not explain the metric of comparison."
           },
           ahaMoment: "A generation explicitly described as studying Torah, observing mitzvot, and practicing kindness still loses the Temple because of sinat chinam, which the Gemara weighs against the three First Temple sins together.",
-          learningBlocker: "The page describes the Second Temple generation as engaged in Torah, mitzvot, and acts of kindness and names sinat chinam as the cause of destruction. It does not say their observance was feigned.",
+          learningBlocker: "In these lines the Gemara describes the Second Temple generation as engaged in Torah, mitzvot, and acts of kindness and names sinat chinam as the cause of destruction.",
           memoryAnchor: "Second Temple: Torah + mitzvot + kindness, yet destroyed for sinat chinam, weighed against all three sins together. First Temple: wicked, yet relied on God (Micah 3:11); three decrees correspond to its three sins (Micah 3:12)."
         },
         lines: [
@@ -20153,12 +20573,12 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The Second Temple generation was hypocritical - they did not really practice Torah and mitzvot.",
-            correction: "The Gemara describes them as engaged in Torah, mitzvot, and acts of kindness, and names sinat chinam as the reason the Temple was destroyed. It does not say their observance was feigned."
+            misconception: "These lines say nothing good about the Second Temple generation.",
+            correction: "In these lines the Gemara describes them as engaged in Torah, mitzvot, and acts of kindness, and names sinat chinam as the reason the Temple was destroyed."
           },
           {
             misconception: "Sinat chinam is worse than murder or idolatry in terms of individual severity.",
-            correction: "The passage says sinat chinam is weighed against the three sins together, but it does not define that equivalence as either individual severity or communal destructive capacity."
+            correction: "The passage says only that sinat chinam is weighed against the three transgressions; it does not rank it against each one separately."
           }
         ],
         relatedSugyot: [
@@ -20357,7 +20777,7 @@ const DAF_CONTENT = {
           startLineId: "yoma-009b-l35",
           endLineId: "yoma-009b-l39",
           startVilnaLine: 35,
-          endVilnaLine: 39
+          endVilnaLine: 40
         },
         display: {
           title: "Revealed sin, revealed end; R. Yochanan and Reish Lakish dispute generational merit",
@@ -20552,16 +20972,16 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Reish Lakish in the Jordan: wall and door, cedar, sasmagor, and bat kol",
-          oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar is, Ulla answers sasmagor, and R. Abba explains sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects Reish Lakish's reason, with his exposition cut off at the end of 9b.",
+          oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar is, Ulla answers sasmagor, and R. Abba explains sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects the reason given in the incident, with his exposition cut off at the end of 9b.",
           shortSummary: "Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar': had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect; now that you went up like doors, you are likened to cedar, which rot affects. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba identifies sasmagor as the bat kol, as a baraita teaches that after the last prophets died the holy spirit departed from Israel, though they still used a bat kol. The Gemara questions whether Reish Lakish, who would not even converse with R. Elazar, would have spoken with Rabbah bar bar Chana; Rav Papa says to replace one man: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. R. Yochanan said to him that this is not the reason: even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written, 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows is cut off at the end of 9b.",
-          whats: "This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of Reish Lakish's reason. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
+          whats: "This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of the reason given in the incident. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
           hint: "By the time 9b ends, has the Gemara finished explaining its final point about Ezra's generation and the Shechina - or has it only just introduced it?"
         },
         learning: {
           learnerQuestion: "What does Reish Lakish hold against those who did not all go up with Ezra, and how far does R. Yochanan's reply get on 9b?",
           coreTension: "Reish Lakish expounds the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. R. Yochanan rejects that reason and says the Shechina would not have rested in the Second Temple even had all of them gone up.",
           coreMove: "Wall = all going up in Ezra's days = silver, which rot does not affect. Door = going up like doors = cedar, which rot affects. Rashi explains the door as a gate with two doors, one opening while the other closes, so they went up in halves, and the cedar's rot as a partial presence of the Shechina. Asked 'What is the cedar?', Ulla answers 'sasmagor', which Rashi explains as a worm that grates the cedar from within, and R. Abba identifies sasmagor as the bat kol, which the baraita says was still used after the holy spirit departed. The Gemara then questions whether Reish Lakish would have spoken with Rabbah bar bar Chana, and Rav Papa proposes that one participant be replaced.",
-          resolution: "Rav Papa proposes two alternative pairings for the incident. R. Yochanan then rejects Reish Lakish's reason, stating that even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, and cites a verse; the exposition of that verse continues on 10a.",
+          resolution: "Rav Papa proposes two alternative pairings for the incident. R. Yochanan then rejects the reason given in the incident, stating that even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, and cites a verse; the exposition of that verse continues on 10a.",
           takeaway: {
             type: "conceptual",
             text: "Reish Lakish's exposition likens a complete return in Ezra's days to silver and a return like doors to cedar, which rot affects; asked what the cedar is, Ulla answers sasmagor, and asked what sasmagor is, R. Abba answers the bat kol (Rashi: only a bat kol remained to them, like the small part left of the cedar). R. Yochanan rejects that reason, saying the Shechina would not have rested in the Second Temple even had all gone up."
@@ -20572,7 +20992,7 @@ const DAF_CONTENT = {
             notes: "Reish Lakish applies a verse's wall/door and silver/cedar imagery to those who did not go up with Ezra; R. Yochanan rejects that reason and begins a different verse, whose exposition is cut off at the end of the amud."
           },
           ahaMoment: "The Gemara stops to ask whether the incident's participants are right: Reish Lakish would not even converse with R. Elazar, and whoever he spoke with in the market was given a business loan without witnesses. Rav Papa answers by replacing one participant.",
-          learningBlocker: "R. Yochanan's 'that is not the reason' rejects Reish Lakish's explanation about not all going up in Ezra's days; it is not an answer to the participant question. His contrary claim and verse are on 9b, while the exposition of the verse continues on 10a.",
+          learningBlocker: "R. Yochanan's 'that is not the reason' rejects the explanation given in the incident about not all going up in Ezra's days; it is not an answer to the participant question. His contrary claim and verse are on 9b, while the exposition of the verse continues on 10a.",
           memoryAnchor: "Reish Lakish: wall + silver = all going up with Ezra; door + cedar = going up like doors, with 'What is the cedar?' answered by sasmagor (Ulla), and sasmagor explained as the bat kol (R. Abba). Rav Papa replaces one participant. R. Yochanan rejects the reason: even had all gone up, the Shechina would not have rested in the Second Temple; his exposition continues on 10a."
         },
         lines: [
@@ -20697,7 +21117,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "9b ends with R. Yochanan confirming that Reish Lakish's rebuke was justified.",
-            correction: "9b ends with R. Yochanan rejecting Reish Lakish's reason and citing 'May God enlarge Yefet'; the exposition of that verse is cut off at the end of the amud and continues on 10a."
+            correction: "9b ends with R. Yochanan rejecting the reason given in the incident and citing 'May God enlarge Yefet'; the exposition of that verse is cut off at the end of the amud and continues on 10a."
           },
           {
             misconception: "Rav Papa's second pairing is 'Rabbah bar bar Chana bathing, R. Elazar giving the hand.'",
@@ -20735,7 +21155,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What does Rav Papa propose about who took part in the Jordan incident, and what does R. Yochanan's following statement address?",
-            answer: "Rav Papa says one man should be replaced: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi: R. Elazar was then the bather). R. Yochanan's following statement rejects Reish Lakish's reason about not all going up in Ezra's days; it does not address the participants."
+            answer: "Rav Papa says one man should be replaced: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi: R. Elazar was then the bather). R. Yochanan's following statement rejects the reason given in the incident about not all going up in Ezra's days; it does not address the participants."
           }
         ],
         finalRuling: "",
@@ -20766,7 +21186,7 @@ const DAF_CONTENT = {
         en: "Baseless hatred - hatred without cause. The Gemara names it as the reason the Second Temple was destroyed and says it is equal to idolatry, sexual immorality, and bloodshed together."
       },
       {
-        he: "בִּזָּיוֹן קֳדָשִׁים",
+        he: "בִּזְיוֹן קֳדָשִׁים",
         translit: "Bizayon kodashim",
         en: "Degradation of consecrated offerings - the sin of Eli's sons shown from the verse in which the priest's servant demands raw meat before the fat is burned and threatens to take it by force."
       },
@@ -21374,7 +21794,7 @@ const DAF_CONTENT = {
   "10a": {
     canonicalRef: "Yoma 10a",
     daf: "10a",
-    summary: "10a opens with the end of a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. The Gemara asks how we know the Persians descend from Yefet and answers with the verse listing Yefet's sons; it identifies each name, records a dispute over Tiras (Beit Trayki or Persia), and cites Rav Yosef's teaching that Tiras is Persia. Further names from the same chapter are identified (Sakistan, Bavel, Erech, Akkad, Kalneh, Asshur, Nineveh, Rechovot Ir, Kalach, Resen), with Nineveh shown to be 'the great city' from the verse 'and Nineveh was a great city', and the names Achiman, Sheshai and Talmai, the children of the Anak, are expounded. The Gemara then turns to who will fall to whom: R. Yehoshua ben Levi in Rabbi's name, and R. Yehuda beRabbi Ilai by a kal vachomer from the two Temples, say Rome will fall to Persia, while Rav says Persia will fall to Rome. To the objection that builders would fall to destroyers Rav answers that it is the King's decree, or, in another version, that they too destroy synagogues; a baraita states both reasons, and the Gemara cites Rav Yehuda in Rav's name that the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months. Finally a baraita says no Temple chamber had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest; R. Yehuda objects that other chambers had residences without a mezuza and says it was a decree. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house; Abaye challenges him from the verse about the winter house and summer house (answered) and from R. Yehuda's ruling on the festival sukkah, and the amud ends on the word 'perhaps' in the middle of the response, continuing on 10b.",
+    summary: "10a opens with the end of a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. The Gemara asks how we know the Persians descend from Yefet and answers with the verse listing Yefet's sons; it identifies each name, records a dispute over Tiras (Beit Trayki or Persia), and cites Rav Yosef's teaching that Tiras is Persia. Further names from the same chapter are identified (Sakistan, Bavel, Erech, Akkad, Kalneh, Asshur, Nineveh, Rechovot Ir, Kalach, Resen), with Nineveh shown to be 'the great city' from the verse 'and Nineveh was a great city', and the names Achiman, Sheshai and Talmai, the children of the Anak, are expounded. The Gemara then turns to who will fall to whom: R. Yehoshua ben Levi in Rabbi's name, and R. Yehuda beRabbi Ilai by a kal vachomer from the two Temples, say Rome will fall to Persia, while Rav says Persia will fall to Rome. To the objection that builders would fall to destroyers Rav answers that it is the King's decree, or, in another version, that they too destroy synagogues; a baraita states both reasons, and the Gemara cites Rav Yehuda in Rav's name that the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months. Finally a baraita says no Temple chamber had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest; R. Yehuda objects that other chambers had residences without a mezuza and says it was a decree. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house; Abaye challenges him from the verse about the winter house and summer house (answered) and from R. Yehuda's ruling on the festival sukkah, and the amud ends on the word 'dilma' ('lest'), in the middle of that challenge, which continues on 10b.",
     sugyot: [
       {
         id: "yoma-010a-s01",
@@ -21390,14 +21810,14 @@ const DAF_CONTENT = {
         display: {
           title: "Identifying the nations of Genesis 10; the giants' names interpreted",
           oneLine: "After closing a statement about Yefet and the tents of Shem, the Gemara shows that the Persians descend from Yefet by identifying the names in Yefet's line, cites further identifications from the same chapter, and expounds the names Achiman, Sheshai and Talmai, the children of the Anak.",
-          shortSummary: "Line 1 ends a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi explains: although the Persians merited to build the Second Temple, the Shechina rests only in the First Temple, which Shlomo, from the seed of Shem, built. The Gemara asks how we know the Persians descend from Yefet and cites the verse listing Yefet's sons: Gomer, Magog, Madai, Yavan, Tuval, Meshech and Tiras. Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Mysia. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia; Rav Yosef taught that Tiras is Persia. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa; Asshur is Silek. Bavel is as it sounds, Erech is Orichut, Akkad is Baskar, Kalneh is Nufar Ninfi; Nineveh is as it sounds, Rechovot Ir is Perat of Meishan, Kalach is Perat of Borsif, and Resen is Ktesifon. Whether Nineveh or Resen is 'the great city' is settled by the verse 'and Nineveh was a great city to God, a walk of three days': it is Nineveh. Finally, on 'and there were Achiman, Sheshai and Talmai, the children of the Anak', it was taught: Achiman was the most skilled of the brothers, Sheshai made the land like pits, Talmai made the land into furrows; Achiman built Anat, Sheshai built Alush, Talmai built Talbush (the printed text marks this as 'another explanation', words Rashi says should not be read); 'children of the Anak' means they wore the sun as a necklace with their height. Rashi explains that this verse is cited because the tanna was already expounding names.",
-          whats: "The Gemara answers its question about the Persians' descent from Yefet by matching each name in Yefet's line to a known people or place, and it carries the same treatment through further names in the chapter. Per Rashi, the giants' names are included because the tanna was already expounding names.",
+          shortSummary: "Line 1 ends a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi explains: although the Persians merited to build the Second Temple, the Shechina rests only in the First Temple, which Shlomo, from the seed of Shem, built. The Gemara asks how we know the Persians descend from Yefet and cites the verse listing Yefet's sons: Gomer, Magog, Madai, Yavan, Tuval, Meshech and Tiras. Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Musya. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia; Rav Yosef taught that Tiras is Persia. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa. Bavel is as it sounds, Erech is Orichut, Akkad is Baskar, Kalneh is Nufar Ninfi; Rav Yosef taught that Asshur is Silek; Nineveh is as it sounds, Rechovot Ir is Perat of Meishan, Kalach is Perat of Borsif, and Resen is Ktesifon. Whether Nineveh or Resen is 'the great city' is settled by the verse 'and Nineveh was a great city to God, a walk of three days': it is Nineveh. Finally, on 'and there were Achiman, Sheshai and Talmai, the children of the Anak', it was taught: Achiman was the most skilled of the brothers, Sheshai made the land like pits, Talmai made the land into furrows; Achiman built Anat, Sheshai built Alush, Talmai built Talbush (the printed text marks this as 'another explanation', words Rashi says should not be read); 'children of the Anak' means they wore the sun as a necklace with their height. Rashi explains that since names were being expounded, this one was cited as well.",
+          whats: "The Gemara answers its question about the Persians' descent from Yefet by matching each name in Yefet's line to a known people or place, and it carries the same treatment through further names in the chapter. Per Rashi, since names were being expounded, this verse was cited as well.",
           hint: "How does the Gemara show that the Persians descend from Yefet, and why, according to Rashi, does it also expound the names Achiman, Sheshai and Talmai?"
         },
         learning: {
           learnerQuestion: "How do the names in Yefet's line show that the Persians descend from Yefet, and why does the passage go on to expound the names of the children of the Anak?",
           coreTension: "Line 1 says that even though God enlarges Yefet, the Shechina rests only in the tents of Shem, and the Gemara then asks how we know the Persians come from Yefet at all. The verse lists Yefet's sons but does not name Persia, and the identification of Tiras is itself disputed: one view says Beit Trayki, the other says Persia.",
-          coreMove: "The Gemara answers through identification: it cites the verse listing Yefet's sons and identifies each name, and Rav Yosef's teaching that Tiras is Persia places the Persians in Yefet's line. The same method continues through further names in the chapter, and, per Rashi, the tanna includes the names Achiman, Sheshai and Talmai because he was already expounding names.",
+          coreMove: "The Gemara answers through identification: it cites the verse listing Yefet's sons and identifies each name, and Rav Yosef's teaching that Tiras is Persia places the Persians in Yefet's line. The same method continues through further names in the chapter, and, per Rashi, the verse with the names Achiman, Sheshai and Talmai is cited as well because names were being expounded.",
           resolution: "Through Rav Yosef's teaching that Tiras is Persia, the Persians are placed among Yefet's sons, though R. Simai (or R. Simon) and the Rabbis disagree on Tiras. Nineveh is shown from the verse 'and Nineveh was a great city' to be 'the great city'. The giants' names receive expositions of their traits and of the cities they built.",
           takeaway: {
             type: "derivation_principle",
@@ -21410,7 +21830,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The verse never says 'Persia'; the answer to how the Persians come from Yefet rests entirely on the identification of one name, Tiras, and that identification is disputed between R. Simai (or R. Simon) and the Rabbis, with Rav Yosef's teaching stating that Tiras is Persia.",
           learningBlocker: "Students may read the list as undisputed. On Tiras, the very name that answers the question, R. Simai (or R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia; Rav Yosef taught that it is Persia.",
-          memoryAnchor: "Tiras equals Persia (Rav Yosef), so the Persians are from Yefet. Achiman, Sheshai, Talmai: names expounded as their traits and as the cities they built, included, per Rashi, because the tanna was already expounding names."
+          memoryAnchor: "Tiras equals Persia (Rav Yosef), so the Persians are from Yefet. Achiman, Sheshai, Talmai: names expounded as their traits and as the cities they built, cited as well, per Rashi, because names were being expounded."
         },
         lines: [
           { id: "yoma-010a-l01", kind: "gemara", he: "אַף עַל גַּב דְּ״יַפְתְּ אֱלֹהִים לְיֶפֶת״ — אֵין הַשְּׁכִינָה\nשׁוֹרָה אֶלָּא בְּאׇהֳלֵי שֵׁם.",
@@ -21437,7 +21857,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "statement",
             label: "Yefet is enlarged, but the Shechina rests only in the tents of Shem",
-            speaker: "Gemara",
+            speaker: "Continues the statement from 9b",
             text: "The amud opens with the end of a statement: even though God enlarges Yefet, the Shechina rests only in the tents of Shem. Rashi explains that although the Persians merited to build the Second Temple, the Shechina rests only in the First Temple, which Shlomo, from the seed of Shem, built.",
             sourceRefs: [
               {
@@ -21468,7 +21888,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Nation identifications: Tiras is Persia",
             speaker: "Gemara, concluding with a teaching of Rav Yosef",
-            text: "Each name is identified: Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Mysia. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia. Rav Yosef taught: Tiras is Persia.",
+            text: "Each name is identified: Gomer is Germamia, Magog is Kandia, Madai is Macedonia, Yavan is as it sounds, Tuval is Beit Unyaki, Meshech is Musya. On Tiras, R. Simai (some say R. Simon) and the Rabbis disagree: one says Beit Trayki and one says Persia. Rav Yosef taught: Tiras is Persia.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21483,7 +21903,7 @@ const DAF_CONTENT = {
             type: "statement",
             label: "Further place-name identifications from the Table of Nations",
             speaker: "Gemara, including teachings of Rav Yosef",
-            text: "The identifications continue through the chapter. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa; Asshur is Silek. Bavel, Erech, Akkad, Kalneh, Nineveh, Rechovot Ir, Kalach and Resen are identified, and the verse 'and Nineveh was a great city to God, a walk of three days' shows that Nineveh, not Resen, is 'the great city'.",
+            text: "The identifications continue through the chapter. On 'Savtah and Raamah and Savtecha', Rav Yosef taught inner and outer Sakistan (Rashi: these are Savtah and Savtecha, whose names are alike), a hundred parsa apart with a circumference of a thousand parsa. Bavel, Erech, Akkad and Kalneh are identified; Rav Yosef taught that Asshur is Silek; Nineveh, Rechovot Ir, Kalach and Resen are identified, and the verse 'and Nineveh was a great city to God, a walk of three days' shows that Nineveh, not Resen, is 'the great city'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21507,21 +21927,6 @@ const DAF_CONTENT = {
           },
           {
             id: "step-05",
-            type: "conclusion",
-            label: "The Persians are from Yefet",
-            speaker: "Gemara",
-            text: "With Rav Yosef's teaching that Tiras is Persia, and Tiras listed among Yefet's sons, the question is answered: the Persians descend from Yefet. The Gemara does not restate this; it follows from the verse and the identification.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-010a-l02",
-                vilnaLine: 9,
-                note: "Rav Yosef's Tiras-Persia identification answers the question"
-              }
-            ]
-          },
-          {
-            id: "step-06",
             type: "exposition",
             label: "The giants' names interpreted homiletically",
             speaker: "Baraita",
@@ -21531,7 +21936,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l25",
                 vilnaLine: 25,
-                note: "Giants' names given homiletical interpretations, per Rashi included because the tanna was already expounding names"
+                note: "Giants' names given homiletical interpretations, per Rashi cited as well because names were being expounded"
               }
             ]
           }
@@ -21567,7 +21972,7 @@ const DAF_CONTENT = {
           },
           {
             question: "Why does the giants' names passage appear right after the nation-identification exercise?",
-            answer: "Per Rashi, simply because the tanna was already in the business of expounding (decoding) names, so this related name-interpretation was included too."
+            answer: "Per Rashi, since names were being expounded, this one was cited as well."
           }
         ],
         finalRuling: "",
@@ -21596,13 +22001,13 @@ const DAF_CONTENT = {
         display: {
           title: "Rome and Persia: two sources for Persia, Rav dissents, and the son of David",
           oneLine: "R. Yehoshua ben Levi in Rabbi's name and R. Yehuda beRabbi Ilai say Rome will fall to Persia; Rav says Persia will fall to Rome, answering the builders-and-destroyers objection with the King's decree (or, in another version, that they too destroy synagogues), and a baraita states both reasons.",
-          shortSummary: "R. Yehoshua ben Levi said in the name of Rabbi: Rome will fall to Persia, as the verse says 'surely the youngest of the flock shall drag them' (Jeremiah 49:20). Rabba bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia'? Say instead Greece, as it is written 'and the goat is the king of Greece'. When Rav Chaviva bar Surmaki went up, he said this before a certain sage, who answered: one who does not know how to explain verses raises a refutation against Rabbi! 'The youngest of the flock' means the youngest of his brothers, as Rav Yosef taught: Tiras is Persia. Rabbah bar bar Chana, in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai, says Rome will fall to Persia by a kal vachomer: the First Temple, built by the sons of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple was built by the Persians and destroyed by the Romans, so all the more should the Romans fall to the Persians. Rav says Persia will fall to Rome. Rav Kahana and Rav Assi ask: builders into the hands of destroyers? He answers: yes, it is the King's decree; some say he answered that they too destroy synagogues. A baraita likewise says Persia will fall to Rome, first because they destroy synagogues, and also because it is the King's decree that builders fall to destroyers. The Gemara cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months, as it says 'therefore He will give them up until the time that she who bears has borne; then the rest of his brothers shall return with the children of Israel' (Micah 5:2).",
+          shortSummary: "R. Yehoshua ben Levi said in the name of Rabbi: Rome will fall to Persia, as the verse says 'surely the youngest of the flock shall drag them' (Jeremiah 49:20). Rabbah bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia'? Say instead Greece, as it is written 'and the goat is the king of Greece'. When Rav Chaviva bar Surmaki went up, he said this before a certain sage, who answered: one who does not know how to explain verses raises a refutation against Rabbi! 'The youngest of the flock' means the youngest of his brothers, as Rav Yosef taught: Tiras is Persia. Rabbah bar bar Chana, in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai, says Rome will fall to Persia by a kal vachomer: the First Temple, built by the sons of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple was built by the Persians and destroyed by the Romans, so all the more should the Romans fall to the Persians. Rav says Persia will fall to Rome. Rav Kahana and Rav Assi ask: builders into the hands of destroyers? He answers: yes, it is the King's decree; some say he answered that they too destroy synagogues. A baraita likewise says Persia will fall to Rome, first because they destroy synagogues, and also because it is the King's decree that builders fall to destroyers. The Gemara cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months, as it says 'therefore He will give them up until the time that she who bears has borne; then the rest of his brothers shall return with the children of Israel' (Micah 5:2).",
           whats: "Two teachings say Persia will defeat Rome, on two separate grounds: a verse and a kal vachomer. Rav states the opposite: Rome will defeat Persia. When Rav Kahana and Rav Assi object that builders would then fall to destroyers, Rav answers that it is the King's decree, or, in another version, that they too destroy synagogues. A baraita agrees with Rav and states both reasons.",
           hint: "Two proofs say Rome falls to Persia; Rav says the opposite. How do Rav's two alternative answers, and the baraita that combines them, answer the objection that builders would fall to destroyers?"
         },
         learning: {
           learnerQuestion: "Two proofs say Rome falls to Persia. What is Rav's counter-argument, and how does the baraita confirm it?",
-          coreTension: "The Jeremiah-verse proof (with its own internal challenge and resolution about 'tze'irei hatzon') and R. Yehuda beRabi Ilai's kal vachomer both point to Rome falling to Persia. Rav states the opposite conclusion. Rav Kahana and Rav Assi therefore challenge him: how could Persia, which built the Second Temple, fall to Rome, which destroyed it?",
+          coreTension: "The Jeremiah-verse proof (with its own internal challenge and resolution about 'tze'irei hatzon') and R. Yehuda beRabbi Ilai's kal vachomer both point to Rome falling to Persia. Rav states the opposite conclusion. Rav Kahana and Rav Assi therefore challenge him: how could Persia, which built the Second Temple, fall to Rome, which destroyed it?",
           coreMove: "Rav answers the challenge in two alternative versions: yes, the builders will fall to the destroyers because it is the King's decree; or the Persians are not simply builders, because they too destroy synagogues. The baraita then confirms Rav's conclusion and presents both reasons together.",
           resolution: "The Gemara records two teachings that Rome will fall to Persia, followed by Rav's contrary teaching that Persia will fall to Rome and a baraita agreeing with Rav. The Gemara then cites Rav Yehuda in Rav's name: the son of David will not come until the wicked kingdom of Rome spreads over the whole world for nine months.",
           takeaway: {
@@ -21658,8 +22063,8 @@ const DAF_CONTENT = {
             id: "step-02",
             type: "challenge",
             label: "Challenge: does 'tze'irei hatzon' mean Persia or Greece?",
-            speaker: "Rabba bar Ulla",
-            text: "Rabba bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia' (Daniel 8:20)? Say Greece instead, as it is written 'and the goat is the king of Greece' (Daniel 8:21).",
+            speaker: "Rabbah bar Ulla",
+            text: "Rabbah bar Ulla objects: what shows that 'the youngest of the flock' is Persia? Because it is written 'the ram you saw with the horns are the kings of Media and Persia' (Daniel 8:20)? Say Greece instead, as it is written 'and the goat is the king of Greece' (Daniel 8:21).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21688,7 +22093,7 @@ const DAF_CONTENT = {
             id: "step-04",
             type: "proof",
             label: "Second proof: kal vachomer from the two Temples",
-            speaker: "Rabbah bar bar Chana in R. Yochanan's name, in the name of R. Yehuda beRabi Ilai",
+            speaker: "Rabbah bar bar Chana in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai",
             text: "Rabbah bar bar Chana, in R. Yochanan's name, in the name of R. Yehuda beRabbi Ilai: Rome will fall to Persia, by a kal vachomer. The First Temple, built by the sons of Shem and destroyed by the Chaldeans, saw the Chaldeans fall to the Persians; the Second Temple was built by the Persians and destroyed by the Romans, so all the more should the Romans fall to the Persians.",
             sourceRefs: [
               {
@@ -21805,7 +22210,7 @@ const DAF_CONTENT = {
         display: {
           title: "Lishkat Parhedrin's mezuza: R. Yehuda says it was a decree; Rava's reason and Abaye's challenges",
           oneLine: "A baraita says the Parhedrin chamber alone among Temple chambers had a mezuza because it had a residence for the High Priest; R. Yehuda objects that other chambers had residences without a mezuza and says it was a decree. Rava explains that R. Yehuda holds a house not made for summer and winter is not a house, and Abaye challenges this twice, the second challenge still open as the amud ends.",
-          shortSummary: "A baraita: none of the chambers in the Temple had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest. R. Yehuda objects: were there not several chambers in the Temple that had a residence, yet had no mezuza? Rather, the Chamber of Parhedrin's mezuza was a decree. The reason for the decree is not given on this amud; Rashi says it is explained later (lest people say the High Priest is held in prison). The Gemara asks R. Yehuda's reason, and Rava answers: R. Yehuda holds that any house not made for the summer and the winter is not a house (Rashi: for mezuza a significant house is required). Abaye challenges from the verse 'and I will strike the winter house with the summer house' (Amos 3:15); Rava answers that a winter house and a summer house are called so, but are not called 'house' without qualification. Abaye challenges again: on the festival sukkah during the festival, R. Yehuda obligates and the Sages exempt, and it was taught on this that R. Yehuda obligates it in eruv, mezuza and maaser. If one says this is rabbinic, eruv and mezuza could be rabbinic, but can maaser be called rabbinic? The response begins with 'perhaps' and the amud ends there, continuing on 10b.",
+          shortSummary: "A baraita: none of the chambers in the Temple had a mezuza except the Chamber of Parhedrin, which had a residence for the High Priest. R. Yehuda objects: were there not several chambers in the Temple that had a residence, yet had no mezuza? Rather, the Chamber of Parhedrin's mezuza was a decree. The reason for the decree is not given on this amud; Rashi says it is explained later (lest people say the High Priest is held in prison). The Gemara asks R. Yehuda's reason, and Rava answers: R. Yehuda holds that any house not made for the summer and the winter is not a house (Rashi: for mezuza a significant house is required). Abaye challenges from the verse 'and I will strike the winter house with the summer house' (Amos 3:15); Rava answers that a winter house and a summer house are called so, but are not called 'house' without qualification. Abaye challenges again: on the festival sukkah during the festival, R. Yehuda obligates and the Sages exempt, and it was taught on this that R. Yehuda obligates it in eruv, mezuza and maaser. If one says this is rabbinic, eruv and mezuza could be rabbinic, but can maaser be called rabbinic? The amud ends on the next word, 'dilma' ('lest'), in the middle of this challenge, which continues on 10b.",
           whats: "This sugya presents R. Yehuda's view, as Rava explains it, that a house not made for both summer and winter is not a house, which is why the Parhedrin mezuza needs a decree; the Gemara immediately tests that explanation against two challenges, the second still open when the amud ends.",
           hint: "R. Yehuda says the Parhedrin chamber's mezuza was a decree; according to Rava, what does R. Yehuda require for a structure to count as a house, and how do Abaye's two challenges test that explanation?"
         },
@@ -21813,7 +22218,7 @@ const DAF_CONTENT = {
           learnerQuestion: "Why does R. Yehuda say the Parhedrin chamber's mezuza was a decree, how does Rava explain his reasoning, and does that explanation survive Abaye's challenges?",
           coreTension: "The baraita's stated reason for Parhedrin's mezuza is that it had a residence for the High Priest. R. Yehuda objects that several other Temple chambers had residences, yet no mezuza, so the residence cannot be the reason; he says the mezuza was a decree. That leaves the question why, for R. Yehuda, a residence in a Temple chamber does not itself require a mezuza.",
           coreMove: "Rava supplies R. Yehuda's reasoning: any house not made for the summer and the winter is not a house. Abaye then tests this explanation against a verse that speaks of a 'winter house' and a 'summer house' and against R. Yehuda's own ruling obligating the festival sukkah in eruv, mezuza and maaser.",
-          resolution: "Not resolved within 10a. Abaye's first challenge from Amos's 'winter-house' and 'summer-house' is answered: those qualified compounds do not prove that either seasonal residence is called an unmodified 'house.' His second challenge asks whether R. Yehuda's maaser obligation for a sukkah can also be explained as rabbinic; the response is left open as the daf ends after the complete word 'perhaps,' in the middle of the argument.",
+          resolution: "Not resolved within 10a. Abaye's first challenge from Amos's 'winter-house' and 'summer-house' is answered: those qualified compounds do not prove that either seasonal residence is called an unmodified 'house.' His second challenge asks whether R. Yehuda's maaser obligation for a sukkah can also be explained as rabbinic; the challenge is still open as the amud ends on the word 'dilma' ('lest'), in the middle of it.",
           takeaway: {
             type: "open_question",
             text: "According to Rava, R. Yehuda holds that a house not made for both summer and winter is not a house, so the Parhedrin mezuza was only a decree; Abaye's challenge from R. Yehuda's ruling that the festival sukkah is obligated in maaser is still open when the amud ends."
@@ -21913,7 +22318,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Abaye's second challenge: R. Yehuda's own sukkah ruling - unresolved",
             speaker: "Abaye",
-            text: "Abaye challenges again from a dispute in which R. Yehuda obligates a festival sukkah and the Rabbis exempt. A further teaching states that R. Yehuda obligates the sukkah in eruv, mezuza, and maaser. Granted eruv and mezuza could be explained as merely rabbinic obligations - but can maaser be explained as merely rabbinic? The Gemara begins its response with the complete word 'perhaps' and the argument cuts off there; the resolution continues on 10b.",
+            text: "Abaye challenges again from a dispute in which R. Yehuda obligates a festival sukkah and the Rabbis exempt. A further teaching states that R. Yehuda obligates the sukkah in eruv, mezuza, and maaser. Granted eruv and mezuza could be explained as merely rabbinic obligations - but can maaser be explained as merely rabbinic? The amud ends on the next word, 'dilma' ('lest'), in the middle of the challenge; it continues on 10b.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -21931,7 +22336,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-010a-l48",
                 vilnaLine: 48,
-                note: "Open response begins with 'perhaps' and cuts off"
+                note: "The challenge continues with 'dilma' ('lest') and is cut off by the end of the amud"
               }
             ]
           }
@@ -21946,7 +22351,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "10a resolves whether R. Yehuda's sukkah ruling contradicts his own seasonal-house principle.",
-            correction: "It does not. Abaye's challenge from the sukkah/maaser baraita is left open when the daf ends after the complete word 'perhaps,' in the middle of the response; the argument continues on 10b."
+            correction: "It does not. Abaye's challenge from the sukkah/maaser baraita is left open when the amud ends on the word 'dilma' ('lest'), in the middle of the challenge; the argument continues on 10b."
           }
         ],
         relatedSugyot: [],
@@ -21964,7 +22369,7 @@ const DAF_CONTENT = {
           },
           {
             question: "What is Abaye's unresolved challenge to Rava's explanation of R. Yehuda's principle?",
-            answer: "A teaching has R. Yehuda obligating the festival sukkah (which Rashi notes is not made for summer and winter) in eruv, mezuza, and maaser. Eruv and mezuza could be explained as rabbinic, but maaser apparently cannot, which seems to contradict Rava's explanation. The amud ends on 'perhaps' before this is resolved."
+            answer: "A teaching has R. Yehuda obligating the festival sukkah (which Rashi notes is not made for summer and winter) in eruv, mezuza, and maaser. Eruv and mezuza could be explained as rabbinic, but maaser apparently cannot, which seems to contradict Rava's explanation. The amud ends on the word 'dilma' ('lest') before this is resolved."
           }
         ],
         finalRuling: "",
@@ -22574,7 +22979,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "objection",
             label: "The end of an objection about separating",
-            speaker: "Gemara",
+            speaker: "Abaye (objection continued from 10a)",
             text: "The amud opens with the end of an objection: perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated.",
             sourceRefs: [
               {
@@ -22670,7 +23075,7 @@ const DAF_CONTENT = {
             id: "step-05",
             type: "explanation",
             label: "Sukka's own reason: permanent versus temporary dwelling",
-            speaker: "Gemara",
+            speaker: "Rava",
             text: "Rabbi Yehuda follows his view that a sukka must be a permanent dwelling, and so it is obligated in mezuza. The Rabbis follow their view that a sukka must be a temporary dwelling, and so it is not obligated in mezuza.",
             sourceRefs: [
               {
@@ -22703,7 +23108,7 @@ const DAF_CONTENT = {
             id: "step-06",
             type: "explanation",
             label: "The chamber's own reason: compelled residence and a rabbinic mezuza",
-            speaker: "Gemara",
+            speaker: "Rava",
             text: "The chamber's reason is separate: the Rabbis hold that a dwelling occupied against one's will is called a dwelling. Rabbi Yehuda holds that such a dwelling is not called a dwelling, and that the mezuza was instituted there rabbinically, so that people should not say the High Priest is imprisoned in a prison house.",
             sourceRefs: [
               {
@@ -22734,7 +23139,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-010b-l13",
                 vilnaLine: 17,
-                note: "The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in a prison house'"
+                note: "The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in the house of' (the phrase's last word, ha-asurin, opens line 18)"
               }
             ]
           }
@@ -22873,10 +23278,6 @@ const DAF_CONTENT = {
           {
             misconception: "The baraita's subject matter is already introduced or described on 10b.",
             correction: "10b states only the attribution question and the baraita's first word, 'All'; the baraita's content is not given here."
-          },
-          {
-            misconception: "An anonymous baraita's tanna is left permanently unidentified once the daf ends mid-question.",
-            correction: "The Gemara's question and the baraita's quotation simply continue beyond this daf; nothing here suggests the inquiry is abandoned."
           }
         ],
         relatedSugyot: [],
@@ -22892,12 +23293,12 @@ const DAF_CONTENT = {
             answer: "Only that there is a baraita taught by the Rabbis beginning with the word 'All,' and a question about which tanna holds its view. Nothing else about its content or resolution is stated on 10b."
           },
           {
-            question: "What does line 18 do before it opens the new attribution question?",
-            answer: "It supplies the word completing the previous sugya's phrase, finishing 'a prison house' with 'the prisoners.'"
+            question: "Whose teaching does the Gemara begin to ask about at the end of 10b?",
+            answer: "A baraita introduced by 'tanu rabbanan' ('the Rabbis taught'); only its first word, 'All,' is on 10b."
           }
         ],
         finalRuling: "",
-        difficulty: "intermediate",
+        difficulty: "intro",
         alternateAngles: [],
         topicTags: [
           "baraita",
@@ -22914,12 +23315,12 @@ const DAF_CONTENT = {
         en: "Permanent dwelling; Rabbi Yehuda holds a sukka requires this, which is why it is obligated in mezuza."
       },
       {
-        he: "דִּירָה בְּעַל כָּרְחָהּ",
-        translit: "Dira B'al Korcha",
+        he: "דִּירָה בְּעַל כׇּרְחָהּ",
+        translit: "Dira Be'al Korchah",
         en: "A dwelling occupied against one's will. The Rabbis hold this is called a dwelling; Rabbi Yehuda holds it is not, and that the chamber's mezuza was instituted rabbinically so people should not say the High Priest is imprisoned."
       },
       {
-        he: "תָּנוּ רַבָּנָן",
+        he: "תָּנוּ רַבָּנַן",
         translit: "Tanu Rabbanan",
         en: "'The Rabbis taught': the formula introducing the teaching whose tanna the Gemara asks about at the end of the amud."
       }

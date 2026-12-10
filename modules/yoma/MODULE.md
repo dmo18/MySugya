@@ -55,7 +55,10 @@ All validators read from `modules/yoma/` as their working root.
 ```
 cd modules/yoma
 python3 scripts/build_learning_data.py
+python3 scripts/build_literal_layer.py --apply
 ```
+
+Both steps are required (or run `npm run build:yoma` from the repo root, which runs both). The first step alone drops the literal translation layer and the gates then fail.
 
 Then re-run all validation gates and commit learning_data.js.
 

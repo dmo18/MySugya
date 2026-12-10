@@ -68,7 +68,27 @@ def resolve_ref(ref: str) -> str:
 
 
 def write_registry(module: str, registry: Dict[str, Any]) -> None:
-    cert_path(module).write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # Single canonical form, shared by every registry writer.
+    import semantic_certification as _sc
+    _sc.write_registry(module, registry)
+
+
+def confirm_effective_state(module: str, sid: str, expected: str) -> None:
+    """Recompute the record's real state after writing it and fail loudly
+    when it is not what this command just printed. A transition used to
+    print CERTIFIED for a record the validator then computed as STALE."""
+    import semantic_certification as _sc
+    daf, doc, sugya = get_target(module, sid)
+    record = _sc.load_registry(module).get("records", {}).get(sid)
+    state, problems = _sc.certificate_status(module, daf, doc, sugya, record)
+    if problems or state != expected:
+        print(f"WARNING: {sid} was recorded as {expected} but its effective state is "
+              f"{state if not problems or state != expected else 'STALE/INVALID'}:")
+        for prob in problems:
+            print(f"  - {prob}")
+        print("The record is NOT valid. See docs/operator-recipes.md, 'Order of operations'.")
+        raise SystemExit(3)
+    print(f"Confirmed: effective state of {sid} is {state}.")
 
 
 def get_target(module: str, sid: str):
@@ -199,6 +219,7 @@ def main() -> None:
         records[sid] = current
         write_registry(module, registry)
         print(f"Recorded final whole-record audit: {sid} -> CERTIFIED")
+        confirm_effective_state(module, sid, "CERTIFIED")
         return
 
     first_pass = current.get("firstPass")
@@ -252,6 +273,7 @@ def main() -> None:
     records[sid] = current
     write_registry(module, registry)
     print(f"Recorded second pass: {sid} -> {current['state']}")
+    confirm_effective_state(module, sid, current["state"])
 
 
 if __name__ == "__main__":

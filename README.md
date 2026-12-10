@@ -137,7 +137,7 @@ Do not hand-edit these files unless explicitly approved:
 
 ### Universal Rules
 
-1. Commit to `main` unless the active repository policy changes.
+1. Work on a branch and merge by pull request. Never push to `main` directly: the scope and certification checks run only on pull requests.
 2. Keep `VERSION` as the canonical repository version.
 3. Run `python3 scripts/sync_version.py` after changing `VERSION`.
 4. Run smoke tests before pushing.
@@ -292,7 +292,7 @@ Yoma learning content is protected. Only modify Yoma learning assets with explic
 
 ### Deploy to Production
 
-Push to `main`. GitHub Actions will build, test, verify deploy HTML, and deploy `dist/` to GitHub Pages if Actions are enabled for the repository.
+Merge a pull request into `main`. GitHub Actions will build, test, verify deploy HTML, and deploy `dist/` to GitHub Pages if Actions are enabled for the repository.
 
 ### Check Current Status
 

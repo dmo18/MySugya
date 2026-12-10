@@ -1,5 +1,7 @@
 # Status
 
+> HISTORICAL. This is a dated status note, not the current state. Counts, holds and "next page" statements below are out of date. For live status run `python3 scripts/validate_semantic_certification.py --module yoma --report` and `python3 scripts/semantic_self_heal.py --module yoma status`. For how to work, read `CLAUDE.md` and `docs/operator-recipes.md`.
+
 Updated: 2026-12-09. Version: 15.627.
 
 ## Done

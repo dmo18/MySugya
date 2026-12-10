@@ -8,7 +8,10 @@ export default defineConfig({
   webServer: {
     command: 'npm run build && python3 -m http.server 4173 --bind 127.0.0.1 --directory dist',
     url: 'http://127.0.0.1:4173/index.html',
-    reuseExistingServer: !process.env.CI,
+    // Never reuse a server already on the port: it may be serving another
+    // checkout's build, and the run would pass or fail on the wrong code.
+    // If the port is taken the run stops with a clear error instead.
+    reuseExistingServer: false,
     timeout: 60_000,
   },
   use: {

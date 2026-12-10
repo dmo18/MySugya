@@ -396,6 +396,31 @@ def cert_path(module: str) -> Path:
     return REPO / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
 
 
+def registry_text(registry: Dict[str, Any]) -> str:
+    """The one canonical on-disk form of the certification registry.
+
+    One key per line, sorted keys. With this form git merges two PRs that
+    certify different daf without a conflict and the diff is readable. A
+    single-line or differently indented file made every pair of semantic PRs
+    conflict on the whole 5 MB file. Every writer must use write_registry;
+    validate_semantic_certification.py fails when the file is in any other
+    form (fix: --normalize-registry).
+    """
+    return json.dumps(registry, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+
+
+def write_registry(module: str, registry: Dict[str, Any]) -> None:
+    cert_path(module).write_text(registry_text(registry), encoding="utf-8")
+
+
+def registry_is_canonical(module: str) -> bool:
+    path = cert_path(module)
+    if not path.exists():
+        return True
+    text = path.read_text(encoding="utf-8")
+    return text == registry_text(json.loads(text))
+
+
 def load_registry(module: str) -> Dict[str, Any]:
     path = cert_path(module)
     if not path.exists():
@@ -1028,6 +1053,24 @@ def certificate_status(module: str, daf: str, daf_doc: Dict[str, Any], sugya: Di
                 problems.append("firstPass and secondPass must run in genuinely different reviewer contexts (reviewerContextId)")
         if record.get("sourceFingerprint") != current_source or record.get("semanticFingerprint") != current_semantic:
             problems.append("PENDING_FINAL_AUDIT candidate fingerprints are stale; re-run the second pass against current content before the final audit")
+        # The first-pass rules that the CERTIFIED branch applies are applied
+        # here too. Without this an invalid first pass (recorded after the
+        # repair, or VERIFIED on text that was later changed) stayed hidden
+        # until the final audit had been spent, and only then showed as
+        # STALE ("no repair delta").
+        if isinstance(first, dict):
+            fv = first.get("verdict")
+            fs, fm = first.get("reviewedSourceFingerprint"), first.get("reviewedSemanticFingerprint")
+            if fv == "VERIFIED" and (fs != current_source or fm != current_semantic):
+                problems.append("firstPass VERIFIED fingerprints differ from the candidate: the content changed "
+                                "after the first pass; record a new first pass on the current content")
+            elif fv == "REPAIR_REQUIRED":
+                if not isinstance(record.get("repairRef"), str) or not record["repairRef"].strip():
+                    problems.append("firstPass REPAIR_REQUIRED requires nonblank repairRef before certification")
+                if fs == current_source and fm == current_semantic:
+                    problems.append("firstPass REPAIR_REQUIRED but the candidate has no source/semantic repair delta: "
+                                    "the first pass was recorded on already-repaired content; it must be recorded "
+                                    "on the original content before the repair")
         return ("PENDING_FINAL_AUDIT" if not problems else "INVALID"), problems
 
     if state == "REVALIDATION_REQUIRED":

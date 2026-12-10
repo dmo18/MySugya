@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-8b-d2",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: end of the baraita begun on 8a (ein bein kohen hasoref et haparah lekohen gadol beyom hakippurim ela): this one's (kohen gadol) separation is for holiness and his brother priests touch him; that one's (parah priest) is for purity and his brother priests do not touch him. Lines 3-4 (stam Gemara): kman? either R. Meir or R. Yosei, for if R. Chanina Segan HaKohanim, there is also this other difference (Rashi 6-7: this one is sprinkled all seven, that one not). Lines 4-10: matkif lah R. Yosei b'R. Chanina: granted day 1, 2, 3 - perhaps the third [of impurity]; day 5, 6, 7 - perhaps the seventh; but the fourth, why sprinkling at all? no doubt of a third, no doubt of a seventh (Rashi 14-21: since separating he was not made impure by a corpse; if it were the seventh, the third fell a day before separation without sprinkling, and a seventh without a third is nothing). Lines 10-14 (stam Gemara): uletaamich, is there sprinkling all seven? we hold hazaah is a shvut and does not override Shabbat; so you must say seven apart from Shabbat, here too seven apart from the fourth. Lines 14-21: Rava: therefore the kohen gadol of Yom Kippur, where the matter depends not on us but on the fixing of the month, must be separated on 3 Tishrei, whenever it falls (Rashi 22-24: even if his fourth is not Shabbat and his sprinkling is void two days); but the priest who burns the parah, where it depends on us (Rashi: no fixed time), is separated on the fourth day of the week so his fourth falls on Shabbat (Rashi: only one day interrupted). Lines 21-28: Mishnah lemma 'lelishkat parhedrin'. Tanya, R. Yehuda: was it the chamber of parhedrin? was it not the chamber of balvati? Rather at first it was called balvati, and because money is given for the priesthood and it is changed every twelve months like these parhedrin who are changed every twelve months, it was called the chamber of parhedrin. Rashi 27-43: parhedrin = king's officers; balvati = nobles; at first = all the days of Shimon HaTzaddik who lived long; Second Temple priests were installed for money given to the Hasmonean kings; wicked, did not finish their year, another appointed, each new priest demolished and built finer to bear his name, so it changed every year. Lines 29-31: tnan hatam (Mishnah, Demai): the bakers - the Sages obliged them to separate only terumat maaser and challah (Rashi 43-49: bakers buying grain from an am haaretz; not obliged to bring up maaser sheni of demai; others must; first tithe and poor tithe are separated but not given; a chaver baker, selling all the time, was treated leniently). Line 31 (Gemara): bishlama terumah gedolah lo, detanya - and the amud's text stops; line 32 'lefi' is the catchword for 9a. Nothing is resolved in the third unit on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi English says the opposite of the Hebrew",
+   "quote": "to be lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להחמיר בטהרתו"
+   },
+   "problem": "Rashi says the separation is to be STRINGENT about his purity (lehachmir), on account of the leniency practised with him. The English reverses it and contradicts the next line ('therefore they were stringent').",
+   "fix": "'And this one's separation is for purity' - to be stringent in his purity, because of the leniency they practice with him: to render him impure"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "he did not become pure through a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא נטמא במת"
+   },
+   "problem": "The Hebrew says he did not become IMPURE through a corpse since separating; 'become pure through a corpse' is the reverse and is meaningless.",
+   "fix": "from the time he separated he did not become impure through a corpse; nor of a seventh"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "and they would appoint another in his place; and every priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נקראת לשכת שרים"
+   },
+   "problem": "The English of Rashi lines 29 and 37 is exchanged. Line 29 (end of the Balvati gloss and the lemma 'at first - all') carries the English of line 37 (umaamidim acher tachtav vechol kohen), and line 37 carries the English of line 29. Each line's English does not translate its Hebrew and the running sense of both comments is broken.",
+   "fix": "rashi[29].en: \"called, the Chamber of Nobles. 'At first' - all\"; rashi[37].en: \"and they would appoint another in his place; and every priest\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so his sprinkling lapses for three days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הזאתו בטלה שני"
+   },
+   "problem": "Rashi says the kohen gadol's sprinkling is void for TWO days (his fourth day and Shabbat), not three. The same wrong number appears as 'lapses for three days', 'can lose three days of sprinkling' and 'his sprinkling is void for three days'.",
+   "fix": "Replace 'three days' with 'two days' in all three fields (Rashi: even when his fourth day is not on Shabbat, so his sprinkling is void for two days)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three separated priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "וזה פרישתו לטהרה"
+   },
+   "problem": "The teaching and Rava contrast TWO priests: 'this one' (the Yom Kippur kohen gadol) and 'that one' (the priest who burns the parah). There is no third priest on the page; the summary itself says 'two separated priests'.",
+   "fix": "'the two separated priests' / 'Rava distinguishes the two priests ...' in all three fields."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "since he might have become pure an hour before separating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פרישתו נטמא"
+   },
+   "problem": "Rashi: perhaps he became IMPURE an hour before his separation (so the third day of separation could be the third of his impurity). 'Became pure' reverses it; step-03 of the same topic has it correctly.",
+   "fix": "(Rashi: even the third, since he might have become impure an hour before separating)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ונמצא מתחלפת כל שנה"
+   },
+   "problem": "Neither the baraita nor Rashi says anything about an accepted practice in later generations. Rashi only describes what the wicked Second Temple high priests did, so that the chamber changed every year.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "the Mishnah says only that money was given for the priesthood and they changed it every twelve months",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "תניא רבי יהודה"
+   },
+   "problem": "The words about money for the priesthood and the twelve-month change are in the baraita (tanya, R. Yehuda), not in the Mishnah, which only has the words 'to the Chamber of Parhedrin'. misconceptions[1] of the same topic credits the baraita correctly.",
+   "fix": "the baraita says only that money was given for the priesthood and they changed it every twelve months"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled where the page decides nothing",
+   "quote": "The halacha follows this conclusion: R. Yehuda's baraita explains that the Mishnah's name 'Chamber of Parhedrin' replaced an earlier name, Balvati",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לפיכך היו קוראין"
+   },
+   "problem": "The unit is a historical explanation of a name; it states no halachic decision, and nothing on these lines says 'the halacha follows'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (stringent for lenient)",
+   "quote": "they were stringent that he need not separate the second tithe of demai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הקילו עליו"
+   },
+   "problem": "Rashi says they were LENIENT with the chaver baker (hekilu alav) because he sells at every hour. 'Stringent' reverses it and is self-contradictory; shortSummary and the quiz of the same topic say 'lenient'.",
+   "fix": "since he regularly sells at every hour, they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בשלמא תרומה גדולה"
+   },
+   "problem": "'Bishlama terumah gedolah lo, detanya' is the Gemara's own analysis of the cited Mishnah, opening a baraita citation; it is not the Mishnah speaking. The step's own label says 'Gemara begins a citation'.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword: helper English says the comment breaks off although the previous Rashi line ends with a closing colon",
+   "quote": "the comment breaks off here at the end of the amud and continues on the next amud",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "להפריש עליו מעשר שני"
+   },
+   "problem": "Rashi entry 50 is only the catchword 'lefi' (the first word of the next amud's first Rashi, 'lefi sheshalach'). Entry 49 ends with a closing colon, so the comment on the bakers is complete and nothing breaks off.",
+   "fix": "'Lefi' - the catchword printed at the foot of the page: the first word of the next amud's Rashi. No comment is cut off here."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword (in doubt between S2 and S3; lower chosen)",
+   "quote": "as it was taught: 'lefi...' The amud ends after this word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "לא דתניא"
+   },
+   "problem": "The Gemara text of this amud ends at 'detanya' on line 31; line 32 'lefi' is only the printed catchword, i.e. the first word of 9a. The write-up repeatedly presents 'lefi' as text of this amud ('the amud ends after the first word of a cited baraita'). It is true that the citation is cut off, and the word quoted is only the catchword itself, so I rate it S3; under a strict reading of P1 (next-amud content on the strength of the catchword) it could be S2.",
+   "fix": "Say: the Gemara begins 'Granted, terumah gedolah not, as it was taught:' and the amud ends before the baraita is quoted (the printed catchword is 'lefi'); the citation and discussion are on the next amud."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 148,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters of the Vilna lines and pointed segments against a printed edition (not possible from the packet).",
+  "Whether related sugya ids on 8a and 9a exist and what they contain (other amudim are outside the packet).",
+  "segments enShown is Sefaria text with editorial additions (owner-only layer); read against the Hebrew, no contradiction found, additions not individually audited as findings."
+ ]
+}

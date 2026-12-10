@@ -1,0 +1,105 @@
+# Operator recipes and known traps
+
+Read this before any pipeline work. It holds the rules that sessions kept
+rediscovering from commit messages and failed CI rounds. It was written from
+the process review of 2026-12-10 (`docs/reports/process-review-2026-12-10.md`),
+which also lists the defects that are still open.
+
+## Where the truth is
+
+- What is certified and what is next: only the tools.
+  `python3 scripts/validate_semantic_certification.py --module yoma --report`
+  and `python3 scripts/semantic_self_heal.py --module yoma status`.
+  `docs/PLAN.md`, `docs/STATUS.md` and `docs/TAKEOVER.md` are dated history.
+- Measured assurance (the newer bar): `docs/certification-standard.md` and
+  `python3 scripts/measured_cert.py validate --module yoma`. A page counts as
+  checked for the owner only when it is both CERTIFIED and MEASURED.
+- A tool that prints "CERTIFIED" after a transition has not re-checked the
+  whole record. Always run the status command afterwards and believe that.
+- `npm run worker:queue` needs full git history. In a shallow clone it
+  proposes work that is already done. Run `git fetch --unshallow` first.
+
+## Which path for which change
+
+| Change | Legal path | Cost |
+|---|---|---|
+| Write-up field on a certified page (hint, quiz, summary, glossary, steps) | Semantic repair PR for that daf: `scripts/make_semantic_repair_manifest.py`, first pass on the unedited file, edit, rebuild, `repaired`, independent second pass, final audit. Shared fields (daf summary, glossary) need `--all-sugyot`. | Full re-review of the touched sugyot |
+| Write-up field on an uncertified page | The same path. There is no cheaper one: the ratchet rejects any changed sugya that is not freshly CERTIFIED in the same PR. | Full certification of that page |
+| Worker types `glossary-edit`, `summary-edit`, `learning-copy-edit`, `quiz-edit`, `display-only-edit`, `gemara-learning`, `structural-repair` | Not usable alone. Preflight refuses them. `audited-sugya-enrichment-repair` hits the same ratchet in CI. Fold the change into the page's certification. | - |
+| Sefaria English line that is wrong | `english-correction` (overlay in `modules/yoma/assets/en_corrections.json`; the stored Sefaria text stays verbatim). Owner approval plus 2 blind outside sources. | One PR per daf |
+| Hebrew source text | `source-correction`, one daf per PR, `--authorize ownerApprovedSourceCorrection`, owner approval per correction plus 2 blind outside sources. Any change to `modules/yoma/source_store.js` now requires a manifest in CI. | One PR per daf |
+| Printed line break (raw Vilna layout) | `gemara-layout-repair`. It changes the source fingerprint, so the same PR must carry fresh certificates for the affected sugyot. Only for a fix that keeps the line count and every lineRange. | One PR per daf |
+| Rashi helper English | `rashi-translation-review`. Also update `docs/reports/data/rashi-translation-quality-inventory.json` by hand for the changed lines (do not rerun its generator). | One PR per amud |
+| Split, merge or remove a sugya; a line fix that changes the line count; a Sefaria line that already has a correction and then changes upstream | No legal path yet. Stop and flag it. Do not improvise. | Open defect |
+
+## Order of operations that avoids the known loops
+
+1. Record the first pass on the ORIGINAL file, before any edit. A first pass
+   recorded after the repair produces "no repair delta" and the certificate
+   can never become valid, but the tools only show that three reviews later.
+2. If the daf summary or glossary will change, do not record any sibling
+   sugya as VERIFIED first. Record every sugya on the daf in the same round.
+3. Rebuild with BOTH steps: `npm run build:yoma` (it runs
+   `build_learning_data.py` then `build_literal_layer.py --apply`). The
+   first step alone strips the literal layer and the gates fail.
+4. Commit before `repaired`, `second` and `final-audit`: two gates and two
+   recorded fields read commits, not the working tree.
+5. A new repair round on a daf needs a new first review id. An identical
+   `.semantic-repair-manifest.json` does not count as part of the PR and CI
+   then sends the PR to the wrong checker.
+6. After every transition run the status command and confirm the state.
+7. Never hand-format or re-dump the certification registry. Every tool
+   writes one canonical form; if a check says it is not canonical run
+   `python3 scripts/validate_semantic_certification.py --module yoma --normalize-registry`.
+8. Bump `VERSION`, then run `python3 scripts/sync_version.py`. It also
+   regenerates the Rashi audit doc, which an offline gate compares.
+9. Run `npm ci` before `npm run lint`. Lint is the first required CI check.
+
+## Landing a PR while other sessions are landing theirs
+
+Main requires the `build` check and an up-to-date branch, and every PR
+rewrites `VERSION`, `package.json`, `package-lock.json`,
+`docs/rashi-audit-backlog.md` and a manifest file. So each merge makes
+every other open PR stale. Recipe:
+
+1. `git fetch origin main && git merge origin/main`.
+2. Conflicts in `VERSION`, `package.json`, `package-lock.json`,
+   `docs/rashi-audit-backlog.md`: take main's side, set `VERSION` to main's
+   value plus one, run `python3 scripts/sync_version.py`.
+3. Conflict in `.worker-manifest.json` or `.semantic-repair-manifest.json`:
+   keep YOUR side (the PR must carry its own manifest).
+4. The registry merges by itself when two PRs touch different daf. If it
+   still conflicts, take main's file and replay your own daf's review
+   transitions with the tools; do not hand-merge JSON.
+5. Rebuild if module inputs changed on main, commit, push, wait for CI,
+   merge at once when green. If several PRs are ready, land them one at a
+   time and tell the other sessions.
+
+Force pushes are refused in the cloud sessions. Use a new branch name
+instead of restarting a merged branch.
+
+The scope checks compare against the merge-base, so a PR is no longer
+blamed for files that other PRs landed while its CI was running.
+
+## Checks that do not prove what their name suggests
+
+- `validate:yoma` and `validate:en:yoma` (live Sefaria comparison) need the
+  network and are not in CI. Without network they now fail with NOT
+  VERIFIED instead of comparing the data with itself.
+- Certification is a record that a review was done, written by the session
+  that did it. No gate can prove the review happened or was independent.
+  The `rv3` and `mc1` trust labels are text prefixes. Treat a certificate
+  as a claim, and the outside-witness audits as the evidence.
+- `measured_cert.py validate` exits 0 when there are no records.
+- Old `review: "reviewed"` labels in the data mean nothing. In the
+  2026-12-10 outside check the pages carrying that label were the worst.
+- A local test server left on port 4173 is no longer reused by the tests.
+
+## Environment notes for cloud sessions
+
+- Playwright: if the headless shell revision directory is missing, symlink
+  the expected name in `/opt/pw-browsers` to the installed revision. Do not
+  run `playwright install`.
+- `git config core.hooksPath githooks` writes to the shared repository
+  config, so it applies to every linked worktree of the same clone.
+- `npm test` takes about 7 minutes.
