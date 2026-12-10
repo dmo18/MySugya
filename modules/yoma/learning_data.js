@@ -5080,7 +5080,7 @@ const DAF_CONTENT = {
         daf: "3a",
         vilnaLine: 38,
         he: "ועשה",
-        en: "'And make' - the comment breaks off here at the end of the amud and continues on the next amud.",
+        en: "'And make' - the printed catchword: the first word of Rashi on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
