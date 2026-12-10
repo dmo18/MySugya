@@ -128,6 +128,26 @@ test.describe('Quiz', () => {
 });
 
 test.describe('Learning panel extras', () => {
+  test('study tabs switch panels, and a mistake links to its argument step', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    const sugya = page.locator('article.sugya').first();
+    await expect(sugya.locator('.sg-overview')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="explain"]')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="steps"]')).toBeHidden();
+    await sugya.getByRole('button', { name: /mistakes/i }).click();
+    await expect(sugya.locator('.sg-panel[data-panel="mistakes"]')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="explain"]')).toBeHidden();
+    const link = sugya.locator('.learn-mistake-step button').first();
+    if (await link.count()) {
+      await link.click();
+      await expect(sugya.locator('.sg-panel[data-panel="steps"]')).toBeVisible();
+    }
+    await sugya.getByRole('button', { name: 'Show all' }).click();
+    await expect(sugya.locator('.sg-panel[hidden]')).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+
   test('a held ruling shows no bottom line; the rest of the panel still shows', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.goto(DAF('8b'));
@@ -143,7 +163,7 @@ test.describe('Learning panel extras', () => {
     expect(held.hasRuling).toBe(true);
     await page.goto(DAF(held.daf));
     const sugya = page.locator('#' + held.id);
-    await expect(sugya.locator('.desktop-understanding .learn-panel')).toHaveCount(1);
+    await expect(sugya.locator('.sg-study')).toHaveCount(1);
     await expect(sugya.locator('.learn-ruling')).toHaveCount(0);
     expect(errors).toEqual([]);
   });
@@ -157,7 +177,7 @@ test.describe('Learning panel extras', () => {
     });
     expect(rec).toBeTruthy();
     const sugya = page.locator('#' + rec.id);
-    const panel = sugya.locator('.desktop-understanding .learn-panel');
+    const panel = sugya;
     await expect(panel.locator('.learn-ruling p')).toHaveText(rec.ruling);
     await expect(panel.locator('.learn-mistake')).toHaveCount(rec.mistakes.length);
     await expect(panel.locator('.learn-mistake-wrong').first()).toContainText(rec.mistakes[0].misconception);
