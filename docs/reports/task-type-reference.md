@@ -627,3 +627,42 @@ Top-level daf summary copy edits.
 - required validators: validate:offline:yoma
 - stop conditions:
   - any change outside the mutable path set would be needed
+
+## tosafot-layer
+
+Install or refresh the Tosafot page-view layer: modules/<module>/assets/tosafot/<daf>.json, the printed Tosafot column line for line (text only, no translation, no enrichment), written only by modules/<module>/scripts/fetch_tosafot.py from talmud.dev. Used by the Vilna page view alone; it is not part of learning_data.js, of any fingerprint or of any certificate. The owner chose an exact Vilna replica including Tosafot on 2026-12-10. The PR report must give the word agreement with a second source (validate_tosafot.py --compare against Sefaria's Tosafot) and say what was not checked. Requires --authorize ownerApprovedTosafotLayer.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- REQUIRED authorization: ownerApprovedTosafotLayer (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/assets/tosafot/*.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/tosafot-layer-*.md, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: validate:tosafot:yoma, validate:offline:yoma
+- stop conditions:
+  - the word agreement with the second source falls below 99 percent
+  - hand edits to a Tosafot file would be needed
+  - any file outside the allowed set would need to change
+
+## vilna-line-breaks
+
+Owner-approved move of printed-line breaks inside Gemara Hebrew (the line break inside he in source_store.js) so each displayed row ends where the printed Vilna line ends, plus the regenerated learning_data.js. Breaks only: scripts/check_line_break_only.py runs in the scope check and fails the PR if any letter, vowel, mark, punctuation, English text, vilna_line label or line id changes. May cover many pages in one PR because the check proves the change is whitespace only. Each moved break must be confirmed by the cached printed-line list (scripts/vilna_break_audit.py) and by a scan of the printed page; list them in the PR report. A segment whose vilna_line label is wrong is out of scope (a label change renames the line id and belongs to that page's certification path). Requires --authorize ownerApprovedLineBreaks.
+
+- worker role: bounded-implementation-worker
+- escalation role: project-lead
+- review policy: none
+- lifecycle: pr  (one VERSION patch bump, one PR)
+- mechanical tier: no
+- max batch: n/a
+- REQUIRED authorization: ownerApprovedLineBreaks (operator-issued; preflight fails without it)
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/vilna-line-breaks-*.md, .worker-manifest.json
+- allowlist policy: forbidden; structure policy: forbidden
+- required validators: check:line-breaks-only, validate:yoma, validate:en:yoma, validate:daftext:yoma, validate:offline:yoma
+- stop conditions:
+  - a break cannot be confirmed on a scan of the printed page
+  - the fix would need a vilna_line label, line id, lineRange or any character to change
+  - a page with a MEASURED assurance record would become stale
+  - any file outside the allowed set would need to change
