@@ -18611,7 +18611,7 @@ const DAF_CONTENT = {
             answer: "After the Gemara says 'Granted, terumah gedolah not, as it was taught:' and the first word of the citation, 'lefi'; the rest continues on the next amud."
           }
         ],
-        finalRuling: "Mishnah: the Sages obligated bakers to separate only terumat maaser and challah.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
