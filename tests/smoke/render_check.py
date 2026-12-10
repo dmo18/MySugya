@@ -80,14 +80,12 @@ def main() -> int:
         if "Transliteration" in app:
             raise AssertionError("Transliteration UI should be removed")
 
-        # Mobile browser guardrail: argument-flow data remains in the DOM, but
-        # the native details wrapper defaults closed at phone widths.
-        assert_contains(bundle_js, "argument-flow-disclosure", "mobile argument flow details wrapper")
-        assert_contains(bundle_js, "Argument flow", "argument flow disclosure label")
-        assert_contains(bundle_js, "(max-width: 720px)", "mobile argument flow breakpoint")
-        assert_contains(bundle_js, "matchMedia", "browser media query detection")
-        if "!window.matchMedia(\"(max-width: 720px)\").matches" not in bundle_js:
-            raise AssertionError("Argument flow should default collapsed when the mobile media query matches")
+        # Study layout guardrail: the sugya page groups its notes into an
+        # overview card and a tabbed study panel whose hidden panels stay in
+        # the DOM.
+        assert_contains(bundle_js, "sg-overview", "sugya overview card")
+        assert_contains(bundle_js, "sg-study", "sugya study panel")
+        assert_contains(bundle_js, "Show all", "study panel show-all toggle")
 
         # Build plugin guard: home-link plugin must have replaced the brand div with an anchor.
         assert_contains(bundle_js, 'href:"./"', "home-link anchor injected by build plugin")

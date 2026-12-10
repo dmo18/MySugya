@@ -72,7 +72,7 @@ test.describe('Yoma backfilled schema (daf 87b)', () => {
     // 87b was backfilled with the canonical display/learning schema, so it must
     // no longer fall through to the legacy fallback rendering path.
     await expect(page.locator('.sugya-title-fallback')).toHaveCount(0);
-    await expect(page.locator('.desktop-understanding .learn-panel-fallback')).toHaveCount(0);
+    await expect(page.locator('.learn-panel-fallback')).toHaveCount(0);
 
     expect(pageErrors).toEqual([]);
   });
@@ -94,7 +94,7 @@ test.describe('Yoma backfilled schema (daf 19b, daf 23a)', () => {
     // 19b was backfilled with the canonical display/learning schema, so it must
     // no longer fall through to the legacy fallback rendering path.
     await expect(page.locator('.sugya-title-fallback')).toHaveCount(0);
-    await expect(page.locator('.desktop-understanding .learn-panel-fallback')).toHaveCount(0);
+    await expect(page.locator('.learn-panel-fallback')).toHaveCount(0);
 
     expect(pageErrors).toEqual([]);
   });
@@ -114,7 +114,7 @@ test.describe('Yoma backfilled schema (daf 19b, daf 23a)', () => {
     // 23a was backfilled with the canonical display/learning schema, so it must
     // no longer fall through to the legacy fallback rendering path.
     await expect(page.locator('.sugya-title-fallback')).toHaveCount(0);
-    await expect(page.locator('.desktop-understanding .learn-panel-fallback')).toHaveCount(0);
+    await expect(page.locator('.learn-panel-fallback')).toHaveCount(0);
 
     expect(pageErrors).toEqual([]);
   });

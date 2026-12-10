@@ -128,6 +128,26 @@ test.describe('Quiz', () => {
 });
 
 test.describe('Learning panel extras', () => {
+  test('study tabs switch panels, and a mistake links to its argument step', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    const sugya = page.locator('article.sugya').first();
+    await expect(sugya.locator('.sg-overview')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="explain"]')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="steps"]')).toBeHidden();
+    await sugya.getByRole('button', { name: /mistakes/i }).click();
+    await expect(sugya.locator('.sg-panel[data-panel="mistakes"]')).toBeVisible();
+    await expect(sugya.locator('.sg-panel[data-panel="explain"]')).toBeHidden();
+    const link = sugya.locator('.learn-mistake-step button').first();
+    if (await link.count()) {
+      await link.click();
+      await expect(sugya.locator('.sg-panel[data-panel="steps"]')).toBeVisible();
+    }
+    await sugya.getByRole('button', { name: 'Show all' }).click();
+    await expect(sugya.locator('.sg-panel[hidden]')).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+
   test('a held ruling shows no bottom line; the rest of the panel still shows', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.goto(DAF('8b'));
@@ -143,7 +163,7 @@ test.describe('Learning panel extras', () => {
     expect(held.hasRuling).toBe(true);
     await page.goto(DAF(held.daf));
     const sugya = page.locator('#' + held.id);
-    await expect(sugya.locator('.desktop-understanding .learn-panel')).toHaveCount(1);
+    await expect(sugya.locator('.sg-study')).toHaveCount(1);
     await expect(sugya.locator('.learn-ruling')).toHaveCount(0);
     expect(errors).toEqual([]);
   });
@@ -157,7 +177,7 @@ test.describe('Learning panel extras', () => {
     });
     expect(rec).toBeTruthy();
     const sugya = page.locator('#' + rec.id);
-    const panel = sugya.locator('.desktop-understanding .learn-panel');
+    const panel = sugya;
     await expect(panel.locator('.learn-ruling p')).toHaveText(rec.ruling);
     await expect(panel.locator('.learn-mistake')).toHaveCount(rec.mistakes.length);
     await expect(panel.locator('.learn-mistake-wrong').first()).toContainText(rec.mistakes[0].misconception);
@@ -300,10 +320,54 @@ test.describe('Vilna layout', () => {
     expect(errors).toEqual([]);
   });
 
+  test('Vilna page view shows the Tosafot column line for line on the outer margin', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    const norm = (t) => t.replace(/\s+/g, ' ').trim();
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.line, .vp-row').first()).toBeVisible();
+    await page.getByRole('button', { name: 'Vilna page' }).click();
+    for (const daf of ['2a', '3b']) {
+      if (daf !== '2a') await page.goto(DAF(daf));
+      const tos = page.getByTestId('vilna-tosafot');
+      await expect(tos).toBeVisible();
+      const lines = await page.evaluate(async (d) => (await (await fetch(`modules/yoma/assets/tosafot/${d}.json`)).json()).lines, daf);
+      const body = lines.filter(l => !l.catchword);
+      await expect(tos.locator('.vp-tos-row:not([data-catchword])')).toHaveCount(body.length);
+      const shown = await tos.locator('.vp-tos-row:not([data-catchword])').evaluateAll(rows => rows.map(r => r.textContent));
+      expect(shown.map(norm)).toEqual(body.map(l => norm(l.runs.map(r => r[1]).join(''))));
+      // Outer margin: left of the Gemara on amud alef, right of it on amud bet; Rashi is on the other side.
+      await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+      const tb = await tos.boundingBox();
+      const gb = await page.locator('.vp-row[data-vilna-row="6"]').boundingBox();
+      const rb = await page.locator('.vp-rashi').boundingBox();
+      if (daf === '2a') { expect(tb.x + tb.width).toBeLessThanOrEqual(gb.x + 1); expect(rb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); }
+      else { expect(tb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); expect(rb.x + rb.width).toBeLessThanOrEqual(gb.x + 1); }
+      // The first comment opens with its large word and heading.
+      await expect(tos.locator('.vp-tos-row').first().locator('.vp-tos-big')).toHaveCount(1);
+    }
+    // The column can be switched off and the choice persists.
+    await page.getByRole('button', { name: 'Tosafot' }).click();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await page.reload();
+    await expect(page.locator('.vp-row').first()).toBeVisible();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Tosafot' }).click();
+    await expect(page.getByTestId('vilna-tosafot')).toBeVisible();
+    // A page with no Tosafot shows no column and no switch.
+    await page.goto(DAF('28b'));
+    await expect(page.locator('.vp-row').first()).toBeVisible();
+    await expect(page.getByTestId('vilna-tosafot')).toHaveCount(0);
+    await expect(page.getByRole('button', { name: 'Tosafot' })).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+
   test('on amud bet the Rashi column moves to the left margin and wide closing lines span the page', async ({ page }) => {
     await page.goto(DAF('3b'));
     await expect(page.locator('.line').first()).toBeVisible();
     await page.getByRole('button', { name: 'Vilna page' }).click();
+    // Wait until the page has measured its rows and laid itself out.
+    await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+    await expect.poll(async () => { const r = await page.locator('.vp-rashi').boundingBox(); const n = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox(); return r.x + r.width < n.x + 1; }).toBe(true);
     const rashiBox = await page.locator('.vp-rashi').boundingBox();
     const narrow = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
     const wide = await page.locator('.vp-row[data-vilna-row="45"]').boundingBox();
