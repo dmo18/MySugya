@@ -3047,6 +3047,32 @@ html.on-landing, html.on-landing body {
   text-transform: uppercase;
   white-space: nowrap;
 }
+.sugya-unchecked {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  border: 1px solid #b45309;
+  border-radius: 8px;
+  background: rgba(180, 83, 9, 0.08);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.sugya-unchecked-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #b45309;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sugya-unchecked-text { flex: 1 1 240px; }
 .sugya-level--advanced { background: var(--accent); color: var(--bg-card, #fff); }
 .sugya-level--intro { border-style: dashed; }
 .sugya-tags {
