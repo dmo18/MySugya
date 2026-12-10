@@ -2,14 +2,12 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "4b",
+  "daf": "5b",
   "sugyaIds": [
-    "yoma-004b-s01",
-    "yoma-004b-s02",
-    "yoma-004b-s03",
-    "yoma-004b-s04"
+    "yoma-005b-s01",
+    "yoma-005b-s02"
   ],
-  "firstReviewId": "rv3i-first-4b",
+  "firstReviewId": "rv3i-first-5b",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
@@ -21,8 +19,10 @@
     "authorization": "ownerApprovedSegmentPlacement",
     "approval": "D approved both placement fixes on a decision card in the project thread, 2026-12-10 12:10 UTC (Approve both placement fixes).",
     "changes": [
-      "Segment yoma-004b-l27 (Amar Mar, printed lines 27 to 28) moves from topic 2 to topic 3, which is the topic that explains it; topic 2 now ends on line 27."
+      "The segment that opens with amar Abaye begins in the middle of printed line 25, not on line 24: its printed line number changes from 24 to 25 and the display break after amar is removed."
     ],
-    "lineIdRenames": {}
+    "lineIdRenames": {
+      "yoma-005b-l24": "yoma-005b-l25"
+    }
   }
 }
