@@ -22974,7 +22974,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "objection",
             label: "The end of an objection about separating",
-            speaker: "Gemara",
+            speaker: "Abaye (objection continued from 10a)",
             text: "The amud opens with the end of an objection: perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated.",
             sourceRefs: [
               {
@@ -23070,7 +23070,7 @@ const DAF_CONTENT = {
             id: "step-05",
             type: "explanation",
             label: "Sukka's own reason: permanent versus temporary dwelling",
-            speaker: "Gemara",
+            speaker: "Rava",
             text: "Rabbi Yehuda follows his view that a sukka must be a permanent dwelling, and so it is obligated in mezuza. The Rabbis follow their view that a sukka must be a temporary dwelling, and so it is not obligated in mezuza.",
             sourceRefs: [
               {
@@ -23103,7 +23103,7 @@ const DAF_CONTENT = {
             id: "step-06",
             type: "explanation",
             label: "The chamber's own reason: compelled residence and a rabbinic mezuza",
-            speaker: "Gemara",
+            speaker: "Rava",
             text: "The chamber's reason is separate: the Rabbis hold that a dwelling occupied against one's will is called a dwelling. Rabbi Yehuda holds that such a dwelling is not called a dwelling, and that the mezuza was instituted there rabbinically, so that people should not say the High Priest is imprisoned in a prison house.",
             sourceRefs: [
               {
@@ -23134,7 +23134,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-010b-l13",
                 vilnaLine: 17,
-                note: "The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in a prison house'"
+                note: "The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in the house of' (the phrase's last word, ha-asurin, opens line 18)"
               }
             ]
           }
@@ -23273,10 +23273,6 @@ const DAF_CONTENT = {
           {
             misconception: "The baraita's subject matter is already introduced or described on 10b.",
             correction: "10b states only the attribution question and the baraita's first word, 'All'; the baraita's content is not given here."
-          },
-          {
-            misconception: "An anonymous baraita's tanna is left permanently unidentified once the daf ends mid-question.",
-            correction: "The Gemara's question and the baraita's quotation simply continue beyond this daf; nothing here suggests the inquiry is abandoned."
           }
         ],
         relatedSugyot: [],
@@ -23292,12 +23288,12 @@ const DAF_CONTENT = {
             answer: "Only that there is a baraita taught by the Rabbis beginning with the word 'All,' and a question about which tanna holds its view. Nothing else about its content or resolution is stated on 10b."
           },
           {
-            question: "What does line 18 do before it opens the new attribution question?",
-            answer: "It supplies the word completing the previous sugya's phrase, finishing 'a prison house' with 'the prisoners.'"
+            question: "Whose teaching does the Gemara begin to ask about at the end of 10b?",
+            answer: "A baraita introduced by 'tanu rabbanan' ('the Rabbis taught'); only its first word, 'All,' is on 10b."
           }
         ],
         finalRuling: "",
-        difficulty: "intermediate",
+        difficulty: "intro",
         alternateAngles: [],
         topicTags: [
           "baraita",
@@ -23314,12 +23310,12 @@ const DAF_CONTENT = {
         en: "Permanent dwelling; Rabbi Yehuda holds a sukka requires this, which is why it is obligated in mezuza."
       },
       {
-        he: "דִּירָה בְּעַל כָּרְחָהּ",
-        translit: "Dira B'al Korcha",
+        he: "דִּירָה בְּעַל כׇּרְחָהּ",
+        translit: "Dira Be'al Korchah",
         en: "A dwelling occupied against one's will. The Rabbis hold this is called a dwelling; Rabbi Yehuda holds it is not, and that the chamber's mezuza was instituted rabbinically so people should not say the High Priest is imprisoned."
       },
       {
-        he: "תָּנוּ רַבָּנָן",
+        he: "תָּנוּ רַבָּנַן",
         translit: "Tanu Rabbanan",
         en: "'The Rabbis taught': the formula introducing the teaching whose tanna the Gemara asks about at the end of the amud."
       }
