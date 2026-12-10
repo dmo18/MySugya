@@ -74,6 +74,8 @@ Then re-run all validation gates and commit learning_data.js.
 | `scripts/validate_daftext.py` | Daftext provenance from talmud.dev |
 | `scripts/validate_rashi.py` | Rashi layer integrity |
 | `scripts/fetch_talmuddev.py` | Refresh talmud.dev cache |
+| `scripts/fetch_tosafot.py` | Write the Tosafot page-view layer (assets/tosafot) |
+| `scripts/validate_tosafot.py` | Structure gate for the Tosafot layer |
 | `scripts/daftext_align.py` | Embed Vilna line breaks |
 
 ## Archive tools (disaster recovery only)

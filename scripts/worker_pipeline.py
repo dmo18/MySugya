@@ -1938,6 +1938,12 @@ def cmd_scope(opts):
         allowlist_ratchet_inline(mb, m["allowlistPolicy"], errors)
         json_scope_check(mb, changed, m, spec, errors)
         paths = ACTIVE_MODULE["paths"]
+        if m["type"] == "vilna-line-breaks":
+            # Breaks only: prove that no character, label or id changed.
+            r = sh([sys.executable, "scripts/check_line_break_only.py",
+                    "--base", base, "--module", m["module"]])
+            if r.returncode != 0:
+                errors.append("check_line_break_only failed:\n" + (r.stdout + r.stderr)[-1500:])
         if m["type"] == "chapter-table-correction":
             errors.extend(chapter_table_scope_errors(mb, paths.get("sourceStore")))
         if m["type"] == "generated-refresh":

@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
  "type": "rashi-translation-review",
+=======
+ "type": "vilna-line-breaks",
+>>>>>>> origin/main
  "module": "yoma",
  "targets": [
   "2a"
@@ -11,16 +15,23 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
+ "authorizations": [
+  "ownerApprovedLineBreaks"
+ ],
  "maxBatch": null,
  "allowedFiles": [
+<<<<<<< HEAD
   "modules/<module>/assets/learning/<module>/<daf>.learning.json",
+=======
+  "modules/<module>/source_store.js",
+>>>>>>> origin/main
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
+<<<<<<< HEAD
   "docs/reports/data/rashi-translation-quality-inventory.json",
   "docs/reports/data/rashi-step6-batch-*-review-records.json",
   "docs/reports/rashi-pilot-*.md",
@@ -34,11 +45,16 @@
  ],
  "allowedJsonPaths": [
   "rashiTranslations[*].en"
+=======
+  "docs/reports/vilna-line-breaks-*.md",
+  ".worker-manifest.json"
+>>>>>>> origin/main
  ],
  "forbiddenFiles": [
   ".github/workflows/*",
   "scripts/*",
   "modules/yoma/scripts/*.py",
+<<<<<<< HEAD
   "githooks/*"
  ],
  "allowlistPolicy": "not-applicable",
@@ -51,18 +67,46 @@
   "cd modules/yoma && python3 scripts/build_learning_data.py",
   "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
  ],
+=======
+  "githooks/*",
+  "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
+  "modules/yoma/assets/daftexts/*",
+  "modules/yoma/scripts/allowlists/*",
+  "modules/yoma/assets/literal_en/*"
+ ],
+ "allowlistPolicy": "forbidden",
+ "structurePolicy": "forbidden",
+ "requiredValidators": [
+  "check:line-breaks-only",
+  "validate:yoma",
+  "validate:en:yoma",
+  "validate:daftext:yoma",
+  "validate:offline:yoma"
+ ],
+ "generationCommands": [
+  "python3 scripts/vilna_break_audit.py --module yoma --apply",
+  "cd modules/yoma && python3 scripts/build_learning_data.py",
+  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+ ],
+>>>>>>> origin/main
  "buildTestCommands": [
   "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
+  "npm test"
  ],
  "escalationTriggers": [
+<<<<<<< HEAD
   "Hebrew source appears defective",
   "an entry boundary or linkedGemaraLineIds association appears wrong",
   "the correct translation cannot be resolved responsibly (record BLOCKED instead of guessing)",
   "a proposed change fails its own second semantic pass",
   "any gate failure not fixable by correcting the entry's own English"
+=======
+  "a break cannot be confirmed on a scan of the printed page",
+  "the fix would need a vilna_line label, line id, lineRange or any character to change",
+  "a page with a MEASURED assurance record would become stale",
+  "any file outside the allowed set would need to change"
+>>>>>>> origin/main
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
