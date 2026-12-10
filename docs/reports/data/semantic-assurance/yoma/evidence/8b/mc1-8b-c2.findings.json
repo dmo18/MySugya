@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-8b-c2",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: end of the baraita begun on 8a (no difference between the parah priest and the Yom Kippur kohen gadol except): this one's separation is for holiness and his fellow priests touch him, that one's is for purity and they do not touch him. Kman: R. Meir or R. Yosei, for according to R. Chanina Segan HaKohanim there is also this difference (Rashi: this one is sprinkled all seven, that one not). Lines 4-10: R. Yosei b'R. Chanina objects: granted days 1, 2, 3 (perhaps the third of his impurity; Rashi: perhaps he became impure an hour before separating) and days 5, 6, 7 (perhaps the seventh), but why any sprinkling on the fourth? No doubt of a third (Rashi: since separating he has not become impure by a corpse) and none of a seventh (Rashi: then the third was the day before separation, he was not sprinkled then, and a seventh without a third is nothing). Lines 10-14: anonymous Gemara: by your reasoning is there sprinkling all seven? We hold sprinkling is a shvut and does not override Shabbat; so seven apart from Shabbat, and here too seven apart from the fourth. Lines 14-21: Rava: therefore the Yom Kippur kohen gadol, whose matter depends not on us but on the fixing of the month, must be separated on 3 Tishrei, whenever it falls (Rashi: even if his fourth is not Shabbat and two days of sprinkling lapse); the parah priest, whose matter depends on us (Rashi: no fixed time), is separated on the fourth day of the week so that his fourth day falls on Shabbat (Rashi: only one day lost). Lines 21-28: lemma from the Mishnah, to the Chamber of Parhedrin. Baraita, R. Yehuda: was it the Chamber of Parhedrin? was it not the Chamber of Balvati? At first it was called Balvati; since money was given for the priesthood and it was changed every twelve months like the parhedrin who are changed every twelve months, it was called Chamber of Parhedrin. Rashi: parhedrin are the king's officers, balvati means nobles; at first = the days of Shimon HaTzaddik; Second Temple priests paid the Hasmonean kings, were wicked, did not complete their year, each new one tore the chamber down and built a finer one to bear his name. Lines 29-32: tenan hatam: the Sages obligated bakers to separate only terumat maaser and challah (Rashi: bakers buying from an am haaretz; spared bringing up second tithe of demai; a chaver baker who sells at every hour, so they were lenient). Line 31: granted terumah gedolah not, as it was taught; line 32 is only the catchword lefi. Left open: the baraita and the whole discussion of the bakers' Mishnah continue on 9a.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "R. Meir b'R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The objection about the fourth day is raised by R. Yosei b'R. Chanina (lines 4-5). The topic names him R. Meir b'R. Chanina throughout, a sage who does not appear on the page; the page summary has the right name, so the screen also contradicts itself.",
+   "fix": "R. Yosei b'R. Chanina (in every listed field)",
+   "id": "F1"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (reversed term)",
+   "quote": "therefore they were lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לכך החמירו בטהרתו"
+   },
+   "problem": "Rashi says they were stringent (hechmiru) in his purity, so that no one touches him. The English says lenient, the opposite, and contradicts the next line.",
+   "fix": "therefore they were stringent in his purity,",
+   "id": "F2"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "on the third; and a seventh-day sprinkling without a third",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "נמצא החמישי שביעי"
+   },
+   "problem": "The English of entries 13 and 20 is exchanged. Entry 13 (on 'the fifth, perhaps the seventh') carries the English of entry 20 (seventh-day sprinkling without a third), and entry 20 carries the English of entry 13. Each line now states something its Hebrew does not say and both passages read as nonsense.",
+   "fix": "rashi[13].en: 'of impurity, the fifth turns out to be the seventh; and likewise the sixth,'  rashi[20].en: 'on the third; and a seventh-day sprinkling without a third'",
+   "id": "F3"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "he did not become pure through a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא נטמא במת"
+   },
+   "problem": "Rashi says that since separating he did not become impure through a corpse. 'Pure' reverses the word and makes no sense.",
+   "fix": "from the time he separated he did not become impure through a corpse; nor of a seventh",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ונמצא מתחלפת כל שנה"
+   },
+   "problem": "Neither the baraita nor Rashi says anything about an accepted practice in later generations. Rashi only says that the chamber ended up being changed every year. The sentence is an addition with no source on the page.",
+   "fix": "Delete the sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty for a narrative topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לפיכך היו קוראין אותה"
+   },
+   "problem": "The topic is a historical explanation of a name (therefore they called it the Chamber of Parhedrin). There is no halachic ruling on these lines and nothing says the halacha follows anything.",
+   "fix": "Empty string.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; contradicts the Rashi on those lines",
+   "quote": "they were stringent that he need not separate the second tithe of demai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הקילו עליו שאינו צריך"
+   },
+   "problem": "Rashi says they were lenient with the baker (hekilu). 'Stringent' reverses it and contradicts the same topic's argumentFlow[1] and quiz, which say lenient.",
+   "fix": "since he regularly sells at every hour they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the leniency concerns the second tithe of demai, for a chaver baker who sells at every hour.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ובנחתום חבר"
+   },
+   "problem": "That the leniency concerns the second tithe of demai and that the baker is a chaver who sells at every hour is Rashi's explanation (entries 44-49). The Gemara on this amud says none of it, as the same topic's learningBlocker itself points out.",
+   "fix": "Rashi explains that the leniency concerns the second tithe of demai, for a chaver baker who sells at every hour.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הלוקחין תבואה מעם הארץ"
+   },
+   "problem": "This step is Rashi's gloss (its label and text say so), but its speaker is given as the Mishnah. The Mishnah says nothing about an am haaretz, demai, second tithe or a chaver.",
+   "fix": "Rashi",
+   "doubt": true,
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items did the Sages obligate bakers to separate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah names two items, terumat maaser and challah, and the quiz answer itself lists two. \"Three\" is wrong.",
+   "fix": "Which two items did the Sages obligate bakers to separate ...",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "and it turns out that he did not sprinkle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "נמצא שלא הזה"
+   },
+   "problem": "The priest is the one sprinkled upon; \"he did not sprinkle\" reads as if he were the one sprinkling. The topic write-up renders it \"he was not sprinkled\".",
+   "fix": "and it turns out that he was not sprinkled",
+   "doubt": true,
+   "id": "F11"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids pointing to 8a and 9a (yoma-008a-s02, yoma-009a-s01): those pages are not in the packet beyond five context lines, so the ids and the 8a topic content could not be verified.",
+  "Hebrew letters of the page against a printed Vilna, and the Sefaria English beyond agreement with the Hebrew shown."
+ ]
+}

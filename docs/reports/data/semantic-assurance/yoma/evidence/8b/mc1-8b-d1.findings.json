@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-8b-d1",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: end of the baraita begun on 8a: the Yom Kippur kohen gadol's separation is for holiness and his fellow priests touch him; the parah priest's is for purity and they do not touch him (Rashi 1-5: holiness = entering the camp of the Shekhinah, awe; purity = stringency because they make him impure and immerse him that day against the Sadducees). Lines 3-4: anonymous Gemara: whose view? R. Meir or R. Yosei, for according to R. Chanina Segan HaKohanim there is another difference (Rashi 5-7: one is sprinkled all seven, the other not). Lines 4-10: R. Yosei b'R. Chanina objects (matkif): days 1,2,3 perhaps the third; days 5,6,7 perhaps the seventh; but the fourth, why sprinkle at all - no doubt of third nor of seventh (Rashi 8-21: perhaps he became impure an hour before separation; after separating no corpse impurity; a seventh without a third is nothing). Lines 10-14: anonymous reply: by your reasoning is there sprinkling all seven? Sprinkling is a shvut and does not override Shabbat; so seven apart from Shabbat, and here too seven apart from the fourth. Lines 14-21: Rava: therefore the kohen gadol, whose matter depends on the fixing of the month, is separated on 3 Tishrei whenever it falls (Rashi 22-24: even if his fourth is not Shabbat and sprinkling lapses two days); the parah priest, which depends on us (Rashi: no fixed time), is separated on Wednesday so his fourth falls on Shabbat (Rashi 25-27: sprinklings interrupted only one day). Lines 21-28: Mishnah lemma 'to the Chamber of Parhedrin'; baraita, R. Yehuda: was it Parhedrin? It was Balvati. At first called Balvati; since money was given for the priesthood and they changed it every twelve months like the parhedrin, it was called Parhedrin (Rashi 27-43: king's officers; nobles; days of Shimon HaTzaddik; Second Temple priests paid the Hasmonean kings, were wicked, did not complete their year; each new one rebuilt the chamber). Lines 29-31: tenan hatam (Mishnah): the Sages obligated bakers only in terumat maaser and challah (Rashi 43-49: chaver baker buying from an am haaretz, lenient regarding second tithe of demai). Gemara: granted not terumah gedolah, as it was taught - the baraita itself begins on 9a. Line 32 'lefi' and Rashi 50 'lefi' are catchwords. Nothing is resolved in the third unit on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three separated priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שזה פרישתו לקדושה"
+   },
+   "problem": "The teaching contrasts two priests only (this one / that one: the Yom Kippur kohen gadol and the priest who burns the parah). \"Three priests\" appears in oneLine, whats (\"Rava distinguishes the three priests\") and reasoningPattern.notes, and contradicts the page and the summary (\"two separated priests\").",
+   "fix": "Replace \"three\" with \"two\" in all three fields (\"the two separated priests\", \"Rava distinguishes the two priests\")."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei b'R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "כמאן או ר\"מ או רבי יוסי"
+   },
+   "problem": "The identification \"kman - either R. Meir or R. Yosei\" is the anonymous Gemara. R. Yosei b'R. Chanina only enters afterwards with \"matkif lah\" (lines 4-5).",
+   "fix": "speaker: \"Gemara\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so his sprinkling lapses for three days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ונמצאת הזאתו בטלה שני"
+   },
+   "problem": "Rashi says the kohen gadol's sprinkling is void for two days (the fourth day and Shabbat), not three. Repeated as \"void for three days\" in step-05 and \"can lose three days of sprinkling\" in learningBlocker; also contradicts the Rashi helper English (\"void for two days\").",
+   "fix": "Use \"two days\" in all three fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מפרשינן ליה ברביעי בשבת"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later codification.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled where the page decides nothing",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+   },
+   "problem": "The topic is a historical explanation of a name in a baraita; its lines state no halachic decision, and \"the halacha follows\" is not on the page.",
+   "fix": "finalRuling: \"\" (empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "What does the baraita require of bakers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "תנן התם הנחתומין"
+   },
+   "problem": "The bakers' rule is introduced with \"tenan hatam\", a Mishnah, as every other field of the topic says. The baraita on this page is only the one about to be cited (detanya) for terumah gedolah.",
+   "fix": "\"What does the Mishnah require of bakers, and what does Rashi say their leniency is?\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "They were not exempt to bring up the second tithe of demai to Jerusalem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לא חייבו עליהן להעלות מעשר שני"
+   },
+   "problem": "Rashi says they were NOT OBLIGATED to bring up the second tithe of demai; \"not exempt\" says the opposite and contradicts the end of the same step and the shortSummary.",
+   "fix": "\"They were not obligated to bring up the second tithe of demai to Jerusalem, only terumat maaser ... and challah\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so they were stringent that he need not separate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הקילו עליו שאינו צריך"
+   },
+   "problem": "Rashi says they were lenient with him (hekilu), not stringent; the answer also contradicts its own question (\"why were the bakers treated leniently\").",
+   "fix": "\"so they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of the Hebrew",
+   "quote": "they were stringent with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הקילו עליו שאינו צריך"
+   },
+   "problem": "The Hebrew is hekilu alav, \"they were lenient with him\".",
+   "fix": "\"and since he is accustomed to sell at every hour they were lenient with him, that he need not\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "'Granted' - on the first day they sprinkle upon him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     8
+    ],
+    "quote": "ויהא נבדל מכל קלות ראש"
+   },
+   "problem": "The English of entries 2 and 8 is exchanged. Entry 2 (ויהא נבדל מכל קלות ראש ...) carries the translation of entry 8 (בשלמא. יום ראשון מזין עליו), and entry 8 carries \"and that he be set apart from all frivolity, for awe falls upon him through his separation from people\", which translates entry 2.",
+   "fix": "rashi[2].en: \"and that he be set apart from all frivolity, for awe falls upon him through his separation from people.\" rashi[8].en: \"'Granted' - on the first day they sprinkle upon him,\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "his separation he became pure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פרישתו נטמא"
+   },
+   "problem": "Rashi: perhaps an hour before his separation he became IMPURE (nitma). \"Became pure\" reverses it and makes the reasoning senseless.",
+   "fix": "\"his separation he became impure. 'The fifth, perhaps the seventh' -\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S2",
+   "rule": "P1 catchword",
+   "quote": "'Because' - the comment breaks off here at the end of the amud and continues on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לעלות לירושלים"
+   },
+   "problem": "Entry 50 is only the catchword (first word of the next amud's Rashi, \"lefi sheshalach\"). The previous Rashi entry 49 ends with a closing colon, so no comment breaks off here.",
+   "fix": "Mark it as the printed catchword only, e.g. \"[Catchword: the first word of the next amud.]\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].argumentFlow[2].sourceRefs[1].note",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].display.title"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword (minor wording)",
+   "quote": "The amud ends after the first word of a cited baraita ('lefi')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בשלמא תרומה גדולה לא דתניא"
+   },
+   "problem": "Line 32 (\"lefi\") is the printed catchword; the Gemara text of the amud ends with \"detanya\" on line 31 and the baraita begins on 9a. The write-up treats the catchword as a first word quoted on this page. It states no next-amud content, so I rate it S3 (between S2 and S3, lower chosen).",
+   "fix": "Say that the amud ends with \"as it was taught\" and the baraita itself begins on the next amud (the printed \"lefi\" is the catchword)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids pointing to other amudim (yoma-008a-s02, yoma-009a-s01): the target topics are not in the packet.",
+  "The Hebrew letters themselves against a printed Vilna, and whether Rashi line breaks match the print.",
+  "sugyot[0].finalRuling and sugyot[2].finalRuling restate Rava's 'hilkakh' practice and the Mishnah's rule, which the topic's own lines state; I did not treat them as P3 findings, the lead may judge otherwise.",
+  "segmentEn: Sefaria's interpolated explanations (e.g. Shimon HaTzaddik, renovation) follow Rashi on the page; no finding filed."
+ ]
+}

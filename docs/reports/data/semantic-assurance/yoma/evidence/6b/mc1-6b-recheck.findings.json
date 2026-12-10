@@ -1,0 +1,156 @@
+{
+ "reviewId": "mc1-6b-recheck",
+ "daf": "6b",
+ "pageReading": "L1: end of the challenge carried from 6a ('ela lav litvilatan'), rejected: no, the comparison is about their tumah, and the baraita was needed for its sefa (L1-4): a bo'el niddah is more severe in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids. Rashi: even ten mattresses, whereas a tamei met defiles only by contact; light = food and drink only, not people and vessels, derived from Lev 15. L4-7: ta shema, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah, tamei met immerse by day; niddah and yoledet at night; teyuvta (the page does not name whose view is refuted). L7-8: question: before separating him from the tumah of his house, separate him from tumat hamet (Rashi: others come and go, lest someone die by him). L9-11: Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: zot omeret, tumat hamet hutra in the tzibbur (Rashi: ish nidche ve'ein tzibbur nidchin; on Yom Kippur all is communal offering, and even his own offering overrides tumah as its time is fixed and his offering depends on him). L11-14 (first word): Ravina: even if dechuya, tumat hamet is not common, tumah of his house is common (Rashi on dechuya: permitted with difficulty, whatever can be sought is sought). L14-16: itmar, Rav Nachman hutra, Rav Sheshet dechuya. L16-20: where that beit av (Rashi: the one serving that day) has impure and pure, all agree pure serve and impure do not; they differ on seeking and bringing pure from another beit av. L20-22: Rav Nachman heter, we do not seek; Rav Sheshet dechuya, we seek. L22-23: ika de'amri: even with pure and impure in that beit av Rav Nachman disagrees and says the impure also serve; sentence unfinished. L24: catchword 'dechol'. Nothing is decided on the page. I found no speaker, number, direction or layer error in the write-up, and no misplaced Rashi line.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S3",
+   "rule": "P7: unbracketed clarifying words added to the Rashi line",
+   "quote": "if pure priests are available,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דכולי עלמא טהורין עבדי תמידים"
+   },
+   "problem": "The printed line says only that according to everyone the pure perform the tamid offerings; the condition 'if pure priests are available' is not in the line (it is the Gemara's case, so it is correct, but it is unbracketed).",
+   "fix": "day: according to everyone the pure [priests] perform the daily offerings"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; same-screen consistency of a term",
+   "quote": "'In that priestly division'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בההוא בית אב"
+   },
+   "problem": "Beit av is rendered 'priestly division', which suggests the mishmar (watch); the write-up and glossary call it a priestly family group and the shown Gemara English says patrilineal family.",
+   "fix": "'In that beit av [priestly family]' - the one serving on that particular"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S3",
+   "rule": "P7: unbracketed clarifying word in a quoted lemma",
+   "quote": "'It is only overridden for the community'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דחויה היא בציבור"
+   },
+   "problem": "The lemma has no word for 'only'; it is a correct gloss but sits unbracketed inside the quotation of the Gemara's words.",
+   "fix": "'It is [only] overridden in the community' - even"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi grounds hutra in the verse wording 'a man is pushed aside, but the community is not pushed aside'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "כדכתיב איש נדחה"
+   },
+   "problem": "The quoted sentence is not the wording of a verse. Rashi cites the verse word 'a man' and gives the inference from it (an individual is deferred, the community is not). Calling the whole sentence 'verse wording' is loose; sugyot[0] phrases it more carefully.",
+   "fix": "Rashi grounds hutra in the verse's word 'a man': an individual is pushed aside, but the community is not."
+  },
+  {
+   "id": "F5",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P11 line range edges: shared line when the break falls mid line",
+   "quote": "\"endVilnaLine\": 13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "שכיחא איתמר"
+   },
+   "problem": "Ravina's last word (shechicha) stands at the start of Vilna line 14, before itmar. Topic 1 ends at 13 although its final word is on 14; P11 allows the two topics to share line 14. No whole line is misowned, so at most a minor edge issue (may be the tool's convention).",
+   "fix": "sugyot[0].lineRange.endVilnaLine = 14 (shared with sugyot[1], which starts at 14), if the range convention permits."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P4: takeaway type fits loosely",
+   "quote": "open_question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבינא אמר אפילו"
+   },
+   "problem": "The topic ends with two answers standing side by side (Rav Tachlifa, Ravina), not with a question left open; 'open_question' fits loosely. It does not claim a resolution, so not S2.",
+   "fix": "Use a type meaning 'two explanations / dispute not decided' if the schema has one; otherwise leave."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P7: unbracketed adjustment of the printed word",
+   "quote": "his bedding is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ואנא ידענא דמשכבה"
+   },
+   "problem": "The printed line reads a feminine suffix (literally 'her bedding'); the English silently renders 'his bedding' (the bo'el niddah's), which is what the argument requires, and adds 'on my own'. Correct in sense but an unmarked departure from the printed word.",
+   "fix": "about it, and I would have known that [his] bedding is"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 112,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "conceptRefs ids (for example 'teyvuta', which looks like a misspelling of teyuvta, and 'hutrah-dchuya-practical') and requiresUnderstanding 'yoma-006a-s03': the registry and the 6a topic list are not in the packet, so I could not check that they resolve.",
+  "segments[yoma-006b-l04].en says the teyuvta is of Rav Shimi from Neharde'a: that name is not on this amud or in the five context lines, so it cannot be checked here (owner layer; the write-up correctly does not name whose view is refuted).",
+  "The two 'Background only (previous amud)' prerequisiteKnowledge items of sugyot[0] rest on 6a; only its last five lines are in the packet. They are allowed by P9 since the topic starts at line 1.",
+  "Hebrew letters against a printed Vilna, and Rashi's verse references, were not checked (outside the standard and the packet)."
+ ]
+}

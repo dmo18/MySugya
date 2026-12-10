@@ -118,7 +118,7 @@ This section governs learning-enrichment meaning. It is separate from source pro
 
 ### Non-negotiable semantic invariant
 
-A record is semantically trusted only when the live registry computes it as `CERTIFIED`. The stored label is insufficient by itself. Certification requires both the exact live `sourceFingerprint` and `semanticFingerprint`, a source-first first pass, and an independent source-first second pass with a different review id and `CONFIRMED` verdict.
+A record is semantically trusted only when the live registry computes it as `CERTIFIED` and its page has a `MEASURED` assurance record (next section). The stored label is insufficient by itself. Certification requires both the exact live `sourceFingerprint` and `semanticFingerprint`, a source-first first pass, and an independent source-first second pass with a different review id and `CONFIRMED` verdict.
 
 Certificates issued by a run the owner does not trust (see `scripts/semantic_trust_policy.json`; for Yoma only `rv3` and, from 2026-12-10, measured-certification `mc1` review ids are trusted) compute as `CERTIFIED_LEGACY_UNTRUSTED`, never as `CERTIFIED`, and need a fresh source-first review.
 
@@ -133,7 +133,10 @@ Missing records are `UNCERTIFIED`. A changed source, boundary, line map, Sefaria
 - Never stop at the first reviewer who says "clean", and never count a review of an earlier version of the text.
 - Blind reviewers get only their packet, the standard and `docs/certification-reviewer-brief.md`.
 - Never tell the owner a page is perfect, error free or fully verified. Quote the measured numbers from the record and say what was not checked.
-- `npm run lint:content:yoma` holds the regression lints for defect classes already fixed. New hits fail; never add to its baseline.
+- Assurance records are assembled by `python3 scripts/measured_cert.py record` from the evidence files kept beside them (reviewer findings, seed keys, the lead's written rulings, the ledger). Never type a number into a record. `npm run measured:status` shows both systems side by side; `npm run measured:validate` fails on an invalid or incomplete record and when more than one page carries `mc1` certificates without a `MEASURED` record.
+- Stop rule: at most four versions of one page go to reviewers (the page as found and three repaired candidates). After that the page is held for the owner with its open findings. This replaces every older round limit.
+- A logged S3 on a measured page is not fixed alone, because any edit needs the full measurement again. Fix logged S3s when the page is opened for another reason, all in one pass.
+- `npm run lint:content:yoma` holds the regression lints for defect classes already fixed. New hits fail; never add to its baseline (CI compares the baseline with the base branch and fails if it grew).
 
 ### Current Yoma bootstrap state
 
@@ -176,7 +179,7 @@ Do not write or accept a semantic completion claim until:
 python3 scripts/validate_semantic_certification.py --module yoma --strict
 ```
 
-passes 492/492 at the exact candidate commit, all existing Rashi/source/schema/build/browser gates also pass, and no `BLOCKED` record exists. Only then may `strictMode` be set to true and Yoma be described as semantically frozen.
+passes 492/492 at the exact candidate commit, `python3 scripts/measured_cert.py validate --module yoma --strict` shows every page `MEASURED` with none stale or missing, all existing Rashi/source/schema/build/browser gates also pass, and no `BLOCKED` record exists. Only then may `strictMode` be set to true and Yoma be described as semantically frozen.
 
 ---
 
@@ -492,7 +495,7 @@ Follow this pipeline. Replace Yoma/yoma with the new masechta throughout. For th
 A masechta may be declared frozen only when:
 
 - 100% daf coverage and all structural, source, schema, generated-data, build, browser, and Rashi gates pass.
-- Strict semantic certification passes for 100% of sugyot at the exact candidate commit.
+- Strict semantic certification passes for 100% of sugyot at the exact candidate commit, and every page has a `MEASURED` assurance record (`measured_cert.py validate --strict`).
 - Every shared daf summary and every sugya boundary has been covered by the whole-daf source-first campaign.
 - No fabricated `argumentFlow`, quiz stubs, misconception stubs, or Rashi stub translations remain.
 - No semantic `BLOCKED`, `STALE`, `UNCERTIFIED`, or `REPAIR_REQUIRED` record remains.
