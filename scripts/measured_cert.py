@@ -158,6 +158,7 @@ def build_packet(module: str, daf: str) -> Dict[str, Any]:
         "context": {
             "previousAmud": prev_daf,
             "previousAmudLastLines": (raw_daf(module, prev_daf).get("lines") or [])[-5:] if prev_daf else [],
+            "previousAmudLines": [{"n": i + 1, "he": t} for i, t in enumerate(raw_daf(module, prev_daf).get("lines") or [])] if prev_daf else [],
             "nextAmud": next_daf,
             "nextAmudFirstLines": (raw_daf(module, next_daf).get("lines") or [])[:5] if next_daf else [],
             "nextAmudFirstRashiLines": (raw_daf(module, next_daf).get("rashi") or [])[:3] if next_daf else [],
@@ -203,9 +204,10 @@ def heb_norm(text: str) -> str:
 def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
     """Return None when the quoted Hebrew really is on the cited lines.
 
-    `hebrew` is {src: "g"|"r"|"s", lines: [a, b] | n, quote: "..."} where g
-    cites Vilna Gemara line numbers, r cites Rashi entry numbers and s cites
-    a pointed segment by id (lines: "<segment id>"). The quote must be a run
+    `hebrew` is {src: "g"|"r"|"s"|"p", lines: [a, b] | n, quote: "..."} where g
+    cites Vilna Gemara line numbers, r cites Rashi entry numbers, s cites
+    a pointed segment by id (lines: "<segment id>") and p cites Vilna line
+    numbers of the previous amud (background items only). The quote must be a run
     of at least two Hebrew words (one is enough when the word has four or
     more letters) found on those lines after stripping vowels and punctuation.
     """
@@ -225,17 +227,18 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
         if seg is None:
             return f"unknown segment id {lines!r}"
         hay = heb_norm(seg["he"])
-    elif src in ("g", "r"):
+    elif src in ("g", "r", "p"):
         if isinstance(lines, int):
             lines = [lines, lines]
         if not (isinstance(lines, list) and len(lines) == 2 and all(isinstance(x, int) for x in lines) and 1 <= lines[0] <= lines[1]):
             return "hebrew.lines must be a line number or [first, last]"
-        pool = packet["vilnaLines"] if src == "g" else packet["rashi"]
+        pool = {"g": packet["vilnaLines"], "r": packet["rashi"],
+                "p": (packet.get("context") or {}).get("previousAmudLines") or []}[src]
         if lines[1] > len(pool):
             return f"hebrew.lines {lines} is past the end of the page ({len(pool)} lines)"
         hay = heb_norm(" ".join(x["he"] or "" for x in pool[lines[0] - 1: lines[1]]))
     else:
-        return "hebrew.src must be g (Gemara Vilna lines), r (Rashi entries) or s (segment id)"
+        return "hebrew.src must be g (Gemara Vilna lines), r (Rashi entries), s (segment id) or p (previous amud Vilna lines)"
     if q not in hay:
         return f"quoted Hebrew is not on the cited lines ({src} {lines})"
     return None
@@ -515,18 +518,58 @@ def _topic_rows(module: str, daf: str):
     return rows
 
 
+def _value_at(root: Any, path: str) -> Any:
+    """Resolve an enumerate_semantic_paths path (list items by id or index)."""
+    cur = root
+    for tok in re.findall(r"[^.\[\]]+", path):
+        if isinstance(cur, list):
+            hit = next((x for x in cur if isinstance(x, dict) and x.get("id") == tok), None)
+            cur = hit if hit is not None else cur[int(tok)]
+        else:
+            cur = cur[tok]
+    return cur
+
+
 def ledger_template(module: str, daf: str) -> Dict[str, Any]:
     out = {"module": module, "daf": daf, "candidateFingerprint": candidate_fingerprint(module, daf), "topics": []}
     for sid, doc, sugya in _topic_rows(module, daf):
         entries = []
         for path, cls in enumerate_semantic_paths(module, doc, sugya):
-            if cls == "STRUCTURAL":
+            if cls == "STRUCTURAL" or (path.startswith("dafLevel.") and out["topics"]):
+                # Page-level fields are entered once, under the first topic.
                 continue
-            entries.append({"path": path, "class": cls, "claims": [], "importsNextDafConclusion": False, "note": ""})
+            root = {k: v for k, v in doc.items() if k != "sugyot"} if path.startswith("dafLevel.") else sugya
+            try:
+                value = _value_at(root, path[len("dafLevel."):] if path.startswith("dafLevel.") else path)
+            except (KeyError, IndexError, ValueError, TypeError):
+                value = None
+            entries.append({"path": path, "class": cls, "value": value, "claims": [], "importsNextDafConclusion": False, "note": ""})
         out["topics"].append({"sugyaId": sid, "lineRange": sugya.get("lineRange"), "dafEndState": "", "continuity": None,
                               "staleContentSweep": [{"category": c, "found": False, "note": ""} for c in STALE_SWEEP_CATEGORIES],
                               "entries": entries})
     return out
+
+
+PREVIOUS_AMUD_PATH = re.compile(r"^(prerequisiteKnowledge|requiresUnderstanding|relatedSugyot)\b|^argumentFlow\[[^\]]*\]\.speaker$")
+
+
+def ledger_rulings(ledger: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Defects the ledger auditor recorded, with the lead's ruling on each."""
+    out = []
+    for t in ledger.get("topics") or []:
+        for e in t.get("entries") or []:
+            if isinstance(e, dict) and e.get("defect"):
+                out.append({"sugyaId": t.get("sugyaId"), "path": e.get("path"), "defect": e["defect"], "leadRuling": e.get("leadRuling")})
+    return out
+
+
+def _shared_entries(ledger: Dict[str, Any]) -> Dict[str, Any]:
+    """Page-level (dafLevel.) entries are written once, under the first topic."""
+    topics = [t for t in ledger.get("topics") or [] if isinstance(t, dict)]
+    if not topics:
+        return {}
+    return {e.get("path"): e for e in topics[0].get("entries") or []
+            if isinstance(e, dict) and str(e.get("path", "")).startswith("dafLevel.")}
 
 
 def _rashi_start_lines(packet: Dict[str, Any], n_first: int, n_last: int) -> List[int]:
@@ -556,7 +599,8 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
             continue
         lr = sugya.get("lineRange") or {}
         lo, hi = lr.get("startVilnaLine"), lr.get("endVilnaLine")
-        entries = {e.get("path"): e for e in topic.get("entries") or [] if isinstance(e, dict)}
+        entries = dict(_shared_entries(ledger))
+        entries.update({e.get("path"): e for e in topic.get("entries") or [] if isinstance(e, dict)})
         for path, cls in enumerate_semantic_paths(module, doc, sugya):
             if cls == "STRUCTURAL":
                 continue
@@ -568,8 +612,11 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
             if not isinstance(e.get("importsNextDafConclusion"), bool) or e["importsNextDafConclusion"]:
                 problems.append(f"{where}: importsNextDafConclusion must be false to certify")
             if e.get("defect"):
-                problems.append(f"{where}: ledger records a defect ({e['defect']}); repair before certifying")
-                continue
+                ruling = e.get("leadRuling")
+                if not (isinstance(ruling, dict) and ruling.get("severity") in ("S3", "NONE")
+                        and isinstance(ruling.get("ruling"), str) and len(ruling["ruling"].strip()) >= 20):
+                    problems.append(f"{where}: ledger records a defect ({e['defect']}); it needs a repair, or a lead ruling of S3 or NONE with its reason")
+                    continue
             if cls == "METADATA":
                 if not (isinstance(e.get("note"), str) and len(e["note"].strip()) >= 12):
                     problems.append(f"{where}: metadata entry needs a specific note")
@@ -589,6 +636,10 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                 hb = c["hebrew"]
                 if isinstance(hb.get("lines"), list) and len(hb["lines"]) == 1:
                     hb["lines"] = hb["lines"][0]
+                if hb["src"] == "p":
+                    if not PREVIOUS_AMUD_PATH.search(path):
+                        problems.append(f"{where} claim {i}: only background and related-topic fields may rest on the previous amud")
+                    continue
                 if path.startswith("dafLevel.") or hb["src"] == "s":
                     continue
                 if hb["src"] == "g":
@@ -613,7 +664,8 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
         topic = by_id[sid]
         lr = sugya["lineRange"]
         lo, hi = lr["startVilnaLine"], lr["endVilnaLine"]
-        entries = {e["path"]: e for e in topic["entries"]}
+        entries = dict(_shared_entries(ledger))
+        entries.update({e["path"]: e for e in topic["entries"]})
         inventory, sweep = [], []
         for path, cls in enumerate_semantic_paths(module, doc, sugya):
             if cls == "STRUCTURAL":
@@ -628,8 +680,9 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                 spans, quotes, cross = [], [], False
                 for c in e["claims"]:
                     hb = c["hebrew"]
-                    if c.get("previousAmudContext"):
+                    if c.get("previousAmudContext") or hb["src"] == "p":
                         cross = True
+                    if hb["src"] == "p":
                         a, b = _span(hb["lines"])
                         spans.append({"daf": packet["context"]["previousAmud"], "startVilnaLine": a, "endVilnaLine": b})
                         continue

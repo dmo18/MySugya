@@ -126,8 +126,10 @@ added here in the same pull request, and applies to all later pages.
 - **P5 Entailed inference.** Something that follows logically but is not
   stated: S3 when worded as the write-up's inference, S2 when put in the
   mouth of the Gemara or a named speaker.
-- **P6 Transliteration.** A transliteration that changes the grammatical form
-  or the word (active for passive, one name for another) is S1. Spelling
+- **P6 Transliteration.** A transliteration that changes the meaning through
+  its grammatical form or its word (active for passive, one name for
+  another) is S1. A variant form with the same sense (mishmar for the
+  printed mishmeret, an absolute form for a construct) is S3. Spelling
   style is not a finding. Reviewers must read quoted words in the pointed
   segment text, not only in the unpointed Vilna line.
 - **P7 Rashi helper English.** It translates what that printed line says.
@@ -146,7 +148,9 @@ added here in the same pull request, and applies to all later pages.
   wrong and files the finding on that layer.
 - **P11 Line range edges.** Two neighbouring topics may share one Vilna line
   when the break falls mid line. A topic that owns a whole line with none of
-  its words on it is S2.
+  its words on it is S2. A topic whose last word or two stand at the head of
+  the next topic's first line, without the range declaring the shared line,
+  is S3: a coordinate point, not a claim that rests outside the range.
 
 ## The process for one amud
 
@@ -162,17 +166,21 @@ added here in the same pull request, and applies to all later pages.
    other finding against the Hebrew.
 4. **Repair** every confirmed S1 and S2 in one pass, with the cheap S3s.
 5. **Confirmation, two fresh blind reviewers** on the repaired page, new
-   planted errors, new contexts. One of them also writes the claim ledger.
+   planted errors, new contexts. A separate auditor with a clean, unseeded
+   packet writes the claim ledger (`docs/certification-ledger-brief.md`).
    Certification needs **two clean, valid reviews of the exact final page**.
    A confirmed S1 or S2 means repair and two new reviewers. The count never
    carries over an edit.
 6. **Claim ledger.** For every authored field the ledger lists its claims,
    each with the Hebrew words that support it and the line they stand on.
    `measured_cert.py ledger-check` verifies every quote is really on that
-   line and inside the topic's range. The schema-2.0 final audit is derived
+   line and inside the topic's range. Background items may quote the previous
+   amud by its own line numbers. A defect the ledger auditor records fails
+   the check until it is repaired or the lead rules it S3 or not a defect,
+   with the reason kept in the ledger. The schema-2.0 final audit is derived
    from the checked ledger, so it can no longer be filled with a stock note.
 7. **Record.** The assurance record goes to
-   `docs/reports/data/assurance/<module>/<daf>.json` with the measured
+   `docs/reports/data/semantic-assurance/<module>/<daf>.json` with the measured
    numbers. `measured_cert.py validate` recomputes its state from the live
    page: `MEASURED`, `STALE` (a covered layer changed), `INCOMPLETE` or
    `INVALID`.

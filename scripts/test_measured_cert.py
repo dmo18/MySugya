@@ -61,6 +61,12 @@ def test_hebrew() -> None:
     check(mc.verify_hebrew(p, {"src": "g", "lines": 1, "quote": "רב"}) is not None, "too-short quote is refused")
     check(mc.verify_hebrew(p, {"src": "g", "lines": 9, "quote": "רב נחמן"}) is not None, "line past the end is refused")
     check(mc.verify_hebrew(p, "see line 1") is not None, "free-text evidence is refused")
+    check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "רב נחמן"}) is not None, "previous-amud quote is refused when the packet has no such line")
+    p["context"] = {"previousAmudLines": [{"n": 1, "he": "תנו רבנן מפרישין כהן גדול"}]}
+    check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "מפרישין כהן גדול"}) is None, "previous-amud quote by its own line number")
+    check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "רב נחמן"}) is not None, "this amud's words are not on the previous amud")
+    check(mc.PREVIOUS_AMUD_PATH.search("prerequisiteKnowledge[0]") is not None and mc.PREVIOUS_AMUD_PATH.search("display.whats") is None,
+          "only background fields may rest on the previous amud")
 
 
 def test_seeds() -> None:
