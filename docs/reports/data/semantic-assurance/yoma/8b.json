@@ -1,0 +1,163 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "8b",
+ "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
+ "layerFingerprints": {
+  "writeup": "e4e2cac3b80a9969b779760af318d2c3d29fad8dd57d757a3dde290cd90496ad",
+  "rashiEn": "5b5f8703281310953c0c5a72502dae74f330fd6c696aa97007e1e3be222a6656",
+  "rashiLink": "a660fb846e6678124174f508f6b2d73f3abe5497b75b1fc3e2f9cf827b286fa9",
+  "segmentEn": "3b732ffe8b9b29053e7c5ab61849cba11f463b4dbb4b646bc3784bf357b3db13",
+  "layout": "df83774a8a72b7d49cda7be648c4efccea2905193db5608e83837e90d25ee848",
+  "rashiHe": "4c9b1886c8eaa9bb2e7222d7096affe8dcdb2b35dc7b19e3e21fb49826586db2"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-8b-d1",
+   "contextId": "isolated-agent-folder-mc1-8b-d1",
+   "role": "discovery",
+   "candidateFingerprint": "4a9239bd2d7355a0dbdf244b3033afa7da8af199544300f0bfe899f4effcd286",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "3fabc8c4560b5fbdc42ee3a506ba5b654df5af51e9176872cf5ce641b769caca",
+    "key": "eda52ab6de8df8fd3d72eb87456aa7cc9560cc0edbd2f3a459c62cff13f7f4a9"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-d2",
+   "contextId": "isolated-agent-folder-mc1-8b-d2",
+   "role": "discovery",
+   "candidateFingerprint": "4a9239bd2d7355a0dbdf244b3033afa7da8af199544300f0bfe899f4effcd286",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "e7e28d506eb335b2657836acc5f84bae297dd9a1f145536c6e8e84df04c6c408",
+    "key": "290bbb4b25332c632b739c4a9c59210b594e672979c2b2e5e2ee309bc0d6fed5"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-c1",
+   "contextId": "agent-ad48b25046e295632",
+   "role": "confirmation",
+   "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "e4b8c45c0f085a99694c9155550a50ec97c54bcf78d28130faddaa73e1991aa2",
+    "key": "60d2c5ebce3c59728f55697c2335fa939cf9231a82a7c096a11525076252a29e"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-c2",
+   "contextId": "agent-a877f30ee9b709f1d",
+   "role": "confirmation",
+   "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "5dddd84cc15b211673f389307ce3e4b6d3b53802c1cb277a935889339ec3d7da",
+    "key": "c6c5b7f5b66602f2d313fb6511a0ee328fb2e26d480c23b5233014ae3b413f5a"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-ledger",
+   "contextId": "agent-aaed6b6849e603bc6",
+   "role": "ledger",
+   "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "158ebdb6a7ac7e207af477cce282794a9602620bc027caf0df9f179c339f953e"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 529,
+   "ledgerCheck": "PASS"
+  },
+  {
+   "reviewId": "mc1-8b-recheck",
+   "contextId": "agent-aaf881c23b785a149",
+   "role": "blind-recheck",
+   "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+   },
+   "evidence": {
+    "findings": "721c67feea2c2164749bf354bd7246716c6a39ccfe30c658e4aeb884276a099d"
+   }
+  }
+ ],
+ "adjudicationSha256": "05da970d1665770fc854381ffaaf90c1f3eb410bf0e24b4bf4996f7b74cfe105",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 7
+ },
+ "leadFindingsBeforeRepair": [
+  {
+   "severity": "S2",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "problem": "A bottom line was filled in on a topic that is cut off and unresolved. Both discovery reviewers missed it; the independent audit and the new ruling-on-unresolved lint found it. Emptied; precedent P3 written.",
+   "foundBy": "independent audit, content lint"
+  },
+  {
+   "severity": "S2",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "problem": "Helper English said 'went back to calling' where Rashi does not say that. Both discovery reviewers missed it; the independent audit found it. Repaired.",
+   "foundBy": "independent audit"
+  }
+ ],
+ "ownerLayerFlags": [],
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ]
+}
