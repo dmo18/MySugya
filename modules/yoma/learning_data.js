@@ -842,7 +842,7 @@ const DAF_CONTENT = {
   "2a": {
     canonicalRef: "Yoma 2a",
     daf: "2a",
-    summary: "Tractate Yoma opens with the Mishnah's rule that seven days before Yom Kippur the Kohen Gadol is separated from his home to the Chamber of Parhedrin, and another kohen is prepared in case he becomes disqualified; Rabbi Yehuda wants another wife prepared too, lest his wife die, since 'his house' in the verse means his wife, but the Sages answer that if so there is no end to the matter. The Gemara cites a parallel Mishnah taught elsewhere: the kohen who burns the parah adumah is likewise separated seven days beforehand, to the chamber facing the Bira to the northeast, called the Chamber of the Stone House; the Gemara explains the name: all the parah's acts were done with dung, stone, and earth vessels. The reason for those vessels is that a tevul yom is fit for the parah (they would make the kohen tamei and immerse him, to refute the Sadducees who required sunset), so the Sages required vessels that cannot become impure, so that people would not treat the parah lightly. The chamber is in the northeast as a distinguishing sign: the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting. Rabbi Yochanan explains 'Bira' as a specific place on the Temple Mount, and Reish Lakish as the whole Temple. Finally, Rabbi Yochanan derives both separations from the verse 'as was done this day, the Lord commanded to do, to atone for you' (which Rashi places at the milu'im, the inauguration): 'to do' is the parah and 'to atone' is Yom Kippur. When the Gemara asks why the whole verse should not refer to Yom Kippur, it answers with a verbal analogy on 'tzivah' linking the verse to the parah statute. The daf ends as the Gemara begins a further challenge ('ve'eima'), which continues on the next daf.",
+    summary: "Tractate Yoma opens with the Mishnah's rule that seven days before Yom Kippur the Kohen Gadol is separated from his home to the Chamber of Parhedrin, and another kohen is prepared in case he becomes disqualified; Rabbi Yehuda wants another wife prepared too, lest his wife die, since 'his house' in the verse means his wife, but the Sages answer that if so there is no end to the matter. The Gemara cites a parallel Mishnah taught elsewhere: the kohen who burns the parah adumah is likewise separated seven days beforehand, to the chamber facing the Bira to the northeast, called the Chamber of the Stone House; the Gemara explains the name: all the parah's acts were done with dung, stone, and earth vessels. The reason for those vessels is that a tevul yom is fit for the parah (they would make the kohen tamei and immerse him, to refute the Sadducees who required sunset), so the Sages required vessels that cannot become impure, so that people would not treat the parah lightly. The chamber is in the northeast as a distinguishing sign: the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting. Rabbi Yochanan explains 'Bira' as a specific place on the Temple Mount, and Reish Lakish as the whole Temple. Finally, Rabbi Yochanan derives both separations from the verse 'as was done this day, the Lord commanded to do, to atone for you' (which Rashi places at the milu'im, the inauguration): 'to do' is the parah and 'to atone' is Yom Kippur. When the Gemara asks why the whole verse should not refer to Yom Kippur, it answers with a verbal analogy on 'tzivah' linking the verse to the parah statute. The daf ends as the Gemara begins a further challenge ('ve'eima'), which continues on the next amud.",
     sugyot: [
       {
         id: "yoma-002a-s01",
@@ -1037,7 +1037,7 @@ const DAF_CONTENT = {
         },
         learning: {
           learnerQuestion: "Which kohen does the cited Mishnah separate from his home for seven days, and where was he housed?",
-          coreTension: "The cited Mishnah names the chamber the Stone House, yet the Gemara explains that all the parah's acts were done with dung, stone, and earth vessels.",
+          coreTension: "The cited Mishnah calls the chamber the Stone House, and the Gemara asks why and answers: because all the parah's acts were done with dung, stone, and earth vessels.",
           coreMove: "The Gemara cites a Mishnah taught elsewhere about the kohen who burns the parah and explains his chamber's name.",
           resolution: "The Gemara cites a Mishnah taught elsewhere, which separates the kohen who burns the parah from his house for seven days.",
           takeaway: {
@@ -1226,7 +1226,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-002a-l14",
-                vilnaLine: 15
+                vilnaLine: 14
               }
             ]
           },
@@ -1476,7 +1476,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The Sages instituted that the parah kohen's chamber be to the northeast as a distinguishing sign, since the parah is a chatat, and a chatat requires the north, and its verse speaks of facing the Tent of Meeting.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
@@ -1586,7 +1586,7 @@ const DAF_CONTENT = {
           {
             id: "person.reish_lakish",
             label: "Reish Lakish",
-            scope: "local"
+            scope: "global"
           },
           {
             id: "place.temple_mount",
@@ -1721,9 +1721,9 @@ const DAF_CONTENT = {
           },
           {
             id: "step-02",
-            type: "proof",
+            type: "answer",
             label: "Leviticus 8:34 split",
-            speaker: "Rabbi Yochanan (via Rabbi Manyomi bar Chilkiya, citing Rabbi Machsiya bar Idi)",
+            speaker: "Rabbi Yochanan (via Rav Minyomi bar Chilkiya, citing Rabbi Machseya bar Idi)",
             text: "'As was done this day, the Lord commanded to do, to atone for you': 'to do' refers to the acts of the parah, and 'to atone' refers to the acts of Yom Kippur.",
             sourceRefs: [
               {
@@ -1752,7 +1752,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Gezerah shavah: tzivah/tzivah",
             speaker: "Gemara",
-            text: "Derive it via verbal analogy: 'tzivah' in Lev 8:34 and 'tzivah' in Num 19:2 (the heifer statute). Just as there (Num 19) is the heifer, so here (Lev 8) refers to the heifer. And just as here (Lev 8) requires sequestration, so too there (Num 19) requires sequestration.",
+            text: "Derive it via verbal analogy: 'tzivah' in Lev 8:34 and 'tzivah' in Num 19:2 (the parah statute). Just as there (Num 19) it is the parah, so here (Lev 8) it is the parah. And just as here (Lev 8) there is separation, so too there (Num 19) there is separation.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -1823,8 +1823,8 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-002a-l32",
-                vilnaLine: 32
+                lineId: "yoma-002a-l34",
+                vilnaLine: 34
               }
             ]
           },
