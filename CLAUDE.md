@@ -71,6 +71,8 @@ MySugya/
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
     content_lints.py            Regression lints for defect classes found on certified pages
+    vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
+    check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
@@ -449,7 +451,7 @@ The semantic recertification registry and live fingerprints are now the higher-o
 - Do not hand-edit `modules/yoma/learning_data.js`; rebuild for content changes.
 - Do not hand-edit `modules/yoma/assets/daftexts/*.txt`; regenerate them.
 - Do not bypass the pre-commit hook with `--no-verify`.
-- Do not add Tosafot or expand scope beyond current enrichment.
+- Do not add Tosafot beyond the text-only column of the Vilna page view (`modules/<id>/assets/tosafot/`, task type `tosafot-layer`), and do not expand scope beyond current enrichment. No Tosafot translation, enrichment or study-view display.
 - Do not add schema fields casually; update `shared/schema_map.js`.
 - Do not repair, populate, or re-contract the removed `concepts` field; it is scheduled for deletion.
 - Do not weaken or delete an enrichment-contract rule, semantic-certification rule, or Rashi rule, or rewrite a baseline, to make a gate pass.
