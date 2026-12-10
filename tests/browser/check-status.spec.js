@@ -1,3 +1,4 @@
+/* global TRACTATE_META, DAF_CONTENT */
 import { test, expect } from '@playwright/test';
 
 // Every sugya that is not on the build-time checked list
