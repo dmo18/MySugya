@@ -128,6 +128,26 @@ test.describe('Quiz', () => {
 });
 
 test.describe('Learning panel extras', () => {
+  test('a held ruling shows no bottom line; the rest of the panel still shows', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('8b'));
+    const held = await page.evaluate(() => {
+      const ids = (TRACTATE_META.rulingHolds || []);
+      for (const [daf, d] of Object.entries(DAF_CONTENT)) {
+        const s = (d.sugyot || []).find(x => ids.indexOf(x.id) !== -1);
+        if (s) return { daf, id: s.id, hasRuling: !!(s.finalRuling || '').trim() };
+      }
+      return null;
+    });
+    test.skip(!held, 'no ruling is held in this build');
+    expect(held.hasRuling).toBe(true);
+    await page.goto(DAF(held.daf));
+    const sugya = page.locator('#' + held.id);
+    await expect(sugya.locator('.desktop-understanding .learn-panel')).toHaveCount(1);
+    await expect(sugya.locator('.learn-ruling')).toHaveCount(0);
+    expect(errors).toEqual([]);
+  });
+
   test('shows the bottom line, common mistakes and related sugyot from the record', async ({ page }) => {
     const errors = collectPageErrors(page);
     await page.goto(DAF('8b'));

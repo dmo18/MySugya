@@ -503,6 +503,17 @@ function applyEnCorrections() {
   }
 }
 
+// Rulings a source-first audit found unsupported by the sugya's own lines
+// (TRACTATE_META.rulingHolds, built from modules/<id>/assets/ruling_holds.json).
+// A held sugya shows no "Bottom line" until its daf's certification rewrites
+// the field. The build lists a sugya only while its finalRuling is still the
+// exact audited text, so this can only hide a ruling, never add or change one.
+function shownFinalRuling(sugya) {
+  const holds = TRACTATE_META && TRACTATE_META.rulingHolds;
+  if (Array.isArray(holds) && sugya && holds.indexOf(sugya.id) !== -1) return "";
+  return sugya ? sugya.finalRuling : "";
+}
+
 // Pre-process all en: fields once at startup into a Map<raw, linkedHtml>
 // Initialized in s.onload after learning_data.js is available.
 let EN_CACHE = null;
@@ -801,7 +812,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
         <div className="desktop-understanding">
           <SugyaWhats whats={whats} />
           {learning && (
-            <LearningPanel learning={learning} display={display} finalRuling={sugya.finalRuling} misconceptions={sugya.misconceptions} />
+            <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} />
           )}
         </div>
 
@@ -860,7 +871,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId }) {
             <div className="mobile-understanding-content">
               <SugyaWhats whats={whats} />
               {learning && (
-                <LearningPanel learning={learning} display={display} finalRuling={sugya.finalRuling} misconceptions={sugya.misconceptions} />
+                <LearningPanel learning={learning} display={display} finalRuling={shownFinalRuling(sugya)} misconceptions={sugya.misconceptions} />
               )}
             </div>
           </details>
