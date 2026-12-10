@@ -1,7 +1,9 @@
 {
- "type": "vilna-line-breaks",
+ "type": "rashi-translation-review",
  "module": "yoma",
- "targets": [],
+ "targets": [
+  "2a"
+ ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
@@ -9,56 +11,58 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [
-  "ownerApprovedLineBreaks"
- ],
+ "authorizations": [],
  "maxBatch": null,
  "allowedFiles": [
-  "modules/<module>/source_store.js",
+  "modules/<module>/assets/learning/<module>/<daf>.learning.json",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
-  "docs/reports/vilna-line-breaks-*.md",
+  "docs/reports/data/rashi-translation-quality-inventory.json",
+  "docs/reports/data/rashi-step6-batch-*-review-records.json",
+  "docs/reports/rashi-pilot-*.md",
+  "docs/reports/rashi-step6-batch-*-report.md",
+  "docs/reports/rashi-full-corpus-review-strategy.md",
+  "modules/<module>/scripts/validate_rashi_review_records.py",
+  "modules/<module>/scripts/test_validate_rashi_review_records.py",
+  "modules/<module>/scripts/check_rashi_pr_scope.py",
+  "scripts/worker_task_types.json",
   ".worker-manifest.json"
  ],
- "allowedJsonPaths": [],
+ "allowedJsonPaths": [
+  "rashiTranslations[*].en"
+ ],
  "forbiddenFiles": [
   ".github/workflows/*",
   "scripts/*",
   "modules/yoma/scripts/*.py",
-  "githooks/*",
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/scripts/allowlists/*",
-  "modules/yoma/assets/literal_en/*"
+  "githooks/*"
  ],
- "allowlistPolicy": "forbidden",
+ "allowlistPolicy": "not-applicable",
  "structurePolicy": "forbidden",
  "requiredValidators": [
-  "check:line-breaks-only",
-  "validate:yoma",
-  "validate:en:yoma",
-  "validate:daftext:yoma",
-  "validate:offline:yoma"
+  "validate:offline:yoma",
+  "check:rashi-pr-scope:yoma"
  ],
  "generationCommands": [
-  "python3 scripts/vilna_break_audit.py --module yoma --apply",
   "cd modules/yoma && python3 scripts/build_learning_data.py",
   "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
  ],
  "buildTestCommands": [
   "npm run build",
-  "npm test"
+  "npm run check:deploy-html",
+  "npm test",
+  "npm run test:browser"
  ],
  "escalationTriggers": [
-  "a break cannot be confirmed on a scan of the printed page",
-  "the fix would need a vilna_line label, line id, lineRange or any character to change",
-  "a page with a MEASURED assurance record would become stale",
-  "any file outside the allowed set would need to change"
+  "Hebrew source appears defective",
+  "an entry boundary or linkedGemaraLineIds association appears wrong",
+  "the correct translation cannot be resolved responsibly (record BLOCKED instead of guessing)",
+  "a proposed change fails its own second semantic pass",
+  "any gate failure not fixable by correcting the entry's own English"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
