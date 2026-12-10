@@ -36,6 +36,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 from semantic_certification import (
+    CONTEXT_CROSS_REFERENCE_PATHS,
     NON_SEMANTIC_KEYS,
     REPO,
     STALE_SWEEP_CATEGORIES,
@@ -639,6 +640,14 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                 if hb["src"] == "p":
                     if not PREVIOUS_AMUD_PATH.search(path):
                         problems.append(f"{where} claim {i}: only background and related-topic fields may rest on the previous amud")
+                    elif any(pat.match(path) for pat, _ in CONTEXT_CROSS_REFERENCE_PATHS):
+                        cont = topic.get("continuity") or {}
+                        a, b = _span(hb["lines"])
+                        if lo != 1 or cont.get("continuesFromPreviousAmud") is not True or len(str(cont.get("justification", "")).strip()) < 30 \
+                                or not (isinstance(cont.get("startVilnaLine"), int) and isinstance(cont.get("endVilnaLine"), int)
+                                        and cont["startVilnaLine"] <= a and b <= cont["endVilnaLine"]):
+                            problems.append(f"{where} claim {i}: a previous-amud quote needs a topic that starts at line 1 and a continuity "
+                                            "declaration (continuesFromPreviousAmud, previousAmud, startVilnaLine, endVilnaLine, justification) covering the quoted lines")
                     continue
                 if path.startswith("dafLevel.") or hb["src"] == "s":
                     continue
@@ -677,14 +686,13 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
             if cls == "METADATA":
                 inventory.append({"path": path, "verdict": "REVIEWED", "boundarySafe": True, "crossReference": False, "supportingLines": [], "note": note})
             else:
-                spans, quotes, cross = [], [], False
+                spans, prev_spans, quotes = [], [], []
                 for c in e["claims"]:
                     hb = c["hebrew"]
-                    if c.get("previousAmudContext") or hb["src"] == "p":
-                        cross = True
+                    quotes.append(hb["quote"])
                     if hb["src"] == "p":
                         a, b = _span(hb["lines"])
-                        spans.append({"daf": packet["context"]["previousAmud"], "startVilnaLine": a, "endVilnaLine": b})
+                        prev_spans.append({"daf": packet["context"]["previousAmud"], "startVilnaLine": a, "endVilnaLine": b})
                         continue
                     if hb["src"] == "g":
                         a, b = _span(hb["lines"])
@@ -698,12 +706,16 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                         if not path.startswith("dafLevel."):
                             a = b = min(max(a, lo), hi)
                     spans.append({"daf": daf, "startVilnaLine": a, "endVilnaLine": b})
-                    quotes.append(hb["quote"])
-                entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": cross, "supportingLines": spans,
+                role = next((r for pat, r in CONTEXT_CROSS_REFERENCE_PATHS if pat.match(path)), None)
+                entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": bool(prev_spans),
+                         "supportingLines": spans + prev_spans,
                          "note": (note + " " if note else "") + "Verified Hebrew: " + " | ".join(quotes)}
-                if cross:
-                    entry["supportRole"] = e.get("supportRole")
-                    if e.get("backgroundOnly"):
+                if prev_spans and role:
+                    # The certification core allows a speaker or a background item to rest on the
+                    # previous amud only when every supporting line is there (continuation rule).
+                    entry["supportingLines"] = prev_spans
+                    entry["supportRole"] = role
+                    if role == "background":
                         entry["backgroundOnly"] = True
                 inventory.append(entry)
             sweep.append({"path": path, "importsNextDafConclusion": False,
@@ -797,7 +809,8 @@ def measured_numbers(rec: Dict[str, Any], pooled: Tuple[int, int] | None = None)
     caught = sum(r["seeds"]["caught"] for r in rec["reviews"])
     pk, pn = pooled if pooled else (caught, planted)
     low = wilson_lower(pk, pn)
-    k = sum(1 for r in final if r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0)
+    # Only reviews that carried planted errors count here: an unseeded ledger or recheck has no measured recall.
+    k = sum(1 for r in final if r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0 and r["seeds"]["planted"] >= MIN_SEEDS)
     return {
         "seedsPlanted": planted, "seedsCaught": caught,
         "seedRecall": round(caught / planted, 3) if planted else None,

@@ -127,6 +127,9 @@ def test_record() -> None:
     rec = record()
     check(mc.validate_record("demo", rec, live=False)[0] == "MEASURED", "two clean valid reviews and a ledger measure the page")
     r = copy.deepcopy(rec)
+    r["reviews"][2]["seeds"] = {"planted": 0, "caught": 0}
+    check(mc.measured_numbers(r)["cleanReviewsOfFinalCandidate"] == 1, "an unseeded ledger does not count as a measured clean review")
+    r = copy.deepcopy(rec)
     r["reviews"] = r["reviews"][:2]
     check(mc.validate_record("demo", r, live=False)[0] == "INCOMPLETE", "one clean review is not enough")
     r = copy.deepcopy(rec)
