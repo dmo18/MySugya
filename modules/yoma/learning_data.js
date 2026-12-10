@@ -11100,7 +11100,7 @@ const DAF_CONTENT = {
   "5b": {
     canonicalRef: "Yoma 5b",
     daf: "5b",
-    summary: "5b opens in the middle of a question carried over from the previous amud: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: 'this section' is the command passage of the milu'im, Ve'ata tetzaveh, and the unwritten matter is, for example, placing the Urim and Tumim in the breastplate, not written in the milu'im command passage but written in the performance passage, Tzav.) Rav Nachman bar Yitzchak answers with a gezerah shavah 'petach' - 'petach'; Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' as indispensability; Rav Ashi cites 'ki chen tzuveiti' as indispensability. A baraita follows that glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tzuveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita was placed here because Rav Ashi expounded 'ki chen tzuveiti', and that its verses are from the eighth day, not the milu'im verse. R. Yosei bar Chanina says the trousers are not written in the passage, and 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah; the Gemara accepts this for the trousers, which are written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar' that even the reading of the passage, even speech, is indispensable. The Gemara then asks how he dressed them; after setting aside 'what was, was' and the future (Moses will be with them), it explains the question as a way to understand the verses. The sons of R. Chiya and R. Yochanan dispute whether it was Aaron and afterward his sons or Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron came first, since in both command and performance Aaron precedes; they disagree about the belt. Each view cites its verses, and the Gemara challenges the at-once view from 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
+    summary: "5b opens in the middle of a question carried over from the previous amud: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: 'this section' is the command passage of the milu'im, Ve'ata tetzaveh, and the unwritten matter is placing the Urim and Tumim in the breastplate, not written in the milu'im command passage but written in the performance passage, Tzav.) Rav Nachman bar Yitzchak answers with a gezerah shavah 'petach' - 'petach'; Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' as indispensability; Rav Ashi cites 'ki chen tzuveiti' as indispensability. A baraita follows that glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita was placed here because Rav Ashi expounded 'ki chen tzuveiti', and that its verses are from the eighth day, not the milu'im verse. R. Yosei bar Chanina says the trousers are not written in the passage, and 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah; the Gemara accepts this for the trousers, which are written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar' that even the reading of the passage, even speech, is indispensable. The Gemara then asks how he dressed them; after objecting that 'what was, was', and that in the future Moses will be with them, it explains the question as a way to understand the verses. The sons of R. Chiya and R. Yochanan dispute whether it was Aaron and afterward his sons or Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron came first, since in both command and performance Aaron precedes; they disagree about the belt. Each view cites its verses, and the Gemara challenges the at-once view from 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
     sugyot: [
       {
         id: "yoma-005b-s01",
@@ -11115,9 +11115,9 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Indispensability of matters not written in the command passage; the baraita on three phrases; trousers, tenth of the ephah, and the reading of the passage",
-          oneLine: "Three Amoraim give sources that a matter not written in this section is also indispensable; a baraita glosses 'ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem'; R. Yosei bar Chanina includes the trousers and the tenth of the ephah; R. Yochanan says even the reading of the passage is indispensable.",
-          shortSummary: "The Gemara asks: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is, for example, the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.) Rav Nachman bar Yitzchak learns it from a gezerah shavah 'petach' - 'petach'. Rav Mesharshiya: 'ushmartem et mishmeret Hashem' - indispensable. Rav Ashi: 'ki chen tzuveiti' - indispensable. A baraita then glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tzuveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita appears here because Rav Ashi expounded 'ki chen tzuveiti', and that it refers to verses of the eighth day. R. Yosei bar Chanina: the trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah. The Gemara: the trousers are written in the matter of the garments, but the tenth of the ephah, from where? It is learned 'zeh' - 'zeh' from 'zeh korban Aharon uvanav'. R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
-          whats: "The sugya asks for the source that a matter not written in 'this section' is also indispensable. Rashi identifies the section as the command passage of the milu'im (Ve'ata tetzaveh) and gives as an example the placing of the Urim and Tumim in the breastplate, which is not written in the milu'im command passage but written in the performance passage (Tzav). Rav Nachman bar Yitzchak derives it from a gezerah shavah on 'petach'; Rashi explains that 'petach ohel moed' is extra in the command passage and also appears in the performance passage. Rav Mesharshiya cites 'ushmartem et mishmeret Hashem'; Rashi explains that indispensability is then written in the performance passage itself, so no gezerah shavah is needed. Rav Ashi cites 'ki chen tzuveiti'. A baraita glosses three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. According to Rashi, these are verses of the eighth day: the first about eating the mincha while onenim over Nadav and Avihu, the second said when Moses found that the sin-offering goat had been burned, the third about the thigh and breast. R. Yosei bar Chanina states that the trousers are not written in the passage and that 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. The Gemara accepts the trousers, written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' that even the reading of the passage is indispensable: even speech is indispensable.",
+          oneLine: "Three Amoraim give sources that a matter not written in this section is also indispensable; a baraita glosses 'ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem'; R. Yosei bar Chanina includes the trousers and the tenth of the ephah; R. Yochanan says even the reading of the passage is indispensable.",
+          shortSummary: "The Gemara asks: granted for a matter written in this section, but a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.) Rav Nachman bar Yitzchak learns it from a gezerah shavah 'petach' - 'petach'. Rav Mesharshiya: 'ushmartem et mishmeret Hashem' - indispensable. Rav Ashi: 'ki chen tzuveiti' - indispensable. A baraita then glosses three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - and I do not say it on my own. Rashi explains that the baraita appears here because Rav Ashi expounded 'ki chen tzuveiti', and that it refers to verses of the eighth day. R. Yosei bar Chanina: the trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem' comes to include the trousers and the tenth of the ephah. The Gemara: the trousers are written in the matter of the garments, but the tenth of the ephah, from where? It is learned 'zeh' - 'zeh' from 'zeh korban Aharon uvanav'. R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
+          whats: "The sugya asks for the source that a matter not written in 'this section' is also indispensable. Rashi identifies the section as the command passage of the milu'im (Ve'ata tetzaveh) and gives as an example the placing of the Urim and Tumim in the breastplate, which is not written in the milu'im command passage but written in the performance passage (Tzav). Rav Nachman bar Yitzchak derives it from a gezerah shavah on 'petach'; Rashi explains that 'petach ohel moed' is extra in the command passage and also appears in the performance passage. Rav Mesharshiya cites 'ushmartem et mishmeret Hashem'; Rashi explains that indispensability is then written in the performance passage itself, so no gezerah shavah is needed. Rav Ashi cites 'ki chen tzuveiti'. A baraita glosses three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. According to Rashi, these are verses of the eighth day: the first about eating the mincha while onenim over Nadav and Avihu, the second said when Moses found that the sin-offering goat had been burned, the third about the thigh and breast. R. Yosei bar Chanina states that the trousers are not written in the passage and that 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. The Gemara accepts the trousers, written in the matter of the garments, and supplies a gezerah shavah 'zeh' - 'zeh' from 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah' for the tenth of the ephah. R. Yochanan in the name of R. Shimon ben Yochai derives from 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' that even the reading of the passage is indispensable: even speech is indispensable.",
           hint: "Which source does each Amora give for a matter not written in this section, and how does the tenth of the ephah come to be included through 've-zeh hadavar'?"
         },
         learning: {
@@ -11164,7 +11164,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "A matter not written in this section",
             speaker: "Gemara",
-            text: "Granted for a matter written in this section; a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is, for example, the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.)",
+            text: "Granted for a matter written in this section; a matter not written in this section, from where? (Rashi: the section is the command passage of the milu'im; the unwritten matter is the Urim and Tumim, not written in the milu'im command passage but written in the performance passage.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -11224,13 +11224,13 @@ const DAF_CONTENT = {
             type: "digression",
             label: "Baraita on three phrases",
             speaker: "Baraita",
-            text: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. (Rashi: the baraita is placed here because Rav Ashi expounded 'ki chen tzuveiti'; its verses are of the eighth day, about the mincha, the burned sin-offering goat, and the thigh and breast.)",
+            text: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own. (Rashi: the baraita is placed here because Rav Ashi expounded 'ki chen tzuveiti'; its verses are of the eighth day, about the mincha, the burned sin-offering goat, and the thigh and breast.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-005b-l05",
                 vilnaLine: 5,
-                note: "The baraita on 'ki chen tzuveiti', 'ka'asher tzuveiti', 'ka'asher tziva Hashem'"
+                note: "The baraita on 'ki chen tzuveiti', 'ka'asher tziveiti', 'ka'asher tziva Hashem'"
               }
             ]
           },
@@ -11312,7 +11312,7 @@ const DAF_CONTENT = {
             correction: "Only Rav Nachman bar Yitzchak cites a gezerah shavah ('petach' - 'petach'). Rav Mesharshiya cites 'ushmartem et mishmeret Hashem' and Rav Ashi cites 'ki chen tzuveiti', each as indispensability; Rashi adds on Rav Mesharshiya that no gezerah shavah is needed."
           },
           {
-            misconception: "'Ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem' receive the same gloss in the baraita.",
+            misconception: "'Ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem' receive the same gloss in the baraita.",
             correction: "The baraita glosses each differently: in aninut they shall eat it; at the time of the event he said it to them; and I do not say it on my own. Rashi locates these phrases in the verses of the eighth day."
           },
           {
@@ -11328,7 +11328,7 @@ const DAF_CONTENT = {
           },
           {
             type: "sequence",
-            item: "The baraita's three phrases with the gloss under each: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - not on my own I say it"
+            item: "The baraita's three phrases with the gloss under each: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - not on my own I say it"
           },
           {
             type: "text",
@@ -11348,12 +11348,12 @@ const DAF_CONTENT = {
           },
           {
             type: "short_answer",
-            question: "How does the baraita gloss 'ki chen tzuveiti', 'ka'asher tzuveiti' and 'ka'asher tziva Hashem'?",
-            answer: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tzuveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own."
+            question: "How does the baraita gloss 'ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem'?",
+            answer: "'Ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - at the time of the event he said it to them; 'ka'asher tziva Hashem' - and I do not say it on my own."
           },
           {
             type: "multiple_choice",
-            question: "From which verse do R. Yochanan and R. Shimon ben Yochai learn that even the reading of the passage is indispensable?",
+            question: "From which verse does R. Yochanan, in the name of R. Shimon ben Yochai, learn that even the reading of the passage is indispensable?",
             answer: "'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable.",
             distractors: [
               "The gezerah shavah 'petach' - 'petach'",
@@ -11377,7 +11377,7 @@ const DAF_CONTENT = {
           "leviticus",
           "moses",
           "priestly-vestments",
-          "aninus"
+          "aninut"
         ],
         review: {
           learning: "ai_generated",
@@ -11393,7 +11393,7 @@ const DAF_CONTENT = {
         sugyaNumber: 2,
         lineRange: {
           startLineId: "yoma-005b-l19",
-          endLineId: "yoma-005b-l24",
+          endLineId: "yoma-005b-l25",
           startVilnaLine: 19,
           endVilnaLine: 34
         },
@@ -11402,7 +11402,7 @@ const DAF_CONTENT = {
           oneLine: "'How did he dress them?' is asked to understand the verses; the sons of R. Chiya and R. Yochanan dispute Aaron-then-sons versus at once, Abaye limits the dispute to the belt, and the Gemara challenges the at-once view as the amud ends.",
           shortSummary: "The Gemara asks how he dressed them, and objects: what was, was. Rather, how will he dress them in the future? Objection: in the future too, when Aaron and his sons come, Moses is with them. Rather, the question is asked to understand the verses (Rashi: so that they do not contradict each other). The sons of R. Chiya and R. Yochanan disagree: one says Aaron and afterward his sons, one says Aaron and his sons at once. Abaye: for tunic and mitre all agree Aaron and afterward his sons, since in both the command and the performance Aaron comes first; they disagree about the belt. The Aaron-first view cites 'vayachgor oto ba'avnet' and afterward 'vayachgor otam avnet'; the at-once view cites 'vechagarta otam'. The Gemara challenges the at-once view: is it not written 'vayachgor oto ba'avnet' and afterward 'vayachgor otam avnet'? The amud ends on the word 'amar' (he said), before the answer; the discussion continues on the next amud.",
           whats: "The Gemara asks how Moses dressed Aaron and his sons (Rashi: the order of the garments for the father and the sons). It rejects the question as about the past ('what was, was') and as about the future ('when Aaron and his sons come, Moses is with them'), and concludes that it is asked to understand the verses; Rashi explains: so that the verses do not contradict each other. The sons of R. Chiya and R. Yochanan dispute: Aaron and afterward his sons, or Aaron and his sons at once. Abaye says that for the tunic and mitre all agree Aaron came first, because in both the command and the performance Aaron comes first; the dispute is about the belt. The Aaron-first view cites 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'; the at-once view cites 'vechagarta otam'. Rashi places 'vechagarta otam avnet Aharon uvanav' in the command passage and 'vayachgor oto ba'avnet' in the performance passage, and says the at-once view follows the command. The Gemara then challenges the at-once view with 'vayachgor oto ba'avnet' followed by 'vayachgor otam avnet'. The amud ends on the word 'amar' before the answer; the discussion continues on the next amud.",
-          hint: "After setting aside 'what was, was' and the future, why does the Gemara still ask how he dressed them, and which garment remains in dispute according to Abaye?"
+          hint: "After the objections 'what was, was' and that in the future Moses is with them, why does the Gemara still ask how he dressed them, and which garment remains in dispute according to Abaye?"
         },
         learning: {
           learnerQuestion: "If 'what was, was', why does the Gemara still ask how Moses dressed Aaron and his sons?",
@@ -11429,8 +11429,8 @@ const DAF_CONTENT = {
           { id: "yoma-005b-l22", kind: "gemara", he: "אֶלָּא: כֵּיצַד הִלְבִּישָׁן לְמִיסְבַּר קְרָאֵי.\nפְּלִיגִי בָּהּ בְּנֵי רַבִּי חִיָּיא וְרַבִּי יוֹחָנָן. חַד אָמַר:\nאַהֲרֹן וְאַחַר כָּךְ בָּנָיו, וְחַד אָמַר: אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת.",
             vilna_line: 22, en: "<b>Rather,</b> the question is: <b>How</b> did Moses <b>dress them?</b> The Gemara seeks <b>to explain the verses</b> on this topic, as they appear somewhat contradictory. The Gemara responds: <b>The sons of Rabbi Ḥiyya and Rabbi Yoḥanan disagree with regard to</b> this matter. <b>One said:</b> Moses dressed <b>Aaron</b> first <b>and afterward</b> Moses dressed <b>his sons; and one said:</b> Moses dressed <b>Aaron and his sons simultaneously,</b> i.e., consecutively from one to the next, without interruption, to avoid changing the order prescribed in the verses.", en_lit: "Rather, How dress them? to explain the verses The sons of Rabbi Ḥiyya and Rabbi Yoḥanan disagree with regard to One said: Aaron and afterward his sons; and one said: Aaron and his sons simultaneously,",
             sefaria_ref: "Yoma.5b.8", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-005b-l24", kind: "gemara", he: "אָמַר\nאַבָּיֵי: בְּכֻתּוֹנֶת וּמִצְנֶפֶת כּוּלֵּי\nעָלְמָא לָא פְּלִיגִי דְּאַהֲרֹן וְאַחַר כָּךְ בָּנָיו. דְּבֵין\nבְּצַוּוֹאָה וּבֵין בַּעֲשִׂיָּה אַהֲרֹן קָדֵים. כִּי פְּלִיגִי\nבְּאַבְנֵט. מַאן דְּאָמַר אַהֲרֹן וְאַחַר כָּךְ בָּנָיו,\nדִּכְתִיב: ״וַיַּחְגּוֹר אוֹתוֹ בָּאַבְנֵט״, וַהֲדַר כְּתִיב:\n״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״. וּמַאן דְּאָמַר אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת, דִּכְתִיב: ״וְחָגַרְתָּ אוֹתָם״. וּלְמַאן\nדְּאָמַר אַהֲרֹן וּבָנָיו בְּבַת אַחַת, הָכְתִיב: ״וַיַּחְגּוֹר\nאוֹתוֹ בְּאַבְנֵט״ וַהֲדַר כְּתִיב: ״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״!",
-            vilna_line: 24, en: "<b>Abaye said:</b> With regard to the <b>tunic and mitre everyone agrees that</b> Moses dressed <b>Aaron and afterward his sons, as both in</b> the portion of <b>the command</b> concerning the inauguration <b>and in</b> the portion of <b>the implementation,</b> mention of <b>Aaron precedes</b> mention of his sons. <b>When they disagree,</b> it is <b>with regard to the belt.</b> The Gemara elaborates. The <b>one who said:</b> Moses dressed <b>Aaron and afterward his sons</b> derives it from that <b>which is written: \"And he girded him with the belt\"</b> (Leviticus 8:7), <b>and then it is written: \"And he girded them with belts\"</b> (Leviticus 8:13). Moses first dressed Aaron in all of the garments, including the belt, and then Moses dressed Aaron's sons. <b>And</b> the <b>one who said:</b> Moses dressed <b>Aaron and his sons, simultaneously</b> derives it from that <b>which is</b> subsequently <b>written: \"And gird them</b> with belts, Aaron and his sons\" (Exodus 29:9), indicating that Moses girded them all with belts simultaneously. The Gemara asks: <b>And</b> according <b>to the one who says:</b> Moses dressed <b>Aaron and his sons simultaneously, isn't it written: He girded him with the belt, and then it is written: He girded them with belts,</b> clearly indicating that he dressed Aaron and then his sons?", en_lit: "Abaye said: tunic and mitre everyone agrees that Aaron and afterward his sons, as both in the command and in the implementation, Aaron precedes When they disagree, with regard to the belt. one who said: Aaron and afterward his sons which is written: “And he girded him with the belt” and then it is written: “And he girded them with belts” And one who said: Aaron and his sons, simultaneously which is written: “And gird them And to the one who says: Aaron and his sons simultaneously, isn’t it written: He girded him with the belt, and then it is written: He girded them with belts,",
+          { id: "yoma-005b-l25", kind: "gemara", he: "אָמַר אַבָּיֵי: בְּכֻתּוֹנֶת וּמִצְנֶפֶת כּוּלֵּי\nעָלְמָא לָא פְּלִיגִי דְּאַהֲרֹן וְאַחַר כָּךְ בָּנָיו. דְּבֵין\nבְּצַוּוֹאָה וּבֵין בַּעֲשִׂיָּה אַהֲרֹן קָדֵים. כִּי פְּלִיגִי\nבְּאַבְנֵט. מַאן דְּאָמַר אַהֲרֹן וְאַחַר כָּךְ בָּנָיו,\nדִּכְתִיב: ״וַיַּחְגּוֹר אוֹתוֹ בָּאַבְנֵט״, וַהֲדַר כְּתִיב:\n״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״. וּמַאן דְּאָמַר אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת, דִּכְתִיב: ״וְחָגַרְתָּ אוֹתָם״. וּלְמַאן\nדְּאָמַר אַהֲרֹן וּבָנָיו בְּבַת אַחַת, הָכְתִיב: ״וַיַּחְגּוֹר\nאוֹתוֹ בְּאַבְנֵט״ וַהֲדַר כְּתִיב: ״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״!",
+            vilna_line: 25, en: "<b>Abaye said:</b> With regard to the <b>tunic and mitre everyone agrees that</b> Moses dressed <b>Aaron and afterward his sons, as both in</b> the portion of <b>the command</b> concerning the inauguration <b>and in</b> the portion of <b>the implementation,</b> mention of <b>Aaron precedes</b> mention of his sons. <b>When they disagree,</b> it is <b>with regard to the belt.</b> The Gemara elaborates. The <b>one who said:</b> Moses dressed <b>Aaron and afterward his sons</b> derives it from that <b>which is written: \"And he girded him with the belt\"</b> (Leviticus 8:7), <b>and then it is written: \"And he girded them with belts\"</b> (Leviticus 8:13). Moses first dressed Aaron in all of the garments, including the belt, and then Moses dressed Aaron's sons. <b>And</b> the <b>one who said:</b> Moses dressed <b>Aaron and his sons, simultaneously</b> derives it from that <b>which is</b> subsequently <b>written: \"And gird them</b> with belts, Aaron and his sons\" (Exodus 29:9), indicating that Moses girded them all with belts simultaneously. The Gemara asks: <b>And</b> according <b>to the one who says:</b> Moses dressed <b>Aaron and his sons simultaneously, isn't it written: He girded him with the belt, and then it is written: He girded them with belts,</b> clearly indicating that he dressed Aaron and then his sons?", en_lit: "Abaye said: tunic and mitre everyone agrees that Aaron and afterward his sons, as both in the command and in the implementation, Aaron precedes When they disagree, with regard to the belt. one who said: Aaron and afterward his sons which is written: “And he girded him with the belt” and then it is written: “And he girded them with belts” And one who said: Aaron and his sons, simultaneously which is written: “And gird them And to the one who says: Aaron and his sons simultaneously, isn’t it written: He girded him with the belt, and then it is written: He girded them with belts,",
             sefaria_ref: "Yoma.5b.9", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
@@ -11503,7 +11503,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 25,
                 note: "Abaye limits the dispute to the belt"
               }
@@ -11518,7 +11518,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 28,
                 note: "The verses cited for each view"
               }
@@ -11533,7 +11533,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-005b-l24",
+                lineId: "yoma-005b-l25",
                 vilnaLine: 31,
                 note: "Challenge to the at-once view; the answer continues on the next amud"
               }
@@ -11551,7 +11551,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The Gemara asks how Moses dressed them only out of historical interest.",
-            correction: "The Gemara rejects 'what was, was' and the future reason, and says the question is asked to understand the verses (Rashi: so that they do not contradict each other)."
+            correction: "The Gemara objects 'what was, was', also rejects reading it as a question about the future, and says the question is asked to understand the verses (Rashi: so that they do not contradict each other)."
           },
           {
             misconception: "All garments are disputed.",
@@ -11617,12 +11617,12 @@ const DAF_CONTENT = {
       },
       {
         he: "עֲשִׂירִית הָאֵיפָה",
-        translit: "Asiris HaEifah",
+        translit: "Asirit HaEifah",
         en: "A tenth of an ephah. R. Yosei bar Chanina includes it through 've-zeh hadavar'; the Gemara links it by gezerah shavah 'zeh' - 'zeh' to 'zeh korban Aharon uvanav asher yakrivu laHashem asirit ha'eifah'. Rashi: priests bring it on the day of their initiation, even an ordinary priest, and the Kohen Gadol every day."
       },
       {
         he: "אֲנִינוּת",
-        translit: "Aninus",
+        translit: "Aninut",
         en: "The state of an onen, a mourner. The baraita says of 'ki chen tzuveiti': they shall eat it in aninut. Rashi: they were onenim over Nadav and Avihu, sacred food is forbidden to an onen by a kal vachomer from ma'aser, and Moses told them to eat the mincha, so he had to say 'ki chen tzuveiti'."
       },
       {
@@ -12510,7 +12510,7 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "yoma-005b-l22",
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12524,7 +12524,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12538,7 +12538,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12552,7 +12552,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12566,7 +12566,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12580,7 +12580,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       },
       {
@@ -12594,7 +12594,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-005b-l24"
+          "yoma-005b-l25"
         ]
       }
     ],
