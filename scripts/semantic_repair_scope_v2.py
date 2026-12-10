@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -34,6 +35,41 @@ SUPPORT_FILES = {
 
 def run(*args: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(list(args), cwd=ROOT, text=True, capture_output=True)
+
+
+CATCHWORD_AUTHORIZATION = "ownerApprovedCatchwordRow"
+CATCHWORD_ROW_LINE_1 = re.compile(r'^\s*\{ kind: "gemara", he: "[^"\\\n]{1,24}",$')
+
+
+def catchword_row_errors(base: str, module: str, manifest: Dict[str, Any]) -> list[str]:
+    """Owner decision 2026-12-10: a semantic repair PR may add the one printed
+    catchword row a page is missing (the first word of the next amud, printed
+    under the last line), so the page can be certified with its true last
+    line. Nothing else in source_store.js may change: the diff must be exactly
+    one added segment of the fixed two-line shape, with empty English, at the
+    Vilna line the manifest names, and every sugya of the daf must be in the
+    manifest because a line range changes."""
+    row = manifest.get("catchwordRow")
+    if not (isinstance(row, dict) and row.get("authorization") == CATCHWORD_AUTHORIZATION
+            and isinstance(row.get("vilnaLine"), int) and isinstance(row.get("approval"), str)
+            and len(row["approval"].strip()) >= 20):
+        return ["catchwordRow needs vilnaLine, authorization ownerApprovedCatchwordRow and an approval note naming the owner's decision"]
+    p = run("git", "diff", "--unified=0", f"{base}...HEAD", "--", f"modules/{module}/source_store.js")
+    if p.returncode != 0:
+        return ["could not diff source_store.js"]
+    added = [line[1:] for line in p.stdout.splitlines() if line.startswith("+") and not line.startswith("+++")]
+    removed = [line for line in p.stdout.splitlines() if line.startswith("-") and not line.startswith("---")]
+    errors: list[str] = []
+    if removed:
+        errors.append("source_store.js: a catchword row PR may not remove or change any existing line")
+    if len(added) != 2:
+        errors.append(f"source_store.js: expected exactly the two lines of one catchword row, found {len(added)} added line(s)")
+    else:
+        if not CATCHWORD_ROW_LINE_1.match(added[0]):
+            errors.append("source_store.js: first added line is not a single short gemara segment opening")
+        if added[1].strip() != f'vilna_line: {row["vilnaLine"]}, en: "" }},':
+            errors.append("source_store.js: second added line must be the manifest's vilna_line with empty English")
+    return errors
 
 
 def load_manifest(path: Path) -> Dict[str, Any]:
@@ -110,6 +146,7 @@ def main() -> None:
             or path in SUPPORT_FILES
             or path.startswith(allowed_reports_prefix)
             or path.startswith(allowed_data_prefix)
+            or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
         )
         if not allowed:
             errors.append(f"{path}: outside one-daf semantic scope")
@@ -124,7 +161,17 @@ def main() -> None:
         "shared/",
         "scripts/worker_",
     )
+    source_store = f"modules/{module}/source_store.js"
+    catchword_row = "catchwordRow" in manifest
+    if catchword_row:
+        if manifest["type"] != "semantic-daf-repair":
+            errors.append("catchwordRow is only valid on a semantic-daf-repair manifest")
+        if source_store not in files:
+            errors.append("catchwordRow manifest but source_store.js did not change")
+        errors.extend(catchword_row_errors(args.base, module, manifest))
     for path in files:
+        if path == source_store and catchword_row:
+            continue
         if path.startswith(protected_prefixes):
             errors.append(f"{path}: protected from semantic repair PRs")
 
@@ -185,6 +232,8 @@ def main() -> None:
                 if any(before.get(key) != after.get(key) for key in coordinate_keys):
                     boundary_changed = True
                     break
+            if "catchwordRow" in manifest and targets != new_ids:
+                errors.append("a catchword row changes a line range, so every sugya on the daf must be included in the manifest")
             if boundary_changed and targets != new_ids:
                 errors.append("source coordinates changed, so every sugya on the daf must be included in the manifest")
 
