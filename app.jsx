@@ -500,10 +500,10 @@ function cssFontVar(name, fallback) {
 // justify }, plus a lookup of each segment row's placement for the study
 // view ("lineId:rowIdx" -> { w, mode }). `mode` is "full" for a whole
 // printed line, "head"/"tail" for the first/second part of a shared line.
-function useVilnaLayout(sugyot, showNekudot) {
+function useVilnaLayout(sugyot, showNekudot, printLines) {
   const fontsReady = useHebrewFontsReady();
   return useMemo(() => {
-    const rows = buildVilnaRows(sugyot, showNekudot);
+    const rows = applyPrintWording(buildVilnaRows(sugyot, showNekudot), printLines);
     const ws = fontsReady ? measureRowsEm(rows.map(r => r.text), cssFontVar("--ff-hebrew", "serif"), 500) : null;
     const zones = ws ? vilnaZones(ws) : null;
     const place = new Map();
@@ -518,7 +518,107 @@ function useVilnaLayout(sugyot, showNekudot) {
       });
     });
     return { rows, place, measured: !!zones };
-  }, [sugyot, showNekudot, fontsReady]);
+  }, [sugyot, showNekudot, fontsReady, printLines]);
+}
+
+// ---- Print wording -------------------------------------------------------
+// The module ships the printed page's own text, one string per printed
+// line, unvocalized and with the print's abbreviations (the raw Vilna line
+// list the line breaks were taken from). The Vilna page view draws that
+// text. The vocalized, spelled-out Sefaria text stays in the study view.
+
+function heLetters(w) { return stripNekudot(w).replace(/[^\u05D0-\u05EA]/g, ""); }
+
+// How many spelled-out words an abbreviation stands for: its letters must
+// split into prefixes of consecutive words (א"ר = אמר רבי, ור"ל = וריש לקיש).
+function abbreviationSpan(letters, words, from) {
+  let best = 0;
+  const walk = (li, wi) => {
+    if (li === letters.length) { best = Math.max(best, wi - from); return; }
+    if (wi >= words.length || wi - from >= 5) return;
+    for (let j = 1; li + j <= letters.length; j++) {
+      if (!words[wi].startsWith(letters.slice(li, li + j))) break;
+      walk(li + j, wi + 1);
+    }
+  };
+  walk(0, from);
+  return best;
+}
+
+// Split one printed line among the segments that share it, so each part
+// still answers to its own segment. Only the split point is estimated; the
+// printed words are never changed.
+function splitPrintRow(printText, pieces) {
+  const td = printText.trim().split(/\s+/).filter(Boolean);
+  if (pieces.length <= 1) return [td.join(" ")];
+  const out = [];
+  let ti = 0;
+  pieces.forEach((p, k) => {
+    if (k === pieces.length - 1) { out.push(td.slice(ti).join(" ")); return; }
+    const pw = p.text.split(/\s+/).map(heLetters).filter(Boolean);
+    const start = ti, cap = td.length - (pieces.length - 1 - k);
+    let pi = 0;
+    while (pi < pw.length && ti < cap) {
+      const L = heLetters(td[ti]);
+      const isAbbr = /["״'׳]/.test(td[ti]) && L.length >= 1;
+      pi += isAbbr ? Math.max(1, abbreviationSpan(L, pw, pi)) : 1;
+      ti++;
+    }
+    // Settle on the nearest word that opens like the next segment does.
+    const next = heLetters((pieces[k + 1].text.split(/\s+/)[0]) || "");
+    if (next) {
+      const opens = i => i > start && i <= cap && heLetters(td[i] || "")[0] === next[0];
+      const cand = [0, -1, 1, -2, 2].map(d => ti + d).find(opens);
+      if (cand != null) ti = cand;
+    }
+    ti = Math.max(start + 1, Math.min(ti, cap));
+    out.push(td.slice(start, ti).join(" "));
+  });
+  return out;
+}
+
+function printRuns(text, strongAll) {
+  if (strongAll) return [{ text, strong: true }];
+  const m = text.match(/^(\S+)([\s\S]*)$/);
+  if (m && VILNA_SECTION_MARKERS.has(m[1])) return [{ text: m[1], strong: true }, { text: m[2], strong: false }];
+  return [{ text, strong: false }];
+}
+
+// Replace each row's wording with the printed line of the same number. A
+// printed line the segments do not cover (a catchword the data lacks) is
+// still shown, answering to no segment.
+function applyPrintWording(rows, printLines) {
+  if (!Array.isArray(printLines) || !printLines.length) return rows;
+  const byN = new Map(rows.map(r => [r.n, r]));
+  const out = [];
+  printLines.forEach((raw, i) => {
+    const n = i + 1, text = String(raw || "").replace(/\s+/g, " ").trim();
+    const row = byN.get(n);
+    if (!row) { out.push({ n, text, pieces: [{ lineId: null, sugyaIdx: -1, rowIdx: 0, text, runs: printRuns(text, false) }] }); return; }
+    const parts = splitPrintRow(text, row.pieces);
+    out.push({
+      n, text,
+      pieces: row.pieces.map((p, k) => ({ ...p, text: parts[k], runs: printRuns(parts[k], p.runs.length > 0 && p.runs.every(x => x.strong)) })),
+    });
+  });
+  rows.forEach(r => { if (r.n > printLines.length) out.push(r); });
+  return out;
+}
+
+// The printed line list for one daf, or null while loading, when the
+// module does not ship one, or when print wording is switched off.
+function useVilnaPrintLines(daf, enabled) {
+  const [state, setState] = useState({ daf: null, lines: null });
+  useEffect(() => {
+    if (!enabled || !/^\d+[ab]$/.test(daf) || !/^[a-z0-9]+$/.test(String(TRACTATE_META.id || ""))) return;
+    let live = true;
+    fetch("modules/" + TRACTATE_META.id + "/assets/talmuddev/" + daf + ".json")
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(x => typeof x === "string") ? j.lines : null }); })
+      .catch(() => { if (live) setState({ daf, lines: null }); });
+    return () => { live = false; };
+  }, [daf, enabled]);
+  return enabled && state.daf === daf ? state.lines : null;
 }
 
 function HeRuns({ runs }) {
@@ -607,7 +707,10 @@ const PEREK_ORDINALS_HE = ["", "ראשון", "שני", "שלישי", "רביעי
 const RASHI_SCALE = 0.74;
 const RASHI_LINE_HEIGHT = 1.42;
 
-function VilnaPage({ daf, perek, content, tweaks, layout, linkedRashiMap }) {
+function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
+  const printWording = tweaks.printWording !== false;
+  const printLines = useVilnaPrintLines(daf, printWording);
+  const layout = useVilnaLayout(content.sugyot, tweaks.nekudot, printLines);
   const [sel, setSel] = useState(null);
   const enRef = useRef(null);
   useEffect(() => { setSel(null); }, [daf]);
@@ -664,6 +767,7 @@ function VilnaPage({ daf, perek, content, tweaks, layout, linkedRashiMap }) {
   }, [layout, rashiRows]);
 
   const select = (lineId) => {
+    if (!lineId) return;
     setSel(cur => cur === lineId ? null : lineId);
     const box = enRef.current;
     const target = box && box.querySelector('[data-en-for="' + lineId + '"]');
@@ -704,6 +808,10 @@ function VilnaPage({ daf, perek, content, tweaks, layout, linkedRashiMap }) {
             {stripNekudot(perek.name_he || "")}<i/>פרק {PEREK_ORDINALS_HE[perek.n] || perek.n}<i/>{stripNekudot(TRACTATE_META.title_he || "")}
           </span>
           <span className="vp-head-amud">{amudB ? "ע״ב" : "ע״א"}</span>
+        </div>
+        <div className="vp-wording" dir="ltr" lang="en" role="group" aria-label="Gemara wording" data-print-ready={printLines ? "1" : "0"}>
+          <button type="button" aria-pressed={printWording} onClick={() => setTweak("printWording", true)}>Print wording</button>
+          <button type="button" aria-pressed={!printWording} onClick={() => setTweak("printWording", false)}>Vocalized</button>
         </div>
         <div className="vp-body">
           <div className="vp-rashi" style={shape ? { width: shape.rashiW.toFixed(3) + "em" } : undefined}>
@@ -2167,7 +2275,7 @@ function App() {
                 perek={perek}
                 content={content}
                 tweaks={tweaks}
-                layout={vilnaLayout}
+                setTweak={setTweak}
                 linkedRashiMap={linkedRashiMap}
               />
             ) : renderedSugyot}
@@ -2213,6 +2321,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "boldLiteral": true,
   "vilnaLines": true,
   "pageView": false,
+  "printWording": true,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
