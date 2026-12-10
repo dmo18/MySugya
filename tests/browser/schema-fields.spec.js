@@ -41,17 +41,13 @@ function collectPageErrors(page) {
   return errors;
 }
 
-// Runs in the page. Opens every quiz and scenes panel, reveals every answer,
+// Runs in the page. Shows every study tab ("Show all"), reveals every answer,
 // then compares each sugya's data with its rendered DOM. Returns
 // { problems: string[], counts: { field: number of sugyot checked } }.
 async function auditDaf(page, daf) {
-  // Open the Quiz and Scenes chips and reveal every answer.
-  await page.evaluate(() => {
-    for (const chip of document.querySelectorAll('.sugya .chips > button.chip')) {
-      const label = chip.querySelector('span')?.textContent;
-      if ((label === 'Quiz' || label === 'Scenes') && chip.getAttribute('aria-expanded') !== 'true') chip.click();
-    }
-  });
+  // Show every study panel and reveal every answer.
+  for (const btn of await page.locator('.sugya .sg-tab[data-tab="all"]').all()) await btn.click();
+  await expect(page.locator('.sugya .sg-panel[hidden]')).toHaveCount(0);
   await page.evaluate(() => {
     for (const b of document.querySelectorAll('.sugya .quiz-reveal')) b.click();
   });
@@ -154,7 +150,7 @@ async function auditDaf(page, daf) {
       if (!root) { problems.push(`${where}: sugya not rendered`); continue; }
       const display = s.display || {};
       const learning = s.learning || {};
-      const desk = root.querySelector('.desktop-understanding');
+      const desk = root.querySelector('.sugya-body');
 
       // difficulty
       const level = root.querySelector('[data-field="difficulty"]');
@@ -327,8 +323,9 @@ async function auditDaf(page, daf) {
         }
       });
 
-      // On a desktop viewport the fields in the understanding panel and the
-      // sugya header must actually be laid out, not just present in the DOM.
+      // On a desktop viewport, with every study panel shown, the fields in the
+      // overview, the study panel and the sugya header must actually be laid
+      // out, not just present in the DOM.
       const mustBeVisible = [level, root.querySelector('[data-field="topicTags"]')]
         .concat(desk ? [...desk.querySelectorAll('[data-field]')] : [])
         .filter(Boolean);
@@ -379,6 +376,7 @@ test.describe('Schema fields are shown on the rendered page', () => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(`/index.html?module=${MODULE_ID}&daf=2a`);
     await expect(page.locator('.sugya').first()).toBeVisible();
+    await page.locator('.sugya').first().getByRole('button', { name: /argument/i }).click();
     const link = page.locator('.arg-step .src-ref-link[data-ref-line-id]').first();
     const lineId = await link.getAttribute('data-ref-line-id');
     await link.click();
