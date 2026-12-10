@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -1052,6 +1053,108 @@ def test_38_catchword_row_is_the_only_source_store_change_a_semantic_pr_may_make
         assert code != 0 and "short gemara segment" in out, out
         code, out = attempt(lines[:at] + row + row + lines[at:], good)
         assert code != 0 and "exactly the two lines" in out, out
+    finally:
+        shutil.rmtree(dest.parent, ignore_errors=True)
+
+
+def test_39_segment_placement_may_move_a_segment_but_never_a_letter():
+    """Owner decision 2026-12-10: with ownerApprovedSegmentPlacement a semantic
+    repair PR may move a segment between topics, renumber its printed line or
+    move a display break in source_store.js. Hebrew and English must stay
+    letter for letter, other daf may not change, and Rashi entries may only
+    follow a declared line id rename."""
+    dest, base_sha = _make_repo_copy_fixture()
+    try:
+        store = dest / "modules/yoma/source_store.js"
+        lines = store.read_text(encoding="utf-8").split("\n")
+        start = next(i for i, line in enumerate(lines) if line.startswith('  "2a": {'))
+        end = next(i for i, line in enumerate(lines) if line.startswith('  "2b": {'))
+        vl = [i for i in range(start, end) if lines[i].lstrip().startswith("vilna_line:")]
+        assert len(vl) >= 3
+        learn_path = dest / "modules/yoma/assets/learning/yoma/2a.learning.json"
+        base_doc = json.loads(learn_path.read_text(encoding="utf-8"))
+        ids = [x["id"] for x in base_doc["sugyot"]]
+        registry_path = dest / "docs/reports/data/yoma-semantic-certifications.json"
+        registry_path.write_text(registry_path.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+        manifest_path = dest / ".semantic-repair-manifest.json"
+        approval = "Owner approved the placement fix on a decision card, 2026-12-10."
+        old_id = base_doc["rashiTranslations"][0]["linkedGemaraLineIds"][0]
+        good = {"segmentPlacement": {"authorization": "ownerApprovedSegmentPlacement", "approval": approval,
+                                     "changes": ["a segment is renumbered"], "lineIdRenames": {old_id: old_id + "x"}}}
+
+        def attempt(store_lines, manifest_extra, sugya_ids=ids, rashi=None):
+            store.write_text("\n".join(store_lines), encoding="utf-8")
+            doc = json.loads(json.dumps(base_doc))
+            doc["sugyot"][-1]["lineRange"]["endVilnaLine"] += 1
+            if rashi:
+                rashi(doc["rashiTranslations"])
+            learn_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            manifest = {"schemaVersion": "1.0", "type": "semantic-daf-repair", "module": "yoma", "daf": "2a",
+                        "sugyaIds": sugya_ids, "firstReviewId": "test-review"}
+            manifest.update(manifest_extra)
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            _git(["add", "-A"], dest)
+            _git(["-c", "user.email=t@t.local", "-c", "user.name=t", "commit", "-q", "-m", "attempt"], dest)
+            r = subprocess.run(["python3", "scripts/semantic_repair_scope_v2.py", "--base", base_sha],
+                               cwd=str(dest), capture_output=True, text=True)
+            return r.returncode, r.stdout + r.stderr
+
+        # Renumber one printed line and move that segment (both physical lines) one segment later.
+        moved = list(lines)
+        moved[vl[1]] = re.sub(r"vilna_line: \d+", "vilna_line: 77", moved[vl[1]], count=1)
+        code, out = attempt(moved, {})
+        assert code != 0 and "protected" in out, out
+        code, out = attempt(moved, good)
+        assert code == 0 and "letter for letter" in out, out
+        code, out = attempt(moved, {"segmentPlacement": dict(good["segmentPlacement"], authorization="self")})
+        assert code != 0, out
+        code, out = attempt(moved, {"segmentPlacement": dict(good["segmentPlacement"], approval="ok")})
+        assert code != 0, out
+        code, out = attempt(moved, good, sugya_ids=ids[:1])
+        assert code != 0 and "every sugya" in out, out
+        code, out = attempt(lines, good)
+        assert code != 0 and "did not change" in out, out
+
+        # A display break may move; a letter may not.
+        he_line = vl[1] - 1
+        assert 'he: "' in moved[he_line]
+        letter = list(moved)
+        letter[he_line] = letter[he_line].replace('he: "', 'he: "\u05d0', 1)
+        code, out = attempt(letter, good)
+        assert code != 0 and "segment text or order changed" in out, out
+        english = list(moved)
+        english[vl[1]] = english[vl[1]].replace('en: "', 'en: "X', 1)
+        code, out = attempt(english, good)
+        assert code != 0 and "segment text or order changed" in out, out
+
+        # Another daf may not change, and topic headers may not change.
+        other = list(moved)
+        far = next(i for i in range(end, len(other)) if other[i].lstrip().startswith("vilna_line:"))
+        other[far] = re.sub(r"vilna_line: \d+", "vilna_line: 78", other[far], count=1)
+        code, out = attempt(other, good)
+        assert code != 0 and "outside the 2a block" in out, out
+        header = list(moved)
+        title = next(i for i in range(start, end) if header[i].lstrip().startswith("title:"))
+        header[title] = header[title].replace('title: "', 'title: "X', 1)
+        code, out = attempt(header, good)
+        assert code != 0 and "topic headers" in out, out
+
+        # Rashi links may follow the declared rename and nothing else.
+        def rename_ok(rt):
+            rt[0]["linkedGemaraLineIds"] = [old_id + "x" if x == old_id else x for x in rt[0]["linkedGemaraLineIds"]]
+
+        def rename_bad(rt):
+            rt[0]["linkedGemaraLineIds"] = ["yoma-002a-l99"]
+
+        def english_edit(rt):
+            rt[0]["en"] = rt[0]["en"] + " changed"
+
+        code, out = attempt(moved, good, rashi=rename_ok)
+        assert code == 0, out
+        code, out = attempt(moved, good, rashi=rename_bad)
+        assert code != 0 and "declared line id renames" in out, out
+        code, out = attempt(moved, good, rashi=english_edit)
+        assert code != 0 and "declared line id renames" in out, out
     finally:
         shutil.rmtree(dest.parent, ignore_errors=True)
 

@@ -397,9 +397,19 @@ def main() -> None:
     ap.add_argument("--ratchet", action="store_true")
     ap.add_argument("--base", default="origin/main")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--list-certified", action="store_true",
+                    help="print a JSON array of the sugya ids that compute as CERTIFIED and exit")
     ap.add_argument("--normalize-registry", action="store_true",
                     help="rewrite the registry file in its one canonical form and exit")
     args = ap.parse_args()
+
+    if args.list_certified:
+        # Machine-readable list of sugya ids whose LIVE computed state is
+        # CERTIFIED under the trust policy. Used by scripts/build.mjs to tell
+        # the app which sections to label "Not yet checked".
+        _counts, _details = corpus_status(args.module)
+        print(json.dumps(sorted(sid for sid, d in _details.items() if d["state"] == "CERTIFIED")))
+        return
 
     if args.normalize_registry:
         sc.write_registry(args.module, load_registry(args.module))

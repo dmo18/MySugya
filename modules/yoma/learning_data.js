@@ -3130,7 +3130,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-002b-l12",
                 vilnaLine: 14,
-                note: "'the whole mishmar beit av'"
+                note: "'the whole mishmeret beit av'"
               }
             ]
           },
@@ -3285,14 +3285,14 @@ const DAF_CONTENT = {
           title: "Excluding a single Festival: seven-for-one cannot become seven-for-seven",
           oneLine: "Even a single Festival is excluded: we derive separation of seven days for one day from separation of seven for one, and a Festival's would be seven for seven.",
           shortSummary: "What if the separation applies before one Festival? If one objects that we would not know which - Passover, with which Scripture opens, or Sukkot, whose commandments are many - the Gemara answers rather: we derive separation of seven days for one day from separation of seven days for one day, and do not derive separation of seven for seven from separation of seven for one.",
-          whats: "Next the Gemara proposes a single Festival. If one objects that we would not know which - Passover, since Scripture opens with it, or Sukkot, since its commandments are many - the Gemara does not rest on that. Rather: we derive separation of seven days for one day from separation of seven days for one day, and do not derive separation of seven for seven from separation of seven for one. A Festival lasts seven days.",
+          whats: "Next the Gemara proposes a single Festival. If one objects that we would not know which - Passover, since Scripture opens with it, or Sukkot, since its commandments are many - the Gemara does not rest on that. Rather: we derive separation of seven days for one day from separation of seven days for one day, and do not derive separation of seven for seven from separation of seven for one. Passover and Sukkot each last seven days.",
           hint: "Why does the Gemara not apply the separation to even a single Festival?"
         },
         learning: {
           learnerQuestion: "What's wrong with requiring separation before just one Festival, say Passover?",
           coreTension: "Once the Festivals as a group are set aside, the Gemara proposes a single Festival. What still keeps the separation from applying to it?",
           coreMove: "The Gemara compares the shape of the separation: seven days for one day is derived from seven days for one day; a Festival's would be seven days for seven.",
-          resolution: "We derive separation of seven days for one day from separation of seven days for one day. A Festival lasts seven days, so separation before it would be seven for seven, which is not derived from seven for one.",
+          resolution: "We derive separation of seven days for one day from separation of seven days for one day. Passover and Sukkot each last seven days, so separation before either would be seven for seven, which is not derived from seven for one.",
           takeaway: {
             type: "derivation_principle",
             text: "The Gemara also matches the shape of the separation: seven-for-one is derived from seven-for-one, so a seven-day Festival (seven for seven) is excluded."
@@ -3304,7 +3304,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The question 'which Festival would it be?' is not what decides it. The Gemara says 'rather' and turns to the shape of the separation: seven for one, not seven for seven.",
           learningBlocker: "Students may think the difficulty is choosing between Passover and Sukkot. The Gemara sets that aside with 'rather' and excludes a single Festival because its separation would be seven for seven.",
-          memoryAnchor: "Seven for one, not seven for seven: a Festival lasts seven days, and seven-for-seven is not derived from seven-for-one."
+          memoryAnchor: "Seven for one, not seven for seven: Passover and Sukkot last seven days, and seven-for-seven is not derived from seven-for-one."
         },
         lines: [
           { id: "yoma-002b-l19", kind: "gemara", he: "וְאֵימָא רֶגֶל אֶחָד!\nוְכִי תֵּימָא: לָא יָדְעִינַן הֵי מִינַּיְיהוּ, אִי חַג הַמַּצּוֹת,\nהוֹאִיל וּפָתַח בּוֹ הַכָּתוּב תְּחִלָּה, אִי חַג הַסּוּכּוֹת,\nהוֹאִיל וּמְרוּבָּה מִצְוָתוֹ!",
@@ -3347,7 +3347,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Seven-for-one principle",
             speaker: "Gemara",
-            text: "We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. A Festival lasts seven days, so it is not derived from this model.",
+            text: "We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. (Explanation: Passover and Sukkot each last seven days, so they are not derived from this model.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3389,7 +3389,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "Why can't the seven-day separation be derived for a single Festival such as Passover?",
-            answer: "We derive separation of seven days for one day from separation of seven days for one day. A Festival lasts seven days, so its separation would be seven for seven, and we do not derive separation of seven for seven from separation of seven for one.",
+            answer: "We derive separation of seven days for one day from separation of seven days for one day. Passover and Sukkot each last seven days, so their separation would be seven for seven, and we do not derive separation of seven for seven from separation of seven for one.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3404,8 +3404,8 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "What does 'prisha shivah le-yom echad' mean in this context?",
-            answer: "Separation of seven days for one day: seven days of separation before a single day (Rashi: for the eighth day alone). A Festival lasts seven days, so separation for it would be seven for seven.",
+            question: "What does 'perishat shiv'ah le-yom echad' mean in this context?",
+            answer: "Separation of seven days for one day: seven days of separation before a single day (Rashi: for the eighth day alone). Passover and Sukkot each last seven days, so separation for either would be seven for seven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3441,9 +3441,9 @@ const DAF_CONTENT = {
         sugyaNumber: 5,
         lineRange: {
           startLineId: "yoma-002b-l23",
-          endLineId: "yoma-002b-l28",
+          endLineId: "yoma-002b-l30",
           startVilnaLine: 23,
-          endVilnaLine: 29
+          endVilnaLine: 30
         },
         display: {
           title: "Shemini Atzeret excluded; kal va-chomer rejected by Rav Mesharshiyya and Rav Ashi",
@@ -3466,7 +3466,7 @@ const DAF_CONTENT = {
             category: "logical",
             notes: "A kal va-chomer is answered by a reading of the verse and by a comparison with the primary Festival."
           },
-          ahaMoment: "Rav Ashi's argument is meant to hold even for the view that Shemini Atzeret is a Festival in its own right: he begins to say that this view applies regarding certain matters - and the daf breaks off mid-sentence.",
+          ahaMoment: "Rav Ashi's argument is meant to hold even for the view that Shemini Atzeret is a Festival in its own right: he begins to say 'that applies regarding...' - and the daf breaks off mid-sentence.",
           learningBlocker: "Students may find the kal va-chomer compelling and wonder why it does not decide the matter. Rav Mesharshiyya answers from the wording of the verse, and Rav Ashi from the primary Festival.",
           memoryAnchor: "Two independent answers to the kal va-chomer: Rav Mesharshiyya notes the verse writes 'hazeh' ('as he did on this day'), read as 'kazeh' - like this - so separation applies only to something like it, and more sanctity does not extend it. Separately, Rav Ashi argues that the primary Festival itself needs no separation, so what is secondary to it cannot require it."
         },
@@ -3479,7 +3479,10 @@ const DAF_CONTENT = {
             sefaria_ref: "Yoma.2b.11", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-002b-l28", kind: "gemara", he: "רַב אָשֵׁי אָמַר: מִי אִיכָּא מִידֵּי דְּעִיקַּר רֶגֶל לָא בָּעֵי פְּרִישָׁה, טָפֵל דִּידֵיהּ בָּעֵי\nפְּרִישָׁה? וַאֲפִילּוּ לְמַאן דְּאָמַר שְׁמִינִי רֶגֶל בִּפְנֵי עַצְמוֹ הוּא, הָנֵי מִילֵּי לְעִנְיַן",
             vilna_line: 28, en: "<b>Rav Ashi said:</b> There is another reason why it could not be that sequestering is required prior to the Eighth Day of Assembly. Is <b>there</b> any <b>matter where the primary Festival,</b> the first day of <i>Sukkot</i>, <b>does not require sequestering,</b> as was already proven, while that which is <b>secondary to it requires sequestering?</b> Since the Eighth Day of Assembly is an addendum to <i>Sukkot</i>, could its sanctity and stringency be greater than that which is associated with the primary Festival? <b>And even according to the one who said: The Eighth</b> Day of Assembly <b>is a Festival in and of itself</b> and is not part of the festival of <i>Sukkot</i>, <b>that applies only to the matter of</b>", en_lit: "Rav Ashi said: there matter where the primary Festival, does not require sequestering, secondary to it requires sequestering? And even according to the one who said: The Eighth is a Festival in and of itself that applies only to the matter of",
-            sefaria_ref: "Yoma.2b.12", commentaries: { rashi: [], tosafot: [] } }
+            sefaria_ref: "Yoma.2b.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "yoma-002b-l30", kind: "gemara", he: "פָּזֵ״ר",
+            vilna_line: 30, en: "", en_lit: "",
+            sefaria_ref: "Yoma.3a.1", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {
@@ -3565,13 +3568,19 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Rav Ashi: the primary Festival needs no separation",
             speaker: "Rav Ashi",
-            text: "Is there anything where the primary Festival requires no separation but what is secondary to it does? The primary Festival needs no separation, so Shemini Atzeret, secondary to it, cannot be stricter.",
+            text: "Is there anything where the primary Festival requires no separation but what is secondary to it does? The primary Festival needs no separation, so Shemini Atzeret, secondary to it, cannot be stricter. He adds: and even according to the one who says Shemini is a Festival in its own right, that applies regarding... (the sentence continues on the next amud).",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-002b-l28",
                 vilnaLine: 28,
                 note: "Rav Ashi: primary Festival needs no separation"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-002b-l28",
+                vilnaLine: 29,
+                note: "Even according to the one who says Shemini is a Festival in its own right"
               }
             ]
           }
@@ -3583,7 +3592,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "Rav Ashi's argument assumes Shemini Atzeret is not an independent holiday.",
-            correction: "Rav Ashi's argument explicitly applies even according to the view that Shemini Atzeret is a Festival in its own right: he begins to limit that independence to certain matters ('that applies regarding...'), and the sentence continues beyond this sugya's lines onto 3a.",
+            correction: "Rav Ashi's argument is stated to apply even according to the view that Shemini Atzeret is a Festival in its own right: he begins 'that applies regarding...', and the sentence continues beyond this sugya's lines onto 3a.",
             correctedByStepId: "step-05"
           }
         ],
@@ -3650,9 +3659,9 @@ const DAF_CONTENT = {
         en: "The eighth day, called Atzeret (Rashi), following the Festival. On this daf it is proposed as a day requiring separation, since its separation would also be seven days for one day, and is set aside because sanctity precedes it. Rav Ashi argues that the primary Festival needs no separation, so what is secondary to it cannot, even according to the view that Shemini is a Festival in its own right; the daf ends as he begins to limit that view."
       },
       {
-        he: "מִשְׁמָר / בֵּית אָב",
-        translit: "Mishmar / Beit Av",
-        en: "The Temple priestly rotation. Rashi explains that each watch (mishmar) is divided into patrilineal families (batei av), each serving on its own day of the week. The Gemara suggests the whole beit av could be required to separate, since it is not known in advance which individual kohen will be chosen to serve."
+        he: "מִשְׁמֶרֶת / בֵּית אָב",
+        translit: "Mishmeret / Beit Av",
+        en: "The Temple priestly rotation. Rashi explains that each watch (mishmeret) is divided into patrilineal families (batei av), each serving on its own day of the week. The Gemara suggests the whole beit av could be required to separate, since it is not known in advance which individual kohen will be chosen to serve."
       }
     ],
     rashiLines: [

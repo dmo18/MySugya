@@ -1874,6 +1874,32 @@ def resolve_base(base):
     return f"origin/{env_base}" if env_base else "origin/main"
 
 
+def mask_chapter_table(text):
+    """Return source-store text with the chapter table masked: the PERAKIM
+    block body and every per-daf `perek: N` number. Two files that are equal
+    after masking differ only in chapter metadata."""
+    text = re.sub(r"(const PERAKIM = \[).*?(\n\];)", r"\1<PERAKIM>\2", text, count=1, flags=re.S)
+    return re.sub(r"(\{ id: \"[0-9]+[ab]\",\s+perek: )[0-9]+", r"\1<N>", text)
+
+
+def chapter_table_scope_errors(mb, source_store):
+    """A chapter-table-correction PR may change only the chapter table.
+    Proven by comparing the masked source store at the merge-base and now."""
+    if not source_store:
+        return ["chapter-table-correction: module has no sourceStore path"]
+    base = sh(["git", "show", f"{mb}:{source_store}"])
+    if base.returncode != 0:
+        return [f"chapter-table-correction: cannot read {source_store} at the merge-base"]
+    head = (REPO / source_store).read_text(encoding="utf-8")
+    if "const PERAKIM = [" not in head:
+        return [f"{source_store}: PERAKIM block not found"]
+    if mask_chapter_table(base.stdout) != mask_chapter_table(head):
+        return [f"{source_store}: something other than the chapter table changed "
+                "(only the PERAKIM block and per-daf `perek:` numbers may change in a "
+                "chapter-table-correction PR; Gemara text and daf topics are protected)"]
+    return []
+
+
 def cmd_scope(opts):
     m, spec = load_manifest(opts.manifest)
     base = resolve_base(opts.base)
@@ -1918,6 +1944,8 @@ def cmd_scope(opts):
                     "--base", base, "--module", m["module"]])
             if r.returncode != 0:
                 errors.append("check_line_break_only failed:\n" + (r.stdout + r.stderr)[-1500:])
+        if m["type"] == "chapter-table-correction":
+            errors.extend(chapter_table_scope_errors(mb, paths.get("sourceStore")))
         if m["type"] == "generated-refresh":
             src_changed = [p for p in changed if p.startswith(paths["sourceAssetsRoot"] + "/")]
             if src_changed:
