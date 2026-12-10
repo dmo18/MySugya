@@ -263,6 +263,19 @@ def main():
               f"scope gate is a no-op (allowlist ratchet still verified).")
         return
 
+    # Owner decision 2026-12-10: a fresh semantic repair manifest that carries
+    # an authorized catchwordRow may add that one row to source_store.js. The
+    # exact shape of the change is enforced by semantic_repair_scope_v2.py,
+    # which CI runs for every PR that carries the semantic manifest.
+    catchword_row_ok = False
+    _sm = Path(SEMANTIC_MANIFEST_PATH)
+    if _sm.exists() and SEMANTIC_MANIFEST_PATH in changed:
+        try:
+            _row = json.loads(_sm.read_text()).get("catchwordRow") or {}
+        except (OSError, json.JSONDecodeError):
+            _row = {}
+        catchword_row_ok = _row.get("authorization") == "ownerApprovedCatchwordRow"
+
     # 1. File-set rules
     for p in changed:
         for fp in FORBIDDEN_PREFIXES:
@@ -278,6 +291,7 @@ def main():
             or p.startswith(RASHI_CAMPAIGN_DOC_PREFIX)
             or p.startswith(RASHI_STEP6_REPORT_PREFIX)
             or p.startswith(RASHI_STEP6_RECORDS_PREFIX)
+            or (p == "modules/yoma/source_store.js" and catchword_row_ok)
         )
         if not allowed and not any(p.startswith(fp) for fp in FORBIDDEN_PREFIXES):
             errors.append(f"file-set: {p} is outside the allowed content-PR file set")

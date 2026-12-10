@@ -997,6 +997,65 @@ def test_37_context_crossreference_lines_must_exist_and_lie_in_the_continuity_ra
                          extra_line={"daf": "40a", "startVilnaLine": 1, "endVilnaLine": 1})[0] != "CERTIFIED"
 
 
+def test_38_catchword_row_is_the_only_source_store_change_a_semantic_pr_may_make():
+    """Owner decision 2026-12-10: a semantic repair PR may add the one printed
+    catchword row a page is missing, and nothing else in source_store.js."""
+    dest, base_sha = _make_repo_copy_fixture()
+    try:
+        store = dest / "modules/yoma/source_store.js"
+        original = store.read_text(encoding="utf-8")
+        lines = original.split("\n")
+        # After the last segment of the first daf block: find the first "        ]," that closes a lines array.
+        at = next(i for i, line in enumerate(lines) if line == "        ],")
+        row = ['          { kind: "gemara", he: "\u05d3\u05db\u05dc",', '          vilna_line: 99, en: "" },']
+        learn_path = dest / "modules/yoma/assets/learning/yoma/2a.learning.json"
+        doc = json.loads(learn_path.read_text(encoding="utf-8"))
+        ids = [x["id"] for x in doc["sugyot"]]
+        doc["sugyot"][-1]["lineRange"]["endVilnaLine"] += 1
+        learn_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        registry_path = dest / "docs/reports/data/yoma-semantic-certifications.json"
+        registry_path.write_text(registry_path.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+        manifest_path = dest / ".semantic-repair-manifest.json"
+        approval = "Owner approved the row on a decision card, 2026-12-10."
+
+        def attempt(store_lines, manifest_extra, sugya_ids=ids):
+            store.write_text("\n".join(store_lines), encoding="utf-8")
+            manifest = {"schemaVersion": "1.0", "type": "semantic-daf-repair", "module": "yoma", "daf": "2a",
+                        "sugyaIds": sugya_ids, "firstReviewId": "test-review"}
+            manifest.update(manifest_extra)
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            _git(["add", "-A"], dest)
+            _git(["-c", "user.email=t@t.local", "-c", "user.name=t", "commit", "-q", "-m", "attempt"], dest)
+            r = subprocess.run(["python3", "scripts/semantic_repair_scope_v2.py", "--base", base_sha],
+                               cwd=str(dest), capture_output=True, text=True)
+            return r.returncode, r.stdout + r.stderr
+
+        good_store = lines[:at] + row + lines[at:]
+        good = {"catchwordRow": {"vilnaLine": 99, "authorization": "ownerApprovedCatchwordRow", "approval": approval}}
+        code, out = attempt(good_store, {})
+        assert code != 0 and "protected" in out, out
+        code, out = attempt(good_store, good)
+        assert code == 0, out
+        code, out = attempt(good_store, {"catchwordRow": {"vilnaLine": 99, "authorization": "self", "approval": approval}})
+        assert code != 0, out
+        code, out = attempt(good_store, {"catchwordRow": dict(good["catchwordRow"], vilnaLine=98)})
+        assert code != 0 and "vilna_line" in out, out
+        code, out = attempt(good_store, good, sugya_ids=ids[:1])
+        assert code != 0 and "every sugya" in out, out
+        edited = list(good_store)
+        target = next(i for i, line in enumerate(edited) if "vilna_line: 1," in line)
+        edited[target] = edited[target].replace("vilna_line: 1,", "vilna_line: 1 ,")
+        code, out = attempt(edited, good)
+        assert code != 0 and "may not remove or change" in out, out
+        long_row = ['          { kind: "gemara", he: "' + "\u05d0" * 40 + '",', row[1]]
+        code, out = attempt(lines[:at] + long_row + lines[at:], good)
+        assert code != 0 and "short gemara segment" in out, out
+        code, out = attempt(lines[:at] + row + row + lines[at:], good)
+        assert code != 0 and "exactly the two lines" in out, out
+    finally:
+        shutil.rmtree(dest.parent, ignore_errors=True)
+
+
 def main() -> None:
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     for t in tests:
