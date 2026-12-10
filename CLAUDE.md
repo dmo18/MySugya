@@ -406,6 +406,7 @@ Finalized in `docs/reports/yoma-enrichment-contract-decision.md`; enforced by `s
 - `requiresUnderstanding` holds **sugya ids only**, all of which must resolve. Prose prerequisites belong in the new `prerequisiteKnowledge: string[]`. Never invent an id from prose.
 - `topicTags` are **lowercase hyphen-separated ASCII slugs**, not display labels. No duplicates within a sugya.
 - `visualizableElements` use `{ item, type?, label?, role?, priority? }`. `item` is required. Never fabricate `role` or `priority`.
+- A `finalRuling` that a source-first audit found unsupported is withheld from display through `modules/yoma/assets/ruling_holds.json` (task type `ruling-hold`, built into `TRACTATE_META.rulingHolds`). A hold is hide-only, binds to the exact audited text, and lapses by itself when the daf's certification rewrites the field. It never replaces certification and is never evidence that an unheld ruling is correct. Audit record: `docs/reports/data/yoma-ruling-audit.json`.
 - `concepts` is a **removed** field scheduled for corpus-wide deletion. Do not repair it, do not populate it, and do not define a new contract for it. `conceptRefs` is a different reserved field.
 
 The gate is baseline-and-ratchet: known legacy debt is frozen in `scripts/baselines/enrichment_contract_debt.json`. New debt is always a failure, counts may only fall, and a repair must leave its target clean (`--targets <sugyaId>`). Never delete or weaken a rule to make it pass, and never rewrite the baseline outside a reviewed docs-tooling change.
