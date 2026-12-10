@@ -1,6 +1,6 @@
 # Rashi helper English fixes from measured certification, Yoma 6b
 
-Source: two blind discovery reviews under `docs/certification-standard.md` (review ids mc1-6b-d1, mc1-6b-d2), each finding quoted against the Hebrew line and adjudicated by the lead. 7 entries changed. Rashi Hebrew and Rashi placement are unchanged. The changed lines are read again by two fresh blind reviewers before the page is recorded as measured.
+Source: blind reviews under `docs/certification-standard.md`: entries 4, 17, 18 and 29 from the discovery reviews (mc1-6b-d1, mc1-6b-d2), entries 22, 26 and 27 from minor findings of the second round (mc1-6b-c1, mc1-6b-c2, mc1-6b-recheck). Each finding was checked against the Hebrew line by the lead. 7 entries changed. Rashi Hebrew and Rashi placement are unchanged. The changed lines are read again by two fresh blind reviewers before the page is recorded as measured.
 
 ## rashi-yoma-006b-004
 
