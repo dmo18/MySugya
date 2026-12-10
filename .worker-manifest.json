@@ -1,5 +1,5 @@
 {
- "type": "chapter-table-correction",
+ "type": "vilna-line-breaks",
  "module": "yoma",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
@@ -9,17 +9,19 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
+ "authorizations": [
+  "ownerApprovedLineBreaks"
+ ],
  "maxBatch": null,
  "allowedFiles": [
   "modules/<module>/source_store.js",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
-  "docs/rashi-audit-backlog.md",
-  "docs/reports/process-review-2026-12-10.md",
   "package.json",
   "package-lock.json",
+  "docs/rashi-audit-backlog.md",
+  "docs/reports/vilna-line-breaks-*.md",
   ".worker-manifest.json"
  ],
  "allowedJsonPaths": [],
@@ -37,9 +39,14 @@
  "allowlistPolicy": "forbidden",
  "structurePolicy": "forbidden",
  "requiredValidators": [
+  "check:line-breaks-only",
+  "validate:yoma",
+  "validate:en:yoma",
+  "validate:daftext:yoma",
   "validate:offline:yoma"
  ],
  "generationCommands": [
+  "python3 scripts/vilna_break_audit.py --module yoma --apply",
   "cd modules/yoma && python3 scripts/build_learning_data.py",
   "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
  ],
@@ -48,9 +55,9 @@
   "npm test"
  ],
  "escalationTriggers": [
-  "an entry is not backed by a source-first audit of the sugya's own lines",
-  "the change would add or alter any learner-facing text instead of hiding it",
-  "any learning JSON, certificate, or source file would need to change",
+  "a break cannot be confirmed on a scan of the printed page",
+  "the fix would need a vilna_line label, line id, lineRange or any character to change",
+  "a page with a MEASURED assurance record would become stale",
   "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
