@@ -78,6 +78,7 @@ MySugya/
   tweaks-panel.jsx              Settings UI, generic
   daf.html                      Legacy redirect shim
   favicon.svg                   App icon
+  fonts/                        Self-hosted Hebrew typefaces (OFL)
   dist/                         Production build output, generated and ignored
   .github/workflows/
     deploy-pages.yml            Build, verify, test, and deploy dist to Pages

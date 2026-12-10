@@ -192,3 +192,93 @@ test.describe('Untranslated lines', () => {
     expect(blank).toBe(0);
   });
 });
+
+test.describe('Vilna layout', () => {
+  // Every printed row the data declares for a daf: a segment's first row is
+  // its vilna_line, and each "\n" in its Hebrew starts the next printed row.
+  const printedRows = (daf) => {
+    const rows = new Set();
+    for (const s of DAF_CONTENT[daf].sugyot) {
+      for (const l of s.lines.filter(Boolean)) {
+        if (l.vilna_line == null) continue;
+        l.he.split('\n').forEach((_, i) => rows.add(l.vilna_line + i));
+      }
+    }
+    return [...rows].sort((a, b) => a - b);
+  };
+
+  test('study view labels Mishnah and Gemara and sets whole printed lines to one justified measure', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.line').first()).toBeVisible();
+    await expect(page.locator('.line[data-kind="mishna"] .line-tag').first()).toContainText('Mishnah');
+    await expect(page.locator('.line[data-kind="gemara"] .line-tag').first()).toContainText('Gemara');
+    await expect(page.locator('.line-tag', { hasText: 'Aside' })).toHaveCount(0);
+
+    // Whole printed lines of one segment share a width and are justified.
+    const full = page.locator('.line[data-gemara-line-id="yoma-002a-l08"] .vilna-row[data-vmode="full"] .vilna-row-text');
+    await expect(full.first()).toBeVisible();
+    const boxes = await full.evaluateAll(els => els.map(el => ({
+      w: Math.round(el.getBoundingClientRect().width),
+      align: getComputedStyle(el).textAlignLast,
+    })));
+    expect(boxes.length).toBeGreaterThan(3);
+    for (const b of boxes) {
+      expect(b.align).toBe('justify');
+      expect(Math.abs(b.w - boxes[0].w)).toBeLessThanOrEqual(2);
+    }
+    // The Hebrew is drawn in the bundled typeface, not a device fallback.
+    expect(await page.evaluate(() => document.fonts.check('500 20px "Frank Ruhl Libre"', 'אבג'))).toBe(true);
+    expect(errors).toEqual([]);
+  });
+
+  test('Vilna page view shows one row per printed line, Rashi beside it, and links a line to its English and Rashi', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.line').first()).toBeVisible();
+    await page.getByRole('button', { name: 'Vilna page' }).click();
+    await expect(page.locator('[data-testid="vilna-page"]')).toBeVisible();
+    await expect(page.locator('.line')).toHaveCount(0);
+
+    const expected = await page.evaluate(printedRows, '2a');
+    const shown = await page.locator('.vp-row').evaluateAll(els => els.map(el => Number(el.dataset.vilnaRow)));
+    expect(shown).toEqual(expected);
+
+    // Every linked Rashi line is on the page, in order, in Rashi script.
+    const rashiIds = await page.evaluate(() => DAF_CONTENT['2a'].rashiLines.filter(r => (r.linkedGemaraLineIds || []).length).map(r => r.id));
+    expect(await page.locator('.vp-rashi-row').evaluateAll(els => els.map(el => el.dataset.vpRashiId))).toEqual(rashiIds);
+    expect(await page.evaluate(() => document.fonts.check('400 16px "Noto Rashi Hebrew"', 'אבג'))).toBe(true);
+
+    // On amud alef Rashi takes the right (inner) margin.
+    const rashiBox = await page.locator('.vp-rashi').boundingBox();
+    const rowBox = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
+    expect(rashiBox.x).toBeGreaterThan(rowBox.x + rowBox.width - 1);
+
+    // Tapping a Hebrew line marks its English and lists its Rashi.
+    await page.locator('.vp-piece[data-gemara-line-id="yoma-002a-l08"]').first().click();
+    const seg = page.locator('.vpage-en-seg[data-en-for="yoma-002a-l08"]');
+    await expect(seg).toHaveClass(/is-sel/);
+    const linked = await page.evaluate(() => DAF_CONTENT['2a'].rashiLines.filter(r => (r.linkedGemaraLineIds || []).includes('yoma-002a-l08')).length);
+    await expect(seg.locator('.vpage-en-rashi-item')).toHaveCount(linked);
+    await expect(page.locator('.vp-rashi-row.is-linked')).toHaveCount(linked);
+
+    // The choice persists, and Study view restores the sugya layout.
+    await page.reload();
+    await expect(page.locator('[data-testid="vilna-page"]')).toBeVisible();
+    await page.getByRole('button', { name: 'Study view' }).click();
+    await expect(page.locator('.line').first()).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+
+  test('on amud bet the Rashi column moves to the left margin and wide closing lines span the page', async ({ page }) => {
+    await page.goto(DAF('3b'));
+    await expect(page.locator('.line').first()).toBeVisible();
+    await page.getByRole('button', { name: 'Vilna page' }).click();
+    const rashiBox = await page.locator('.vp-rashi').boundingBox();
+    const narrow = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
+    const wide = await page.locator('.vp-row[data-vilna-row="45"]').boundingBox();
+    expect(rashiBox.x + rashiBox.width).toBeLessThan(narrow.x + 1);
+    expect(wide.width).toBeGreaterThan(narrow.width * 1.3);
+    expect(wide.y).toBeGreaterThan(rashiBox.y + rashiBox.height - 1);
+  });
+});
