@@ -275,6 +275,16 @@ def main():
         except (OSError, json.JSONDecodeError):
             _row = {}
         catchword_row_ok = _row.get("authorization") == "ownerApprovedCatchwordRow"
+        # Owner decision 2026-12-10: the same hand-off for an authorized
+        # segmentPlacement (a segment moves topic, its printed line number or
+        # a display break changes; no Hebrew or English letter may change).
+        # semantic_repair_scope_v2.py proves the shape of the change.
+        try:
+            _placement = json.loads(_sm.read_text()).get("segmentPlacement") or {}
+        except (OSError, json.JSONDecodeError):
+            _placement = {}
+        if isinstance(_placement, dict) and _placement.get("authorization") == "ownerApprovedSegmentPlacement":
+            catchword_row_ok = True
 
     # 1. File-set rules
     for p in changed:

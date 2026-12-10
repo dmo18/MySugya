@@ -17,6 +17,12 @@ def main() -> None:
     ap.add_argument("--review-id", required=True)
     ap.add_argument("--sugya", action="append", dest="sugya_ids")
     ap.add_argument("--all-sugyot", action="store_true")
+    ap.add_argument("--placement-change", action="append", default=[],
+                    help="one owner-approved segment placement change in words (a segment moves topic, its printed line "
+                         "is renumbered, or a display break moves); repeat per change; needs --authorize "
+                         "ownerApprovedSegmentPlacement and --approval")
+    ap.add_argument("--rename-line-id", action="append", default=[], metavar="OLD=NEW",
+                    help="line id renamed by a printed line renumbering; repeat for each id")
     ap.add_argument("--catchword-row", type=int, metavar="VILNA_LINE",
                     help="the PR also adds the page's missing printed catchword row at this Vilna line (needs --authorize and --approval)")
     ap.add_argument("--authorize", action="append", default=[])
@@ -60,6 +66,27 @@ def main() -> None:
             raise SystemExit("--catchword-row needs --type semantic-daf-repair and --all-sugyot")
         data["catchwordRow"] = {"vilnaLine": args.catchword_row, "authorization": "ownerApprovedCatchwordRow", "approval": args.approval.strip()}
         data["policy"]["rawSourceImmutable"] = "except the one catchword row named in catchwordRow"
+    if args.placement_change or args.rename_line_id:
+        if "ownerApprovedSegmentPlacement" not in args.authorize or not (args.approval and len(args.approval.strip()) >= 20):
+            raise SystemExit("--placement-change needs --authorize ownerApprovedSegmentPlacement and --approval with the owner's decision")
+        if args.type != "semantic-daf-repair" or ids != daf_ids or not args.placement_change:
+            raise SystemExit("segment placement needs --type semantic-daf-repair, --all-sugyot and at least one --placement-change")
+        if args.catchword_row is not None:
+            raise SystemExit("segment placement and a catchword row may not share one pull request")
+        renames = {}
+        for item in args.rename_line_id:
+            old, sep, new = item.partition("=")
+            if not sep or not old or not new:
+                raise SystemExit(f"--rename-line-id must be OLD=NEW, got {item!r}")
+            renames[old] = new
+        data["segmentPlacement"] = {
+            "authorization": "ownerApprovedSegmentPlacement",
+            "approval": args.approval.strip(),
+            "changes": args.placement_change,
+            "lineIdRenames": renames,
+        }
+        data["policy"]["rawSourceImmutable"] = "Hebrew and English letter for letter; segment placement only (segmentPlacement)"
+        data["policy"]["rashiTranslationsImmutable"] = "except linkedGemaraLineIds that follow a declared line id rename"
     Path(args.out).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {args.out}: {args.type} {args.daf}, {len(ids)} sugya(s)")
 
