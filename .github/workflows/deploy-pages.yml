@@ -58,6 +58,12 @@ jobs:
           python3 scripts/test_semantic_trust_policy.py
           python3 scripts/test_campaign_packet.py
 
+      - name: Measured certification tests, content lints and assurance records
+        run: |
+          python3 scripts/test_measured_cert.py
+          python3 scripts/content_lints.py --module yoma
+          python3 scripts/measured_cert.py validate --module yoma
+
       - name: Semantic certification status
         run: python3 scripts/validate_semantic_certification.py --module yoma --report
 
