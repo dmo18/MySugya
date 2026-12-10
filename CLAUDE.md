@@ -19,9 +19,11 @@ For the planned source-only, all-daf verification redesign and OpenClaw Rabbi di
 ## Universal rules
 
 - Never use em dashes or en dashes in project-authored output, commit messages, code comments, or docs. Use a plain hyphen or reword. Exception: verbatim Sefaria text in `he:` and `en:` fields may keep whatever characters Sefaria returns. Do not alter those fields.
-- Commit to `main` unless the active repository policy changes.
+- Work on a branch and merge by pull request. `main` requires the `build` check and an up-to-date branch, and the scope and certification checks run only on pull requests, so a direct push to `main` would skip them. Never push to `main` directly.
+- Live status comes only from the tools (`python3 scripts/validate_semantic_certification.py --module yoma --report` and `python3 scripts/semantic_self_heal.py --module yoma status`). `docs/PLAN.md`, `docs/STATUS.md` and `docs/TAKEOVER.md` are dated history, not current state.
+- Before any pipeline work read `docs/operator-recipes.md`: the known traps, the one legal path for each kind of change, and the merge recipe for parallel pull requests. Open process defects are listed in `docs/reports/process-review-2026-12-10.md`.
 - On a fresh clone, run `git config core.hooksPath githooks` once so the pre-commit gate is active.
-- `VERSION` is the canonical repository version. Update it, then run `python3 scripts/sync_version.py`.
+- `VERSION` is the canonical repository version. Update it, then run `python3 scripts/sync_version.py` (it also regenerates the Rashi audit doc that embeds the version).
 - At the end of every task, state the current version from `VERSION`.
 - For single-daf lookups and one-off checks, use `curl | python3` directly in Bash when running locally.
 - For bulk literal-translation fetches, launch parallel agents using the fetch scripts below. Each agent runs `fetch_literal_en.py` for its assigned daf range. Progress is tracked atomically in `progress.json`.

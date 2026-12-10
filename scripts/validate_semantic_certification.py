@@ -30,6 +30,7 @@ import sys
 from pathlib import Path
 from typing import Any, Dict, Tuple
 
+import semantic_certification as sc
 from semantic_certification import (
     CERT_SCHEMA_VERSION,
     REPO,
@@ -396,7 +397,20 @@ def main() -> None:
     ap.add_argument("--ratchet", action="store_true")
     ap.add_argument("--base", default="origin/main")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--normalize-registry", action="store_true",
+                    help="rewrite the registry file in its one canonical form and exit")
     args = ap.parse_args()
+
+    if args.normalize_registry:
+        sc.write_registry(args.module, load_registry(args.module))
+        print(f"OK: {sc.cert_path(args.module).relative_to(sc.REPO)} written in canonical form")
+        return
+
+    if not sc.registry_is_canonical(args.module):
+        print("SEMANTIC CERTIFICATION INVALID: the registry file is not in its canonical "
+              "form (one key per line, sorted keys). Do not hand-format or re-dump it. Fix:\n"
+              f"  python3 scripts/validate_semantic_certification.py --module {args.module} --normalize-registry")
+        sys.exit(1)
 
     try:
         registry = load_registry(args.module)

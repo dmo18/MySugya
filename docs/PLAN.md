@@ -1,5 +1,7 @@
 # Plan
 
+> HISTORICAL. This is a dated plan, not the current state. Counts, holds and "next page" statements below are out of date. For live status run `python3 scripts/validate_semantic_certification.py --module yoma --report` and `python3 scripts/semantic_self_heal.py --module yoma status`. For how to work, read `CLAUDE.md` and `docs/operator-recipes.md`.
+
 Written: 2026-11-19 at VERSION 15.600. Status: paused after daf 2a by owner decision. See `docs/STATUS.md`.
 
 Owner answers that shape this plan:
