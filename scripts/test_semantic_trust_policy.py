@@ -41,6 +41,37 @@ def main() -> None:
     assert sum(v for k, v in counts.items() if k != "ORPHANED_RECORD") == len(corpus)
     assert action_for(sc.LEGACY_UNTRUSTED_STATE) == "AUDIT"
     print("OK: semantic trust policy")
+    check_range_past_page_end()
+
+
+def check_range_past_page_end() -> None:
+    """R1-01: a lineRange past the end of the page must be reviewable as a
+    defect (tools must not crash) and must never compute as anything better
+    than REPAIR_REQUIRED or BLOCKED."""
+    import copy
+
+    corpus = sc.load_corpus("yoma")
+    daf, doc, good = corpus["yoma-002a-s01"]
+    assert sc.line_range_defect("yoma", daf, good) is None
+    bad = copy.deepcopy(good)
+    bad["lineRange"]["endVilnaLine"] = 999
+    defect = sc.line_range_defect("yoma", daf, bad)
+    assert defect and "exceeds raw" in defect
+    payload = sc.source_payload("yoma", daf, bad)
+    assert payload["rawHebrew"]["invalidRange"] is True
+    src, sem = sc.fingerprints("yoma", daf, doc, bad)
+    assert src != sc.fingerprints("yoma", daf, doc, good)[0], "fixing the range must change the source fingerprint"
+    first = {
+        "reviewId": "rv3-range-test", "reviewerContextId": "ctx", "sourceFirst": True,
+        "verdict": "REPAIR_REQUIRED", "reviewedSourceFingerprint": src, "reviewedSemanticFingerprint": sem,
+    }
+    record = {"sugyaId": bad["id"], "daf": daf, "state": "REPAIR_REQUIRED", "firstPass": first}
+    state, problems = sc.certificate_status("yoma", daf, doc, bad, record)
+    assert state == "REPAIR_REQUIRED", (state, problems)
+    for forbidden in sorted(set(sc.CERT_STATES) - {"REPAIR_REQUIRED", "BLOCKED"}):
+        state, problems = sc.certificate_status("yoma", daf, doc, bad, dict(record, state=forbidden))
+        assert state == "INVALID", f"{forbidden} on a range past the page end computed as {state}"
+    print("OK: range past the page end is reviewable and never certifiable")
 
 
 if __name__ == "__main__":

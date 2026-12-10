@@ -53,7 +53,7 @@ import subprocess
 from pathlib import Path
 from typing import Any, Dict
 
-from semantic_certification import cert_path, fingerprints, load_corpus, load_registry, validate_final_audit
+from semantic_certification import cert_path, fingerprints, line_range_defect, load_corpus, load_registry, validate_final_audit
 
 
 def read_evidence(path: str | None) -> Any:
@@ -152,6 +152,12 @@ def main() -> None:
     current = records.get(sid) or {"sugyaId": sid, "daf": daf}
 
     if args.cmd == "first":
+        range_defect = line_range_defect(module, daf, sugya)
+        if range_defect and args.verdict == "VERIFIED":
+            raise SystemExit(
+                f"{range_defect}. A range past the end of the page is a boundary defect: "
+                "record REPAIR_REQUIRED (or BLOCKED), fix the range in the repair, then run `repaired`."
+            )
         block = review_block(args.review_id, args.reviewer_context_id, args.verdict, source_fp, semantic_fp, read_evidence(args.evidence_file))
         current = {
             "sugyaId": sid,
