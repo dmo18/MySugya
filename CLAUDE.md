@@ -66,6 +66,7 @@ MySugya/
     semantic_daf_packet.py      Whole-daf source-first semantic review packet
     semantic_self_heal.py       Live semantic state and next-action queue
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
+    build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
     semantic_repair_scope_v2.py One-daf holistic semantic repair scope guard
     test_fixture_onboarding.py  Phase 3 Step 6 end-to-end fixture onboarding proof
     fixture_onboarding_browser_check.mjs  Headless-browser half of the fixture onboarding proof
@@ -84,6 +85,7 @@ MySugya/
     browser/runtime-guards.spec.js      Playwright runtime guard smoke test
     browser/rashi-association.spec.js   Playwright linked-association rendering spec, module-aware
     browser/daf-features.spec.js        Playwright reader feature spec
+    browser/schema-fields.spec.js       Playwright check that every authored schema field is shown
     fixtures/modules/demotractate/      Phase 3 synthetic replication-proof fixture module (never real content)
   docs/
     semantic-self-heal.md       Mandatory semantic certification protocol
@@ -247,12 +249,13 @@ This builds `dist/`, serves it locally, checks the production bundle, verifies t
 npm run test:browser
 ```
 
-Four Playwright specs run:
+Playwright specs run:
 
 - `tests/browser/yoma-smoke.spec.js` - Yoma 2a rendering, Rashi display, previous navigation, mobile overflow, dark mode.
 - `tests/browser/runtime-guards.spec.js` - Landing page featured preview load, unknown module fallback to landing, invalid daf fallback to first daf, clipboard rejection caught without crash.
 - `tests/browser/rashi-association.spec.js` - Rashi linked-association rendering (the only renderer): every declared `linkedGemaraLineIds` association renders under exactly its declared targets with exact text, multi-link comments appear under every target, authorized boundary entries render nowhere, and a leftover `?rashiAssoc` value of any kind (including the retired `legacy`) is ignored and still renders linked. Scope defaults to daf 2a; the sharded workflow runs it across all 173 daf.
 - `tests/browser/daf-features.spec.js` - Reader features: daf header (overview, bookmark, mark complete), position-indicator labels, shared sugya links, quiz, bottom line, common mistakes, related sugyot.
+- `tests/browser/schema-fields.spec.js` - Every authored schema field is shown with its exact value: level, topics, In short, Before you start, Key move, Resolution, Watch out, Reasoning pattern, Other angles, source line links on argument steps and quiz answers, quiz type and choices, scene type and label. Reads expected values from the loaded data. Scope defaults to a sample of daf; `npm run test:schema-fields:all` runs all 173 daf and must be run after any change to how sugya fields are rendered.
 
 Node unit tests run by `npm test` (not Playwright): `tests/unit/rashi-association.test.mjs` and `tests/unit/rashi-browser-shards.test.mjs`.
 
@@ -376,6 +379,12 @@ Legacy renderer retirement policy: `docs/reports/legacy-renderer-retirement-poli
 Next-tractate prerequisites: `docs/reports/next-tractate-roadmap.md`.
 
 `npm run audit:rashi-renderer-readiness:yoma` reports mechanically-checked readiness across 8 conditions (ratchets, referential integrity, the boundary-authorization registry at `modules/yoma/scripts/allowlists/rashi_boundary_authorizations.json`, semantic-drift classification, and a sharded 173-daf browser-association CI artifact). It never hardcodes a pass. Current status and full detail: `docs/reports/rashi-association-audit.md` and `docs/rashi-audit-backlog.md`.
+
+---
+
+## Image prompts
+
+`scripts/build_image_prompts.py` (`npm run prompts:images -- --module yoma --daf 2a --format md`) builds one infographic prompt per sugya from `visualizableElements`, `argumentFlow` and `learning`, as the schema's image policy requires. Prompts are generated on demand and are never stored in module data; the script refuses to write under `modules/`. Each prompt record carries the sugya's live semantic state and warns when it is not `CERTIFIED`; use `--certified-only` for any real image run. The script builds text only. Generating or publishing images requires the owner's explicit approval. Tests: `npm run test:image-prompts`.
 
 ---
 
