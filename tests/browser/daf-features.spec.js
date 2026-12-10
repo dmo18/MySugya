@@ -270,6 +270,36 @@ test.describe('Vilna layout', () => {
     expect(errors).toEqual([]);
   });
 
+  test('Vilna page view shows the print wording line for line, and can switch to the vocalized text', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    const norm = (t) => t.replace(/\s+/g, ' ').trim();
+    for (const daf of ['2a', '2b', '9b']) {
+      await page.goto(DAF(daf));
+      await expect(page.locator('.line, .vp-row').first()).toBeVisible();
+      if (daf === '2a') await page.getByRole('button', { name: 'Vilna page' }).click();
+      await expect(page.locator('.vp-wording[data-print-ready="1"]')).toBeVisible();
+      // The module's own printed line list, one string per printed line.
+      const printed = await page.evaluate(async (d) => (await (await fetch(`modules/yoma/assets/talmuddev/${d}.json`)).json()).lines, daf);
+      await expect(page.locator('.vp-row')).toHaveCount(printed.length);
+      const shown = await page.locator('.vp-row').evaluateAll(rows => rows.map(r => [...r.querySelectorAll('.vp-piece')].map(x => x.textContent).join(' ')));
+      expect(shown.map(norm)).toEqual(printed.map(norm));
+      // No vowel points in the print wording.
+      expect(shown.join('')).not.toMatch(/[\u05B0-\u05BC]/);
+    }
+    // 9b line 22 is shared by two segments: each part answers to its own segment.
+    const parts = page.locator('.vp-row[data-vilna-row="22"] .vp-piece');
+    await expect(parts).toHaveCount(2);
+    await expect(parts.nth(1)).toHaveText('שפיכות');
+    await expect(parts.nth(1)).toHaveAttribute('data-gemara-line-id', 'yoma-009b-l22');
+
+    await page.getByRole('button', { name: 'Vocalized' }).click();
+    await expect(page.locator('.vp-wording[data-print-ready="0"]')).toBeVisible();
+    expect(await page.locator('.vp-row').first().innerText()).toMatch(/[\u05B0-\u05BC]/);
+    await page.getByRole('button', { name: 'Print wording' }).click();
+    await expect(page.locator('.vp-wording[data-print-ready="1"]')).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+
   test('on amud bet the Rashi column moves to the left margin and wide closing lines span the page', async ({ page }) => {
     await page.goto(DAF('3b'));
     await expect(page.locator('.line').first()).toBeVisible();
