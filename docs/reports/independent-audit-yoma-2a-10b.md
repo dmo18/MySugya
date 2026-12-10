@@ -84,7 +84,7 @@ Checked on the live site (https://dmo18.github.io/MySugya/, app 15.668) with a r
 
 ## Status reporting for 11a to 18a
 
-Before this audit the status tool counted 95 topics as certified. 40 of those (11a to 18a) come from older runs the owner does not trust. From version 15.669 the tool reports them as `CERTIFIED_LEGACY_UNTRUSTED`, counts 55 as certified, queues 11a as the next page to audit, and `--strict` fails on them. See `docs/semantic-self-heal.md`, "Owner trust policy".
+Before this audit the status tool counted 95 topics as certified. 40 of those (11a to 18a) come from older runs the owner does not trust. From version 15.670 the tool reports them as `CERTIFIED_LEGACY_UNTRUSTED`, counts 55 as certified, queues 11a as the next page to audit, and `--strict` fails on them. See `docs/semantic-self-heal.md`, "Owner trust policy".
 
 ## Full finding list
 

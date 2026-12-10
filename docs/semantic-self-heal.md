@@ -443,7 +443,7 @@ A module may be called semantically frozen only when all of the following are tr
 
 No report, historical completion claim, old `reviewed` flag, or green non-semantic validator can substitute for those conditions.
 
-## Owner trust policy (VERSION 15.669)
+## Owner trust policy (VERSION 15.670)
 
 `scripts/semantic_trust_policy.json` lists, per module, the review-id
 prefixes of the runs the owner trusts. For Yoma that is `rv3` (the
