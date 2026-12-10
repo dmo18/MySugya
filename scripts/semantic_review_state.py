@@ -53,7 +53,7 @@ import subprocess
 from pathlib import Path
 from typing import Any, Dict
 
-from semantic_certification import cert_path, fingerprints, load_corpus, load_registry, validate_final_audit
+from semantic_certification import cert_path, fingerprints, line_range_defect, load_corpus, load_registry, validate_final_audit
 
 
 def read_evidence(path: str | None) -> Any:
@@ -143,8 +143,25 @@ def main() -> None:
     final_audit_cmd.add_argument("--audit-file", required=True, help="JSON file with dafBoundary, fieldInventory, boundaryLeakageSweep, staleContentSweep")
     final_audit_cmd.add_argument("--commit-ref", default="HEAD")
 
+    retire = sub.add_parser("retire", help="delete the registry record of a sugya id that no longer exists in the corpus")
+    retire.add_argument("--module", default="yoma")
+    retire.add_argument("--sugya", required=True)
+
     args = ap.parse_args()
     module, sid = args.module, args.sugya
+    if args.cmd == "retire":
+        # Only for a topic structure change (split, merge, removal): the id
+        # has left the learning file, so its record would be an orphan. A
+        # record whose sugya still exists can never be deleted here.
+        if sid in load_corpus(module):
+            raise SystemExit(f"{sid} still exists in the corpus; retire only removes records of ids that have left it")
+        registry = load_registry(module)
+        if sid not in registry.get("records", {}):
+            raise SystemExit(f"{sid} has no registry record")
+        del registry["records"][sid]
+        write_registry(module, registry)
+        print(f"Retired registry record of removed sugya {sid}")
+        return
     daf, doc, sugya = get_target(module, sid)
     source_fp, semantic_fp = fingerprints(module, daf, doc, sugya)
     registry = load_registry(module)
@@ -152,6 +169,12 @@ def main() -> None:
     current = records.get(sid) or {"sugyaId": sid, "daf": daf}
 
     if args.cmd == "first":
+        range_defect = line_range_defect(module, daf, sugya)
+        if range_defect and args.verdict == "VERIFIED":
+            raise SystemExit(
+                f"{range_defect}. A range past the end of the page is a boundary defect: "
+                "record REPAIR_REQUIRED (or BLOCKED), fix the range in the repair, then run `repaired`."
+            )
         block = review_block(args.review_id, args.reviewer_context_id, args.verdict, source_fp, semantic_fp, read_evidence(args.evidence_file))
         current = {
             "sugyaId": sid,

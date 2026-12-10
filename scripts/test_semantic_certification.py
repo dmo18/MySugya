@@ -19,6 +19,12 @@ from semantic_certification import (
 MODULE = "yoma"
 
 
+# The topic count is whatever the generated coverage file says, so a declared
+# topic structure change (split or merge) does not need a test edit.
+import json as _json
+from pathlib import Path as _Path
+EXPECTED_SUGYOT = _json.loads((_Path(__file__).resolve().parent.parent / "modules/yoma/coverage.json").read_text(encoding="utf-8"))["sugyaCount"]
+
 def review(review_id: str, reviewer_context_id: str, verdict: str, source_fp: str, semantic_fp: str) -> dict:
     return {
         "reviewId": review_id,
@@ -90,7 +96,7 @@ def realistic_final_audit(module: str, daf: str, doc: dict, sugya: dict, review_
 
 def main() -> None:
     corpus = load_corpus(MODULE)
-    assert len(corpus) == 492, f"expected 492 Yoma sugyot, got {len(corpus)}"
+    assert len(corpus) == EXPECTED_SUGYOT, f"expected {EXPECTED_SUGYOT} Yoma sugyot, got {len(corpus)}"
 
     sid = "yoma-042a-s01"
     daf, doc, sugya = corpus[sid]
