@@ -411,6 +411,12 @@ The app draws the printed Vilna lines from data it already has: the `\n` breaks 
 
 ---
 
+## Checked status label
+
+Every sugya whose certification does not compute as `CERTIFIED` shows a "Not yet checked" notice in the app (owner decision, 2026-12-10). `scripts/build.mjs` computes the list at build time (`validate_semantic_certification.py --list-certified`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+
+---
+
 ## Image prompts
 
 `scripts/build_image_prompts.py` (`npm run prompts:images -- --module yoma --daf 2a --format md`) builds one infographic prompt per sugya from `visualizableElements`, `argumentFlow` and `learning`, as the schema's image policy requires. Prompts are generated on demand and are never stored in module data; the script refuses to write under `modules/`. Each prompt record carries the sugya's live semantic state and warns when it is not `CERTIFIED`; use `--certified-only` for any real image run. The script builds text only. Generating or publishing images requires the owner's explicit approval. Tests: `npm run test:image-prompts`.

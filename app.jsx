@@ -1391,8 +1391,14 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
 
   const hasUnderstanding = !!whats || !!shortSummary || !!learning;
 
+  // Checked status. The production build lists the sugyot whose source-first
+  // certification is valid right now (TRACTATE_META.checkedSugyot). Anything
+  // not on that list, or any build without the list, is labelled unchecked.
+  const checkedList = typeof TRACTATE_META !== "undefined" && TRACTATE_META && TRACTATE_META.checkedSugyot;
+  const isChecked = Array.isArray(checkedList) && checkedList.indexOf(sugya.id) !== -1;
+
   return (
-    <article className="sugya" id={sugya.id}>
+    <article className="sugya" id={sugya.id} data-checked={isChecked ? "true" : "false"}>
       <div className="sugya-body">
         <div className="sugya-num">
           <span className="num">{String(idx + 1).padStart(2, "0")}</span>
@@ -1401,6 +1407,13 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
         </div>
         <h3 className={"sugya-title" + (titleIsFallback ? " sugya-title-fallback" : "")}>{title}</h3>
         {sugya.title_he && <p className="sugya-title-he" dir="rtl">{sugya.title_he}</p>}
+
+        {!isChecked && (
+          <p className="sugya-unchecked" data-field="checkStatus" role="note">
+            <span className="sugya-unchecked-badge">Not yet checked</span>
+            <span className="sugya-unchecked-text">The study notes, quiz and summaries for this section were drafted by AI and have not yet been reviewed against the source. They may be wrong. The Hebrew and English text is from Sefaria.</span>
+          </p>
+        )}
 
         {oneLine && <p className="sugya-one-line">{oneLine}</p>}
 
@@ -1708,16 +1721,13 @@ function VilnaTitlePage() {
 }
 
 function VilnaChapterList() {
-  const chapters = [
-    { n: "א", he: "שִׁבְעַת יָמִים", en: "Seven days before Yom Kippur" },
-    { n: "ב", he: "בָּרִאשׁוֹנָה", en: "Originally the lots were cast" },
-    { n: "ג", he: "אָמַר לָהֶם הַמְמוּנֶּה", en: "The overseer said to them" },
-    { n: "ד", he: "טָבַל וְקִידֵּשׁ", en: "He immersed and sanctified" },
-    { n: "ה", he: "הוֹצִיאוּ לוֹ", en: "They brought out to him" },
-    { n: "ו", he: "בָּא לוֹ כֹּהֵן גָּדוֹל", en: "The Kohen Gadol came" },
-    { n: "ז", he: "שִׁלַּח לַעֲזָאזֵל", en: "He sent the scapegoat" },
-    { n: "ח", he: "כָּפְרָה עוֹשָׂה", en: "Atonement takes effect" },
-  ];
+  // Read the chapter list from the module data (PERAKIM) instead of a second,
+  // hand-typed copy here. The old copy listed chapter names that are not the
+  // names of Yoma's chapters and could never agree with the page headers.
+  const HE_NUM = ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב", "יג", "יד", "טו", "טז"];
+  const chapters = (typeof PERAKIM !== "undefined" && Array.isArray(PERAKIM) ? PERAKIM : []).map((p, i) => ({
+    n: HE_NUM[i] || String(p.n), he: p.name_he, en: p.name_en,
+  }));
   return (
     <div className="vilna-page" lang="he" dir="rtl">
       <div className="vilna-frame">

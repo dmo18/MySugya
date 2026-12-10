@@ -189,6 +189,43 @@ if (selectedModule) {
   await cp(join(root, 'modules'), join(dist, 'modules'), { recursive: true });
 }
 
+// Checked-content list. In dist/ only, append to each module's data file the
+// ids of the sugyot whose certification computes as CERTIFIED right now
+// (TRACTATE_META.checkedSugyot). The app labels every other sugya "Not yet
+// checked". It is computed here, at build time, and never committed, so no
+// review transition can leave a committed file stale. A module with no
+// certification data gets an empty list: everything is labelled unchecked.
+// Runs before the cache-key step so the data hash covers the list.
+{
+  const { readdir } = await import('node:fs/promises');
+  const { spawnSync } = await import('node:child_process');
+  const builtModules = await readdir(join(dist, 'modules')).catch(() => []);
+  for (const key of builtModules) {
+    const dataPath = join(dist, 'modules', key, 'learning_data.js');
+    let dataText;
+    try { dataText = await readFile(dataPath, 'utf8'); } catch { continue; }
+    let checked = [];
+    const hasRegistry = await readFile(
+      join(root, 'docs', 'reports', 'data', `${key}-semantic-certifications.json`), 'utf8'
+    ).then(() => true, () => false);
+    if (hasRegistry) {
+      const r = spawnSync('python3',
+        ['scripts/validate_semantic_certification.py', '--module', key, '--list-certified'],
+        { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+      if (r.status !== 0) {
+        throw new Error(`build.mjs: could not compute the checked-sugya list for ${key}:\n${r.stdout}\n${r.stderr}`);
+      }
+      checked = JSON.parse(r.stdout.trim().split('\n').pop());
+      if (!Array.isArray(checked) || !checked.every(x => typeof x === 'string')) {
+        throw new Error(`build.mjs: malformed checked-sugya list for ${key}`);
+      }
+    }
+    await writeFile(dataPath,
+      dataText.replace(/\s*$/, '\n') +
+      `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time from the live certification registry\n`);
+  }
+}
+
 // Cache keys for data and styles. The app loads each module's data as
 // `<dataScript>?v=<dataVersion>`, but dataVersion is a hand-managed label
 // that content PRs do not bump, so browsers and the Pages CDN could keep
