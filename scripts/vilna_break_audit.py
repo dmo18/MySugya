@@ -95,8 +95,13 @@ def load_segments(module):
     return json.loads(r.stdout)
 
 
-def audit_daf(daf, segs, printed):
-    """Returns (changes, flags). changes: list of (segment, new_he, notes)."""
+def audit_daf(daf, segs, printed, breaks_despite_label=False):
+    """Returns (changes, flags). changes: list of (segment, new_he, notes).
+
+    breaks_despite_label: also check the internal breaks of a segment whose
+    start label is wrong (the structure gate sets it, so a listed label finding
+    cannot hide a moved break; re-review 2026-12-11). --apply leaves it off.
+    """
     A, Aseg, Acur = [], [], []
     for si, s in enumerate(segs):
         he = re.sub(r'<[^>]+>', '', s['he'])
@@ -160,7 +165,8 @@ def audit_daf(daf, segs, printed):
         if amap[idx[0]] != s['vl']:
             flags.append(('STARTLABEL', '%s is labelled line %d but its first word is on printed line %d'
                           % (s['id'], s['vl'], amap[idx[0]])))
-            continue
+            if not breaks_despite_label:
+                continue
         old = s['he']
         words = re.split(r'[ \n]', old)
         seps = re.findall(r'[ \n]', old)
