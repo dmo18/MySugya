@@ -159,5 +159,9 @@
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
   "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-11",
+  "reason": "Withdrawn by the 2026-12-11 pipeline re-review: the seed keys of the reviews counted as final were built from a different packet than this page produces, so nothing binds those reviews to the final text, and the old validator accepted an earlier review relabelled as final. The page needs a fresh measurement under the packet-binding rule."
+ }
 }
