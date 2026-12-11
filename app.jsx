@@ -484,8 +484,12 @@ function useHebrewFontsReady() {
       fonts.load('500 20px "Frank Ruhl Libre"', "אבג"),
       fonts.load('700 20px "Frank Ruhl Libre"', "אבג"),
       fonts.load('400 20px "Noto Rashi Hebrew"', "אבג"),
-    ]).catch(() => null).then(() => { if (live) setReady(1); });
-    return () => { live = false; };
+    ]).catch(() => null).then(() => { if (live) setReady(n => n + 1); });
+    // A face that arrives later (the Latin subset used for punctuation and
+    // digits loads only when a line needs it) changes widths: measure again.
+    const again = () => { if (live) setReady(n => n + 1); };
+    if (fonts.addEventListener) fonts.addEventListener("loadingdone", again);
+    return () => { live = false; if (fonts.removeEventListener) fonts.removeEventListener("loadingdone", again); };
   }, []);
   return ready;
 }
@@ -509,6 +513,7 @@ function useVilnaLayout(sugyot, showNekudot, printLines) {
     const place = new Map();
     rows.forEach((r, i) => {
       r.w = zones ? zones[i].w * 1.015 : null;
+      r.natural = ws ? ws[i] : null;
       r.scale = zones ? zones[i].scale || 1 : 1;
       r.justify = zones ? zones[i].justify : false;
       r.zone = zones ? zones[i].zone : 0;
@@ -519,6 +524,214 @@ function useVilnaLayout(sugyot, showNekudot, printLines) {
     });
     return { rows, place, measured: !!zones };
   }, [sugyot, showNekudot, fontsReady, printLines]);
+}
+
+// ---- Vilna page geometry -------------------------------------------------
+// The printed page is three streams of lines: the Gemara in the centre, Rashi
+// on the inner margin and Tosafot on the outer margin. The measured width of
+// every printed line says which shape the page takes: both commentaries open
+// with a few wide lines above the Gemara, run down beside it as narrow
+// columns, and the one that outlasts the Gemara carries on beneath it in wide
+// lines; where a commentary ends first, the Gemara widens over its column.
+// vilnaPageGeometry() places every line as a box (x from the inner edge, y
+// from the top, all in em of the Gemara face). A column's line pitch is fitted
+// so it ends exactly where the widths say it ends. Nothing here reads a scan:
+// the shape follows from the line lengths the print itself fixed.
+// The measure most full lines of a column share: the narrowest well-filled
+// cluster of line widths (short closing lines do not cluster).
+function vpRef(ws) {
+  const a = ws.filter(w => w > 0).sort((x, y) => x - y), n = a.length;
+  if (n < 4) return medianOf(a);
+  const need = Math.max(4, 0.1 * n);
+  for (let i = 0; i < n; i++) {
+    const m = a.filter(y => y >= a[i] && y <= 1.18 * a[i]);
+    if (m.length >= need) return medianOf(m);
+  }
+  return medianOf(a);
+}
+function vpClusterMax(ws, ref) { return Math.max(ref, ...ws.filter(w => w >= ref / 1.12 && w <= ref * 1.12)); }
+// A line set smaller so it fits its place, with a little room for the
+// difference between measured and drawn text.
+function vpFit(w, slot) { return w > 0.98 * slot ? Math.max(0.7, 0.98 * slot / w) : 1; }
+function vpNearest(w, slots) {
+  let best = slots[0], bd = Infinity;
+  slots.forEach(s => { const d = Math.abs(Math.log(w / s.w)); if (d < bd) { bd = d; best = s; } });
+  return best;
+}
+function vpCommentary(ws, ref, col, wideSlots) {
+  const n = ws.length, q = ws.map(w => w / ref);
+  // The page opens with a few wide lines of each commentary above the
+  // Gemara. A short closing line among them still belongs to that opening.
+  let L = 0;
+  if (n && (q[0] > 1.4 || (n > 1 && q[1] > 1.4))) {
+    for (let i = 0; i < Math.min(n, 6); i++) if (q[i] > 1.4) L = i + 1;
+    while (L < n && q[L] > 1.4) L++;
+  }
+  let end = L;
+  while (end < n) {
+    if (q[end] > 1.4 && !(q[end] < 1.6 && (end + 1 >= n || q[end + 1] <= 1.4) && end > L && q[end - 1] <= 1.4)) break;
+    end++;
+  }
+  const rows = [];
+  for (let k = 0; k < n; k++) {
+    const kind = k < L ? "lead" : k < end ? "col" : "tail";
+    let slot;
+    if (kind === "col") slot = { w: col, id: "col" };
+    else if (q[k] > 1.4) slot = vpNearest(ws[k], wideSlots);
+    else if (kind === "lead") slot = k > 0 ? rows[k - 1].slot : vpNearest(ws[Math.min(1, n - 1)], wideSlots);
+    else if (q[k] < 0.6 && k > 0) slot = rows[k - 1].slot;
+    else slot = { w: col, id: "col" };
+    rows.push({ kind, slot, w: ws[k], short: ws[k] < 0.8 * slot.w });
+  }
+  return { rows, L, K: end - L, tail: n - end };
+}
+// A page without Tosafot sets Rashi on both margins: the column runs down
+// the inner side and carries on at the top of the outer side, where it opens
+// with wide lines again. Returns the index where the outer part starts.
+function vpRashiSplit(rw) {
+  const ref = vpRef(rw), q = rw.map(w => w / ref), n = rw.length;
+  let i = 0; while (i < n && q[i] > 1.4) i++;
+  let narrow = 0;
+  for (; i < n; i++) {
+    if (q[i] <= 1.4) { narrow++; continue; }
+    if (narrow < 6) return 0;
+    let j = i; while (j < n && q[j] > 1.4) j++;
+    let after = 0; for (let k = j; k < n && q[k] <= 1.4; k++) after++;
+    return j - i >= 2 && j - i <= 6 && after >= 6 ? i : 0;
+  }
+  return 0;
+}
+function vilnaPageGeometry(gw, rwAll, twIn, opt) {
+  const split = twIn.length ? 0 : vpRashiSplit(rwAll);
+  const rw = split ? rwAll.slice(0, split) : rwAll, tw = split ? rwAll.slice(split) : twIn;
+  const gap = opt.gap, pg = opt.pg, pc = opt.pc;
+  const refG = vpRef(gw);
+  // A commentary column is narrower than the Gemara column. Where most of a
+  // commentary's lines are wide (it fills the page under a short Gemara), the
+  // column measure comes from its narrow lines alone, or from the Gemara's.
+  const colRef = ws => {
+    const r = vpRef(ws);
+    if (!ws.length || r <= 1.15 * refG) return r;
+    const narrow = ws.filter(w => w > 0.4 * refG && w < 0.95 * refG);
+    return narrow.length >= 3 ? medianOf(narrow) : 0.6 * refG;
+  };
+  const refR = colRef(rw), refT = tw.length ? colRef(tw) : 0;
+  const W0 = vpClusterMax(gw, refG) * 1.015;
+  let colR = rw.length ? refR * opt.colStretch : 0, colT = refT ? refT * opt.colStretch : 0;
+  // Where the Gemara runs over one commentary column, that column is at
+  // least as wide as those lines need (the print sets narrow columns loosely).
+  const over = gw.filter(w => w > 1.4 * refG && w < 2.1 * refG);
+  if (over.length >= 3) {
+    const want = medianOf(over) * 0.97 - W0 - gap;
+    if (colR) colR = Math.min(1.2 * colR, Math.max(colR, want));
+    if (colT) colT = Math.min(1.2 * colT, Math.max(colT, want));
+  }
+  const P = colR + (colR ? gap : 0) + W0 + (colT ? gap + colT : 0);
+  const gx0 = colR ? colR + gap : 0, gx1 = gx0 + W0;
+  const wide = c => [{ w: (P - gap) / 2, id: "half" }, { w: (c === "r" ? gx1 : P - gx0), id: "two" }, { w: P, id: "full" }];
+  const R = vpCommentary(rw, refR, colR, colT ? wide("r") : [{ w: gx1, id: "two" }]);
+  const T = vpCommentary(tw, refT || 1, colT, wide("t"));
+  // Gemara rows.
+  const n = gw.length, leadGap = 0.12;
+  const hits = (b, o) => b.x0 < o.x1 - 0.2 && o.x0 < b.x1 - 0.2 && b.y < o.y + o.h - 0.04 && o.y < b.y + b.h - 0.04;
+  const boxes = [];
+  let pushes = 0;
+  const settle = b => { for (let guard = 0; guard < 400; guard++) { const o = boxes.find(x => hits(b, x)); if (!o) break; b.y = o.y + o.h; if (!guard) pushes++; } return b; };
+  const mk = (s, row, y, h) => { const slot = row.slot.w; return { x0: s.k === "r" ? 0 : P - slot, x1: s.k === "r" ? slot : P, y, h, w: row.w, slot, kind: row.kind, slotId: row.slot.id, justify: !row.short, scale: vpFit(row.w, slot) }; };
+  const streams = [{ c: R, k: "r", i: 0, y: 0, out: [] }, { c: T, k: "t", i: 0, y: 0, out: [] }];
+  // The opening wide lines of both commentaries, above the Gemara.
+  for (;;) {
+    const live = streams.filter(s => s.i < s.c.L);
+    if (!live.length) break;
+    const s = live.sort((a, b) => a.y - b.y)[0];
+    const b = settle(mk(s, s.c.rows[s.i], s.y, pc));
+    boxes.push(b); s.out.push(b); s.y = b.y + pc; s.i++;
+  }
+  const y0 = boxes.length ? Math.max(...boxes.map(b => b.y + b.h)) + leadGap : 0;
+  // Where each narrow column starts: under its own opening lines, and under
+  // an opening line of the other commentary that spans the page.
+  streams.forEach(s => {
+    const probe = settle({ x0: s.k === "r" ? 0 : P - (s.k === "r" ? colR : colT), x1: s.k === "r" ? colR : P, y: s.c.L ? s.y + leadGap : 0, h: pc });
+    s.ys = probe.y;
+  });
+  pushes = 0;
+  const hg0 = gw.map((_, i) => (i === 0 && opt.initial ? opt.initialH : pg));
+  const ygN = i => y0 + hg0.slice(0, i).reduce((a, b) => a + b, 0);
+  const q = gw.map(w => w / refG);
+  const cls = q.map(x => (x > 1.3 ? "w" : x < 0.6 ? "s" : "n"));
+  for (let i = 0; i < n; i++) if (cls[i] === "s") cls[i] = i > 0 ? cls[i - 1] : "n";
+  // A lone over-long row inside the narrow column stays narrow.
+  for (let i = 0; i < n; i++) {
+    if (cls[i] !== "w" || q[i] < 0.6) continue;
+    const prevN = i === 0 || cls[i - 1] === "n", nextN = i + 1 < n && cls[i + 1] === "n" && q[i + 1] >= 0.6;
+    if (prevN && nextN && i > 0) cls[i] = "n";
+  }
+  const SR = streams[0], ST = streams[1];
+  const fitTo = (s, yEnd) => (s.c.K > 0 ? (yEnd - s.ys) / s.c.K : null);
+  const ext = gw.map(() => ({ r: false, t: false }));
+  let side = null;
+  // Each wide line runs over one commentary column or over both; a run of
+  // lines over one column all take the same side.
+  const sideW = s => (s === "r" ? gx1 : P - gx0);
+  const lvl = gw.map((w, i) => {
+    if (cls[i] !== "w") return "n";
+    if (!colT || !colR) return "s";
+    if (q[i] < 0.6) return null;
+    return w > 0.93 * Math.sqrt(P * Math.max(sideW("r"), sideW("t"))) ? "f" : "s";
+  });
+  for (let i = 0; i < n; i++) if (lvl[i] == null) lvl[i] = i > 0 && lvl[i - 1] !== "n" ? lvl[i - 1] : "s";
+  for (let i = 1; i + 1 < n; i++) if (lvl[i] !== "n" && lvl[i - 1] !== "n" && lvl[i - 1] === lvl[i + 1] && lvl[i] !== lvl[i - 1]) lvl[i] = lvl[i - 1];
+  // Once the Gemara spans the page it stays that wide to the end of the run.
+  for (let i = 1; i < n; i++) if (lvl[i] === "s" && lvl[i - 1] === "f") lvl[i] = "f";
+  for (let i = 0; i < n; i++) {
+    if (lvl[i] === "n") continue;
+    let pick = "f";
+    if (lvl[i] === "s") {
+      if (!colT) pick = "r";
+      else if (!colR) pick = "t";
+      else if (side) pick = side;
+      else {
+        // The column that ends where the Gemara widens is the one whose
+        // lines fit that height at the more natural line pitch.
+        const score = s => { const p = fitTo(s, ygN(i)); return p == null || p <= 0 ? 9 : Math.abs(Math.log(p / pc)) + (s.c.tail > 0 ? 0.5 : 0); };
+        pick = score(SR) <= score(ST) ? "r" : "t";
+      }
+      side = pick;
+    }
+    ext[i] = { r: pick === "r" || pick === "f", t: pick === "t" || pick === "f" };
+  }
+  const firstExt = k => { const i = ext.findIndex(e => e[k]); return i < 0 ? null : i; };
+  // A column the Gemara never widens over ends level with the Gemara. The
+  // Gemara's own line pitch gives a little so the three columns end together.
+  const gemNat = ygN(n) - y0;
+  const level = streams.filter(s => s.c.K > 0 && firstExt(s.k) == null).map(s => s.ys + s.c.K * pc - y0)
+    .filter((e, i, all) => e > 0.85 * gemNat && e < 1.25 * gemNat);
+  const lvlStreams = streams.filter(s => s.c.K > 0 && firstExt(s.k) == null && (s.c.tail > 0 || (s.ys + s.c.K * pc - y0 > 0.85 * gemNat && s.ys + s.c.K * pc - y0 < 1.25 * gemNat)));
+  const stretch = level.length && gemNat > 0 ? Math.min(1.2, Math.max(0.92, level.reduce((a, b) => a + b, 0) / level.length / gemNat)) : 1;
+  const hg = hg0.map(h => h * stretch);
+  const yg = []; { let y = y0; for (let i = 0; i < n; i++) { yg.push(y); y += hg[i]; } yg.push(y); }
+  const gem = gw.map((w, i) => {
+    const x0 = ext[i].r ? 0 : gx0, x1 = ext[i].t ? P : gx1, slot = x1 - x0;
+    const b = { x0, x1, y: yg[i], h: hg[i], w, slot, justify: w >= 0.8 * slot, scale: vpFit(w, slot) };
+    boxes.push(b); return b;
+  });
+  streams.forEach(s => {
+    const j = firstExt(s.k);
+    const yEnd = j != null ? yg[j] : lvlStreams.includes(s) ? yg[n] : null;
+    const p = yEnd == null ? null : fitTo(s, yEnd);
+    s.p = p == null ? pc : Math.min(1.4 * pc, Math.max(0.7 * pc, p));
+  });
+  for (;;) {
+    const live = streams.filter(s => s.i < s.c.rows.length);
+    if (!live.length) break;
+    const s = live.sort((a, b) => a.y - b.y)[0], row = s.c.rows[s.i];
+    const h = row.kind === "col" ? s.p : pc;
+    if (s.i === s.c.L) s.y = Math.max(s.y, s.ys);
+    const b = settle(mk(s, row, s.y, h));
+    boxes.push(b); s.out.push(b); s.y = b.y + h; s.i++;
+  }
+  const H = Math.max(...boxes.map(b => b.y + b.h), 0);
+  return { P, H, W0, colR, colT, gx0, gx1, gem, rashi: SR.out, tos: ST.out, split, pr: SR.p, pt: ST.p, pushes, y0, stretch, gemEnd: yg[n] };
 }
 
 // ---- Print wording -------------------------------------------------------
@@ -621,6 +834,26 @@ function useVilnaPrintLines(daf, enabled) {
   return enabled && state.daf === daf ? state.lines : null;
 }
 
+// The Tosafot column of the printed page, line for line (text only). It is a
+// page-view layer of its own: modules/<id>/assets/tosafot/<daf>.json. A
+// module without the layer, or a page without Tosafot, shows no column.
+function useVilnaTosafot(daf, enabled) {
+  const [state, setState] = useState({ daf: null, lines: null });
+  useEffect(() => {
+    if (!enabled || !/^\d+[ab]$/.test(daf) || !/^[a-z0-9]+$/.test(String(TRACTATE_META.id || ""))) return;
+    let live = true;
+    const ok = l => l && Array.isArray(l.runs) && l.runs.length > 0 &&
+      l.runs.every(r => Array.isArray(r) && r.length === 2 && ["", "big", "dh"].includes(r[0]) && typeof r[1] === "string");
+    fetch("modules/" + TRACTATE_META.id + "/assets/tosafot/" + daf + ".json")
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(ok) ? j.lines : null }); })
+      .catch(() => { if (live) setState({ daf, lines: null }); });
+    return () => { live = false; };
+  }, [daf, enabled]);
+  // undefined while the request is out, null when the page has no Tosafot.
+  return enabled && state.daf === daf ? state.lines : undefined;
+}
+
 function HeRuns({ runs }) {
   return runs.map((r, i) => r.strong ? <strong key={i} className="vilna-strong">{r.text}</strong> : <React.Fragment key={i}>{r.text}</React.Fragment>);
 }
@@ -704,8 +937,33 @@ function ViewSwitch({ pageView, onChange }) {
 }
 
 const PEREK_ORDINALS_HE = ["", "ראשון", "שני", "שלישי", "רביעי", "חמישי", "ששי", "שביעי", "שמיני", "תשיעי", "עשירי", "אחד עשר", "שנים עשר"];
-const RASHI_SCALE = 0.74;
-const RASHI_LINE_HEIGHT = 1.42;
+const VP_COMM_SCALE = 0.8;   // commentary type size against the Gemara face
+const VP_GEM_PITCH = 1.22;   // Gemara line pitch, em
+const VP_COMM_PITCH = 1.055;  // commentary line pitch before fitting, em of the Gemara face
+const VP_GAP = 0.9;          // gutter between columns, em
+const VP_INITIAL_H = 3.4;    // the boxed opening word of a chapter
+
+// Width of each Tosafot line in em of the commentary face. The large opening
+// word and the heading are set in the square face at their own sizes.
+function measureTosRowsEm(lines) {
+  const plain = [], big = [], dh = [];
+  lines.forEach(l => l.runs.forEach(r => (r[0] === "big" ? big : r[0] === "dh" ? dh : plain).push(r[1])));
+  const wp = measureRowsEm(plain, cssFontVar("--ff-rashi", "serif"), 400);
+  const wb = measureRowsEm(big, cssFontVar("--ff-hebrew", "serif"), 700);
+  const wd = measureRowsEm(dh, cssFontVar("--ff-hebrew", "serif"), 700);
+  if (!wp || !wb || !wd) return null;
+  let ip = 0, ib = 0, id = 0;
+  return lines.map(l => l.runs.reduce((sum, r) => sum + (r[0] === "big" ? wb[ib++] * 1.5 : r[0] === "dh" ? wd[id++] * 1.04 : wp[ip++]), 0));
+}
+
+// CSS for one placed line. Lengths are restated in the line's own em, which
+// is the Gemara em times `fs` (the commentary size) times the line's `scale`.
+function vpBoxStyle(b, innerProp, fs) {
+  const f = fs * (b.scale || 1), e = v => (v / f).toFixed(3) + "em";
+  const st = { top: e(b.y), [innerProp]: e(b.x0), width: e(b.x1 - b.x0), height: e(b.h), lineHeight: e(b.h) };
+  if ((b.scale || 1) < 1) st.fontSize = b.scale.toFixed(4) + "em";
+  return st;
+}
 
 function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
   const printWording = tweaks.printWording !== false;
@@ -726,45 +984,41 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
 
   // Rashi rows: one per printed Rashi line, measured in Rashi script. An
   // authorized boundary entry declares no target and renders nowhere.
-  const rashiRows = useMemo(() => {
-    const entries = (content.rashiLines || []).filter(r => (r.linkedGemaraLineIds || []).length > 0);
-    const ws = fontsReady ? measureRowsEm(entries.map(r => r.he), cssFontVar("--ff-rashi", "serif"), 400) : null;
-    const zones = ws ? vilnaZones(ws) : null;
-    return entries.map((r, i) => ({
-      r,
-      w: zones ? zones[i].w * 1.015 : null,
-      natural: ws ? ws[i] : null,
-      scale: zones ? zones[i].scale || 1 : 1,
-      justify: zones ? zones[i].justify : false,
-    }));
-  }, [content.rashiLines, fontsReady]);
+  const rashiEntries = useMemo(() => (content.rashiLines || []).filter(r => (r.linkedGemaraLineIds || []).length > 0), [content.rashiLines]);
+  const rashiNat = useMemo(() => (fontsReady ? measureRowsEm(rashiEntries.map(r => r.he), cssFontVar("--ff-rashi", "serif"), 400) : null), [rashiEntries, fontsReady]);
 
-  // Page shape. The printed Gemara column changes width down the page:
-  // most rows sit beside Rashi, and a closing run of the widest rows spans
-  // the page once the commentary has ended. Rashi is one continuous column
-  // on the inner margin; each Gemara row is placed against it.
-  const shape = useMemo(() => {
-    const rows = layout.rows;
-    const rashiW = medianOf(rashiRows.filter(rr => rr.justify && rr.scale === 1).map(rr => rr.w)) || null;
-    if (!layout.measured || !rashiW) return null;
-    let leadWide = 0;
-    while (leadWide < rashiRows.length && rashiRows[leadWide].w > rashiW * 1.3) leadWide++;
-    const zoneW = new Map(), zoneN = new Map();
-    rows.forEach(r => {
-      zoneN.set(r.zone, (zoneN.get(r.zone) || 0) + 1);
-      if (r.justify && r.scale === 1) zoneW.set(r.zone, Math.max(zoneW.get(r.zone) || 0, r.w));
-    });
-    const major = [...zoneW.keys()].filter(z => zoneN.get(z) >= 3);
-    const widths = (major.length ? major : [...zoneW.keys()]).map(z => zoneW.get(z));
-    const minZ = Math.min(...widths), maxZ = Math.max(...zoneW.values());
-    const rashiSide = rashiW * RASHI_SCALE + 1.2;
-    const hasFull = maxZ >= minZ + 0.8 * rashiSide;
-    const full = new Set();
-    rows.forEach(r => { if (hasFull && (zoneW.get(r.zone) || r.w) >= 0.93 * maxZ) full.add(r.n); });
-    const sideMax = Math.max(0, ...rows.filter(r => !full.has(r.n)).map(r => r.w));
-    const pageW = Math.max(maxZ, sideMax + rashiSide);
-    return { rashiW, rashiSide, leadWide, full, pageW };
-  }, [layout, rashiRows]);
+  // Tosafot rows: one per printed Tosafot line, on the outer margin.
+  const showTosafot = tweaks.tosafot !== false;
+  const tosAll = useVilnaTosafot(daf, true);
+  const hasTosLayer = !!(tosAll && tosAll.length > 0);
+  // Hiding Tosafot leaves its place on the page empty: the page keeps its shape.
+  const tosShown = useMemo(() => {
+    const body = (tosAll || []).filter(l => !l.catchword), cw = (tosAll || []).find(l => l.catchword);
+    return cw && body.length ? body.concat([cw]) : body;
+  }, [tosAll]);
+  const tosNat = useMemo(() => (fontsReady && tosShown.length ? measureTosRowsEm(tosShown) : null), [tosShown, fontsReady]);
+
+  const rows = layout.rows;
+  const lastRowN = rows.length ? rows[rows.length - 1].n : null;
+  const isInitial = r => r.n === 1 && !r.justify && r.pieces.length === 1 && r.pieces[0].runs.every(x => x.strong);
+
+  // The page: every printed line placed as a box (see vilnaPageGeometry).
+  const geo = useMemo(() => {
+    if (!layout.measured || !rashiNat || !rows.length || rows.some(r => r.natural == null)) return null;
+    if (tosShown.length && !tosNat) return null;
+    try {
+      const g = vilnaPageGeometry(
+        rows.map(r => r.natural),
+        rashiNat.map(w => w * VP_COMM_SCALE),
+        (tosNat || []).map(w => w * VP_COMM_SCALE),
+        { gap: VP_GAP, pg: VP_GEM_PITCH, pc: VP_COMM_PITCH, colStretch: 1.1, initial: isInitial(rows[0]), initialH: VP_INITIAL_H });
+      return Number.isFinite(g.P) && Number.isFinite(g.H) && g.P > 0 ? g : null;
+    } catch (e) { return null; }
+  }, [layout, rashiNat, tosNat, tosShown]);
+  // Without Tosafot the print runs Rashi down both margins: the rows past
+  // the split are placed on the outer side.
+  const rashiBoxes = geo ? (geo.split ? geo.rashi.concat(geo.tos) : geo.rashi) : null;
+  const tosBoxes = geo && !geo.split ? geo.tos : null;
 
   const select = (lineId) => {
     if (!lineId) return;
@@ -777,31 +1031,35 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
   const selRashiIds = new Set(selRashi.map(r => r.id));
   // Page width in em of the Gemara face, so the whole page scales to fit a
   // narrow screen the way a page image would.
-  const pageEm = shape ? shape.pageW + 3.4 : null;
-  const innerSide = amudB ? "marginLeft" : "marginRight";
+  const pageEm = geo ? geo.P + 3.4 : null;
+  const innerProp = amudB ? "left" : "right";
 
-  const lastRowN = layout.rows.length ? layout.rows[layout.rows.length - 1].n : null;
-  const gemRow = (r) => (
-    <div key={r.n} className="vp-row" data-justify={r.justify ? "1" : "0"} data-vilna-row={r.n}
-      data-initial={r.n === 1 && !r.justify && r.pieces.length === 1 && r.pieces[0].runs.every(x => x.strong) ? "1" : undefined}
-      data-catchword={r.n === lastRowN && !r.justify && r.n > 1 ? "1" : undefined}
-      data-full={shape && shape.full.has(r.n) ? "1" : undefined}
-      style={shape ? { ...vilnaRowStyle(r.w, r.scale), [innerSide]: shape.full.has(r.n) ? 0 : (shape.rashiSide / (r.scale || 1)).toFixed(3) + "em" } : undefined}>
-      {r.pieces.map((p, pi) => (
-        <React.Fragment key={p.lineId + ":" + p.rowIdx}>
-          {pi > 0 ? " " : null}
-          <span className={"vp-piece" + (sel === p.lineId ? " is-sel" : "")} data-gemara-line-id={p.lineId} onClick={() => select(p.lineId)}>
-            <HeRuns runs={p.runs}/>
-          </span>
-        </React.Fragment>
-      ))}
-      {tweaks.vilnaLines && <span className="vp-num" aria-hidden="true">{r.n}</span>}
-    </div>
-  );
+  const gemRow = (r, i) => {
+    const b = geo ? geo.gem[i] : null;
+    const wide = b ? (b.x0 === 0 ? (b.x1 >= geo.P - 0.01 ? "full" : "inner") : b.x1 >= geo.P - 0.01 ? "outer" : null) : null;
+    return (
+      <div key={r.n} className="vp-row" data-justify={(b ? b.justify : r.justify) ? "1" : "0"} data-vilna-row={r.n}
+        data-initial={isInitial(r) ? "1" : undefined}
+        data-catchword={r.n === lastRowN && !r.justify && r.n > 1 ? "1" : undefined}
+        data-full={wide === "full" ? "1" : undefined}
+        data-wide={wide || undefined}
+        style={b ? vpBoxStyle(b, innerProp, 1) : undefined}>
+        {r.pieces.map((p, pi) => (
+          <React.Fragment key={p.lineId + ":" + p.rowIdx}>
+            {pi > 0 ? " " : null}
+            <span className={"vp-piece" + (sel === p.lineId ? " is-sel" : "")} data-gemara-line-id={p.lineId} onClick={() => select(p.lineId)}>
+              <HeRuns runs={p.runs}/>
+            </span>
+          </React.Fragment>
+        ))}
+        {tweaks.vilnaLines && <span className="vp-num" aria-hidden="true">{r.n}</span>}
+      </div>
+    );
+  };
 
   return (
     <section className="vpage-wrap" data-amud={amudB ? "b" : "a"} data-testid="vilna-page">
-      <div className="vpage" lang="he" dir="rtl" style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
+      <div className="vpage" lang="he" dir="rtl" data-shaped={geo && tosAll !== undefined && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
         <div className="vp-head">
           <span className="vp-head-daf">{hebrewNum(dafNum)}</span>
           <span className="vp-head-title">
@@ -812,28 +1070,45 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
         <div className="vp-wording" dir="ltr" lang="en" role="group" aria-label="Gemara wording" data-print-ready={printLines ? "1" : "0"}>
           <button type="button" aria-pressed={printWording} onClick={() => setTweak("printWording", true)}>Print wording</button>
           <button type="button" aria-pressed={!printWording} onClick={() => setTweak("printWording", false)}>Vocalized</button>
+          {hasTosLayer && (
+            <button type="button" className="vp-tos-toggle" aria-pressed={showTosafot} onClick={() => setTweak("tosafot", !showTosafot)}>Tosafot</button>
+          )}
         </div>
-        <div className="vp-body">
-          <div className="vp-rashi" style={shape ? { width: shape.rashiW.toFixed(3) + "em" } : undefined}>
-            {rashiRows.map(({ r, w, justify, scale }, i) => {
-              const lead = shape && i < shape.leadWide;
-              const st = shape ? vilnaRowStyle(w, scale) : undefined;
+        <div className="vp-body" data-geo={geo ? "1" : "0"} style={geo ? { width: geo.P.toFixed(3) + "em", height: geo.H.toFixed(3) + "em" } : undefined}>
+          <div className="vp-rashi">
+            {rashiEntries.map((r, i) => {
+              const b = rashiBoxes ? rashiBoxes[i] : null;
+              const outer = !!(geo && geo.split && i >= geo.split);
               return (
                 <div key={r.id}
                   className={"vp-rashi-row" + (selRashiIds.has(r.id) ? " is-linked" : "")}
-                  data-justify={justify ? "1" : "0"}
-                  data-lead={lead ? "1" : undefined}
+                  data-justify={b && b.justify ? "1" : "0"}
+                  data-lead={b && b.kind === "lead" ? "1" : undefined}
+                  data-slot={b ? b.slotId : undefined}
+                  data-side={outer ? "outer" : "inner"}
                   data-vp-rashi-id={r.id}
-                  style={lead && amudB ? { ...st, marginRight: (shape.rashiW - w).toFixed(3) + "em" } : st}
+                  style={b ? vpBoxStyle(b, innerProp, VP_COMM_SCALE) : undefined}
                   onClick={() => select(r.linkedGemaraLineIds[0])}
                 >{r.he}</div>
               );
             })}
           </div>
-          {shape && shape.leadWide > 0 && layout.rows.length > 0 && !shape.full.has(layout.rows[0].n) && (
-            <div className="vp-lead-gap" style={{ height: (shape.leadWide * RASHI_SCALE * RASHI_LINE_HEIGHT + 0.3).toFixed(3) + "em" }}/>
+          {showTosafot && tosBoxes && tosShown.length > 0 && (
+            <div className="vp-tos" data-testid="vilna-tosafot">
+              {tosShown.map((l, i) => {
+                const b = tosBoxes[i];
+                if (l.catchword) return <div key={i} className="vp-tos-row vp-tos-catch" data-catchword="1" style={vpBoxStyle(b, innerProp, VP_COMM_SCALE)}>{l.runs.map(r => r[1]).join("")}</div>;
+                return (
+                  <div key={i} className="vp-tos-row" data-justify={b.justify ? "1" : "0"} data-lead={b.kind === "lead" ? "1" : undefined}
+                    data-slot={b.slotId} data-start={l.start ? "1" : undefined} data-vp-tos-row={i + 1}
+                    style={vpBoxStyle(b, innerProp, VP_COMM_SCALE)}>
+                    {l.runs.map((r, ri) => r[0] ? <span key={ri} className={"vp-tos-" + r[0]}>{r[1]}</span> : <React.Fragment key={ri}>{r[1]}</React.Fragment>)}
+                  </div>
+                );
+              })}
+            </div>
           )}
-          {layout.rows.map(gemRow)}
+          {rows.map(gemRow)}
         </div>
       </div>
 
@@ -2265,6 +2540,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "vilnaLines": true,
   "pageView": false,
   "printWording": true,
+  "tosafot": true,
   "gaugeBar": false,
   "timeline": false,
   "pipDots": false,
