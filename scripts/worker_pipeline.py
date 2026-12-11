@@ -1503,6 +1503,14 @@ def cmd_manifest(opts):
         "migrationKinds": migration_kinds,
     }
     manifest.update(boundary_repair_fields)
+    # purpose is a one-line description of this pull request. It is stored only
+    # when given, so that a PR whose generated manifest would otherwise equal the
+    # one already on main (two docs-tooling PRs in a row) still carries a
+    # manifest of its own, which ci-check requires for code changes.
+    if opts.purpose:
+        if not opts.purpose.strip():
+            sys.exit("ERROR: --purpose must not be blank")
+        manifest["purpose"] = opts.purpose.strip()
     out = json.dumps(manifest, indent=1)
     if opts.out:
         Path(opts.out).write_text(out + "\n")
@@ -3434,6 +3442,8 @@ def cmd_ci_check(opts):
         for p in (workflow_changed + guarded_changed)[:10]:
             print(f"         {p}")
         print("  These need an explicit manifest (docs-tooling for code and CI) and pipeline-level review.")
+        print("  A manifest counts only when it differs from the one on the base branch; if the")
+        print("  generated one is identical, regenerate it with --purpose \"<what this PR does>\".")
         sys.exit(1)
 
     m, spec = load_manifest(MANIFEST_DEFAULT)
@@ -3517,6 +3527,11 @@ def main():
                         "related-sugyot. "
                         "Real manifest data (stored as migrationKinds), never an "
                         "authorization flag.")
+    p.add_argument("--purpose", default=None,
+                   help="optional one-line description of this pull request, stored as "
+                        "purpose. Use it when the generated manifest would otherwise equal "
+                        "the one already on main: ci-check counts a manifest as part of the "
+                        "PR only when it differs from the base.")
 
     for name in ("preflight", "packet", "prompt"):
         p = sub.add_parser(name)

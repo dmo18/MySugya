@@ -31,7 +31,14 @@
   "playwright.config.js",
   ".gitignore",
   ".worker-manifest.json",
-  ".worker-queue.json"
+  ".worker-queue.json",
+  "verification/*",
+  "app.jsx",
+  "tweaks-panel.jsx",
+  "index.html",
+  "styles.css",
+  "manifest.js",
+  "modules/<module>/scripts/*"
  ],
  "allowedJsonPaths": [],
  "forbiddenFiles": [
@@ -60,5 +67,6 @@
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
- "migrationKinds": []
+ "migrationKinds": [],
+ "purpose": "Measured records bound to the live packet; trust policy fails closed; 2b, 6b and 8b records withdrawn"
 }
