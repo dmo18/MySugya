@@ -210,8 +210,15 @@ def exc_case(name, mutate_data, mutate_exc, want):
     failures += 0 if ok else 1
 
 
+def listed_en_mismatch_id():
+    """Any line currently listed as an English difference, so this test does not
+    depend on one particular entry that a data fix will later remove."""
+    return next(e["key"] for e in EXC["exceptions"] if e["kind"] == "en-mismatch")
+
+
 def change_listed_value(data):
-    l = next(l for d in data["days"] for l in d["lines"] if l["id"] == "yoma-041a-l26")
+    target = listed_en_mismatch_id()
+    l = next(l for d in data["days"] for l in d["lines"] if l["id"] == target)
     l["en"] = l["en"] + " And another invented sentence."
 
 
