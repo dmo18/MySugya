@@ -430,6 +430,10 @@ def main() -> None:
             or path == registry
             or path in generated
             or path in SUPPORT_FILES
+            # Known-finding lists of the exact gates: a repair removes the entries it fixes.
+            or path in {f"verification/{module}/{name}" for name in (
+                "source_exceptions.json", "structure_exceptions.json", "rashi_lemma_exceptions.json",
+                "rashi_differences.json", "tosafot_differences.json")}
             or path.startswith(allowed_reports_prefix)
             or path.startswith(allowed_data_prefix)
             or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
