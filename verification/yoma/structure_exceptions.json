@@ -1,0 +1,1769 @@
+{
+ "_comment": "Known structure findings not fixed yet (validate_structure_exact.py). The gate fails on any finding not listed and on any listed entry that no longer occurs, so this list only shrinks. Remove an entry in the PR that fixes it.",
+ "exceptions": [
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-004b-061",
+   "finding": "rashi-yoma-004b-061: catchword English says the comment is cut off or continues: 'Something' - the daf ends mid-word here; Rashi's comment continues on 5a, where the lemma is completed as 'Something th",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "5b",
+   "finding": "5b: printed catchword row 34 ('אמר') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-005b-s02",
+   "finding": "yoma-005b-s02: lineRange 19-34 does not fit its lines (first line starts 19, last line spans 25-33)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-006a-l30",
+   "finding": "6a: yoma-006a-l30 is labelled line 30 but its first word is on printed line 31",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-007b-l04",
+   "finding": "7b: yoma-007b-l04 is labelled line 4 but its first word is on printed line 5",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-010b-021",
+   "finding": "rashi-yoma-010b-021: catchword English says the comment is cut off or continues: 'All' - the comment breaks off here at the end of the amud and continues on the next amud.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-011b-l41b",
+   "finding": "11b: yoma-011b-l41b is labelled line 41 but its first word is on printed line 42",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "11b",
+   "finding": "11b: printed catchword row 42 ('והא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-015a-066",
+   "finding": "rashi-yoma-015a-066: catchword English says the comment is cut off or continues: 'Against its own body' - the daf ends here; the comment (explaining that this refers to the altar's own roof) continues ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-015b-l30",
+   "finding": "15b: yoma-015b-l30 is labelled line 30 but its first word is on printed line 31",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "15b",
+   "finding": "15b: printed catchword row 31 ('דרומית') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-015b-066",
+   "finding": "rashi-yoma-015b-066: catchword English says the comment is cut off or continues: 'Which had been profaned' - the daf ends mid-word here; the comment (explaining that the kings of the idolatrous nations",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-016a-061",
+   "finding": "rashi-yoma-016a-061: catchword English says the comment is cut off or continues: 'Ten' - the daf ends mid-word here; the comment (explaining the ten cubits opposite the Sanctuary's entrance) continues ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-016b-062",
+   "finding": "rashi-yoma-016b-062: catchword English says the comment is cut off or continues: 'Rather' - the daf ends mid-word here; the comment (concluding that it must be Rabbi Eliezer ben Yaakov's view, obscured",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-017a-045",
+   "finding": "rashi-yoma-017a-045: catchword English says the comment is cut off or continues: 'If' - the daf ends mid-word here; the comment (granting that the tanna of Tamid himself agrees the chamber was toward t",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-017b-033",
+   "finding": "rashi-yoma-017b-033: catchword English says the comment is cut off or continues: 'And what' - the daf ends mid-word here; the comment (explaining 'four or five', when four and when five) continues on 1",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "18a",
+   "finding": "18a: printed catchword row 41 ('והשחלים') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-018a-058",
+   "finding": "rashi-yoma-018a-058: catchword English says the comment is cut off or continues: 'The cress' - the daf ends mid-word here; the comment (a list of plant-name translations) continues on 18b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "18b",
+   "finding": "18b: printed catchword row 32 ('גמ'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "19a",
+   "finding": "19a: printed catchword row 41 ('מי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-019a-058",
+   "finding": "rashi-yoma-019a-058: catchword English says the comment is cut off or continues: 'Thus' - the daf ends mid-word here; the comment (explaining that this phrase does not concern the sacrificial service i",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "19b",
+   "finding": "19b: printed catchword row 53 ('לפתח') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-019b-068",
+   "finding": "rashi-yoma-019b-068: catchword English says the comment is cut off or continues: 'At the door' - the daf ends mid-word here; the comment (explaining that the evil inclination makes a person sin against",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "20a",
+   "finding": "20a: printed catchword row 22 ('ואי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-020a-s03",
+   "finding": "yoma-020a-s03: lineRange 12-49 does not fit its lines (first line starts 12, last line spans 18-21)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-020a-041",
+   "finding": "rashi-yoma-020a-041: catchword English says the comment is cut off or continues: 'And if' - the daf ends mid-word here; the comment (questioning how the Torah-derived midnight rule could be advanced or",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "20b",
+   "finding": "20b: printed catchword row 45 ('ויש') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-020b-s03",
+   "finding": "yoma-020b-s03: lineRange 28-49 does not fit its lines (first line starts 28, last line spans 40-44)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-020b-062",
+   "finding": "rashi-yoma-020b-062: catchword English says the comment is cut off or continues: 'And some say' - the daf ends mid-word here; the comment (identifying a fourth sound, that of the rain-angel) continues ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "21a",
+   "finding": "21a: printed catchword row 37 ('כלי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-021a-s02",
+   "finding": "yoma-021a-s02: lineRange 6-49 does not fit its lines (first line starts 6, last line spans 34-36)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-021a-062",
+   "finding": "rashi-yoma-021a-062: catchword English says the comment is cut off or continues: Made to be set down - the daf ends mid-word here; the comment (explaining the table's susceptibility to impurity from it",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-021b-s03",
+   "finding": "yoma-021b-s03: lineRange 31-49 does not fit its lines (first line starts 31, last line spans 42-42)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "22a",
+   "finding": "22a: printed catchword row 41 ('או') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-022a-s02",
+   "finding": "yoma-022a-s02: lineRange 36-49 does not fit its lines (first line starts 36, last line spans 40-40)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-022a-065",
+   "finding": "rashi-yoma-022a-065: catchword English says the comment is cut off or continues: Or - the daf ends mid-word here; the comment (weighing whether it instead refers to the lower pavement adjacent to the a",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "22b",
+   "finding": "22b: printed catchword row 50 ('שאינו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-022b-035",
+   "finding": "rashi-yoma-022b-035: catchword English says the comment is cut off or continues: That he does not - the daf ends mid-word here; the comment (that a Torah scholar who does not take revenge and bear a gr",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "23a",
+   "finding": "23a: printed catchword row 52 ('אינה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-023a-045",
+   "finding": "rashi-yoma-023a-045: catchword English says the comment is cut off or continues: It does not - the daf ends mid-word here; the comment (that Jerusalem does not require bringing an eglah arufah) continu",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-023b-s02",
+   "finding": "yoma-023b-s02: lineRange 12-49 does not fit its lines (first line starts 12, last line spans 41-46)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-023b-065",
+   "finding": "rashi-yoma-023b-065: catchword English says the comment is cut off or continues: To include - the daf ends mid-word here; the comment (that worn garments, provided they are not torn, are valid for any ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "24a",
+   "finding": "24a: printed catchword row 30 ('ולמבית') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-024a-s03",
+   "finding": "yoma-024a-s03: lineRange 13-49 does not fit its lines (first line starts 13, last line spans 26-29)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-024a-047",
+   "finding": "rashi-yoma-024a-047: catchword English says the comment is cut off or continues: And within - the daf ends mid-word here; the comment (that 'within the curtain' interrupts the generalization and the sp",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "24b",
+   "finding": "24b: printed catchword row 45 ('מאי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-024b-s02",
+   "finding": "yoma-024b-s02: lineRange 35-49 does not fit its lines (first line starts 35, last line spans 43-44)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "25a",
+   "finding": "25a: printed catchword row 49 ('תא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-025a-061",
+   "finding": "rashi-yoma-025a-061: catchword English says the comment is cut off or continues: No - the daf ends mid-word here; the comment (that there was no lottery for the fire-pan) continues on 25b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "25b",
+   "finding": "25b: printed catchword row 44 ('למאי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-025b-062",
+   "finding": "rashi-yoma-025b-062: catchword English says the comment is cut off or continues: For what - the daf ends mid-word here; the comment (asking why the fat is mentioned again since it is already included a",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "26a",
+   "finding": "26a: printed catchword row 38 ('ההוא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-026a-042",
+   "finding": "rashi-yoma-026a-042: catchword English says the comment is cut off or continues: That not - the daf ends mid-word here; the comment (that a hypothetical five-service tanna would follow neither Rabbi El",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "26b",
+   "finding": "26b: printed catchword row 43 ('האי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-026b-061",
+   "finding": "rashi-yoma-026b-061: catchword English says the comment is cut off or continues: This - the daf ends mid-word here; the comment (on whether Chizkiyah's derivation for a non-priest's flaying and dismemb",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-027a-053",
+   "finding": "rashi-yoma-027a-053: catchword English says the comment is cut off or continues: You must conclude - the daf ends mid-phrase here; the comment (identifying the matter as the daily lamb-offering) contin",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-027b-l10",
+   "finding": "27b: yoma-027b-l10 is labelled line 10 but its first word is on printed line 11",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "27b",
+   "finding": "27b: printed catchword row 30 ('והרי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-027b-044",
+   "finding": "rashi-yoma-027b-044: catchword English says the comment is cut off or continues: But what of - the daf ends mid-phrase here; the comment (opening a new challenge reaching back to the limbs-and-fats and",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "28a",
+   "finding": "28a: printed catchword row 34 ('גמ'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-028a-045",
+   "finding": "rashi-yoma-028a-045: catchword English says the comment is cut off or continues: Gemara - the daf ends here with just this opening marker; the Gemara's discussion of the High Priest's immersion and was",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "28b",
+   "finding": "28b: printed catchword row 47 ('הרהורי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-028b-079",
+   "finding": "rashi-yoma-028b-079: catchword English says the comment is cut off or continues: Thoughts of - the daf ends mid-phrase here; the comment (on impure thoughts being harsher than the sin itself) continues",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "29a",
+   "finding": "29a: printed catchword row 32 ('נהדרה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-029a-056",
+   "finding": "rashi-yoma-029a-056: catchword English says the comment is cut off or continues: He - the daf ends mid-phrase here; the comment ('he taught this mishnah on his own initiative') continues on 29b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "29b",
+   "finding": "29b: printed catchword row 23 ('מצוה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-029b-054",
+   "finding": "rashi-yoma-029b-054: catchword English says the comment is cut off or continues: It is a mitzva - the daf ends mid-phrase here; the comment (to rub away drops of urine with one's hand) continues on 30a",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "30a",
+   "finding": "30a: printed catchword row 36 ('באחולי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-030a-054",
+   "finding": "rashi-yoma-030a-054: catchword English says the comment is cut off or continues: Regarding the profanation of - the daf ends mid-phrase here; the comment (on Ben Zoma's view that an omitted immersion i",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "30b",
+   "finding": "30b: printed catchword row 38 ('חוצץ') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-030b-051",
+   "finding": "rashi-yoma-030b-051: catchword English says the comment is cut off or continues: Does it interpose - the daf ends mid-phrase here; the comment (on whether the guilt-offering thumb-application requires ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "31a",
+   "finding": "31a: printed catchword row 26 ('והא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-031a-037",
+   "finding": "rashi-yoma-031a-037: catchword English says the comment is cut off or continues: But is there not - the daf ends mid-phrase here; the comment (on the additional cubit of ceiling-thickness and plaster r",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "31b",
+   "finding": "31b: printed catchword row 38 ('עשרה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-031b-063",
+   "finding": "rashi-yoma-031b-063: catchword English says the comment is cut off or continues: Ten - the daf ends mid-word here; the comment (on the ten sanctifications, five per view minus the disputed first-immers",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "32a",
+   "finding": "32a: printed catchword row 44 ('תנא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-032a-062",
+   "finding": "rashi-yoma-032a-062: catchword English says the comment is cut off or continues: Their atonement - the daf ends mid-comment here; the comment (on why the gold garments' atonement, worn all year, is gre",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "32b",
+   "finding": "32b: printed catchword row 51 ('לכך') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-032b-055",
+   "finding": "rashi-yoma-032b-055: catchword English says the comment is cut off or continues: Therefore - the daf ends mid-comment here; the comment (on why the mishnah separately states a majority-of-one rule for ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-033a-l09",
+   "finding": "33a: yoma-033a-l09 is labelled line 9 but its first word is on printed line 10",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "33a",
+   "finding": "33a: printed catchword row 45 ('וכי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-033a-064",
+   "finding": "rashi-yoma-033a-064: catchword English says the comment is cut off or continues: But since - the daf ends mid-comment here; the comment (explaining that the priest entering the Sanctuary with the altar",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "33b",
+   "finding": "33b: printed catchword row 45 ('ת\"ל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-033b-060",
+   "finding": "rashi-yoma-033b-060: catchword English says the comment is cut off or continues: The verse teaches - the daf ends mid-comment here; the comment (quoting 'and he shall arrange upon it the burnt-offering",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-034a-l02b",
+   "finding": "34a: yoma-034a-l02b is labelled line 2 but its first word is on printed line 3",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "34a",
+   "finding": "34a: printed catchword row 26 ('רבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-034a-046",
+   "finding": "rashi-yoma-034a-046: catchword English says the comment is cut off or continues: Rabbi - the daf ends mid-comment here; the comment (Rabbi's own view that the evening quantity is derived from the morni",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "34b",
+   "finding": "34b: printed catchword row 30 ('גמ'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-034b-040",
+   "finding": "rashi-yoma-034b-040: catchword English says the comment is cut off or continues: Gemara - the daf ends here at the start of a new heading; the comment continues on 35a, explaining the name of the Parva",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "35a",
+   "finding": "35a: printed catchword row 11 ('מיתיבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-035a-014",
+   "finding": "rashi-yoma-035a-014: catchword English says the comment is cut off or continues: They raised an objection - the daf ends mid-comment here; the comment (glossing the reading order of the objecting barai",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "35b",
+   "finding": "35b: printed catchword row 53 ('גמ'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-035b-058",
+   "finding": "rashi-yoma-035b-058: catchword English says the comment is cut off or continues: Gemara - the daf ends here at the start of a new heading; the comment continues on 36a, addressing which view holds that",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "36a",
+   "finding": "36a: printed catchword row 30 ('בלאו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-036a-054",
+   "finding": "rashi-yoma-036a-054: catchword English says the comment is cut off or continues: With a [negative commandment] - the daf ends mid-comment here; the comment (on which negative commandment their dispute ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "36b",
+   "finding": "36b: printed catchword row 46 ('ומנין') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-036b-062",
+   "finding": "rashi-yoma-036b-062: catchword English says the comment is cut off or continues: And from where - the daf ends mid-comment here; the comment (deriving the confession's own opening word from a shared ve",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "37a",
+   "finding": "37a: printed catchword row 52 ('אמר') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-037a-071",
+   "finding": "rashi-yoma-037a-071: catchword English says the comment is cut off or continues: Regarding the handles - the daf ends mid-comment here; the comment (explaining why the knife handles, unlike the vessel ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "37b",
+   "finding": "37b: printed catchword row 20 ('בסירוגין') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-037b-025",
+   "finding": "rashi-yoma-037b-025: catchword English says the comment is cut off or continues: In intervals - the daf ends mid-comment here; the comment (spelling out how the priest writes the scroll's own verses in",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "38a",
+   "finding": "38a: printed catchword row 45 ('ומשלך') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-038a-037",
+   "finding": "rashi-yoma-038a-037: catchword English says the comment is cut off or continues: And from your own - the daf ends mid-comment here; the comment (on Ben Azzai's own continuing teaching that one's own su",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "38b",
+   "finding": "38b: printed catchword row 51 ('בא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-038b-049",
+   "finding": "rashi-yoma-038b-049: catchword English says the comment is cut off or continues: Comes - the daf ends mid-comment here; the comment (on the parable of a man selling naphtha and balsam) continues on 39a",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "39a",
+   "finding": "39a: printed catchword row 43 ('חמצן') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-039a-059",
+   "finding": "rashi-yoma-039a-059: catchword English says the comment is cut off or continues: Chometzan - the daf ends mid-word here; the comment (identifying the word as meaning 'a robber,' opening a new discussio",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-039b-l47c",
+   "finding": "39b: yoma-039b-l47c is labelled line 47 but its first word is on printed line 48",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "39b",
+   "finding": "39b: printed catchword row 52 ('אלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-039b-065",
+   "finding": "rashi-yoma-039b-065: catchword English says the comment is cut off or continues: Rather - the daf ends mid-word here; the comment (resuming the objection's own resolution according to Rabbi Nechemia's ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-040a-l23",
+   "finding": "40a: yoma-040a-l23 is labelled line 23 but its first word is on printed line 24",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "40a",
+   "finding": "40a: printed catchword row 32 ('יעמד') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-040a-065",
+   "finding": "rashi-yoma-040a-065: catchword English says the comment is cut off or continues: He shall stand - the daf ends mid-word here; the comment (explaining that this teaches the requirement to bring a replac",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-040b-l07",
+   "finding": "40b: yoma-040b-l07 is labelled line 7 but its first word is on printed line 8",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "40b",
+   "finding": "40b: printed catchword row 31 ('סתם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-040b-043",
+   "finding": "rashi-yoma-040b-043: catchword English says the comment is cut off or continues: Unspecified - the daf ends mid-word here; the comment (identifying the anonymous Torat Kohanim source as Rabbi Yehuda's ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "41a",
+   "finding": "41a: printed catchword row 34 ('מאי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "41b",
+   "finding": "41b: printed catchword row 54 ('של') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "42a",
+   "finding": "42a: printed catchword row 38 ('למשמרת') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "42b",
+   "finding": "42b: printed catchword row 42 ('דאפיק') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "43a",
+   "finding": "43a: printed catchword row 41 ('ולא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "43b",
+   "finding": "43b: printed catchword row 52 ('יכול') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "44a",
+   "finding": "44a: printed catchword row 44 ('אלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "45a",
+   "finding": "45a: printed catchword row 49 ('שסודרן') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "45b",
+   "finding": "45b: printed catchword row 32 ('אבל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-045b-029",
+   "finding": "rashi-yoma-045b-029: catchword English says the comment is cut off or continues: But - the daf ends mid-clause here; the comment (explaining why the western side alone is not sufficient to identify 'be",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "46a",
+   "finding": "46a: printed catchword row 28 ('טומאה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-046a-032",
+   "finding": "rashi-yoma-046a-032: catchword English says the comment is cut off or continues: Impurity - the daf ends mid-word here; the comment (explaining that since impurity was overridden by the offering's own ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "47a",
+   "finding": "47a: printed catchword row 51 ('ובמחבת') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-047b-l37",
+   "finding": "47b: yoma-047b-l37 is labelled line 37 but its first word is on printed line 39",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "47b",
+   "finding": "47b: printed catchword row 40 ('רב') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "align",
+   "key": "48a:AMBIGUOUS:words \"מנא הני מילי תנו רבנן\" against print \"מה\"מ דת\"ר\" betw",
+   "finding": "48a: AMBIGUOUS: words \"מנא הני מילי תנו רבנן\" against print \"מה\"מ דת\"ר\" between lines 12 and 13; left as is",
+   "reason": "The word alignment with the printed line list could not decide (print abbreviation). Not checked on a scan; listed in docs/reports/vilna-line-breaks-2026-12-10.md."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "48a",
+   "finding": "48a: printed catchword row 33 ('חישב') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-048b-l01b",
+   "finding": "48b: yoma-048b-l01b is labelled line 1 but its first word is on printed line 2",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "48b",
+   "finding": "48b: printed catchword row 10 ('מיתיבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "49a",
+   "finding": "49a: printed catchword row 49 ('כיצד') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-049a-064",
+   "finding": "rashi-yoma-049a-064: catchword English says the comment is cut off or continues: 'How' - the daf ends mid-word here; the comment (describing the mechanics of the second, inner scooping) continues on 49",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "49b",
+   "finding": "49b: printed catchword row 23 ('איתיביה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-049b-021",
+   "finding": "rashi-yoma-049b-021: catchword English says the comment is cut off or continues: 'And he shall take out' - the daf ends mid-word here; the comment (returning to whether a slaughtered bull is still call",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "50a",
+   "finding": "50a: printed catchword row 56 ('לדברי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-050a-069",
+   "finding": "rashi-yoma-050a-069: catchword English says the comment is cut off or continues: According to the one who says, etc. (continues on 50b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "50b",
+   "finding": "50b: printed catchword row 36 ('בכור') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-050b-067",
+   "finding": "rashi-yoma-050b-067: catchword English says the comment is cut off or continues: A firstborn animal (continues on 51a).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "51a",
+   "finding": "51a: printed catchword row 22 ('ותיפוק') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-051a-026",
+   "finding": "rashi-yoma-051a-026: catchword English says the comment is cut off or continues: But let him derive it (continues on 51b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "51b",
+   "finding": "51b: printed catchword row 36 ('למיעל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-051b-060",
+   "finding": "rashi-yoma-051b-060: catchword English says the comment is cut off or continues: To enter (continues on 52a).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "52a",
+   "finding": "52a: printed catchword row 29 ('שאת') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-052a-037",
+   "finding": "rashi-yoma-052a-037: catchword English says the comment is cut off or continues: Se'et (continues on 52b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-052b-l05",
+   "finding": "52b: yoma-052b-l05 is labelled line 5 but its first word is on printed line 6",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-052b-l14",
+   "finding": "52b: yoma-052b-l14 is labelled line 14 but its first word is on printed line 15",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "52b",
+   "finding": "52b: printed catchword row 45 ('שלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-052b-063",
+   "finding": "rashi-yoma-052b-063: catchword English says the comment is cut off or continues: Not (continues on 53a).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "53a",
+   "finding": "53a: printed catchword row 50 ('אמרו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-053a-060",
+   "finding": "rashi-yoma-053a-060: catchword English says the comment is cut off or continues: 'They said' - the daf ends mid-word here; the comment continues on 53b with Rava's own similar practice with Rav Yosef.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "53b",
+   "finding": "53b: printed catchword row 50 ('כל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-053b-050",
+   "finding": "rashi-yoma-053b-050: catchword English says the comment is cut off or continues: 'All' - the daf ends mid-word here; the comment continues on 54a with the verse's full continuation about Bat Zion's glo",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "54a",
+   "finding": "54a: printed catchword row 48 ('כאיש') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-054a-062",
+   "finding": "rashi-yoma-054a-062: catchword English says the comment is cut off or continues: 'Like a man' - the comment is completed on 54b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "54b",
+   "finding": "54b: printed catchword row 21 ('כמנגדנא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "55a",
+   "finding": "55a: printed catchword row 49 ('לית') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-055a-063",
+   "finding": "rashi-yoma-055a-063: catchword English says the comment is cut off or continues: 'There is not' - the daf ends mid-word here; the comment continues on 55b with Rabbi Yehuda's own position, that documen",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "55b",
+   "finding": "55b: printed catchword row 23 ('עשרה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "56a",
+   "finding": "56a: printed catchword row 3 ('רבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-056a-006",
+   "finding": "rashi-yoma-056a-006: catchword English says the comment is cut off or continues: 'When it bursts' - the comment is completed on 56b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "56b",
+   "finding": "56b: printed catchword row 35 ('השתא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-056b-040",
+   "finding": "rashi-yoma-056b-040: catchword English says the comment is cut off or continues: 'Now' - the daf ends mid-word here; the comment continues on 57a with the Sadducee's own statement to R. Chanina, that t",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "57a",
+   "finding": "57a: printed catchword row 41 ('אלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "57b",
+   "finding": "57b: printed catchword row 36 ('רבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-058a-l02",
+   "finding": "58a: yoma-058a-l02 is labelled line 2 but its first word is on printed line 3",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "58a",
+   "finding": "58a: printed catchword row 31 ('מתני'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "58b",
+   "finding": "58b: printed catchword row 34 ('ואי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-058b-062",
+   "finding": "rashi-yoma-058b-062: catchword English says the comment is cut off or continues: 'And if' - the daf ends mid-word here; the comment continues on 59a with the further analysis of whether the circuit dir",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-059a-l06",
+   "finding": "59a: yoma-059a-l06 is labelled line 6 but its first word is on printed line 7",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "59a",
+   "finding": "59a: printed catchword row 53 ('עד') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-059a-069",
+   "finding": "rashi-yoma-059a-069: catchword English says the comment is cut off or continues: 'But' - the daf ends mid-word here; the comment continues on 59b with the further discussion of whether the prohibition ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "59b",
+   "finding": "59b: printed catchword row 12 ('משום') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-059b-014",
+   "finding": "rashi-yoma-059b-014: catchword English says the comment is cut off or continues: 'And the garments of' - the daf ends mid-phrase here; the comment continues on 60a with 'the priesthood,' explaining the",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "60a",
+   "finding": "60a: printed catchword row 36 ('רבי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-060a-052",
+   "finding": "rashi-yoma-060a-052: catchword English says the comment is cut off or continues: 'Rabbi' - the daf ends mid-word here; the comment continues on 60b with 'Yehuda holds,' explaining Rabbi Yehuda's view o",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "60b",
+   "finding": "60b: printed catchword row 28 ('בקטורת') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-060b-043",
+   "finding": "rashi-yoma-060b-043: catchword English says the comment is cut off or continues: 'Regarding the incense' - the comment is completed on 61a, where Rashi explains that the Mishnah does not speak of it th",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "61a",
+   "finding": "61a: printed catchword row 46 ('אשם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-061a-064",
+   "finding": "rashi-yoma-061a-064: catchword English says the comment is cut off or continues: 'Asham': the daf ends mid-comment with this single word; the comment continues on 61b, where Rashi discusses the metzora",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "61b",
+   "finding": "61b: printed catchword row 37 ('וכי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-061b-067",
+   "finding": "rashi-yoma-061b-067: catchword English says the comment is cut off or continues: 'But' - the dibbur hamatchil is completed on 62a as 'does he burn his whole flock,' Rava's parallel question to Rav Nach",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "62a",
+   "finding": "62a: printed catchword row 36 ('תנו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-062a-044",
+   "finding": "rashi-yoma-062a-044: catchword English says the comment is cut off or continues: 'Gemara' - the comment is completed on 62b, where Rashi explains the derivation for why this rule is indispensable.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "62b",
+   "finding": "62b: printed catchword row 47 ('שחטן') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-062b-066",
+   "finding": "rashi-yoma-062b-066: catchword English says the comment is cut off or continues: 'But does' - the comment is truncated here; it continues on 63a as 'Rav Chisda really accept the principle of hoil,' cha",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "63a",
+   "finding": "63a: printed catchword row 39 ('אי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-063a-059",
+   "finding": "rashi-yoma-063a-059: catchword English says the comment is cut off or continues: 'If' - the comment is truncated here; it continues on 63b as 'if I understand \"korban\" to mean,' opening Rashi's verse-b",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "63b",
+   "finding": "63b: printed catchword row 37 ('רבא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-063b-056",
+   "finding": "rashi-yoma-063b-056: catchword English says the comment is cut off or continues: 'Rava' - the comment is truncated here; it continues on 64a as 'Rava said,' explaining a further case in which the verse",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "64a",
+   "finding": "64a: printed catchword row 40 ('ואם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-064a-038",
+   "finding": "rashi-yoma-064a-038: catchword English says the comment is cut off or continues: 'It shall stand' - the comment is completed on 64b as 'in its place,' explaining that a substitute animal may only be de",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "64b",
+   "finding": "64b: printed catchword row 22 ('הכל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-064b-044",
+   "finding": "rashi-yoma-064b-044: catchword English says the comment is cut off or continues: 'But' - the comment is completed on 65a as 'according to Rav,' continuing the challenge of how Rav's own view can explai",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "align",
+   "key": "65a:AMBIGUOUS:words \"אמר ליה\" against print \"א\"ל קרבנות\" between lines 41 ",
+   "finding": "65a: AMBIGUOUS: words \"אמר ליה\" against print \"א\"ל קרבנות\" between lines 41 and 42; left as is",
+   "reason": "The word alignment with the printed line list could not decide (print abbreviation). Not checked on a scan; listed in docs/reports/vilna-line-breaks-2026-12-10.md."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "65a",
+   "finding": "65a: printed catchword row 42 ('קרבנות') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-065a-073",
+   "finding": "rashi-yoma-065a-073: catchword English says the comment is cut off or continues: 'Offerings' - the comment is completed on 65b as 'communal,' continuing to explain the communal-offering funding source ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "65b",
+   "finding": "65b: printed catchword row 25 ('ואם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-065b-039",
+   "finding": "rashi-yoma-065b-039: catchword English says the comment is cut off or continues: 'And if' - the comment is completed on 66a as 'it was intercalated,' explaining that an intercalated year affects the bu",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "66a",
+   "finding": "66a: printed catchword row 48 ('שיהא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-066a-054",
+   "finding": "rashi-yoma-066a-054: catchword English says the comment is cut off or continues: 'Gemara' - the comment is completed on 66b as 'that it be ready,' explaining the word 'iti' from the braita cited here.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "66b",
+   "finding": "66b: printed catchword row 47 ('תשעים') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-066b-067",
+   "finding": "rashi-yoma-066b-067: catchword English says the comment is cut off or continues: 'Ninety' - the comment is completed on 67a as 'ris,' a unit of distance, explaining the total distance from Jerusalem to",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "67a",
+   "finding": "67a: printed catchword row 44 ('דכתיב') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-067a-s03",
+   "finding": "yoma-067a-s03: lineRange 40-46 does not fit its lines (first line starts 40, last line spans 43-43)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-067a-065",
+   "finding": "rashi-yoma-067a-065: catchword English says the comment is cut off or continues: 'As it is written' - the comment is completed on 67b, citing the verse behind the goat's dispatch to the wilderness.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "67b",
+   "finding": "67b: printed catchword row 47 ('מה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-067b-069",
+   "finding": "rashi-yoma-067b-069: catchword English says the comment is cut off or continues: 'Just as': the daf ends mid-comment with this single word; the gezeirah shavah comparison continues on 68a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "68a",
+   "finding": "68a: printed catchword row 32 ('לצפונה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-068a-s02",
+   "finding": "yoma-068a-s02: lineRange 10-35 does not fit its lines (first line starts 10, last line spans 31-31)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "68b",
+   "finding": "68b: printed catchword row 43 ('וסיפא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-068b-s02",
+   "finding": "yoma-068b-s02: lineRange 13-45 does not fit its lines (first line starts 13, last line spans 42-42)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "69a",
+   "finding": "69a: printed catchword row 45 ('אין') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-069a-s04",
+   "finding": "yoma-069a-s04: lineRange 44-46 does not fit its lines (first line starts 44, last line spans 44-44)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-069a-026",
+   "finding": "rashi-yoma-069a-026: catchword English says the comment is cut off or continues: 'Indeed' - the comment is completed on 69b, explaining why the Mishnah's phrase 'and the High Priest stands' implies tha",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "69b",
+   "finding": "69b: printed catchword row 50 ('ובלבד') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-069b-060",
+   "finding": "rashi-yoma-069b-060: catchword English says the comment is cut off or continues: 'From the end' - the comment is completed on 70a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "70a",
+   "finding": "70a: printed catchword row 48 ('ואח\"כ') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "70b",
+   "finding": "70b: printed catchword row 35 ('שכל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-070b-s03",
+   "finding": "yoma-070b-s03: lineRange 32-35 does not fit its lines (first line starts 32, last line spans 32-34)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-070b-049",
+   "finding": "rashi-yoma-070b-049: catchword English says the comment is cut off or continues: 'That the entire' - the comment is completed on 71a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "71a",
+   "finding": "71a: printed catchword row 35 ('מריח') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "71b",
+   "finding": "71b: printed catchword row 57 ('כליל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "range",
+   "key": "yoma-071b-s03",
+   "finding": "yoma-071b-s03: lineRange 11-60 does not fit its lines (first line starts 11, last line spans 56-56)",
+   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "72a",
+   "finding": "72a: printed catchword row 36 ('אלמלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-072a-031",
+   "finding": "rashi-yoma-072a-031: catchword English says the comment is cut off or continues: 'Were it not' - the daf ends mid-word here; the comment (explaining why the priestly garments are needed for the offerin",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-072b-100",
+   "finding": "rashi-yoma-072b-100: catchword English says the comment is cut off or continues: 'The verse teaches' - the daf ends mid-word here; the comment continues on 73a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "73a",
+   "finding": "73a: printed catchword row 41 ('שלא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-073a-065",
+   "finding": "rashi-yoma-073a-065: catchword English says the comment is cut off or continues: 'Not' - the daf ends mid-word here; the comment (explaining that questions must be asked in their proper order) continue",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "align",
+   "key": "73b:AMBIGUOUS:words \"מתני\" against print \"\" between lines 23 and 24; left ",
+   "finding": "73b: AMBIGUOUS: words \"מתני\" against print \"\" between lines 23 and 24; left as is",
+   "reason": "The word alignment with the printed line list could not decide (print abbreviation). Not checked on a scan; listed in docs/reports/vilna-line-breaks-2026-12-10.md."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "73b",
+   "finding": "73b: printed catchword row 39 ('ואליבא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-073b-058",
+   "finding": "rashi-yoma-073b-058: catchword English says the comment is cut off or continues: 'And according to' - the daf ends mid-word here; the comment (continuing to Rabbi Akiva's view in tractate Shevuot) cont",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "74a",
+   "finding": "74a: printed catchword row 35 ('כוי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-074a-055",
+   "finding": "rashi-yoma-074a-055: catchword English says the comment is cut off or continues: 'The verse comes' - the daf ends mid-word here; the comment (explaining that the verse comes to include the case of the ",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "74b",
+   "finding": "74b: printed catchword row 48 ('עינו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-074b-042",
+   "finding": "rashi-yoma-074b-042: catchword English says the comment is cut off or continues: 'His eye' - the daf ends mid-word here; the comment (explaining 'when he sets his eye on the cup' as a description of on",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "75a",
+   "finding": "75a: printed catchword row 46 ('לחם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-075a-049",
+   "finding": "rashi-yoma-075a-049: catchword English says the comment is cut off or continues: 'Bread' - the daf ends mid-word here; the comment (continuing the parallel discussion of bread requested properly, in co",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "75b",
+   "finding": "75b: printed catchword row 40 ('זה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-075b-046",
+   "finding": "rashi-yoma-075b-046: catchword English says the comment is cut off or continues: 'This' - the daf ends mid-word here; the comment (identifying 'ish' as Joshua, who ascended with Moses) continues on 76a",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-076a-047",
+   "finding": "rashi-yoma-076a-047: catchword English says the comment is cut off or continues: 'Liable' - the daf ends mid-word here; the comment (explaining the liability via the priestly wine prohibition) continue",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "76b",
+   "finding": "76b: printed catchword row 41 ('שם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-076b-044",
+   "finding": "rashi-yoma-076b-044: catchword English says the comment is cut off or continues: 'Clothed' - the daf ends mid-word here; the comment (identifying the man clothed in linen as Gabriel) continues on 77a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "77a",
+   "finding": "77a: printed catchword row 63 ('אם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-077a-043",
+   "finding": "rashi-yoma-077a-043: catchword English says the comment is cut off or continues: If (continues on 77b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "77b",
+   "finding": "77b: printed catchword row 45 ('מפכין') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-077b-059",
+   "finding": "rashi-yoma-077b-059: catchword English says the comment is cut off or continues: Gushing (continues on 78a).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "78a",
+   "finding": "78a: printed catchword row 45 ('שעם') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-078a-052",
+   "finding": "rashi-yoma-078a-052: catchword English says the comment is cut off or continues: Cork (continues on 78b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "78b",
+   "finding": "78b: printed catchword row 46 ('ככותבת') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-078b-045",
+   "finding": "rashi-yoma-078b-045: catchword English says the comment is cut off or continues: With its pit (continues on 79a).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "79a",
+   "finding": "79a: printed catchword row 17 ('הא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-079a-016",
+   "finding": "rashi-yoma-079a-016: catchword English says the comment is cut off or continues: This (continues on 79b).",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "79b",
+   "finding": "79b: printed catchword row 39 ('כל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-079b-035",
+   "finding": "rashi-yoma-079b-035: catchword English says the comment is cut off or continues: This ('all the measures') continues on 80a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "80a",
+   "finding": "80a: printed catchword row 48 ('כי') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-080a-065",
+   "finding": "rashi-yoma-080a-065: catchword English says the comment is cut off or continues: This ('ki') continues on 80b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "80b",
+   "finding": "80b: printed catchword row 38 ('שכוסס') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-080b-056",
+   "finding": "rashi-yoma-080b-056: catchword English says the comment is cut off or continues: This ('shekoses') continues on 81a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-081a-l48b",
+   "finding": "81a: yoma-081a-l48b is labelled line 48 but its first word is on printed line 50",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "81a",
+   "finding": "81a: printed catchword row 51 ('הוא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "81b",
+   "finding": "81b: printed catchword row 43 ('מתני'') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-081b-040",
+   "finding": "rashi-yoma-081b-040: catchword English says the comment is cut off or continues: This ('mishna') continues on 82a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "82a",
+   "finding": "82a: printed catchword row 38 ('ורוצח') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-082a-061",
+   "finding": "rashi-yoma-082a-061: catchword English says the comment is cut off or continues: This ('and a murderer') continues on 82b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "82b",
+   "finding": "82b: printed catchword row 11 ('זורו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-082b-015",
+   "finding": "rashi-yoma-082b-015: catchword English says the comment is cut off or continues: This ('zoru') continues on 83a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "83a",
+   "finding": "83a: printed catchword row 40 ('אפשר') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-083a-058",
+   "finding": "rashi-yoma-083a-058: catchword English says the comment is cut off or continues: This ('efshar') continues on 83b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-083b-l01b",
+   "finding": "83b: yoma-083b-l01b is labelled line 1 but its first word is on printed line 2",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "83b",
+   "finding": "83b: printed catchword row 43 ('למקטליה') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-083b-057",
+   "finding": "rashi-yoma-083b-057: catchword English says the comment is cut off or continues: This ('to kill it') continues on 84a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "84a",
+   "finding": "84a: printed catchword row 41 ('תא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-084a-055",
+   "finding": "rashi-yoma-084a-055: catchword English says the comment is cut off or continues: This ('come and hear') continues on 84b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "84b",
+   "finding": "84b: printed catchword row 46 ('ושמואל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-084b-064",
+   "finding": "rashi-yoma-084b-064: catchword English says the comment is cut off or continues: This ('and Shmuel') continues on 85a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-085a-l01b",
+   "finding": "85a: yoma-085a-l01b is labelled line 1 but its first word is on printed line 3",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "uncovered-line",
+   "key": "85a:5",
+   "finding": "85a: printed line 5 ('להאכילו נבלות אם רוב ישראל ישראל') is covered by no segment",
+   "reason": "Printed line 5 of 85a is covered by no segment, a consequence of the 85a l01b label error. Fixed with that label."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "85a",
+   "finding": "85a: printed catchword row 51 ('אבל') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-085a-060",
+   "finding": "rashi-yoma-085a-060: catchword English says the comment is cut off or continues: This ('but') continues on 85b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "85b",
+   "finding": "85b: printed catchword row 45 ('חוץ') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-085b-058",
+   "finding": "rashi-yoma-085b-058: catchword English says the comment is cut off or continues: This ('except') continues on 86a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "86a",
+   "finding": "86a: printed catchword row 54 ('אמר') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "86b",
+   "finding": "86b: printed catchword row 54 ('בצבו') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-086b-057",
+   "finding": "rashi-yoma-086b-057: catchword English says the comment is cut off or continues: This ('with the desire of') continues on 87a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "87a",
+   "finding": "87a: printed catchword row 52 ('אתא') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-087a-070",
+   "finding": "rashi-yoma-087a-070: catchword English says the comment is cut off or continues: This ('he came') continues on 87b.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "label",
+   "key": "yoma-087b-l26",
+   "finding": "87b: yoma-087b-l26 is labelled line 26 but its first word is on printed line 27",
+   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
+  },
+  {
+   "kind": "catchword-row",
+   "key": "87b",
+   "finding": "87b: printed catchword row 57 ('מפני') has no segment",
+   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
+  },
+  {
+   "kind": "catchword-wording",
+   "key": "rashi-yoma-087b-057",
+   "finding": "rashi-yoma-087b-057: catchword English says the comment is cut off or continues: This ('a matter of Tannaitic dispute') continues on 88a.",
+   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
+  }
+ ]
+}

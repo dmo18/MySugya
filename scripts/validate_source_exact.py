@@ -59,7 +59,7 @@ const o = ctx.__out, days = [];
 for (const daf of Object.keys(o.content)) {
   const lines = [];
   for (const s of o.content[daf].sugyot || []) for (const l of s.lines || [])
-    lines.push({id: l.id, ref: l.sefaria_ref, he: l.he, en: l.en, sugya: s.id});
+    lines.push({id: l.id, ref: l.sefaria_ref, he: l.he, en: l.en, en_lit: l.en_lit ?? null, sugya: s.id});
   days.push({daf, lines});
 }
 const index = (o.index || []).map(d => typeof d === 'string' ? d : (d.id || d.daf));
@@ -115,6 +115,22 @@ def letters(s: str) -> str:
     return re.sub(r"[^א-ת ]", "", re.sub(r"\s+", " ", s)).strip()
 
 
+def literal_extractor(module: str):
+    """The module's own en_lit extractor (bold parts of the Sefaria English).
+
+    en_lit is checked against what this function makes of the Sefaria snapshot,
+    so a stale, cut or hand-edited literal layer fails (pipeline review 2026-12-11).
+    """
+    import importlib.util
+    p = REPO / "modules" / module / "scripts" / "fetch_literal_en.py"
+    if not p.exists():
+        return None
+    spec = importlib.util.spec_from_file_location(f"_lit_{module}", p)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.extract_literal
+
+
 def load_data(path: Path) -> dict:
     r = subprocess.run(["node", "-e", DUMP_JS, str(path)], capture_output=True, text=True)
     if r.returncode != 0:
@@ -127,7 +143,8 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
     title = TITLES[module]
     ref_re = re.compile(rf"^{title}\.(\d+[ab])\.(\d+)$")
     findings = []
-    stats = {"daf": 0, "lines": 0, "segments": 0, "catchwords": 0}
+    stats = {"daf": 0, "lines": 0, "segments": 0, "catchwords": 0, "en_lit": 0}
+    extract = literal_extractor(module)
     order = [d["daf"] for d in data["days"]]
     snaps = {}
     for daf in order:
@@ -173,6 +190,15 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
                 elif with_markup and markup(line["en"]) != markup(sen):
                     findings.append(("markup-mismatch", line["id"],
                                      f"{line['id']} ({line['ref']}): bold markup differs from Sefaria"))
+                if extract is not None:
+                    want = " ".join(extract(sen).split())
+                    have = " ".join((line.get("en_lit") or "").split())
+                    if have != want:
+                        findings.append(("en-lit-mismatch", line["id"],
+                                         f"{line['id']} ({line['ref']}): en_lit is not the literal (bold) part "
+                                         f"of the Sefaria English\n      ours:    {have[:220]}\n      expected: {want[:220]}"))
+                    else:
+                        stats["en_lit"] += 1
                 continue
             # Not a segment of this daf: only the page-end catchword may be here.
             # The catchword is the first word(s) of the next amud as PRINTED, so it is
@@ -189,6 +215,8 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
             ours = letters(line["he"])
             ok = (i == len(day["lines"]) - 1 and not (line.get("en") or "").strip() and ours
                   and any(st == ours or st.startswith(ours + " ") for st in starts))
+            if ok and (line.get("en_lit") or "").strip():
+                findings.append(("en-lit-mismatch", line["id"], f"{line['id']}: catchword carries en_lit"))
             if ok:
                 stats["catchwords"] += 1
             else:
@@ -254,7 +282,7 @@ def main() -> int:
     stale = [key for key in listed if key not in found]
 
     print(f"{a.module}: {stats['daf']} daf, {stats['lines']} Gemara lines, {stats['segments']} Sefaria segments, "
-          f"{stats['catchwords']} page-end catchwords")
+          f"{stats['catchwords']} page-end catchwords, {stats['en_lit']} en_lit values checked")
     print(f"  {len(findings)} difference(s) from Sefaria; {len(findings) - len(new)} listed as known, {len(new)} not listed")
     if a.verbose:
         for k, key, msg in findings:

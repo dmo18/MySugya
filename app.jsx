@@ -1198,9 +1198,15 @@ function linkifyEn(raw) {
   let result = "";
   for (const part of parts) {
     if (part.startsWith("<")) {
-      if (/^<\/?(b|i|em)\b/i.test(part)) { result += part; continue; }
+      // Keep only the bare tag: attributes (onclick, style, ...) are never
+      // passed through to innerHTML (pipeline review 2026-12-11).
+      const keep = /^<(\/?)(b|i|em)\b/i.exec(part);
+      if (keep)                           { result += `<${keep[1]}${keep[2].toLowerCase()}>`; continue; }
       if (/^<strong\b/i.test(part))       { result += "<b>"; continue; }
       if (/^<\/strong>/i.test(part))      { result += "</b>"; continue; }
+      // A line break in Sefaria's English separates two sentences; keep a space
+      // so they do not run together ("inauguration.Rav Mesharsheya").
+      if (/^<br\b/i.test(part))           { result += " "; continue; }
       // strip other tags
     } else {
       BOOK_RE.lastIndex = 0;
@@ -3804,6 +3810,12 @@ function LandingPage() {
 
   if (typeof mod.dataScript !== "string" || !mod.dataScript) {
     showRootError("Module \"" + mod.id + "\" is missing a dataScript path.");
+    return;
+  }
+  // Same allowlist as the landing-page loader, checked before any script
+  // element exists (pipeline review 2026-12-11: this path skipped it).
+  if (!isAllowedModuleDataScript(mod)) {
+    showRootError("Module \"" + mod.id + "\" has a dataScript path outside modules/<id>/learning_data.js.");
     return;
   }
 
