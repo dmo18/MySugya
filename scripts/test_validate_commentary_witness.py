@@ -40,7 +40,11 @@ for layer in ("rashi", "tosafot"):
     def extra(d):
         d["20a"][9] = d["20a"][9] + " שלום"
 
+    def bracket(d):
+        d["20a"][9] = d["20a"][9] + " (שמות יב)"
+
     cases = [("unchanged", lambda d: None, False), ("one letter changed", letter, True),
+             ("bracketed citation added", bracket, True),
              ("line deleted", delete, True), ("two lines swapped", swap, True), ("word added", extra, True)]
     for name, mutate, should_differ in cases:
         differs = run(mutate) != recorded["differences"]

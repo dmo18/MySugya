@@ -25,7 +25,12 @@
         "modules/<module>/scripts/test_validate_rashi_review_records.py",
         "modules/<module>/scripts/check_rashi_pr_scope.py",
         "scripts/worker_task_types.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en"
@@ -61,7 +66,10 @@
         "any gate failure not fixable by correcting the entry's own English"
       ],
       "independentReviewRequired": false,
-      "driftBlocked": false
+      "driftBlocked": false,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "rashi-source-repair": {
       "description": "One-time, narrowly-scoped correction of a proven Hebrew-source data defect in a Rashi raw-source cache file (modules/<module>/assets/talmuddev/<daf>.json) - the only task type authorized to touch that file. Every other rashi-* type operates exclusively on the enrichment layer (rashiTranslations[*].en/linkedGemaraLineIds) and explicitly forbids assets/talmuddev/*; this type exists because the campaign's own Step 5 evidence record concluded no existing type safely covers a genuine Hebrew-source defect, and 'stop and report instead of bypassing worker scope' is the default when that happens. Valid ONLY for an isolated, single-entry corruption independently confirmed against upstream/authoritative evidence (never a bulk edit, never a guess at intended Hebrew, never a fix to the ingestion script itself unless the defect is proven systemic - which takes a different, still-undefined type). Requires the sourceRepairEvidence authorization, which stands for a companion evidence report (old value, corrected value, exact removed artifact, upstream/independent corroboration, proof no other entry changed) committed in the same PR. Narrowly permits touching scripts/worker_task_types.json itself for this type's own bootstrap introduction only (every other type's registry changes remain a separate docs-tooling PR per this file's own top-level convention) - after this introducing PR merges, no later rashi-source-repair PR should need to touch the registry again.",
@@ -85,7 +93,12 @@
         "docs/reports/rashi-full-corpus-review-strategy.md",
         "scripts/worker_task_types.json",
         "modules/<module>/scripts/test_generate_rashi_batch_progress.py",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashi[*]"
@@ -105,7 +118,8 @@
         "sourceRepairEvidence"
       ],
       "optionalAuthorizations": [
-        "sourceRepairEvidence"
+        "sourceRepairEvidence",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:offline:yoma",
@@ -151,7 +165,12 @@
         "docs/reports/data/rashi-translation-quality-inventory.json",
         "docs/reports/data/rashi-step6-batch-*-review-records.json",
         "docs/reports/rashi-step6-batch-*-report.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en"
@@ -166,7 +185,9 @@
       "structurePolicy": "forbidden",
       "mechanicalTier": false,
       "requiredAuthorizations": [],
-      "optionalAuthorizations": [],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ],
       "requiredValidators": [
         "validate:offline:yoma",
         "check:rashi-pr-scope:yoma",
@@ -209,7 +230,12 @@
         "docs/rashi-audit-backlog.md",
         "modules/<module>/scripts/allowlists/*",
         "modules/<module>/scripts/baselines/*",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -250,7 +276,8 @@
       "independentReviewRequired": false,
       "driftBlocked": true,
       "optionalAuthorizations": [
-        "authorizeDriftOverride"
+        "authorizeDriftOverride",
+        "ownerApprovedKnownFindings"
       ]
     },
     "rashi-reconstruction": {
@@ -272,7 +299,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -321,7 +353,10 @@
         "more than one daf would change in the same content PR"
       ],
       "reviewPolicy": "conditional",
-      "maxBatch": 1
+      "maxBatch": 1,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "rashi-realignment": {
       "description": "Full-daf realignment for shifted-compressed Rashi helper daf (documented: 67b, 68a, 68b, 70a, 71b, 41a): redistribute the existing genuine translations onto their correct vilna lines and translate only the genuinely uncovered remainder. Never a stub repair. Worked by the bounded-implementation-worker role under a generated manifest.",
@@ -342,7 +377,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -391,7 +431,10 @@
         "more than one daf would change in the same content PR"
       ],
       "maxBatch": 1,
-      "reviewPolicy": "conditional"
+      "reviewPolicy": "conditional",
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "placeholder-backfill": {
       "description": "Replace a documented filler/placeholder block (e.g. 77a-88a) with genuine helpers. Same contract as rashi-repair; targets must have documented allowlist hits.",
@@ -410,7 +453,12 @@
         "docs/rashi-audit-backlog.md",
         "modules/<module>/scripts/allowlists/*",
         "modules/<module>/scripts/baselines/*",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -450,7 +498,8 @@
       "independentReviewRequired": true,
       "driftBlocked": true,
       "optionalAuthorizations": [
-        "authorizeDriftOverride"
+        "authorizeDriftOverride",
+        "ownerApprovedKnownFindings"
       ]
     },
     "gemara-learning": {
@@ -469,7 +518,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "sugyot[*].display.whats",
@@ -525,7 +579,8 @@
         "authorizeGlossary",
         "authorizeQuizSeeds",
         "authorizeTakeawayType",
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "fieldEnforcement": "strict-json-diff",
       "independentReviewRequired": true,
@@ -572,7 +627,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "<literal_en per-daf JSON>"
@@ -603,7 +663,10 @@
         "Sefaria fetch returns unexpected structure",
         "coverage would drop below the 95% gate"
       ],
-      "coverageDeltaReport": true
+      "coverageDeltaReport": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "source-correction": {
       "description": "Owner-approved correction of verbatim Gemara source text (source_store.js he/en) so it matches the live Sefaria text exactly, plus the regenerated learning_data.js and that daf's literal layer. One daf per PR. Requires --authorize ownerApprovedSourceCorrection, issued only after the owner approves the specific correction. Never changes enrichment, Rashi, talmuddev, or daftexts.",
@@ -623,7 +686,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/STATUS.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "<literal_en per-daf JSON>"
@@ -645,7 +713,8 @@
         "ownerApprovedSourceCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedSourceCorrection"
+        "ownerApprovedSourceCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:yoma",
@@ -683,7 +752,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/reports/vilna-line-breaks-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -704,7 +778,8 @@
         "ownerApprovedLineBreaks"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedLineBreaks"
+        "ownerApprovedLineBreaks",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "check:line-breaks-only",
@@ -743,7 +818,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/reports/tosafot-layer-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -766,7 +846,8 @@
         "ownerApprovedTosafotLayer"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedTosafotLayer"
+        "ownerApprovedTosafotLayer",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:tosafot:yoma",
@@ -802,7 +883,12 @@
         "docs/reports/english-correction-*.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -824,7 +910,8 @@
         "ownerApprovedEnglishCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedEnglishCorrection"
+        "ownerApprovedEnglishCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:en:yoma",
@@ -861,7 +948,12 @@
         "docs/reports/data/<module>-ruling-audit.json",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -895,6 +987,9 @@
         "the change would add or alter any learner-facing text instead of hiding it",
         "any learning JSON, certificate, or source file would need to change",
         "any file outside the allowed set would need to change"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     },
     "gemara-layout-repair": {
@@ -915,7 +1010,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/reports/data/<module>-semantic-certifications.json",
         "docs/reports/gemara-layout-repair-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "lines[*]"
@@ -936,7 +1036,8 @@
         "ownerApprovedSourceCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedSourceCorrection"
+        "ownerApprovedSourceCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:daftext:yoma",
@@ -1012,7 +1113,14 @@
         "playwright.config.js",
         ".gitignore",
         ".worker-manifest.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/*",
+        "app.jsx",
+        "tweaks-panel.jsx",
+        "index.html",
+        "styles.css",
+        "manifest.js",
+        "modules/<module>/scripts/*"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1037,6 +1145,9 @@
       "escalationTriggers": [
         "any existing gate would be weakened",
         "workflow permission changes would be needed"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     },
     "generated-refresh": {
@@ -1053,7 +1164,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1080,7 +1196,10 @@
       "escalationTriggers": [
         "regeneration output differs in unexpected sections"
       ],
-      "sourcesMustBeUnchanged": true
+      "sourcesMustBeUnchanged": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "generator-fix": {
       "description": "Fix to a module generator or its validator (modules/<module>/scripts/*.py) together with the regenerated learning_data.js/coverage.json it produces. Sources (learning JSON, talmuddev, daftexts, source_store.js, literal_en) stay forbidden, and check:generated proves the outputs equal regeneration from those unchanged sources. One PR, one VERSION bump.",
@@ -1097,7 +1216,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1126,7 +1250,10 @@
         "a source file would need to change",
         "any existing gate would be weakened"
       ],
-      "sourcesMustBeUnchanged": true
+      "sourcesMustBeUnchanged": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "deployment-verify": {
       "description": "Verify main deploy workflows and live site after a merge. Read-only: no file changes permitted at all.",
@@ -1202,7 +1329,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1224,7 +1356,8 @@
       "independentReviewRequired": true,
       "maxBatch": 2,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1271,7 +1404,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1301,7 +1439,8 @@
       "optionalAuthorizations": [
         "allowStructure",
         "authorizeAlternateAngles",
-        "authorizeTakeawayType"
+        "authorizeTakeawayType",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1360,7 +1499,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1387,7 +1531,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1438,7 +1583,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1461,7 +1611,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1508,7 +1659,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1526,7 +1682,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1568,7 +1725,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1601,7 +1763,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1659,7 +1822,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1690,7 +1858,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1738,7 +1907,8 @@
       "paused": false,
       "reviewPolicy": "conditional",
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "requiredAuthorizations": [
         "allowStructure"
@@ -1755,7 +1925,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations"
@@ -1819,7 +1994,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -1854,7 +2034,8 @@
       ],
       "optionalAuthorizations": [
         "allowStructure",
-        "allowCorpusWideMechanicalMigration"
+        "allowCorpusWideMechanicalMigration",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "delete-only",
       "fieldEnforcement": "strict-json-diff",
@@ -1900,7 +2081,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
         "docs/reports/data/<module>-semantic-certifications.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -1944,7 +2130,8 @@
       ],
       "optionalAuthorizations": [
         "allowStructure",
-        "allowCorpusWideMechanicalMigration"
+        "allowCorpusWideMechanicalMigration",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "requires-authorization",
       "fieldEnforcement": "strict-json-diff",
@@ -1990,7 +2177,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
         "docs/reports/data/yoma-tail-enrichment-repair-progress.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -2074,7 +2266,8 @@
       "optionalAuthorizations": [
         "authorizeTakeawayType",
         "authorizeAlternateAngles",
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "requires-authorization",
       "fieldEnforcement": "strict-json-diff",
@@ -2121,7 +2314,12 @@
         "docs/reports/process-review-2026-12-10.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -2154,6 +2352,9 @@
         "the change would add or alter any learner-facing text instead of hiding it",
         "any learning JSON, certificate, or source file would need to change",
         "any file outside the allowed set would need to change"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     }
   }

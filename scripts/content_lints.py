@@ -115,6 +115,14 @@ def baseline_growth(module: str, base_ref: str | None) -> List[str]:
         return []
     import subprocess
 
+    # An unresolvable base ref used to switch this check off silently
+    # (pipeline review 2026-12-11). Only a base that exists but has no
+    # baseline file yet may pass.
+    ref = subprocess.run(["git", "rev-parse", "--verify", "--quiet", f"{base_ref}^{{commit}}"],
+                         cwd=REPO, capture_output=True, text=True)
+    if ref.returncode != 0:
+        raise SystemExit(f"ERROR: base ref {base_ref!r} cannot be resolved; fetch it before running the "
+                         "baseline growth check")
     rel = str(BASELINE.relative_to(REPO))
     proc = subprocess.run(["git", "show", f"{base_ref}:{rel}"], cwd=REPO, capture_output=True, text=True)
     if proc.returncode != 0:

@@ -158,6 +158,72 @@ case("en_lit cut short", cut_lit, ["en-lit-mismatch"])
 case("en_lit missing", lose_lit, ["en-lit-mismatch"])
 case("en_lit copied from another line", borrowed_lit, ["en-lit-mismatch"])
 case("English correction no longer names Sefaria's text", stale_correction, ["correction-stale"])
+
+
+def strong_words(data):
+    l = next(l for l in day(data, "5a")["lines"] if l["ref"] == "Yoma.5a.2")
+    words = l["en"].split(" ")
+    i = next(i for i, w in enumerate(words) if w.isalpha() and "<" not in w and i > 3)
+    words[i] = f"<strong>{words[i]}</strong>"
+    l["en"] = " ".join(words)
+
+
+def html_correction(data):
+    lid = next(iter(data["corrections"]))
+    data["corrections"][lid]["en"] = data["corrections"][lid]["en"] + ' <img src=x onerror="alert(1)">'
+
+
+def add_heading(data):
+    l = next(l for l in day(data, "39a")["lines"] if l["ref"] == "Yoma.39a.8")
+    l["he"] = "מַתְנִי׳ " + l["he"]
+
+
+def drop_daf(data):
+    data["days"] = [d for d in data["days"] if d["daf"] != "44a"]
+
+
+case("a Mishnah heading added to a Gemara line", add_heading, ["he-mismatch"])
+case("a plain word wrapped in <strong> (shown as literal translation)", strong_words, ["markup-mismatch"])
+case("HTML in a corrected English", html_correction, ["correction-markup"])
+case("a whole daf dropped", drop_daf, ["page-set"])
+
+# Exceptions: bound to the exact value, and only some kinds may be listed.
+EXC = json.loads((REPO / "verification" / "yoma" / "source_exceptions.json").read_text(encoding="utf-8"))
+
+
+def judged(data, exc):
+    findings, _ = v.check("yoma", data, SNAP, True)
+    by_id = {l["id"]: l for d in data["days"] for l in d["lines"]}
+    ev = {(k, key): v.evidence(key, by_id, msg) for k, key, msg in findings}
+    return v.judge(findings, ev, exc, "exceptions")
+
+
+def exc_case(name, mutate_data, mutate_exc, want):
+    global failures
+    data, exc = copy.deepcopy(BASE), copy.deepcopy(EXC)
+    mutate_data(data)
+    mutate_exc(exc)
+    new, problems, _ = judged(data, exc)
+    text = " | ".join(problems + [f"{k} {key}" for k, key, _ in new])
+    ok = (want in text) if want else not text
+    print(("  ok   " if ok else "  FAIL ") + name + ("" if ok else f"  (got {text[:300]})"))
+    failures += 0 if ok else 1
+
+
+def change_listed_value(data):
+    l = next(l for d in data["days"] for l in d["lines"] if l["id"] == "yoma-041a-l26")
+    l["en"] = l["en"] + " And another invented sentence."
+
+
+def no_snapshot_exc(exc):
+    exc["exceptions"].append({"kind": "no-snapshot", "key": "39a", "reason": "switch the page off"})
+
+
+exc_case("unchanged data and exceptions pass", lambda d: None, lambda e: None, "")
+exc_case("a listed difference that changes to another wrong value", change_listed_value, lambda e: None,
+         "has changed")
+exc_case("a page cannot be switched off by an exception", lambda d: None, no_snapshot_exc, "can never be listed")
+
 if failures:
     print(f"\n{failures} test(s) FAILED")
     sys.exit(1)

@@ -86,6 +86,33 @@ def load(path: Path) -> dict:
     return json.loads(r.stdout)
 
 
+TAG = re.compile(r"<\s*/?\s*[A-Za-z!]")
+
+
+def authored_markup(paths) -> list:
+    """authored-markup findings: HTML in the learning files.
+
+    The learning files are our own writing (summaries, hints, rulings, Rashi
+    helper English); none of it may carry HTML. The renderer was the only
+    defence (re-review 2026-12-11).
+    """
+    out = []
+
+    def walk(o, path, fname):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                walk(v, f"{path}.{k}", fname)
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                walk(v, f"{path}[{i}]", fname)
+        elif isinstance(o, str) and TAG.search(o):
+            out.append(("authored-markup", f"{fname}{path}", f"{fname}{path}: HTML markup in authored text: {o[:120]!r}"))
+
+    for p in paths:
+        walk(json.loads(Path(p).read_text(encoding="utf-8")), "", Path(p).name)
+    return out
+
+
 def rows(he: str) -> int:
     return he.count("\n") + 1
 
@@ -100,13 +127,22 @@ def check(module: str, data: dict) -> list:
                    key=lambda d: (int(d[:-1]), d[-1]))
     store = re.findall(r"^\s*// YOMA (\S+)", (mod / "source_store.js").read_text(encoding="utf-8"), re.M) \
         if module == "yoma" else order
-    for name, other in (("DAF_INDEX", data["index"]), ("learning files", learn), ("source store", store)):
+    sys.path.insert(0, str(REPO / "scripts"))
+    from fetch_sefaria_snapshot import daf_list
+    try:
+        full = daf_list(module)
+    except KeyError:
+        full = order
+    for name, other in (("tractate page list", full), ("DAF_INDEX", data["index"]), ("learning files", learn),
+                        ("source store", store)):
         if other != order:
             missing = sorted(set(other) - set(order))
             extra = sorted(set(order) - set(other))
             findings.append(("page-set", name,
                              f"DAF_CONTENT and {name} differ: only in {name}: {missing}; only in DAF_CONTENT: {extra}"
                              + ("" if missing or extra else " (order differs)")))
+
+    findings += authored_markup(sorted((mod / "assets" / "learning" / module).glob("*.learning.json")))
 
     for day in data["days"]:
         daf = day["daf"]
@@ -117,7 +153,7 @@ def check(module: str, data: dict) -> list:
 
         # label / break / align (word alignment with the printed line list)
         if printed:
-            changes, flags = vba.audit_daf(daf, segs, printed)
+            changes, flags = vba.audit_daf(daf, segs, printed, breaks_despite_label=True)
             for kind, msg in flags:
                 if kind == "STARTLABEL":
                     lid = msg.split(" ")[0]
@@ -179,8 +215,42 @@ def check(module: str, data: dict) -> list:
             prev_done = len(day["rashi"]) > 1 and day["rashi"][-2]["he"].rstrip().endswith(":")
             if len(vba.letters(tail["he"]).split()) == 1 and prev_done and CUT_OFF.search(tail["en"] or ""):
                 findings.append(("catchword-wording", tail["id"],
-                                 f"{tail['id']}: catchword English says the comment is cut off or continues: {tail['en'][:120]}"))
+                                 f"{tail['id']}: catchword English says the comment is cut off or continues: {tail['en']}"))
     return findings
+
+
+# A page missing from the data, the index, the learning files or the source
+# store is never an accepted state.
+NEVER_LISTED = {"page-set", "authored-markup"}
+
+
+def judge(findings: list, exc: dict) -> tuple[list, list]:
+    """Return (unlisted findings, problems).
+
+    An exception binds to the exact finding text it was listed with, so a listed
+    item that changes into another wrong value (a line range that moves again,
+    a label that shifts further) is reported, not silently accepted
+    (re-review 2026-12-11).
+    """
+    problems, listed = [], {}
+    for e in exc.get("exceptions", []):
+        key = (e.get("kind"), e.get("key"))
+        if not e.get("reason") or not e.get("finding"):
+            problems.append(f"exception {key}: finding and reason are required")
+        if e.get("kind") in NEVER_LISTED:
+            problems.append(f"exception {key}: kind {e.get('kind')!r} can never be listed as known")
+        if key in listed:
+            problems.append(f"exception {key}: listed twice")
+        listed[key] = e
+    current = {(k, key): msg for k, key, msg in findings}
+    new = [f for f in findings if (f[0], f[1]) not in listed]
+    for key, e in listed.items():
+        if key not in current:
+            problems.append(f"exception {key} no longer occurs; remove it from the exceptions file")
+        elif e.get("finding") != current[key]:
+            problems.append(f"exception {key}: the listed finding has changed; listed: {e.get('finding')!r}; "
+                            f"now: {current[key]!r}")
+    return new, problems
 
 
 def main() -> int:
@@ -205,10 +275,7 @@ def main() -> int:
         print(f"recorded {len(findings)} finding(s)")
         return 0
     exc = json.loads(exc_path.read_text(encoding="utf-8")) if exc_path.exists() else {"exceptions": []}
-    listed = {(e["kind"], e["key"]) for e in exc.get("exceptions", [])}
-    found = {(k, key) for k, key, _ in findings}
-    new = [f for f in findings if (f[0], f[1]) not in listed]
-    stale = sorted(listed - found)
+    new, problems = judge(findings, exc)
     by_kind = {}
     for k, _, _ in findings:
         by_kind[k] = by_kind.get(k, 0) + 1
@@ -216,12 +283,12 @@ def main() -> int:
           f"({', '.join(f'{k} {v}' for k, v in sorted(by_kind.items())) or 'none'}); {len(new)} not listed")
     if a.verbose:
         for k, key, msg in findings:
-            print(f"  {'KNOWN' if (k, key) in listed else 'NEW  '} [{k}] {msg}")
+            print(f"  {'NEW  ' if (k, key, msg) in new else 'KNOWN'} [{k}] {msg}")
     for k, key, msg in new:
         print(f"  ERROR [{k}] {msg}")
-    for k, key in stale:
-        print(f"  ERROR exception ({k}, {key}) no longer occurs; remove it from {exc_path.relative_to(REPO)}")
-    if new or stale:
+    for p in problems:
+        print(f"  ERROR {p}")
+    if new or problems:
         print("\nSTRUCTURE GATE FAILED")
         return 1
     print("\nOK: page set, printed-line coordinates, topic ranges and Rashi numbering hold (known findings listed).")

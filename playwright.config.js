@@ -2,6 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests/browser',
+  // A committed test.only would silently cut CI to one test (re-review 2026-12-11).
+  forbidOnly: !!process.env.CI,
   timeout: 30_000,
   expect: { timeout: 5_000 },
   reporter: 'list',
