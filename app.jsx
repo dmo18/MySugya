@@ -1853,7 +1853,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
           {!isChecked && (
             <p className="sugya-unchecked" data-field="checkStatus" role="note">
               <span className="sugya-unchecked-badge">Not yet checked</span>
-              <span className="sugya-unchecked-text">The study notes, quiz and summaries for this section were drafted by AI and have not yet been reviewed against the source. They may be wrong. The Hebrew and English text is from Sefaria.</span>
+              <span className="sugya-unchecked-text">The study notes, quiz and summaries for this section were drafted by AI and have not yet been reviewed against the source. They may be wrong. The Gemara Hebrew and English are from Sefaria; the English under each Rashi comment is ours and is not yet checked either.</span>
             </p>
           )}
 
