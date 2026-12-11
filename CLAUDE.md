@@ -321,6 +321,8 @@ python3 scripts/validate_schema_completeness.py
 
 `npm run validate:rashi-witness:yoma` and `npm run validate:tosafot-witness:yoma` (`scripts/validate_commentary_witness.py`, both in `validate:offline:yoma`) check the shipped Rashi Hebrew (from `learning_data.js`) and the Tosafot files against Sefaria's Rashi and Tosafot on Yoma, stored by `npm run snapshot:sefaria:yoma -- --layer rashi|tosafot` under `verification/yoma/sefaria-rashi|sefaria-tosafot/`. The texts are aligned word by word over the whole tractate; every place they differ is recorded in `verification/yoma/rashi_differences.json` / `tosafot_differences.json`, and the gate fails unless the live differences are exactly the recorded ones. A deliberate change to the Rashi or Tosafot Hebrew must therefore re-record the list (`--write`) in the same pull request, where the reviewer sees each new difference. A recorded difference is a fact, not a ruling that either text is right. `validate:tosafot:yoma` (structure) now also runs in the offline chain.
 
+On pull requests, CI also runs `scripts/check_snapshot_changes.py`: every stored Sefaria snapshot under `verification/<module>/sefaria*/` that the pull request adds or changes is fetched again and must equal what Sefaria serves now, and a deleted snapshot fails. So the data and its outside witness cannot be changed together. Every content task type, and the one-daf semantic repair path, may edit the known-finding lists (`verification/<module>/*_exceptions.json`, `*_differences.json`) so a fix can remove the entries it resolves.
+
 Semantic correctness is a separate mandatory layer. Schema completeness and source alignment never substitute for `validate_semantic_certification.py`.
 
 ---

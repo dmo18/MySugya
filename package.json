@@ -2,7 +2,7 @@
   "name": "mysugya",
   "private": true,
   "license": "UNLICENSED",
-  "version": "15.724",
+  "version": "15.728",
   "description": "My Sugya - universal Talmud study companion",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -137,7 +137,8 @@
     "test:autonomy-shadow-adapter": "python3 scripts/test_autonomy_shadow_adapter.py",
     "test:rabbi-quota-gate": "python3 scripts/test_rabbi_quota_gate.py",
     "test:rabbi-cron-admission": "python3 scripts/test_rabbi_cron_admission.py && node scripts/test_rabbi_cron_trigger.mjs",
-    "test:rabbi-quota-refresh": "python3 scripts/test_rabbi_quota_refresh.py"
+    "test:rabbi-quota-refresh": "python3 scripts/test_rabbi_quota_refresh.py",
+    "test:snapshot-changes": "python3 scripts/test_check_snapshot_changes.py"
   },
   "dependencies": {
     "react": "18.3.1",

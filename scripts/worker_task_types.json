@@ -25,7 +25,12 @@
         "modules/<module>/scripts/test_validate_rashi_review_records.py",
         "modules/<module>/scripts/check_rashi_pr_scope.py",
         "scripts/worker_task_types.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en"
@@ -85,7 +90,12 @@
         "docs/reports/rashi-full-corpus-review-strategy.md",
         "scripts/worker_task_types.json",
         "modules/<module>/scripts/test_generate_rashi_batch_progress.py",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashi[*]"
@@ -151,7 +161,12 @@
         "docs/reports/data/rashi-translation-quality-inventory.json",
         "docs/reports/data/rashi-step6-batch-*-review-records.json",
         "docs/reports/rashi-step6-batch-*-report.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en"
@@ -209,7 +224,12 @@
         "docs/rashi-audit-backlog.md",
         "modules/<module>/scripts/allowlists/*",
         "modules/<module>/scripts/baselines/*",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -272,7 +292,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -342,7 +367,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -410,7 +440,12 @@
         "docs/rashi-audit-backlog.md",
         "modules/<module>/scripts/allowlists/*",
         "modules/<module>/scripts/baselines/*",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations[*].en",
@@ -469,7 +504,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "sugyot[*].display.whats",
@@ -572,7 +612,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "<literal_en per-daf JSON>"
@@ -623,7 +668,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/STATUS.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "<literal_en per-daf JSON>"
@@ -683,7 +733,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/reports/vilna-line-breaks-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -743,7 +798,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/reports/tosafot-layer-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -802,7 +862,12 @@
         "docs/reports/english-correction-*.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -861,7 +926,12 @@
         "docs/reports/data/<module>-ruling-audit.json",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -915,7 +985,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/reports/data/<module>-semantic-certifications.json",
         "docs/reports/gemara-layout-repair-*.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "lines[*]"
@@ -1053,7 +1128,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1097,7 +1177,12 @@
         "docs/rashi-audit-backlog.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1202,7 +1287,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1271,7 +1361,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1360,7 +1455,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1438,7 +1538,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1508,7 +1613,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1568,7 +1678,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1659,7 +1774,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         ".github/workflows/*",
@@ -1755,7 +1875,12 @@
         "modules/<module>/scripts/baselines/*",
         ".worker-manifest.json",
         ".worker-self-review.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [
         "rashiTranslations"
@@ -1819,7 +1944,12 @@
         "package-lock.json",
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -1900,7 +2030,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
         "docs/reports/data/<module>-semantic-certifications.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -1990,7 +2125,12 @@
         "docs/rashi-audit-backlog.md",
         "docs/<module>-perek-review.md",
         "docs/reports/data/yoma-tail-enrichment-repair-progress.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "forbiddenFiles": [
         "modules/<module>/assets/talmuddev/*",
@@ -2121,7 +2261,12 @@
         "docs/reports/process-review-2026-12-10.md",
         "package.json",
         "package-lock.json",
-        ".worker-manifest.json"
+        ".worker-manifest.json",
+        "verification/<module>/source_exceptions.json",
+        "verification/<module>/structure_exceptions.json",
+        "verification/<module>/rashi_lemma_exceptions.json",
+        "verification/<module>/rashi_differences.json",
+        "verification/<module>/tosafot_differences.json"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [

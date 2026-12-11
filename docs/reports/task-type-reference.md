@@ -29,7 +29,7 @@ Repair source-proven semantic defects recorded in the merged Yoma tail-enrichmen
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, docs/reports/data/yoma-tail-enrichment-repair-progress.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, docs/reports/data/yoma-tail-enrichment-repair-progress.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: summary, sugyot[*].display.title, sugyot[*].display.whats, sugyot[*].display.hint, sugyot[*].display.oneLine, sugyot[*].display.shortSummary, sugyot[*].learning.learnerQuestion, sugyot[*].learning.coreTension, sugyot[*].learning.coreMove, sugyot[*].learning.resolution, sugyot[*].learning.ahaMoment, sugyot[*].learning.learningBlocker, sugyot[*].learning.memoryAnchor, sugyot[*].learning.takeaway.text, sugyot[*].finalRuling, sugyot[*].prerequisiteKnowledge[*], sugyot[*].requiresUnderstanding[*], sugyot[*].topicTags[*], sugyot[*].visualizableElements[*], sugyot[*].difficulty
 - with --authorize authorizeAlternateAngles: sugyot[*].alternateAngles
 - with --authorize authorizeTakeawayType: sugyot[*].learning.takeaway.type
@@ -52,7 +52,7 @@ Correct the chapter (perek) table of a module: the PERAKIM block (chapter names,
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: n/a
-- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/process-review-2026-12-10.md, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/process-review-2026-12-10.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:offline:yoma
 - stop conditions:
@@ -88,7 +88,7 @@ Copy edits to sugya display fields only (whats, hint, title, oneLine, shortSumma
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: 2
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].display.whats, sugyot[*].display.hint, sugyot[*].display.title, sugyot[*].display.oneLine, sugyot[*].display.shortSummary
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -124,7 +124,7 @@ Owner-approved correction of the Sefaria English shown for single Gemara lines, 
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: ownerApprovedEnglishCorrection (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/en_corrections.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/english-correction-*.md, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/en_corrections.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/english-correction-*.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:en:yoma, validate:offline:yoma
 - stop conditions:
@@ -143,7 +143,7 @@ Deterministic enrichment contract migrations with no semantic rewriting: require
 - mechanical tier: yes
 - max batch: 1
 - REQUIRED authorization: authorizeMigration (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, docs/reports/data/<module>-semantic-certifications.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, docs/reports/data/<module>-semantic-certifications.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].requiresUnderstanding[*], sugyot[*].prerequisiteKnowledge, sugyot[*].prerequisiteKnowledge[*], sugyot[*].visualizableElements[*], sugyot[*].difficulty, sugyot[*].relatedSugyot[*]
 - allowlist policy: must-not-grow; structure policy: requires-authorization
 - required validators: validate:offline:yoma, validate:enrichment-contracts:yoma
@@ -164,7 +164,7 @@ Owner-approved correction of a proven error in one Gemara line of the raw Vilna 
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: ownerApprovedSourceCorrection (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/<module>-semantic-certifications.json, docs/reports/gemara-layout-repair-*.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/assets/daftexts/<daf>.txt, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/<module>-semantic-certifications.json, docs/reports/gemara-layout-repair-*.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: lines[*]
 - allowlist policy: not-applicable; structure policy: not-applicable
 - required validators: validate:daftext:yoma, validate:offline:yoma
@@ -184,7 +184,7 @@ Edits to sugya display/learning enrichment fields (argumentFlow, quizSeeds, misc
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].display.whats, sugyot[*].display.hint, sugyot[*].display.title, sugyot[*].learning.ahaMoment, sugyot[*].learning.memoryAnchor, sugyot[*].learning.learnerQuestion, sugyot[*].learning.coreTension, sugyot[*].learning.coreMove, sugyot[*].learning.learningBlocker, sugyot[*].learning.takeaway.text
 - with --authorize authorizeGlossary: glossary[*], sugyot[*].glossary[*]
 - with --authorize authorizeQuizSeeds: sugyot[*].quizSeeds[*]
@@ -206,7 +206,7 @@ Regenerate learning_data.js/coverage.json from unchanged sources (e.g. after a g
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: n/a
-- allowed files: modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:offline:yoma
 - stop conditions:
@@ -222,7 +222,7 @@ Fix to a module generator or its validator (modules/<module>/scripts/*.py) toget
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: n/a
-- allowed files: modules/<module>/scripts/*.py, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/scripts/*.py, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:offline:yoma
 - stop conditions:
@@ -240,7 +240,7 @@ Glossary entry text edits (he/translit/en) at daf or sugya level. Entry add/remo
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: glossary[*].he, glossary[*].translit, glossary[*].en, sugyot[*].glossary[*].he, sugyot[*].glossary[*].translit, sugyot[*].glossary[*].en, sugyot[*].concepts[*].term, sugyot[*].concepts[*].he, sugyot[*].concepts[*].translit, sugyot[*].concepts[*].def
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -257,7 +257,7 @@ Edits to learning narrative fields (ahaMoment, memoryAnchor, learnerQuestion, co
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].learning.ahaMoment, sugyot[*].learning.coreMove, sugyot[*].learning.coreTension, sugyot[*].learning.learnerQuestion, sugyot[*].learning.learningBlocker, sugyot[*].learning.memoryAnchor, sugyot[*].learning.reasoningPattern.category, sugyot[*].learning.reasoningPattern.id, sugyot[*].learning.reasoningPattern.notes, sugyot[*].learning.resolution, sugyot[*].learning.takeaway.text
 - with --authorize authorizeAlternateAngles: sugyot[*].alternateAngles
 - with --authorize authorizeTakeawayType: sugyot[*].learning.takeaway.type
@@ -277,7 +277,7 @@ Delete the removed sugyot[*].concepts field and nothing else. Mechanical, delete
 - mechanical tier: yes
 - max batch: None
 - REQUIRED authorization: allowDeleteRemovedField (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: 
 - allowlist policy: must-not-grow; structure policy: delete-only
 - required validators: validate:offline:yoma, validate:enrichment-contracts:yoma
@@ -296,7 +296,7 @@ en_lit literal-translation fetch/injection work (assets/literal_en + regeneratio
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: 1
-- allowed files: modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: <literal_en per-daf JSON>
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:literal:yoma, validate:offline:yoma
@@ -314,7 +314,7 @@ Review-status stamp updates (top-level review block and sugyot[*].review) after 
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: review, review.argumentFlow, review.concepts, review.content, review.learning, review.sourceRefs, review.status, review.version, sugyot[*].review, sugyot[*].review.argumentFlow, sugyot[*].review.concepts, sugyot[*].review.content, sugyot[*].review.learning, sugyot[*].review.sourceRefs
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -347,7 +347,7 @@ Replace a documented filler/placeholder block (e.g. 77a-88a) with genuine helper
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: 2
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
 - allowlist policy: remove-only; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -366,7 +366,7 @@ quizSeeds and misconceptions text edits. Must test real distinctions per CLAUDE.
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].quizSeeds[*].question, sugyot[*].quizSeeds[*].answer, sugyot[*].quizSeeds[*].type, sugyot[*].misconceptions[*].misconception, sugyot[*].misconceptions[*].correction, sugyot[*].misconceptions[*].correctedByStepId
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -383,7 +383,7 @@ Extremely narrow follow-up to rashi-translation-review: repair the English of ex
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, modules/<module>/scripts/allowlists/rashi_boundary_authorizations.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-step6-batch-*-report.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, modules/<module>/scripts/allowlists/rashi_boundary_authorizations.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-step6-batch-*-report.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en
 - allowlist policy: boundary-fingerprint-refresh; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma, validate:rashi:boundary:yoma
@@ -404,7 +404,7 @@ Full-daf realignment for shifted-compressed Rashi helper daf (documented: 67b, 6
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
 - allowlist policy: remove-only; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -436,7 +436,7 @@ Full line-by-line Rashi helper reconstruction for a daf with no unresolved conte
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
 - allowlist policy: remove-only; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -468,7 +468,7 @@ Repair documented Rashi helper defects (stubs, filler, placeholder lines) on daf
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: yes
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en, rashiTranslations[*].linkedGemaraLineIds
 - allowlist policy: remove-only; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -491,7 +491,7 @@ One-time, narrowly-scoped correction of a proven Hebrew-source data defect in a 
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: sourceRepairEvidence (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-source-blockers.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-source-repair-*.md, docs/reports/rashi-full-corpus-review-strategy.md, scripts/worker_task_types.json, modules/<module>/scripts/test_generate_rashi_batch_progress.py, .worker-manifest.json
+- allowed files: modules/<module>/assets/talmuddev/<daf>.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-source-blockers.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-source-repair-*.md, docs/reports/rashi-full-corpus-review-strategy.md, scripts/worker_task_types.json, modules/<module>/scripts/test_generate_rashi_batch_progress.py, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashi[*]
 - allowlist policy: not-applicable; structure policy: not-applicable
 - required validators: validate:offline:yoma, check:rashi-translation-inventory:yoma
@@ -513,7 +513,7 @@ Structural repair of a daf's rashiTranslations layer: baselined entry-count mism
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: allowStructure (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, modules/<module>/scripts/allowlists/*, modules/<module>/scripts/baselines/*, .worker-manifest.json, .worker-self-review.json, .worker-queue.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations
 - allowlist policy: remove-only; structure policy: explicit-allowStructure-required
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -543,7 +543,7 @@ Rashi translation-quality campaign (Step 4+): apply English-only repairs to Rash
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-step6-batch-*-report.md, docs/reports/rashi-full-corpus-review-strategy.md, modules/<module>/scripts/validate_rashi_review_records.py, modules/<module>/scripts/test_validate_rashi_review_records.py, modules/<module>/scripts/check_rashi_pr_scope.py, scripts/worker_task_types.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/data/rashi-translation-quality-inventory.json, docs/reports/data/rashi-step6-batch-*-review-records.json, docs/reports/rashi-pilot-*.md, docs/reports/rashi-step6-batch-*-report.md, docs/reports/rashi-full-corpus-review-strategy.md, modules/<module>/scripts/validate_rashi_review_records.py, modules/<module>/scripts/test_validate_rashi_review_records.py, modules/<module>/scripts/check_rashi_pr_scope.py, scripts/worker_task_types.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: rashiTranslations[*].en
 - allowlist policy: not-applicable; structure policy: forbidden
 - required validators: validate:offline:yoma, check:rashi-pr-scope:yoma
@@ -564,7 +564,7 @@ Withhold audited, unsupported finalRuling texts from display, as an overlay. Add
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: n/a
-- allowed files: modules/<module>/assets/ruling_holds.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/ruling-audit*.md, docs/reports/data/<module>-ruling-audit.json, package.json, package-lock.json, .worker-manifest.json
+- allowed files: modules/<module>/assets/ruling_holds.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, docs/rashi-audit-backlog.md, docs/reports/ruling-audit*.md, docs/reports/data/<module>-ruling-audit.json, package.json, package-lock.json, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:offline:yoma
 - stop conditions:
@@ -584,7 +584,7 @@ Owner-approved correction of verbatim Gemara source text (source_store.js he/en)
 - mechanical tier: no
 - max batch: 1
 - REQUIRED authorization: ownerApprovedSourceCorrection (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/source_store.js, modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/STATUS.md, .worker-manifest.json
+- allowed files: modules/<module>/source_store.js, modules/<module>/assets/literal_en/*, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/STATUS.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: <literal_en per-daf JSON>
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:yoma, validate:en:yoma, validate:literal:yoma, validate:offline:yoma
@@ -603,7 +603,7 @@ Structural repairs: argumentFlow steps/ids/labels/sourceRefs, lineRange, lines, 
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: sugyot[*].argumentFlow[*], sugyot[*].lineRange, sugyot[*].lines[*], sugyot[*].sefariaRefs[*], sugyot[*].conceptRefs[*], sugyot[*].id, sugyot[*].sugyaNumber, sugyot[*].sourceLinks, sugyot[*].relatedSugyot[*], sugyot[*].requiresUnderstanding[*], sugyot[*].topicTags[*], sugyot[*].visualizableElements[*], sugyot[*].difficulty, sugyot[*].finalRuling, sugyot[*].quizSeeds[*].sourceRefs[*], canonicalRef
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -621,7 +621,7 @@ Top-level daf summary copy edits.
 - lifecycle: pr  (one VERSION patch bump, one PR)
 - mechanical tier: no
 - max batch: 1
-- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/learning/<module>/<daf>.learning.json, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/<module>-perek-review.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - mutable JSON paths: summary
 - allowlist policy: forbidden; structure policy: requires-authorization
 - required validators: validate:offline:yoma
@@ -639,7 +639,7 @@ Install or refresh the Tosafot page-view layer: modules/<module>/assets/tosafot/
 - mechanical tier: no
 - max batch: n/a
 - REQUIRED authorization: ownerApprovedTosafotLayer (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/assets/tosafot/*.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/tosafot-layer-*.md, .worker-manifest.json
+- allowed files: modules/<module>/assets/tosafot/*.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/tosafot-layer-*.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: validate:tosafot:yoma, validate:offline:yoma
 - stop conditions:
@@ -658,7 +658,7 @@ Owner-approved move of printed-line breaks inside Gemara Hebrew (the line break 
 - mechanical tier: no
 - max batch: n/a
 - REQUIRED authorization: ownerApprovedLineBreaks (operator-issued; preflight fails without it)
-- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/vilna-line-breaks-*.md, .worker-manifest.json
+- allowed files: modules/<module>/source_store.js, modules/<module>/learning_data.js, modules/<module>/coverage.json, VERSION, package.json, package-lock.json, docs/rashi-audit-backlog.md, docs/reports/vilna-line-breaks-*.md, .worker-manifest.json, verification/<module>/source_exceptions.json, verification/<module>/structure_exceptions.json, verification/<module>/rashi_lemma_exceptions.json, verification/<module>/rashi_differences.json, verification/<module>/tosafot_differences.json
 - allowlist policy: forbidden; structure policy: forbidden
 - required validators: check:line-breaks-only, validate:yoma, validate:en:yoma, validate:daftext:yoma, validate:offline:yoma
 - stop conditions:
