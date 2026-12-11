@@ -160,6 +160,19 @@ case("en_lit copied from another line", borrowed_lit, ["en-lit-mismatch"])
 case("English correction no longer names Sefaria's text", stale_correction, ["correction-stale"])
 
 
+def strong_words(data):
+    l = next(l for l in day(data, "5a")["lines"] if l["ref"] == "Yoma.5a.2")
+    words = l["en"].split(" ")
+    i = next(i for i, w in enumerate(words) if w.isalpha() and "<" not in w and i > 3)
+    words[i] = f"<strong>{words[i]}</strong>"
+    l["en"] = " ".join(words)
+
+
+def html_correction(data):
+    lid = next(iter(data["corrections"]))
+    data["corrections"][lid]["en"] = data["corrections"][lid]["en"] + ' <img src=x onerror="alert(1)">'
+
+
 def add_heading(data):
     l = next(l for l in day(data, "39a")["lines"] if l["ref"] == "Yoma.39a.8")
     l["he"] = "מַתְנִי׳ " + l["he"]
@@ -170,6 +183,8 @@ def drop_daf(data):
 
 
 case("a Mishnah heading added to a Gemara line", add_heading, ["he-mismatch"])
+case("a plain word wrapped in <strong> (shown as literal translation)", strong_words, ["markup-mismatch"])
+case("HTML in a corrected English", html_correction, ["correction-markup"])
 case("a whole daf dropped", drop_daf, ["page-set"])
 
 # Exceptions: bound to the exact value, and only some kinds may be listed.

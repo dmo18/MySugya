@@ -52,7 +52,8 @@ process.stdout.write(JSON.stringify(out));
 
 def words(text: str) -> list[str]:
     text = re.sub(r"<[^>]+>", " ", text or "")
-    text = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", text)
+    # Bracketed text (verse citations, glosses) is compared like any other word: removing
+    # it let a changed citation pass (re-review 2026-12-11).
     text = NIKUD.sub("", text)
     out = []
     for w in text.split():
