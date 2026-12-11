@@ -1,7 +1,9 @@
 {
- "type": "docs-tooling",
+ "type": "source-correction",
  "module": "yoma",
- "targets": [],
+ "targets": [
+  "14a"
+ ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
@@ -9,64 +11,64 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
- "maxBatch": null,
+ "authorizations": [
+  "ownerApprovedSourceCorrection"
+ ],
+ "maxBatch": 1,
  "allowedFiles": [
-  "docs/*",
-  "scripts/*",
-  "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
-  ".github/workflows/*",
-  "githooks/*",
+  "modules/<module>/source_store.js",
+  "modules/<module>/assets/literal_en/*",
+  "modules/<module>/learning_data.js",
+  "modules/<module>/coverage.json",
+  "VERSION",
   "package.json",
   "package-lock.json",
-  "VERSION",
-  "README.md",
-  "CLAUDE.md",
-  "SOURCES.md",
-  "tests/*",
-  "playwright.config.js",
-  ".gitignore",
+  "docs/rashi-audit-backlog.md",
+  "docs/STATUS.md",
   ".worker-manifest.json",
-  ".worker-queue.json",
-  "verification/*",
-  "app.jsx",
-  "tweaks-panel.jsx",
-  "index.html",
-  "styles.css",
-  "manifest.js",
-  "modules/<module>/scripts/*"
+  "verification/<module>/source_exceptions.json",
+  "verification/<module>/structure_exceptions.json",
+  "verification/<module>/rashi_lemma_exceptions.json",
+  "verification/<module>/rashi_differences.json",
+  "verification/<module>/tosafot_differences.json"
  ],
- "allowedJsonPaths": [],
+ "allowedJsonPaths": [
+  "<literal_en per-daf JSON>"
+ ],
  "forbiddenFiles": [
+  ".github/workflows/*",
+  "scripts/*",
+  "modules/yoma/scripts/*.py",
+  "githooks/*",
   "modules/yoma/assets/learning/*",
   "modules/yoma/assets/talmuddev/*",
   "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  "modules/yoma/scripts/allowlists/*"
  ],
- "allowlistPolicy": "restructure-with-env",
- "structurePolicy": "not-applicable",
+ "allowlistPolicy": "forbidden",
+ "structurePolicy": "forbidden",
  "requiredValidators": [
+  "validate:yoma",
+  "validate:en:yoma",
+  "validate:literal:yoma",
   "validate:offline:yoma"
  ],
- "generationCommands": [],
+ "generationCommands": [
+  "cd modules/yoma && python3 scripts/build_learning_data.py",
+  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+ ],
  "buildTestCommands": [
   "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
+  "npm test"
  ],
  "escalationTriggers": [
-  "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "the live Sefaria text is ambiguous between versions or differs from the Vilna daftext",
+  "the correction would change line boundaries, segment mapping, or any sugya lineRange",
+  "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
- "migrationKinds": [],
- "purpose": "Source-exact test copes when the listed English differences are drained"
+ "migrationKinds": []
 }
