@@ -1191,9 +1191,26 @@ def main() -> int:
     p.add_argument("--reviews", nargs="+", required=True)
     add("record", "--daf", "--meta", "--out")
     p = add("validate")
-    p.add_argument("--strict", action="store_true", help="also fail on STALE records and on any measured-id page with no MEASURED record")
+    p.add_argument("--strict", action="store_true", help="also fail on any record that is not MEASURED and on any measured-id page with no MEASURED record (STALE always fails)")
     add("status")
+    add("list-checked")
     args = ap.parse_args()
+
+    if args.cmd == "list-checked":
+        # The app's "checked" label (owner decision 2026-12-11): a topic counts as
+        # checked only when the registry computes it CERTIFIED (trusted) AND its
+        # page has an assurance record that validates as MEASURED right now.
+        _, details = corpus_status(args.module)
+        d = assurance_dir(args.module)
+        measured = set()
+        for path in (sorted(d.glob("*.json")) if d.exists() else []):
+            rec = json.loads(path.read_text(encoding="utf-8"))
+            state, _ = validate_record(args.module, rec)
+            if state == "MEASURED" and path.stem == rec.get("daf"):
+                measured.add(path.stem)
+        ids = sorted(sid for sid, x in details.items() if x["state"] == "CERTIFIED" and x["daf"] in measured)
+        print(json.dumps(ids))
+        return 0
 
     if args.cmd == "packet":
         _dump(build_packet(args.module, args.daf), args.out)
@@ -1264,9 +1281,13 @@ def main() -> int:
                   f"planted errors caught {nums.get('seedsCaught', '-')}/{nums.get('seedsPlanted', '-')}")
             for x in problems:
                 print(f"      - {x}")
-            if state in ("INVALID", "INCOMPLETE") or (strict and state != "MEASURED"):
+            # A STALE record means content of a measured page changed after it was
+            # measured. That always fails: the page needs the full measurement again
+            # in the same pull request (docs/certification-standard.md). Only a page
+            # that has never been measured may wait for its first record (pending).
+            if state in ("INVALID", "INCOMPLETE", "STALE") or (strict and state != "MEASURED"):
                 bad += 1
-        pending = [daf for daf in measured_prefix_dafs(args.module) if states.get(daf) != "MEASURED"]
+        pending = [daf for daf in measured_prefix_dafs(args.module) if daf not in states]
         for daf in pending:
             print(f"{daf:>4}  NO MEASURED RECORD  the registry holds {MEASURED_ID_PREFIX} certificates for this page")
         if len(pending) > (0 if strict else MAX_PENDING_RECORDS):

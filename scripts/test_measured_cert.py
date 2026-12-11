@@ -273,7 +273,38 @@ def test_live_smoke() -> None:
     check(set(mc.layer_fingerprints(module, "2a")) >= {"writeup", "rashiEn", "rashiLink", "segmentEn", "layout"}, "every layer is fingerprinted")
 
 
+def test_stale_record_fails_validate() -> None:
+    """Pipeline review 2026-12-11: a measured page whose content changed (STALE)
+    used the one pending slot and validate still exited 0."""
+    import contextlib
+    import io
+    import sys as _sys
+    module = "yoma"
+    d = mc.assurance_dir(module)
+    if not d.exists() or not list(d.glob("*.json")):
+        return
+    victim = sorted(d.glob("*.json"))[0].stem
+    orig, argv = mc.validate_record, _sys.argv
+    def fake(mod, rec, live=True):
+        if rec.get("daf") == victim:
+            return "STALE", ["layers changed since measurement: rashiEn"]
+        return orig(mod, rec, live)
+    try:
+        mc.validate_record = fake
+        _sys.argv = ["measured_cert.py", "validate", "--module", module]
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc_stale = mc.main()
+        mc.validate_record = orig
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc_clean = mc.main()
+    finally:
+        mc.validate_record, _sys.argv = orig, argv
+    check(rc_stale == 1, "a STALE measured page fails validate even without --strict")
+    check(rc_clean == 0, "the unchanged records pass validate")
+
+
 if __name__ == "__main__":
-    for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke):
+    for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
+               test_stale_record_fails_validate):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

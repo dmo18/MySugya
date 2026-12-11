@@ -138,6 +138,7 @@ Missing records are `UNCERTIFIED`. A changed source, boundary, line map, Sefaria
 - Blind reviewers get only their packet, the standard and `docs/certification-reviewer-brief.md`.
 - Never tell the owner a page is perfect, error free or fully verified. Quote the measured numbers from the record and say what was not checked.
 - Assurance records are assembled by `python3 scripts/measured_cert.py record` from the evidence files kept beside them (reviewer findings, seed keys, the lead's written rulings, the ledger). Never type a number into a record. `npm run measured:status` shows both systems side by side; `npm run measured:validate` fails on an invalid or incomplete record and when more than one page carries `mc1` certificates without a `MEASURED` record.
+- A certificate that is new or rewritten in a pull request must use `mc1` review ids (`newCertificateReviewIdPrefixes` in `scripts/semantic_trust_policy.json`), so it always falls under the measured requirement; existing `rv3` certificates stay trusted as they are. A `STALE` assurance record (content of a measured page changed after measurement) fails `measured_cert.py validate` with or without `--strict`.
 - Stop rule: at most four versions of one page go to reviewers (the page as found and three repaired candidates). After that the page is held for the owner with its open findings. This replaces every older round limit.
 - A logged S3 on a measured page is not fixed alone, because any edit needs the full measurement again. Fix logged S3s when the page is opened for another reason, all in one pass.
 - `npm run lint:content:yoma` holds the regression lints for defect classes already fixed. New hits fail; never add to its baseline (CI compares the baseline with the base branch and fails if it grew).
@@ -421,7 +422,7 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 
 ## Checked status label
 
-Every sugya whose certification does not compute as `CERTIFIED` shows a "Not yet checked" notice in the app (owner decision, 2026-12-10). `scripts/build.mjs` computes the list at build time (`validate_semantic_certification.py --list-certified`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+Every sugya that is not both `CERTIFIED` in the registry and on a page whose assurance record validates as `MEASURED` shows a "Not yet checked" notice in the app (owner decisions 2026-12-10 and 2026-12-11). `scripts/build.mjs` computes the list at build time (`measured_cert.py list-checked`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
 
 ---
 
