@@ -227,7 +227,24 @@ def test_ruling_holds():
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_missing_daf_fails():
+    print("\n15. a daf missing from the source store fails the build")
+    dest = make_temp_copy()
+    store = dest / "source_store.js"
+    text = store.read_text()
+    m = re.search(r"^\s*// YOMA 50a\b.*?(?=^\s*// YOMA 50b\b)", text, re.S | re.M)
+    check("(setup) the 50a section was found", bool(m))
+    if m:
+        store.write_text(text[:m.start()] + text[m.end():])
+        r = subprocess.run([sys.executable, str(dest / "scripts" / "build_learning_data.py")],
+                           cwd=str(dest), capture_output=True, text=True)
+        check("the build exits non-zero and names 50a",
+              r.returncode != 0 and "50a" in (r.stdout + r.stderr), r.stdout + r.stderr)
+    shutil.rmtree(dest.parent, ignore_errors=True)
+
+
 def main():
+    test_missing_daf_fails()
     test_prerequisite_knowledge_passthrough()
     test_schema_version_preserve_and_override()
     test_ruling_holds()

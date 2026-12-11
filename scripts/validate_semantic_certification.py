@@ -438,10 +438,31 @@ def undeclared_certification_failures(module: str, base: str, base_reg: Any, reg
         d = details.get(sid) or {}
         if d.get("state") == "CERTIFIED" and d.get("daf") not in allowed:
             stray.setdefault(str(d.get("daf")), []).append(sid)
+    out: list[str] = []
+    # Pipeline review 2026-12-11: renaming an untrusted certificate's review ids
+    # to a trusted prefix made it trusted, and an rv3 id escaped the measured
+    # requirement. Since measured certification became mandatory (2026-12-10),
+    # every certificate that is new or rewritten in a pull request and computes
+    # as CERTIFIED must carry review ids with a prefix the trust policy lists
+    # for NEW certificates (mc1), so measured_cert.py then requires its page's
+    # MEASURED record. Records unchanged from the base are not affected.
+    policy = sc.load_trust_policy(module) or {}
+    new_prefixes = tuple(policy.get("newCertificateReviewIdPrefixes") or ())
+    if new_prefixes:
+        for sid, record in (registry.get("records") or {}).items():
+            if record == old_records.get(sid) or (details.get(sid) or {}).get("state") != "CERTIFIED":
+                continue
+            ids = [str((record.get(k) or {}).get("reviewId", "")) for k in ("firstPass", "secondPass", "finalAudit")]
+            if not all(i.startswith(new_prefixes) for i in ids):
+                out.append(
+                    f"{sid}: new or rewritten certificate uses review ids {ids}; a certificate issued since measured "
+                    f"certification became mandatory must use {list(new_prefixes)} ids "
+                    "(scripts/semantic_trust_policy.json, newCertificateReviewIdPrefixes)"
+                )
     if not stray:
-        return []
+        return out
     listing = "; ".join(f"{daf}: {len(ids)}" for daf, ids in sorted(stray.items()))
-    return [
+    return out + [
         "new or rewritten certificates compute as CERTIFIED on pages this pull request does not declare "
         f"({listing}). A pull request may certify only the daf named in its own semantic repair manifest "
         f"(or worker manifest targets); declared here: {sorted(allowed) or 'none'}"

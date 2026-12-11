@@ -1,13 +1,15 @@
 /* global TRACTATE_META, DAF_CONTENT */
 import { test, expect } from '@playwright/test';
+import { spawnSync } from 'node:child_process';
 
 // Every sugya that is not on the build-time checked list
-// (TRACTATE_META.checkedSugyot, computed from the live certification
-// registry by scripts/build.mjs) must carry a visible "Not yet checked"
+// (TRACTATE_META.checkedSugyot, computed by scripts/build.mjs: CERTIFIED in
+// the registry AND on a page with a MEASURED assurance record, owner decision
+// 2026-12-11) must carry a visible "Not yet checked"
 // label, and no checked sugya may carry it. The expected set is read from
 // the loaded data, so the test follows the registry as pages are certified.
 
-const DAF = (process.env.CHECK_STATUS_DAF || '2a,10b,11a,24b,54b,61a,88a').split(',');
+const DAF = (process.env.CHECK_STATUS_DAF || '2a,2b,10b,11a,24b,54b,61a,88a').split(',');
 
 async function open(page, daf) {
   await page.goto(`/index.html?module=yoma&daf=${daf}`);
@@ -19,6 +21,11 @@ test.describe('Checked status label', () => {
     await open(page, '2a');
     const list = await page.evaluate(() => TRACTATE_META.checkedSugyot);
     expect(Array.isArray(list)).toBe(true);
+    // The shipped list is exactly the measured-and-certified set, computed
+    // independently of the build.
+    const r = spawnSync('python3', ['scripts/measured_cert.py', 'list-checked', '--module', 'yoma'], { encoding: 'utf8' });
+    expect(r.status).toBe(0);
+    expect([...list].sort()).toEqual(JSON.parse(r.stdout.trim().split('\n').pop()).sort());
   });
 
   for (const daf of DAF) {

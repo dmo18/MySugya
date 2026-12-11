@@ -482,13 +482,22 @@ def main():
     chunks = [c for c in chunks if c.strip()]
 
     rebuilt = []
+    seen = []
     for chunk in chunks:
         m = re.match(r'\s*// YOMA (\S+)', chunk)
         daf = m.group(1) if m else None
+        seen.append(daf)
         if daf in ENRICHED:
             rebuilt.append(build_daf_entry(daf) + "\n")
         else:
             rebuilt.append(chunk if chunk.endswith("\n") else chunk + "\n")
+    # A daf missing from (or added to) the source store used to build silently
+    # and coverage.json still claimed every daf (pipeline review 2026-12-11).
+    if seen != ENRICHED:
+        missing = [d for d in ENRICHED if d not in seen]
+        extra = [d for d in seen if d not in ENRICHED]
+        sys.exit(f"ERROR: source_store.js daf sections differ from ENRICHED: missing {missing}, "
+                 f"unexpected {extra}" + ("" if missing or extra else " (order differs)"))
 
     meta = {
         "id": "yoma",

@@ -125,6 +125,21 @@ def stale_correction(data):
     data["corrections"][lid]["sefariaEn"] = "something Sefaria never said"
 
 
+def cut_lit(data):
+    l = next(l for l in day(data, "5a")["lines"] if l["ref"] == "Yoma.5a.2")
+    l["en_lit"] = " ".join(l["en_lit"].split(" ")[:-3])
+
+
+def lose_lit(data):
+    l = next(l for l in day(data, "30b")["lines"] if (l.get("en_lit") or "").strip())
+    l["en_lit"] = None
+
+
+def borrowed_lit(data):
+    ls = [l for l in day(data, "5a")["lines"] if (l.get("en_lit") or "").strip()]
+    ls[0]["en_lit"] = ls[1]["en_lit"]
+
+
 print("validate_source_exact planted-defect tests")
 case("unchanged data has no new finding", lambda d: None, [])
 case("a deleted Gemara line is reported missing", drop_line, ["missing-segment"])
@@ -139,6 +154,9 @@ case("lines out of order", reorder, ["segment-order"])
 case("extra line that is not a segment", stray, ["stray-line"])
 case("wrong page-end catchword", bad_catchword, ["stray-line"])
 case("bold markup removed", drop_bold, ["markup-mismatch"])
+case("en_lit cut short", cut_lit, ["en-lit-mismatch"])
+case("en_lit missing", lose_lit, ["en-lit-mismatch"])
+case("en_lit copied from another line", borrowed_lit, ["en-lit-mismatch"])
 case("English correction no longer names Sefaria's text", stale_correction, ["correction-stale"])
 if failures:
     print(f"\n{failures} test(s) FAILED")
