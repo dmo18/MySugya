@@ -55,6 +55,37 @@ def _advance_past_string(s: str, i: int) -> int:
     raise ValueError(f"Unterminated string in content starting near index {i}")
 
 
+def bracket_delta(line: str) -> int:
+    """Net count of '[' minus ']' in one source line, outside string literals.
+
+    The line-oriented validators used line.count('[') - line.count(']'), so a
+    bracket inside a string (six en_lit values hold a stray ']') ended the
+    lines: [...] block early and 22 to 28 lines were never checked (pipeline
+    review 2026-12-11). Strings in double, single or back quotes are skipped,
+    honouring backslash escapes. A string left open at the end of the line is
+    treated as running to the end of the line.
+    """
+    depth = 0
+    i, n = 0, len(line)
+    while i < n:
+        ch = line[i]
+        if ch in "\"'`":
+            q = ch
+            i += 1
+            while i < n and line[i] != q:
+                i += 2 if line[i] == "\\" else 1
+            i += 1
+            continue
+        if ch == "/" and i + 1 < n and line[i + 1] == "/":
+            break  # line comment
+        if ch == "[":
+            depth += 1
+        elif ch == "]":
+            depth -= 1
+        i += 1
+    return depth
+
+
 def extract_balanced_block(
     content: str,
     start: int,
