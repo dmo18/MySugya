@@ -66,8 +66,6 @@ const index = (o.index || []).map(d => typeof d === 'string' ? d : (d.id || d.da
 process.stdout.write(JSON.stringify({index, days, corrections: o.meta.enCorrections || {}}));
 """
 
-HE_HEADINGS = ("מַתְנִי׳", "גְּמָ׳", "מתני׳", "גמ׳")
-EN_HEADINGS = ("MISHNA:", "GEMARA:", "§")
 QUOTES = {"“": '"', "”": '"', "‘": "'", "’": "'", " ": " "}
 NIKUD = re.compile(r"[֑-ׇ]")
 
@@ -80,34 +78,18 @@ def _base(s: str) -> str:
 
 
 def norm_he(s: str) -> str:
-    s = _base(re.sub(r"<[^>]+>", "", s or ""))
-    for h in HE_HEADINGS:
-        if s.startswith(h + " "):
-            s = s[len(h) + 1:]
-    return s
+    # Headings (מתני׳ / גמ׳) are compared like any other word: stripping them on
+    # both sides hid a heading added or dropped (re-review 2026-12-11).
+    return _base(re.sub(r"<[^>]+>", "", s or ""))
 
 
 def norm_en(s: str) -> str:
-    s = _base(re.sub(r"<[^>]+>", "", s or ""))
-    changed = True
-    while changed:
-        changed = False
-        for h in EN_HEADINGS:
-            if s.startswith(h + " "):
-                s, changed = s[len(h) + 1:], True
-    return s
+    return _base(re.sub(r"<[^>]+>", "", s or ""))
 
 
 def markup(s: str) -> str:
     """English with bold kept, everything else normalized: compares markup only."""
-    s = _base(re.sub(r"<(?!/?b>)[^>]+>", "", s or ""))
-    changed = True
-    while changed:
-        changed = False
-        for h in EN_HEADINGS:
-            if s.startswith(h + " "):
-                s, changed = s[len(h) + 1:], True
-    return s
+    return _base(re.sub(r"<(?!/?b>)[^>]+>", "", s or ""))
 
 
 def letters(s: str) -> str:
@@ -131,6 +113,33 @@ def literal_extractor(module: str):
     return mod.extract_literal
 
 
+# Kinds that may be listed as known differences. Anything else (a missing
+# snapshot, a missing page, a stray or duplicated line, a stale correction) is
+# never an accepted state.
+EXCEPTABLE_KINDS = {"he-mismatch", "en-mismatch", "markup-mismatch", "missing-segment"}
+
+
+def full_daf_list(module: str):
+    sys.path.insert(0, str(REPO / "scripts"))
+    try:
+        from fetch_sefaria_snapshot import daf_list
+    except ImportError:
+        return None
+    return daf_list(module)
+
+
+def evidence(finding_key: str, data_by_id: dict, message: str) -> str:
+    """A digest of the full value behind a finding.
+
+    An exception binds to this digest, so a listed difference that changes into
+    another wrong value is reported instead of staying silently accepted.
+    """
+    import hashlib
+    rec = data_by_id.get(finding_key)
+    payload = json.dumps(rec, ensure_ascii=False, sort_keys=True) if rec is not None else message
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+
+
 def load_data(path: Path) -> dict:
     r = subprocess.run(["node", "-e", DUMP_JS, str(path)], capture_output=True, text=True)
     if r.returncode != 0:
@@ -146,6 +155,13 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
     stats = {"daf": 0, "lines": 0, "segments": 0, "catchwords": 0, "en_lit": 0}
     extract = literal_extractor(module)
     order = [d["daf"] for d in data["days"]]
+    # The tractate's full page list, independent of the data: a dropped daf
+    # used to shrink the check silently (re-review 2026-12-11).
+    expected = full_daf_list(module)
+    if expected is not None and order != expected:
+        findings.append(("page-set", module,
+                         f"DAF_CONTENT does not hold the tractate's pages in order: missing "
+                         f"{sorted(set(expected) - set(order))}, unexpected {sorted(set(order) - set(expected))}"))
     snaps = {}
     for daf in order:
         p = snap_dir / f"{daf}.json"
@@ -253,6 +269,33 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
     return findings, stats
 
 
+def judge(findings, ev, exc, exc_path):
+    """Return (unlisted findings, problems, listed) for one run."""
+    listed = {}
+    problems = []
+    for e in exc.get("exceptions", []):
+        key = (e.get("kind"), e.get("key"))
+        if not e.get("reason") or not e.get("kind") or not e.get("key"):
+            problems.append(f"exception {key}: kind, key and reason are all required")
+        if e.get("kind") not in EXCEPTABLE_KINDS:
+            problems.append(f"exception {key}: kind {e.get('kind')!r} can never be listed as known "
+                            f"(allowed: {', '.join(sorted(EXCEPTABLE_KINDS))})")
+        if key in listed:
+            problems.append(f"exception {key}: listed twice")
+        listed[key] = e
+    found = {(k, key) for k, key, _ in findings}
+    new = [f for f in findings if (f[0], f[1]) not in listed]
+    stale = [key for key in listed if key not in found]
+    for key in stale:
+        problems.append(f"exception {key} no longer occurs; remove it from {exc_path}")
+    for key, e in listed.items():
+        if key in ev and e.get("evidence") != ev[key]:
+            problems.append(f"exception {key}: the listed difference has changed (evidence {e.get('evidence')} "
+                            f"is now {ev[key]}); review the new value before re-recording it")
+
+    return new, problems, listed
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--module", default="yoma")
@@ -261,25 +304,25 @@ def main() -> int:
     ap.add_argument("--exceptions", help="exceptions file (default: verification/<module>/source_exceptions.json)")
     ap.add_argument("--no-markup", action="store_true", help="skip the bold-markup comparison")
     ap.add_argument("--verbose", action="store_true")
+    ap.add_argument("--write-evidence", action="store_true",
+                    help="record the evidence digest of each listed exception (review the diff)")
     a = ap.parse_args()
     data_path = Path(a.data) if a.data else REPO / "modules" / a.module / "learning_data.js"
     snap_dir = Path(a.snapshot) if a.snapshot else REPO / "verification" / a.module / "sefaria"
     exc_path = Path(a.exceptions) if a.exceptions else REPO / "verification" / a.module / "source_exceptions.json"
 
-    findings, stats = check(a.module, load_data(data_path), snap_dir, not a.no_markup)
+    data = load_data(data_path)
+    findings, stats = check(a.module, data, snap_dir, not a.no_markup)
+    data_by_id = {l["id"]: l for d in data["days"] for l in d["lines"]}
+    ev = {(k, key): evidence(key, data_by_id, msg) for k, key, msg in findings}
     exc = json.loads(exc_path.read_text(encoding="utf-8")) if exc_path.exists() else {"exceptions": []}
-    listed = {}
-    problems = []
-    for e in exc.get("exceptions", []):
-        key = (e.get("kind"), e.get("key"))
-        if not e.get("reason") or not e.get("kind") or not e.get("key"):
-            problems.append(f"exception {key}: kind, key and reason are all required")
-        if key in listed:
-            problems.append(f"exception {key}: listed twice")
-        listed[key] = e
-    found = {(k, key) for k, key, _ in findings}
-    new = [f for f in findings if (f[0], f[1]) not in listed]
-    stale = [key for key in listed if key not in found]
+    if a.write_evidence:
+        for e in exc.get("exceptions", []):
+            if (e.get("kind"), e.get("key")) in ev:
+                e["evidence"] = ev[(e["kind"], e["key"])]
+        exc_path.write_text(json.dumps(exc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"evidence digests written to {exc_path.relative_to(REPO)}")
+    new, problems, listed = judge(findings, ev, exc, exc_path)
 
     print(f"{a.module}: {stats['daf']} daf, {stats['lines']} Gemara lines, {stats['segments']} Sefaria segments, "
           f"{stats['catchwords']} page-end catchwords, {stats['en_lit']} en_lit values checked")
@@ -290,8 +333,6 @@ def main() -> int:
                 print(f"  KNOWN [{k}] {msg.splitlines()[0]}  ({listed[(k, key)]['reason']})")
     for k, key, msg in new:
         print(f"  ERROR [{k}] {msg}")
-    for key in stale:
-        problems.append(f"exception {key} no longer occurs; remove it from {exc_path.relative_to(REPO)}")
     for p in problems:
         print(f"  ERROR {p}")
     if new or problems:
