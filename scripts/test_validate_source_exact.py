@@ -210,14 +210,21 @@ def exc_case(name, mutate_data, mutate_exc, want):
     failures += 0 if ok else 1
 
 
-def listed_en_mismatch_id():
-    """Any line currently listed as an English difference, so this test does not
-    depend on one particular entry that a data fix will later remove."""
-    return next(e["key"] for e in EXC["exceptions"] if e["kind"] == "en-mismatch")
+def listed_english_difference_id():
+    """Any line currently listed with an English difference (text or markup), so this
+    test does not depend on one particular entry that a data fix will later remove.
+    None when no such entry is left."""
+    e = listed_english_entry()
+    return e["key"] if e else None
+
+
+def listed_english_entry():
+    return next((e for e in EXC["exceptions"]
+                 if e["kind"] in ("en-mismatch", "markup-mismatch") and e["key"].startswith("yoma-")), None)
 
 
 def change_listed_value(data):
-    target = listed_en_mismatch_id()
+    target = listed_english_difference_id()
     l = next(l for d in data["days"] for l in d["lines"] if l["id"] == target)
     l["en"] = l["en"] + " And another invented sentence."
 
@@ -227,8 +234,13 @@ def no_snapshot_exc(exc):
 
 
 exc_case("unchanged data and exceptions pass", lambda d: None, lambda e: None, "")
-exc_case("a listed difference that changes to another wrong value", change_listed_value, lambda e: None,
-         "has changed")
+if listed_english_difference_id() is None:
+    print("  skip a listed difference that changes to another wrong value (no English difference is listed any more)")
+else:
+    # a listed English difference gets one more invented sentence: a text difference reports the
+    # bound value as changed, a markup-only difference stops occurring and a text difference appears
+    exc_case("a listed difference that changes to another wrong value", change_listed_value, lambda e: None,
+             "has changed" if listed_english_entry()["kind"] == "en-mismatch" else "no longer occurs")
 exc_case("a page cannot be switched off by an exception", lambda d: None, no_snapshot_exc, "can never be listed")
 
 if failures:
