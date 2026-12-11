@@ -270,7 +270,8 @@ test.describe('Vilna layout', () => {
     expect(await page.evaluate(() => document.fonts.check('400 16px "Noto Rashi Hebrew"', 'אבג'))).toBe(true);
 
     // On amud alef Rashi takes the right (inner) margin.
-    const rashiBox = await page.locator('.vp-rashi').boundingBox();
+    await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+    const rashiBox = await page.locator('.vp-rashi-row[data-slot="col"]').nth(5).boundingBox();
     const rowBox = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
     expect(rashiBox.x).toBeGreaterThan(rowBox.x + rowBox.width - 1);
 
@@ -337,9 +338,9 @@ test.describe('Vilna layout', () => {
       expect(shown.map(norm)).toEqual(body.map(l => norm(l.runs.map(r => r[1]).join(''))));
       // Outer margin: left of the Gemara on amud alef, right of it on amud bet; Rashi is on the other side.
       await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
-      const tb = await tos.boundingBox();
+      const tb = await tos.locator('.vp-tos-row[data-slot="col"]').nth(5).boundingBox();
       const gb = await page.locator('.vp-row[data-vilna-row="6"]').boundingBox();
-      const rb = await page.locator('.vp-rashi').boundingBox();
+      const rb = await page.locator('.vp-rashi-row[data-slot="col"]').nth(5).boundingBox();
       if (daf === '2a') { expect(tb.x + tb.width).toBeLessThanOrEqual(gb.x + 1); expect(rb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); }
       else { expect(tb.x).toBeGreaterThanOrEqual(gb.x + gb.width - 1); expect(rb.x + rb.width).toBeLessThanOrEqual(gb.x + 1); }
       // The first comment opens with its large word and heading.
@@ -361,18 +362,99 @@ test.describe('Vilna layout', () => {
     expect(errors).toEqual([]);
   });
 
-  test('on amud bet the Rashi column moves to the left margin and wide closing lines span the page', async ({ page }) => {
+  test('on amud bet Rashi takes the left margin, and the Gemara widens over each commentary where it ends', async ({ page }) => {
     await page.goto(DAF('3b'));
     await expect(page.locator('.line').first()).toBeVisible();
     await page.getByRole('button', { name: 'Vilna page' }).click();
     // Wait until the page has measured its rows and laid itself out.
     await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
-    await expect.poll(async () => { const r = await page.locator('.vp-rashi').boundingBox(); const n = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox(); return r.x + r.width < n.x + 1; }).toBe(true);
-    const rashiBox = await page.locator('.vp-rashi').boundingBox();
-    const narrow = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
-    const wide = await page.locator('.vp-row[data-vilna-row="45"]').boundingBox();
-    expect(rashiBox.x + rashiBox.width).toBeLessThan(narrow.x + 1);
+    const box = (sel) => page.locator(sel).boundingBox();
+    const rashiCol = page.locator('.vp-rashi-row[data-slot="col"]');
+    const tosCol = page.locator('.vp-tos-row[data-slot="col"]');
+    const rashi = await rashiCol.nth(5).boundingBox();
+    const rashiLast = await rashiCol.last().boundingBox();
+    const tosLast = await tosCol.last().boundingBox();
+    const narrow = await box('.vp-row[data-vilna-row="10"]');
+    const wide = await box('.vp-row[data-vilna-row="45"]');
+    const full = await box('.vp-row[data-vilna-row="53"]');
+    // Rashi on the left of the Gemara, Tosafot on the right.
+    expect(rashi.x + rashi.width).toBeLessThan(narrow.x + 1);
+    expect(tosLast.x).toBeGreaterThan(narrow.x + narrow.width - 1);
+    // Printed line 40 on: Rashi has ended and the Gemara runs over its column.
+    await expect(page.locator('.vp-row[data-vilna-row="45"]')).toHaveAttribute('data-wide', 'inner');
     expect(wide.width).toBeGreaterThan(narrow.width * 1.3);
-    expect(wide.y).toBeGreaterThan(rashiBox.y + rashiBox.height - 1);
+    expect(Math.abs(wide.x - rashi.x)).toBeLessThan(2);
+    expect(wide.y).toBeGreaterThan(rashiLast.y + rashiLast.height - 2);
+    // The last lines span the page, below the end of Tosafot.
+    await expect(page.locator('.vp-row[data-vilna-row="53"]')).toHaveAttribute('data-full', '1');
+    expect(full.width).toBeGreaterThan(wide.width * 1.2);
+    expect(full.y).toBeGreaterThan(tosLast.y + tosLast.height - 2);
+    // Both commentaries open with wide lines above the Gemara.
+    const first = await box('.vp-row[data-vilna-row="1"]');
+    for (const sel of ['.vp-rashi-row[data-lead="1"]', '.vp-tos-row[data-lead="1"]']) {
+      await expect(page.locator(sel)).toHaveCount(4);
+      const lead = await page.locator(sel).last().boundingBox();
+      expect(lead.y + lead.height).toBeLessThan(first.y + 2);
+      expect(lead.width).toBeGreaterThan(rashi.width * 1.4);
+    }
+  });
+
+  test('the Vilna page places every printed line without overlap, whatever shape the page takes', async ({ page }) => {
+    const errors = collectPageErrors(page);
+    await page.goto(DAF('2a'));
+    await expect(page.locator('.line, .vp-row').first()).toBeVisible();
+    await page.getByRole('button', { name: 'Vilna page' }).click();
+    // 2a: boxed opening word. 3a, 10b: commentary carries on under a short
+    // Gemara. 4b, 18a: Tosafot ends early. 28b: no Tosafot, Rashi on both sides.
+    // VILNA_ALL=1 checks every page of the tractate (run it after changing the solver).
+    const all = await page.evaluate(() => Object.keys(DAF_CONTENT));
+    const dafs = process.env.VILNA_ALL ? all : ['2a', '3a', '3b', '4b', '10b', '18a', '28b', '56a', '88a'];
+    if (process.env.VILNA_ALL) test.setTimeout(600000);
+    for (const daf of dafs) {
+      if (daf !== '2a') await page.goto(DAF(daf));
+      await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+      const measure = () => page.evaluate(() => {
+        const body = document.querySelector('.vp-body').getBoundingClientRect();
+        const rows = [...document.querySelectorAll('.vp-body .vp-row, .vp-body .vp-rashi-row, .vp-body .vp-tos-row')].map(el => {
+          const r = el.getBoundingClientRect();
+          // The text itself (not the line number beside a Gemara row) stays inside its box.
+          const range = document.createRange();
+          const parts = el.classList.contains('vp-row') ? [...el.querySelectorAll('.vp-piece')] : [el];
+          let over = 0;
+          parts.forEach(part => { range.selectNodeContents(part); const t = range.getBoundingClientRect(); over = Math.max(over, r.left - t.left, t.right - r.right); });
+          return { x0: r.left, x1: r.right, y0: r.top, y1: r.bottom, over };
+        });
+        let overlaps = 0;
+        for (let i = 0; i < rows.length; i++) for (let j = i + 1; j < rows.length; j++) {
+          const a = rows[i], b = rows[j];
+          if (Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0) > 2 && Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) > 2) overlaps++;
+        }
+        const outside = rows.filter(r => r.x0 < body.left - 2 || r.x1 > body.right + 2 || r.y1 > body.bottom + 2 || r.y0 < body.top - 2).length;
+        const spill = rows.filter(r => r.over > 3).length;
+        return { n: rows.length, overlaps, outside, spill };
+      });
+      // The page measures again when a late font subset arrives, so let it settle.
+      await page.evaluate(() => document.fonts.ready);
+      await expect.poll(async () => { const r = await measure(); return r.overlaps + r.outside + r.spill; }, { timeout: 5000 }).toBe(0).catch(() => {});
+      const res = await measure();
+      expect(res.n, daf).toBeGreaterThan(20);
+      expect({ daf, overlaps: res.overlaps, outside: res.outside, spill: res.spill }).toEqual({ daf, overlaps: 0, outside: 0, spill: 0 });
+    }
+    // 3a: the Gemara is short, so both commentaries carry on beneath it in wide lines.
+    await page.goto(DAF('3a'));
+    await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+    const lastGem = await page.locator('.vp-row').last().boundingBox();
+    const under = page.locator('.vp-tos-row[data-slot="full"]');
+    expect(await under.count()).toBeGreaterThan(5);
+    expect((await under.first().boundingBox()).y).toBeGreaterThan(lastGem.y + lastGem.height - 2);
+    // 28b: the print has no Tosafot here and runs Rashi down both margins.
+    await page.goto(DAF('28b'));
+    await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
+    const inner = await page.locator('.vp-rashi-row[data-side="inner"][data-slot="col"]').nth(3).boundingBox();
+    const outer = await page.locator('.vp-rashi-row[data-side="outer"][data-slot="col"]').nth(3).boundingBox();
+    const gem = await page.locator('.vp-row[data-vilna-row="10"]').boundingBox();
+    expect(inner.x + inner.width).toBeLessThan(gem.x + 1);
+    expect(outer.x).toBeGreaterThan(gem.x + gem.width - 1);
+    expect(errors).toEqual([]);
   });
 });
