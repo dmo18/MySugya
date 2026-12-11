@@ -89,6 +89,15 @@ REPAIR_PROGRESS_PATH = "docs/reports/data/yoma-tail-enrichment-repair-progress.j
 # byte-identity for semantic PRs), not enrichment content itself.
 SEMANTIC_MANIFEST_PATH = ".semantic-repair-manifest.json"
 SEMANTIC_CERT_REGISTRY = "docs/reports/data/yoma-semantic-certifications.json"
+# The known-finding lists a fix may drain (ci-check makes them shrink-only, so a
+# content PR can remove the entries it resolves and can never add one).
+KNOWN_FINDING_LISTS = {
+    "verification/yoma/source_exceptions.json",
+    "verification/yoma/structure_exceptions.json",
+    "verification/yoma/rashi_lemma_exceptions.json",
+    "verification/yoma/rashi_differences.json",
+    "verification/yoma/tosafot_differences.json",
+}
 ALWAYS_ALLOWED = {"VERSION", "package.json", "package-lock.json",
                   "docs/rashi-audit-backlog.md", ".worker-manifest.json",
                   ".worker-self-review.json", ".worker-queue.json",
@@ -298,6 +307,7 @@ def main():
             or p.startswith(ALLOWLIST_PREFIX)
             or p == SCAFFOLD_BASELINE_FILE
             or p in ALWAYS_ALLOWED
+            or p in KNOWN_FINDING_LISTS
             or p.startswith(RASHI_CAMPAIGN_DOC_PREFIX)
             or p.startswith(RASHI_STEP6_REPORT_PREFIX)
             or p.startswith(RASHI_STEP6_RECORDS_PREFIX)

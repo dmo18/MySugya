@@ -200,5 +200,13 @@ class CheckAllowlistRatchetTestCase(unittest.TestCase):
         self.assertEqual(errors, [])
 
 
+    def test_known_finding_lists_are_allowed_content_pr_files(self):
+        # A fix removes the entries it resolves; ci-check (worker_pipeline) keeps the lists shrink-only.
+        repo = Path(scope.__file__).resolve().parents[3]
+        listed = sorted(p.relative_to(repo).as_posix() for pattern in ("*_exceptions.json", "*_differences.json")
+                        for p in (repo / "verification" / "yoma").glob(pattern))
+        self.assertEqual(listed, sorted(scope.KNOWN_FINDING_LISTS))
+
+
 if __name__ == "__main__":
     unittest.main()
