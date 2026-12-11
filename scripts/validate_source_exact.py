@@ -88,8 +88,20 @@ def norm_en(s: str) -> str:
 
 
 def markup(s: str) -> str:
-    """English with bold kept, everything else normalized: compares markup only."""
-    return _base(re.sub(r"<(?!/?b>)[^>]+>", "", s or ""))
+    """English with the formatting the app shows kept, everything else normalized.
+
+    The app shows <b> and <strong> as bold (bold marks the literal translation)
+    and <i> and <em> as italic, so all four are compared (re-review 2026-12-11:
+    only <b> was, and a <strong> around added words passed).
+    """
+    s = s or ""
+    s = re.sub(r"<(/?)strong\b[^>]*>", r"<\1b>", s, flags=re.I)
+    s = re.sub(r"<(/?)em\b[^>]*>", r"<\1i>", s, flags=re.I)
+    s = re.sub(r"<(/?)(b|i)\b[^>]*>", lambda m: f"<{m.group(1)}{m.group(2).lower()}>", s, flags=re.I)
+    s = re.sub(r"<(?!/?[bi]>)[^>]+>", "", s)
+    # adjacent identical runs (</b><b>) render the same as one run
+    s = re.sub(r"</([bi])>(\s*)<\1>", r"\2", s)
+    return _base(s)
 
 
 def letters(s: str) -> str:
@@ -254,6 +266,11 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
             findings.append(("segment-order", daf, f"{daf}: segments out of Sefaria order: {ks}"))
 
     for lid, c in (data.get("corrections") or {}).items():
+        bad_tags = [t for t in re.findall(r"<\s*/?\s*([A-Za-z!][^\s>/]*)", c.get("en") or "")
+                    if t.lower() not in ("b", "i", "strong", "em")]
+        if bad_tags:
+            findings.append(("correction-markup", lid, f"{lid}: corrected English carries markup the app does not "
+                                                       f"show as text formatting: {sorted(set(bad_tags))}"))
         if lid not in by_id:
             findings.append(("correction-orphan", lid, f"{lid}: English correction names no Gemara line"))
             continue
