@@ -1,58 +1,55 @@
 {
- "type": "docs-tooling",
+ "type": "rashi-repair",
  "module": "yoma",
- "targets": [],
+ "targets": [
+  "5a"
+ ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
- "mechanicalTier": false,
+ "mechanicalTier": true,
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
  "authorizations": [],
  "maxBatch": null,
  "allowedFiles": [
-  "docs/*",
-  "scripts/*",
-  "shared/*",
-  "modules/*/module.json",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
-  ".github/workflows/*",
-  "githooks/*",
+  "modules/<module>/assets/learning/<module>/<daf>.learning.json",
+  "modules/<module>/learning_data.js",
+  "modules/<module>/coverage.json",
+  "VERSION",
   "package.json",
   "package-lock.json",
-  "VERSION",
-  "README.md",
-  "CLAUDE.md",
-  "SOURCES.md",
-  "tests/*",
-  "playwright.config.js",
-  ".gitignore",
+  "docs/rashi-audit-backlog.md",
+  "modules/<module>/scripts/allowlists/*",
+  "modules/<module>/scripts/baselines/*",
   ".worker-manifest.json",
-  ".worker-queue.json",
-  "verification/*",
-  "app.jsx",
-  "tweaks-panel.jsx",
-  "index.html",
-  "styles.css",
-  "manifest.js",
-  "modules/<module>/scripts/*"
+  "verification/<module>/source_exceptions.json",
+  "verification/<module>/structure_exceptions.json",
+  "verification/<module>/rashi_lemma_exceptions.json",
+  "verification/<module>/rashi_differences.json",
+  "verification/<module>/tosafot_differences.json"
  ],
- "allowedJsonPaths": [],
+ "allowedJsonPaths": [
+  "rashiTranslations[*].en",
+  "rashiTranslations[*].linkedGemaraLineIds"
+ ],
  "forbiddenFiles": [
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
+  ".github/workflows/*",
+  "scripts/*",
+  "modules/yoma/scripts/*.py",
+  "githooks/*"
  ],
- "allowlistPolicy": "restructure-with-env",
- "structurePolicy": "not-applicable",
+ "allowlistPolicy": "remove-only",
+ "structurePolicy": "forbidden",
  "requiredValidators": [
-  "validate:offline:yoma"
+  "validate:offline:yoma",
+  "check:rashi-pr-scope:yoma"
  ],
- "generationCommands": [],
+ "generationCommands": [
+  "cd modules/yoma && python3 scripts/build_learning_data.py",
+  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
+ ],
  "buildTestCommands": [
   "npm run build",
   "npm run check:deploy-html",
@@ -60,13 +57,16 @@
   "npm run test:browser"
  ],
  "escalationTriggers": [
-  "any existing gate would be weakened",
-  "workflow permission changes would be needed"
+  "uncertain Hebrew meaning or placement",
+  "a Rashi comment whose correct target segment cannot be identified from the packet's segment text (never guess, never link positionally)",
+  "target daf classified SHIFTED or FABRICATION-SUSPECT by the drift profile (preflight blocks this; never work around it)",
+  "count mismatch not already baselined",
+  "new semantic audit shift candidate beyond offset +-1",
+  "any gate failure not fixable by correcting your own content"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
- "migrationKinds": [],
- "purpose": "Rashi PR scope check lets a content fix drain the known-finding lists"
+ "migrationKinds": []
 }
