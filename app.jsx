@@ -484,8 +484,12 @@ function useHebrewFontsReady() {
       fonts.load('500 20px "Frank Ruhl Libre"', "אבג"),
       fonts.load('700 20px "Frank Ruhl Libre"', "אבג"),
       fonts.load('400 20px "Noto Rashi Hebrew"', "אבג"),
-    ]).catch(() => null).then(() => { if (live) setReady(1); });
-    return () => { live = false; };
+    ]).catch(() => null).then(() => { if (live) setReady(n => n + 1); });
+    // A face that arrives later (the Latin subset used for punctuation and
+    // digits loads only when a line needs it) changes widths: measure again.
+    const again = () => { if (live) setReady(n => n + 1); };
+    if (fonts.addEventListener) fonts.addEventListener("loadingdone", again);
+    return () => { live = false; if (fonts.removeEventListener) fonts.removeEventListener("loadingdone", again); };
   }, []);
   return ready;
 }
@@ -546,6 +550,9 @@ function vpRef(ws) {
   return medianOf(a);
 }
 function vpClusterMax(ws, ref) { return Math.max(ref, ...ws.filter(w => w >= ref / 1.12 && w <= ref * 1.12)); }
+// A line set smaller so it fits its place, with a little room for the
+// difference between measured and drawn text.
+function vpFit(w, slot) { return w > 0.98 * slot ? Math.max(0.7, 0.98 * slot / w) : 1; }
 function vpNearest(w, slots) {
   let best = slots[0], bd = Infinity;
   slots.forEach(s => { const d = Math.abs(Math.log(w / s.w)); if (d < bd) { bd = d; best = s; } });
@@ -630,7 +637,7 @@ function vilnaPageGeometry(gw, rwAll, twIn, opt) {
   const boxes = [];
   let pushes = 0;
   const settle = b => { for (let guard = 0; guard < 400; guard++) { const o = boxes.find(x => hits(b, x)); if (!o) break; b.y = o.y + o.h; if (!guard) pushes++; } return b; };
-  const mk = (s, row, y, h) => { const slot = row.slot.w; return { x0: s.k === "r" ? 0 : P - slot, x1: s.k === "r" ? slot : P, y, h, w: row.w, slot, kind: row.kind, slotId: row.slot.id, justify: !row.short, scale: row.w > slot ? Math.max(0.7, slot / row.w) : 1 }; };
+  const mk = (s, row, y, h) => { const slot = row.slot.w; return { x0: s.k === "r" ? 0 : P - slot, x1: s.k === "r" ? slot : P, y, h, w: row.w, slot, kind: row.kind, slotId: row.slot.id, justify: !row.short, scale: vpFit(row.w, slot) }; };
   const streams = [{ c: R, k: "r", i: 0, y: 0, out: [] }, { c: T, k: "t", i: 0, y: 0, out: [] }];
   // The opening wide lines of both commentaries, above the Gemara.
   for (;;) {
@@ -705,7 +712,7 @@ function vilnaPageGeometry(gw, rwAll, twIn, opt) {
   const yg = []; { let y = y0; for (let i = 0; i < n; i++) { yg.push(y); y += hg[i]; } yg.push(y); }
   const gem = gw.map((w, i) => {
     const x0 = ext[i].r ? 0 : gx0, x1 = ext[i].t ? P : gx1, slot = x1 - x0;
-    const b = { x0, x1, y: yg[i], h: hg[i], w, slot, justify: w >= 0.8 * slot, scale: w > slot ? Math.max(0.7, slot / w) : 1 };
+    const b = { x0, x1, y: yg[i], h: hg[i], w, slot, justify: w >= 0.8 * slot, scale: vpFit(w, slot) };
     boxes.push(b); return b;
   });
   streams.forEach(s => {
@@ -843,7 +850,8 @@ function useVilnaTosafot(daf, enabled) {
       .catch(() => { if (live) setState({ daf, lines: null }); });
     return () => { live = false; };
   }, [daf, enabled]);
-  return enabled && state.daf === daf ? state.lines : null;
+  // undefined while the request is out, null when the page has no Tosafot.
+  return enabled && state.daf === daf ? state.lines : undefined;
 }
 
 function HeRuns({ runs }) {
@@ -1051,7 +1059,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
 
   return (
     <section className="vpage-wrap" data-amud={amudB ? "b" : "a"} data-testid="vilna-page">
-      <div className="vpage" lang="he" dir="rtl" data-shaped={geo && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
+      <div className="vpage" lang="he" dir="rtl" data-shaped={geo && tosAll !== undefined && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
         <div className="vp-head">
           <span className="vp-head-daf">{hebrewNum(dafNum)}</span>
           <span className="vp-head-title">

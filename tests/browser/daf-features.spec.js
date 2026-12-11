@@ -413,7 +413,7 @@ test.describe('Vilna layout', () => {
     for (const daf of dafs) {
       if (daf !== '2a') await page.goto(DAF(daf));
       await expect(page.locator('.vpage[data-shaped="1"]')).toBeVisible();
-      const res = await page.evaluate(() => {
+      const measure = () => page.evaluate(() => {
         const body = document.querySelector('.vp-body').getBoundingClientRect();
         const rows = [...document.querySelectorAll('.vp-body .vp-row, .vp-body .vp-rashi-row, .vp-body .vp-tos-row')].map(el => {
           const r = el.getBoundingClientRect();
@@ -433,6 +433,10 @@ test.describe('Vilna layout', () => {
         const spill = rows.filter(r => r.over > 3).length;
         return { n: rows.length, overlaps, outside, spill };
       });
+      // The page measures again when a late font subset arrives, so let it settle.
+      await page.evaluate(() => document.fonts.ready);
+      await expect.poll(async () => { const r = await measure(); return r.overlaps + r.outside + r.spill; }, { timeout: 5000 }).toBe(0).catch(() => {});
+      const res = await measure();
       expect(res.n, daf).toBeGreaterThan(20);
       expect({ daf, overlaps: res.overlaps, outside: res.outside, spill: res.spill }).toEqual({ daf, overlaps: 0, outside: 0, spill: 0 });
     }
