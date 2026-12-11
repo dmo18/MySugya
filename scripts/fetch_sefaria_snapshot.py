@@ -8,6 +8,8 @@ this script and never edited by hand.
 
 Usage:
   python3 scripts/fetch_sefaria_snapshot.py --module yoma            # write snapshot
+  python3 scripts/fetch_sefaria_snapshot.py --module yoma --layer rashi    # Rashi on the tractate
+  python3 scripts/fetch_sefaria_snapshot.py --module yoma --layer tosafot  # Tosafot on the tractate
   python3 scripts/fetch_sefaria_snapshot.py --module yoma --compare  # live vs snapshot, exit 1 on drift
 """
 from __future__ import annotations
@@ -17,6 +19,7 @@ import datetime
 import json
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -38,13 +41,30 @@ def daf_list(module: str) -> list[str]:
 
 
 def fetch(title: str, daf: str) -> dict:
-    url = f"https://www.sefaria.org/api/texts/{title}.{daf}?context=0&commentary=0"
+    commentary = " on " in title
+    # The v1 texts API returns only the first comment section of a commentary
+    # daf, so commentaries use the v3 API's full Hebrew version.
+    if commentary:
+        url = f"https://www.sefaria.org/api/v3/texts/{title.replace(' ', '_')}.{daf}?version=hebrew"
+    else:
+        url = f"https://www.sefaria.org/api/texts/{title.replace(' ', '_')}.{daf}?context=0&commentary=0"
     last = None
     for attempt in range(4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "MySugyaValidator/1.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 j = json.loads(r.read().decode("utf-8"))
+            if commentary:
+                v = (j.get("versions") or [{}])[0]
+                return {
+                    "ref": f"{title}.{daf}",
+                    "heVersionTitle": v.get("versionTitle"),
+                    "enVersionTitle": None,
+                    "fetched": datetime.date.today().isoformat(),
+                    "source": url,
+                    "he": v.get("text", []),
+                    "en": [],
+                }
             return {
                 "ref": f"{title}.{daf}",
                 "heVersionTitle": j.get("heVersionTitle"),
@@ -54,6 +74,14 @@ def fetch(title: str, daf: str) -> dict:
                 "he": j.get("he", []),
                 "en": j.get("text", []),
             }
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and commentary:
+                # Sefaria has no such commentary page (for example a daf without Tosafot).
+                return {"ref": f"{title}.{daf}", "heVersionTitle": None, "enVersionTitle": None,
+                        "fetched": datetime.date.today().isoformat(), "source": url, "he": [], "en": [],
+                        "absent": True}
+            last = e
+            time.sleep(2 * (attempt + 1))
         except Exception as e:  # network hiccup: retry with backoff
             last = e
             time.sleep(2 * (attempt + 1))
@@ -65,9 +93,13 @@ def main() -> int:
     ap.add_argument("--module", default="yoma")
     ap.add_argument("--compare", action="store_true", help="compare live Sefaria with the stored snapshot")
     ap.add_argument("--daf", nargs="*")
+    ap.add_argument("--layer", choices=("gemara", "rashi", "tosafot"), default="gemara",
+                    help="gemara (default), or the Rashi / Tosafot commentary on the tractate")
     a = ap.parse_args()
-    title = TRACTATE[a.module][0]
-    out_dir = REPO / "verification" / a.module / "sefaria"
+    base = TRACTATE[a.module][0]
+    title = {"gemara": base, "rashi": f"Rashi on {base}", "tosafot": f"Tosafot on {base}"}[a.layer]
+    sub = {"gemara": "sefaria", "rashi": "sefaria-rashi", "tosafot": "sefaria-tosafot"}[a.layer]
+    out_dir = REPO / "verification" / a.module / sub
     out_dir.mkdir(parents=True, exist_ok=True)
     drift = []
     for daf in a.daf or daf_list(a.module):

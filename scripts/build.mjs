@@ -210,7 +210,7 @@ if (selectedModule) {
     ).then(() => true, () => false);
     if (hasRegistry) {
       const r = spawnSync('python3',
-        ['scripts/validate_semantic_certification.py', '--module', key, '--list-certified'],
+        ['scripts/measured_cert.py', 'list-checked', '--module', key],
         { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
       if (r.status !== 0) {
         throw new Error(`build.mjs: could not compute the checked-sugya list for ${key}:\n${r.stdout}\n${r.stderr}`);
@@ -222,7 +222,7 @@ if (selectedModule) {
     }
     await writeFile(dataPath,
       dataText.replace(/\s*$/, '\n') +
-      `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time from the live certification registry\n`);
+      `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time: CERTIFIED in the registry and on a MEASURED page\n`);
   }
 }
 
