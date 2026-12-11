@@ -8,12 +8,6 @@
    "evidence": "c03983a9562f036c"
   },
   {
-   "kind": "en-mismatch",
-   "key": "yoma-041a-l26",
-   "reason": "Stored English is Sefaria's text for Yoma.41a.7 (designating the goats) instead of Yoma.41a.12 (designating the money). Real defect found by the 2026-12-11 pipeline review; to be restored by a source-correction PR.",
-   "evidence": "3fb4746e6af86517"
-  },
-  {
    "kind": "missing-segment",
    "key": "Yoma.48a.12",
    "reason": "Sefaria's last segment of 48a ('bai Rav Pappa', printed line 32) is carried by no line. Real defect found by the 2026-12-11 pipeline review; adding a segment has no legal path yet (docs/operator-recipes.md), so it needs an owner decision.",
