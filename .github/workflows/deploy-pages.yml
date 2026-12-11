@@ -107,6 +107,7 @@ jobs:
           git fetch --no-tags origin ${{ github.base_ref }}
           MB=$(git merge-base origin/${{ github.base_ref }} HEAD)
           python3 scripts/test_check_snapshot_changes.py
+          python3 scripts/test_ci_check_guards.py
           python3 scripts/check_snapshot_changes.py --base "$MB"
 
       - name: Semantic certification ratchet

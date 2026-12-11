@@ -140,7 +140,8 @@
     "test:rabbi-quota-gate": "python3 scripts/test_rabbi_quota_gate.py",
     "test:rabbi-cron-admission": "python3 scripts/test_rabbi_cron_admission.py && node scripts/test_rabbi_cron_trigger.mjs",
     "test:rabbi-quota-refresh": "python3 scripts/test_rabbi_quota_refresh.py",
-    "test:snapshot-changes": "python3 scripts/test_check_snapshot_changes.py"
+    "test:snapshot-changes": "python3 scripts/test_check_snapshot_changes.py",
+    "test:ci-check-guards": "python3 scripts/test_ci_check_guards.py"
   },
   "dependencies": {
     "react": "18.3.1",

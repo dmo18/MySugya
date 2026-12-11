@@ -66,7 +66,10 @@
         "any gate failure not fixable by correcting the entry's own English"
       ],
       "independentReviewRequired": false,
-      "driftBlocked": false
+      "driftBlocked": false,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "rashi-source-repair": {
       "description": "One-time, narrowly-scoped correction of a proven Hebrew-source data defect in a Rashi raw-source cache file (modules/<module>/assets/talmuddev/<daf>.json) - the only task type authorized to touch that file. Every other rashi-* type operates exclusively on the enrichment layer (rashiTranslations[*].en/linkedGemaraLineIds) and explicitly forbids assets/talmuddev/*; this type exists because the campaign's own Step 5 evidence record concluded no existing type safely covers a genuine Hebrew-source defect, and 'stop and report instead of bypassing worker scope' is the default when that happens. Valid ONLY for an isolated, single-entry corruption independently confirmed against upstream/authoritative evidence (never a bulk edit, never a guess at intended Hebrew, never a fix to the ingestion script itself unless the defect is proven systemic - which takes a different, still-undefined type). Requires the sourceRepairEvidence authorization, which stands for a companion evidence report (old value, corrected value, exact removed artifact, upstream/independent corroboration, proof no other entry changed) committed in the same PR. Narrowly permits touching scripts/worker_task_types.json itself for this type's own bootstrap introduction only (every other type's registry changes remain a separate docs-tooling PR per this file's own top-level convention) - after this introducing PR merges, no later rashi-source-repair PR should need to touch the registry again.",
@@ -115,7 +118,8 @@
         "sourceRepairEvidence"
       ],
       "optionalAuthorizations": [
-        "sourceRepairEvidence"
+        "sourceRepairEvidence",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:offline:yoma",
@@ -181,7 +185,9 @@
       "structurePolicy": "forbidden",
       "mechanicalTier": false,
       "requiredAuthorizations": [],
-      "optionalAuthorizations": [],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ],
       "requiredValidators": [
         "validate:offline:yoma",
         "check:rashi-pr-scope:yoma",
@@ -270,7 +276,8 @@
       "independentReviewRequired": false,
       "driftBlocked": true,
       "optionalAuthorizations": [
-        "authorizeDriftOverride"
+        "authorizeDriftOverride",
+        "ownerApprovedKnownFindings"
       ]
     },
     "rashi-reconstruction": {
@@ -346,7 +353,10 @@
         "more than one daf would change in the same content PR"
       ],
       "reviewPolicy": "conditional",
-      "maxBatch": 1
+      "maxBatch": 1,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "rashi-realignment": {
       "description": "Full-daf realignment for shifted-compressed Rashi helper daf (documented: 67b, 68a, 68b, 70a, 71b, 41a): redistribute the existing genuine translations onto their correct vilna lines and translate only the genuinely uncovered remainder. Never a stub repair. Worked by the bounded-implementation-worker role under a generated manifest.",
@@ -421,7 +431,10 @@
         "more than one daf would change in the same content PR"
       ],
       "maxBatch": 1,
-      "reviewPolicy": "conditional"
+      "reviewPolicy": "conditional",
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "placeholder-backfill": {
       "description": "Replace a documented filler/placeholder block (e.g. 77a-88a) with genuine helpers. Same contract as rashi-repair; targets must have documented allowlist hits.",
@@ -485,7 +498,8 @@
       "independentReviewRequired": true,
       "driftBlocked": true,
       "optionalAuthorizations": [
-        "authorizeDriftOverride"
+        "authorizeDriftOverride",
+        "ownerApprovedKnownFindings"
       ]
     },
     "gemara-learning": {
@@ -565,7 +579,8 @@
         "authorizeGlossary",
         "authorizeQuizSeeds",
         "authorizeTakeawayType",
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "fieldEnforcement": "strict-json-diff",
       "independentReviewRequired": true,
@@ -648,7 +663,10 @@
         "Sefaria fetch returns unexpected structure",
         "coverage would drop below the 95% gate"
       ],
-      "coverageDeltaReport": true
+      "coverageDeltaReport": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "source-correction": {
       "description": "Owner-approved correction of verbatim Gemara source text (source_store.js he/en) so it matches the live Sefaria text exactly, plus the regenerated learning_data.js and that daf's literal layer. One daf per PR. Requires --authorize ownerApprovedSourceCorrection, issued only after the owner approves the specific correction. Never changes enrichment, Rashi, talmuddev, or daftexts.",
@@ -695,7 +713,8 @@
         "ownerApprovedSourceCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedSourceCorrection"
+        "ownerApprovedSourceCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:yoma",
@@ -759,7 +778,8 @@
         "ownerApprovedLineBreaks"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedLineBreaks"
+        "ownerApprovedLineBreaks",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "check:line-breaks-only",
@@ -826,7 +846,8 @@
         "ownerApprovedTosafotLayer"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedTosafotLayer"
+        "ownerApprovedTosafotLayer",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:tosafot:yoma",
@@ -889,7 +910,8 @@
         "ownerApprovedEnglishCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedEnglishCorrection"
+        "ownerApprovedEnglishCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:en:yoma",
@@ -965,6 +987,9 @@
         "the change would add or alter any learner-facing text instead of hiding it",
         "any learning JSON, certificate, or source file would need to change",
         "any file outside the allowed set would need to change"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     },
     "gemara-layout-repair": {
@@ -1011,7 +1036,8 @@
         "ownerApprovedSourceCorrection"
       ],
       "optionalAuthorizations": [
-        "ownerApprovedSourceCorrection"
+        "ownerApprovedSourceCorrection",
+        "ownerApprovedKnownFindings"
       ],
       "requiredValidators": [
         "validate:daftext:yoma",
@@ -1087,7 +1113,14 @@
         "playwright.config.js",
         ".gitignore",
         ".worker-manifest.json",
-        ".worker-queue.json"
+        ".worker-queue.json",
+        "verification/*",
+        "app.jsx",
+        "tweaks-panel.jsx",
+        "index.html",
+        "styles.css",
+        "manifest.js",
+        "modules/<module>/scripts/*"
       ],
       "allowedJsonPaths": [],
       "forbiddenFiles": [
@@ -1112,6 +1145,9 @@
       "escalationTriggers": [
         "any existing gate would be weakened",
         "workflow permission changes would be needed"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     },
     "generated-refresh": {
@@ -1160,7 +1196,10 @@
       "escalationTriggers": [
         "regeneration output differs in unexpected sections"
       ],
-      "sourcesMustBeUnchanged": true
+      "sourcesMustBeUnchanged": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "generator-fix": {
       "description": "Fix to a module generator or its validator (modules/<module>/scripts/*.py) together with the regenerated learning_data.js/coverage.json it produces. Sources (learning JSON, talmuddev, daftexts, source_store.js, literal_en) stay forbidden, and check:generated proves the outputs equal regeneration from those unchanged sources. One PR, one VERSION bump.",
@@ -1211,7 +1250,10 @@
         "a source file would need to change",
         "any existing gate would be weakened"
       ],
-      "sourcesMustBeUnchanged": true
+      "sourcesMustBeUnchanged": true,
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
+      ]
     },
     "deployment-verify": {
       "description": "Verify main deploy workflows and live site after a merge. Read-only: no file changes permitted at all.",
@@ -1314,7 +1356,8 @@
       "independentReviewRequired": true,
       "maxBatch": 2,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1396,7 +1439,8 @@
       "optionalAuthorizations": [
         "allowStructure",
         "authorizeAlternateAngles",
-        "authorizeTakeawayType"
+        "authorizeTakeawayType",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1487,7 +1531,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1566,7 +1611,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1636,7 +1682,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1716,7 +1763,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1810,7 +1858,8 @@
       "independentReviewRequired": false,
       "maxBatch": 1,
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "jsonScope": {
         "mutable": [
@@ -1858,7 +1907,8 @@
       "paused": false,
       "reviewPolicy": "conditional",
       "optionalAuthorizations": [
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "requiredAuthorizations": [
         "allowStructure"
@@ -1984,7 +2034,8 @@
       ],
       "optionalAuthorizations": [
         "allowStructure",
-        "allowCorpusWideMechanicalMigration"
+        "allowCorpusWideMechanicalMigration",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "delete-only",
       "fieldEnforcement": "strict-json-diff",
@@ -2079,7 +2130,8 @@
       ],
       "optionalAuthorizations": [
         "allowStructure",
-        "allowCorpusWideMechanicalMigration"
+        "allowCorpusWideMechanicalMigration",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "requires-authorization",
       "fieldEnforcement": "strict-json-diff",
@@ -2214,7 +2266,8 @@
       "optionalAuthorizations": [
         "authorizeTakeawayType",
         "authorizeAlternateAngles",
-        "allowStructure"
+        "allowStructure",
+        "ownerApprovedKnownFindings"
       ],
       "structurePolicy": "requires-authorization",
       "fieldEnforcement": "strict-json-diff",
@@ -2299,6 +2352,9 @@
         "the change would add or alter any learner-facing text instead of hiding it",
         "any learning JSON, certificate, or source file would need to change",
         "any file outside the allowed set would need to change"
+      ],
+      "optionalAuthorizations": [
+        "ownerApprovedKnownFindings"
       ]
     }
   }
