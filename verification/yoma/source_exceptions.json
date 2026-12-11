@@ -1,0 +1,85 @@
+{
+ "_comment": "Known differences between the shipped Gemara lines and the Sefaria snapshot in verification/yoma/sefaria. validate_source_exact.py fails on any difference not listed here and on any listed entry that no longer occurs, so this list can only shrink. Add an entry only with the owner's knowledge and a reason; remove it in the PR that fixes it.",
+ "exceptions": [
+  {
+   "kind": "en-mismatch",
+   "key": "yoma-012b-l22",
+   "reason": "Stored English is missing Sefaria's final ~200 characters (from 'Clearly, according to Rabbi Yehuda HaNasi'). Real defect found by the 2026-12-11 pipeline review; to be restored to Sefaria's text by a source-correction PR."
+  },
+  {
+   "kind": "en-mismatch",
+   "key": "yoma-041a-l26",
+   "reason": "Stored English is Sefaria's text for Yoma.41a.7 (designating the goats) instead of Yoma.41a.12 (designating the money). Real defect found by the 2026-12-11 pipeline review; to be restored by a source-correction PR."
+  },
+  {
+   "kind": "missing-segment",
+   "key": "Yoma.48a.12",
+   "reason": "Sefaria's last segment of 48a ('bai Rav Pappa', printed line 32) is carried by no line. Real defect found by the 2026-12-11 pipeline review; adding a segment has no legal path yet (docs/operator-recipes.md), so it needs an owner decision."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-004b-l36",
+   "reason": "Only the order of a closing quote and </b> differs ('[lemor].</b>\"' against '[lemor].\"</b>'); the words are identical. Upstream Sefaria change after our fetch."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l01",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.1. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l05",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.2. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l11",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.3. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l15",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.4. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l23",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.6. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l25",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.7. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l28",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.8. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l30",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.9. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l32",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.10. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l36a",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.11. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l36b",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.12. Found by the 2026-12-11 pipeline review."
+  },
+  {
+   "kind": "markup-mismatch",
+   "key": "yoma-019a-l38",
+   "reason": "All bold markup is missing from the 19a English (Sefaria marks the literal translation in bold); words are identical to Yoma.19a.13. Found by the 2026-12-11 pipeline review."
+  }
+ ]
+}
