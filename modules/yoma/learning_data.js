@@ -18064,7 +18064,7 @@ const DAF_CONTENT = {
         daf: "8a",
         vilnaLine: 35,
         he: "שזה",
-        en: "'That this one' - the comment breaks off here at the end of the amud and continues on the next amud.",
+        en: "'That this one' - the printed catchword: the first word of Rashi on the next amud.",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
