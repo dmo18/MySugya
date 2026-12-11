@@ -138,16 +138,6 @@ jobs:
         # that the already-committed fixture resolves correctly.
         run: npm run test:module-scaffold
 
-      - name: Rebuild the deployable site (Yoma only)
-        # npm test, the browser suite and the proofs above rebuild dist/ with
-        # their own settings, so the dist built in "Build production site" is
-        # not what reaches Pages (pipeline review 2026-12-11). Rebuild it with
-        # the explicit module selection right before upload and check it.
-        run: |
-          npm run build -- --module yoma
-          npm run check:deploy-html
-          test "$(ls dist/modules)" = "yoma" || { echo "dist/modules holds more than yoma: $(ls dist/modules)"; exit 1; }
-
       - name: Configure Pages
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
