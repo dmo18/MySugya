@@ -2,12 +2,6 @@
  "_comment": "Known differences between the shipped Gemara lines and the Sefaria snapshot in verification/yoma/sefaria. validate_source_exact.py fails on any difference not listed here and on any listed entry that no longer occurs, so this list can only shrink. Add an entry only with the owner's knowledge and a reason; remove it in the PR that fixes it.",
  "exceptions": [
   {
-   "kind": "en-mismatch",
-   "key": "yoma-012b-l22",
-   "reason": "Stored English is missing Sefaria's final ~200 characters (from 'Clearly, according to Rabbi Yehuda HaNasi'). Real defect found by the 2026-12-11 pipeline review; to be restored to Sefaria's text by a source-correction PR.",
-   "evidence": "c03983a9562f036c"
-  },
-  {
    "kind": "missing-segment",
    "key": "Yoma.48a.12",
    "reason": "Sefaria's last segment of 48a ('bai Rav Pappa', printed line 32) is carried by no line. Real defect found by the 2026-12-11 pipeline review; adding a segment has no legal path yet (docs/operator-recipes.md), so it needs an owner decision.",
