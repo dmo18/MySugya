@@ -73,6 +73,19 @@ try:
 finally:
     wp.sh, wp.REPO = orig_sh, orig_repo
 
+gen = [sys.executable, str(Path(__file__).resolve().parent / "worker_pipeline.py"), "manifest",
+       "--type", "docs-tooling", "--module", "yoma"]
+plain = subprocess.run(gen, capture_output=True, text=True)
+again = subprocess.run(gen, capture_output=True, text=True)
+named = subprocess.run(gen + ["--purpose", "second tooling PR"], capture_output=True, text=True)
+check(plain.returncode == 0 and plain.stdout == again.stdout and "purpose" not in json.loads(plain.stdout),
+      "a generated docs-tooling manifest is the same every time and carries no purpose by default")
+check(named.returncode == 0 and json.loads(named.stdout).get("purpose") == "second tooling PR"
+      and named.stdout != plain.stdout,
+      "--purpose makes a second docs-tooling PR's manifest differ from the one on main")
+blank = subprocess.run(gen + ["--purpose", "  "], capture_output=True, text=True)
+check(blank.returncode != 0, "a blank --purpose is refused")
+
 if failures:
     sys.exit(1)
 print("OK: ci-check guards")

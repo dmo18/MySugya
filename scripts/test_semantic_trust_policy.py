@@ -11,12 +11,41 @@ import semantic_certification as sc
 from semantic_self_heal import action_for
 
 
+def check_policy_fails_closed() -> None:
+    """A malformed or unreadable policy is an error, never 'trust everything'."""
+    import json
+    import tempfile
+    real = sc.TRUST_POLICY_PATH
+    cases = {
+        "not json": "{ broken",
+        "modules not an object": json.dumps({"modules": []}),
+        "prefixes empty": json.dumps({"modules": {"yoma": {"trustedReviewIdPrefixes": []}}}),
+        "prefixes missing": json.dumps({"modules": {"yoma": {}}}),
+    }
+    try:
+        for name, text in cases.items():
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+                fh.write(text)
+            sc.TRUST_POLICY_PATH = Path(fh.name)
+            try:
+                sc.load_trust_policy("yoma")
+            except SystemExit:
+                continue
+            raise AssertionError(f"a malformed trust policy ({name}) did not fail closed")
+    finally:
+        sc.TRUST_POLICY_PATH = real
+
+
 def main() -> None:
     policy = sc.load_trust_policy("yoma")
     assert policy and policy["trustedReviewIdPrefixes"], "yoma must carry an owner trust policy"
     # Pinned on purpose (process review R4-04): a new trusted prefix is an
     # owner decision, so adding one must also change this line and be seen.
     assert policy["trustedReviewIdPrefixes"] == ["rv3", "mc1"], "trusted prefixes changed: this needs an owner decision"
+    # Also pinned: only measured-certification ids may write new certificates.
+    assert policy.get("newCertificateReviewIdPrefixes") == ["mc1"], \
+        "new-certificate prefixes changed: this needs an owner decision"
+    check_policy_fails_closed()
     assert sc.load_trust_policy("no-such-module") is None
     assert sc.certificate_trusted("no-such-module", {}) is True, "a module without a policy keeps the old behaviour"
 

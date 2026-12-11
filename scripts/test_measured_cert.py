@@ -87,6 +87,9 @@ def test_seeds() -> None:
     check(sc["valid"] is False, "a review with fewer than the minimum plants is not valid")
     findings["findings"][0]["severity"] = "S3"
     check(mc.score_seeds(k1, findings)["underrated"] == 1, "a plant reported below the bar is counted as underrated")
+    spam = {"findings": [{"id": f"S{i}", "severity": "S3", "paths": [s["paths"][0]]} for i, s in enumerate(k1["seeds"])]}
+    check(mc.score_seeds(k1, spam)["caught"] == 0,
+          "S3 findings logged on every planted path catch nothing (a review cannot pass without reading)")
     k3 = copy.deepcopy(k1)
     k3["seeds"][-1]["void"] = True
     check(mc.score_seeds(k3, findings)["planted"] == sc["planted"] - 1, "a voided plant counts for nobody")
@@ -222,6 +225,14 @@ def test_record() -> None:
             check(mc.score_seeds(key, catch_all)["caught"] == 0 and mc.score_seeds(key, catch_all)["catchAllFindingIds"] == ["F1"],
                   "one finding spread over every planted error catches none")
             check(abs(mc.wilson_lower(87, 90) - 0.92) < 0.02, "one-sided lower bound")
+
+            meta = evidence(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            r = copy.deepcopy(rec)
+            r["withdrawn"] = {"date": "2026-12-11", "reason": "The final reviews cannot be bound to this exact page."}
+            check(state(r) == "WITHDRAWN", "a withdrawn record no longer measures the page")
+            r["withdrawn"] = {"date": "2026-12-11", "reason": "short"}
+            check(state(r) == "INVALID", "a withdrawal needs a real reason")
     finally:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
@@ -273,6 +284,21 @@ def test_live_smoke() -> None:
     check(set(mc.layer_fingerprints(module, "2a")) >= {"writeup", "rashiEn", "rashiLink", "segmentEn", "layout"}, "every layer is fingerprinted")
 
 
+def test_review_bound_to_page() -> None:
+    """Re-review 2026-12-11: a review counts for the final page only if its
+    packet was built from exactly that page. 8b's record, read without its
+    withdrawal, counts a review whose packet came from another version."""
+    import json as _json
+    p = mc.assurance_dir("yoma") / "8b.json"
+    if not p.exists():
+        return
+    rec = _json.loads(p.read_text(encoding="utf-8"))
+    rec.pop("withdrawn", None)
+    state, problems = mc.validate_record("yoma", rec)
+    check(state == "INVALID" and any("different page" in x for x in problems),
+          "a review whose packet was built from another version of the page is refused")
+
+
 def test_stale_record_fails_validate() -> None:
     """Pipeline review 2026-12-11: a measured page whose content changed (STALE)
     used the one pending slot and validate still exited 0."""
@@ -305,6 +331,6 @@ def test_stale_record_fails_validate() -> None:
 
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
-               test_stale_record_fails_validate):
+               test_stale_record_fails_validate, test_review_bound_to_page):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")
