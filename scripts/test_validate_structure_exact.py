@@ -110,6 +110,54 @@ case("Rashi Hebrew differs from the print", rashi_text, ["rashi-numbering"])
 case("Rashi linked to a line on another daf", rashi_link_elsewhere, ["rashi-numbering"])
 case("page-end catchword English says the comment is cut off", catchword_says_cut, ["catchword-wording"])
 
+# Listed findings are bound to their exact text.
+EXC = json.loads((v.REPO / "verification" / "yoma" / "structure_exceptions.json").read_text(encoding="utf-8"))
+
+
+def judged_case(name, mutate):
+    global failures
+    data = copy.deepcopy(BASE)
+    mutate(data)
+    new, problems = v.judge(v.check("yoma", data), EXC)
+    ok = bool(new or problems)
+    print(("  ok   " if ok else "  FAIL ") + name)
+    failures += 0 if ok else 1
+
+
+def move_listed_range(data):
+    s = next(s for s in day(data, "20a")["sugyot"] if s["id"] == "yoma-020a-s03")
+    s["lineRange"] = dict(s["lineRange"], endVilnaLine=13)
+
+
+def move_break_in_labelled(data):
+    l = next(l for s in day(data, "6a")["sugyot"] for l in s["lines"] if l["id"] == "yoma-006a-l30")
+    a, b = l["he"].split("\n", 1)
+    w = b.split(" ")
+    l["he"] = a + " " + w[0] + "\n" + " ".join(w[1:])
+
+
+judged_case("a listed line range that moves to another wrong value", move_listed_range)
+judged_case("a moved break in a segment with a listed label finding", move_break_in_labelled)
+
+# authored-markup reads the learning files from disk: plant in a copy of one.
+import tempfile  # noqa: E402
+
+src = v.REPO / "modules" / "yoma" / "assets" / "learning" / "yoma" / "45a.learning.json"
+clean = v.authored_markup([src])
+doc = json.loads(src.read_text(encoding="utf-8"))
+doc["sugyot"][0]["display"]["hint"] = 'Why? <img src=x onerror="alert(1)">'
+with tempfile.TemporaryDirectory() as tmp:
+    bad = Path(tmp) / "45a.learning.json"
+    bad.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+    planted = v.authored_markup([bad])
+ok = not clean and planted and planted[0][0] == "authored-markup"
+print(("  ok   " if ok else "  FAIL ") + "HTML planted in an authored hint")
+failures += 0 if ok else 1
+exc_new, exc_problems = v.judge([], {"exceptions": [{"kind": "authored-markup", "key": "x", "finding": "x", "reason": "x"}]})
+ok = any("can never be listed" in p for p in exc_problems)
+print(("  ok   " if ok else "  FAIL ") + "authored-markup cannot be listed as known")
+failures += 0 if ok else 1
+
 if failures:
     print(f"\nFAIL: {failures} planted defect(s) not detected")
     sys.exit(1)
