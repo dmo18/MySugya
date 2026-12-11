@@ -122,7 +122,23 @@ def check_one_daf_certificates() -> None:
     assert fresh, "expected trusted certificates on 2a and 3a"
     base_reg = {"records": {k: v for k, v in registry["records"].items() if k not in fresh}}
     original = ratchet.authorized_certification_dafs
+    prefix_rule = "newCertificateReviewIdPrefixes"
     try:
+        # Pipeline review 2026-12-11: a certificate new in a pull request must use
+        # an mc1 review id. The 2a/3a records carry rv3 ids, so each is refused ...
+        ratchet.authorized_certification_dafs = lambda module, base: {"2a", "3a"}
+        failures = ratchet.undeclared_certification_failures("yoma", "HEAD", base_reg, registry, details)
+        assert len(failures) == len(fresh) and all(prefix_rule in f for f in failures), failures
+        # ... and the same records with mc1 ids are not.
+        import copy
+        relabeled = copy.deepcopy(registry)
+        for sid in fresh:
+            for k in ("firstPass", "secondPass", "finalAudit"):
+                relabeled["records"][sid][k]["reviewId"] = "mc1-" + relabeled["records"][sid][k]["reviewId"]
+        assert ratchet.undeclared_certification_failures("yoma", "HEAD", base_reg, relabeled, details) == []
+        # The declaration floor below is independent of the prefix rule.
+        _orig_undeclared = ratchet.undeclared_certification_failures
+        ratchet.undeclared_certification_failures = lambda *a: [f for f in _orig_undeclared(*a) if prefix_rule not in f]
         ratchet.authorized_certification_dafs = lambda module, base: {"2a"}
         failures = ratchet.undeclared_certification_failures("yoma", "HEAD", base_reg, registry, details)
         assert len(failures) == 1 and "3a:" in failures[0] and "2a:" not in failures[0], failures
@@ -135,6 +151,8 @@ def check_one_daf_certificates() -> None:
             "an unchanged registry needs no declaration"
     finally:
         ratchet.authorized_certification_dafs = original
+        if "_orig_undeclared" in locals():
+            ratchet.undeclared_certification_failures = _orig_undeclared
 
 
 if __name__ == "__main__":
