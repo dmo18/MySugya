@@ -26,6 +26,7 @@ Usage:
 
 import re
 import sys
+from _js_parser import bracket_delta  # strings may hold brackets
 
 DATA_JS = "learning_data.js"
 GAP_TOLERANCE = 3   # Vilna lines that may be skipped between fields (Mishnah headers etc.)
@@ -63,10 +64,10 @@ def parse(content):
             sugya = m.group(1)
         if not in_lines and re.search(r'\blines\s*:\s*\[', line):
             in_lines = True
-            depth = line.count("[") - line.count("]")
+            depth = bracket_delta(line)
             continue
         if in_lines:
-            depth += line.count("[") - line.count("]")
+            depth += bracket_delta(line)
             if depth <= 0:
                 if pend:
                     yield (daf, sugya, pend[0], None, pend[1], pend[2])

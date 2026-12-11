@@ -22,6 +22,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+from _js_parser import bracket_delta  # strings may hold brackets
 
 DATA_JS = "learning_data.js"
 SOURCE_STORE_JS = "source_store.js"
@@ -95,10 +96,10 @@ def parse_content_fields(content):
             continue
         if not in_lines and re.search(r'\blines\s*:\s*\[', line):
             in_lines = True
-            depth = line.count("[") - line.count("]")
+            depth = bracket_delta(line)
             continue
         if in_lines:
-            depth += line.count("[") - line.count("]")
+            depth += bracket_delta(line)
             if depth <= 0:
                 in_lines = False
                 continue
@@ -153,7 +154,11 @@ def main():
         segs, err, source = fetch_segments(daf_id)
         time.sleep(0.3)
         if err and source == "source_store":
-            print(f"  {daf_id:4s}  FALLBACK source_store ({err})")
+            # The source store is what learning_data.js is built from, so this
+            # compares the data with itself; it is reported and fails the run
+            # (pipeline review 2026-12-11).
+            print(f"  {daf_id:4s}  FALLBACK source_store ({err}) - not an outside check")
+            skipped.append(daf_id)
         elif err:
             print(f"  {daf_id:4s}  SKIP ({err})")
             skipped.append(daf_id)
@@ -203,7 +208,11 @@ def main():
 
     print("\n(PARTIAL is normal — a study companion quotes selected lines, not whole segments.)")
 
-    if skipped:
+    # Fail closed: a segment with no text in the data, or a daf that could not be
+    # compared with Sefaria, is a failure, not a note (pipeline review 2026-12-11).
+    # validate_source_exact.py is the exact per-segment gate; this audit is a
+    # coarse second witness that reads the live API.
+    if skipped or missing_total:
         sys.exit(1)
 
 
