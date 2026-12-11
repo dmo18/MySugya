@@ -864,17 +864,27 @@ body::before {
 }
 .vp-wording button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .vp-body { display: flow-root; }
-/* Rashi takes the inner margin: right on amud alef, left on amud bet. */
-.vp-rashi { float: right; }
-.vpage-wrap[data-amud="b"] .vp-rashi { float: left; }
-.vp-row[data-full="1"] { clear: both; }
+/* Every printed line is placed as a box (vilnaPageGeometry in app.jsx). Until
+   the lines are measured the three texts simply follow one another. */
+.vp-body[data-geo="1"] { position: relative; }
+.vp-body[data-geo="1"] .vp-row,
+.vp-body[data-geo="1"] .vp-rashi-row,
+.vp-body[data-geo="1"] .vp-tos-row { position: absolute; white-space: nowrap; box-sizing: border-box; margin: 0; max-width: none; }
+/* Rashi takes the inner margin (right on amud alef, left on amud bet) and
+   Tosafot the outer margin, in the same script. */
+.vp-rashi, .vp-tos { font-family: var(--ff-rashi); font-weight: 400; font-size: 0.8em; line-height: 1.6; }
+.vp-body[data-geo="1"] .vp-rashi, .vp-body[data-geo="1"] .vp-tos { display: contents; }
+.vp-tos-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
+/* The opening word of each comment is large square type; the heading is square. */
+.vp-tos-big { font-family: var(--ff-hebrew); font-weight: 700; font-size: 1.5em; line-height: 1; }
+.vp-tos-dh { font-family: var(--ff-hebrew); font-weight: 700; font-size: 1.04em; }
+.vp-tos-catch { text-align: end; }
+.vp-tos-toggle { margin-inline-start: 10px; }
 .vp-row {
   position: relative;
   max-width: 100%;
   cursor: pointer;
 }
-.vpage-wrap[data-amud="a"] .vp-row { margin-left: auto; }
-.vpage-wrap[data-amud="b"] .vp-row { margin-right: auto; }
 .vp-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
 .vp-row[data-justify="0"] { text-align: start; }
 /* The enlarged opening word of a chapter, set in its own panel in print. */
@@ -883,19 +893,18 @@ body::before {
   font-weight: 700;
   border: 3px double var(--ink);
   box-sizing: border-box;
-  margin-bottom: 0.3em;
 }
-.vp-row[data-initial="1"] .vp-piece { font-size: 1.7em; line-height: 1.5; }
+.vp-row[data-initial="1"] .vp-piece { font-size: 1.7em; line-height: 1; }
 /* The catchword at the foot of the page sits at the end of the column. */
 .vp-row[data-catchword="1"] { text-align: end; }
 
 .vp-piece { border-radius: 3px; transition: background 120ms var(--motion); }
 .vp-piece:hover { background: var(--tint-strong); }
 .vp-piece.is-sel { background: rgba(201, 139, 58, 0.28); }
-.vpage-wrap[data-amud="b"] .vp-num { left: auto; right: -2.6em; }
+.vpage-wrap[data-amud="b"] .vp-num { left: auto; right: -1.9em; }
 .vp-num {
   position: absolute;
-  left: -2.6em;
+  left: -1.9em;
   top: 0.55em;
   font-family: var(--ff-mono);
   font-size: 0.4em;
@@ -905,13 +914,6 @@ body::before {
   user-select: none;
   line-height: 1;
 }
-.vp-rashi {
-  font-family: var(--ff-rashi);
-  font-weight: 400;
-  font-size: 0.74em;
-  line-height: 1.42;
-}
-.vp-rashi-row[data-lead="1"] { white-space: nowrap; position: relative; z-index: 1; }
 .vp-rashi-row { cursor: pointer; border-radius: 3px; max-width: 100%; }
 .vp-rashi-row[data-justify="1"] { text-align: justify; text-align-last: justify; }
 .vp-rashi-row:hover { background: var(--tint-strong); }
