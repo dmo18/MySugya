@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from _js_parser import (
+    bracket_delta,
     extract_balanced_array,
     extract_balanced_block,
     extract_number_field,
@@ -108,6 +109,28 @@ TWO_DAF_BLOCK = (
     '};'
 )
 
+
+
+class TestBracketDelta(unittest.TestCase):
+    """Brackets inside strings must not end a lines: [...] block early."""
+
+    def test_open_and_close(self):
+        self.assertEqual(bracket_delta("lines: ["), 1)
+        self.assertEqual(bracket_delta("],"), -1)
+
+    def test_bracket_inside_string_ignored(self):
+        self.assertEqual(bracket_delta('  en_lit: "the word] here",'), 0)
+        self.assertEqual(bracket_delta('  he: "[x"'), 0)
+
+    def test_escaped_quote_inside_string(self):
+        self.assertEqual(bracket_delta('x: "a \\" ] b" ]'), -1)
+
+    def test_single_and_back_quotes(self):
+        self.assertEqual(bracket_delta("y: '[' ["), 1)
+        self.assertEqual(bracket_delta("z: `]` ]"), -1)
+
+    def test_comment_ignored(self):
+        self.assertEqual(bracket_delta("[ // ]]]"), 1)
 
 class TestAdvanceAndBalance(unittest.TestCase):
     def test_extract_balanced_block_simple(self):

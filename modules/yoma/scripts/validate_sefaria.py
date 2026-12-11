@@ -23,6 +23,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+from _js_parser import bracket_delta  # strings may hold brackets
 
 DATA_JS = "learning_data.js"
 SOURCE_STORE_JS = "source_store.js"
@@ -127,11 +128,11 @@ def parse_content_fields(content):
         # Detect opening of lines: [ ] — track depth with [ / ]
         if not in_lines and re.search(r'\blines\s*:\s*\[', line):
             in_lines = True
-            depth    = line.count("[") - line.count("]")
+            depth    = bracket_delta(line)
             continue
 
         if in_lines:
-            depth += line.count("[") - line.count("]")
+            depth += bracket_delta(line)
             if depth <= 0:
                 in_lines = False
                 continue
