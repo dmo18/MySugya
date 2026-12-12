@@ -1,8 +1,8 @@
 {
- "type": "source-correction",
+ "type": "rashi-translation-review",
  "module": "yoma",
  "targets": [
-  "4b"
+  "10b"
  ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
@@ -11,47 +11,41 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [
-  "ownerApprovedSourceCorrection"
- ],
- "maxBatch": 1,
+ "authorizations": [],
+ "maxBatch": null,
  "allowedFiles": [
-  "modules/<module>/source_store.js",
-  "modules/<module>/assets/literal_en/*",
+  "modules/<module>/assets/learning/<module>/<daf>.learning.json",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
-  "docs/STATUS.md",
-  ".worker-manifest.json",
-  "verification/<module>/source_exceptions.json",
-  "verification/<module>/structure_exceptions.json",
-  "verification/<module>/rashi_lemma_exceptions.json",
-  "verification/<module>/rashi_differences.json",
-  "verification/<module>/tosafot_differences.json"
+  "docs/reports/data/rashi-translation-quality-inventory.json",
+  "docs/reports/data/rashi-step6-batch-*-review-records.json",
+  "docs/reports/rashi-pilot-*.md",
+  "docs/reports/rashi-step6-batch-*-report.md",
+  "docs/reports/rashi-full-corpus-review-strategy.md",
+  "modules/<module>/scripts/validate_rashi_review_records.py",
+  "modules/<module>/scripts/test_validate_rashi_review_records.py",
+  "modules/<module>/scripts/check_rashi_pr_scope.py",
+  "scripts/worker_task_types.json",
+  ".worker-manifest.json"
  ],
  "allowedJsonPaths": [
-  "<literal_en per-daf JSON>"
+  "rashiTranslations[*].en"
  ],
  "forbiddenFiles": [
   ".github/workflows/*",
   "scripts/*",
   "modules/yoma/scripts/*.py",
-  "githooks/*",
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/scripts/allowlists/*"
+  "githooks/*"
  ],
- "allowlistPolicy": "forbidden",
+ "allowlistPolicy": "not-applicable",
  "structurePolicy": "forbidden",
  "requiredValidators": [
-  "validate:yoma",
-  "validate:en:yoma",
-  "validate:literal:yoma",
-  "validate:offline:yoma"
+  "validate:offline:yoma",
+  "check:rashi-pr-scope:yoma"
  ],
  "generationCommands": [
   "cd modules/yoma && python3 scripts/build_learning_data.py",
@@ -59,12 +53,16 @@
  ],
  "buildTestCommands": [
   "npm run build",
-  "npm test"
+  "npm run check:deploy-html",
+  "npm test",
+  "npm run test:browser"
  ],
  "escalationTriggers": [
-  "the live Sefaria text is ambiguous between versions or differs from the Vilna daftext",
-  "the correction would change line boundaries, segment mapping, or any sugya lineRange",
-  "any file outside the allowed set would need to change"
+  "Hebrew source appears defective",
+  "an entry boundary or linkedGemaraLineIds association appears wrong",
+  "the correct translation cannot be resolved responsibly (record BLOCKED instead of guessing)",
+  "a proposed change fails its own second semantic pass",
+  "any gate failure not fixable by correcting the entry's own English"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
