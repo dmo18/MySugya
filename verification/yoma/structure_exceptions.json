@@ -32,12 +32,6 @@
    "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
   },
   {
-   "kind": "catchword-wording",
-   "key": "rashi-yoma-010b-021",
-   "finding": "rashi-yoma-010b-021: catchword English says the comment is cut off or continues: 'All' - the comment breaks off here at the end of the amud and continues on the next amud.",
-   "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
-  },
-  {
    "kind": "label",
    "key": "yoma-011b-l41b",
    "finding": "11b: yoma-011b-l41b is labelled line 41 but its first word is on printed line 42",
