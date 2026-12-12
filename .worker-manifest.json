@@ -1,28 +1,30 @@
 {
- "type": "rashi-repair",
+ "type": "source-correction",
  "module": "yoma",
  "targets": [
-  "5a"
+  "4b"
  ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
- "mechanicalTier": true,
+ "mechanicalTier": false,
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
- "maxBatch": null,
+ "authorizations": [
+  "ownerApprovedSourceCorrection"
+ ],
+ "maxBatch": 1,
  "allowedFiles": [
-  "modules/<module>/assets/learning/<module>/<daf>.learning.json",
+  "modules/<module>/source_store.js",
+  "modules/<module>/assets/literal_en/*",
   "modules/<module>/learning_data.js",
   "modules/<module>/coverage.json",
   "VERSION",
   "package.json",
   "package-lock.json",
   "docs/rashi-audit-backlog.md",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/scripts/baselines/*",
+  "docs/STATUS.md",
   ".worker-manifest.json",
   "verification/<module>/source_exceptions.json",
   "verification/<module>/structure_exceptions.json",
@@ -31,20 +33,25 @@
   "verification/<module>/tosafot_differences.json"
  ],
  "allowedJsonPaths": [
-  "rashiTranslations[*].en",
-  "rashiTranslations[*].linkedGemaraLineIds"
+  "<literal_en per-daf JSON>"
  ],
  "forbiddenFiles": [
   ".github/workflows/*",
   "scripts/*",
   "modules/yoma/scripts/*.py",
-  "githooks/*"
+  "githooks/*",
+  "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
+  "modules/yoma/assets/daftexts/*",
+  "modules/yoma/scripts/allowlists/*"
  ],
- "allowlistPolicy": "remove-only",
+ "allowlistPolicy": "forbidden",
  "structurePolicy": "forbidden",
  "requiredValidators": [
-  "validate:offline:yoma",
-  "check:rashi-pr-scope:yoma"
+  "validate:yoma",
+  "validate:en:yoma",
+  "validate:literal:yoma",
+  "validate:offline:yoma"
  ],
  "generationCommands": [
   "cd modules/yoma && python3 scripts/build_learning_data.py",
@@ -52,17 +59,12 @@
  ],
  "buildTestCommands": [
   "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
+  "npm test"
  ],
  "escalationTriggers": [
-  "uncertain Hebrew meaning or placement",
-  "a Rashi comment whose correct target segment cannot be identified from the packet's segment text (never guess, never link positionally)",
-  "target daf classified SHIFTED or FABRICATION-SUSPECT by the drift profile (preflight blocks this; never work around it)",
-  "count mismatch not already baselined",
-  "new semantic audit shift candidate beyond offset +-1",
-  "any gate failure not fixable by correcting your own content"
+  "the live Sefaria text is ambiguous between versions or differs from the Vilna daftext",
+  "the correction would change line boundaries, segment mapping, or any sugya lineRange",
+  "any file outside the allowed set would need to change"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
