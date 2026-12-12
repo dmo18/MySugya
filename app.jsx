@@ -818,6 +818,10 @@ function applyPrintWording(rows, printLines) {
   return out;
 }
 
+// Cache key for the page-view layer files, so a deploy is never served a
+// stale print or Tosafot file from the browser cache (pipeline review 2026-12-11).
+const PAGE_LAYER_KEY = PLATFORM_VERSION ? "?v=" + encodeURIComponent(PLATFORM_VERSION) : "";
+
 // The printed line list for one daf, or null while loading, when the
 // module does not ship one, or when print wording is switched off.
 function useVilnaPrintLines(daf, enabled) {
@@ -825,7 +829,7 @@ function useVilnaPrintLines(daf, enabled) {
   useEffect(() => {
     if (!enabled || !/^\d+[ab]$/.test(daf) || !/^[a-z0-9]+$/.test(String(TRACTATE_META.id || ""))) return;
     let live = true;
-    fetch("modules/" + TRACTATE_META.id + "/assets/talmuddev/" + daf + ".json")
+    fetch("modules/" + TRACTATE_META.id + "/assets/talmuddev/" + daf + ".json" + PAGE_LAYER_KEY)
       .then(r => (r.ok ? r.json() : null))
       .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(x => typeof x === "string") ? j.lines : null }); })
       .catch(() => { if (live) setState({ daf, lines: null }); });
@@ -844,7 +848,7 @@ function useVilnaTosafot(daf, enabled) {
     let live = true;
     const ok = l => l && Array.isArray(l.runs) && l.runs.length > 0 &&
       l.runs.every(r => Array.isArray(r) && r.length === 2 && ["", "big", "dh"].includes(r[0]) && typeof r[1] === "string");
-    fetch("modules/" + TRACTATE_META.id + "/assets/tosafot/" + daf + ".json")
+    fetch("modules/" + TRACTATE_META.id + "/assets/tosafot/" + daf + ".json" + PAGE_LAYER_KEY)
       .then(r => (r.ok ? r.json() : null))
       .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(ok) ? j.lines : null }); })
       .catch(() => { if (live) setState({ daf, lines: null }); });
@@ -1198,9 +1202,15 @@ function linkifyEn(raw) {
   let result = "";
   for (const part of parts) {
     if (part.startsWith("<")) {
-      if (/^<\/?(b|i|em)\b/i.test(part)) { result += part; continue; }
+      // Keep only the bare tag: attributes (onclick, style, ...) are never
+      // passed through to innerHTML (pipeline review 2026-12-11).
+      const keep = /^<(\/?)(b|i|em)\b/i.exec(part);
+      if (keep)                           { result += `<${keep[1]}${keep[2].toLowerCase()}>`; continue; }
       if (/^<strong\b/i.test(part))       { result += "<b>"; continue; }
       if (/^<\/strong>/i.test(part))      { result += "</b>"; continue; }
+      // A line break in Sefaria's English separates two sentences; keep a space
+      // so they do not run together ("inauguration.Rav Mesharsheya").
+      if (/^<br\b/i.test(part))           { result += " "; continue; }
       // strip other tags
     } else {
       BOOK_RE.lastIndex = 0;
@@ -1843,7 +1853,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
           {!isChecked && (
             <p className="sugya-unchecked" data-field="checkStatus" role="note">
               <span className="sugya-unchecked-badge">Not yet checked</span>
-              <span className="sugya-unchecked-text">The study notes, quiz and summaries for this section were drafted by AI and have not yet been reviewed against the source. They may be wrong. The Hebrew and English text is from Sefaria.</span>
+              <span className="sugya-unchecked-text">The study notes, quiz and summaries for this section were drafted by AI and have not yet been reviewed against the source. They may be wrong. The Gemara Hebrew and English are from Sefaria; the English under each Rashi comment is ours and is not yet checked either.</span>
             </p>
           )}
 
@@ -3804,6 +3814,12 @@ function LandingPage() {
 
   if (typeof mod.dataScript !== "string" || !mod.dataScript) {
     showRootError("Module \"" + mod.id + "\" is missing a dataScript path.");
+    return;
+  }
+  // Same allowlist as the landing-page loader, checked before any script
+  // element exists (pipeline review 2026-12-11: this path skipped it).
+  if (!isAllowedModuleDataScript(mod)) {
+    showRootError("Module \"" + mod.id + "\" has a dataScript path outside modules/<id>/learning_data.js.");
     return;
   }
 

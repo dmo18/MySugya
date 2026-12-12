@@ -1192,16 +1192,23 @@ def load_trust_policy(module: str) -> Dict[str, Any] | None:
     (the historical behaviour). A module with an entry trusts only
     certificates whose three review ids all start with a listed prefix.
     """
+    # Fail closed (re-review 2026-12-11): an unreadable or malformed policy used
+    # to return None, which trusts every certificate. Only a missing file or a
+    # module with no entry at all keeps the historical behaviour.
+    if not TRUST_POLICY_PATH.exists():
+        return None
     try:
         data = json.loads(TRUST_POLICY_PATH.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return None
+    except (OSError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"ERROR: trust policy {TRUST_POLICY_PATH} cannot be read: {exc}")
+    if not isinstance(data, dict) or not isinstance(data.get("modules", {}), dict):
+        raise SystemExit(f"ERROR: trust policy {TRUST_POLICY_PATH} is malformed")
     entry = (data.get("modules") or {}).get(module)
-    if not isinstance(entry, dict):
+    if entry is None:
         return None
-    prefixes = entry.get("trustedReviewIdPrefixes")
+    prefixes = entry.get("trustedReviewIdPrefixes") if isinstance(entry, dict) else None
     if not isinstance(prefixes, list) or not prefixes or not all(isinstance(p, str) and p for p in prefixes):
-        return None
+        raise SystemExit(f"ERROR: trust policy entry for {module!r} is malformed (trustedReviewIdPrefixes)")
     return entry
 
 

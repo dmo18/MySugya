@@ -1,13 +1,16 @@
 {
- "_comment": "Owner trust policy for semantic certificates. A module listed here counts a certificate as CERTIFIED in status, the campaign queue and --strict only when its firstPass, secondPass and finalAudit review ids all start with a trusted prefix. Everything else reports as CERTIFIED_LEGACY_UNTRUSTED: its fingerprints still bind for the ratchet, but it is not trusted and must be re-reviewed from the source. Add a prefix only by owner decision.",
+ "_comment": "Owner trust policy for semantic certificates. A module listed here counts a certificate as CERTIFIED in status, the campaign queue and --strict only when its firstPass, secondPass and finalAudit review ids all start with a trusted prefix. Everything else reports as CERTIFIED_LEGACY_UNTRUSTED: its fingerprints still bind for the ratchet, but it is not trusted and must be re-reviewed from the source. Add a prefix only by owner decision. newCertificateReviewIdPrefixes restricts which prefixes a certificate that is new or rewritten in a pull request may use; it can only narrow trust.",
  "modules": {
   "yoma": {
    "trustedReviewIdPrefixes": [
     "rv3",
     "mc1"
    ],
-   "ownerDecision": "2026-11-19: assume nothing is certified; every daf from 2a is re-validated from the Hebrew. Certificates from earlier runs (11a to 18a) are not trusted. 2026-12-10: the owner approved prefix mc1 for certificates issued by the measured certification process (docs/certification-standard.md).",
-   "reference": "docs/PLAN.md, section Owner redirect"
+   "ownerDecision": "2026-11-19: assume nothing is certified; every daf from 2a is re-validated from the Hebrew. Certificates from earlier runs (11a to 18a) are not trusted. 2026-12-10: the owner approved prefix mc1 for certificates issued by the measured certification process (docs/certification-standard.md). 2026-12-11 (pipeline review): measured certification is mandatory, so a certificate that is new or rewritten in a pull request must use an mc1 review id; existing rv3 certificates stay trusted as they are.",
+   "reference": "docs/PLAN.md, section Owner redirect",
+   "newCertificateReviewIdPrefixes": [
+    "mc1"
+   ]
   }
  }
 }

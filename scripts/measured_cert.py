@@ -524,11 +524,17 @@ def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, 
         hit, under = None, False
         for f, touched in eligible:
             if seed["id"] in touched:
+                # Every planted error is S1 or S2. A finding rated S3 does not
+                # catch it: S3 never blocks a page, so a review could otherwise
+                # pass its planted-error test by logging an S3 on every path
+                # without reading the page (re-review 2026-12-11).
+                if f.get("severity") not in BLOCKING:
+                    under = True
+                    continue
                 hit = f["id"]
-                under = f.get("severity") not in BLOCKING
                 break
         rows.append({"seed": seed["id"], "kind": seed["kind"], "severity": seed["severity"], "caughtBy": hit,
-                     "underrated": bool(hit) and under})
+                     "underrated": under and not hit})
     caught = sum(1 for r in rows if r["caughtBy"])
     planted = len(rows)
     return {
@@ -1027,7 +1033,7 @@ def measured_prefix_dafs(module: str) -> List[str]:
 
 
 def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List[str]]:
-    """Return (state, problems). States: MEASURED, STALE, INCOMPLETE, INVALID.
+    """Return (state, problems). States: MEASURED, STALE, INCOMPLETE, INVALID, WITHDRAWN.
 
     Nothing in a record is taken on trust: seed counts are rescored from the
     key and findings files, confirmed counts are recounted from the findings
@@ -1043,6 +1049,13 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         return "INVALID", problems
     if rec["schemaVersion"] != RECORD_SCHEMA or rec["module"] != module:
         return "INVALID", ["schemaVersion or module mismatch"]
+    wd = rec.get("withdrawn")
+    if wd is not None:
+        # The record is kept as history but no longer measures the page; the
+        # page is not checked until it is measured again.
+        if not (isinstance(wd, dict) and len(str(wd.get("reason", "")).strip()) >= 30 and str(wd.get("date", "")).strip()):
+            return "INVALID", ["withdrawn needs a date and a reason of at least 30 characters"]
+        return "WITHDRAWN", [f"withdrawn {wd['date']}: {wd['reason']}"]
     if digest(rec["layerFingerprints"]) != rec["candidateFingerprint"]:
         return "INVALID", ["candidateFingerprint is not the digest of layerFingerprints"]
     reviews = rec["reviews"]
@@ -1099,6 +1112,18 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             if r.get("candidateFingerprint") != rec["candidateFingerprint"] or "key" not in r["evidence"]:
                 continue
             key = _load(str(evidence_dir(module, daf) / f"{r['reviewId']}.key.json"))
+            # A review counts for the final page only if its packet was built
+            # from exactly this page. The planted-value check below cannot see a
+            # review of an earlier version relabelled as final (re-review
+            # 2026-12-11).
+            if key.get("cleanPacketDigest") != digest(packet):
+                return "INVALID", [f"{r['reviewId']}: its packet was built from a different page than the measured one "
+                                   f"(packet digest {str(key.get('cleanPacketDigest'))[:12]}, page {digest(packet)[:12]})"]
+            if r.get("role") == "confirmation":
+                fdoc = _load(str(evidence_dir(module, daf) / f"{r['reviewId']}.findings.json"))
+                fprobs = check_findings(packet, fdoc)
+                if fprobs:
+                    return "INVALID", [f"{r['reviewId']}: findings file fails the findings rules: {fprobs[0]}"]
             for seed in key["seeds"]:
                 for e in seed["edits"]:
                     try:
@@ -1191,9 +1216,26 @@ def main() -> int:
     p.add_argument("--reviews", nargs="+", required=True)
     add("record", "--daf", "--meta", "--out")
     p = add("validate")
-    p.add_argument("--strict", action="store_true", help="also fail on STALE records and on any measured-id page with no MEASURED record")
+    p.add_argument("--strict", action="store_true", help="also fail on any record that is not MEASURED and on any measured-id page with no MEASURED record (STALE always fails)")
     add("status")
+    add("list-checked")
     args = ap.parse_args()
+
+    if args.cmd == "list-checked":
+        # The app's "checked" label (owner decision 2026-12-11): a topic counts as
+        # checked only when the registry computes it CERTIFIED (trusted) AND its
+        # page has an assurance record that validates as MEASURED right now.
+        _, details = corpus_status(args.module)
+        d = assurance_dir(args.module)
+        measured = set()
+        for path in (sorted(d.glob("*.json")) if d.exists() else []):
+            rec = json.loads(path.read_text(encoding="utf-8"))
+            state, _ = validate_record(args.module, rec)
+            if state == "MEASURED" and path.stem == rec.get("daf"):
+                measured.add(path.stem)
+        ids = sorted(sid for sid, x in details.items() if x["state"] == "CERTIFIED" and x["daf"] in measured)
+        print(json.dumps(ids))
+        return 0
 
     if args.cmd == "packet":
         _dump(build_packet(args.module, args.daf), args.out)
@@ -1264,9 +1306,13 @@ def main() -> int:
                   f"planted errors caught {nums.get('seedsCaught', '-')}/{nums.get('seedsPlanted', '-')}")
             for x in problems:
                 print(f"      - {x}")
-            if state in ("INVALID", "INCOMPLETE") or (strict and state != "MEASURED"):
+            # A STALE record means content of a measured page changed after it was
+            # measured. That always fails: the page needs the full measurement again
+            # in the same pull request (docs/certification-standard.md). Only a page
+            # that has never been measured may wait for its first record (pending).
+            if state in ("INVALID", "INCOMPLETE", "STALE") or (strict and state != "MEASURED"):
                 bad += 1
-        pending = [daf for daf in measured_prefix_dafs(args.module) if states.get(daf) != "MEASURED"]
+        pending = [daf for daf in measured_prefix_dafs(args.module) if daf not in states]
         for daf in pending:
             print(f"{daf:>4}  NO MEASURED RECORD  the registry holds {MEASURED_ID_PREFIX} certificates for this page")
         if len(pending) > (0 if strict else MAX_PENDING_RECORDS):

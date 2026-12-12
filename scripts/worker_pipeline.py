@@ -1503,6 +1503,14 @@ def cmd_manifest(opts):
         "migrationKinds": migration_kinds,
     }
     manifest.update(boundary_repair_fields)
+    # purpose is a one-line description of this pull request. It is stored only
+    # when given, so that a PR whose generated manifest would otherwise equal the
+    # one already on main (two docs-tooling PRs in a row) still carries a
+    # manifest of its own, which ci-check requires for code changes.
+    if opts.purpose:
+        if not opts.purpose.strip():
+            sys.exit("ERROR: --purpose must not be blank")
+        manifest["purpose"] = opts.purpose.strip()
     out = json.dumps(manifest, indent=1)
     if opts.out:
         Path(opts.out).write_text(out + "\n")
@@ -3293,6 +3301,82 @@ def cmd_report(opts):
     print(json.dumps(report, indent=1))
 
 
+
+# ---------------- known-finding lists and guarded paths ----------------
+
+# The gates' known-finding lists. A pull request may remove entries (a fix)
+# but may not add or change one unless its manifest carries the
+# ownerApprovedKnownFindings authorization (re-review 2026-12-11: adding an
+# exception let a flipped ruling pass every gate).
+KNOWN_FINDING_FILES = ("source_exceptions.json", "structure_exceptions.json", "rashi_lemma_exceptions.json",
+                       "rashi_differences.json", "tosafot_differences.json")
+KNOWN_FINDINGS_AUTH = "ownerApprovedKnownFindings"
+
+
+def _known_entries(text):
+    try:
+        doc = json.loads(text)
+    except (TypeError, ValueError):
+        return None
+    rows = doc.get("exceptions") if "exceptions" in doc else doc.get("differences")
+    if not isinstance(rows, list):
+        return None
+    return {json.dumps(r, sort_keys=True, ensure_ascii=False) for r in rows}
+
+
+def known_findings_growth(mb, changed):
+    """Entries a PR adds to (or changes in) a known-finding list, per file."""
+    grown = {}
+    for path in changed:
+        if not (path.startswith("verification/") and path.rsplit("/", 1)[-1] in KNOWN_FINDING_FILES):
+            continue
+        head = (REPO / path).read_text(encoding="utf-8") if (REPO / path).exists() else None
+        if head is None:
+            continue  # deleting a whole list is caught by the gate that reads it
+        base = sh(["git", "show", f"{mb}:{path}"])
+        base_rows = _known_entries(base.stdout) if base.returncode == 0 else set()
+        head_rows = _known_entries(head)
+        if head_rows is None or base_rows is None:
+            grown[path] = ["file is not a known-finding list"]
+            continue
+        new = sorted(head_rows - base_rows)
+        if new:
+            grown[path] = new
+    return grown
+
+
+def changed_source_store_daf(mb, path):
+    """Daf whose section of a source store differs between mb and HEAD."""
+    def sections(text):
+        out, cur = {}, None
+        for line in text.splitlines():
+            m = re.match(r"\s*// [A-Z]+ (\d+[ab])\b", line)
+            if m:
+                cur = m.group(1)
+            out.setdefault(cur, []).append(line)
+        return {k: "\n".join(v) for k, v in out.items()}
+    base = sh(["git", "show", f"{mb}:{path}"])
+    old = sections(base.stdout if base.returncode == 0 else "")
+    new = sections((REPO / path).read_text(encoding="utf-8") if (REPO / path).exists() else "")
+    return sorted(k for k in set(old) | set(new) if old.get(k) != new.get(k))
+
+
+# Paths that change what readers see or what the gates check. Besides module
+# content and workflows, a PR touching any of these needs a manifest
+# (docs-tooling for code): before, the generated data file, the build
+# scripts, the validators and the stored witnesses needed none.
+GUARDED_PREFIXES = ("scripts/", "verification/", "shared/", "app.jsx", "tweaks-panel.jsx", "index.html",
+                    "styles.css", "manifest.js", "playwright.config.js", "tests/", "githooks/")
+
+
+def guarded_paths(changed):
+    out = []
+    for p in changed:
+        if p.startswith(GUARDED_PREFIXES) or re.match(r"modules/[^/]+/(learning_data\.js|coverage\.json|scripts/)", p):
+            out.append(p)
+    return out
+
+
 # ---------------- ci-check ----------------
 
 def cmd_ci_check(opts):
@@ -3312,8 +3396,31 @@ def cmd_ci_check(opts):
         r = sh(["git", "show", f"{mb}:.worker-manifest.json"])
         manifest_present = r.returncode != 0 or r.stdout != MANIFEST_DEFAULT.read_text()
 
-    if not content_changed and not workflow_changed:
-        print("OK: no module content or workflow changes; manifest not required.")
+    guarded_changed = guarded_paths(changed)
+
+    # Known-finding lists only shrink, whatever else the PR changes.
+    grown = known_findings_growth(mb, changed)
+    if grown:
+        auths = []
+        if manifest_present:
+            try:
+                auths = json.loads(MANIFEST_DEFAULT.read_text()).get("authorizations") or []
+            except ValueError:
+                auths = []
+        if KNOWN_FINDINGS_AUTH not in auths:
+            print("CI MANIFEST CHECK FAILED:\n")
+            for path, rows in grown.items():
+                print(f"  ERROR  {path}: {len(rows)} entr(ies) added or changed; a known-finding list may only shrink")
+                for r in rows[:5]:
+                    print(f"         + {r[:200]}")
+            print(f"  Fix the finding instead. Listing a new one needs the owner's {KNOWN_FINDINGS_AUTH} authorization")
+            print("  on the PR's manifest (operator-issued, --authorize).")
+            sys.exit(1)
+        print(f"NOTE: known-finding lists grew under {KNOWN_FINDINGS_AUTH}: "
+              + ", ".join(f"{p} +{len(r)}" for p, r in grown.items()))
+
+    if not content_changed and not workflow_changed and not guarded_changed:
+        print("OK: no module content, code, witness or workflow changes; manifest not required.")
         return
 
     if not manifest_present:
@@ -3329,13 +3436,25 @@ def cmd_ci_check(opts):
             print("  main does not count, so use a new first review id for each new repair")
             print("  round on a daf (scripts/make_semantic_repair_manifest.py --review-id).")
             sys.exit(1)
-        # workflow-only change without manifest: require docs-tooling manifest
+        # code, witness or workflow change without manifest: require docs-tooling manifest
         print("CI MANIFEST CHECK FAILED:\n")
-        print("  ERROR  workflow files changed but no .worker-manifest.json (docs-tooling) is part of this PR.")
-        print("  Workflow edits require an explicit docs-tooling manifest and pipeline-level review.")
+        print("  ERROR  code, stored witnesses or workflow files changed but no .worker-manifest.json is part of this PR:")
+        for p in (workflow_changed + guarded_changed)[:10]:
+            print(f"         {p}")
+        print("  These need an explicit manifest (docs-tooling for code and CI) and pipeline-level review.")
+        print("  A manifest counts only when it differs from the one on the base branch; if the")
+        print("  generated one is identical, regenerate it with --purpose \"<what this PR does>\".")
         sys.exit(1)
 
     m, spec = load_manifest(MANIFEST_DEFAULT)
+    # A source store change must stay on the daf the manifest targets
+    # (re-review 2026-12-11: a 30a manifest carried a 60a edit).
+    for p in changed:
+        if p.endswith("source_store.js"):
+            off = [d for d in changed_source_store_daf(mb, p) if d not in (m.get("targets") or [])]
+            if off and m["type"] != "docs-tooling":
+                print(f"CI MANIFEST CHECK FAILED: {p} changes daf {off} outside the manifest targets {m.get('targets')}.")
+                sys.exit(1)
     if workflow_changed and m["type"] != "docs-tooling":
         print(f"CI MANIFEST CHECK FAILED: workflow files changed but manifest type is {m['type']!r}, not docs-tooling.")
         sys.exit(1)
@@ -3408,6 +3527,11 @@ def main():
                         "related-sugyot. "
                         "Real manifest data (stored as migrationKinds), never an "
                         "authorization flag.")
+    p.add_argument("--purpose", default=None,
+                   help="optional one-line description of this pull request, stored as "
+                        "purpose. Use it when the generated manifest would otherwise equal "
+                        "the one already on main: ci-check counts a manifest as part of the "
+                        "PR only when it differs from the base.")
 
     for name in ("preflight", "packet", "prompt"):
         p = sub.add_parser(name)
