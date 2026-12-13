@@ -11393,7 +11393,7 @@ const DAF_CONTENT = {
         sugyaNumber: 2,
         lineRange: {
           startLineId: "yoma-005b-l19",
-          endLineId: "yoma-005b-l25",
+          endLineId: "yoma-005b-l34",
           startVilnaLine: 19,
           endVilnaLine: 34
         },
@@ -11431,7 +11431,10 @@ const DAF_CONTENT = {
             sefaria_ref: "Yoma.5b.8", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-005b-l25", kind: "gemara", he: "אָמַר אַבָּיֵי: בְּכֻתּוֹנֶת וּמִצְנֶפֶת כּוּלֵּי\nעָלְמָא לָא פְּלִיגִי דְּאַהֲרֹן וְאַחַר כָּךְ בָּנָיו. דְּבֵין\nבְּצַוּוֹאָה וּבֵין בַּעֲשִׂיָּה אַהֲרֹן קָדֵים. כִּי פְּלִיגִי\nבְּאַבְנֵט. מַאן דְּאָמַר אַהֲרֹן וְאַחַר כָּךְ בָּנָיו,\nדִּכְתִיב: ״וַיַּחְגּוֹר אוֹתוֹ בָּאַבְנֵט״, וַהֲדַר כְּתִיב:\n״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״. וּמַאן דְּאָמַר אַהֲרֹן וּבָנָיו\nבְּבַת אַחַת, דִּכְתִיב: ״וְחָגַרְתָּ אוֹתָם״. וּלְמַאן\nדְּאָמַר אַהֲרֹן וּבָנָיו בְּבַת אַחַת, הָכְתִיב: ״וַיַּחְגּוֹר\nאוֹתוֹ בְּאַבְנֵט״ וַהֲדַר כְּתִיב: ״וַיַּחְגּוֹר אוֹתָם אַבְנֵט״!",
             vilna_line: 25, en: "<b>Abaye said:</b> With regard to the <b>tunic and mitre everyone agrees that</b> Moses dressed <b>Aaron and afterward his sons, as both in</b> the portion of <b>the command</b> concerning the inauguration <b>and in</b> the portion of <b>the implementation,</b> mention of <b>Aaron precedes</b> mention of his sons. <b>When they disagree,</b> it is <b>with regard to the belt.</b> The Gemara elaborates. The <b>one who said:</b> Moses dressed <b>Aaron and afterward his sons</b> derives it from that <b>which is written: \"And he girded him with the belt\"</b> (Leviticus 8:7), <b>and then it is written: \"And he girded them with belts\"</b> (Leviticus 8:13). Moses first dressed Aaron in all of the garments, including the belt, and then Moses dressed Aaron's sons. <b>And</b> the <b>one who said:</b> Moses dressed <b>Aaron and his sons, simultaneously</b> derives it from that <b>which is</b> subsequently <b>written: \"And gird them</b> with belts, Aaron and his sons\" (Exodus 29:9), indicating that Moses girded them all with belts simultaneously. The Gemara asks: <b>And</b> according <b>to the one who says:</b> Moses dressed <b>Aaron and his sons simultaneously, isn't it written: He girded him with the belt, and then it is written: He girded them with belts,</b> clearly indicating that he dressed Aaron and then his sons?", en_lit: "Abaye said: tunic and mitre everyone agrees that Aaron and afterward his sons, as both in the command and in the implementation, Aaron precedes When they disagree, with regard to the belt. one who said: Aaron and afterward his sons which is written: “And he girded him with the belt” and then it is written: “And he girded them with belts” And one who said: Aaron and his sons, simultaneously which is written: “And gird them And to the one who says: Aaron and his sons simultaneously, isn’t it written: He girded him with the belt, and then it is written: He girded them with belts,",
-            sefaria_ref: "Yoma.5b.9", commentaries: { rashi: [], tosafot: [] } }
+            sefaria_ref: "Yoma.5b.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "yoma-005b-l34", kind: "gemara", he: "אָמַר",
+            vilna_line: 34, en: "", en_lit: "",
+            sefaria_ref: "Yoma.6a.1", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {

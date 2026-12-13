@@ -7,22 +7,17 @@
     "yoma-005b-s01",
     "yoma-005b-s02"
   ],
-  "firstReviewId": "rv3i-first-5b",
+  "firstReviewId": "mc1-5b-d1",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": "Hebrew and English letter for letter; segment placement only (segmentPlacement)",
-    "rashiTranslationsImmutable": "except linkedGemaraLineIds that follow a declared line id rename",
+    "rawSourceImmutable": "except the one catchword row named in catchwordRow",
+    "rashiTranslationsImmutable": true,
     "certificationRegistryRequired": true
   },
-  "segmentPlacement": {
-    "authorization": "ownerApprovedSegmentPlacement",
-    "approval": "D approved both placement fixes on a decision card in the project thread, 2026-12-10 12:10 UTC (Approve both placement fixes).",
-    "changes": [
-      "The segment that opens with amar Abaye begins in the middle of printed line 25, not on line 24: its printed line number changes from 24 to 25 and the display break after amar is removed."
-    ],
-    "lineIdRenames": {
-      "yoma-005b-l24": "yoma-005b-l25"
-    }
+  "catchwordRow": {
+    "vilnaLine": 34,
+    "authorization": "ownerApprovedCatchwordRow",
+    "approval": "Owner (D) wrote 'Approve and yes' in the project chat on 2026-12-13 00:49 UTC, answering the request of 00:22 UTC to approve or reject adding the catchword row on 5b."
   }
 }
