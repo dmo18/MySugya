@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-3a-c1",
+ "contextId": "isolated-agent-folder-mc1-3a-c1",
+ "daf": "3a",
+ "pageReading": "L1: end of Rav Ashi's statement from 2b: even for the view that Shemini is a festival by itself, that is only for paze\"r kashe\"v (Rashi 1-19: lottery, shehecheyanu, festival name, offering of one bull/one ram/seven lambs, song, blessing of the king). L1-4: but for tashlumin it is tashlumin of the first, proven from the Mishnah (detnan): one who did not celebrate on the first Yom Tov of the Chag celebrates the whole festival and the last Yom Tov of the Chag (Rashi 19-21: so it is subordinate to it). L4-5: anonymous Gemara: say Atzeret, which is separation of seven for one day. L5-7: Rabbi Abba: derive one bull and one ram from one bull and one ram, excluding Atzeret which is two rams (Rashi 21-25: Yom Kippur mussaf and eighth day of inauguration, Lev. 9). L7-9: Gemara: fine for the view that Yom Kippur has one ram, but for the view of two rams what can be said? L10-13: baraita (detanya): Rebbi - one ram, the one stated here is the one in Chumash HaPekudim; R. Eliezer b. R. Shimon - two rams, one here and one in Chumash HaPekudim (Rashi 26-29: communal ram of Acharei Mot; Pinchas mussaf). L13-16: Gemara: even per R. Eliezer b. R. Shimon, there one is the day's obligation and one mussafin, excluding Atzeret where both are the day's obligation (Rashi 29-35). L16-17: Gemara: say Rosh Hashana, separation of seven for one day. L17-19: Rabbi Abahu: derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana which are communal (Rashi 35-37). L19: Gemara: fine for the view that 'kach lecha' means from your own - sentence unfinished. L20: catchword 've'aseh'. Left open: the other view of 'kach lecha' is not reached on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "for a sin-offering and one ram for a burnt-offering,' the one stated in Pinchas for the mussaf offerings. There,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "קרבנו שוה לכל שאר ימות החג"
+   },
+   "problem": "The English of entries 6 and 29 is exchanged. Entry 6 (about the eighth day's offering not being equal to the other festival days) carries the English of entry 29 (the Acharei Mot verse, Pinchas, 'There'), and entry 29 carries the English of entry 6.",
+   "fix": "rashi[6]: 'its offering is not equal to all the other days of the festival,'; rashi[29]: 'for a sin-offering and one ram for a burnt-offering,' it is the one stated in Pinchas for the mussaf offerings. There,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P1 catchword)",
+   "quote": "'And make' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "המלך כדמפורש בתוספ'"
+   },
+   "problem": "The English of entries 17 and 38 is exchanged. Entry 17 says 'the king, as explained in the Tosefta [ch. 4] of Sukkah' but is given the catchword note; entry 38 is only the catchword 'ועשה' but is given the Tosefta sentence.",
+   "fix": "rashi[17]: 'the king, as explained in the Tosefta (chapter 4) of Sukkah,'; rashi[38]: \"'And make' - the printed catchword: the first word of Rashi on the next amud.\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi English says the opposite of the Hebrew",
+   "quote": "whose bulls and rams come from individual funds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דציבור נינהו"
+   },
+   "problem": "Rashi (and the Gemara) say the Atzeret and Rosh Hashana offerings are communal (of the tzibbur); the English says individual funds, the opposite.",
+   "fix": "to exclude Shavuot and Rosh Hashanah, which are communal."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: On this line, Shemini Atzeret is independent with regard to paze\"r kashe\"v, but with regard to tashlumin it is tashlumin of the first day of Sukkot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לענין תשלומין תשלומין"
+   },
+   "problem": "The lines state no halachic decision ('the halacha follows'). The topic is a qualification inside an analytical argument, and the field merely copies the takeaway with an invented ruling formula. Per P3 it must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the view of R. Eliezer b. R. Shimon in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "דתניא רבי אומר"
+   },
+   "problem": "R. Eliezer b. R. Shimon's view is cited from a baraita (detanya), not a Mishnah.",
+   "fix": "the view of R. Eliezer b. R. Shimon in a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לאפוקי עצרת דתרוייהו חובת"
+   },
+   "problem": "Nothing on the page says anything about later practice; the lines only give a distinction that keeps Shavuot excluded from the derivation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separation of eight for one day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ראש השנה דפרישת שבעה"
+   },
+   "problem": "The Gemara says separation of seven for one day (perishat shiv'a leyom echad), as topic 2 and the summary also say; this topic says eight throughout.",
+   "fix": "separation of seven for one day"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "because they are individual",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דציבור נינהו"
+   },
+   "problem": "Atzeret and Rosh Hashana are excluded because their offerings are communal, not individual; it is Yom Kippur and the inauguration whose bull and ram are the priest's own. The note also contradicts the rest of the topic.",
+   "fix": "a criterion that excludes both Atzeret and Rosh Hashana because they are communal."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הניחא למ\"ד קח לך משלך"
+   },
+   "problem": "'Hanicha leman de'amar' is the anonymous Gemara's remark on Rabbi Abahu's answer, not part of his own statement (compare the same formula on lines 7-9 after Rabbi Abba, and the topic's own prose: 'The Gemara then notes').",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "since all the watches take turns and rotate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שונות ומשלשות בהן"
+   },
+   "problem": "'Shonot umeshalshot' means they offer a second and a third time (each watch gets repeated turns at the festival bulls); 'take turns and rotate' is loose but does not change the point that there is no lottery.",
+   "fix": "since all the watches take a second and a third turn at them according to the order of their schedule,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not available in the packet).",
+  "The cited external references in Rashi (Sukkah 55a/55b, Tosefta Sukkah ch. 4, I Kings 8, Leviticus 9 and 23) were checked only as Rashi prints them, not against those works.",
+  "Whether the 2b attribution to Rav Ashi in the background item is right was checked only against the five context lines of 2b.",
+  "Sefaria English (segmentEn) and layout were read for same-screen agreement only; no finding filed there."
+ ]
+}
