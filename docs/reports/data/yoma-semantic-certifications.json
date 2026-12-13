@@ -54763,7 +54763,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "c64171b9e80ecba8a73cc50336fbd27c9178ca5c",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-5b-c3",
+     "summary": "Second source-first pass on the final 5b page under the measured process. Blind reviewer mc1-5b-c3 read the Hebrew first from a seeded packet of this exact page, caught 10 of 10 planted errors and confirmed no S1 or S2 against the page as it stands. A second blind reviewer (mc1-5b-c4) did the same with the same result."
+    },
+    "reviewId": "mc1-5b-c3",
+    "reviewedSemanticFingerprint": "a3ba8ab1dadda66dd63429cc112b7db10c21d267d2010f5b82dc4ca3535b093b",
+    "reviewedSourceFingerprint": "1acbe33a923c4e0963a9e7c00f3d6678c61685598ed7e0b661e845dc1ec04c38",
+    "reviewerContextId": "isolated-agent-folder-mc1-5b-c3",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "a3ba8ab1dadda66dd63429cc112b7db10c21d267d2010f5b82dc4ca3535b093b",
+   "sourceFingerprint": "1acbe33a923c4e0963a9e7c00f3d6678c61685598ed7e0b661e845dc1ec04c38",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-005b-s01"
   },
   "yoma-005b-s02": {
@@ -55016,7 +55030,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "c64171b9e80ecba8a73cc50336fbd27c9178ca5c",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-5b-c3",
+     "summary": "Second source-first pass on the final 5b page under the measured process. Blind reviewer mc1-5b-c3 read the Hebrew first from a seeded packet of this exact page, caught 10 of 10 planted errors and confirmed no S1 or S2 against the page as it stands. A second blind reviewer (mc1-5b-c4) did the same with the same result."
+    },
+    "reviewId": "mc1-5b-c3",
+    "reviewedSemanticFingerprint": "74e442a6ffcc0fe6ceb8dfba51fa32abdfd022b35706ec8495210c0866aa25f7",
+    "reviewedSourceFingerprint": "094bf0be3f67affa82a97a701da0a54fe5ab45f1d8038b0a4803a3785a3f4797",
+    "reviewerContextId": "isolated-agent-folder-mc1-5b-c3",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "74e442a6ffcc0fe6ceb8dfba51fa32abdfd022b35706ec8495210c0866aa25f7",
+   "sourceFingerprint": "094bf0be3f67affa82a97a701da0a54fe5ab45f1d8038b0a4803a3785a3f4797",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-005b-s02"
   },
   "yoma-006a-s01": {
