@@ -1,0 +1,4724 @@
+{
+ "module": "yoma",
+ "daf": "3a",
+ "candidateFingerprint": "d9dd9b8b17f8b1a85e9ceac0a6cee3daad329a60075b63ae2063e97547da229a",
+ "topics": [
+  {
+   "sugyaId": "yoma-003a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 4
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "2b",
+    "startVilnaLine": 28,
+    "endVilnaLine": 30,
+    "justification": "Line 1 of 3a (\"paze\"r kashe\"v aval le-inyan tashlumin\") is the tail of the sentence Rav Ashi begins on 2b lines 28-30 (\"Rav Ashi amar ... hanei milei le-inyan paze\"r\"); the speaker and the background prerequisite item rest on those lines and nothing else does."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1-4 and Rashi 1-21; the six expansions and the Mishnah wording match the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Both steps name Rav Ashi; 2b line 28 opens \"Rav Ashi amar\" and the clause runs unbroken onto 3a line 1."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step speakers and the prerequisite item agree on Rav Ashi; the six expansions are credited to Rashi everywhere."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "ahaMoment, memoryAnchor, misconception and quiz answers all give the same two-part statement as the steps."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The tashlumin statement and its Mishnah end on line 4 before \"ve-eima Atzeret\"; resolution claims no more than that."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 3b (kach lecha, R. Yoshiya, R. Yonatan) appears in this topic."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each sentence was matched to line 1-4 or Rashi 1-21; \"festival by itself\" stands on Rashi's \"regel le-atzmo\" and the 2b background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz 1 answer lists Rashi 1-19; quiz 2 answer repeats lines 1-4."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, fitting a contrast statement without a ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "oneLine, shortSummary and whats compared with lines 1-4: same content, no extra claim."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "coreTension cites Rashi 20 \"tafel dideih\", which is on the page; other learning fields restate lines 1-4."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The one misconception is answered by step-02 (tashlumin), as declared."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entry is an id only (s02 on this amud) with no description."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "No visualizable elements in this topic."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "step-01 and quiz 1 point to l01a line 1 (the acronym); step-02 and quiz 2 to l01b line 1 (tashlumin). Both land on the right words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara support is in lines 1-4; the only outside reliance is the 2b speaker and background item, which the rules allow."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Acronym for the matters in which Shemini Atzeret is a festival by itself. Rashi expands it: payis (a fresh lottery for its bull), zeman (shehecheyanu), regel (the name Sukkot does not apply), korban (one bull, one ram, seven lambs), shir (its own song), berakha (the blessing for the king).",
+     "claims": [
+      {
+       "claim": "The term heads the amud and is set against tashlumin, so it names the matters where the day stands alone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב אבל לענין"
+       }
+      },
+      {
+       "claim": "Rashi: payis, the eighth-day bull gets a lottery from the outset",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אבל פר של שמיני בתחילה מפיסין עליו"
+       }
+      },
+      {
+       "claim": "Rashi: zeman is the shehecheyanu blessing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זמן לעצמו. לברך שהחיינו"
+       }
+      },
+      {
+       "claim": "Rashi: regel, the name Chag HaSukkot is not on it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "רגל לעצמו. שאין שם חג הסוכות עליו"
+       }
+      },
+      {
+       "claim": "Rashi: korban, one bull, one ram, seven lambs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וכאן פר אחד איל אחד ושבעה כבשים"
+       }
+      },
+      {
+       "claim": "Rashi: shir, a song of its own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שיר לעצמו. שאין שירו שוה"
+       }
+      },
+      {
+       "claim": "Rashi: berakha, the blessing recited for the king",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ברכה שהיו מברכין לתפלת חיי המלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פָּזֵ״ר קֶשֶׁ״ב",
+     "claims": [
+      {
+       "claim": "The pointed headword as it stands in the opening segment",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l01a",
+        "quote": "פָּזֵ״ר קֶשֶׁ״ב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Paze\"r Kashe\"v",
+     "claims": [
+      {
+       "claim": "Transliterates the two acronym words of line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pointed text reads qof with segol (keshe\"v); \"Kashe\"v\" is a spelling variant of an acronym, no change of sense (P6, not a finding)."
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Making up a missed celebration. The Mishnah on this amud: one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag; so for tashlumin Shemini Atzeret is tashlumin of the first.",
+     "claims": [
+      {
+       "claim": "The term is used of the make-up relation to the first day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Introduced as a Mishnah (tenan): one who did not celebrate on the first Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג"
+       }
+      },
+      {
+       "claim": "He celebrates through the whole festival and the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "תַּשְׁלוּמִין",
+     "claims": [
+      {
+       "claim": "Pointed headword in the second segment of line 1",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l01b",
+        "quote": "לְעִנְיַן תַּשְׁלוּמִין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Tashlumin",
+     "claims": [
+      {
+       "claim": "Transliterates the word doubled on line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "תשלומין תשלומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The day's own obligation. The Gemara says that on Yom Kippur, per R. Eliezer b. R. Shimon, one ram is for the day's obligation and one for the mussafin, while on Atzeret both rams are the day's obligation. Rashi: the Acharei Mot ram is not called mussaf, and 'besides the morning olah' is not written of it.",
+     "claims": [
+      {
+       "claim": "Per R. Eliezer b. R. Shimon, one Yom Kippur ram is the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון התם חד לחובת היום"
+       }
+      },
+      {
+       "claim": "The second ram is for the mussafin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "וחד למוספין"
+       }
+      },
+      {
+       "claim": "On Atzeret both are the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: the Acharei Mot ram is the day's obligation and is not called mussaf",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ההוא דאחרי מות חובת היום ואינו קרוי מוסף"
+       }
+      },
+      {
+       "claim": "Rashi: \"besides the morning olah\" is not written there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ולא כתיב התם מלבד עולת הבקר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "חוֹבַת הַיּוֹם",
+     "claims": [
+      {
+       "claim": "Pointed headword in the answer segment (construct form, with prefix)",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l13",
+        "quote": "דְּתַרְוַיְיהוּ חוֹבַת הַיּוֹם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Chovat HaYom",
+     "claims": [
+      {
+       "claim": "Transliterates the phrase of lines 15-16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "חובת היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Shavuot. On this amud it is proposed as a day of separation of seven for one day and excluded by Rabbi Abba (it has two rams; the Gemara adds that both are the day's obligation) and by Rabbi Abahu (its offerings are communal).",
+     "claims": [
+      {
+       "claim": "Atzeret proposed as separation of seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואימא עצרת דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Rabbi Abba excludes it for its two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "The Gemara adds that both rams are the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עצרת דתרוייהו חובת היום נינהו"
+       }
+      },
+      {
+       "claim": "Rabbi Abahu excludes it as communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "That Atzeret here is Shavuot: Rashi ties its rams to the Two Loaves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לחובת שתי הלחם כתיב (שם כג) והקרבתם על הלחם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "עֲצֶרֶת",
+     "claims": [
+      {
+       "claim": "Pointed headword where the day is first proposed",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l04",
+        "quote": "וְאֵימָא עֲצֶרֶת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "Atzeret",
+     "claims": [
+      {
+       "claim": "Transliterates the word closing line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא עצרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens by completing a limit on Shemini Atzeret's independence: it is independent only with regard to paze\"r kashe\"v (which Rashi expands as lottery, time, festival, offering, song and blessing), but with regard to tashlumin it is tashlumin of the first, as the Mishnah teaches that one who did not celebrate on the first Yom Tov of the Chag may celebrate throughout the festival and on its last Yom Tov. The Gemara then proposes other days that are also separation of seven for one day. Against Atzeret (Shavuot), Rabbi Abba answers that we derive one bull and one ram from one bull and one ram, excluding Atzeret, which has two rams. For the view in a baraita (R. Eliezer b. R. Shimon, against Rebbi) that Yom Kippur has two rams, the Gemara answers that on Yom Kippur one ram is for the day's obligation and one for the mussafin, while Atzeret's two rams are both the day's obligation. Against Rosh Hashana, Rabbi Abahu answers that we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, whose offerings are communal. The amud ends mid-sentence, having just said that this works well for the view that 'kach lecha' means from your own; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Opens by finishing the limit: only paze\"r kashe\"v, but not tashlumin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב אבל לענין תשלומין"
+       }
+      },
+      {
+       "claim": "Rashi expands the acronym, starting with the lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לענין פז\"ר קש\"ב. פייס לעצמו"
+       }
+      },
+      {
+       "claim": "For tashlumin it is tashlumin of the first, from the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין דראשון הוא דהא תנן"
+       }
+      },
+      {
+       "claim": "The Mishnah: missed the first Yom Tov, celebrates all festival and its last Yom Tov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      },
+      {
+       "claim": "Other days proposed as separation of seven for one day (Atzeret)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואימא עצרת דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Rabbi Abba: one bull and one ram from one bull and one ram, Atzeret has two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד לאפוקי עצרת דשני אילים"
+       }
+      },
+      {
+       "claim": "Baraita: R. Eliezer b. R. Shimon says two rams, against Rebbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "דתניא רבי אומר איל אחד הוא האמור כאן הוא האמור בחומש הפקודים ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "Answer: one for the day's obligation, one for mussafin; Atzeret both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      },
+      {
+       "claim": "Rosh Hashana proposed; Rabbi Abahu: his own bull and ram, the others communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         19
+        ],
+        "quote": "ואימא ראש השנה דפרישת שבעה ליום אחד הוא א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Ends mid-sentence after \"works well for the view kach lecha means your own\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך ועשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Only for paze\"r kashe\"v",
+     "claims": [
+      {
+       "claim": "The acronym is the scope of the independence; \"but\" follows at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קש\"ב אבל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Paze\"r kashe\"v; expansion per Rashi",
+     "claims": [
+      {
+       "claim": "Line 1 carries the acronym",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "The expansion is Rashi's, six \"its own\" headings ending with blessing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ברכה לעצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi",
+     "claims": [
+      {
+       "claim": "The statement that ends on line 1 is opened by Rav Ashi on 2b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "רב אשי אמר"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Speaker rests on 2b line 28 as the brief allows for a topic starting at line 1."
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The statement continued from the previous amud ends: paze\"r kashe\"v. Rashi expands the acronym: payis, a fresh lottery for the eighth-day bull rather than the rotation of the watches; zeman, shehecheyanu; regel, the name Sukkot does not apply to it; korban, one bull, one ram and seven lambs, unlike the other days; shir, its own song, not specified; berakha, the blessing for the king (I Kings 8).",
+     "claims": [
+      {
+       "claim": "Rashi's lemma shows line 1 finishes a phrase begun earlier (\"le-inyan\")",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לענין פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "Payis: no lottery for the festival bulls among the watches, which rotate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שאין פייס בפרי החג אצל המשמרות שכל המשמרות שונות ומשלשות"
+       }
+      },
+      {
+       "claim": "but the eighth-day bull is drawn by lot from the start",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "פר של שמיני בתחילה מפיסין עליו"
+       }
+      },
+      {
+       "claim": "Zeman: shehecheyanu",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לברך שהחיינו"
+       }
+      },
+      {
+       "claim": "Regel: the name Sukkot is not on it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שאין שם חג הסוכות עליו"
+       }
+      },
+      {
+       "claim": "Korban: unlike the other days, one bull, one ram, seven lambs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         9
+        ],
+        "quote": "שאין קרבנו שוה לכל שאר ימות החג שכולם פרים מרובים ואילים שנים וי\"ד כבשים וכאן פר אחד איל אחד ושבעה כבשים"
+       }
+      },
+      {
+       "claim": "Shir: its own song, not specified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ולא פירשו לנו איזהו שירו"
+       }
+      },
+      {
+       "claim": "Berakha: blessing for the king, I Kings 8",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ביום השמיני שלח את העם ויברכו את המלך (מ\"א ח)"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 closes a \"these words apply only to\" clause, restricting where the day counts as its own festival, which is what a qualification does."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "But for tashlumin",
+     "claims": [
+      {
+       "claim": "The turn \"but, as to tashlumin\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל לענין תשלומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Tashlumin: still counted as Sukkot",
+     "claims": [
+      {
+       "claim": "Tashlumin belongs to the first day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "The Mishnah names it the last Yom Tov \"of the Chag\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Ashi",
+     "claims": [
+      {
+       "claim": "Still inside Rav Ashi's statement, whose \"even for the view\" clause runs onto 3a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רב אשי אמר מי איכא מידי דעיקר רגל לא בעי פרישה טפל דידיה בעי פרישה ואפילו למאן דאמר"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Speaker rests on 2b lines 28-29; nothing on 3a names him."
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "But with regard to tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "As to tashlumin it is tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Proof introduced as a Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דהא תנן"
+       }
+      },
+      {
+       "claim": "One who did not celebrate on the first Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מי שלא חג ביום טוב הראשון של חג"
+       }
+      },
+      {
+       "claim": "celebrates the whole festival and the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step states the tashlumin rule and backs it with \"de-ha tenan\", a Mishnah brought as evidence, so proof fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Four lines with one contrast and one cited Mishnah, but the acronym is only intelligible through nineteen lines of Rashi, which suits intermediate."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What does the Mishnah about one who did not celebrate on the first Yom Tov of the Chag show about Shemini Atzeret?",
+     "claims": [
+      {
+       "claim": "The Mishnah asked about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנן מי שלא חג ביום טוב הראשון של חג"
+       }
+      },
+      {
+       "claim": "What it shows: the last Yom Tov is still a day for the first day's celebration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין דראשון הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Shemini Atzeret's independence applies only to paze\"r kashe\"v; for tashlumin it is tashlumin of the first, as the Mishnah shows.",
+     "claims": [
+      {
+       "claim": "Independence only for the acronym matters, then \"but\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב אבל"
+       }
+      },
+      {
+       "claim": "For tashlumin, tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Shown from the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Line 1 completes a statement begun on the previous amud: paze\"r kashe\"v, an acronym Rashi expands as matters in which Shemini Atzeret has its own lottery, time (shehecheyanu), festival, offering, song and blessing. With regard to tashlumin, however, it is tashlumin of the first, as the Mishnah teaches that one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "Line 1 completes an earlier statement: Rashi's lemma supplies its opening word",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לענין פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "Own lottery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פייס לעצמו"
+       }
+      },
+      {
+       "claim": "Own time (shehecheyanu) and own festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זמן לעצמו. לברך שהחיינו: רגל לעצמו"
+       }
+      },
+      {
+       "claim": "Own offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "קרבן לעצמו"
+       }
+      },
+      {
+       "claim": "Own song",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שיר לעצמו"
+       }
+      },
+      {
+       "claim": "Own blessing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ברכה לעצמו. ברכה שהיו מברכין"
+       }
+      },
+      {
+       "claim": "For tashlumin, tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "The Mishnah quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Paze\"r Kashe\"v: the limit of Shemini Atzeret's independence",
+     "claims": [
+      {
+       "claim": "The acronym",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "Its limit: tashlumin is excepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל לענין תשלומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Paze\"r kashe\"v, per Rashi: payis (a fresh lottery is held for the eighth-day bull), zeman (shehecheyanu), regel (the name Sukkot does not apply to it), korban (one bull, one ram and seven lambs, unlike the other days), shir (its own song, which Rashi says was not specified), berakha (the blessing for the king, from 'on the eighth day he sent the people away and they blessed the king'). Yet for tashlumin, the Gemara says it is tashlumin of the first, citing the Mishnah that one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the festival and on the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "Payis: fresh lottery for the eighth-day bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אבל פר של שמיני בתחילה מפיסין עליו"
+       }
+      },
+      {
+       "claim": "Zeman: shehecheyanu",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זמן לעצמו. לברך שהחיינו"
+       }
+      },
+      {
+       "claim": "Regel: name Sukkot does not apply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שאין שם חג הסוכות עליו"
+       }
+      },
+      {
+       "claim": "Korban: one bull, one ram, seven lambs, unlike the other days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         9
+        ],
+        "quote": "קרבנו שוה לכל שאר ימות החג שכולם פרים מרובים ואילים שנים וי\"ד כבשים וכאן פר אחד איל אחד ושבעה כבשים"
+       }
+      },
+      {
+       "claim": "Shir: own song, which Rashi says was not specified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ושל שמיני עצרת אינו מעין אסיף ולא פירשו לנו איזהו שירו"
+       }
+      },
+      {
+       "claim": "Berakha: for the king, from the verse of the eighth day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         19
+        ],
+        "quote": "ברכה שהיו מברכין לתפלת חיי המלך כדמפורש בתוספ' [פ\"ד] דסוכה על שם ביום השמיני שלח את העם ויברכו את המלך"
+       }
+      },
+      {
+       "claim": "Yet for tashlumin it is tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Citing the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same day is its own festival for the six paze\"r kashe\"v matters (per Rashi: lottery, time, festival, offering, song, blessing), yet the Mishnah counts it as the last Yom Tov of the Chag on which one who did not celebrate on the first Yom Tov may still celebrate.",
+     "claims": [
+      {
+       "claim": "Own festival for the six matters, first of the six headings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פייס לעצמו"
+       }
+      },
+      {
+       "claim": "and the last of the six",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ברכה לעצמו"
+       }
+      },
+      {
+       "claim": "Yet the Mishnah calls it the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ויום טוב האחרון של חג"
+       }
+      },
+      {
+       "claim": "on which one who missed the first Yom Tov still celebrates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מי שלא חג ביום טוב הראשון של חג חוגג והולך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The independence is limited to paze\"r kashe\"v (expanded by Rashi as lottery, time, festival, offering, song and blessing). For tashlumin, the Mishnah is cited: one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "Independence stops at the acronym",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב אבל"
+       }
+      },
+      {
+       "claim": "Rashi's expansion: lottery, time, festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו: זמן לעצמו. לברך שהחיינו: רגל לעצמו"
+       }
+      },
+      {
+       "claim": "offering, song",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ושבעה כבשים: שיר לעצמו"
+       }
+      },
+      {
+       "claim": "For tashlumin the Mishnah is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Shemini Atzeret is treated as its own festival in the paze\"r kashe\"v matters, yet for tashlumin it is tashlumin of the first; Rashi calls it subordinate (tafel) to the first in this respect.",
+     "claims": [
+      {
+       "claim": "Treated as its own festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "רגל לעצמו"
+       }
+      },
+      {
+       "claim": "Yet for tashlumin it is tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Rashi: this shows it is tafel to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         21
+        ],
+        "quote": "תשלומין דראשון הוא. אלמא טפל דידיה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If Shemini Atzeret is a festival by itself with regard to paze\"r kashe\"v, what shows that it still counts with Sukkot for tashlumin?",
+     "claims": [
+      {
+       "claim": "A festival by itself in the acronym matters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "רגל לעצמו. שאין שם חג"
+       }
+      },
+      {
+       "claim": "What shows it counts with Sukkot for tashlumin: the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "One may think that if Shemini Atzeret is a festival by itself, it has no tie to Sukkot at all. The line limits its independence to paze\"r kashe\"v and says that for tashlumin it is tashlumin of the first.",
+     "claims": [
+      {
+       "claim": "The mistaken premise builds on \"the name Sukkot is not on it\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שאין שם חג הסוכות עליו"
+       }
+      },
+      {
+       "claim": "The line confines independence and turns with \"but\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קש\"ב אבל לענין תשלומין"
+       }
+      },
+      {
+       "claim": "For tashlumin, of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין דראשון הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Paze\"r kashe\"v: its own. Tashlumin: of the first, because the Mishnah lets one who missed the first Yom Tov celebrate until the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "Paze\"r kashe\"v: \"its own\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שיר לעצמו"
+       }
+      },
+      {
+       "claim": "Tashlumin: of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "תשלומין דראשון"
+       }
+      },
+      {
+       "claim": "The Mishnah: celebrate through the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The move sorts one day under two headings (own festival for six matters, attached to the first day for tashlumin) with no verse derivation, so conceptual fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The statement limits Shemini Atzeret's independence to the paze\"r kashe\"v matters and contrasts tashlumin.",
+     "claims": [
+      {
+       "claim": "Limit to the acronym matters",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "Contrast with tashlumin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל לענין תשלומין תשלומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The two statements are kept apart: independence for paze\"r kashe\"v, and tashlumin of the first for compensation, proven from the Mishnah that includes the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "Two statements held side by side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "פז\"ר קש\"ב אבל לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "Proven from the Mishnah, which includes the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this line, Shemini Atzeret is independent with regard to paze\"r kashe\"v, but with regard to tashlumin it is tashlumin of the first day of Sukkot.",
+     "claims": [
+      {
+       "claim": "Independent as to the acronym matters",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לענין פז\"ר קש\"ב. פייס לעצמו"
+       }
+      },
+      {
+       "claim": "As to tashlumin, tashlumin of the first (day)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אבל לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "\"The first\" is the first Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ביום טוב הראשון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "What the lines yield is a distinction between two aspects of one day, not a ruling or a derivation rule, so a conceptual takeaway fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The line limits its independence to paze\"r kashe\"v. For tashlumin it is tashlumin of the first, as the Mishnah counts the last Yom Tov of the Chag among the days on which a missed celebration may still be made up.",
+     "claims": [
+      {
+       "claim": "Independence limited to the acronym",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב אבל"
+       }
+      },
+      {
+       "claim": "For tashlumin, tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "The Mishnah counts the last Yom Tov among the make-up days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The six points of independence mean Shemini Atzeret has no relationship to Sukkot.",
+     "claims": [
+      {
+       "claim": "The error overreads the six \"its own\" points, e.g. its own offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "קרבן לעצמו. שאין קרבנו שוה"
+       }
+      },
+      {
+       "claim": "Rashi on the tashlumin clause shows the tie: tafel to it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אלמא טפל דידיה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background only (2b): the statement completed on line 1 is Rav Ashi's, made on the previous amud about the view that Shemini is a festival by itself.",
+     "claims": [
+      {
+       "claim": "The statement is Rav Ashi's on 2b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "רב אשי אמר מי איכא מידי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "about the view that Shemini is a festival by itself, running into \"paze\"r\"",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ואפילו למאן דאמר שמיני רגל בפני עצמו הוא הני מילי לענין פז\"ר"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Payis (a fresh lottery for the eighth-day bull), zeman (shehecheyanu), regel (the name Sukkot does not apply), korban (one bull, one ram and seven lambs), shir (its own song), berakha (the blessing for the king).",
+     "claims": [
+      {
+       "claim": "Payis, fresh lottery for the eighth-day bull",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "פר של שמיני בתחילה מפיסין עליו"
+       }
+      },
+      {
+       "claim": "Zeman, shehecheyanu",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "זמן לעצמו. לברך שהחיינו"
+       }
+      },
+      {
+       "claim": "Regel, the name Sukkot does not apply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "רגל לעצמו. שאין שם חג הסוכות עליו"
+       }
+      },
+      {
+       "claim": "Korban, one bull, one ram, seven lambs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "פר אחד איל אחד ושבעה כבשים"
+       }
+      },
+      {
+       "claim": "Shir, its own song",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שיר לעצמו. שאין שירו שוה לכל שאר שירות ימי החג"
+       }
+      },
+      {
+       "claim": "Berakha, the blessing for the king",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "לתפלת חיי המלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, what does the acronym paze\"r kashe\"v stand for?",
+     "claims": [
+      {
+       "claim": "The acronym asked about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "פז\"ר קש\"ב"
+       }
+      },
+      {
+       "claim": "Rashi is the one who spells it out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לענין פז\"ר קש\"ב. פייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "For tashlumin: it is tashlumin of the first, as the Mishnah teaches that one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag.",
+     "claims": [
+      {
+       "claim": "For tashlumin, tashlumin of the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לענין תשלומין תשלומין דראשון הוא"
+       }
+      },
+      {
+       "claim": "As the Mishnah teaches",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "דהא תנן מי שלא חג ביום טוב הראשון של חג חוגג והולך כל הרגל כולו ויום טוב האחרון של חג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In what way does Shemini Atzeret still count as part of Sukkot, despite all six points of independence?",
+     "claims": [
+      {
+       "claim": "Still part of Sukkot: the Mishnah calls it the last Yom Tov of the Chag",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ויום טוב האחרון של חג"
+       }
+      },
+      {
+       "claim": "Despite the points of independence (own festival)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "רגל לעצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-003a-s02",
+   "lineRange": {
+    "startVilnaLine": 4,
+    "endVilnaLine": 16
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the one-ram and two-ram numbers, the names in the baraita and the direction of each exclusion against lines 4-16."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rabbi Abba (line 5), Rebbi and R. Eliezer b. R. Shimon (lines 10-12) and the anonymous Gemara steps match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives the two-ram view to Rebbi or the answer of lines 13-16 to Rabbi Abba."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway, ahaMoment, misconception correction and quiz 2 all carry the lines 14-16 answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says Shavuot remains excluded, which lines 15-16 state before the page moves to Rosh Hashana."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No 3b material; Rabbi Abahu's ownership answer (lines 17-19) is not drawn into this topic."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Verse identifications (Acharei Mot, Pinchas, inauguration) are each marked as Rashi and found in Rashi 22-34."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz 1 matches lines 6-7 and Rashi 22-24; quiz 2 matches lines 14-16."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the topic is analytical."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "oneLine, shortSummary and whats follow lines 4-16 in order with no added reason."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "memoryAnchor's \"bull count not stated here\" is accurate: line 7 and Rashi 34 give only the rams."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Misconception is the Gemara's own worry at lines 8-9; correction is lines 13-16 (step-04)."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related entry is an id only (s03 on this amud)."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The single element restates lines 12-16."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step refs: line 4 (ve-eima), line 6 (danin), line 7 (hanicha), line 13 (afilu); quiz refs lines 6 and 13. Each line carries the words claimed."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Lines 4 and 16 are shared edge lines and hold this topic's first and last words; Rashi quoted is 21-35, shown under l04, l07, l13."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Shavuot as candidate",
+     "claims": [
+      {
+       "claim": "Atzeret put forward with \"and say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא עצרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Shavuot as candidate",
+     "claims": [
+      {
+       "claim": "Line 4 ends with the proposal of Atzeret",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "של חג ואימא עצרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Anonymous \"and say\", no named sage until line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואימא עצרת דפרישת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "And say that the separation applies to Atzeret (Shavuot), since it too is separation of seven for one day.",
+     "claims": [
+      {
+       "claim": "And say Atzeret",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא עצרת"
+       }
+      },
+      {
+       "claim": "since it is separation of seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Atzeret is Shavuot: its rams come with the bread (Two Loaves)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לחובת שתי הלחם כתיב (שם כג) והקרבתם על הלחם וגו' ואילים שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Ve-eima Atzeret\" offers another day as the possible target of the derivation, which is a proposal rather than an objection to a stated answer."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba: offering count",
+     "claims": [
+      {
+       "claim": "Named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ר אבא"
+       }
+      },
+      {
+       "claim": "He answers by the count of animals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואיל אחד לאפוקי עצרת דשני אילים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Abba: one bull and one ram, excluding Atzeret with two rams",
+     "claims": [
+      {
+       "claim": "Line 6: one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "excluding Atzeret with two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת דשני אילים נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba",
+     "claims": [
+      {
+       "claim": "Named in the pointed text as Rabbi Abba",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l04",
+        "quote": "אָמַר רַבִּי אַבָּא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "We derive one bull and one ram from one bull and one ram, to the exclusion of Atzeret (Shavuot), which is two rams. Rashi: the Yom Kippur mussaf service is one bull and one ram, and the eighth day of the inauguration is one bull and one ram.",
+     "claims": [
+      {
+       "claim": "Derive one bull and one ram from one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "to the exclusion of Atzeret, which is two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: the Yom Kippur mussaf service is one bull and one ram",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עבודת מוסף יום הכפורים פר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Rashi: the eighth day of the inauguration is one bull and one ram",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ועבודת שמיני למלואים פר אחד ואיל אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Abba's statement answers the Atzeret proposal and the page upholds it after the baraita challenge, so resolution fits these lines."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "What if Yom Kippur has two rams?",
+     "claims": [
+      {
+       "claim": "The view that it is two rams: what can be said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "למ\"ד שני אילים נינהו מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Challenge: R. Eliezer b. R. Shimon",
+     "claims": [
+      {
+       "claim": "Challenge opens with \"hanicha\" at the end of line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "הניחא למאן דאמר"
+       }
+      },
+      {
+       "claim": "It rests on R. Eliezer b. R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Anonymous Gemara voice asking \"what is there to say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "This works well for the view that Yom Kippur has one ram; for the view that there are two rams, what is there to say? As taught in a baraita: Rebbi says the one ram stated here is the one stated in Chumash HaPekudim; R. Eliezer b. R. Shimon says there are two rams, one stated here and one in Chumash HaPekudim. Rashi identifies the one stated here as the communal ram in Acharei Mot ('from the congregation of the children of Israel ... one ram for an olah') and the other as the mussaf in Pinchas.",
+     "claims": [
+      {
+       "claim": "Works well for the view that Yom Kippur is one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "הניחא למאן דאמר יום הכפורים איל אחד הוא"
+       }
+      },
+      {
+       "claim": "For the view of two rams, what is there to say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא למ\"ד שני אילים נינהו מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Baraita, Rebbi: one ram, stated here and in Chumash HaPekudim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "דתניא רבי אומר איל אחד הוא האמור כאן הוא האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "R. Eliezer b. R. Shimon: two rams, one here and one in Chumash HaPekudim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם אחד האמור כאן ואחד האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "Rashi: \"here\" is the communal ram of Acharei Mot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "שהיה קרבן ציבור ביוה\"כ הוא האמור כאן באחרי מות"
+       }
+      },
+      {
+       "claim": "with the verse \"from the congregation ... one ram for an olah\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ומאת עדת בני ישראל יקח שני שעירי עזים לחטאת ואיל אחד לעולה"
+       }
+      },
+      {
+       "claim": "Rashi: the other mention is in Pinchas, for mussafin",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא האמור בפינחס למוספין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Hanicha ... ela ... mai ika lemeimar\" sets Rabbi Abba's answer against a tannaitic view that undoes its premise, which is a challenge."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Different functions",
+     "claims": [
+      {
+       "claim": "One ram for one purpose, one for another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "חד לחובת היום וחד למוספין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Resolution: different functions",
+     "claims": [
+      {
+       "claim": "Line 13 ends with the opening word of the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא"
+       }
+      },
+      {
+       "claim": "The two functions; Atzeret's rams share one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "וחד למוספין לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Unattributed \"even if you say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Even per R. Eliezer b. R. Shimon: there, one ram is for the day's obligation and one for the mussafin. This excludes Atzeret, where both rams are the day's obligation.",
+     "claims": [
+      {
+       "claim": "Even per R. Eliezer b. R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון"
+       }
+      },
+      {
+       "claim": "There, one for the day's obligation and one for mussafin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "Excludes Atzeret, both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Afilu teima\" removes the difficulty from the two-ram view and nothing on the page reopens it, so resolution fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic stacks a derivation, a tannaitic dispute about two verses and a functional distinction that needs Rashi's verse work, which justifies advanced."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If Yom Kippur also has two rams, how is it still different from Shavuot?",
+     "claims": [
+      {
+       "claim": "Premise: Yom Kippur too has two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "למ\"ד שני אילים נינהו"
+       }
+      },
+      {
+       "claim": "The difference from Shavuot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "חד לחובת היום וחד למוספין לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba excludes Shavuot because it has two rams, not one bull and one ram; even for the view that Yom Kippur has two rams, one is the day's obligation and one the mussaf, while Shavuot's two are both the day's obligation.",
+     "claims": [
+      {
+       "claim": "Rabbi Abba excludes Shavuot for two rams against one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מפר אחד ואיל אחד לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "Even on the two-ram view: one the day's obligation, one mussaf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "Shavuot's two are both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba excludes Shavuot: we derive one bull and one ram from one bull and one ram, and Shavuot has two rams. The Gemara asks about the view that Yom Kippur has two rams, citing a baraita in which Rebbi says the ram stated here is the one stated in Chumash HaPekudim, while R. Eliezer b. R. Shimon says there are two (Rashi: the communal ram in Acharei Mot and the Pinchas mussaf). It answers that even per R. Eliezer b. R. Shimon, one ram is for the day's obligation and one for the mussafin, while Shavuot's two are both the day's obligation.",
+     "claims": [
+      {
+       "claim": "Rabbi Abba's exclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "The Gemara asks from the two-ram view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא למ\"ד שני אילים נינהו מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Baraita, Rebbi: the ram here is the one in Chumash HaPekudim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "דתניא רבי אומר איל אחד הוא האמור כאן הוא האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "R. Eliezer b. R. Shimon: two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "Rashi: the Acharei Mot one is communal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "קרבן ציבור ביוה\"כ הוא האמור כאן באחרי מות"
+       }
+      },
+      {
+       "claim": "Rashi: Acharei Mot one is the day's obligation, not called mussaf (so the Pinchas one is the mussaf)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "האמור בפינחס למוספין: התם חד לחובת היום. ההוא דאחרי מות חובת היום ואינו קרוי מוסף"
+       }
+      },
+      {
+       "claim": "Answer: one for the day, one for mussafin; Shavuot both the day's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         16
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון התם חד לחובת היום וחד למוספין לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Excluding Shavuot via the bull-and-ram comparison",
+     "claims": [
+      {
+       "claim": "Shavuot is what gets excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת"
+       }
+      },
+      {
+       "claim": "by comparing bull and ram with bull and ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Shavuot (Atzeret) is proposed because it too is separation of seven for one day. Rabbi Abba: we derive one bull and one ram from one bull and one ram (Rashi: Yom Kippur's mussaf service from the eighth day of the inauguration), excluding Shavuot, which has two rams. For the view of R. Eliezer b. R. Shimon that Yom Kippur has two rams, the Gemara answers that one is for the day's obligation and one for the mussafin, which excludes Shavuot, where both rams are the day's obligation.",
+     "claims": [
+      {
+       "claim": "Proposed as separation of seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואימא עצרת דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Rabbi Abba's derivation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur mussaf service from the inauguration's eighth day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "עבודת מוסף יום הכפורים פר אחד ואיל אחד ועבודת שמיני למלואים פר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Shavuot has two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "R. Eliezer b. R. Shimon: Yom Kippur has two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "One for the day's obligation, one for mussafin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "Shavuot excluded, both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The answer to the two-ram view does not deny the two rams: it points out that on Yom Kippur only one of them is the day's obligation, while on Shavuot both are.",
+     "claims": [
+      {
+       "claim": "The answer grants the two rams (\"even if you say\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון"
+       }
+      },
+      {
+       "claim": "Only one of Yom Kippur's is the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "On Shavuot both are",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abba matches one bull and one ram to one bull and one ram. When the Gemara raises the view of R. Eliezer b. R. Shimon in the baraita that Yom Kippur has two rams, it answers by the purpose of each ram: one for the day's obligation, one for the mussafin.",
+     "claims": [
+      {
+       "claim": "Rabbi Abba matches one bull and one ram to one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "The baraita view of R. Eliezer b. R. Shimon is raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "דתניא רבי אומר איל אחד הוא האמור כאן הוא האמור בחומש הפקודים ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "Answer by each ram's purpose",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Shavuot is proposed because it is separation of seven for one day. Rabbi Abba excludes it by its two rams, but one view holds that Yom Kippur also has two rams.",
+     "claims": [
+      {
+       "claim": "Shavuot proposed for the same seven-for-one pattern",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "עצרת דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Rabbi Abba excludes it by its two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "but one view gives Yom Kippur two rams as well",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא למ\"ד שני אילים נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Shavuot is also separation of seven for one day. What excludes it from the derivation?",
+     "claims": [
+      {
+       "claim": "Shavuot is also seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "What excludes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת דשני אילים נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "One may think R. Eliezer b. R. Shimon's view of two rams on Yom Kippur undoes Rabbi Abba's answer. The Gemara answers that even on that view one ram is the day's obligation and one the mussaf, unlike Shavuot.",
+     "claims": [
+      {
+       "claim": "The two-ram view seems to leave Rabbi Abba without an answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Even on that view: one the day's obligation, one mussaf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         15
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "unlike Shavuot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Per Rashi, Yom Kippur: one bull and one ram; inauguration: one bull and one ram. Shavuot: two rams (bull count not stated here). Even if Yom Kippur has two rams (R. Eliezer b. R. Shimon), those two rams serve different obligations; Shavuot's two rams serve the same obligation.",
+     "claims": [
+      {
+       "claim": "Per Rashi, Yom Kippur (mussaf service): one bull and one ram",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "מוסף יום הכפורים פר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Per Rashi, inauguration: one bull and one ram, with the verse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "שמיני למלואים פר אחד ואיל אחד דכתיב (ויקרא ט) קח לך עגל בן בקר לחטאת"
+       }
+      },
+      {
+       "claim": "Shavuot: two rams, and only rams are counted on the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "R. Eliezer b. R. Shimon: two rams on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "שמעון אומר שני אילים הם אחד האמור כאן ואחד האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "Different obligations there, the same obligation on Shavuot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "חד לחובת היום וחד למוספין לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Same shortening of Rashi's \"mussaf service of Yom Kippur\" as in quizSeeds[0].answer."
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "hermeneutical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines choose which day a derivation (\"danin ... mi-\") may be drawn to by comparing the offerings Scripture prescribes, a hermeneutical operation."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The Gemara extends the matching criteria from quantity to function.",
+     "claims": [
+      {
+       "claim": "First criterion is quantity: one ram against two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מפר אחד ואיל אחד לאפוקי עצרת דשני אילים"
+       }
+      },
+      {
+       "claim": "Second criterion is function: what each ram is for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "חד לחובת היום וחד למוספין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Even with two rams on Yom Kippur, one is the day's obligation and one the mussaf, while Shavuot's two rams are both the day's obligation, so Shavuot remains excluded.",
+     "claims": [
+      {
+       "claim": "Two rams on Yom Kippur granted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "שני אילים הם אחד האמור כאן ואחד האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "one the day's obligation, one mussaf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "Shavuot stays excluded, both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Here Rabbi Abba's derivation matches one bull and one ram (Rashi: the inauguration's and Yom Kippur's); when Yom Kippur is said to have two rams, the Gemara keeps Shavuot excluded by noting that both its rams are the day's obligation.",
+     "claims": [
+      {
+       "claim": "Rabbi Abba's derivation matches one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "א\"ר אבא דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Rashi: the inauguration's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ועבודת שמיני למלואים פר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Rashi: and Yom Kippur's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עבודת מוסף יום הכפורים פר אחד"
+       }
+      },
+      {
+       "claim": "When Yom Kippur is said to have two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "למ\"ד שני אילים נינהו מאי איכא למימר"
+       }
+      },
+      {
+       "claim": "Shavuot kept out: both its rams are the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lesson is which features a \"danin X mi-X\" comparison may be matched on, so derivation_principle fits what lines 6 and 14-16 do."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Even per R. Eliezer b. R. Shimon, on Yom Kippur one ram is for the day's obligation and one for the mussafin, while both of Shavuot's rams are the day's obligation, so Shavuot is still excluded.",
+     "claims": [
+      {
+       "claim": "Even per R. Eliezer b. R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אפילו תימא ר\"א בר' שמעון"
+       }
+      },
+      {
+       "claim": "one ram for the day's obligation, one for mussafin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "both of Shavuot's are the day's obligation, so it is still excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לאפוקי עצרת דתרוייהו חובת היום נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: Shavuot's two rams are the Two Loaves obligation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "לחובת שתי הלחם כתיב (שם כג) והקרבתם על הלחם וגו' ואילים שנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer b. R. Shimon's view (two rams on YK) defeats R. Abba's argument.",
+     "claims": [
+      {
+       "claim": "His view: two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "The Gemara itself voices the worry that the answer fails on that view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא למ\"ד שני אילים נינהו מאי איכא למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "We derive one bull and one ram from one bull and one ram, excluding Atzeret (Shavuot), which has two rams. Rashi: Yom Kippur has one bull and one ram, and so does the eighth day of the inauguration.",
+     "claims": [
+      {
+       "claim": "One bull and one ram from one bull and one ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דנין פר אחד ואיל אחד מפר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "excluding Atzeret, two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת דשני אילים נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur (its mussaf service) has one bull and one ram",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עבודת מוסף יום הכפורים פר אחד ואיל אחד"
+       }
+      },
+      {
+       "claim": "Rashi: so does the eighth day of the inauguration",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "שמיני למלואים פר אחד ואיל אחד דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rashi says \"the mussaf service of Yom Kippur\"; the answer shortens this to \"Yom Kippur\"."
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rabbi Abba exclude Shavuot from the derivation?",
+     "claims": [
+      {
+       "claim": "Rabbi Abba is the one who answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ר אבא"
+       }
+      },
+      {
+       "claim": "and what he does is exclude Atzeret",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לאפוקי עצרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur, even per his view, one ram is for the day's obligation and one for the mussafin. On Shavuot both rams are the day's obligation.",
+     "claims": [
+      {
+       "claim": "Even per his view, one for the day's obligation and one for mussafin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ר\"א בר' שמעון התם חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "On Shavuot both are the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עצרת דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer b. R. Shimon holds Yom Kippur has two rams. Why doesn't this restore Shavuot's candidacy?",
+     "claims": [
+      {
+       "claim": "He holds two rams",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ר' אליעזר בר' שמעון אומר שני אילים הם"
+       }
+      },
+      {
+       "claim": "Shavuot remains excluded on his view too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לאפוקי עצרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer b. R. Shimon's view: Yom Kippur's two rams split into the day's obligation and the mussaf, vs. Shavuot's two rams both as the day's obligation",
+     "claims": [
+      {
+       "claim": "His view of two rams, one per verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אחד האמור כאן ואחד האמור בחומש הפקודים"
+       }
+      },
+      {
+       "claim": "Split: the day's obligation and the mussaf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "חד לחובת היום וחד למוספין"
+       }
+      },
+      {
+       "claim": "Shavuot: both the day's obligation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דתרוייהו חובת היום נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-003a-s03",
+   "lineRange": {
+    "startVilnaLine": 16,
+    "endVilnaLine": 19
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked \"his own\" against \"communal\", the two days excluded and the kach lecha clause against lines 16-19."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Line 17 and the pointed segment name Rabbi Abahu; fields spell him Abahu and Abbahu, the same person."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The ownership answer is Rabbi Abahu's in every field; the hanicha note is the Gemara's in every field."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "No field reports an outcome of the kach lecha question; all stop at \"works for that view\"."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and takeaway call the topic open and the takeaway type is open_question; finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the 3b opening lines in context: the communal-funds view, R. Yoshiya and R. Yonatan are not mentioned; fields say only that the sentence continues."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Verse citations are marked as Rashi and found in Rashi 35-37; the rest is lines 16-19."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz 1 matches lines 17-19; quiz 2 matches line 19."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, as P3 requires for a topic cut off on the amud."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "oneLine, shortSummary and whats match lines 16-19 and stop at the cut sentence."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learningBlocker and takeaway mention \"another view\" only to say the page does not reach it."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "No misconceptions in this topic."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related entries; requiresUnderstanding holds the id s02 only."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The ownership chart repeats Rashi 35-37 and lines 18-19."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step refs: line 16 (ve-eima Rosh Hashana), line 17 (Rabbi Abahu), line 19 (hanicha); quiz refs lines 17 and 19. All carry the words claimed."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Gemara support is lines 16-19; line 20 is quoted only as the catchword showing the sentence is cut, Rashi quoted is 35-38."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana as candidate",
+     "claims": [
+      {
+       "claim": "Rosh Hashana put forward with \"and say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואימא ראש השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana as candidate",
+     "claims": [
+      {
+       "claim": "Line 16 turns from Atzeret to Rosh Hashana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "נינהו ואימא ראש השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Anonymous \"and say\", before any named sage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואימא ראש השנה דפרישת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "And say that the separation applies to Rosh Hashana, since it too is separation of seven for one day.",
+     "claims": [
+      {
+       "claim": "And say Rosh Hashana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואימא ראש השנה"
+       }
+      },
+      {
+       "claim": "since it is separation of seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דפרישת שבעה ליום אחד הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Ve-eima Rosh Hashana\" names one more day the seven-day separation might be derived for, which is a proposal."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abbahu: personal property",
+     "claims": [
+      {
+       "claim": "Named speaker in the pointed text",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l16",
+        "quote": "אָמַר רַבִּי אֲבָהוּ"
+       }
+      },
+      {
+       "claim": "His criterion: \"his own\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פר ואיל שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Abbahu: personal property",
+     "claims": [
+      {
+       "claim": "Line 17: Rabbi Abahu and \"his own\" bull and ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר אבהו דנין פר ואיל שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abbahu",
+     "claims": [
+      {
+       "claim": "Named on line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר אבהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "We derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, which are communal. Rashi: the inauguration bull was his own ('take for yourself a calf'), and on Yom Kippur too the bull and ram are his own ('with this Aaron shall come ... with a bull').",
+     "claims": [
+      {
+       "claim": "Derive his own bull and ram from his own bull and ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "excluding Atzeret and Rosh Hashana, which are communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: the inauguration bull was his own, \"take for yourself a calf\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמלואים משלו הוא דכתיב קח לך עגל"
+       }
+      },
+      {
+       "claim": "Rashi: on Yom Kippur too bull and ram are his own, \"with this Aaron shall come ... with a bull\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "וביוה\"כ נמי איכא פר ואיל משלו בזאת יבא אהרן אל הקדש בפר בן בקר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Abahu's \"le-afukei Atzeret ve-Rosh Hashana\" throws out the proposed day, which is what rejection means here."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Works for the view that 'קַח לְךָ' ('take for yourself') means from your own property",
+     "claims": [
+      {
+       "claim": "The quoted pointed words",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l16",
+        "quote": "״קַח לְךָ״"
+       }
+      },
+      {
+       "claim": "\"Works well for the one who says\" it means from your own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Works for the 'kach lecha' = personal view",
+     "claims": [
+      {
+       "claim": "Line 19: fine for the view kach lecha is your own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Unattributed \"hanicha\" following Rabbi Abahu's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "נינהו הניחא למ\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "This works well according to the one who says 'take you [kach lecha]' means from your own property.",
+     "claims": [
+      {
+       "claim": "Works well according to the one who says",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l16",
+        "quote": "הָנִיחָא לְמַאן דְּאָמַר"
+       }
+      },
+      {
+       "claim": "\"kach lecha\" means from your own",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l16",
+        "quote": "״קַח לְךָ״ — מִשֶּׁלְּךָ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Hanicha le-man de-amar\" limits Rabbi Abahu's answer to one view and the page stops before the counter-clause, so qualification describes what is on line 19."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Four lines, but the answer turns on ownership of offerings and on a dispute about \"kach lecha\" that the page only begins, with Rashi's two verses needed, so advanced is reasonable."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What feature of the bull and ram does Rabbi Abahu match that excludes Rosh Hashana?",
+     "claims": [
+      {
+       "claim": "The feature matched is \"his own\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Rosh Hashana is excluded by it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abahu excludes Rosh Hashana and Atzeret because their offerings are communal, while the derivation matches the priest's own bull and ram; the amud ends noting this works for the view that 'kach lecha' means from your own.",
+     "claims": [
+      {
+       "claim": "Rabbi Abahu excludes both as communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "The matched bull and ram are the priest's own (Rashi: Aaron's)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פר ואיל משלו בזאת יבא אהרן"
+       }
+      },
+      {
+       "claim": "The amud's last full line: works for the view kach lecha means your own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "נינהו הניחא למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana is proposed because it too is separation of seven for one day. Rabbi Abahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, which are communal. Rashi: at the inauguration the bull was his own ('take for yourself a calf'), and on Yom Kippur too the bull and ram are his own ('with this Aaron shall come ... with a bull'). The Gemara notes this works well for the view that 'kach lecha' means from your own, and the sentence continues on 3b.",
+     "claims": [
+      {
+       "claim": "Rosh Hashana proposed as seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואימא ראש השנה דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Rabbi Abahu: his own from his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "א\"ר אבהו דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Atzeret and Rosh Hashana communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Rashi: inauguration bull his own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דנין פר שלו. דמלואים משלו הוא דכתיב קח לך עגל"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur bull and ram his own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "וביוה\"כ נמי איכא פר ואיל משלו"
+       }
+      },
+      {
+       "claim": "Works well for the kach lecha view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      },
+      {
+       "claim": "The sentence runs on: only the catchword of 3b follows",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l20",
+        "quote": "וַעֲשֵׂה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the sentence continues on 3b, not what it says (P1)."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Excluding Rosh Hashana via the personal-property requirement",
+     "claims": [
+      {
+       "claim": "Rosh Hashana excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לאפוקי עצרת וראש השנה"
+       }
+      },
+      {
+       "claim": "by the requirement that the animals be his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואיל שלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana is proposed because it too is separation of seven for one day. Rabbi Abahu answers by ownership: the derivation matches his own bull and ram to his own bull and ram, excluding Atzeret and Rosh Hashana, whose offerings are communal. The amud ends with the Gemara noting that this works well for the view that 'kach lecha' means from your own.",
+     "claims": [
+      {
+       "claim": "Proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ראש השנה דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Answer by ownership",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Atzeret and Rosh Hashana offerings communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Ends noting it works for the kach lecha view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "R. Abahu excludes both Shavuot and Rosh Hashana with one criterion: their offerings are communal, while the derivation matches his own bull and ram (per Rashi, the Yom Kippur and inauguration offerings).",
+     "claims": [
+      {
+       "claim": "One criterion removes both days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "The derivation matches his own bull and ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Per Rashi these are the inauguration and Yom Kippur offerings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "דמלואים משלו הוא דכתיב קח לך עגל וביוה\"כ נמי איכא פר ואיל משלו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abahu matches his own bull and ram with his own bull and ram (Rashi: Yom Kippur's and the inauguration's), excluding Atzeret and Rosh Hashana, whose offerings are communal. The Gemara then notes that this works for the view that 'kach lecha' means from your own.",
+     "claims": [
+      {
+       "claim": "His own bull and ram with his own bull and ram",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Rashi: Yom Kippur's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "בזאת יבא אהרן אל הקדש בפר בן בקר"
+       }
+      },
+      {
+       "claim": "Rashi: the inauguration's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמלואים משלו הוא"
+       }
+      },
+      {
+       "claim": "Excluding the communal days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Then: works for the kach lecha view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana is proposed as another day of separation of seven for one day; Rabbi Abahu answers with ownership of the offerings rather than their number.",
+     "claims": [
+      {
+       "claim": "Another day of seven for one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואימא ראש השנה דפרישת שבעה ליום אחד הוא"
+       }
+      },
+      {
+       "claim": "Answer is ownership (\"his own\", \"communal\"), not number",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Rosh Hashana is also separation of seven for one day. What excludes it?",
+     "claims": [
+      {
+       "claim": "Rosh Hashana is also seven for one day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ראש השנה דפרישת שבעה ליום אחד"
+       }
+      },
+      {
+       "claim": "What excludes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It may not be clear why the 'kach lecha' view matters. Rashi cites 'take for yourself a calf' as the verse showing the inauguration bull was his own, and the Gemara notes that R. Abahu's comparison works well for the view that 'kach lecha' means from your own; the amud ends mid-sentence before saying anything about another view.",
+     "claims": [
+      {
+       "claim": "Rashi cites \"take for yourself a calf\" for the inauguration bull being his own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "משלו הוא דכתיב קח לך עגל"
+       }
+      },
+      {
+       "claim": "The Gemara: works well for the view kach lecha is your own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      },
+      {
+       "claim": "The amud stops there: Rashi too ends his comment and prints only the catchword, nothing about another view",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "וראש השנה דציבור נינהו: ועשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "His own to his own: Yom Kippur and the inauguration (per Rashi, 'with this Aaron shall come' and 'take for yourself a calf'); Atzeret and Rosh Hashana are communal.",
+     "claims": [
+      {
+       "claim": "His own to his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Rashi, Yom Kippur: \"with this Aaron shall come\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בזאת יבא אהרן אל הקדש"
+       }
+      },
+      {
+       "claim": "Rashi, inauguration: \"take for yourself a calf\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "קח לך עגל"
+       }
+      },
+      {
+       "claim": "Atzeret and Rosh Hashana communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "עצרת וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "hermeneutical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Abahu fixes the target of a \"danin ... mi-\" derivation by a feature of the verses' offerings, and the page links it to how \"kach lecha\" is expounded, so hermeneutical fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abahu matches by ownership: his own bull and ram from his own bull and ram, a criterion that excludes both Atzeret and Rosh Hashana because they are communal.",
+     "claims": [
+      {
+       "claim": "Matching by ownership",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "which excludes both days as communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The daf closes open. R. Abbahu's argument succeeds for the view that 'kach lecha' means personal property; the continuation is on 3b.",
+     "claims": [
+      {
+       "claim": "Closes open: the pointed sentence ends on a comma after \"from your own\"",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l16",
+        "quote": "״קַח לְךָ״ — מִשֶּׁלְּךָ,"
+       }
+      },
+      {
+       "claim": "The argument holds for the view kach lecha is personal property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      },
+      {
+       "claim": "Continuation is off the page: the last segment is the catchword alone",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l20",
+        "quote": "וַעֲשֵׂה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the continuation is on 3b (P1); the next amud's content is not stated."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Abahu excludes Atzeret and Rosh Hashana because their offerings are communal; the Gemara notes this works for the view that 'kach lecha' means from your own, and the amud ends before the other view is addressed.",
+     "claims": [
+      {
+       "claim": "Rabbi Abahu excludes both, communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אבהו דנין פר ואיל שלו מפר ואיל שלו לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "Works for the kach lecha view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      },
+      {
+       "claim": "The amud ends there, only one view having been named; what follows is the catchword",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-003a-l20",
+        "quote": "וַעֲשֵׂה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Before the other view is addressed\" presumes a second view from \"le-man de-amar\"; worded as the write-up's remark and does not say what 3b answers."
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 opens \"hanicha le-man de-amar\" and the amud breaks off at the catchword with no answer for any other view, so the topic is left open on this page."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Ownership: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, whose offerings are communal.",
+     "claims": [
+      {
+       "claim": "Ownership: his own bull and ram from his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "דנין פר ואיל שלו מפר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Atzeret and Rosh Hashana offerings communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What criterion does Rabbi Abahu use to exclude Rosh Hashana?",
+     "claims": [
+      {
+       "claim": "Rabbi Abahu answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר אבהו דנין"
+       }
+      },
+      {
+       "claim": "Rosh Hashana is what he excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "וראש השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The Gemara notes: this works out well for the view that 'kach lecha' means from your own property.",
+     "claims": [
+      {
+       "claim": "Works out well for the view kach lecha means your own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד קח לך משלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "For which view does R. Abbahu's argument that Yom Kippur and Rosh Hashana/Shavuot offerings differ by ownership work out well?",
+     "claims": [
+      {
+       "claim": "His argument: Yom Kippur is \"his own\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דנין פר ואיל שלו"
+       }
+      },
+      {
+       "claim": "Rosh Hashana and Shavuot are communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "עצרת וראש השנה דציבור נינהו"
+       }
+      },
+      {
+       "claim": "The question asks which view it suits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הניחא למ\"ד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Ownership chart: Yom Kippur and the inauguration bull and ram are his own (Rashi: 'with this Aaron shall come with a bull'; 'take for yourself a calf'); Atzeret and Rosh Hashana offerings are communal.",
+     "claims": [
+      {
+       "claim": "Yom Kippur bull and ram his own, with Rashi's verse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "פר ואיל משלו בזאת יבא אהרן אל הקדש בפר בן בקר"
+       }
+      },
+      {
+       "claim": "Inauguration: \"take for yourself a calf\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "דמלואים משלו הוא דכתיב קח לך עגל"
+       }
+      },
+      {
+       "claim": "Atzeret and Rosh Hashana communal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לאפוקי עצרת וראש השנה דציבור נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

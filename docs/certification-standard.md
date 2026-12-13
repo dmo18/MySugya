@@ -115,7 +115,11 @@ added here in the same pull request, and applies to all later pages.
 - **P2 Source link on a shared line.** When the Vilna line is right and the
   link names the segment that begins later on that same line, it is S3 (the
   source-reference checker requires that id; tooling debt, see the root-cause
-  report). A wrong Vilna line is S2.
+  report). A wrong Vilna line is S2. A link that names the right segment and
+  gives a line inside that segment, but the segment's first line instead of
+  the line the quoted words stand on, is S3: the app shows the segment, so
+  the learner lands on the right text (ruled on 4a, 5a and 6a). A line
+  outside the named segment stays S2.
 - **P3 Bottom line.** `finalRuling` may hold only a ruling that the topic's
   own lines state in so many words (a Mishnah's rule, an amora's "therefore"),
   named as that source's ruling. It must be empty when the topic's
@@ -152,6 +156,17 @@ added here in the same pull request, and applies to all later pages.
   its words on it is S2. A topic whose last word or two stand at the head of
   the next topic's first line, without the range declaring the shared line,
   is S3: a coordinate point, not a claim that rests outside the range.
+  The same holds for a longer run of words when they are the end of a segment
+  that begins inside the topic's range: the topic owns that segment, and the
+  range counts the lines its segments begin on (ruled on 3b, where the last
+  eight words of a report stand at the head of the next topic's first line).
+- **P12 Unshown boundary Rashi entry.** An authorized boundary entry (listed
+  in `modules/<id>/scripts/allowlists/rashi_boundary_authorizations.json`) is
+  drawn nowhere in the app, in either view. Helper English on such an entry
+  that breaks P1 (it says the comment is cut off, or says what follows on the
+  next amud) is S3, not S2, because no learner sees it. It is logged and is
+  corrected when the entry's authorization is next revised. P1 stays S2 for
+  every Rashi entry the app shows (ruled on 4b, entry 61).
 
 ## The process for one amud
 

@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-3a-c2",
+ "contextId": "isolated-agent-folder-mc1-3a-c2",
+ "daf": "3a",
+ "pageReading": "My reading of 3a (Vilna line numbers). Line 1: the end of Rav Ashi's statement from 2b: even for the view that Shemini is a festival by itself, that is only for paze\"r kashe\"v (Rashi 1-19: its own lottery for the eighth-day bull, shehecheyanu, the name Sukkot does not apply, offering of one bull one ram seven lambs, its own song which was not specified, the blessing for the king, I Kings 8). Lines 1-4: but for tashlumin it is tashlumin of the first, as the Mishnah teaches (deha tenan): one who did not celebrate on the first Yom Tov of the Chag celebrates the whole festival and the last Yom Tov of the Chag (Rashi 19-21: so it is subordinate to it). Lines 4-7: anonymous Gemara: and say Atzeret, which is separation of seven for one day; Rabbi Abba: we derive one bull and one ram from one bull and one ram, excluding Atzeret, which has two rams (Rashi 21-25: Yom Kippur mussaf service and the eighth day of the inauguration, Lev. 9). Lines 7-13: Gemara's challenge: fine for the view Yom Kippur has one ram, but for the view of two rams? Baraita (detanya): Rebbi: one ram, the one stated here is the one stated in Chumash HaPekudim; R. Eliezer b. R. Shimon: two rams, one here and one in Chumash HaPekudim (Rashi 26-29: the communal offering in Acharei Mot, and the one in Pinchas for mussafin). Lines 13-16: Gemara's answer: even per R. Eliezer b. R. Shimon, there one is the day's obligation and one for mussafin, excluding Atzeret where both are the day's obligation (Rashi 29-35: Acharei Mot ram is not called mussaf, no 'besides the morning olah'; Atzeret's two rams come with the Two Loaves; at the inauguration the day's obligation was one ram). Lines 16-19: Gemara: and say Rosh Hashana, separation of seven for one day; Rabbi Abbahu: we derive his own bull and ram from his own bull and ram, excluding Atzeret and Rosh Hashana, which are communal (Rashi 35-37). Line 19: Gemara: this is fine for the one who says 'kach lecha' means from your own; the sentence is not finished on this amud. Line 20 've'aseh' is the catchword (Gemara and Rashi 38). Nothing is decided at the end; no halachic ruling is stated on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; planted-kind: Rashi English exchanged between two lines",
+   "quote": "of the poor's own gifts - and those of the intermediate days are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "פייס לעצמו שאין פייס בפרי החג"
+   },
+   "problem": "The helper English of entries 1 and 12 is exchanged. Entry 1 (the lottery comment) shows the English of entry 12 (gifts to the poor / intermediate days), and entry 12 shows the English of entry 1.",
+   "fix": "rashi[1].en: Regarding 'PZR KSHB' - its own lottery: there is no lottery for the festival bulls of Sukkot among; rashi[12].en: of the gifts to the poor - and those of the intermediate days are"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; planted-kind: Rashi English exchanged between two lines",
+   "quote": "one is for the day's own obligation - the one in Acharei Mot is the day's own obligation and is not called a mussaf offering,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ברכה שהיו מברכין"
+   },
+   "problem": "The helper English of entries 16 and 30 is exchanged. Entry 16 (the blessing for the king) shows the English of entry 30 (one ram for the day's obligation), and entry 30 shows the English of entry 16.",
+   "fix": "rashi[16].en: [Its own blessing -] the blessing that they would recite as a prayer for the life of the king,; rashi[30].en: one is for the day's obligation - the one in Acharei Mot is the day's obligation and is not called a mussaf,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (individual for communal)",
+   "quote": "meaning, the individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שהיה קרבן ציבור"
+   },
+   "problem": "Rashi says the ram is a communal offering (korban tzibbur); the English says the individual offering, the opposite.",
+   "fix": "It is one ram - that was the communal offering"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (individual for communal)",
+   "quote": "Rashi identifies the one stated here as the individual ram in Acharei Mot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שהיה קרבן ציבור"
+   },
+   "problem": "Rashi calls the Acharei Mot ram a communal offering, taken 'from the congregation of the children of Israel'; the step calls it the individual ram. It also contradicts the topic's own shortSummary ('the communal ram').",
+   "fix": "Rashi identifies the one stated here as the communal ram in Acharei Mot"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "the view of R. Eliezer b. R. Shimon in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "דתניא רבי אומר"
+   },
+   "problem": "The dispute of Rebbi and R. Eliezer b. R. Shimon is introduced with 'detanya', a baraita, not a Mishnah.",
+   "fix": "the view of R. Eliezer b. R. Shimon in the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: On this line, Shemini Atzeret is independent with regard to paze\"r kashe\"v, but with regard to tashlumin it is tashlumin of the first day of Sukkot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל לענין תשלומין תשלומין"
+   },
+   "problem": "The topic's lines state no halachic decision ('the halacha follows'); they are an analytical step in an argument about which day needs separation. The field copies the takeaway and presents it as a ruling.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number; contradicts the same sentence and the page",
+   "quote": "The three statements are kept apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אבל לענין תשלומין"
+   },
+   "problem": "The page has two statements here (independent for paze\"r kashe\"v; but tashlumin of the first), and the sentence itself lists two.",
+   "fix": "The two statements are kept apart",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הניחא למ\"ד קח לך משלך"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the lines only note that R. Abbahu's answer fits the view that 'kach lecha' means from your own. The sentence is an invented general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "א\"ר אבהו דנין פר ואיל שלו"
+   },
+   "problem": "The speakers are exchanged. The proposal 'and say Rosh Hashana' (lines 16-17) is the anonymous Gemara, labelled Rabbi Abbahu; the answer 'we derive his own bull and ram' is Rabbi Abbahu's, labelled Gemara.",
+   "fix": "argumentFlow[0].speaker: Gemara; argumentFlow[1].speaker: Rabbi Abbahu"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "since all the watches take turns and rotate according to the order of their own schedule",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שונות ומשלשות בהן"
+   },
+   "problem": "'Shonot umeshalshot' means the watches offer a second and a third time in turn; 'take turns and rotate' blurs this. Sense not changed for the learner.",
+   "fix": "since all the watches take a second and a third turn at them according to the reckoning of their order,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; P7 line follows the printed line",
+   "quote": "has one bull and one ram,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "יום הכפורים פר אחד"
+   },
+   "problem": "The printed line ends at 'one bull'; 'and one ram' stands on entry 23, whose English then omits it. Words moved across the line break, meaning unchanged.",
+   "fix": "rashi[22].en: the additional service of Yom Kippur has one bull; rashi[23].en: and one ram, and the service of the eighth day of the inauguration has"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 222,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters were not checked against a printed Vilna or any outside edition.",
+  "Rashi's cross-references (Sukkah 55a/55b, Tosefta Sukkah ch. 4, I Kings 8, Leviticus 9 and 23) were not verified against those works; only that the English matches the printed line.",
+  "The attribution of line 1 to Rav Ashi was checked only against the five context lines of 2b supplied in the packet.",
+  "The Sefaria English (segmentEn) was read for agreement with the write-up but its editorial additions were not audited in detail; layout was not audited beyond line starts."
+ ]
+}

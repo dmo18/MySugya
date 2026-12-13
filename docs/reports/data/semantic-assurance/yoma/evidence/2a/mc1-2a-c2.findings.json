@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-2a-c2",
+ "contextId": "isolated-agent-folder-mc1-2a-c2",
+ "daf": "2a",
+ "pageReading": "Lines 1-7 Mishnah. 1-4: seven days before Yom Kippur they separate the Kohen Gadol from his house to the Parhedrin chamber and prepare another kohen in his place lest a disqualification befall him (Rashi: keri or other impurity). 4-7: R. Yehuda: another wife too, lest his wife die, since 'for his house' = his wife; they (the Sages) said to him: if so there is no end to the matter (Rashi: this one too may die). Lines 8-14 Gemara cites a Mishnah (tenan hatam): seven days before burning the parah the burning kohen is separated to the chamber facing the Bira, north-east, called Beit HaEven; why the name: all its acts are in dung, stone and earth vessels. Lines 14-20: what is the reason; since a tevul yom is fit for the parah (Rashi: derived below 43b from 'the pure one shall sprinkle'), as a Mishnah teaches they made the kohen tamei and immersed him to remove the Sadducees' view that it was done by those whose sun had set; so the Sages instituted vessels that do not receive impurity so it not be treated lightly (Rashi: one of many stringencies). Lines 20-24: why north-east; it is a chatat, a chatat requires north, and it is written 'toward the front of the Tent of Meeting'; the Sages instituted a north-east chamber as a sign. Rashi: the parah itself is slaughtered on Har HaMishchah, not in the north; the sprinkler faces the Heichal entrance in the eastern wall; the sign reminds the kohen what he was separated for. Lines 24-27: what is Bira; Rabba bar bar Chana in R. Yochanan's name: a place on the Temple Mount named Bira; Reish Lakish: the whole Temple, from 'the Bira which I prepared' (Rashi: David, in Chronicles). No decision. Lines 27-38: source; R. Minyomi bar Chilkiya - R. Machseya bar Idi - R. Yochanan: 'as was done this day the Lord commanded to do, to atone for you': to do = parah, to atone = Yom Kippur (Rashi: the milu'im, seven days of separation, service on the eighth; for generations). Challenge: granted not all parah, since 'to atone' is written and parah is not atonement, but say all Yom Kippur. Answer (amri): gezerah shavah tzivah-tzivah with 'this is the statute of the Torah which the Lord commanded'; as there parah so here parah, as here separation so there separation. Line 39: 've'eima', the start of a further objection that runs onto 2b; left open. Rashi entry 55's lemma 'delifnei asiyah' belongs to words on 2b; entry 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P7)",
+   "quote": "That is, [earth] that is like soft stone, from which vessels are hollowed out.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מפרישין כ\"ג. שכל עבודת יוה\"כ"
+   },
+   "problem": "The English of entries 1 and 21 is exchanged. Entry 1 is the opening comment on the Mishnah (they separate the Kohen Gadol because the whole Yom Kippur service...), but its English describes soft stone; entry 21 (היא שהוא כאבן רכה וחוקקין ממנה) carries the Yom Kippur sentence.",
+   "fix": "rashi[1].en: \"'Seven days before Yom Kippur they separate the Kohen Gadol' - because the entire Yom Kippur service\"; rashi[21].en: \"it is, which is like soft stone, and from it they hollow out\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P7)",
+   "quote": "of the heifer. 'Vessels of dung' - cattle dung;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומזמינין כהן אחר"
+   },
+   "problem": "The English of entries 6 and 17 is exchanged. Entry 6 says 'And they prepare for him - they designate another kohen', but its English speaks of the heifer and dung vessels; entry 17 (של פרה: כלי גללים. צפיעי בקר) carries the 'they prepare for him' sentence.",
+   "fix": "rashi[6].en: \"'And they prepare for him' - they designate another kohen\"; rashi[17].en: \"of the heifer. 'Vessels of dung' - cattle dung;\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); Rashi English says the opposite of the Hebrew",
+   "quote": "from the verse \"and the impure one shall sprinkle.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "והזה הטהור"
+   },
+   "problem": "Rashi quotes 'and the pure one shall sprinkle' (ha-tahor). The English says 'the impure one', reversing the verse.",
+   "fix": "from the verse \"and the pure one shall sprinkle.\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker / wrong layer credited",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמרו לו אם כן אין לדבר סוף"
+   },
+   "problem": "The step is 'They said to him: if so, there is no end to the matter', the Sages' reply to Rabbi Yehuda (the step's own label says 'The Sages'). The speaker is given as 'Mishnah', as if this were the anonymous rule like step 1, while step 2 names Rabbi Yehuda.",
+   "fix": "speaker: \"The Sages\"",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / wrong direction of the argument",
+   "quote": "Since the parah is stringent in this respect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "כיון דטבול יום כשר בפרה"
+   },
+   "problem": "That a tevul yom is fit for the parah is a leniency, and the vessels are the counterweight (the same topic's shortSummary and coreMove say 'leniency'). 'Stringent' reverses the reasoning and contradicts the rest of the screen.",
+   "fix": "Since the parah is lenient in this respect"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "רבנן לשכה צפונה מזרחה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later ruling; the Gemara only explains why the Sages placed the chamber in the northeast.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation put in the Gemara's mouth)",
+   "quote": "which The Gemara states as toward the east",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "של היכל שהוא בכותל מזרחי"
+   },
+   "problem": "The Gemara only quotes 'toward the front of the Tent of Meeting'. That this means the east is Rashi's explanation (the Sanctuary entrance is in the eastern wall), as every other field of this topic says ('east, per Rashi').",
+   "fix": "which Rashi explains as toward the east"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / undecided dispute presented as decided; same-screen contradiction",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ור\"ל אמר כל המקדש כולו קרוי בירה"
+   },
+   "problem": "The page records the two views without deciding and never mentions the Rambam. The sentence adds a later ruling, does not even say which of the two views it means, and contradicts the same field ('without deciding') and the resolution.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (changed through the topic)",
+   "quote": "three laws / does three things / three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "מעשי פרה לכפר אלו מעשי יום הכפורים"
+   },
+   "problem": "The verse is the source for two laws (the parah separation and the Yom Kippur separation); the gezerah shavah does two things (as there parah so here parah; as here separation so there separation) and links two verses (Lev 8:34 and Num 19:2). These fields say 'three', and each then lists only two; the topic's finalRuling says 'two things'.",
+   "fix": "Replace 'three' with 'two' in all four fields."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an analytical topic that is cut off on this amud",
+   "quote": "The halacha follows this conclusion: Here the gezerah shavah on 'tzivah' does two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אף להלן פרישה"
+   },
+   "problem": "The topic is a scriptural derivation, not a ruling; no line says 'the halacha follows', and the topic's own resolution says the discussion continues on the next amud (the page ends on 'but say'). P3 requires finalRuling to be empty here.",
+   "fix": "finalRuling: \"\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[55].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 Rashi line under a Gemara line it does not explain, lowered for doubt (cross-amud lemma)",
+   "quote": "yoma-002a-l34",
+   "problem": "The lemma 'דלפני עשייה' in entry 55 explains words that stand on the next amud (2b line 3, 'צוה דלפני עשיה'), not anything in segment l34; the first words 'יום אחד:' finish the comment on the verse of l27. The entry is shown only under l34. If cross-amud links are not allowed, the last segment (l39, where the question that continues onto 2b begins) or l27 is nearer.",
+   "fix": "Link to yoma-002a-l27 (for 'יום אחד') and/or yoma-002a-l39; lead to rule.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3: ruling must be named as its source's ruling",
+   "quote": "Seven days before Yom Kippur the Kohen Gadol is separated ... / The kohen who burns the parah adumah is separated ... / A tvul yom is fit to perform the parah adumah, and the Sages required ...",
+   "problem": "Each states something the topic's lines do say in so many words (the Mishnah, the cited Mishnah, the Gemara's explanation), but none names it as that source's ruling as P3 asks, and topics 2 and 3 are mainly explanatory. Content is accurate.",
+   "fix": "Prefix with the source ('The Mishnah rules: ...', 'The Mishnah cited by the Gemara rules: ...') or empty the fields of the explanatory topics.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarification added without brackets",
+   "quote": "- limiting the service to the Kohen Gadol.",
+   "problem": "The printed line only quotes the verse; the inference is correct (it follows from entry 2) but is not on this line and is not bracketed.",
+   "fix": "Scripture says regarding Yom Kippur: \"and the kohen who is anointed shall make atonement\" [limiting the service to the Kohen Gadol]."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 words added without brackets",
+   "quote": "- the chamber's location.",
+   "problem": "The line ends with the bare lemma 'שעל פני'; the gloss 'the chamber's location' is not Rashi's (his comment, in entry 14, is that the Gemara below explains Bira).",
+   "fix": "'the heifer' - the red heifer. 'That is on the face of"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 clarification added without brackets",
+   "quote": "outside the Temple entirely.",
+   "problem": "The line says only that it is slaughtered on Har HaMishchah; 'outside the Temple entirely' is a correct addition that is not in the Hebrew.",
+   "fix": "the north, for it is slaughtered on the Mount of Olives."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording; clarifying words added, part of the line left out",
+   "quote": "should some disqualifying event befall the Kohen Gadol before Yom Kippur.",
+   "problem": "The line reads 'to be Kohen Gadol in his place, if there befalls him'; the English drops the first half and adds 'before Yom Kippur' and 'disqualifying event' (the word 'disqualification' is on entry 8).",
+   "fix": "to be Kohen Gadol in his place, if there should befall him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Chapter and page references inside Rashi (Horayot 12b, Yoma 6a, 43b, Menachot 69b) and verse numbers (Lev 8:34, Num 19:2, 19:4, I Chron 29:19) were checked only against what the packet shows, not against those texts.",
+  "Whether 'ולמה נקרא שמה' is part of the cited Mishnah or the Gemara's own explanation: the page does not mark it; the write-up follows the English shown.",
+  "segmentEn (Sefaria English) was read for agreement with the write-up only; no finding raised."
+ ]
+}
