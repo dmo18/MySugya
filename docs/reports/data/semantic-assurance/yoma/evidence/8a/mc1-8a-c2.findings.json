@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-8a-c2",
+ "contextId": "isolated-agent-folder-mc1-8a-c2",
+ "daf": "8a",
+ "pageReading": "Lines 1-4: end of Rabbah bar Rav Huna's kal v'chomer begun on 7b: the tzitz has one mention of the Name and the Torah says 'on his forehead tamid' so he not divert his mind from it; tefillin with many mentions all the more so. Lines 4-6 (Gemara): for R. Shimon, who reads tamid as 'atones', what of 'al mitzcho v'nasa'? It fixes the place. Lines 6-8: R. Yehuda learns the place from 'al mitzcho'; R. Shimon could too - indeed. Lines 8-11: so R. Shimon uses 'al mitzcho v'nasa' for 'fit for the forehead atones, not fit does not', excluding a broken tzitz. Lines 11-13: R. Yehuda learns the broken tzitz from metzach/mitzcho; R. Shimon does not find that implied. Lines 14-21: 'shall we say these tannaim are like those tannaim'; baraita: both (Rashi: Yom Kippur and parah) are sprinkled all seven days from all the chataot there - R. Meir; R. Yosei: only third and seventh; R. Chanina Segan HaKohanim: parah priest all seven, High Priest on Yom Kippur only third and seventh. Lines 21-23: proposal R. Meir dechuya, R. Yosei hetter. Lines 23-26: rejected - if hetter why sprinkle at all; all hold dechuya. Lines 26-28: proposal R. Meir holds tevila bizmana mitzva, R. Yosei not. Lines 28-34: challenged from the baraita of the Name written on the flesh (first tanna: wrap a reed and immerse; R. Yosei: immerse as usual without rubbing), established (Rashi: Shabbat 120b) that the first tanna holds not a mitzva and R. Yosei holds a mitzva; so all hold it is a mitzva. Lines 35-36: R. Meir compares sprinkling to immersion, R. Yosei does not (Rashi 30-34: sprinkling at its time is no mitzva; third and seventh only so he not advance and wait four days between). Lines 36-39: R. Chanina Segan - if he compares, also the Yom Kippur priest; if not, not even the parah priest; answer: he does not compare, the parah priest is a mere maalah. Lines 39-41: whose view is the baraita 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one' - cut off; line 41 is the catchword. Nothing is decided on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].visualizableElements[1].label",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through the topic)",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "ורבי יהודה לקבוע לו מקום"
+   },
+   "problem": "Throughout topic 1 the tanna who disputes R. Shimon is called 'Rav Huna'. The Hebrew names R. Yehuda (lines 6, 11). In reverse, the author of the tefillin kal v'chomer is called 'Rabbah bar R. Yehuda' (argumentFlow[0].speaker, prerequisiteKnowledge[2]); the previous amud names Rabbah bar Rav Huna.",
+   "fix": "Write 'R. Yehuda' wherever 'Rav Huna' stands for the tanna, and 'Rabbah bar Rav Huna' for the author of the kal v'chomer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Rav Huna (statement begun on 7b)",
+   "hebrew": {
+    "src": "g",
+    "lines": 12,
+    "quote": "נשבר הציץ מנא ליה"
+   },
+   "problem": "The question 'from where does R. Yehuda learn the broken-tzitz rule' is the anonymous Gemara's question, not part of Rabbah bar Rav Huna's statement, which ended with the kal v'chomer on lines 1-4.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; same-screen contradiction",
+   "quote": "the three tanaim disagree here",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "לאפוקי נשבר הציץ דלא מרצה"
+   },
+   "problem": "Only two tannaim are discussed in this topic (R. Shimon and R. Yehuda); the same field goes on to say 'both'.",
+   "fix": "Students may think the two tanaim disagree here about whether a broken tzitz atones."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this sugya R. Shimon and R. Yehuda agree that a broken tzitz does not atone",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "לא משמע ליה"
+   },
+   "problem": "The topic is purely analytical (which words each tanna derives from). No line states a halachic ruling or says 'the halacha follows'; the bottom line is the write-up's own.",
+   "fix": "finalRuling: \"\" (empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "tries two explanations of the baraita's dispute and accepts each",
+   "hebrew": {
+    "src": "g",
+    "lines": 25,
+    "quote": "אלא דכולי עלמא הני תנאי סברי"
+   },
+   "problem": "The Gemara rejects both explanations (ותסברא ... אלא, lines 23-26; וסבר רבי יוסי ... אלא, lines 28-34); the same sentence goes on to say each 'fails'.",
+   "fix": "The Gemara tries two explanations of the baraita's dispute and rejects each: ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi stated as Gemara)",
+   "quote": "The Gemara states that without the comparison, sprinkling at its time is not a mitzva, and 'third and seventh' means only that he may not sprinkle with less than four days between.",
+   "hebrew": {
+    "src": "r",
+    "lines": 30,
+    "quote": "הזאה בזמנה לאו מצוה"
+   },
+   "problem": "This explanation is Rashi's (entries 30-34), not the Gemara's. The Gemara says only that R. Yosei does not compare sprinkling to immersion (lines 35-36).",
+   "fix": "Rashi explains that without the comparison, sprinkling at its time is not a mitzva, and ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 36,
+    "quote": "לא מקשינן הזאה לטבילה"
+   },
+   "problem": "Nothing on the page says anything about later practice or decides between the tannaim; the same topic's resolution says no halachic ruling is stated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "is a mitzvah' - and this 'and he shall purify himself' he expounds",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "לספוקי מספיקא שהוא שביעי"
+   },
+   "problem": "The English of entries 6 and 18 is exchanged. Entry 6 (לספוקי מספיקא שהוא שביעי: ור') carries the translation of entry 18 (מצוה. והאי וחטאו דרשינן ליה) and the reverse.",
+   "fix": "rashi[6].en: \"reason to suspect, out of doubt, that it is the seventh. 'And Rabbi\"; rashi[18].en: \"is a mitzvah' - and this 'and he shall purify him' we expound\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is forbidden (hetter) for the community",
+   "hebrew": {
+    "src": "r",
+    "lines": 7,
+    "quote": "היתר היא בציבור"
+   },
+   "problem": "היתר means permitted, not forbidden; the English says the opposite of the Hebrew.",
+   "fix": "Yosei holds: it is permitted (hetter) for the community' - for we are"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "and that he wait between sprinkling and sprinkling",
+   "hebrew": {
+    "src": "r",
+    "lines": 13,
+    "quote": "ללמד על הטבילה שתהא"
+   },
+   "problem": "The English of entries 13 and 32 is exchanged. Entry 13 (זה אלא ללמד על הטבילה שתהא) carries the translation of entry 32 (יקדים וישהה בין הזאה להזאה) and the reverse.",
+   "fix": "rashi[13].en: \"only to teach about the immersion, that it must be\"; rashi[32].en: \"and that he wait between sprinkling and sprinkling\""
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-008a-l11",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "לאפוקי נשבר הציץ"
+   },
+   "problem": "The words 'excluding a broken tzitz' stand on Vilna line 11 but belong to segment yoma-008a-l08; the link names the segment that begins later on the same line.",
+   "fix": "lineId yoma-008a-l08, vilnaLine 11 (if the checker allows)"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-008a-l39",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "'מעלה בעלמא' stands on Vilna line 39 but belongs to segment yoma-008a-l38; the link names the segment that begins later on the same line.",
+   "fix": "lineId yoma-008a-l38, vilnaLine 39 (if the checker allows)"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "and he shall purify himself",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "[במדבר יט] וחטאו"
+   },
+   "problem": "וחטאו has an object suffix ('and he shall purify him', as the glossary has it), not a reflexive. The sense of Rashi's point is unchanged.",
+   "fix": "'and he shall purify him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna.",
+  "Cross-references outside the page (Kiddushin 62a, Shabbat 120b, relatedSugyot ids and reasons for 6a/7b/8b, requiresUnderstanding ids) could not be checked from the packet.",
+  "The author of the kal v'chomer (Rabbah bar Rav Huna) is named only on the previous amud's context lines, so F1's quote supports only the R. Yehuda half of the exchange.",
+  "Sefaria English (segmentEn) read against the Hebrew for meaning only; no finding raised."
+ ]
+}

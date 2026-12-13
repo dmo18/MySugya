@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-8a-c1",
+ "contextId": "isolated-agent-folder-mc1-8a-c1",
+ "daf": "8a",
+ "pageReading": "Lines 1-4: end of Rabbah bar Rav Huna's kal v'chomer begun on 7b: the tzitz has one mention of the Name and the Torah says 'on his forehead tamid', that he not divert his attention; tefillin with many mentions all the more so. Lines 4-6: Gemara: for R. Shimon, who says tamid = it atones, what of 'al mitzcho v'nasa'? It fixes the place. Lines 6-8: R. Yehuda learns the place from 'al mitzcho'; R. Shimon could too - indeed. Lines 8-11: then what does R. Shimon do with 'al mitzcho v'nasa'? Fit for the forehead atones, not fit does not, excluding a broken tzitz. Lines 11-13: R. Yehuda learns the broken tzitz from 'metzach'/'mitzcho'; R. Shimon does not find that implied. Lines 14-21: 'shall we say these tannaim are like those tannaim?' Baraita: both (Rashi: Yom Kippur and parah) are sprinkled all seven days from all the chataot there - R. Meir; R. Yosei: only third and seventh; R. Chanina Segan HaKohanim: parah priest all seven, High Priest on Yom Kippur only third and seventh. Lines 21-23: proposal: R. Meir dechuya, R. Yosei hetter. Lines 23-26: rejected: if hetter why sprinkle at all; all hold dechuya. Lines 26-28: proposal: R. Meir says immersion at its time is a mitzva, R. Yosei not. Lines 28-34: challenge from the baraita of the Name written on the flesh (no bathing, anointing, standing in filth; mitzva immersion: wrap a reed; R. Yosei: immerse normally without rubbing), and 'kayma lan' the first tanna holds it is not a mitzva and R. Yosei holds it is. Lines 34-36: so all hold it is a mitzva; R. Meir compares sprinkling to immersion, R. Yosei does not. Lines 36-39: R. Chanina Segan: if he compares, also the Yom Kippur priest; if not, not even the parah priest; answer: he does not compare and the parah priest is a mere ma'alah. Lines 39-41: whose view is the baraita 'the only difference between the parah priest and the High Priest on Yom Kippur is that this one' - cut off; line 41 is the catchword. No ruling is stated. Rashi: 1-2 lemmas of the baraita; 2-6 R. Meir dechuya: full purity and sprinkling at its time, each day may be the third or seventh; 6-9 R. Yosei hetter: stringent only as a ma'alah learned from the miluim; 9-10 'why sprinkle at all' under the law of third and seventh; 10-17 immersion at its time from Bamidbar 19, sprinkling compared to it; 17-19 R. Yosei expounds 'vechit'o' as in Kiddushin ch. 3 (62a); 20-23 'lo yirchatz' lest he erase, warning from Devarim 12; 23-25 mitzva immersion, the reed; 26-29 Shabbat 120b, R. Yosei fears he will not find a reed and delay; 30-34 'lo makshinan': sprinkling at its time is no mitzva, third and seventh only bar advancing and require four days between; 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P10 same-screen agreement",
+   "quote": "According to R. Yehuda, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'.",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "ורבי יהודה לקבוע לו מקום"
+   },
+   "problem": "R. Yehuda and R. Shimon are exchanged throughout topic 1. In the Hebrew it is R. Shimon who says 'tamid meratzeh', who is challenged from 'al mitzcho v'nasa', who first uses it for the place and then for 'fit for the forehead' (excluding a broken tzitz); R. Yehuda learns the place from 'al mitzcho' and the broken tzitz from 'metzach'/'mitzcho', which R. Shimon does not find implied. The write-up says the opposite everywhere, and contradicts the page summary, glossary[0], the English shown and its own sourceRef notes.",
+   "fix": "Exchange the two names in every listed field: R. Shimon (tamid = atones) is challenged from 'al mitzcho v'nasa' and answers place, then fit-for-the-forehead; R. Yehuda learns place from 'al mitzcho' and the broken tzitz from 'metzach'/'mitzcho'; R. Shimon does not find that implied."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Rav Huna (statement begun on 7b)",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "תיפוק ליה מעל מצחו אין"
+   },
+   "problem": "The challenge 'let him also learn it from al mitzcho', the concession and the follow-up question are the anonymous Gemara. Rabbah bar Rav Huna's statement is only the tefillin kal v'chomer that ends on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three tanaim disagree here",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "מצח מצחו לא משמע ליה"
+   },
+   "problem": "Only two tannaim appear in this topic, R. Yehuda and R. Shimon; the same sentence goes on to say 'both'.",
+   "fix": "Students may think the two tanaim disagree here about whether a broken tzitz atones.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "מעלה בעלמא כמאן אזלא"
+   },
+   "problem": "Nothing on the page says anything about later practice or that any view was accepted; the Gemara only explains the tannaitic dispute and moves to the next question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this sugya the sprinkling dispute is not about dechuya vs. hutra or about whether immersion at its time is a mitzva, since all the tanaim agree on those; it is about whether sprinkling is compared to immersion.",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה"
+   },
+   "problem": "The topic is purely analytical: the Gemara explains what the tannaim dispute and states no ruling. The topic's own resolution says 'No halachic ruling is stated', and the topic ends cut off. finalRuling must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (baraita credited as Mishnah)",
+   "quote": "The Gemara cites a Mishnah about one with the Name written on his flesh",
+   "hebrew": {
+    "src": "g",
+    "lines": 29,
+    "quote": "והתניא הרי שהיה שם כתוב"
+   },
+   "problem": "The source is introduced with 'vehatanya', a baraita, as the rest of the write-up says.",
+   "fix": "The Gemara cites a baraita about one with the Name written on his flesh, ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "tumah hutra (forbidden)",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "טומאה היתר היא בציבור"
+   },
+   "problem": "Hutra / hetter means permitted, not forbidden; the summary itself glosses it as 'permitted'.",
+   "fix": "tumah hutra (permitted)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "lenient about it only as a mere elevated standard,",
+   "hebrew": {
+    "src": "r",
+    "lines": 8,
+    "quote": "מחמרי בה אלא למעלה בעלמא"
+   },
+   "problem": "Rashi says 'we are stringent (machmerei) about it only as a mere higher standard'. The English says lenient, the opposite.",
+   "fix": "stringent about it only as a mere elevated standard,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "'He shall not wash' - so that he not erase it; and the warning",
+   "hebrew": {
+    "src": "r",
+    "lines": 17,
+    "quote": "לא אמרינן טבילה בזמנה"
+   },
+   "problem": "The English of entries 17 and 20 is exchanged. Entry 17 (zmanah: lo amrinan tevila bizmanah) carries the English of entry 20 (lo yirchatz. shelo yimchakenu ve'azharah) and the reverse, so each is shown against the wrong Hebrew and under the wrong Gemara segment.",
+   "fix": "rashi[17].en: is its time. 'We do not say immersion at its time ; rashi[20].en: 'He shall not wash' - so that he not erase it; and the warning"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "(Deut. 12), next to which stands 'you shall not do so",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "והאי וחטאו דרשינן ליה"
+   },
+   "problem": "The English of entries 18 and 22 is exchanged. Entry 18 (mitzvah. vehai vechit'o darshinan leih) carries the English of entry 22 ((Devarim 12) vesamich leih lo ta'asun ken) and the reverse.",
+   "fix": "rashi[18].en: is a mitzvah' - and this 'and he shall purify himself' he expounds ; rashi[22].en: (Deut. 12), next to which stands 'you shall not do so"
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-008a-l11",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "לאפוקי נשבר הציץ דלא מרצה"
+   },
+   "problem": "The words excluding a broken tzitz stand on Vilna line 11 but belong to segment yoma-008a-l08; the link names l11, which begins later on that line.",
+   "fix": "lineId yoma-008a-l08, vilnaLine 11 (tooling permitting)"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-008a-l39",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "'Ma'alah be'alma' stands on Vilna line 39 but belongs to segment yoma-008a-l38; the link names l39, which begins later on that line.",
+   "fix": "lineId yoma-008a-l38, vilnaLine 39 (tooling permitting)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "relatedSugyot targets and requiresUnderstanding ids on other amudim (7b, 8b, 6a): their content is not in the packet, so the stated reasons could not be checked.",
+  "Rashi's cross references (Kiddushin 62a, Shabbat 120b, Devarim 12, Bamidbar 19) were checked only against Rashi's printed words, not against those sources.",
+  "The Hebrew letters themselves were not checked against a printed Vilna.",
+  "The English shown (Sefaria layer) was read for agreement with the write-up but not audited word by word; its added explanatory text was not judged."
+ ]
+}

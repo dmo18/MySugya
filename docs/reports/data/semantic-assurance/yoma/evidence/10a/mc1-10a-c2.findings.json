@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-10a-c2",
+ "contextId": "isolated-agent-folder-mc1-10a-c2",
+ "daf": "10a",
+ "pageReading": "L1-2: end of the statement begun on 9b: although God enlarges Yefet, the Shechina rests only in the tents of Shem (Rashi 1-2: Persians built the Second Temple, but the Shechina rested only in the First, built by Shlomo of Shem's seed). L2-9: Gemara asks how we know the Persians come from Yefet; verse 'the sons of Yefet: Gomer, Magog, Madai, Yavan, Tuval, Meshech, Tiras'; Gomer=Germamia, Magog=Kandia, Madai=Macedonia, Yavan as it sounds, Tuval=Beit Unyaki, Meshech=Musya; Tiras: R. Simai (some say R. Simon) and the Rabbis dispute, one says Beit Trayki, one says Persia; Rav Yosef taught Tiras is Persia. L10-12: Savtah, Raamah, Savtecha: Rav Yosef taught inner and outer Sakistan, 100 parsa between them, circumference 1000 parsa (Rashi 3-6). L12-15: Bavel as it sounds, Erech=Orichut, Akkad=Baskar, Kalneh=Nufar Ninfi. L15-25: Asshur=Silek (Rav Yosef); Nineveh as it sounds, Rechovot Ir=Perat of Meishan, Kalach=Perat of Borsif, Resen=Aktisfon; 'the great city' is Nineveh, from Jonah's 'Nineveh was a great city to God, a walk of three days'. L25-28: tana: Achiman most skilled of the brothers, Sheshai makes the land like pits, Talmai makes it furrows; 'another explanation' (Rashi 14: not to be read): Achiman built Anat, Sheshai Alush, Talmai Talbush; yelidei ha-Anak: they wear the sun as a necklace by their height. L28-30: R. Yehoshua ben Levi in Rabbi's name: Rome will fall to Persia, from Jeremiah 49:20 'the youngest of the flock'. L30-32: Rabbah bar Ulla objects: why Persia (the ram = kings of Media and Persia)? say Greece (the goat = king of Greece). L32-34: when Rav Chaviva bar Surmaki went up he said it before a certain sage, who replied: one who cannot explain verses refutes Rabbi? 'youngest of the flock' = youngest of his brothers, as Rav Yosef taught Tiras is Persia. L34-37: Rabbah bar bar Chana, R. Yochanan, in the name of R. Yehuda beRabbi Ilai: Rome will fall to Persia by kal vachomer from the First and Second Temples (Chaldeans fell to Persians, Rashi 19-21: Belshazzar to Darius and Cyrus). L37-38: Rav: Persia will fall to Rome; Rav Kahana and Rav Assi: builders to destroyers? He: yes, the King's decree; some say: they too destroy synagogues. L39-41: baraita likewise, both reasons; Rav Yehuda in Rav's name: the son of David does not come until wicked Rome spreads over the whole world nine months (Micah 5:2). L41-42: baraita: no Temple chamber had a mezuza except Parhedrin, which had a residence for the High Priest. L42-43: R. Yehuda: other chambers had residences and no mezuza; Parhedrin's was a decree (Rashi 23-25: explained later, lest they say the High Priest is in prison). L44: what is R. Yehuda's reason? Rava: R. Yehuda holds a house not made for summer and winter is not a house. L45-46: Abaye objects from Amos 'winter house ... summer house'; Rava: those are called winter house and summer house, not plain 'house'. L46-47: Abaye objects: festival sukkah on the festival, R. Yehuda obligates and the Sages exempt, and it was taught R. Yehuda obligates in eruv, mezuza and maaser (Rashi 26-34); if you say rabbinic, fine for eruv and mezuza, but maaser? L48: 'dilma', catchword, the challenge is cut off; left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "pierces and rises through the window of the sky. 'said",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "חוץ מן היקף חיצונה לכל צד מאה"
+   },
+   "problem": "The English of entries 5 and 16 is exchanged. Entry 5 (Sakistan: the inner one is distant from the outer circumference by a hundred on every side) carries the English of entry 16 (the giant's neck pierces the window of the sky; 'said'), and entry 16 carries entry 5's.",
+   "fix": "rashi[5].en: \"from the circumference of the outer one, on every side, by a hundred\"; rashi[16].en: \"pierces and rises through the window of the sky. 'said\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "join in an eruv with them. 'and in mezuza' - even though it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "דריוש המדי וכורש הפרסי חתנו"
+   },
+   "problem": "The English of entries 21 and 33 is exchanged. Entry 21 (Darius the Mede and Cyrus the Persian, his son-in-law) carries the eruv/mezuza English of entry 33, and entry 33 carries entry 21's.",
+   "fix": "rashi[21].en: \"Daryavesh the Mede and Koresh the Persian, his son-in-law.\"; rashi[33].en: \"join in an eruv with them. 'and in mezuza' - even though it is not\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term in Rashi English",
+   "quote": "that tevel does not become exempt in tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "אין הטבל מתחייב במעשר"
+   },
+   "problem": "Rashi says untithed produce does not become liable (mitchayev) to tithe until it sees the front of the house. The English says 'exempt', the opposite.",
+   "fix": "that tevel does not become liable to tithe, forbidding one to eat"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (a general rule the page does not state); arguably S1",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "חד אמר זו בית תרייקי וחד"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts being treated stringently. The lines only record a dispute over Tiras and Rav Yosef's teaching; the passage is aggadic identification of names.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah instead of the verse)",
+   "quote": "Yefet's sons as listed in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דכתיב בני יפת גומר ומגוג"
+   },
+   "problem": "The list of Yefet's sons is a verse (dichtiv, Genesis 10:2), not a Mishnah. There is no Mishnah on this amud.",
+   "fix": "Lineage: Yefet's sons as listed in the verse (Genesis 10:2), with Tiras identified as Persia by Rav Yosef ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[0].label",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number through the topic (two changed to three)",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     38
+    ],
+    "quote": "אמר להו אין גזירת מלך היא איכא דאמרי"
+   },
+   "problem": "The topic says 'three' wherever the page has two: two teachings/sources that Rome falls to Persia (R. Yehoshua ben Levi in Rabbi's name; R. Yehuda beRabbi Ilai's kal vachomer), two Temples in the kal vachomer (first and second), and two alternative answers of Rav (King's decree; or, some say, they too destroy synagogues). The fields themselves then list only two items.",
+   "fix": "Replace 'three' with 'two' in each listed field (two sources/teachings, two Temples, two alternative answers/versions/ways)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction: Rav presented as agreeing",
+   "quote": "Rav agrees: Persia is destined to fall into the hands of Rome.",
+   "hebrew": {
+    "src": "g",
+    "lines": 37,
+    "quote": "אמר רב עתידה פרס שתפול ביד רומי"
+   },
+   "problem": "Rav states the opposite of the preceding teachings (Rome will fall to Persia); he does not agree with them. The step's own label and type say 'dissents'.",
+   "fix": "Rav says: Persia is destined to fall into the hands of Rome."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty for an aggadic topic with an undecided dispute; no halacha is stated",
+   "quote": "The halacha follows this conclusion: Rav holds that Persia, which built the Second Temple, will fall to Rome",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "תניא נמי הכי עתידה פרס שתפול ביד רומי"
+   },
+   "problem": "The topic is aggadic prediction with two opposing views; the page states no halachic ruling and no decision ('the halacha follows'). A baraita supporting Rav is not a ruling stated in so many words.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8: two sages exchanged through the topic (Rava and R. Yehuda)",
+   "quote": "Rava objects: were there not several chambers in the Temple that had a residence, yet had no mezuza?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "אמר ר' יהודה והלא כמה לשכות היו במקדש"
+   },
+   "problem": "Rava and R. Yehuda are exchanged throughout the topic. On the page R. Yehuda (the tanna in the baraita) objects and says the Parhedrin mezuza was a decree; Rava (line 44: amar (Rava) kasavar Rabbi Yehuda) explains that R. Yehuda holds a house not made for summer and winter is not a house; Rava answers Abaye's Amos challenge; and the sukkah teaching is R. Yehuda mechayev (eruv, mezuza, maaser), challenged against Rava's explanation. The page summary and the source-link notes have the names the right way round, so the screen also contradicts itself.",
+   "fix": "Exchange the two names back in every listed field: R. Yehuda objects / says decree / obligates the sukkah; Rava explains R. Yehuda's reason and answers Abaye."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying word without brackets",
+   "quote": "since the tanna was expounding names",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "איידי דדריש שמהתא"
+   },
+   "problem": "Rashi's line has no subject word; 'the tanna' is an unbracketed addition (harmless).",
+   "fix": "since [the tanna] was expounding names, he cited this one as well."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 274,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (outside the standard).",
+  "Scripture chapter and verse numbers in the write-up and segment English were not verified against a Bible, only against what the page shows.",
+  "Place-name transliterations (Germamia, Kandia, Orichut etc.) were checked for identity with the pointed text only, not for style.",
+  "Segment English (owner layer) was read against the Hebrew for gross disagreement only; no finding raised."
+ ]
+}

@@ -1,0 +1,6618 @@
+{
+ "module": "yoma",
+ "daf": "9a",
+ "candidateFingerprint": "560b454a39730fd748e2563b447aedbded0e617748a0cb8c1e68a7f7b8da6ab4",
+ "topics": [
+  {
+   "sugyaId": "yoma-009a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 8
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "8b",
+    "startVilnaLine": 29,
+    "endVilnaLine": 32,
+    "justification": "9a line 1 opens inside a reason clause ('lefi sheshalach'); 8b lines 29-32 hold the Mishnah about the bakers, the 'bishlama terumah gedolah la detanya' that introduces the baraita, and its first word 'lefi'."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1-8 and Rashi 1-17 for a leftover wrong reading (for example the baraita credited to the Gemara, or Ulla's reason given for the tithes); none found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Speakers Baraita, Gemara, Ulla and the Rashi attributions (Yochanan the High Priest, bakers, officers of the king) checked against lines 1, 3, 5, 8 and Rashi 1, 12, 17."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Ulla is the only named amora in every field that mentions the parhedrin answer; the burden of proof is given to the Gemara and to Rashi's explanation consistently."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Quiz answers, misconception, anchors and visual items repeat the same three reasons as the argument steps; no different conclusion found."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "learning.resolution claims only what lines 3-8 state (burden of proof; Ulla's 'la atrechunhu rabbanan'); finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 9b appears; the only off-page material is 8b background in prerequisiteKnowledge[1], relatedSugyot[0] and the Baraita speaker."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each sentence quoted to lines 1-8 or Rashi 1-17; the 'baraita' identification itself rests on 8b line 31 (detanya), recorded under the speaker entry."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs checked against lines 1-2 with Rashi 1, and lines 4-8."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty in the packet; no ruling text to go stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "dafLevel.summary, oneLine and shortSummary follow lines 1-22 in order with the page's numbers and names."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "ahaMoment, coreMove, coreTension, learningBlocker, memoryAnchor, resolution, takeaway checked sentence by sentence against lines 1-8 and Rashi 4-11."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Misconception (burden of proof covering maaser sheni) is answered by the 'ela maaser sheni' turn on line 4."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "8b s03 reason matches 8b lines 31-32; the 9a s02 reason matches the statement starting on line 8."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both items restate lines 1-2 and 5-8 with Rashi 1; nothing extra."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step refs land on lines 1, 3, 4, 5, 8, where the quoted words stand; step-05 names segment l08 for words that end segment l05 on the same Vilna line 8 (P2 convention)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes for this topic's own fields are in lines 1-8; relatedSugyot[1] describes lines 11-14 of the next topic, noted on that entry."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Produce whose tithing is in doubt. Rashi on line 1 identifies the one who 'sent and saw' as Yochanan the High Priest, who decreed concerning dema'i; Rashi on 'hamotzi mechaveiro' (Gemara lines 3-4) speaks of produce bought from an am ha'aretz who may not have tithed.",
+     "claims": [
+      {
+       "claim": "dema'i is the subject of a decree; the gloss 'produce whose tithing is in doubt' explains that term",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שגזר על הדמאי"
+       }
+      },
+      {
+       "claim": "Rashi on line 1 names the sender as Yochanan the High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "the Gemara's 'sent and saw' that Rashi is identifying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ששלח בכל גבולי ישראל וראה"
+       }
+      },
+      {
+       "claim": "the phrase hamotzi mechaveiro starts on Gemara line 3",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "and ends on Gemara line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה"
+       }
+      },
+      {
+       "claim": "Rashi there speaks of an am ha'aretz seller who may not have tithed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שלא עישר עם הארץ שלקחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "דְּמַאי",
+     "claims": [
+      {
+       "claim": "the headword is the term Rashi uses for Yochanan's decree",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הדמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Dema'i",
+     "claims": [
+      {
+       "claim": "Dema'i transliterates Rashi's word demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "על הדמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "One who extracts from his fellow bears the burden of proof. Rashi applies it here: the buyer may tell the Levite and the poor man to bring proof that the am ha'aretz from whom he bought did not tithe.",
+     "claims": [
+      {
+       "claim": "one who extracts from his fellow bears the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "Rashi: he may tell the Levite and the poor man 'bring'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וללוי ועני יאמר הביאו"
+       }
+      },
+      {
+       "claim": "proof that the am ha'aretz he bought from did not tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ראיה שלא עישר עם הארץ שלקחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַמּוֹצִיא מֵחֲבֵירוֹ עָלָיו הָרְאָיָה",
+     "claims": [
+      {
+       "claim": "the headword is the principle as the Gemara words it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Hamotzi mechaveiro alav hare'ayah",
+     "claims": [
+      {
+       "claim": "Hamotzi mechaveiro transliterates the first two words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "alav hare'ayah transliterates the last two words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "9a opens at the end of a baraita: because he sent throughout the borders of Israel and saw that people separated only terumah gedolah (Rashi identifies him as Yochanan the High Priest, who decreed concerning dema'i). The Gemara explains that maaser rishon and maaser ani are not required because one who extracts from his fellow bears the burden of proof, then challenges: maaser sheni should be separated, taken up, and eaten in Jerusalem. Ulla answers that because the parhedrin beat them all twelve months and tell them 'sell cheaply,' the Rabbis did not burden them; the Gemara defines parhedrin as pursei (Rashi: officers of the king). Rabbah bar bar Chana in R. Yochanan's name then applies Proverbs 10:27 to the Temples: the First Temple stood 410 years with only 18 High Priests, the Second stood 420 years with more than 300; after removing the tenures of Shimon HaTzaddik, Yochanan the High Priest, Yishmael ben Pavi, and (some say) R. Elazar ben Charsom, each of the rest did not complete his year. Finally, R. Yochanan ben Torta says Shiloh was destroyed for gilui arayot and bizayon kodashim; the Gemara cites 1 Samuel 2:22 for gilui arayot and begins, 'even though' R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, 'since they delayed' - and the amud ends there, mid-sentence; bizayon kodashim is not yet discussed on 9a.",
+     "claims": [
+      {
+       "claim": "the amud opens mid-reason: because he sent throughout the borders of Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח בכל גבולי ישראל"
+       }
+      },
+      {
+       "claim": "he saw that only terumah gedolah was separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מפרישין אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: he is Yochanan the High Priest who decreed on dema'i",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יוחנן כהן גדול שגזר על הדמאי"
+       }
+      },
+      {
+       "claim": "maaser rishon and maaser ani are also not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ראשון ומעשר עני נמי לא"
+       }
+      },
+      {
+       "claim": "the reason given is the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "challenge: maaser sheni should be separated and taken up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני נפרשו ונסקו"
+       }
+      },
+      {
+       "claim": "and eaten in Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Ulla answers, starting from the parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין"
+       }
+      },
+      {
+       "claim": "they beat them all twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "and tell them to sell cheaply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מכרו בזול"
+       }
+      },
+      {
+       "claim": "so the Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      },
+      {
+       "claim": "the Gemara defines parhedrin as pursei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין פורסי"
+       }
+      },
+      {
+       "claim": "Rashi glosses pursei as officers of the king",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rabbah bar bar Chana in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "he expounds the Proverbs verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מאי דכתיב יראת ה' תוסיף ימים"
+       }
+      },
+      {
+       "claim": "First Temple stood 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "זה מקדש ראשון שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "with only 18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "Second Temple stood 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "זה מקדש שני שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "with more than 300 priests serving",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "Shimon HaTzaddik's tenure is removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "Yochanan the High Priest's tenure is removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "Yishmael ben Pavi's tenure is removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "some say also R. Elazar ben Charsom's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "each of the rest did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      },
+      {
+       "claim": "R. Yochanan ben Torta asks why Shiloh was destroyed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "א\"ר יוחנן בן תורתא מפני מה חרבה שילה"
+       }
+      },
+      {
+       "claim": "the two causes: gilui arayot and bizayon kodashim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse about Eli (1 Samuel 2:22) is cited for gilui arayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב ועלי זקן מאד"
+       }
+      },
+      {
+       "claim": "'even though' R. Shmuel bar Nachmani said in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "whoever says Eli's sons sinned is mistaken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "the amud's last words are 'since they delayed', mid-sentence; no bizayon kodashim proof precedes them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: only terumah gedolah was being separated",
+     "claims": [
+      {
+       "claim": "he saw that nothing but terumah gedolah was being separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "וראה שאין מפרישין אלא תרומה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word 'Baraita' in the label is the speaker identification, which this amud does not mark; see the speaker entry (8b line 31)."
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "End of the baraita's reason",
+     "claims": [
+      {
+       "claim": "line 1 carries the tail of a reason clause ('because he sent') whose opening is not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "8b introduces the passage with 'detanya', marking a baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא דתניא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "8b's last word 'lefi' is the first word of the baraita's reason, which 9a line 1 continues",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "דתניא לפי"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Because he sent throughout the borders of Israel and saw that people separated only terumah gedolah. Rashi identifies him as Yochanan the High Priest, who decreed concerning dema'i.",
+     "claims": [
+      {
+       "claim": "he sent throughout the borders of Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ששלח בכל גבולי ישראל"
+       }
+      },
+      {
+       "claim": "people separated terumah gedolah alone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "Rashi's lemma 'because he sent' is glossed as Yochanan the High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח. יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "who decreed concerning dema'i",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שגזר על הדמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 give the 'lefi she...' reason clause of the cited teaching, a stated cause rather than a question or reply, so 'explanation' fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Maaser rishon and maaser ani: burden of proof",
+     "claims": [
+      {
+       "claim": "the two gifts named are maaser rishon and maaser ani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעשר ראשון ומעשר עני"
+       }
+      },
+      {
+       "claim": "the ground given for them is the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Burden of proof for maaser rishon and maaser ani",
+     "claims": [
+      {
+       "claim": "line 3 holds the exemption of the two tithes and the opening of the burden-of-proof principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ומעשר עני נמי לא המוציא מחבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Aramaic 'nami la' is the anonymous Gemara's own voice, with no named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Maaser rishon and maaser ani are also not required: one who extracts from his fellow bears the burden of proof. Rashi explains that once separated and released from tevel, only a doubt of robbing the Levites and the poor remains, so the buyer may tell them to bring proof that the am ha'aretz seller did not tithe; terumat maaser, however, must be given to a kohen.",
+     "claims": [
+      {
+       "claim": "these two tithes are also not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ראשון ומעשר עני נמי לא"
+       }
+      },
+      {
+       "claim": "because the extractor bears the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "Rashi: once he has separated it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכי אפרשיה"
+       }
+      },
+      {
+       "claim": "and released it from tevel",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ואפקעיה משום טבל"
+       }
+      },
+      {
+       "claim": "only a doubt of robbing Levites and the poor remains",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אין בו אלא ספק גזל לויים ועניים"
+       }
+      },
+      {
+       "claim": "so he may tell Levite and poor man to bring",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וללוי ועני יאמר הביאו"
+       }
+      },
+      {
+       "claim": "proof that the am ha'aretz did not tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ראיה שלא עישר עם הארץ"
+       }
+      },
+      {
+       "claim": "terumat maaser, by contrast, must be given to a kohen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מתרומת מעשר שבתוך מעשר ראשון אותה יתן לכהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2-4 state a rule ('nami la') and attach its reason (hamotzi mechaveiro) without any question being asked, which is an explanation."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Challenge: maaser sheni could be separated and eaten in Jerusalem",
+     "claims": [
+      {
+       "claim": "'ela' turns to maaser sheni as an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני"
+       }
+      },
+      {
+       "claim": "it could be separated, taken up and eaten in Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "נפרשו ונסקו וניכלוהו בירושלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Challenge regarding maaser sheni",
+     "claims": [
+      {
+       "claim": "line 4 is where the maaser sheni objection is voiced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מעשר שני נפרשו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unattributed Aramaic objection, so the anonymous Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "נפרשו ונסקו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "But maaser sheni - let them separate it, take it up, and eat it in Jerusalem! Rashi: it carries the prohibition 'you may not eat within your gates,' and they lose nothing, since they eat it themselves in Jerusalem.",
+     "claims": [
+      {
+       "claim": "but maaser sheni: let them separate it and take it up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני נפרשו ונסקו"
+       }
+      },
+      {
+       "claim": "and eat it in Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Rashi's comment on this lemma: 'for it has'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נפרשו ונסקו. שהרי יש בו"
+       }
+      },
+      {
+       "claim": "the prohibition 'you may not eat within your gates'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "איסור לא תוכל לאכול בשעריך"
+       }
+      },
+      {
+       "claim": "since they do not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הואיל ולא"
+       }
+      },
+      {
+       "claim": "lose anything by it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "פסדי ביה מידי"
+       }
+      },
+      {
+       "claim": "for they themselves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דהא אינהו נפשייהו"
+       }
+      },
+      {
+       "claim": "afterwards eat it in Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הדר קא אכלי ליה בירושלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4-5 open with 'ela' and the jussive 'nafreshu', pressing a case the preceding reason does not cover, which is a challenge."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Ulla: the parhedrin beat them, so the Rabbis did not burden them",
+     "claims": [
+      {
+       "claim": "the speaker is Ulla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      },
+      {
+       "claim": "the parhedrin beat them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הללו חובטין אותן"
+       }
+      },
+      {
+       "claim": "so they were not burdened",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא אטרחונהו"
+       }
+      },
+      {
+       "claim": "by the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Ulla's answer",
+     "claims": [
+      {
+       "claim": "Ulla's reply begins on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Ulla",
+     "claims": [
+      {
+       "claim": "the statement is introduced 'Ulla said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Since these parhedrin beat them all twelve months and say to them 'sell cheaply, sell cheaply,' the Rabbis did not burden them. Rashi: 'them' are the bakers; the officials, renewed each year, press to find pretexts to collect money; and the Rabbis relied on most amei ha'aretz tithing.",
+     "claims": [
+      {
+       "claim": "since these parhedrin beat them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מתוך שפרהדרין הללו חובטין אותן"
+       }
+      },
+      {
+       "claim": "all twelve months and say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כל י\"ב חדש ואומרים"
+       }
+      },
+      {
+       "claim": "to them 'sell cheaply, sell cheaply'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "להן מכרו בזול מכרו בזול"
+       }
+      },
+      {
+       "claim": "the Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      },
+      {
+       "claim": "Rashi: 'them' are the bakers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "חובטין אותן. (מן) הנחתומין"
+       }
+      },
+      {
+       "claim": "the appointees are renewed from year to year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "משנה לשנה הממונים מתחדשין"
+       }
+      },
+      {
+       "claim": "and press to find pretexts to collect money",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומכבידין למצוא עלילות לגבות ממון"
+       }
+      },
+      {
+       "claim": "the Rabbis relied on most amei ha'aretz tithing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וסמכו לומר שרוב עמי הארץ מעשרין הן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ulla's 'mitokh she...' on lines 5-8 replies directly to the maaser sheni objection of line 4, so it is an answer."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "What are parhedrin? Pursei",
+     "claims": [
+      {
+       "claim": "question 'what are parhedrin' and the one-word reply pursei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין פורסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Definition of parhedrin",
+     "claims": [
+      {
+       "claim": "line 8 is where the term is defined",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "פרהדרין פורסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an anonymous 'mai' question, the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "What are parhedrin? Pursei. Rashi: officers of the king.",
+     "claims": [
+      {
+       "claim": "what are parhedrin?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין"
+       }
+      },
+      {
+       "claim": "pursei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "פורסי"
+       }
+      },
+      {
+       "claim": "Rashi on pursei: officers of the king",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פורסי. פקידי המלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 8 asks 'mai parhedrin' and gives a gloss of the word used in Ulla's statement, a term clarification."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The eight lines pack a truncated baraita, a legal principle, a challenge and Ulla's answer, and need dema'i background, so more than a beginner passage but with no extended dialectic."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which part of the answer rests on the burden of proof, and which part rests on Ulla's account of the parhedrin?",
+     "claims": [
+      {
+       "claim": "one part of the answer rests on the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "another part rests on what Ulla reports of the parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The baraita ends: he saw that people separated only terumah gedolah; maaser rishon and maaser ani are excused because the one who extracts bears the burden of proof; to the challenge that maaser sheni could be separated and eaten in Jerusalem, Ulla answers that the parhedrin already beat them all year, so the Rabbis did not burden them.",
+     "claims": [
+      {
+       "claim": "the opening reason ends with what he saw: only terumah gedolah separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "וראה שאין מפרישין אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "the two tithes are excused",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעשר ראשון ומעשר עני נמי לא"
+       }
+      },
+      {
+       "claim": "on the extractor principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "the maaser sheni challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מעשר שני נפרשו ונסקו וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Ulla replies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      },
+      {
+       "claim": "the parhedrin beat them the whole year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "hence no burden from the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The baraita's reason concludes: he sent throughout the borders of Israel and saw that people separated only terumah gedolah. Rashi identifies him as Yochanan the High Priest, who decreed concerning dema'i. The Gemara adds that maaser rishon and maaser ani are not required either, since one who extracts from his fellow bears the burden of proof; Rashi explains that the buyer can tell the Levite and the poor man to bring proof that the am ha'aretz seller did not tithe. The Gemara challenges: maaser sheni should be separated, taken up, and eaten in Jerusalem. Ulla answers: since these parhedrin beat them all twelve months and say 'sell cheaply, sell cheaply,' the Rabbis did not burden them (Rashi: 'them' are the bakers). The Gemara asks what parhedrin are and answers: pursei, which Rashi explains as officers of the king.",
+     "claims": [
+      {
+       "claim": "the reason: he sent throughout the borders of Israel and saw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח בכל גבולי ישראל וראה"
+       }
+      },
+      {
+       "claim": "only terumah gedolah was separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מפרישין אלא תרומה גדולה"
+       }
+      },
+      {
+       "claim": "Rashi's identification of him and of his decree",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יוחנן כהן גדול שגזר על הדמאי"
+       }
+      },
+      {
+       "claim": "the Gemara adds the two tithes with the extractor principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "נמי לא המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "Rashi: the buyer speaks to Levite and poor man",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וללוי ועני יאמר"
+       }
+      },
+      {
+       "claim": "demanding proof that the am ha'aretz seller did not tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ראיה שלא עישר עם הארץ שלקחתי"
+       }
+      },
+      {
+       "claim": "the challenge from maaser sheni",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני נפרשו ונסקו"
+       }
+      },
+      {
+       "claim": "which could be eaten in Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Ulla: these parhedrin beat them all twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מתוך שפרהדרין הללו חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "saying 'sell cheaply' twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מכרו בזול מכרו בזול"
+       }
+      },
+      {
+       "claim": "they were not burdened",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לא אטרחונהו"
+       }
+      },
+      {
+       "claim": "Rashi: the ones beaten are the bakers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנחתומין"
+       }
+      },
+      {
+       "claim": "the Gemara's question and answer on the word parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין פורסי"
+       }
+      },
+      {
+       "claim": "Rashi's gloss of pursei",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פקידי המלך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Terumah gedolah, burden of proof, and Ulla on the parhedrin",
+     "claims": [
+      {
+       "claim": "terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תרומה גדולה"
+       }
+      },
+      {
+       "claim": "burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה"
+       }
+      },
+      {
+       "claim": "Ulla on the parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The section gives a separate reason for each gift: the baraita's report of what people separated, the burden-of-proof principle for maaser rishon and maaser ani, and Ulla's account of the parhedrin for not imposing maaser sheni after the Gemara's challenge.",
+     "claims": [
+      {
+       "claim": "the report of what people separated concerns terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מפרישין אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "'nami' adds the two tithes as a further exemption with its own ground",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ראשון ומעשר עני נמי לא המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "maaser sheni is raised as a separate challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני"
+       }
+      },
+      {
+       "claim": "and receives Ulla's separate reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara does not reuse the burden-of-proof answer for maaser sheni. Rashi on the challenge: maaser sheni carries the prohibition 'you may not eat within your gates,' and they lose nothing by separating it, since they themselves then eat it in Jerusalem. Ulla then gives a different reason, about the parhedrin.",
+     "claims": [
+      {
+       "claim": "'ela' sets maaser sheni apart from what the burden of proof covered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני"
+       }
+      },
+      {
+       "claim": "Rashi on the challenge: it carries 'you may not eat within your gates'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "איסור לא תוכל לאכול בשעריך"
+       }
+      },
+      {
+       "claim": "Rashi: nothing is lost, for they themselves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "פסדי ביה מידי דהא אינהו נפשייהו"
+       }
+      },
+      {
+       "claim": "then eat it in Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הדר קא אכלי ליה בירושלים"
+       }
+      },
+      {
+       "claim": "Ulla's reason is about the parhedrin, not about proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מתוך שפרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Ulla answers the maaser sheni challenge with a different kind of reason from the burden of proof: the Rabbis did not burden those whom the parhedrin already beat all twelve months with demands to sell cheaply.",
+     "claims": [
+      {
+       "claim": "Ulla replies with a 'since' clause of his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך"
+       }
+      },
+      {
+       "claim": "they are already beaten all twelve months and told",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "חובטין אותן כל י\"ב חדש ואומרים"
+       }
+      },
+      {
+       "claim": "to sell cheaply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "להן מכרו בזול"
+       }
+      },
+      {
+       "claim": "therefore the Rabbis added no burden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The burden-of-proof answer covers maaser rishon and maaser ani, but the Gemara challenges that maaser sheni could simply be separated, taken up, and eaten in Jerusalem. Ulla answers that the parhedrin beat them all twelve months and tell them to sell cheaply, so the Rabbis did not burden them.",
+     "claims": [
+      {
+       "claim": "the burden-of-proof answer, attached to the two tithes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "the objection that maaser sheni can be separated and taken up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני נפרשו ונסקו"
+       }
+      },
+      {
+       "claim": "and eaten in Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Ulla: the beating lasts twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הללו חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "the demand to sell cheaply, so no burden was added",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מכרו בזול מכרו בזול לא אטרחונהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "After the Gemara challenges that maaser sheni could be separated and eaten in Jerusalem, why does Ulla say the Rabbis did not burden them with it?",
+     "claims": [
+      {
+       "claim": "the challenge precedes Ulla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "נפרשו ונסקו וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "Ulla is the one who answers it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      },
+      {
+       "claim": "his conclusion is that the Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Do not read the baraita as saying terumat maaser was reliably separated. The line says only that people separated terumah gedolah; Rashi explains that terumat maaser within maaser rishon must still be given to a kohen because, in Rashi's words, there is a prohibition and a sin liable to death in eating it.",
+     "claims": [
+      {
+       "claim": "the line says they separated nothing but terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שאין מפרישין אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "Rashi singles out the terumat maaser inside maaser rishon",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מתרומת מעשר שבתוך מעשר ראשון"
+       }
+      },
+      {
+       "claim": "that he must give to a kohen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אותה יתן לכהן"
+       }
+      },
+      {
+       "claim": "Rashi's words: a prohibition and a sin of death in eating it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שיש איסור ועון מיתה באכילתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Only terumah gedolah was being separated. Maaser rishon and maaser ani: the one who extracts bears the burden of proof. Maaser sheni: Ulla - the parhedrin beat them all year, so the Rabbis did not burden them.",
+     "claims": [
+      {
+       "claim": "terumah gedolah alone was separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "the two tithes go with the extractor rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעשר ראשון ומעשר עני נמי לא המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "maaser sheni is the third item",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מעשר שני"
+       }
+      },
+      {
+       "claim": "Ulla: the parhedrin beat them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין הללו חובטין אותן"
+       }
+      },
+      {
+       "claim": "all year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "practical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ulla's ground on lines 5-8 is the bakers' actual hardship under the parhedrin, a consideration of circumstance rather than a textual derivation, so 'practical' fits the topic's distinctive move."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Each gift gets its own reason on the page: the baraita's report for terumah gedolah, the burden-of-proof principle for maaser rishon and maaser ani, and Ulla's account of the parhedrin for maaser sheni.",
+     "claims": [
+      {
+       "claim": "the report is about terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "'also not' shows the report served as the reason for a first exemption, to which the tithes are now added",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "נמי לא"
+       }
+      },
+      {
+       "claim": "burden of proof for the two tithes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה"
+       }
+      },
+      {
+       "claim": "maaser sheni treated on its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני"
+       }
+      },
+      {
+       "claim": "with Ulla's parhedrin account",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מתוך שפרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Maaser rishon and maaser ani are answered by the burden of proof (Rashi: the Levite and poor man must prove the am ha'aretz seller did not tithe), and the maaser sheni challenge is answered by Ulla: the Rabbis did not burden them because of the parhedrin.",
+     "claims": [
+      {
+       "claim": "the two tithes are settled by the burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומעשר עני נמי לא המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "Rashi: Levite and poor man are told to bring",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וללוי ועני יאמר הביאו"
+       }
+      },
+      {
+       "claim": "proof the am ha'aretz did not tithe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ראיה שלא עישר עם הארץ"
+       }
+      },
+      {
+       "claim": "Ulla settles maaser sheni by the parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא מתוך שפרהדרין"
+       }
+      },
+      {
+       "claim": "the Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Maaser rishon and maaser ani are not required because one who extracts from his fellow bears the burden of proof; for maaser sheni, Ulla says the Rabbis did not burden them because the parhedrin beat them all twelve months demanding that they sell cheaply.",
+     "claims": [
+      {
+       "claim": "the two tithes are not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעשר ראשון ומעשר עני נמי לא"
+       }
+      },
+      {
+       "claim": "because of the extractor's burden of proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "for maaser sheni",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מעשר שני"
+       }
+      },
+      {
+       "claim": "it is Ulla who speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      },
+      {
+       "claim": "beaten all twelve months with the demand to sell cheaply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "חובטין אותן כל י\"ב חדש ואומרים להן מכרו בזול"
+       }
+      },
+      {
+       "claim": "the Rabbis did not burden them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway turns on the rule 'hamotzi mechaveiro alav hare'ayah' of lines 3-4 as applied to the tithes, a legal principle, though Ulla's half is a circumstantial ground."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The burden of proof is given only for maaser rishon and maaser ani. For maaser sheni the Gemara challenges that it could be separated and eaten in Jerusalem, and Ulla answers with the parhedrin's pressure.",
+     "claims": [
+      {
+       "claim": "the principle is attached to maaser rishon and maaser ani only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מעשר ראשון ומעשר עני נמי לא המוציא מחבירו"
+       }
+      },
+      {
+       "claim": "maaser sheni is then challenged separately",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אלא מעשר שני נפרשו ונסקו"
+       }
+      },
+      {
+       "claim": "eaten in Jerusalem; Ulla answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "וניכלוהו בירושלם אמר עולא"
+       }
+      },
+      {
+       "claim": "with the parhedrin's pressure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "חובטין אותן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The same burden-of-proof reason covers maaser sheni.",
+     "claims": [
+      {
+       "claim": "the page moves with 'ela' from the burden of proof to maaser sheni, so the same reason is not extended to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "עליו הראיה אלא מעשר שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "What dema'i is and the separation of terumah and tithes",
+     "claims": [
+      {
+       "claim": "the passage presupposes the dema'i decree (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שגזר על הדמאי"
+       }
+      },
+      {
+       "claim": "and the separation of terumah and tithes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תרומה גדולה בלבד מעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud only: a Mishnah quoted there says the Sages obligated bakers to separate only terumat maaser and challah, and the Gemara began explaining why not terumah gedolah by quoting a baraita whose reason ends at the top of 9a",
+     "claims": [
+      {
+       "claim": "8b quotes a Mishnah ('tenan hatam'): the bakers were not obligated",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין לא חייבו אותן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "by the Sages to separate anything but terumat maaser and challah",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "חכמים להפריש אלא תרומת מעשר וחלה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Gemara starts explaining 'not terumah gedolah' by citing a baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא דתניא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "whose reason starts with 8b's last word 'lefi' and runs on to the top of 9a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "לא דתניא לפי"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "That people separated only terumah gedolah. Rashi identifies him as Yochanan the High Priest, who decreed concerning dema'i.",
+     "claims": [
+      {
+       "claim": "what he saw: no separation except terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שאין מפרישין אלא תרומה גדולה בלבד"
+       }
+      },
+      {
+       "claim": "Rashi: Yochanan the High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "decreer of dema'i",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שגזר על הדמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the baraita's reason, what did he see when he sent throughout the borders of Israel?",
+     "claims": [
+      {
+       "claim": "the reason clause: he sent throughout Israel's borders and saw",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח בכל גבולי ישראל וראה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Since the parhedrin beat them all twelve months and told them 'sell cheaply, sell cheaply,' the Rabbis did not burden them.",
+     "claims": [
+      {
+       "claim": "since the parhedrin beat them all twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מתוך שפרהדרין הללו חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "and told them 'sell cheaply, sell cheaply'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ואומרים להן מכרו בזול מכרו בזול"
+       }
+      },
+      {
+       "claim": "no burden from the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Ulla answer the challenge that maaser sheni could be separated and eaten in Jerusalem?",
+     "claims": [
+      {
+       "claim": "the challenge being answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מעשר שני נפרשו ונסקו וניכלוהו בירושלם"
+       }
+      },
+      {
+       "claim": "by Ulla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The baraita whose reason concludes at the top of 9a begins here",
+     "claims": [
+      {
+       "claim": "the baraita is introduced on 8b line 31",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "תרומה גדולה לא דתניא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "and its reason begins with 8b's final word 'lefi'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "דתניא לפי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "9a line 1 carries on that reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפי ששלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "Immediately following: First- and Second-Temple High Priest statistics",
+     "claims": [
+      {
+       "claim": "the next statement begins on this topic's last line, immediately after pursei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר רבה בר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The description 'High Priest statistics' rests on lines 11-14 of the following topic; only the fact that it follows is quotable inside this range."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The baraita's report: he sent throughout the borders of Israel and saw that people separated only terumah gedolah (Rashi: Yochanan the High Priest).",
+     "claims": [
+      {
+       "claim": "sent throughout the borders and saw only terumah gedolah separated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ששלח בכל גבולי ישראל וראה שאין מפרישין אלא תרומה גדולה"
+       }
+      },
+      {
+       "claim": "Rashi's name for the sender",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "יוחנן כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "The report on terumah gedolah",
+     "claims": [
+      {
+       "claim": "the report concerns terumah gedolah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "תרומה גדולה בלבד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 give two acts in order, 'shalach' then 'ra'ah', so the report can be drawn as a sequence."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The parhedrin beating them all twelve months and saying 'sell cheaply, sell cheaply' - Ulla's reason that the Rabbis did not burden them with maaser sheni.",
+     "claims": [
+      {
+       "claim": "the parhedrin beating them all twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שפרהדרין הללו חובטין אותן כל י\"ב חדש"
+       }
+      },
+      {
+       "claim": "saying 'sell cheaply, sell cheaply'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מכרו בזול מכרו בזול"
+       }
+      },
+      {
+       "claim": "this is Ulla's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר עולא"
+       }
+      },
+      {
+       "claim": "for the Rabbis not burdening them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לא אטרחונהו רבנן"
+       }
+      },
+      {
+       "claim": "the burden at issue is maaser sheni",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מעשר שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Parhedrin officials",
+     "claims": [
+      {
+       "claim": "parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שפרהדרין"
+       }
+      },
+      {
+       "claim": "Rashi calls them appointees, i.e. officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הממונים מתחדשין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "person",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element depicts the parhedrin of lines 5-7, who Rashi (13, 17) says are appointed officers, so a person-type figure fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009a-s02",
+   "lineRange": {
+    "startVilnaLine": 8,
+    "endVilnaLine": 17
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": false,
+    "previousAmud": "8b",
+    "startVilnaLine": null,
+    "endVilnaLine": null,
+    "justification": "The topic opens on 9a line 8 with a new attributed statement ('amar Rabbah bar bar Chana'); nothing in it is carried over from 8b."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every number (410, 18, 420, 300, 40, 80, 10, 11) and name against lines 11-16 for a leftover slip; all agree."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rabbah bar bar Chana in R. Yochanan's name on lines 8-9 matches the speaker fields; shorter fields say 'R. Yochanan', the author cited."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field gives the statement to anyone else; step-02 marks it as the same statement continuing."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Quiz answers, anchor, misconception correction and visual items carry the same figures and the same closing line as the steps."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "learning.resolution restates the statement's own last clause on line 17; finalRuling is empty for this aggadic topic."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No 9b material; the topic ends on line 17 of this amud."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The verse number Proverbs 10:27 is an added reference not printed on the page; relatedSugyot[1] points to an 8b discussion this topic's words do not mention (recorded S3)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs checked against lines 9-14 and 14-17."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty in the packet."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "oneLine and shortSummary track lines 8-17 clause by clause."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "ahaMoment, coreMove, coreTension, learningBlocker ('ve'amri lah'), memoryAnchor, resolution, takeaway checked against lines 10-17."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception is refuted by 'zeh mikdash rishon' on line 11; the correction's 'mostly' reflects the removed tenures."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The 9a s03 reason matches line 17; the 8b s02 reason is not anchored in this topic's lines (see recorded S3)."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both items list the figures of lines 11-17 without additions."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Refs on lines 8, 13 and 14 land on the statement's opening, the Second Temple half and 'tze mehem'."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All quotes are within lines 8-17 except the tie for relatedSugyot[1], which is the neighbouring topic's words on shared line 8."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Proverbs verse mapped onto Temple history",
+     "claims": [
+      {
+       "claim": "a verse is expounded ('what is it that is written')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מאי דכתיב יראת ה'"
+       }
+      },
+      {
+       "claim": "and mapped onto the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "and onto the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "זה מקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Proverbs verse applied to Temple history",
+     "claims": [
+      {
+       "claim": "the statement that applies the verse opens at the end of line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר רבה בר"
+       }
+      },
+      {
+       "claim": "and introduces the verse on line 9",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מאי דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The Second Temple half of the statement",
+     "claims": [
+      {
+       "claim": "line 13 carries the second half of the verse and its application to the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ושנות רשעים תקצרנה זה מקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar bar Chana in R. Yochanan's name",
+     "claims": [
+      {
+       "claim": "Rabbah bar bar Chana said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אמר רבה בר בר חנה"
+       }
+      },
+      {
+       "claim": "that R. Yochanan said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "'Yirat Hashem tosif yamim' (fear of God adds days) = the First Temple, which stood 410 years with only 18 High Priests. 'U'shnot resha'im tiktzornah' (years of the wicked will be shortened) = the Second Temple, which stood 420 years with over 300 High Priests.",
+     "claims": [
+      {
+       "claim": "'the fear of the Lord adds days' is the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "יראת ה' תוסיף ימים זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "which stood 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "with only 18 High Priests serving",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "'the years of the wicked will be shortened' is the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ושנות רשעים תקצרנה זה מקדש שני"
+       }
+      },
+      {
+       "claim": "which stood 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "with over 300 priests serving",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושמשו בו יותר משלש מאות כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "exposition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9-14 take a verse ('mai dikhtiv') and assign each half a referent, which is homiletic exposition."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Removing the long tenures",
+     "claims": [
+      {
+       "claim": "'remove from them'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "צא מהם"
+       }
+      },
+      {
+       "claim": "the tenures removed are long ones, 40 and 80 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק ושמונים ששמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The tenures removed and the remaining calculation",
+     "claims": [
+      {
+       "claim": "line 14 ends with the instruction to remove the tenures, which lines 15-17 list and compute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "כהנים צא מהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar bar Chana in R. Yochanan's name (statement continues)",
+     "claims": [
+      {
+       "claim": "'tze mehem' follows the count with no new speaker, so the same statement continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "משלש מאות כהנים צא מהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Remove from them the 40 years Shimon HaTzaddik served, the 80 Yochanan the High Priest served, the 10 Yishmael ben Pavi served, and some say the 11 R. Elazar ben Charsom served. From then on, go and calculate: each one did not complete his year.",
+     "claims": [
+      {
+       "claim": "remove the 40 years Shimon HaTzaddik served",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "צא מהם מ' שנה ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "the 80 of Yochanan the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "the 10 of Yishmael ben Pavi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "and some say the 11 of R. Elazar ben Charsom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "from then on go and calculate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב"
+       }
+      },
+      {
+       "claim": "each one did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "analysis",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14-17 work the numbers ('tze vachashov') to reach a conclusion about tenure length, which is analysis rather than a new exposition."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A single aggadic statement with no dialectic, but it carries six numbers and four names that must be kept straight, so above introductory."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How does the number of High Priests serving each Temple period illustrate the two halves of the Proverbs verse?",
+     "claims": [
+      {
+       "claim": "the number serving in the First Temple period",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "the number serving in the Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושמשו בו יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "the two halves of the verse they illustrate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar bar Chana in R. Yochanan's name applies Proverbs 10:27 to the Temples: the First stood 410 years with only 18 High Priests, the Second stood 420 years with more than 300, and after the long tenures are removed each of the rest did not complete his year.",
+     "claims": [
+      {
+       "claim": "attribution: Rabbah bar bar Chana in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "the verse quoted (Proverbs 10:27)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "יראת ה' תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      },
+      {
+       "claim": "First: 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "only 18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "Second: 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "more than 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות"
+       }
+      },
+      {
+       "claim": "after the removal, each did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar bar Chana in R. Yochanan's name: 'The fear of the Lord adds days, but the years of the wicked will be shortened.' 'The fear of the Lord adds days' is the First Temple, which stood 410 years and in which only 18 High Priests served. 'The years of the wicked will be shortened' is the Second Temple, which stood 420 years and in which more than 300 High Priests served. Remove from them the 40 years Shimon HaTzaddik served, the 80 Yochanan the High Priest served, the 10 Yishmael ben Pavi served, and some say the 11 R. Elazar ben Charsom served; from then on, go and calculate: each one did not complete his year.",
+     "claims": [
+      {
+       "claim": "the two names of the attribution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "the full verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "יראת ה' תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      },
+      {
+       "claim": "first half = First Temple, 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "יראת ה' תוסיף ימים זה מקדש ראשון שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "only 18 High Priests served in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "second half = Second Temple, 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ושנות רשעים תקצרנה זה מקדש שני שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "more than 300 served in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושמשו בו יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "40 of Shimon HaTzaddik",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "80 of Yochanan the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "10 of Yishmael ben Pavi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "some say 11 of R. Elazar ben Charsom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "from then on, go and calculate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב"
+       }
+      },
+      {
+       "claim": "did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "First vs. Second Temple: 18 High Priests vs. 300+",
+     "claims": [
+      {
+       "claim": "First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מקדש ראשון"
+       }
+      },
+      {
+       "claim": "Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מקדש שני"
+       }
+      },
+      {
+       "claim": "18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "300+",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan reads the two halves of the verse as the two Temples and shows the second half in the High Priests' tenures: apart from the named tenures, the Second Temple's High Priests did not complete a year each.",
+     "claims": [
+      {
+       "claim": "R. Yochanan is the one reading the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "א\"ר יוחנן מאי דכתיב"
+       }
+      },
+      {
+       "claim": "one half is read as the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "תוסיף ימים זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "the other half as the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקצרנה זה מקדש שני"
+       }
+      },
+      {
+       "claim": "certain tenures are set apart",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "צא מהם"
+       }
+      },
+      {
+       "claim": "the rest did not each complete a year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The statement shows the verse's 'shortened' in the High Priests of the Second Temple: after the named tenures are removed, each did not complete his year.",
+     "claims": [
+      {
+       "claim": "the verse's word 'shortened'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ושנות רשעים תקצרנה"
+       }
+      },
+      {
+       "claim": "is shown in the Second Temple's priests once the named tenures are removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים צא מהם"
+       }
+      },
+      {
+       "claim": "none completing his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The statement removes the long tenures - Shimon HaTzaddik's 40 years, Yochanan the High Priest's 80, Yishmael ben Pavi's 10, and some say R. Elazar ben Charsom's 11 - and says that, calculating from then on, each remaining High Priest did not complete his year.",
+     "claims": [
+      {
+       "claim": "Shimon HaTzaddik's 40 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "Yochanan the High Priest's 80",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "Yishmael ben Pavi's 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "some say R. Elazar ben Charsom's 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "calculating from then on, each remaining one did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The statement assigns 'adds days' to the First Temple (410 years, only 18 High Priests) and 'shortened' to the Second (420 years, more than 300 High Priests).",
+     "claims": [
+      {
+       "claim": "'adds days' is assigned to the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "תוסיף ימים זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "410 years, only 18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ארבע מאות ועשר שנים ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "'shortened' is assigned to the Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תקצרנה זה מקדש שני"
+       }
+      },
+      {
+       "claim": "420 years, more than 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ד' מאות ועשרים שנה ושמשו בו יותר משלש מאות כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does R. Yochanan contrast 18 High Priests in 410 years with more than 300 in 420 years?",
+     "claims": [
+      {
+       "claim": "the contrast is R. Yochanan's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "18 in 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ארבע מאות ועשר שנים ולא שמשו בו אלא י\"ח"
+       }
+      },
+      {
+       "claim": "more than 300 in 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ד' מאות ועשרים שנה ושמשו בו יותר משלש מאות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The text introduces R. Elazar ben Charsom's 11 years with 'and some say,' after Yishmael ben Pavi's 10; do not present it as an undisputed fourth tenure.",
+     "claims": [
+      {
+       "claim": "R. Elazar ben Charsom's 11 years come under 'and some say'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "placed right after Yishmael ben Pavi's 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "First Temple: 410 years, 18 High Priests. Second Temple: 420 years, over 300. Remove 40 (Shimon HaTzaddik), 80 (Yochanan), 10 (Yishmael ben Pavi), and some say 11 (R. Elazar ben Charsom); each of the rest did not complete his year.",
+     "claims": [
+      {
+       "claim": "First Temple 410",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מקדש ראשון שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "Second Temple 420",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מקדש שני שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "over 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "remove 40 (Shimon HaTzaddik) and 80 (Yochanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק ושמונים ששמש יוחנן"
+       }
+      },
+      {
+       "claim": "10 (Yishmael ben Pavi), some say 11 (R. Elazar ben Charsom)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "the rest: not a full year each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "aggadic",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic is a 'mai dikhtiv' homily on a Proverbs verse (lines 9-10) with no legal content, so 'aggadic' is the fitting category."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The two halves of Proverbs 10:27 are assigned to the First and Second Temples, and the second half is shown through the count of High Priests and their tenures.",
+     "claims": [
+      {
+       "claim": "first half given to the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "יראת ה' תוסיף ימים זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "second half given to the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ושנות רשעים תקצרנה זה מקדש שני"
+       }
+      },
+      {
+       "claim": "the second half is shown by the count of priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושמשו בו יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "and by the length of their tenures",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "After removing the tenures of Shimon HaTzaddik, Yochanan the High Priest, Yishmael ben Pavi, and (some say) R. Elazar ben Charsom, each remaining High Priest did not complete his year.",
+     "claims": [
+      {
+       "claim": "Shimon HaTzaddik removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "Yochanan the High Priest removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "Yishmael ben Pavi removed, then 'some say'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ישמעאל בן פאבי ואמרי לה"
+       }
+      },
+      {
+       "claim": "R. Elazar ben Charsom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "the statement's end: each remaining one did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "וחשוב כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Proverbs contrast is illustrated through the High Priests: in the First Temple only 18 served in 410 years, whereas in the Second Temple, apart from the tenures removed, each did not complete his year.",
+     "claims": [
+      {
+       "claim": "the Proverbs contrast",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "יראת ה' תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      },
+      {
+       "claim": "First Temple: only 18 in 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ארבע מאות ועשר שנים ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "whereas in the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מקדש שני"
+       }
+      },
+      {
+       "claim": "apart from the tenures removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "צא מהם"
+       }
+      },
+      {
+       "claim": "each did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway is the idea the verse is made to carry (long versus shortened tenures, lines 10-17), not a ruling or an open question, so 'conceptual' fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The statement assigns 'adds days' to the First Temple (18 High Priests in 410 years) and 'the years of the wicked will be shortened' to the Second Temple, whose more than 300 High Priests mostly did not complete a year.",
+     "claims": [
+      {
+       "claim": "'adds days' goes to the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "יראת ה' תוסיף ימים זה מקדש ראשון"
+       }
+      },
+      {
+       "claim": "its 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "its 18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "'years of the wicked shortened' goes to the Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ושנות רשעים תקצרנה זה מקדש שני"
+       }
+      },
+      {
+       "claim": "its more than 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "who, outside the named tenures, did not complete a year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Because the Second Temple stood longer, it is the one identified with 'the fear of the Lord adds days.'",
+     "claims": [
+      {
+       "claim": "the Second Temple did stand longer (420 against 410)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "yet 'adds days' is identified with the First, so the misconception is contradicted by the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "תוסיף ימים זה מקדש ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Basic Second Temple history: timeline and High Priest succession",
+     "claims": [
+      {
+       "claim": "the statement assumes the Second Temple and its duration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מקדש שני שעמד"
+       }
+      },
+      {
+       "claim": "and names High Priests of that period without introduction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "יוחנן כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The Proverbs verse about fear of God and years of the wicked",
+     "claims": [
+      {
+       "claim": "the verse about fear of the Lord and the years of the wicked is the text expounded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מאי דכתיב יראת ה' תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "'Adds days' is the First Temple, which stood 410 years with only 18 High Priests. 'Shortened' is the Second Temple, which stood 420 years with more than 300 High Priests.",
+     "claims": [
+      {
+       "claim": "'adds days' = First Temple, 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "תוסיף ימים זה מקדש ראשון שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "only 18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ולא שמשו בו אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "'shortened' = Second Temple, 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "תקצרנה זה מקדש שני שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "more than 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ושמשו בו יותר משלש מאות כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Yochanan apply 'the fear of the Lord adds days, but the years of the wicked will be shortened' to the Temples?",
+     "claims": [
+      {
+       "claim": "R. Yochanan asks what the verse means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "א\"ר יוחנן מאי דכתיב יראת ה' תוסיף ימים ושנות רשעים תקצרנה"
+       }
+      },
+      {
+       "claim": "and applies it to the Temples",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "זה מקדש ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Shimon HaTzaddik's 40 years, Yochanan the High Priest's 80, Yishmael ben Pavi's 10, and some say R. Elazar ben Charsom's 11. Each of the remaining High Priests did not complete his year.",
+     "claims": [
+      {
+       "claim": "Shimon HaTzaddik 40",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "Yochanan the High Priest 80",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "Yishmael ben Pavi 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "some say R. Elazar ben Charsom 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "each remaining one did not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which tenures are removed from the Second Temple count, and what does the remaining calculation show?",
+     "claims": [
+      {
+       "claim": "tenures are removed from the Second Temple figure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "צא מהם"
+       }
+      },
+      {
+       "claim": "and a remaining calculation is called for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "9a continues with R. Yochanan ben Torta on Shiloh's destruction",
+     "claims": [
+      {
+       "claim": "on this topic's last line R. Yochanan ben Torta's statement begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא מפני מה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That his statement is about Shiloh's destruction stands on line 18, in the following topic's range."
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "The Lishkat Parhedrin discussion on the previous amud",
+     "claims": [
+      {
+       "claim": "the word parhedrin, asked about on this topic's first (shared) line, is the only tie on the page to the Parhedrin chamber discussion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the reason describes a discussion on 8b (lines 21-28 there), which nothing in this topic's own words (lines 8-17) mentions; the topic does not start at line 1, so it may not rest on the previous amud, and the only quotable tie is the neighbouring topic's 'mai parhedrin' on the shared line 8.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "The related-topic reason describes the 8b discussion accurately and says nothing false about 9a; the tie to this topic is loose. A related-topic reason may describe another topic. Logged."
+     }
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "First Temple (410 years, 18 High Priests) versus Second Temple (420 years, more than 300 High Priests), with each remaining Second-Temple High Priest not completing his year after the long tenures are removed.",
+     "claims": [
+      {
+       "claim": "First Temple, 410 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מקדש ראשון שעמד ארבע מאות ועשר שנים"
+       }
+      },
+      {
+       "claim": "18 High Priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלא י\"ח כהנים גדולים"
+       }
+      },
+      {
+       "claim": "Second Temple, 420 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מקדש שני שעמד ד' מאות ועשרים שנה"
+       }
+      },
+      {
+       "claim": "more than 300",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יותר משלש מאות כהנים"
+       }
+      },
+      {
+       "claim": "after the removal each remaining one does not complete his year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מכאן ואילך צא וחשוב כל אחד ואחד לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "First vs. Second Temple High Priest statistics",
+     "claims": [
+      {
+       "claim": "First Temple side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מקדש ראשון"
+       }
+      },
+      {
+       "claim": "Second Temple side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מקדש שני"
+       }
+      },
+      {
+       "claim": "the statistic is the number of priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "משלש מאות כהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11-14 set two parallel 'zeh mikdash ... she'amad' clauses side by side with matching figures, a comparison."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The long Second-Temple tenures removed: Shimon HaTzaddik (40 years), Yochanan the High Priest (80 years), Yishmael ben Pavi (10 years), and, some say, R. Elazar ben Charsom (11 years).",
+     "claims": [
+      {
+       "claim": "Shimon HaTzaddik, 40 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מ' שנה ששמש שמעון הצדיק"
+       }
+      },
+      {
+       "claim": "Yochanan the High Priest, 80 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש יוחנן כהן גדול"
+       }
+      },
+      {
+       "claim": "Yishmael ben Pavi, 10 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עשר ששמש ישמעאל בן פאבי"
+       }
+      },
+      {
+       "claim": "some say R. Elazar ben Charsom, 11 years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ואמרי לה י\"א ששמש ר' אלעזר בן חרסום"
+       }
+      },
+      {
+       "claim": "these are the ones removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "צא מהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Long Second Temple tenures",
+     "claims": [
+      {
+       "claim": "tenures as long as eighty years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ושמונים ששמש"
+       }
+      },
+      {
+       "claim": "within the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מקדש שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 15-16 list tenures by their length in years, which can be laid out on a time axis, though the page gives no dates or order, so 'timeline' fits loosely."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-009a-s03",
+   "lineRange": {
+    "startVilnaLine": 17,
+    "endVilnaLine": 22
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": false,
+    "previousAmud": "8b",
+    "startVilnaLine": null,
+    "endVilnaLine": null,
+    "justification": "The topic opens on 9a line 17 with R. Yochanan ben Torta's own question; it starts mid-amud and does not continue a sentence from 8b."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Looked for any field that completes the cut sentence or supplies a verse for bizayon kodashim; none does."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "R. Yochanan ben Torta (line 17) and R. Shmuel bar Nachmani in R. Yochanan's name (lines 20-21) match every field; the verse step is given to the Gemara though the page names no speaker there."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field swaps R. Yochanan ben Torta with R. Yochanan or credits the 'mistaken' statement to anyone but R. Shmuel bar Nachmani."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Quiz, anchor, misconception and visual item all stop at 'since they delayed' like the steps."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "learning.resolution says 'Not reached on 9a' and finalRuling is empty; the takeaway type is open_question."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with 9b's first lines (kineihen, ma'aleh aleihen hakatuv): no field says what was delayed or how the sentence ends; fields say only that it continues."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "'What Eli's sons delayed' assumes the verb has an object and that the sons are its subject, both natural from line 21; 'starts to reconcile' in coreTension is a reading of the concessive, noted there."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz 1 matches line 18; quiz 2 matches lines 20-22 and answers 'No'."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty in the packet, as the narrative topic and its unresolved state require."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "oneLine and shortSummary follow lines 17-22 and stop where the page stops."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "ahaMoment, coreMove, coreTension, learningBlocker, memoryAnchor, resolution, takeaway checked against lines 17-22."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception (9a fully explains the statement) is refuted by the page ending at 'mitokh shesheh.u'."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "9b s01 reason says only that the sentence continues there; the 9a s02 reason matches line 17."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The single item lists the same four elements as the steps in page order."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Refs on lines 17, 19, 20 and 22 land on the statement, the verse, 've'af al gav' and the last word."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every quote is within lines 17-22; no Rashi comment other than the catchword entry 18 is shown under this topic."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta: Shiloh destroyed for gilui arayot and bizayon kodashim",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא"
+       }
+      },
+      {
+       "claim": "Shiloh was destroyed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "חרבה שילה"
+       }
+      },
+      {
+       "claim": "for gilui arayot and bizayon kodashim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות ובזיון קדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta on Shiloh's destruction",
+     "claims": [
+      {
+       "claim": "his question 'why' starts on line 17 and its object, Shiloh, follows on 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן בן תורתא מפני מה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta",
+     "claims": [
+      {
+       "claim": "'R. Yochanan ben Torta said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Why was Shiloh destroyed? Because two things were in it: gilui arayot and bizayon kodashim.",
+     "claims": [
+      {
+       "claim": "why was Shiloh destroyed?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מפני מה חרבה שילה"
+       }
+      },
+      {
+       "claim": "because two things were in it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מפני שהיו בה שני דברים"
+       }
+      },
+      {
+       "claim": "gilui arayot and bizayon kodashim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות ובזיון קדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17-18 are a self-contained question and reply by one tanna, with no one disputing him, so a plain statement."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Verse for gilui arayot",
+     "claims": [
+      {
+       "claim": "'gilui arayot, as it is written' introduces a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Verse cited for gilui arayot",
+     "claims": [
+      {
+       "claim": "the verse quotation opens line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דכתיב ועלי זקן מאד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (elaborating the first of the two sins)",
+     "claims": [
+      {
+       "claim": "after the two sins are listed, the first is taken up again with 'dikhtiv' and no speaker is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ובזיון קדשים גלוי עריות דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The page does not mark whether the verse proof is R. Yochanan ben Torta's own continuation or the Gemara's; the following 've'af al gav de'amar' is plainly the Gemara's Aramaic."
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Gilui arayot, as it is written (1 Samuel 2:22): 'And Eli was very old, and he heard all that his sons did to all Israel, and that they lay with the women who assembled at the entrance of the Tent of Meeting.'",
+     "claims": [
+      {
+       "claim": "gilui arayot, as it is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב"
+       }
+      },
+      {
+       "claim": "and Eli was very old",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ועלי זקן מאד"
+       }
+      },
+      {
+       "claim": "and heard all that his sons did to all Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ושמע את כל אשר יעשון בניו לכל ישראל"
+       }
+      },
+      {
+       "claim": "and that they lay with the women who assembled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ואת אשר ישכבון את הנשים הצובאות"
+       }
+      },
+      {
+       "claim": "at the entrance of the Tent of Meeting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פתח אהל מועד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Dikhtiv' on line 19 brings a verse as the scriptural support for the first sin, a proof."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "'Even though' R. Shmuel bar Nachmani said Eli's sons did not sin - breaks off at 'since they delayed'",
+     "claims": [
+      {
+       "claim": "'even though' R. Shmuel bar Nachmani said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "that whoever says Eli's sons sinned errs (the label's 'did not sin')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "the text stops at 'since they delayed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Start of the qualification",
+     "claims": [
+      {
+       "claim": "the concessive 've'af al gav' begins on line 20",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג דאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "'Since they delayed' - last words of the amud",
+     "claims": [
+      {
+       "claim": "line 22 is the single word 'shesheh.u', the last on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ששהו"
+       }
+      },
+      {
+       "claim": "its partner 'mitokh' closes line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "טועה מתוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing R. Shmuel bar Nachmani in R. Yochanan's name",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara introduces the citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג דאמר"
+       }
+      },
+      {
+       "claim": "of R. Shmuel bar Nachmani in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "And even though R. Shmuel bar Nachmani said in R. Yochanan's name: whoever says Eli's sons sinned is only mistaken - since they delayed... The amud ends here, mid-sentence; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "and even though R. Shmuel bar Nachmani said in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "whoever says Eli's sons sinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו"
+       }
+      },
+      {
+       "claim": "is only mistaken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "since they delayed; the amud ends here with the clause unfinished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Ve'af al gav' on line 20 concedes a statement that limits the verse proof just given, a qualification, left unfinished at line 22."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A short statement and verse, but the reader must hold a sentence that is cut off at the foot of the page and not supply its end, which is harder than a closed passage."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "By the time 9a ends, has the Gemara explained what Eli's sons actually delayed - or has it only said that they did?",
+     "claims": [
+      {
+       "claim": "the subject of the unfinished clause is Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי חטאו"
+       }
+      },
+      {
+       "claim": "the page says only that they delayed, with no object",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta says Shiloh was destroyed for gilui arayot and bizayon kodashim; the Gemara cites 1 Samuel 2:22 for gilui arayot and begins, 'even though' R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, 'since they delayed' - where the amud ends.",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta on why Shiloh was destroyed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "א\"ר יוחנן בן תורתא מפני מה חרבה שילה"
+       }
+      },
+      {
+       "claim": "the two causes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse (1 Samuel 2:22) for gilui arayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב ועלי זקן מאד"
+       }
+      },
+      {
+       "claim": "'even though' R. Shmuel bar Nachmani in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "whoever says Eli's sons sinned is mistaken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "'since they delayed', where the amud ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta: why was Shiloh destroyed? Because two things were in it, gilui arayot and bizayon kodashim. Gilui arayot, as it is written: 'And Eli was very old, and he heard all that his sons did to all Israel, and that they lay with the women who assembled at the entrance of the Tent of Meeting.' The Gemara continues: and even though R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is only mistaken, since they delayed - and the amud ends mid-sentence. What they delayed, and the source for bizayon kodashim, are not reached on 9a; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the question about Shiloh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "יוחנן בן תורתא מפני מה חרבה שילה"
+       }
+      },
+      {
+       "claim": "two things were in it, named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מפני שהיו בה שני דברים גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse: Eli old, heard what his sons did to all Israel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דכתיב ועלי זקן מאד ושמע את כל אשר יעשון בניו לכל ישראל"
+       }
+      },
+      {
+       "claim": "and that they lay with the women assembling at the Tent of Meeting's entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ואת אשר ישכבון את הנשים הצובאות פתח אהל מועד"
+       }
+      },
+      {
+       "claim": "the Gemara goes on: even though R. Shmuel bar Nachmani said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "in R. Yochanan's name, the one saying they sinned is only mistaken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "א\"ר יוחנן כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "'since they delayed' ends the page mid-sentence, with neither an object for the verb nor any verse for bizayon kodashim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "טועה מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Shiloh destroyed for two sins; the sentence about Eli's sons breaks off",
+     "claims": [
+      {
+       "claim": "Shiloh destroyed for two things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "חרבה שילה מפני שהיו בה שני דברים"
+       }
+      },
+      {
+       "claim": "the sentence concerns Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי"
+       }
+      },
+      {
+       "claim": "and breaks off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Only R. Yochanan ben Torta's two causes and the verse for the first of them are complete on 9a. The Gemara then cites R. Shmuel bar Nachmani's statement about Eli's sons with 'even though,' and its own sentence breaks off after 'since they delayed.'",
+     "claims": [
+      {
+       "claim": "the two causes are R. Yochanan ben Torta's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא"
+       }
+      },
+      {
+       "claim": "both are named in full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שני דברים גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "a verse is brought for the first only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב"
+       }
+      },
+      {
+       "claim": "the verse is complete, then 'even though' cites R. Shmuel bar Nachmani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פתח אהל מועד ואע\"ג דאמר ר' שמואל בר"
+       }
+      },
+      {
+       "claim": "his statement concerns Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי חטאו"
+       }
+      },
+      {
+       "claim": "the Gemara's sentence stops after these words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The verse is cited for gilui arayot, and in the same breath the Gemara notes, 'even though,' a statement that whoever says Eli's sons sinned is mistaken.",
+     "claims": [
+      {
+       "claim": "the verse is cited for gilui arayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב"
+       }
+      },
+      {
+       "claim": "'even though' follows directly on the verse's last words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אהל מועד ואע\"ג דאמר"
+       }
+      },
+      {
+       "claim": "the statement noted: saying they sinned is a mistake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta names two sins at Shiloh; the Gemara supports the first with a verse and then begins a qualification introduced by 'even though,' which breaks off after 'since they delayed.'",
+     "claims": [
+      {
+       "claim": "two sins are named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שני דברים"
+       }
+      },
+      {
+       "claim": "by R. Yochanan ben Torta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא"
+       }
+      },
+      {
+       "claim": "the first is supported with a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דכתיב ועלי זקן מאד"
+       }
+      },
+      {
+       "claim": "a qualification opens with 'even though'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג דאמר"
+       }
+      },
+      {
+       "claim": "and breaks off after 'since they delayed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse cited for gilui arayot says Eli's sons lay with the women at the entrance of the Tent of Meeting, yet R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken. The Gemara starts to reconcile this with 'even though ... since they delayed,' but the amud ends before saying what they delayed.",
+     "claims": [
+      {
+       "claim": "the verse says his sons lay with the women",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "בניו לכל ישראל ואת אשר ישכבון את הנשים"
+       }
+      },
+      {
+       "claim": "who assembled at the Tent of Meeting's entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הצובאות פתח אהל מועד"
+       }
+      },
+      {
+       "claim": "against it, R. Shmuel bar Nachmani in R. Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "denies that Eli's sons sinned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "the Gemara joins the two with a concessive",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג"
+       }
+      },
+      {
+       "claim": "and a 'since' clause that ends at 'they delayed' with nothing after it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "טועה מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Starts to reconcile' is the write-up's reading of the concessive 've'af al gav ... mitokh'; the page shows the concession and the opening of a reason, not its content."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does R. Shmuel bar Nachmani say about Eli's sons, and how far does the explanation get by the end of 9a?",
+     "claims": [
+      {
+       "claim": "R. Shmuel bar Nachmani's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "is about Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "the explanation gets as far as this one word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Do not assume 9a explains R. Shmuel bar Nachmani's statement. Only the statement and the words 'since they delayed' appear here; what they delayed continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the statement itself is on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "followed only by 'since they delayed'; the clause is incomplete so it must run on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta: Shiloh fell for gilui arayot and bizayon kodashim. Verse: Eli's sons and the women at the Tent of Meeting. 'Even though' R. Shmuel bar Nachmani said whoever says they sinned is mistaken, 'since they delayed...' - cut off at the end of 9a.",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן בן תורתא"
+       }
+      },
+      {
+       "claim": "Shiloh fell for the two sins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "חרבה שילה מפני שהיו בה שני דברים גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse: Eli's sons and the women at the Tent of Meeting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "בניו לכל ישראל ואת אשר ישכבון את הנשים הצובאות פתח אהל מועד"
+       }
+      },
+      {
+       "claim": "'even though' R. Shmuel bar Nachmani said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "'sinned is mistaken, since they delayed', then the page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "חטאו אינו אלא טועה מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "structural",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "What sets the topic apart is the shape of the text, a concessive sentence (lines 20-22) cut by the page break, so 'structural' describes it."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The qualification begins with 'even though' and reaches 'since they delayed,' but 9a ends before stating what was delayed.",
+     "claims": [
+      {
+       "claim": "the qualification's opening word is 'even though'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג"
+       }
+      },
+      {
+       "claim": "it reaches 'since they delayed' and the amud ends with no object stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Not reached on 9a. The two sins and the verse for gilui arayot are stated; the sentence beginning 'since they delayed' continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the two sins are stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שני דברים גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse for gilui arayot is stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב ועלי זקן"
+       }
+      },
+      {
+       "claim": "the sentence with 'since they delayed' is unfinished at the page end, so no resolution stands on 9a",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On 9a, R. Yochanan ben Torta attributes Shiloh's destruction to gilui arayot and bizayon kodashim, and the Gemara supports gilui arayot from 1 Samuel 2:22 before beginning to cite R. Shmuel bar Nachmani that whoever says Eli's sons sinned is mistaken; the amud ends at 'since they delayed.'",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta on Shiloh's destruction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "א\"ר יוחנן בן תורתא מפני מה חרבה שילה"
+       }
+      },
+      {
+       "claim": "attributed to the two sins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "support from the verse (1 Samuel 2:22)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "דכתיב ועלי זקן מאד ושמע"
+       }
+      },
+      {
+       "claim": "then the citation of R. Shmuel bar Nachmani begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "that saying Eli's sons sinned is a mistake",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "and the amud ends at 'since they delayed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic's last sentence is unfinished at line 22 and the resolution field says none is reached here, so 'open_question' claims no closure; it fits loosely since the passage is cut off rather than asked."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "9a has only the statement that whoever says Eli's sons sinned is mistaken and the words 'since they delayed'; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "9a holds the statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "and the two words 'since they delayed', an unfinished clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "9a fully explains R. Shmuel bar Nachmani's statement about Eli's sons.",
+     "claims": [
+      {
+       "claim": "the reason for the statement is begun and not finished on 9a, so the page does not fully explain it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אינו אלא טועה מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Who Eli's sons were and their role at the Tabernacle in Shiloh (I Samuel 2)",
+     "claims": [
+      {
+       "claim": "the passage speaks of Eli's sons without introducing them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי"
+       }
+      },
+      {
+       "claim": "and of Shiloh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "חרבה שילה"
+       }
+      },
+      {
+       "claim": "and of the Tent of Meeting where they served",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "פתח אהל מועד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Gilui arayot (sexual immorality) and bizayon kodashim (degradation of sacred offerings).",
+     "claims": [
+      {
+       "claim": "gilui arayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "גלוי עריות"
+       }
+      },
+      {
+       "claim": "and bizayon kodashim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ובזיון קדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What were the two sins for which Shiloh was destroyed, according to R. Yochanan ben Torta?",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta: Shiloh destroyed because of two things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "א\"ר יוחנן בן תורתא מפני מה חרבה שילה מפני שהיו בה שני דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "No. The Gemara begins, 'even though R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, since they delayed,' and the amud ends there; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Gemara begins 'even though R. Shmuel bar Nachmani said in R. Yochanan's name'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "whoever says Eli's sons sinned is mistaken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כל האומר בני עלי חטאו אינו אלא טועה"
+       }
+      },
+      {
+       "claim": "'since they delayed' and nothing more, so the answer is no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "By the end of 9a, has the Gemara explained what Eli's sons delayed?",
+     "claims": [
+      {
+       "claim": "the delaying is said of Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בני עלי"
+       }
+      },
+      {
+       "claim": "'they delayed' is the amud's last word, with no object",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The sentence that breaks off at the end of 9a continues here",
+     "claims": [
+      {
+       "claim": "the sentence breaks off at the end of 9a, so its continuation is on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אינו אלא טועה מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "The First/Second Temple High Priest statistics that precede this Shiloh discussion",
+     "claims": [
+      {
+       "claim": "the close of the High Priest tenure calculation stands on this topic's first (shared) line, just before R. Yochanan ben Torta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לא הוציא שנתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan ben Torta's two sins at Shiloh (gilui arayot, bizayon kodashim), the verse about Eli's sons cited for gilui arayot, and the 'even though' statement of R. Shmuel bar Nachmani, which breaks off after 'since they delayed.'",
+     "claims": [
+      {
+       "claim": "R. Yochanan ben Torta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "א\"ר יוחנן בן תורתא"
+       }
+      },
+      {
+       "claim": "his two sins at Shiloh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שני דברים גלוי עריות ובזיון קדשים"
+       }
+      },
+      {
+       "claim": "the verse about Eli's sons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ועלי זקן מאד ושמע את כל אשר יעשון בניו"
+       }
+      },
+      {
+       "claim": "cited for gilui arayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "גלוי עריות דכתיב"
+       }
+      },
+      {
+       "claim": "the 'even though' statement of R. Shmuel bar Nachmani",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואע\"ג דאמר ר' שמואל בר נחמני"
+       }
+      },
+      {
+       "claim": "breaking off after 'since they delayed'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מתוך ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Shiloh's two sins and the cut-off qualification",
+     "claims": [
+      {
+       "claim": "Shiloh's two sins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "חרבה שילה מפני שהיו בה שני דברים"
+       }
+      },
+      {
+       "claim": "the qualification",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ואע\"ג"
+       }
+      },
+      {
+       "claim": "cut off at the last word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ששהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17-22 run in order: statement, verse, concessive citation, break, which is a sequence."
+    }
+   ]
+  }
+ ]
+}

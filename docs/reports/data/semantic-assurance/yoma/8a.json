@@ -1,0 +1,91 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "8a",
+ "candidateFingerprint": "a01b64609cc1f13f26e94e8ca7d27c4ed141790da37b05864cc4be53c75ad2c3",
+ "layerFingerprints": {
+  "writeup": "de38b4f0cc433b62b28c2f374851b2018d4fa904b6a46c7e50a81e73699984b4",
+  "rashiEn": "c91c7c547e356f8b1ebb43a834f871a085f7fba9f4e812c19f35cc54cbd1fb98",
+  "rashiLink": "3eb2f06fc23887509d706205a39f017a84cb246377dbece2824a130247e70587",
+  "segmentEn": "c6aa9dcd3541e88e032735f07ec477f21c0372ca349311841f778c9b98dc7bfe",
+  "layout": "b8c7b5f1ca188e6bed8309f01396ce3c8a336f5a6a28c3a18818c82def905ed5",
+  "rashiHe": "9b492c8cd0aa233df62ef748019aa41fa4f4a5ec6849ccbb5b3d924d09fbc39a"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-8a-c1",
+   "contextId": "isolated-agent-folder-mc1-8a-c1",
+   "role": "confirmation",
+   "candidateFingerprint": "a01b64609cc1f13f26e94e8ca7d27c4ed141790da37b05864cc4be53c75ad2c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "df483e610ed2301f4e370a8ba71d0376019417800e17bb9e24098bb0a3ac97f4",
+    "key": "f634bd039c4ae190541319fb6cd873eb962005f41fdf4acad2b3b90a63420a80"
+   }
+  },
+  {
+   "reviewId": "mc1-8a-c2",
+   "contextId": "isolated-agent-folder-mc1-8a-c2",
+   "role": "confirmation",
+   "candidateFingerprint": "a01b64609cc1f13f26e94e8ca7d27c4ed141790da37b05864cc4be53c75ad2c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "a8017a8396f8fa7a9d76e7a680b77cb4f1bab0c0be4515de07b3082175d2b4d7",
+    "key": "49fbf9d3b72c51bd40ec0e0d31469e7704ba344e4b10e860d459ccc340d70667"
+   }
+  },
+  {
+   "reviewId": "mc1-8a-L",
+   "contextId": "isolated-agent-folder-mc1-8a-L",
+   "role": "ledger",
+   "candidateFingerprint": "a01b64609cc1f13f26e94e8ca7d27c4ed141790da37b05864cc4be53c75ad2c3",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "fc046605b83d4731e074a1119daf97ce4629053bb78623e6e5341fdf74312f4d"
+   },
+   "ledgerEntries": 178,
+   "ledgerClaims": 395,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "eccec163509eccf43ce687268c004900ed8ee5021bcccdfe6283ca3d35f9d7e5",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 7
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "No discovery round was run under the measured process: the page had been repaired earlier after an independent audit, and the two seeded reviews here were run on the page exactly as it stands. Neither confirmed an S1 or S2, so the page was not changed."
+ ]
+}

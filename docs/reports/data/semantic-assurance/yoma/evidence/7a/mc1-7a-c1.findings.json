@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-7a-c1",
+ "contextId": "isolated-agent-folder-mc1-7a-c1",
+ "daf": "7a",
+ "pageReading": "L1: end of Rav Nachman's statement carried from 6b (second version): the Torah permitted all corpse impurity in the community. L2-6: Rav Sheshet: 'from where do I say it' - baraita: one offering the omer meal-offering that became impure in his hand says so and another is brought; if there is only it, he is told 'be clever and keep silent'; inference (L6): in any case another is brought. L7-8: Rav Nachman (own words): I concede where there are remnants for eating. L8-12: anonymous objection (meitivei): same rule for the meal-offering of bulls, rams and lambs - are these not those of the festival? L12-17: 'Rav Nachman would tell you': no - bulls = the bull for idolatry (communal but no fixed time, we seek); rams = Aaron's ram (fixed time but an individual's, we seek); lambs = the lamb that comes with the omer (remnants for eating). L17-19: objection: impure blood sprinkled, unwittingly accepted, deliberately not accepted; answer (unattributed): that was taught of an individual. L19-23: ta shema: the tzitz effects acceptance for blood, flesh and fat that became impure, unwitting or deliberate, duress or will, individual or community; if impurity is heter in the community why is acceptance needed? L23-26: 'Rav Nachman would tell you': 'the tzitz effects acceptance' refers to the individual; or even the community, for offerings with no fixed time. L26-29: anonymous objection: 'And Aaron shall bear the iniquity of the holy things' - which? if piggul, already 'it shall not be accepted'; if notar, already 'it shall not be reckoned'. L30: catchword 'הא'; sentence unfinished, target and outcome not on this amud. Rashi 1-4: verse Numbers 9, an individual who is impure is deferred to second Pesach, a community is not; zavim etc. not permitted. 4-9: a communal offering brought in impurity is not eaten in impurity, so with a meal-offering whose handful is taken we seek purity so the remnants are eaten. 9-10: none found prepared. 10-14: festival bulls and rams are communal with fixed time, yet another is brought, so dechuya. 14-16: idolatry bull is a communal burnt offering needing libations. 16-17: Aaron's ram of Yom Kippur. 17-23: lamb with the omer; the meal-offering is the omer itself, handful taken, remnants eaten. 23-28: deliberate - Sages penalized, flesh not eaten, owners atoned; shows not heter. 28-41: tzitz; willingly; community clause shows not heter; individual vs community on bodily impurity; overridden only with difficulty. 42-45: first answer - community clause teaches fitness, not via tzitz, heter; second - offerings without fixed time. 45-52: text reading; piggul = intent outside its place, notar = intent outside its time. 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / mistranslation",
+   "quote": "'pure from a corpse shall perform the second Pesach'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא לנפש יעשה פסח שני"
+   },
+   "problem": "Rashi quotes the verse about a man who is impure (טמא) from a corpse; the English says 'pure'.",
+   "fix": "'impure from a corpse shall perform the second Pesach'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / mistranslation",
+   "quote": "for although a individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דאע\"ג דקרבן"
+   },
+   "problem": "Rashi says a communal offering (קרבן צבור, continued on entry 5) is offered in impurity; the English says 'individual offering', the opposite category.",
+   "fix": "for although a communal offering"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "which is overridden for them is overridden only with difficulty, and as far as we are able to seek out purity, we seek it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כדכתיב (ויקרא כג) ועשיתם"
+   },
+   "problem": "The English of entries 18 and 41 is exchanged. Entry 18 (העומר. כדכתיב ויקרא כג ועשיתם) carries the English of entry 41 (שנדחית אצלם בקושי נדחית...), and entry 41 carries \"'the omer' - as it is written (Leviticus 23), 'and you shall offer'\".",
+   "fix": "rashi[18].en: \"'the omer' - as it is written (Leviticus 23), 'and you shall offer'\"; rashi[41].en: 'which is overridden for them is overridden only with difficulty, and as far as we are able to seek out purity, we seek it.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (on Rav Nachman's behalf)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב ששת מנא אמינא לה"
+   },
+   "problem": "The proof from the omer baraita is Rav Sheshet's own statement against Rav Nachman, not the Gemara speaking for Rav Nachman. The step's own label and text say Rav Sheshet.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מיתיבי ונשא אהרן את עון"
+   },
+   "problem": "The objection is introduced by an anonymous מיתיבי; no speaker is named. Naming Rav Sheshet also contradicts the write-up's own repeated statement that the target is not stated on this amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (Rashi says the opposite)",
+   "quote": "the community clause teaches only that the communal offering is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "של צבור כשר ולא על ידי ציץ"
+   },
+   "problem": "Rashi says the communal offering is fit (כשר), not through the tzitz but because impurity is heter for it. 'Invalid' reverses it.",
+   "fix": "the community clause teaches only that the communal offering is fit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three does it exclude on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עון נותר הרי כבר נאמר לא יחשב"
+   },
+   "problem": "The objection excludes two iniquities on this amud, piggul and notar, not three. The quiz question says 'three' (its own answer lists two) and the visual element says 'the three exclusions' while listing two.",
+   "fix": "'Which two does it exclude on this amud' / 'with the two exclusions on this amud'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when unresolved/analytical",
+   "quote": "The halacha follows this conclusion: On this amud each baraita cited against Rav Nachman is answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "כבר נאמר לא יחשב"
+   },
+   "problem": "The topic is an unresolved, analytical exchange that breaks off mid-sentence (resolution says 'Not resolved on this amud'). No line states a halachic ruling, and 'The halacha follows this conclusion' presents one side of an undecided dispute as decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר לך רב נחמן"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the amud leaves the dispute open. A sentence about later halachic decision is beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that even when a communal offering is brought in impurity it is not eaten in impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "צבור קרב בטומאה אינו נאכל"
+   },
+   "problem": "This explanation is Rashi's (entries 4-9), not the Gemara's; the Gemara says only מודינא היכא דאיכא שיריים לאכילה. The rest of the write-up credits it to Rashi.",
+   "fix": "Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 78,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-006b-s02 could not be resolved from the packet (the previous amud's topic list is not included).",
+  "Rashi's cross references (Pesachim 77b, Zevachim 28a, the chapter and verse numbers) were checked only against the printed Rashi lines, not against those sources.",
+  "The Hebrew letters were not checked against a printed Vilna; segment layout and Sefaria English were read but only compared with the Hebrew for meaning.",
+  "rashi[49].en renders 'שלישי זה חוץ למקומו' as 'this third one is outside its place'; a closer rendering is \"'third' - this means outside its place\". Wording only, not filed as a finding."
+ ]
+}

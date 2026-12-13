@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-5b-c1",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: the anonymous Gemara finishes a question begun on 5a (after R. Yitzchak bar Bisna's 'kachah' = indispensability): that works for a matter written in this passage, but a matter not written in this passage, from where? Rashi: 'this passage' is the command passage of the inauguration in Ve'ata Tetzaveh; the unwritten matter is placing the Urim and Tumim in the breastplate, found only in the performance passage (Tzav); the Urim and Tumim verse in Tetzaveh belongs to the making of the garments, where 'kachah' for indispensability is not written. Lines 2-3: Rav Nachman bar Yitzchak: learn 'petach' - 'petach' (gezerah shavah; Rashi: 'petach ohel moed' is extra in the command and also appears in the performance). Lines 3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi: written in the performance passage itself, so no gezerah shavah is needed). Lines 4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. Lines 5-9: a baraita (tanu rabbanan) on three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - I do not say it on my own. Rashi: brought here because 'ki chen tzuveiti' was just expounded, but these are eighth-day verses (the mincha, the burned sin-offering goat which was the Rosh Chodesh goat, the thigh and breast); they were onenim over Nadav and Avihu. Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' comes to include the trousers and the tenth of the ephah (two items). Lines 12-15: Gemara: granted trousers, written in the matter of the garments (Rashi: the vav adds to the preceding passage on making garments); the tenth of the ephah, from where? Answer: 'zeh' - 'zeh' from 'zeh korban Aharon uvanav ... asirit ha'eifah'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: from where that even the reading of the passage is indispensable? 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable. Lines 19-22: new unit. Gemara: how did he dress them? Gemara objects: what was, was. Rather how will he dress them in the future? Objection: in the future too, when Aaron and his sons come, Moses is with them. Line 22: rather, how did he dress them, to understand the verses (Rashi: so they do not contradict). Lines 23-25: the sons of R. Chiya and R. Yochanan dispute, unattributed: one says Aaron and afterward his sons, one says Aaron and his sons at once. Lines 25-28: Abaye: for tunic and mitre all agree Aaron then sons, since in both command and performance Aaron precedes; they dispute the belt. Lines 28-31: the Aaron-first view rests on 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; the at-once view on 'vechagarta otam' (Rashi: follows the command). Lines 31-33: challenge to the at-once view from 'vayachgor oto' then 'vayachgor otam'. Line 34: only the word 'amar' (catchword / first word of 6a); the answer is not on this page. No ruling is stated anywhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Shimon ben Yochai in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "משום ר\"ש בן יוחאי"
+   },
+   "problem": "The Hebrew has R. Yochanan speaking in the name of R. Shimon ben Yochai (line 15 'א\"ר יוחנן', line 16 'משום ר\"ש בן יוחאי'); the write-up reverses who reports whom. The page summary has it the right way round.",
+   "fix": "R. Yochanan in the name of R. Shimon ben Yochai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "'Ushmartem et mishmeret Hashem' - dispensable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "משמרת ה' עכובא"
+   },
+   "problem": "Rav Mesharshiya says the verse teaches ikuva, indispensability; the step says the opposite.",
+   "fix": "'Ushmartem et mishmeret Hashem' - indispensable."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אפילו דיבור מעכב"
+   },
+   "problem": "Nothing on lines 1-18 speaks of doubt or of stringency in doubt; the topic is about which details of the inauguration are indispensable and ends with 'even speech is indispensable'. The sentence is an added claim with no basis on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "המכנסים ועשירית האיפה"
+   },
+   "problem": "R. Yosei bar Chanina includes two items, the trousers and the tenth of the ephah, not three. The same fields themselves then list only two.",
+   "fix": "two items"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a derivation that links three passages through a shared word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "יליף פתח פתח"
+   },
+   "problem": "A gezerah shavah links two passages through a shared word, as both cases on the page show ('petach' - 'petach', 'zeh' - 'zeh'); the glossary also says two.",
+   "fix": "a derivation that links two passages through a shared word",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah's three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ת\"ר כי כן צויתי"
+   },
+   "problem": "The three phrases are glossed by a baraita introduced with 'tanu rabbanan', not by a Mishnah; they are verses, and there is no Mishnah on this amud.",
+   "fix": "The baraita's three phrases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מאי דהוה הוה"
+   },
+   "problem": "The objections 'what was, was' and 'in the future Moses is with them' are the anonymous Gemara's. Abaye first speaks on line 25, about tunic and mitre.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty (analytical, cut off on this amud)",
+   "quote": "The halacha follows this conclusion: Here the question of how Moses dressed them is asked to understand the verses; Abaye limits the dispute to the belt, and the challenge to the at-once view is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הכתיב ויחגור"
+   },
+   "problem": "The topic states no ruling: it is an exegetical dispute asked only 'to understand the verses', and it ends on an unanswered challenge. The field itself says the challenge is still open, and learning.resolution says the amud ends before the answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "'kachah' is not written as an dispensable condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כתיב ככה לעיכובא"
+   },
+   "problem": "Rashi says that in that context 'kachah' for indispensability (le'ikuva) is not written. The English says 'dispensable'.",
+   "fix": "'kachah', [which marks] indispensability, is [not] written. 'Opening, opening' -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English of two Rashi lines exchanged)",
+   "quote": "in the passage' - in the dressing of the garments, neither in the command nor in the performance. 'When it says: and this is the matter that you shall do to them' - the 'vav' [and] adds to the first topic, which speaks of the command",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בלבישת הבגדים לא בצוואה"
+   },
+   "problem": "The English under entry 18 is the translation of entry 54, and the English under entry 54 ('of the Tent of Meeting.' 'And Rav Mesharshiya says' -) is the translation of entry 18 ('אהל מועד: ורב משרשיא אמר'). Each line shows English that does not match its Hebrew.",
+   "fix": "Exchange the two: rashi[18].en = \"of the Tent of Meeting.' 'And Rav Mesharshiya says' -\"; rashi[54].en = the text now under 18."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English of two Rashi lines exchanged)",
+   "quote": "after another. 'What was, was' - and why do we need to ask? 'To explain the verses' - so that they should not contradict each other. For in the command it is written (Exodus 29:9): 'and you shall gird them with a belt, Aaron",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "מאי דהוה הוה"
+   },
+   "problem": "The English under entry 47 is the translation of entry 60, and the English under entry 60 ('brought its blood' etc.; surely no disqualification occurred to it, so you should have eaten it in sanctity,) is the translation of entry 47 ('הובא את דמה וגו' הלא לא אירע בו פסול').",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "'they cooked the meat at the opening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בשלו את הבשר"
+   },
+   "problem": "In the verse Rashi cites from the performance passage this is Moses' instruction, an imperative ('cook the meat'), not a past-tense report. Does not change the point (the word 'petach' appears there).",
+   "fix": "'cook the meat at the opening"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 253,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters of the Gemara and Rashi against a printed Vilna: not possible from the packet.",
+  "Verse citations and chapter/verse numbers (in enShown and Rashi English) were not checked against a Tanakh; only against what the page itself says.",
+  "Cross-references in Rashi to Shevuot 9b and Menachot 51b, and Rashi's 'further on' reference: not on this page.",
+  "Whether requiresUnderstanding id yoma-005a-s02 and the conceptRefs ids resolve: not checkable from the packet.",
+  "Segment yoma-005b-l34 (the lone word 'amar', sefariaRef Yoma.6a.1, empty English) and rashi[68] (catchword, linked under l25): treated as catchword per P1, not filed; layout is owner-only.",
+  "segmentEn (Sefaria English) was read against the Hebrew and no meaning-changing discrepancy was seen; its bracketed Steinsaltz additions were not assessed as findings."
+ ]
+}

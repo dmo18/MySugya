@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-5b-c4",
+ "contextId": "isolated-agent-folder-mc1-5b-c4",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: end of a question carried from 5a: granted a matter written in this passage (Rashi: the command passage, Ve'ata tetzaveh), but a matter not written there (Rashi: placing the Urim and Tumim, written only in the performance passage, Tzav), from where is it indispensable? Lines 2-3: Rav Nachman bar Yitzchak: gezerah shavah petach-petach. Lines 3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi: so no gezerah shavah is needed). Lines 4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. Lines 5-9: baraita (tanu rabbanan) on three phrases: 'ki chen tzuveiti' - eat it in aninut; 'ka'asher tziveiti' - he said it at the time of the event; 'ka'asher tziva Hashem' - not on my own do I say it (Rashi: verses of the eighth day: the mincha, the burned goat, the thigh and breast). Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar...' includes the trousers and the tenth of the ephah (two items). Lines 12-15: anonymous Gemara: granted trousers, written in the matter of the garments; tenth of the ephah from where? Anonymous answer: zeh-zeh from 'zeh korban Aharon uvanav'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: even reading the passage is indispensable, from 'zeh hadavar asher tziva Hashem' - even speech. Lines 19-22: Gemara: how did he dress them? What was, was. Rather for the future? Then too Moses will be with them. Line 22: rather, to understand the verses (Rashi: so they do not contradict). Lines 23-25: sons of R. Chiya and R. Yochanan: one says Aaron then sons, one says at once. Lines 25-28: Abaye: tunic and mitre, all agree Aaron first, as Aaron precedes in both command and performance; dispute is the belt. Lines 28-31: Aaron-first cites 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; at-once cites 'vechagarta otam'. Lines 31-33: challenge to the at-once view from those two verses. Line 34: 'amar', the catchword; the challenge is open at the end of the page. No ruling is stated anywhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged)",
+   "quote": "'you shall eat in a pure place' etc., 'as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "התומים אין זו מפרשת המלואים"
+   },
+   "problem": "The English of entries 8 and 36 is exchanged. Entry 8's Hebrew says 'the Tumim - this is not from the inauguration passage but', while its English gives the verse 'you shall eat in a pure place ... as'; entry 36's Hebrew (תאכלו במקום טהור וגו' כאשר צוה) carries the English about the Tumim.",
+   "fix": "rashi[8].en: \"Tumim' - that is not from the inauguration passage but\"; rashi[36].en: \"'you shall eat in a pure place' etc., 'as\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "'kachah' is not written as an dispensable condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כתיב ככה לעיכובא"
+   },
+   "problem": "לעיכובא means indispensability (failure invalidates). The English says 'dispensable', the opposite.",
+   "fix": "'kachah' is not written to mark indispensability. 'Opening, opening' -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "'Everyone disagrees that Aaron [was dressed] and afterward his sons'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כולי עלמא לא פליגי"
+   },
+   "problem": "The lemma says nobody disagrees (all agree) that Aaron came first and then his sons. The English says everyone disagrees.",
+   "fix": "'Everyone agrees [lit. no one disagrees] that Aaron [was dressed] and afterward his sons'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מנא לן אתיא זה זה"
+   },
+   "problem": "The answer 'atya zeh zeh' is the anonymous Gemara answering its own question; no amora is named. Rav Nachman bar Yitzchak gave only the 'petach' gezerah shavah on lines 2-3.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "names three items from one phrase / pointing to three items / What three items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "המכנסים ועשירית האיפה"
+   },
+   "problem": "R. Yosei bar Chanina includes two items through 've-zeh hadavar': the trousers and the tenth of the ephah. The fields say three while listing two.",
+   "fix": "two items"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a derivation that links three passages through a shared word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "יליף פתח פתח"
+   },
+   "problem": "A gezerah shavah links two passages through a shared word, as both uses on this page show ('petach' - 'petach', 'zeh' - 'zeh'); the glossary on the same screen says two.",
+   "fix": "a derivation that links two passages through a shared word",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument; also contradicts the summary on the same screen",
+   "quote": "The Gemara rejects the trousers, written in the matter of the garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בשלמא מכנסים"
+   },
+   "problem": "The Gemara says 'bishlama mikhnasayim': it grants/accepts the inclusion of the trousers because they are written in the matter of the garments, and asks only about the tenth of the ephah. 'Rejects' reverses this.",
+   "fix": "The Gemara accepts this for the trousers, which are written in the matter of the garments, and supplies a gezerah shavah ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: topic is purely analytical/derivational, no ruling stated in so many words",
+   "quote": "The halacha follows this conclusion: On this amud, three Amoraim give three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מנא לן אמר רב נחמן"
+   },
+   "problem": "Lines 1-18 give scriptural sources and derivations; no line states a halachic decision or 'the halacha follows'. The field copies the takeaway and presents it as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "והדר כתיב ויחגור אותם אבנט"
+   },
+   "problem": "Nothing on lines 19-34 or in Rashi mentions doubt or stringency; the topic ends with an open challenge about the belt verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למיסבר קראי"
+   },
+   "problem": "The Gemara itself says the question has no practical use ('what was, was') and is only to understand the verses; nothing on the page speaks of later practice, and the dispute is left open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer / mistranslation",
+   "quote": "to understand the Mishnahs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למיסבר קראי"
+   },
+   "problem": "קראי means verses of Scripture, not Mishnahs. The step's own label and note say verses.",
+   "fix": "Rather, how did he dress them - to understand the verses."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[42].en",
+    "rashi[52].en",
+    "rashi[60].en",
+    "rashi[61].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 verse number added to Rashi's chapter reference without brackets",
+   "quote": "(Leviticus 10:12) / (Deuteronomy 26:14) / (Leviticus 10:17) / (Exodus 29:9) / (Leviticus 8:7)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דכתיב במנחה"
+   },
+   "problem": "Rashi gives only the chapter; the English adds verse numbers without brackets. The numbers are correct.",
+   "fix": "Put the verse numbers in square brackets or keep chapter only."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-005a-s02 and conceptRefs ids: cannot be resolved from the packet",
+  "Chapter, verse and tractate page references in Rashi English and in the shown Gemara English were not checked against a Bible or other tractates (no outside sources allowed)",
+  "Hebrew letters against a printed Vilna, and on-screen layout, were not checked",
+  "Sefaria English (segmentEn) was read against the Hebrew for meaning only; its editorial additions were not assessed"
+ ]
+}

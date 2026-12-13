@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-7a-c3",
+ "contextId": "isolated-agent-folder-mc1-7a-c3",
+ "daf": "7a",
+ "pageReading": "7a, one topic, lines 1-30. L1: end of Rav Nachman's statement from 6b (the second version: even where pure and impure priests are in that bet av, the impure also serve), 'for all corpse impurity in the community the Merciful One permitted'. L2-5: Rav Sheshet: 'from where do I say it?' - baraita: one offering the omer meal-offering that became impure in his hand says so and another is brought; if there is only it, they tell him 'be clever and be silent'. L6: 'it teaches at any rate, he says and another is brought' (so dechuya). L7-8: Rav Nachman: I concede where there are remnants for eating (Rashi 4-9: a communal offering is brought in impurity but not eaten in impurity, so for a minchah with a kometz one seeks purity). L8-11: anonymous objection (meitivei): the same rule for the minchah of bulls, rams and lambs. L11-12: is it not the bulls, rams and lambs of the festival (Rashi 10-14: communal, fixed time, the libation minchah overrides impurity, yet another is brought, so dechuya)? L12-17: 'Rav Nachman would tell you: no' - bulls = the bull for idolatry, communal but no fixed time, so we seek; rams = Aaron's ram (Rashi: Yom Kippur), fixed time but an individual's, so we seek; lambs = the lamb with the omer, remnants for eating (Rashi 17-23: the omer minchah itself, kometz taken and remnants eaten, not the libation minchah which is wholly burned). L17-18: meitivei: impure blood sprinkled - unwittingly accepted, deliberately not accepted (Rashi 23-28: Sages' penalty that the meat is not eaten, owners atoned; shows it is not heter). L18-19: unattributed answer: that was taught of an individual. L19-22: ta shema: the tzitz effects acceptance for blood, flesh and fat that became impure, unwitting or deliberate, duress or willing, individual or community. L22-23: if impurity is heter in the community, why acceptance? (Rashi 32-41). L23-26: 'Rav Nachman would tell you': the tzitz clause refers to the individual; or, even of the community, to those with no fixed time (Rashi 42-45). L26-29: meitivei: 'And Aaron shall bear the iniquity of the holy things' - which iniquity? If piggul, already 'it shall not be accepted'; if notar, already 'it shall not be reckoned' (Rashi 45-52: piggul = intent outside its place, notar = intent outside its time). L30: catchword 'הא'; the sentence is unfinished and nothing is decided on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 (two sages exchanged through the topic)",
+   "quote": "Rav Nachman cites the omer baraita for his view; Rav Sheshet concedes where there are remnants for eating",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "אמר רב ששת מנא אמינא לה דתניא"
+   },
+   "problem": "Rav Nachman and Rav Sheshet are exchanged through the whole topic. On the page Rav Sheshet cites the omer baraita (line 2), Rav Nachman says 'I concede' (line 7, אמר רב נחמן מודינא), the answers are given on Rav Nachman's behalf (lines 12 and 23-24, אמר לך רב נחמן), the objections are against Rav Nachman's heter view, and line 1 completes Rav Nachman's statement. Several fields even gloss 'Rav Sheshet would tell you' with the Hebrew אמר לך רב נחמן. The page summary, the glossary and the sourceRefs notes have the names right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rav Sheshet cites the omer baraita for his dechuya view; Rav Nachman concedes where there are remnants for eating; the bulls/rams/lambs and tzitz answers are 'Rav Nachman would tell you', on Rav Nachman's behalf; the baraitot are cited against Rav Nachman; line 1 completes Rav Nachman's statement."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "מיתיבי היה מקריב מנחת פרים"
+   },
+   "problem": "The objection from the meal-offerings of bulls, rams and lambs is anonymous (מיתיבי); no sage is named as raising it. Neither Rav Sheshet nor Rav Nachman speaks here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7 (anything wrong is S1)",
+   "quote": "which are a individual offering and whose time is",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "שהן קרבן צבור וזמנו"
+   },
+   "problem": "Rashi says the festival bulls and rams are a communal offering (קרבן צבור); the English says individual, which reverses the point of the objection.",
+   "fix": "'and rams of the Festival' - which are a communal offering and whose time is"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; contradicts Rashi on the lines",
+   "quote": "Rashi explains that even when a individual offering is brought in impurity it is not eaten in impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "צבור קרב בטומאה אינו נאכל"
+   },
+   "problem": "Rashi (entries 4-5) speaks of a communal offering (קרבן צבור) brought in impurity; an individual's offering is not brought in impurity at all. The answer says 'individual'.",
+   "fix": "Rashi explains that even when a communal offering is brought in impurity it is not eaten in impurity, ..."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what the Hebrew line says (English exchanged between two lines); P7",
+   "quote": "And what is the difference between an individual and a community? That for an individual,",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "זבין ומצורעין נדות ויולדות שטומאתו יוצא עליו מגופו לא הותרה"
+   },
+   "problem": "The English of entries 3 and 34 is exchanged. Entry 3's Hebrew is 'zavim, metzora'im, niddot and yoladot, whose impurity issues from the body, were not permitted'; entry 34's Hebrew (ומה בין יחיד לצבור שהיחיד אין) is 'and what is the difference between an individual and a community? That for an individual ... not'. Each is shown with the other's English.",
+   "fix": "rashi[3].en: \"zavim, metzora'im, niddot, and yoladot, whose impurity issues out upon them from their own body, were not permitted,\"; rashi[34].en: \"And what is the difference between an individual and a community? That for an individual,\""
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what the Hebrew line says (English exchanged between two lines); P7",
+   "quote": "'When it teaches that the tzitz effects acceptance, it teaches it about an individual' - and about a community it teaches its fitness, for even",
+   "hebrew": {
+    "src": "r",
+    "lines": 13,
+    "quote": "וקתני אומר ומביאין אחרת תחתיה"
+   },
+   "problem": "The English of entries 13 and 42 is exchanged. Entry 13's Hebrew is 'and yet it teaches: he says so and they bring another in its place'; entry 42's Hebrew (כי קתני הציץ מרצה אדיחיד קתני וצבור אהכשירה קתני שאף) is the tzitz comment. Each is shown with the other's English.",
+   "fix": "rashi[13].en: \"and yet it teaches 'he speaks and they bring another in its place',\"; rashi[42].en: \"'When it teaches that the tzitz effects acceptance, it teaches it about an individual' - and about a community it teaches its fitness, for even\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty on an unresolved, analytical topic",
+   "quote": "The halacha follows this conclusion: On this amud each baraita cited against Rav Nachman is answered by naming a feature of its case",
+   "hebrew": {
+    "src": "g",
+    "lines": 29,
+    "quote": "עון נותר הרי כבר נאמר לא יחשב"
+   },
+   "problem": "The topic's own resolution says 'Not resolved on this amud' and the page ends mid-objection at 'הא' (line 30). No line states a halachic ruling, and nothing on the page says the halacha follows Rav Nachman's defence. The field presents an undecided dispute as decided.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "it effects acceptance for offerings that became pure",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "שנטמא בין בשוגג בין במזיד"
+   },
+   "problem": "The tzitz effects acceptance for blood, flesh and fat that became impure (שנטמא), not pure.",
+   "fix": "The tzitz (frontplate) and the idea that it effects acceptance for offerings that became impure"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three does it exclude on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": 28,
+    "quote": "עון פיגול הרי כבר נאמר לא ירצה"
+   },
+   "problem": "The objection excludes two iniquities on this amud, piggul (line 28) and notar (line 29), and then breaks off. The quiz question says 'which three' and the visual item says 'the three exclusions', while both then list only two.",
+   "fix": "'Which two does it exclude on this amud, and on what basis?' and 'with the two exclusions on this amud'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording; entries follow the printed lines",
+   "quote": "(Pesachim 77b);",
+   "problem": "The page reference (דף עז:) is printed on entry 7, not entry 6, whose Hebrew ends at '(פסחים'. The English of entry 6 carries the folio and entry 7 omits it. Content is right.",
+   "fix": "Optional: end entry 6 at '(Pesachim' and open entry 7 with '77b)'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 162,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-006b-s02 and conceptRefs ids: cannot be resolved from the packet.",
+  "Rashi's cross-references (Pesachim 77b, Zevachim 28a) and verse chapter numbers were not checked against those texts.",
+  "Hebrew letters were not checked against a printed Vilna.",
+  "segmentEn and layout (owner layers) were read against the Hebrew; nothing was found to flag."
+ ]
+}
