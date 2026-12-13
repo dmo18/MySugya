@@ -8,18 +8,6 @@
    "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
   },
   {
-   "kind": "catchword-row",
-   "key": "5b",
-   "finding": "5b: printed catchword row 34 ('אמר') has no segment",
-   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "range",
-   "key": "yoma-005b-s02",
-   "finding": "yoma-005b-s02: lineRange 19-34 does not fit its lines (first line starts 19, last line spans 25-33)",
-   "reason": "Topic lineRange does not fit its lines (13 pages run past the page end, recorded as boundaryDefect; others end before their last line). Fixed only inside that page's certification (docs/operator-recipes.md)."
-  },
-  {
    "kind": "label",
    "key": "yoma-006a-l30",
    "finding": "6a: yoma-006a-l30 is labelled line 30 but its first word is on printed line 31",
