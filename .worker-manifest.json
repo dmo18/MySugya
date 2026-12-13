@@ -2,7 +2,7 @@
  "type": "rashi-translation-review",
  "module": "yoma",
  "targets": [
-  "10b"
+  "5b"
  ],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
@@ -30,7 +30,12 @@
   "modules/<module>/scripts/test_validate_rashi_review_records.py",
   "modules/<module>/scripts/check_rashi_pr_scope.py",
   "scripts/worker_task_types.json",
-  ".worker-manifest.json"
+  ".worker-manifest.json",
+  "verification/<module>/source_exceptions.json",
+  "verification/<module>/structure_exceptions.json",
+  "verification/<module>/rashi_lemma_exceptions.json",
+  "verification/<module>/rashi_differences.json",
+  "verification/<module>/tosafot_differences.json"
  ],
  "allowedJsonPaths": [
   "rashiTranslations[*].en"
