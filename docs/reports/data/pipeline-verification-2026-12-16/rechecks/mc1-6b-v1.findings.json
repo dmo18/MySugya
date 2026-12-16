@@ -1,0 +1,195 @@
+{
+ "reviewId": "mc1-6b-v1",
+ "daf": "6b",
+ "pageReading": "Lines 1-7: 'Rather, is it not about immersion?' - no, about their tumah (l.1-2); the latter clause was needed since a bo'el niddah is more stringent: defiles mishkav/moshav with light tumah for foods and liquids (l.2-4). Come hear: R. Chiyya's baraita, zav/zavah/metzora/metzoraat/bo'el niddah/tamei met immerse by day; niddah and yoledet at night (l.4-7); teyuvta (l.7). Lines 7-14: and before you separate him from tumat bayto, separate him from tumat hamet; R. Tachlifa av of R. Huna in Rava's name: tumat hamet is hutra in the tzibbur (l.9-11); Ravina: even if dechuya, tumat hamet is not common, tumat bayto is common (l.11-14). Lines 14-24: it was stated: Rav Nachman hutra, Rav Sheshet dechuya (l.14-16); where there are pure and impure in that beit av, all agree pure serve, impure do not; they differ over bringing pure from another beit av (l.16-20); Rav Nachman: heter, we do not seek; Rav Sheshet: dechuya, we seek (l.20-22); some say Rav Nachman disagrees even with pure and impure in that beit av and says the impure also serve (l.22-24), sentence continues on 7a (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line (English exchanged between two lines)",
+   "quote": "day: everyone agrees that the pure ones perform the daily offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "נתקו הכתוב מטומאה"
+   },
+   "problem": "English of entries 6 and 27 are swapped: entry 6 (Scripture severed it from the severe impurity of the bedding) carries the text about the pure priests performing the tamidim, and entry 27 carries the text about severing.",
+   "fix": "Entry 6: 'Scripture severed him from the severe impurity of the bedding'; entry 27: 'of that day: everyone agrees that the pure ones perform the daily offerings'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts Hebrew",
+   "quote": "is a individual one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ציבור ואף קרבן"
+   },
+   "problem": "Rashi says the entire Yom Kippur offering is a communal offering (korban tzibbur); English says individual, contradicting the point that it is permitted for the community.",
+   "fix": "'the entire offering is a communal one,'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts Hebrew",
+   "quote": "even though they are individual offerings.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שקרבן ציבור הן"
+   },
+   "problem": "Hebrew says they are communal offerings; English says individual.",
+   "fix": "'even though they are communal offerings.'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "Rav Tachlifa, father of Rava, in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר רב תחליפא אבוה דרב"
+   },
+   "problem": "Hebrew: Rav Tachlifa, father of Rav Huna, in the name of Rava. The write-up says father of Rava, in the name of Rav Huna (also whats: 'in the name of Rav Huna'). The page summary has it right.",
+   "fix": "Rav Tachlifa, father of Rav Huna, in the name of Rava."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "אמר רב תחליפא"
+   },
+   "problem": "The sugya gives two explanations (Rav Tachlifa: hutra; Ravina: not common vs common); the text says three while naming two.",
+   "fix": "'two explanations'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three at night (niddah, yoledet)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "נדה ויולדת טבילתן בלילה"
+   },
+   "problem": "Only two (niddah, yoledet) immerse at night, not three.",
+   "fix": "'two at night (niddah, yoledet)'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker / layer credited",
+   "quote": "Ika de-amrei (some say)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "איתמר טומאת המת"
+   },
+   "problem": "Step 1 is the Gemara's formal statement ('it was stated'); the 'some say' voice appears only at line 22.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רב נחמן אמר הותרה היא"
+   },
+   "problem": "Nothing on the page mentions or derives a general rule about doubt.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רב נחמן אמר היתר היא"
+   },
+   "problem": "The topic's own resolution says the dispute is not decided here and the passage is cut off; no ruling is stated on the lines. A halacha claim presents an undecided dispute as decided.",
+   "fix": "finalRuling: empty string"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Segment English (owner layer) read for agreement only; Rashi link choices judged by lemma only",
+  "requiresUnderstanding id yoma-006a-s03 cannot be resolved from the packet"
+ ]
+}

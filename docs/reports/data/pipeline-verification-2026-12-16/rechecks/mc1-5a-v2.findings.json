@@ -1,0 +1,452 @@
+{
+ "reviewId": "mc1-5a-v2",
+ "daf": "5a",
+ "pageReading": "Lines 1-9: Rav Yosef says semikha is the difference between the one who says all written holds back and the one who says what does not hold back for generations does not hold back in the milu'im; for generations, a baraita on 'vesamakh venirtza' (does semikha atone? only blood; shirei mitzva, as if not atoned and atoned). Lines 10-18: Rav Nachman bar Yitzchak says tenufah; same baraita form on 'litenufa lekhapper'. Lines 18-22: Rav Pappa says prisha of seven; for generations from 'matkinin' not 'mafrishin' (22-23). Lines 23-34: Ravina says ribui seven and meshicha seven; baraita on 'vekhipper hakohen asher yimshach' (27-34): shiv'at yamim yilbashem gives 7+7, 'asher yimshach... asher yemalle' includes 7+1 and 1+7 in any case; 34: ribui seven ab initio found, meshicha seven ab initio from where? 35-37: two answers, since the verse was needed to exclude, or the juxtaposition of meshicha to ribui. 38-40: R. Yitzchak bar Bisna: reason of the one who says all written holds back is 'ko' in 've'asita le'Aharon ulevanav kakha'; Gemara begins 'tinach kol milta', cut off at the amud end (catchword line 40). Rashi 1-8 on semikha/shirei mitzva/mafrishin; 9-23 ribui and meshicha; 24-29 verse in Yom Kippur passage; 30-38 'ein li ela'; 39 variant; 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman bar Yitzchak, Rav Yosef and Rav Pappa each name one act (semikha, tenufah",
+   "problem": "Names are paired to the wrong acts: the Hebrew has Rav Yosef naming semikha (line 1) and Rav Nachman bar Yitzchak naming tenufah (line 10).",
+   "fix": "Rav Yosef, Rav Nachman bar Yitzchak and Rav Pappa each name one act (semikha, tenufah, separation of seven days)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר רב יוסף סמיכה איכא בינייהו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman bar Yitzchak: semikha (leaning on the offering) is the difference",
+   "problem": "Semikha is credited to Rav Nachman bar Yitzchak and tenufah to Rav Yosef; reversed.",
+   "fix": "Rav Yosef: semikha ... Rav Nachman bar Yitzchak: tenufah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר רב יוסף סמיכה איכא בינייהו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman bar Yitzchak says semikha is the difference",
+   "problem": "Same exchange: Rav Nachman bar Yitzchak names tenufah, Rav Yosef names semikha. Also 'Rav Yosef says tenufah' later in the field.",
+   "fix": "Rav Yosef says semikha ... Rav Nachman bar Yitzchak says tenufah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "רב נחמן בר יצחק אמר תנופה איכא בינייהו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "problem": "Step-01 (semikha, line 1) is spoken by Rav Yosef, as its own source note says.",
+   "fix": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר רב יוסף סמיכה איכא בינייהו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "Step-03 (tenufah, line 10) is spoken by Rav Nachman bar Yitzchak, as its own source note says.",
+   "fix": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "רב נחמן בר יצחק אמר תנופה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (same exchange)",
+   "quote": "semikha (Rav Nachman bar Yitzchak), tenufah (Rav Yosef)",
+   "problem": "memoryAnchor pairs semikha with Rav Nachman bar Yitzchak and tenufah with Rav Yosef; quiz question 1 asks 'According to Rav Nachman bar Yitzchak' and answers semikha. Both reversed.",
+   "fix": "semikha (Rav Yosef), tenufah (Rav Nachman bar Yitzchak); quiz: According to Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אמר רב יוסף סמיכה איכא בינייהו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The tenufah baraita and the question 'from where do we know for generations' are the Gemara citing a baraita, not Rav Pappa (who speaks only on line 18).",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דתניא לתנופה לכפר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "problem": "Step-06 (line 22, 'from where do we know... they prepare, not they separate') is the Gemara's question and answer, not Rav Yosef, who spoke on lines 1-9.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ולדורות מנא לן דלא מעכבא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling states a halachic ruling that no line of the topic states; it merely copies the takeaway. The topic is analytical (what differs between two positions), so P3 requires it to be empty.",
+   "fix": "Empty string",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     22
+    ],
+    "quote": "ולדורות מנא לן דלא מעכבא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "Beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "A ruling of the Rambam appears nowhere on the lines or in the Rashi of this topic.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     9
+    ],
+    "quote": "שירי מצוה מעלה עליו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "Wrong layer credited",
+   "quote": "The Gemara states the first half as not in the choicest way",
+   "problem": "'Not in the choicest way' is Rashi's explanation (entry 2), not something the Gemara states.",
+   "fix": "Rashi states the first half as not in the choicest way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כאילו לא כיפר מן המובחר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara gives three sources that anointing seven is required ab initio",
+   "problem": "The Gemara gives two answers (two 'if you wish, say'), as step-04, coreMove and misconceptions say.",
+   "fix": "the Gemara gives two sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "איבעית אימא מדאיצטריך קרא למעוטה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the Gemara's three answers",
+   "problem": "Two answers only; the question's own answer lists two.",
+   "fix": "What are the Gemara's two answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ואיבעית אימא דאמר קרא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "difference between the three positions",
+   "problem": "There are two positions (R. Yochanan and R. Chanina), not three.",
+   "fix": "difference between the two positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מאי טעמא דמ\"ד כל הכתוב בהן מעכב"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation named",
+   "quote": "The Gemara begins a response with 'tinach kol milta'",
+   "problem": "Calling the cut-off sentence a response states what the continuation is, which only the next amud shows.",
+   "fix": "The Gemara begins a sentence with 'tinach kol milta' as the amud ends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "תינח כל מילתא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "challenge",
+   "problem": "Step type 'challenge' for a cut-off sentence whose function is not shown on the page.",
+   "fix": "Use a neutral type"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "service; 'increase' means multiplication - he multiplies his",
+   "problem": "English belongs to entry 12 (ribui = increase); entry 7's Hebrew says the second serves if the first is disqualified.",
+   "fix": "with the first [High Priest], this second one serves. From this we learn that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בראשון יעבוד זה השני"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "with the first [High Priest], this second one serves. From this we learn that",
+   "problem": "English belongs to entry 7; entry 12's Hebrew explains ribui as multiplication.",
+   "fix": "service; 'increase' means multiplication - he multiplies his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "וריבוי לשון מרבה מרובה"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "garments, since he serves in eight while the ordinary priest",
+   "problem": "English belongs to entry 13; entry 8's Hebrew says separation does not invalidate the service.",
+   "fix": "separation does not invalidate the service.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פרישה לא מעכבא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "separation does not invalidate the service.",
+   "problem": "English belongs to entry 8; entry 13's Hebrew says garments, he serves in eight and the ordinary priest in four.",
+   "fix": "garments, since he serves in eight while the ordinary priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "בגדים שהוא משמש בשמונה"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "'Even one hour' - we do not read this [variant].",
+   "problem": "English belongs to entry 39; entry 31 continues the verse 'shall the priest... wear them'.",
+   "fix": "shall the priest who succeeds him from among his sons wear them, who",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ילבשם הכהן תחתיו מבניו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between lines",
+   "quote": "shall the priest who succeeds him from among his sons wear them, who",
+   "problem": "English belongs to entry 31; entry 39's Hebrew says 'even one hour' is not read.",
+   "fix": "'Even one hour' - we do not read this [variant].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אפילו שעה אחת לא גרסינן"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "P11 S3: topic 1 (range 1-22) ends with words of segment l22 at the head of line 23, where topic 2 begins (lineRange path not accepted by the selfcheck)",
+  "Rashi entry 39 ('afilu sha'a achat, lo garsinan') is linked under l35; the words do not stand on this amud so its placement could not be judged from the page",
+  "Whether the Sefaria English is faithful beyond comparing it with the Hebrew; segmentEn and layout are owner layers"
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "reviewId": "mc1-6a-v1",
+ "daf": "6a",
+ "pageReading": "Lines 1-8: the answer for 'together' view (ההוא אבנטו של כהן גדול לא זהו אבנטו של כהן הדיוט); question to the 'Aaron first' view from וחגרת אותם אבנט, answered: the High Priest's belt is the ordinary priest's belt; then why both 'ויחגור אותו' and 'ויחגור אותם' - learn Aaron then sons; 'at once' found? only where he girded first (דאקדים). L8 mishna quote מפרישין כהן גדול; 8-11 why separate? as said per R. Yochanan / Reish Lakish, so the question is 'from his house'. 11-13 baraita R. Yehuda ben Beteira: lest wife found safek niddah and he come upon her; rejected (wicked people), reworded 13-15: lest he come upon his wife and she then be found safek niddah. 15-18 the Sages before Rav Chisda: like R. Akiva (niddah makes her bo'el impure); Rav Chisda 18-21: even Rabbis disagree only in 'achar achar', concede in 'chad achar'. 21-26 R. Zeira: bo'el niddah is not like a niddah, immerses by day; else night immersion then he'erev hashemesh. 26-28 Rav Shimi: separate him one hour before sunset. 28-31 baraita objection (niddah and yoledet at night, niddah yes, bo'el niddah no), answered: niddah plus whatever derives by inclusion. 31-33 second baraita (baal keri like sheretz, bo'el niddah like tamei met), 'la, le-tumatan', objection: it is written explicitly, seven days each; line 35 catchword 'ela'.",
+ "findings": [
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not matching its Hebrew line (English exchanged between two lines)",
+   "quote": "'Like whom - like Rabbi Akiva, who says the one who sees blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הכתונת ויחגור אותו באבנט"
+   },
+   "problem": "Rashi 23 (about the tunic and the belt) carries the English of Rashi 44 ('Like whom - like Rabbi Akiva...'), and Rashi 44 ('כמאן כרבי עקיבא דאמר הרואה דם') carries the English of Rashi 23 ('the tunic and girded him with the belt' and dressed').",
+   "fix": "Rashi 23: \"the tunic and girded him with the belt' and dressed\"; Rashi 44: \"'Like whom - like Rabbi Akiva, who says the one who sees blood\".",
+   "id": "F1"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "they are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "מיד טמאים ודאי"
+   },
+   "problem": "Rashi says that if the blood is found on her cloth at once they are certainly impure (טמאים ודאי); the English says pure.",
+   "fix": "they are certainly impure",
+   "id": "F2"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (forbidden vs permitted)",
+   "quote": "permitted to enter the Temple on Yom Kippur.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אסור לבוא במקדש"
+   },
+   "problem": "Hebrew says he would be forbidden (אסור) to enter the Temple on Yom Kippur; English says permitted.",
+   "fix": "forbidden to enter the Temple on Yom Kippur.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "impure eight days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says a bo'el niddah is impure seven days; the write-up says eight days throughout this topic (and contradicts the glossary, which says seven). The 'eight days' in Rashi concerns Rav Shimi's separation, not the bo'el niddah's impurity.",
+   "fix": "impure seven days (replace 'eight' with 'seven' in all five places)",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0]",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0]",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the whole topic)",
+   "quote": "Like Rabbi Zeira, who says a niddah renders her bo'el impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "כמאן כרבי עקיבא דאמר נדה מטמאה"
+   },
+   "problem": "The Hebrew (and Rashi 44) attribute 'a niddah renders her bo'el impure' to Rabbi Akiva, and Rav Chisda's concession is to Rabbi Akiva; 'learn from it that a bo'el niddah is not like a niddah' (line 21) is Rabbi Zeira. Topic s03 swaps the two names everywhere, contradicting the page summary and the glossary, which have them right. Rav Chisda quiz and distractors are internally inconsistent too.",
+   "fix": "Replace Rabbi Zeira with Rabbi Akiva in the Sages' proposal, Rashi note, Rav Chisda's answer, misconception 1 and quiz 1 and prerequisite 1; replace Rabbi Akiva with Rabbi Zeira as the one who infers (oneLine, shortSummary, whats, hint, coreMove, takeaway, notes, ahaMoment, learningBlocker, memoryAnchor, steps 3 and 4 speakers and labels, quiz 2 and 3, visualizable element 1, prerequisite 3).",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 Bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "שמע מינה אהרן"
+   },
+   "problem": "The topic is a dispute between two views, and its own resolution says the amud does not decide between them; no line states a ruling. finalRuling must be empty.",
+   "fix": "\"\" (empty)",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5/S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אלא שמא יבא על אשתו"
+   },
+   "problem": "Nothing on the page says the concern became accepted practice in later generations.",
+   "fix": "Delete the last sentence.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P4/S3 loose attribution",
+   "doubt": true,
+   "quote": "Gemara",
+   "problem": "Step 4 is a baraita of Rabbi Yehuda ben Beteira (the label says so), but the speaker field says Gemara.",
+   "fix": "Baraita (Rabbi Yehuda ben Beteira)",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.reasoningPattern.notes"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi frames the Mishnahs as the command",
+   "problem": "'the Mishnahs' is not a thing on this page; Rashi speaks of the verse of the command (tzivui) and the verses of the performance (asiyah).",
+   "fix": "Rashi frames the verses as the command (tzivui) and the performance (asiyah)",
+   "id": "F9"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English in segments (owner-only layer) read for obvious conflicts only; none found beyond Sefaria-style wording",
+  "Vilna layout and line breaks of the Hebrew itself (owner-only)"
+ ]
+}

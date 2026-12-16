@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-8a-v1",
+ "daf": "8a",
+ "pageReading": "Lines 1-4 complete Rabbah bar Rav Huna's kal vachomer from the tzitz to tefillin ('tamid', not to be distracted). Lines 4-13: Gemara asks R. Shimon (tamid atones) about 'al mitzcho v'nasa'; answer: it fixes the place. R. Yehuda learns place from 'al mitzcho'; R. Shimon can too (line 7-8). Then 'al mitzcho v'nasa' teaches 'fit for the forehead atones', excluding a broken tzitz (8-11). R. Yehuda learns broken-tzitz from 'metzach'/'mitzcho'; R. Shimon does not (11-13). Lines 14-20: baraita: R. Meir all seven days from all chataot; R. Yosei third and seventh; R. Chanina Segan: parah priest all seven, High Priest third and seventh. 21-26: dechuya (Meir) vs hutra (Yosei); rejected (23-26) so all hold dechuya, dispute is tevila bizmana mitzva (26-28). 28-34: baraita of Name on flesh refutes; R. Yosei holds it is a mitzva; so all agree. 35-36: dispute is hekesh hazaah to tevila (Meir yes, Yosei no). 36-39: R. Chanina Segan dilemma; answer: he does not compare, parah priest merely maalah. 39-41: next question 'whose view is the baraita: only difference between parah priest and High Priest is that this one', cut off at line 41 (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Chanina, R. Yosei and R. Meir Segan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דברי רבי מאיר"
+   },
+   "problem": "Through the whole second topic the baraita's first tanna and the deputy High Priest are exchanged: the Hebrew has R. Meir (all seven days, dechuya, compares sprinkling to immersion) and R. Chanina Segan HaKohanim (parah priest all seven, High Priest third and seventh, does not compare). The write-up says R. Chanina for the first and R. Meir Segan for the second. The page summary and glossary have it right, so the screens contradict each other.",
+   "fix": "Swap the names in every listed path: R. Meir, R. Yosei and R. Chanina Segan HaKohanim."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew line (P7, exchanged)",
+   "quote": "his sprinkling for a long time, we have no objection.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לית לן בה"
+   },
+   "problem": "The English of Rashi entries 1 and 34 are exchanged. Entry 1 (אחד זה ואחד זה...) is shown with the end of the previous comment and entry 34 (הזאתו לזמן מרובה לית לן בה) with the English of entry 1.",
+   "fix": "Entry 1: \"'One and the other alike' - of Yom Kippur and of the para. 'Third and seventh' - of his separation. 'The priest\". Entry 34: \"his sprinkling for a long time, we have no objection.\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of the Hebrew",
+   "quote": "it is forbidden (hetter) for the community",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "היתר היא בציבור"
+   },
+   "problem": "היתר means permitted, not forbidden; the English reverses R. Yosei's view as Rashi gives it.",
+   "fix": "'And Rabbi Yosei holds: it is permitted (hetter) for the community'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7)",
+   "quote": "is its time. 'We do not say immersion at its time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ללמד על הטבילה"
+   },
+   "problem": "English of entries 13 and 17 is exchanged. Entry 13 (זה אלא ללמד על הטבילה שתהא) carries 'is its time. We do not say...' and entry 17 (זמנה: לא אמרינן טבילה בזמנה) carries 'only to teach about the immersion, that it must be'.",
+   "fix": "Entry 13: 'only to teach about the immersion, that it must be'. Entry 17: 'is its time. 'We do not say immersion at its time'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "על מצחו ונשא"
+   },
+   "problem": "The words each tanna uses are the verse's words (Torah, 'al mitzcho v'nasa'), as the page itself says; there is no Mishnah on this amud.",
+   "fix": "how each tanna uses the words of the verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered for doubt",
+   "doubt": true,
+   "quote": "Students may think the three tanaim disagree here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ורבי יהודה לקבוע"
+   },
+   "problem": "Only two tanaim (R. Yehuda and R. Shimon) appear in this topic.",
+   "fix": "Students may think the two tanaim disagree here"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "לעולם לא"
+   },
+   "problem": "'Actually he does not compare, and the parah priest is merely a higher standard' is the Gemara's answer, not the baraita's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כמאן אזלא הא"
+   },
+   "problem": "finalRuling states a halachic ruling although the page states none, the topic's own resolution says 'No halachic ruling is stated', and the topic is cut off mid sentence. It also copies the takeaway.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "the Gemara accepts the dechuya/hutra explanation because if R. Yosei held hutra no sprinkling would be needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "הזאה כלל"
+   },
+   "problem": "The Gemara rejects the dechuya vs. hutra explanation: if R. Yosei held hutra, 'why do I need sprinkling at all'. The correction says it accepts it, contradicting the topic's own step-03 and resolution.",
+   "fix": "Both hold dechuya - the Gemara rejects the dechuya/hutra explanation because if R. Yosei held hutra no sprinkling would be needed."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "וקיימא לן דבטבילה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "'מעלה בעלמא'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "The words stand on Vilna line 39 but belong to segment l38; the link names l39, the segment that begins later on that line.",
+   "fix": "lineId yoma-008a-l38, vilnaLine 39"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi path indexes: I used the packet's n values (1-35) as the rashi[n] index; if the lead indexes from 0 these are shifted by one.",
+  "requiresUnderstanding ids and relatedSugyot ids on other amudim were not checked.",
+  "Sefaria English and layout were checked only against the Hebrew for gross disagreement; no finding."
+ ]
+}

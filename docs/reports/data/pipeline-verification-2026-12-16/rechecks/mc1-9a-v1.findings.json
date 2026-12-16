@@ -1,0 +1,204 @@
+{
+ "reviewId": "mc1-9a-v1",
+ "daf": "9a",
+ "pageReading": "Lines 1-8: end of baraita (he sent through all Israel's borders, saw only terumah gedola separated). Gemara: maaser rishon and ani not needed (the one who extracts bears the burden of proof, l.2-4); but maaser sheni - let them separate, take up, eat in Jerusalem (l.4-5). Ulla (l.5-8): because these parhedrin beat them twelve months saying sell cheaply, the Rabbis did not burden them; parhedrin = pursei (l.8). Lines 8-17: Rabba bar bar Hana in R. Yohanan's name on Prov 10:27: yirat Hashem = First Temple, 410 years, 18 kohanim gedolim; shenot resha'im = Second Temple, 420 years, over 300; deduct Shimon HaTzaddik 40, Yohanan Kohen Gadol 80, Yishmael ben Pavi 10 (some say R. Elazar ben Harsom 11); from there on each did not complete his year. Lines 17-22: R. Yohanan ben Torta: Shiloh destroyed for gilui arayot and bizayon kodashim; gilui arayot from I Sam 2:22; although R. Shmuel bar Nahmani said in R. Yohanan's name whoever says Eli's sons sinned is mistaken, 'since they delayed' (l.22, continues on 9b).",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].misconceptions[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "R. Shmuel bar Nachmani says Shiloh was destroyed for gilui arayot and bizayon kodashim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "יוחנן בן תורתא מפני מה"
+   },
+   "problem": "Topic 3 attributes the Shiloh teaching (two sins) to R. Shmuel bar Nachmani and the 'whoever says Eli's sons sinned is mistaken' statement (in R. Yochanan's name) to R. Yochanan ben Torta. The Hebrew has it the other way: R. Yochanan ben Torta says why Shiloh was destroyed; R. Shmuel bar Nachmani reports R. Yochanan's statement about Eli's sons (lines 20-21). The page summary has it right, so the screen contradicts itself.",
+   "fix": "Swap the two names throughout topic 3: R. Yochanan ben Torta gives the two causes; R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added); P5",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מכרו בזול לא אטרחונהו"
+   },
+   "problem": "Nothing on 9a speaks of later practice or what became accepted. Added claim beyond the page.",
+   "fix": "Delete the sentence.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אלא מעשר שני נפרשו ונסקו"
+   },
+   "problem": "No halachic ruling is stated in so many words in this topic's lines; it is a Gemara explanation of an exemption, and the finalRuling restates the write-up's own takeaway as 'the halacha'.",
+   "fix": "Set finalRuling to an empty string.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+   "doubt": true,
+   "quote": "The Gemara states that the buyer can tell the Levite and the poor man to bring proof that the am ha'aretz seller did not tithe.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "נמי לא המוציא מחבירו"
+   },
+   "problem": "The Gemara states only the principle that the one who extracts from his fellow bears the burden of proof; the buyer telling the Levite and poor man to bring proof is Rashi's explanation (Rashi 5-6).",
+   "fix": "'Rashi explains that the buyer can tell the Levite and the poor man to bring proof...'",
+   "id": "F4"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew (English exchanged between two lines)",
+   "quote": "from year to year the appointees are replaced,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מתרומת מעשר שבתוך מעשר ראשון"
+   },
+   "problem": "Rashi 4 (terumat maaser within first tithe, to give to a kohen) carries the English of Rashi 13 ('from year to year the appointees are replaced'), and Rashi 13 (משנה לשנה הממונים מתחדשין) carries Rashi 4's English.",
+   "fix": "Exchange the two English lines.",
+   "id": "F5"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew (English exchanged between two lines)",
+   "quote": "and they bear down to find pretexts to collect money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "איסור לא תוכל לאכול"
+   },
+   "problem": "Rashi 8 (the prohibition 'you may not eat within your gates') carries the English of Rashi 14, and Rashi 14 (ומכבידין למצוא עלילות לגבות ממון) carries Rashi 8's English.",
+   "fix": "Exchange the two English lines.",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than its Hebrew; also P1 catchword mix-up",
+   "quote": "'That they delayed' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לפי ששלח. יוחנן כהן גדול"
+   },
+   "problem": "Rashi 1 (Yochanan the High Priest who decreed on demai) is given the English of the catchword entry, and Rashi 18 (the catchword ששהו) is given Rashi 1's English.",
+   "fix": "Exchange: Rashi 1 gets \"'Because he sent' - Yochanan the High Priest...\"; Rashi 18 gets the catchword note.",
+   "id": "F7"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[4].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-009a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "מאי פרהדרין פורסי"
+   },
+   "problem": "The words 'what are parhedrin? pursei' stand on line 8 in segment yoma-009a-l05; the link names l08, the segment that begins later on line 8.",
+   "fix": "Link yoma-009a-l05, line 8.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the three halves of the verse",
+   "problem": "The verse (Proverbs 10:27) has two halves, as the Hebrew applies it; 'three halves' and 'the three Temples' are wrong wording.",
+   "fix": "'two halves of the verse' / 'the two Temples'.",
+   "id": "F9"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Sefaria English wording and Hebrew letters of the pointed text were not compared with any outside edition",
+  "Rashi links 2 (under l01 and l02) accepted as a continuation of Rashi 1"
+ ]
+}

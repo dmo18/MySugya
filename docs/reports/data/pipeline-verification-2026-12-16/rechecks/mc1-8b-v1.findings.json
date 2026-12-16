@@ -1,0 +1,206 @@
+{
+ "reviewId": "mc1-8b-v1",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: the end of a baraita contrasting the two separated priests (holiness, brethren touch; purity, not touch), then the Gemara asks whose view: either R. Meir or R. Yosei, since for R. Chanina Segan HaKohanim there is also the sprinkling difference. Lines 4-8: R. Yosei b'R. Chanina objects: first, second, third, fifth, sixth, seventh days have doubt, but the fourth needs no sprinkling. Lines 10-14: Gemara answers: sprinkling is a shvut and does not override Shabbat, so seven apart from Shabbat, here seven apart from the fourth. Lines 14-21: Rava: hence the Yom Kippur kohen gadol (timing depends on the month) is separated on 3 Tishrei; the parah priest (timing depends on us) is separated on the fourth day of the week so his fourth falls on Shabbat. Lines 21-28: to the Chamber of Parhedrin; baraita, R. Yehuda: it was Balvati; at first Balvati, then because money was given for the priesthood and they were replaced every twelve months like parhedrin, Parhedrin. Lines 29-32: Mishnah in Demai: bakers separate only terumat maaser and challah; Gemara: granted terumah gedolah not, as taught: lefi (catchword, cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.title",
+    "sugyot[0].authored.display.oneLine",
+    "sugyot[0].authored.display.shortSummary",
+    "sugyot[0].authored.display.whats",
+    "sugyot[0].authored.display.hint",
+    "sugyot[0].authored.learning.resolution",
+    "sugyot[0].authored.learning.takeaway.text",
+    "sugyot[0].authored.learning.reasoningPattern.notes",
+    "sugyot[0].authored.argumentFlow[4].label",
+    "sugyot[0].authored.argumentFlow[4].speaker",
+    "sugyot[0].authored.quizSeeds[3].question",
+    "sugyot[0].authored.misconceptions[1].misconception",
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבא הלכך"
+   },
+   "problem": "The concluding statement about 3 Tishrei and the fourth day of the week is said by Rava, not R. Meir. The write-up names R. Meir as speaker throughout the topic.",
+   "fix": "Name Rava as the speaker in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.oneLine",
+    "sugyot[0].authored.display.shortSummary",
+    "sugyot[0].authored.argumentFlow[1].label",
+    "sugyot[0].authored.argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Either Rava or R. Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "או ר\"מ או רבי יוסי"
+   },
+   "problem": "The Gemara says the teaching fits either R. Meir or R. Yosei; Rava is named instead of R. Meir.",
+   "fix": "Either R. Meir or R. Yosei."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "perhaps he became pure an hour before separating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שעה אחת קודם"
+   },
+   "problem": "Rashi says perhaps he became impure (נטמא) an hour before his separation; 'pure' reverses the doubt.",
+   "fix": "perhaps he became impure an hour before separating"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "לא בשלישי איכא לספוקי"
+   },
+   "problem": "Nothing on the page states a general rule that doubt is treated stringently; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בשלמא תרומה גדולה"
+   },
+   "problem": "The topic is cut off and unresolved (its own resolution says so) and the Mishnah and Rashi are not a halachic conclusion of the Gemara; finalRuling must be empty.",
+   "fix": "Set finalRuling to empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: bakers separate only terumat maaser and challah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "תנן התם"
+   },
+   "problem": "The Gemara cites a Mishnah (תנן התם), not a baraita; the step's own text and note say Mishnah.",
+   "fix": "Mishnah: bakers separate only terumat maaser and challah",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "but only the terumat maaser, which is one hundredth, and challah, which he gives to the priest. But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "וזה אין מזין עליו"
+   },
+   "problem": "The English of entries 7 and 45 is exchanged: entry 7 (this one is not sprinkled all seven) has the bakers' terumat maaser English, and entry 45 has the sprinkling English.",
+   "fix": "Entry 7: 'and upon that one they do not sprinkle all seven.' Entry 45: 'but only the terumat maaser, which is one hundredth, and challah, which he gives to the priest. But'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "and they would appoint another in his place; and every priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא נטמא במת"
+   },
+   "problem": "The English of entries 16 and 37 is exchanged: entry 16 (since he separated he was not impure through a corpse) shows the Parhedrin-chamber English and entry 37 shows the corpse English.",
+   "fix": "Entry 16: 'from the time he separated he did not become impure through a corpse; nor of a seventh'. Entry 37: 'and they would appoint another in his place; and every priest'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.quizSeeds[1].question"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose wording",
+   "quote": "three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ומחליפין"
+   },
+   "problem": "Says three things but lists two (money for the priesthood, changed every twelve months).",
+   "fix": "Say two things."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Sefaria English and layout are owner-only layers and were only compared with the write-up",
+  "Statements about Demai and the Hasmonean background beyond what Rashi on the page says were not independently verified"
+ ]
+}
