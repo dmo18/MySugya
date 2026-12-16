@@ -129,8 +129,23 @@ def move_listed_range(data):
     s["lineRange"] = dict(s["lineRange"], endVilnaLine=13)
 
 
+def listed_label_line(data):
+    """A Gemara line that has both a listed label finding and a listed break
+    finding. Taken from the live list, not named here, so that fixing one
+    listed label does not break this test."""
+    listed = EXC if isinstance(EXC, list) else EXC["exceptions"]
+    labels = {e["key"] for e in listed if e.get("kind") == "label"}
+    breaks = {e["key"] for e in listed if e.get("kind") == "break"}
+    for d in data["days"]:
+        for s in d["sugyot"]:
+            for l in s["lines"]:
+                if l.get("id") in labels & breaks and "\n" in l["he"] and " " in l["he"].split("\n", 1)[1]:
+                    return l
+    raise AssertionError("no listed label finding with a listed break is left to test against")
+
+
 def move_break_in_labelled(data):
-    l = next(l for s in day(data, "6a")["sugyot"] for l in s["lines"] if l["id"] == "yoma-006a-l30")
+    l = listed_label_line(data)
     a, b = l["he"].split("\n", 1)
     w = b.split(" ")
     l["he"] = a + " " + w[0] + "\n" + " ".join(w[1:])
