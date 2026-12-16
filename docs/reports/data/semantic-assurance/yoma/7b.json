@@ -127,5 +127,9 @@
   "Two versions of the page went to reviewers, within the stop rule of four: the page as measured earlier on 2026-12-16 (mc1-7b-c1, mc1-7b-c2), and the final page, which moves one source link from Vilna line 14 to line 15 where the words stand (mc1-7b-c3, mc1-7b-c4). The second pair read the final page before it could be merged: the source-link checker refused line 15 until PR 834, so the page was first measured with the link on line 14. The packet those two reviewers read equals the packet the page builds now. The earlier record is kept beside the evidence as record-withdrawn-2026-12-16.json.",
   "A third version, which also renumbers the segment that opens 'R. Yehuda omer' from printed line 4 to line 5, was read by reviewers mc1-7b-c6 and mc1-7b-c7 (10 of 10 planted errors each, no S1 or S2) and by mc1-7b-c5, whose paths the scorer could not match (3 of 10) and who was replaced. That version is not merged: it renames a line id, and the stored Rashi pilot cohort that names the old id cannot follow without a change to the repair scope guard, which is held for the owner. Those reviews are not counted or kept here. The wrong line label therefore remains, as a layout point flagged for the owner.",
   "Ledger: auditor mc1-7b-L wrote the ledger of the page as first measured. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the one source-link entry as repaired."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn ahead of re-measurement: the printed line label of Yoma.7b.2 is being corrected from line 4 to line 5 (owner approved on 2026-12-16), which changes the page."
+ }
 }

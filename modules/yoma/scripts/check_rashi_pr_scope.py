@@ -98,6 +98,19 @@ KNOWN_FINDING_LISTS = {
     "verification/yoma/rashi_differences.json",
     "verification/yoma/tosafot_differences.json",
 }
+# Owner decision 2026-12-16: the frozen Rashi pilot cohort stores line ids, so
+# it may follow an authorized segmentPlacement that declares line id renames.
+# semantic_repair_scope_v2.py proves the file changed by those renames only.
+RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
+
+
+def placement_declares_renames(placement) -> bool:
+    return (isinstance(placement, dict)
+            and placement.get("authorization") == "ownerApprovedSegmentPlacement"
+            and isinstance(placement.get("lineIdRenames"), dict)
+            and bool(placement["lineIdRenames"]))
+
+
 ALWAYS_ALLOWED = {"VERSION", "package.json", "package-lock.json",
                   "docs/rashi-audit-backlog.md", ".worker-manifest.json",
                   ".worker-self-review.json", ".worker-queue.json",
@@ -277,6 +290,7 @@ def main():
     # exact shape of the change is enforced by semantic_repair_scope_v2.py,
     # which CI runs for every PR that carries the semantic manifest.
     catchword_row_ok = False
+    cohort_rename_ok = False
     _sm = Path(SEMANTIC_MANIFEST_PATH)
     if _sm.exists() and SEMANTIC_MANIFEST_PATH in changed:
         try:
@@ -294,6 +308,7 @@ def main():
             _placement = {}
         if isinstance(_placement, dict) and _placement.get("authorization") == "ownerApprovedSegmentPlacement":
             catchword_row_ok = True
+        cohort_rename_ok = placement_declares_renames(_placement)
 
     # 1. File-set rules
     for p in changed:
@@ -312,6 +327,7 @@ def main():
             or p.startswith(RASHI_STEP6_REPORT_PREFIX)
             or p.startswith(RASHI_STEP6_RECORDS_PREFIX)
             or (p == "modules/yoma/source_store.js" and catchword_row_ok)
+            or (p == RASHI_PILOT_COHORT and cohort_rename_ok)
         )
         if not allowed and not any(p.startswith(fp) for fp in FORBIDDEN_PREFIXES):
             errors.append(f"file-set: {p} is outside the allowed content-PR file set")
