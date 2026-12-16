@@ -3,14 +3,14 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "5b",
- "candidateFingerprint": "f8fed7f27bd2ddced99eb6a2d66662b5be09c8c50eadd03888b172c21952cc7e",
+ "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
  "layerFingerprints": {
   "writeup": "986f2916038201c56d55345031d1d93a64caf4a2b17bf8aebeb2ebe3d3a79997",
   "rashiEn": "281a12e6d0575184665f53f3d3ac93af9aba2dfa3997d696dc1f220615f23750",
   "rashiLink": "26e2be754f29fc8872a70a7614f6799825971220f18bafb1f7d271c7b5c2c783",
   "segmentEn": "b24bb23a6f8f608258c3852329aa14fdfb5eee49c1104274182b116b31ed73d5",
   "layout": "fd1765a3d63887a6db447f59b5ebd87dd507e1edb4c292693dd0014a49bc88b5",
-  "rashiHe": "6721c0fdaf899230e0ef28b7d173dc03c89dcc61c53bb195e1838237332a0c1c"
+  "rashiHe": "74b3f3eca35664bf0827a197407f864ba90722b22f677c1e1872179037a053f2"
  },
  "reviews": [
   {
@@ -54,7 +54,7 @@
   {
    "reviewId": "mc1-5b-c1",
    "contextId": "isolated-agent-folder-mc1-5b-c1",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "419bfa31f619fb0c97d9f5734cd7de9fa3969bee663774293b6268200ac29f5d",
    "seeds": {
     "planted": 10,
@@ -73,7 +73,7 @@
   {
    "reviewId": "mc1-5b-c2",
    "contextId": "isolated-agent-folder-mc1-5b-c2",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "419bfa31f619fb0c97d9f5734cd7de9fa3969bee663774293b6268200ac29f5d",
    "seeds": {
     "planted": 10,
@@ -92,7 +92,7 @@
   {
    "reviewId": "mc1-5b-c3",
    "contextId": "isolated-agent-folder-mc1-5b-c3",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "4beff873b0015b1fbcc1ecef3c8e352401936ad7f127554651940c9e6829b0c5",
    "seeds": {
     "planted": 10,
@@ -111,7 +111,7 @@
   {
    "reviewId": "mc1-5b-c4",
    "contextId": "isolated-agent-folder-mc1-5b-c4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "4beff873b0015b1fbcc1ecef3c8e352401936ad7f127554651940c9e6829b0c5",
    "seeds": {
     "planted": 10,
@@ -130,7 +130,7 @@
   {
    "reviewId": "mc1-5b-c5",
    "contextId": "isolated-agent-folder-mc1-5b-c5",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "f8fed7f27bd2ddced99eb6a2d66662b5be09c8c50eadd03888b172c21952cc7e",
    "seeds": {
     "planted": 10,
@@ -149,7 +149,7 @@
   {
    "reviewId": "mc1-5b-c6",
    "contextId": "isolated-agent-folder-mc1-5b-c6",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "f8fed7f27bd2ddced99eb6a2d66662b5be09c8c50eadd03888b172c21952cc7e",
    "seeds": {
     "planted": 10,
@@ -166,10 +166,48 @@
    }
   },
   {
+   "reviewId": "mc1-5b-c7",
+   "contextId": "isolated-agent-folder-mc1-5b-c7",
+   "role": "confirmation",
+   "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "c88f51ab18ab1f4064044f88b853afd3f5c0bff38f2ab3f59a1b9ccefad47dc3",
+    "key": "3ff5b8c5f60263fe49e75ecc9c2b2df3a4a4c0a74bc2d270ac4bb87aaec59e34"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-c8",
+   "contextId": "isolated-agent-folder-mc1-5b-c8",
+   "role": "confirmation",
+   "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "08c7e7bb5416401bf1a4c53b6e0ead53de752941849ff06204f7b13d343b9536",
+    "key": "d604798c79081e748f219a7221396bd2f15d05fab8de419b28c8efffe7c6e6d6"
+   }
+  },
+  {
    "reviewId": "mc1-5b-L2",
    "contextId": "isolated-agent-folder-mc1-5b-L2",
    "role": "ledger",
-   "candidateFingerprint": "f8fed7f27bd2ddced99eb6a2d66662b5be09c8c50eadd03888b172c21952cc7e",
+   "candidateFingerprint": "efcc0e458159bb7f60869be2410d6f81b5fe7e1d04abafe4112cd4ae6a303b96",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -180,18 +218,18 @@
     "S3": 0
    },
    "evidence": {
-    "ledger": "d91520557f97c185f97ae9b8103ee04e2b567385bb551320c45f16eda6a4aa49"
+    "ledger": "5a4325e19155f9b266aa2f7870eccb35a0b319c94402e891d2192370925de8c1"
    },
    "ledgerEntries": 182,
    "ledgerClaims": 478,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "78a61d38e3c6b08b87e5f92c5a1d0007d4e34abfa18cf37ca46d3bf740f112dd",
+ "adjudicationSha256": "7c394fdad305eceebd182566a422c1c1c32bbc2472c41beec442a908e88cf356",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 3
  },
  "leadFindingsBeforeRepair": [
   {
@@ -217,10 +255,9 @@
  "notes": [
   "Four versions of the page went to reviewers, the most the stop rule allows: the page as found (mc1-5b-d1, mc1-5b-d2); a first repaired version with the catchword row (mc1-5b-c1, mc1-5b-c2); a second with the page-end wording repaired (mc1-5b-c3, mc1-5b-c4); and the final page, which differs from the third only in five Rashi helper English lines whose verse numbers were cut back to the chapter the print gives (mc1-5b-c5, mc1-5b-c6). Only the last two reviews count as clean reviews of the final page.",
   "The final page adds the printed catchword row (line 34), approved by the owner on 2026-12-13.",
-  "The ledger was written by auditor mc1-5b-L2 for the third version. It carries over the entries of an earlier ledger whose field text did not change; that auditor was told to treat them as unverified, re-read each against the Hebrew and corrected eight quotes, and wrote the seven changed entries from scratch. For the final page the ledger was rebuilt by program from a fresh template: every write-up field is identical to the third version, so every entry carried over unchanged, and the program check was run again on the final page."
+  "The ledger was written by auditor mc1-5b-L2 for the third version. It carries over the entries of an earlier ledger whose field text did not change; that auditor was told to treat them as unverified, re-read each against the Hebrew and corrected eight quotes, and wrote the seven changed entries from scratch. For the final page the ledger was rebuilt by program from a fresh template: every write-up field is identical to the third version, so every entry carried over unchanged, and the program check was run again on the final page.",
+  "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 56 (vav to mi-vav) and line 62 (vegomer written out as the print has it), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-5b-c7, mc1-5b-c8) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. 5 versions of this page have gone to reviewers. That is one more than the stop rule's four; the owner approved the fifth round for this page on the same card. No further version of this page may go to reviewers without the owner. The earlier record is kept beside the evidence as a withdrawn copy.",
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
  ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn ahead of re-measurement: Rashi words on this page are being corrected to match the Vilna print (owner approved on 2026-12-16), which changes the page."
- }
+ "roundLimitWaiver": "The owner approved a fifth review round for this page on 2026-12-16, on the decision card 'Correct six Rashi words to match the Vilna print and re-measure five pages?' (option 'Fix all six now'), whose text said that page 5b had used its limit of four rounds and that the yes also allows a fifth there."
 }

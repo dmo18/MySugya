@@ -1,0 +1,59 @@
+{
+ "module": "yoma",
+ "daf": "5b",
+ "reviews": {
+  "mc1-5b-d1": {
+   "F1": {
+    "verdict": "SPILLOVER",
+    "severity": "S1",
+    "reason": "The reviewer described a planted Rashi exchange correctly but gave zero-based positions instead of the entries' own numbers, so the program did not match it to its planted error. Not an error of the clean page."
+   },
+   "F2": {
+    "verdict": "SPILLOVER",
+    "severity": "S1",
+    "reason": "Same as F1: a planted Rashi exchange described correctly under zero-based positions. Not an error of the clean page."
+   },
+   "F3": {
+    "verdict": "SPILLOVER",
+    "severity": "S1",
+    "reason": "Same as F1: a planted Rashi reversal described correctly under a zero-based position. Not an error of the clean page."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Real minor point on Rashi entry 48 (the reviewer's position 47): 'since' for 'that'. Repaired in the Rashi wording pull request before the final reviews."
+   }
+  },
+  "mc1-5b-d2": {
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Real minor point on Rashi entry 16: passive for an imperative. Repaired in the Rashi wording pull request before the final reviews."
+   }
+  },
+  "mc1-5b-c1": {
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Real minor point on Rashi entry 17: 'they cooked' for an imperative. Repaired in the Rashi wording pull request before the final reviews."
+   }
+  },
+  "mc1-5b-c2": {
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Same point as mc1-5b-c1 F12, Rashi entry 17. Repaired before the final reviews."
+   }
+  },
+  "mc1-5b-c3": {},
+  "mc1-5b-c4": {
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   }
+  },
+  "mc1-5b-c5": {},
+  "mc1-5b-c6": {}
+ }
+}

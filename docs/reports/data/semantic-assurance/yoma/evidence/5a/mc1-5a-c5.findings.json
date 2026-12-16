@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-5a-c5",
+ "daf": "5a",
+ "pageReading": "Lines 1-4: Rav Yosef answers the previous amud's 'what is between them' (two positions on the milu'im: all that is written in them holds back / what does not hold back for generations does not hold back in them): semikha. Lines 4-9: the Gemara asks how we know semikha does not hold back for generations and cites a baraita on 'vesamakh... venirtza': does semikha atone? atonement is only by blood ('ki hadam hu banefesh yekhaper'); rather, if he made semikha sheyarei mitzva, Scripture counts it as though he did not atone, and he atoned (Rashi 1-5: he did not count it a mitzva and did not lean; not atoned in the choicest way; atoned because the main atonement is blood). Lines 10-13: Rav Nachman bar Yitzchak: tenufah. Lines 13-18: parallel baraita on 'litnufa lekhaper'. Lines 18-21: Rav Pappa: separation of seven. Lines 22-23: for generations it does not hold back, since it teaches 'matkinin' and not 'mafrishin' (Rashi 5-8: the unseparated second priest serves if the first is disqualified). Lines 23-27: Ravina: ribui seven and anointing seven (Rashi 9-16: seven consecutive days serving in eight garments on appointment; oil on the head and between the eyelashes seven consecutive days). Lines 27-34: baraita on 'vekhipper hakohen asher yimshach oto va'asher yemalle et yado': from 'shiv'at yamim yilbasham' I know only increased seven and anointed seven; increased seven and anointed one day, or increased one day and anointed seven, come from 'asher yimshach... va'asher yemalle' - in any case. Lines 34-37: anonymous Gemara: ribui seven ab initio is found; anointing seven ab initio from where? Either since a verse was needed to exclude it, or from the hekesh in 'uvigdei hakodesh... lemoshcha bahem ulemalle bam et yadam'. Lines 38-39: reason of the one who says all that is written holds back: R. Yitzchak bar Bisna, 've'asita le'Aharon ulevanav kakha' - kakha is indispensability. Lines 39-40: 'tinach kol milta' - the sentence is left open and runs onto 5b. No ruling is stated anywhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].alternateAngles[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number wrong through a whole topic)",
+   "quote": "the three positions on the milu'im",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "למ\"ד דבר שאין מעכב לדורות אין מעכב"
+   },
+   "problem": "The page (and the previous amud's dispute) has two positions only: 'everything written in them holds back' and 'what does not hold back for generations does not hold back in them'. The topic says 'three positions' throughout; the same wrong number also gives 'For the first three: as though he did not atone' (only the first two acts, semikha and tenufah, have that baraita), a 'three-part formula' (it has two halves) and 'three different kinds of evidence' (two kinds: a baraita formula and the wording of a teaching). The three Amoraim / three acts are correct and are not part of this finding.",
+   "fix": "Write 'the two positions on the milu'im' in every field; memoryAnchor 'For the first two'; 'two-part formula'; 'two different kinds of evidence'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah continues 'and he atoned'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "מעלה עליו הכתוב כאילו לא כפר וכפר"
+   },
+   "problem": "The words 'as though he did not atone, and he atoned' are in a baraita introduced by 'detanya' (line 5), not in a Mishnah.",
+   "fix": "The baraita continues 'and he atoned'; Rashi explains the first half as not in the choicest way."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רב פפא אמר"
+   },
+   "problem": "The statement that the separation of seven days is the difference is said by Rav Pappa in his own name; it is not a baraita and not the anonymous Gemara. The step's own label and source note say Rav Pappa.",
+   "fix": "speaker: Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 / P5: anonymous Gemara's question and proof put in the mouth of a named speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ולדורות מנא לן דלא מעכבא מדקא תני"
+   },
+   "problem": "The question 'for generations, from where?' and the proof from 'they prepare' not 'they separate' are the anonymous Gemara's, in the same form as after Rav Yosef and Rav Nachman bar Yitzchak, where the write-up credits the Gemara. Nothing on the page attributes them to Rav Pappa. Doubt between S2 and S3.",
+   "fix": "speaker: Gemara (citing the wording of the teaching)",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ככה ככה עיכובא הוא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency. The verse 'thus' is given only as the source for the view that everything written in the milu'im holds back.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "קרא ובגדי הקדש אשר לאהרן"
+   },
+   "problem": "The Gemara says 'de'amar kera': it is a verse (Exodus 29:29), not a Mishnah, that juxtaposes anointing to ribui.",
+   "fix": "or the verse 'and the holy garments of Aaron... to be anointed in them and to be consecrated in them' juxtaposes anointing to ribui"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Ravina's ribui seven and anointing seven do not hold back for generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "עיכובא הוא תינח כל"
+   },
+   "problem": "The topic is analytical and ends mid-sentence ('tinach kol milta'); its own resolution says the discussion continues on the next amud. No line states a halachic ruling in so many words, and 'the halacha follows' is the write-up's own derivation; it also presents one side's source as a ruling.",
+   "fix": "finalRuling: \"\" (empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7: helper English does not translate its line (two lines exchanged)",
+   "quote": "the anointing oil on his head and between his eyelids] for seven",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "לקמיה מפרש לה"
+   },
+   "problem": "The English of entries 1 and 15 is exchanged. Entry 1 (Hebrew: 'davar she'ein me'akev... lekamei mefaresh lah: shirei mitzva. kelomar') shows the English about the anointing oil, and entry 15 (Hebrew: 'shemen hamishcha al rosho uvein risei') shows the English about 'something that does not invalidate for future generations'.",
+   "fix": "rashi[1].en: \"'Something that does not invalidate for future generations' - the Gemara explains this below. 'A residual mitzvah' - meaning\"; rashi[15].en: \"the anointing oil on his head and between the lashes of\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7: helper English does not translate its line (two lines exchanged)",
+   "quote": "only one who had seven [days] of increase",
+   "hebrew": {
+    "src": "r",
+    "lines": 13,
+    "quote": "שהוא משמש בשמונה וההדיוט"
+   },
+   "problem": "The English of entries 13 and 36 is exchanged. Entry 13 (Hebrew: 'begadim, shehu meshamesh bishmona vehahedyot') shows 'only one who had seven days of increase', and entry 36 (Hebrew: 'hakippurim ela mi shenitrabba shiv'a') shows 'garments, since he serves in eight while the ordinary priest'.",
+   "fix": "rashi[13].en: \"garments, since he serves in eight while the ordinary priest\"; rashi[36].en: \"[Yom] Kippur, only one who had seven [days] of increase\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7: helper English does not translate its line (two lines exchanged)",
+   "quote": "shall the priest who succeeds him from among his sons wear them, who",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "אחריו למשחה בהם"
+   },
+   "problem": "The English of entries 21 and 31 is exchanged. Entry 21 (Hebrew: 'acharav lemoshcha bahem vegomer, umeshicha') shows the English of 'yilbasham hakohen tachtav mibanav', and entry 31 (Hebrew: 'yilbasham hakohen tachtav mibanav ha'omed') shows 'to be anointed in them etc.; and anointing too'.",
+   "fix": "rashi[21].en: \"after him, to be anointed in them' etc.; and anointing too\"; rashi[31].en: \"shall the priest in his stead from among his sons wear them', who stands\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 125,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "rashi[39].links: Rashi's lemma 'afilu sha'a achat' (which he says is not the reading) does not appear in the Gemara text of this page, so I could not show from the page which segment it belongs under (it stands after the comment on the baraita and before the catchword; it is shown under yoma-005a-l35).",
+  "Hebrew letters of the Gemara and Rashi were not compared with any printed edition; verse references in the shown English were not verified outside the packet.",
+  "segmentEn (Sefaria English, owner-only layer) was read against the Hebrew for meaning only; its bracketed editorial expansions were not judged.",
+  "Source links that name the right segment but give the segment's first line rather than the line of the quoted words (for example sugyot[0].argumentFlow[1].sourceRefs[2], line 7 for words on line 8) are S3 under P2 as already ruled on 5a and were not filed.",
+  "References to other amudim (requiresUnderstanding, relatedSugyot ids, conceptRefs ids) could not be resolved from the packet."
+ ]
+}

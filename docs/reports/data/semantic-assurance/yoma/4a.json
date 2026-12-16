@@ -3,20 +3,20 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "4a",
- "candidateFingerprint": "cee14c246b38e415ad03551f6ef6a5a44a490acc245afcfaf7b5218a04c31b82",
+ "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
  "layerFingerprints": {
   "writeup": "2039c7bfddc52ede1231f8c044c1264aad10fddf5d77d66c1f41b6d681144105",
   "rashiEn": "c9d34959882ce8fc05c70c3d9a19806132a59d18f9a77f6d8cf0e2ba11229210",
   "rashiLink": "347c133dd8013259f7b40582b73d9b20b00a18da46ac0516ff6b4ce235d3c57d",
   "segmentEn": "64756454d51d20e6cb4a8b8ddaa1e83757ce13a3ccbc5d58a3487ebc212194eb",
   "layout": "7aad192273a4b7a5b3c98687af8d12b9269e19bdf13d10e18405b69e3749b41c",
-  "rashiHe": "d4d33dae2a5833aa70e327895058541e74e16e5898e5d411299c567031edb246"
+  "rashiHe": "d03c1094f8957751583c68ef53ad2cf5cdebe547eea911506f1f166078ec3d4c"
  },
  "reviews": [
   {
    "reviewId": "mc1-4a-c1",
    "contextId": "isolated-agent-folder-mc1-4a-c1",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ca7510ea7c78d41d85c3e1fbeaf7abc0c312f46a48f4de3075715c2dcff13520",
    "seeds": {
     "planted": 10,
@@ -35,7 +35,7 @@
   {
    "reviewId": "mc1-4a-c2",
    "contextId": "isolated-agent-folder-mc1-4a-c2",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "ca7510ea7c78d41d85c3e1fbeaf7abc0c312f46a48f4de3075715c2dcff13520",
    "seeds": {
     "planted": 10,
@@ -54,7 +54,7 @@
   {
    "reviewId": "mc1-4a-c3",
    "contextId": "isolated-agent-folder-mc1-4a-c3",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "cee14c246b38e415ad03551f6ef6a5a44a490acc245afcfaf7b5218a04c31b82",
    "seeds": {
     "planted": 10,
@@ -73,7 +73,7 @@
   {
    "reviewId": "mc1-4a-c4",
    "contextId": "isolated-agent-folder-mc1-4a-c4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "cee14c246b38e415ad03551f6ef6a5a44a490acc245afcfaf7b5218a04c31b82",
    "seeds": {
     "planted": 10,
@@ -90,10 +90,48 @@
    }
   },
   {
+   "reviewId": "mc1-4a-c5",
+   "contextId": "isolated-agent-folder-mc1-4a-c5",
+   "role": "confirmation",
+   "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "f9b35fd49c9b745292c059534231a9b66f83232b3a4386a412cb4936397343da",
+    "key": "33a56e3d68d1cc05b0d110425ddf74a68d456c883ad00bcb210d3f5d77e7989f"
+   }
+  },
+  {
+   "reviewId": "mc1-4a-c6",
+   "contextId": "isolated-agent-folder-mc1-4a-c6",
+   "role": "confirmation",
+   "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f7ca1482fc93da3484ea2c1293bb06996f5077ece5c3b8f081f128cb44848c94",
+    "key": "afe7d7a23ef8e7b012611caf3f3e156d519662da6c7aadf65e9958b517c05126"
+   }
+  },
+  {
    "reviewId": "mc1-4a-L",
    "contextId": "isolated-agent-folder-mc1-4a-L",
    "role": "ledger",
-   "candidateFingerprint": "cee14c246b38e415ad03551f6ef6a5a44a490acc245afcfaf7b5218a04c31b82",
+   "candidateFingerprint": "664d3e7def3264c7ebfaa3103293c5351ee9f514d2583a91e507d2a07080cdc1",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -104,18 +142,18 @@
     "S3": 1
    },
    "evidence": {
-    "ledger": "33d930b761247ec81350e57ccb7bec3a47d8ddf92b42b8e6b817154e056955ef"
+    "ledger": "c0206be1d18ded7e53627a4dbf43b760df7df56b1e2946cd6979d01c0077d259"
    },
    "ledgerEntries": 172,
    "ledgerClaims": 486,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "99bb9f6413d4b51e95da70e1f1cee27eb47823397fb64feb7bd9d9c0b5d43c35",
+ "adjudicationSha256": "0f70daf7d7ab623af7ee345f64db6f2d1147637ca8b3a32bcbad26b3f4a1fcff",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 6
+  "S3": 4
  },
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -125,10 +163,8 @@
  ],
  "notes": [
   "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-4a-c1, mc1-4a-c2), and the final page, which differs from it only in Rashi helper English lines (entry 6, where a mishnah reference was cut back to what the print gives, and entry 1, a wording fix). Only the two later reviews count as clean reviews of the final page.",
-  "The ledger was written by auditor mc1-4a-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn ahead of re-measurement: Rashi words on this page are being corrected to match the Vilna print (owner approved on 2026-12-16), which changes the page."
- }
+  "The ledger was written by auditor mc1-4a-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page.",
+  "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 49 (hayah to hayu), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-4a-c5, mc1-4a-c6) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. Counting the reviews listed here, three versions of this page have gone to reviewers. The earlier record is kept beside the evidence as a withdrawn copy.",
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
+ ]
 }

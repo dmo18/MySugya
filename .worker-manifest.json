@@ -1,64 +1,58 @@
 {
- "type": "rashi-source-repair",
+ "type": "docs-tooling",
  "module": "yoma",
- "targets": [
-  "9b"
- ],
+ "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
  "lifecycle": "pr",
  "mechanicalTier": false,
- "independentReviewRequired": true,
- "reviewPolicy": "independent",
+ "independentReviewRequired": false,
+ "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [
-  "sourceRepairEvidence",
-  "ownerApprovedKnownFindings"
- ],
+ "authorizations": [],
  "maxBatch": null,
  "allowedFiles": [
-  "modules/<module>/assets/talmuddev/<daf>.json",
-  "modules/<module>/learning_data.js",
-  "modules/<module>/coverage.json",
-  "VERSION",
+  "docs/*",
+  "scripts/*",
+  "shared/*",
+  "modules/*/module.json",
+  "modules/<module>/scripts/*.py",
+  "modules/<module>/scripts/allowlists/*",
+  "modules/<module>/MODULE.md",
+  ".github/workflows/*",
+  "githooks/*",
   "package.json",
   "package-lock.json",
-  "docs/rashi-audit-backlog.md",
-  "docs/reports/data/rashi-translation-quality-inventory.json",
-  "docs/reports/data/rashi-source-blockers.json",
-  "docs/reports/rashi-pilot-*.md",
-  "docs/reports/rashi-source-repair-*.md",
-  "docs/reports/rashi-full-corpus-review-strategy.md",
-  "scripts/worker_task_types.json",
-  "modules/<module>/scripts/test_generate_rashi_batch_progress.py",
+  "VERSION",
+  "README.md",
+  "CLAUDE.md",
+  "SOURCES.md",
+  "tests/*",
+  "playwright.config.js",
+  ".gitignore",
   ".worker-manifest.json",
-  "verification/<module>/source_exceptions.json",
-  "verification/<module>/structure_exceptions.json",
-  "verification/<module>/rashi_lemma_exceptions.json",
-  "verification/<module>/rashi_differences.json",
-  "verification/<module>/tosafot_differences.json"
+  ".worker-queue.json",
+  "verification/*",
+  "app.jsx",
+  "tweaks-panel.jsx",
+  "index.html",
+  "styles.css",
+  "manifest.js",
+  "modules/<module>/scripts/*"
  ],
- "allowedJsonPaths": [
-  "rashi[*]"
- ],
+ "allowedJsonPaths": [],
  "forbiddenFiles": [
-  ".github/workflows/*",
   "modules/yoma/assets/learning/*",
+  "modules/yoma/assets/talmuddev/*",
   "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js",
-  "modules/yoma/scripts/*.py",
-  "githooks/*"
+  "modules/yoma/source_store.js"
  ],
- "allowlistPolicy": "not-applicable",
+ "allowlistPolicy": "restructure-with-env",
  "structurePolicy": "not-applicable",
  "requiredValidators": [
-  "validate:offline:yoma",
-  "check:rashi-translation-inventory:yoma"
+  "validate:offline:yoma"
  ],
- "generationCommands": [
-  "cd modules/yoma && python3 scripts/build_learning_data.py",
-  "cd modules/yoma && python3 scripts/build_literal_layer.py --apply"
- ],
+ "generationCommands": [],
  "buildTestCommands": [
   "npm run build",
   "npm run check:deploy-html",
@@ -66,15 +60,13 @@
   "npm run test:browser"
  ],
  "escalationTriggers": [
-  "the corruption cannot be traced to a single upstream or ingestion cause",
-  "a second entry needs the same class of fix (systemic, not isolated - a different, still-undefined type would be needed)",
-  "upstream and independent sources disagree with each other",
-  "any change beyond the one proven corrupted entry would be needed",
-  "the ingestion script itself would need to change"
+  "any existing gate would be weakened",
+  "workflow permission changes would be needed"
  ],
  "allowlistDrain": null,
  "scaffoldDebt": null,
  "repetitionDrain": null,
  "auditRecordIds": [],
- "migrationKinds": []
+ "migrationKinds": [],
+ "purpose": "Measured assurance records and evidence for Yoma 4a, 5a, 5b, 6b, 9b after the Rashi print corrections"
 }

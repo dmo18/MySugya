@@ -3,14 +3,14 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "9b",
- "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+ "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
  "layerFingerprints": {
   "writeup": "a907d7c940d7d31ecad1606605d0acf0320018e564805693bddb8be30e4af820",
   "rashiEn": "0bf346245f98f01dbbd7b2c22895d67bab8c3956fe51685f202b33a738968d65",
   "rashiLink": "245b87bd6a3a6fd3b05eb69a7c882c4786837369b51cd4cc8806b1afa20ea6cc",
   "segmentEn": "9890d40c59fdfec6b369c908d08c4621e8dc65635096610a1facfd589a660270",
   "layout": "abf166c4020d1e400eaff85d5da6484537954750f06a89d71c6add00d2734fa1",
-  "rashiHe": "8a112cd30a78b504b79088d8b52ae22d971be85e193c3ff89e52be42f36a269c"
+  "rashiHe": "134188e0ad089702388464c58597e6e82204e28b40dd775ade78dc2c345c8b3d"
  },
  "reviews": [
   {
@@ -54,7 +54,7 @@
   {
    "reviewId": "mc1-9b-c3",
    "contextId": "isolated-agent-folder-mc1-9b-c3",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
    "seeds": {
     "planted": 10,
@@ -73,7 +73,7 @@
   {
    "reviewId": "mc1-9b-c4",
    "contextId": "isolated-agent-folder-mc1-9b-c4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
    "seeds": {
     "planted": 10,
@@ -90,10 +90,48 @@
    }
   },
   {
+   "reviewId": "mc1-9b-c5",
+   "contextId": "isolated-agent-folder-mc1-9b-c5",
+   "role": "confirmation",
+   "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+   },
+   "evidence": {
+    "findings": "b7cec417c3cb11bf3b59a1329761c5c71ac0c7f52f9b3681fab6eef85043084c",
+    "key": "af84a79354c7eb9e746702d2162233f9b6b59193fd2f32767a77a7960ed4ddca"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c6",
+   "contextId": "isolated-agent-folder-mc1-9b-c6",
+   "role": "confirmation",
+   "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "4cea3bb2c81af3362e83586883df5f83dd267b36c8a449a8447d30fbece5c8f3",
+    "key": "8ccd04633e7bf348ac10a8f4bbda5eccd589a61b892c2de6b850bea05f38fb99"
+   }
+  },
+  {
    "reviewId": "mc1-9b-L2",
    "contextId": "isolated-agent-folder-mc1-9b-L2",
    "role": "ledger",
-   "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+   "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -104,19 +142,22 @@
     "S3": 1
    },
    "evidence": {
-    "ledger": "734b192059b03ffb6e3635c2a4bdbda54ce7de7ddead5acb0986bc273277ad2a"
+    "ledger": "fc9c1a7a517229d3f60b90dfcc57931a43ac512e192d13cd674ef4d6944824a0"
    },
    "ledgerEntries": 307,
    "ledgerClaims": 725,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7713c91901d398727ef723666f1f47721c540b071342956e7ee015af5c10f7b1",
+ "adjudicationSha256": "bdb019f4b560750b6771ed3f68b31c496e931e3578fc4dd5844bee3591aa2ff6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 9
  },
+ "ownerLayerFlags": [
+  "Shown English of segment l47 has Rabba bar bar Chana bathing and R. Elazar giving the hand; Rashi (lines 37-38) and the write-up read it the other way (Sefaria layer, not changed; reviewer mc1-9b-c5 F13)."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -126,10 +167,8 @@
  "notes": [
   "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-9b-c1, mc1-9b-c2), and the final page, in which topic 4 names R. Eliezer as line 33 prints him and three fields of topic 1 no longer open the servant's reply with 'No', a word line 7 does not print. Only mc1-9b-c3 and mc1-9b-c4 count as clean reviews of the final page.",
   "Topic 6 still writes R. Elazar for the parenthesised name on line 46. The same story names R. Elazar without parentheses on line 47 and the English shown reads Elazar, so this was logged as S3 and not changed.",
-  "Ledger: auditor mc1-9b-L wrote the ledger of the first version; auditor mc1-9b-L2 wrote the sixteen entries of the changed fields and refilled the stale-content sweep of topics 1 and 4. The ledger entries whose field text did not change were carried over by program from the earlier ledger; the entries of changed fields were written afresh by the named auditor against the final page, and the program check was run on the final page."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn ahead of re-measurement: Rashi words on this page are being corrected to match the Vilna print (owner approved on 2026-12-16), which changes the page."
- }
+  "Ledger: auditor mc1-9b-L wrote the ledger of the first version; auditor mc1-9b-L2 wrote the sixteen entries of the changed fields and refilled the stale-content sweep of topics 1 and 4. The ledger entries whose field text did not change were carried over by program from the earlier ledger; the entries of changed fields were written afresh by the named auditor against the final page, and the program check was run on the final page.",
+  "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 7 (the last letter of churvah), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-9b-c5, mc1-9b-c6) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. Counting the reviews listed here, three versions of this page have gone to reviewers. The earlier record is kept beside the evidence as a withdrawn copy.",
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
+ ]
 }

@@ -3,20 +3,20 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "6b",
- "candidateFingerprint": "7e435e4c79387b3bacde6ecd97a5b46af95f641cfd8e3cd7ee8be0c218e263c2",
+ "candidateFingerprint": "1ab0e47fc9e54f5809563e51aa4a08bef4eccf267948b1884da68f905ecf6a7a",
  "layerFingerprints": {
   "writeup": "fa1603febc105ba1348704607706bae756b2e2387be880737c4eaa7f3c8b1e02",
   "rashiEn": "87083c053864254525aa2cb1b9383ab190f899d0af25e5a34c84e17dc1159540",
   "rashiLink": "4ffe7115e42ea3c7309f155e36e18d66c895471f74dedaf01a3dd776517afb59",
   "segmentEn": "f57c1c940d26657af0b8ef8dd59a6dbc289fb6e9678627ca0a8c79408014789d",
   "layout": "961ef6143252167e4f91106b0faec2742a9f45cfb47a7960215fd23197cf87fe",
-  "rashiHe": "52ade611c693db0a3739746d44e53835242a6e81aa7348a8ab0cd0ab8d0811cf"
+  "rashiHe": "e0d4624141289114874e21a8966738db6920584dfe2b3a39d0b35bbe749594fb"
  },
  "reviews": [
   {
    "reviewId": "mc1-6b-e1",
    "contextId": "isolated-agent-folder-mc1-6b-e1",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "7e435e4c79387b3bacde6ecd97a5b46af95f641cfd8e3cd7ee8be0c218e263c2",
    "seeds": {
     "planted": 10,
@@ -35,7 +35,7 @@
   {
    "reviewId": "mc1-6b-e2",
    "contextId": "isolated-agent-folder-mc1-6b-e2",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "7e435e4c79387b3bacde6ecd97a5b46af95f641cfd8e3cd7ee8be0c218e263c2",
    "seeds": {
     "planted": 10,
@@ -52,10 +52,48 @@
    }
   },
   {
+   "reviewId": "mc1-6b-e3",
+   "contextId": "isolated-agent-folder-mc1-6b-e3",
+   "role": "confirmation",
+   "candidateFingerprint": "1ab0e47fc9e54f5809563e51aa4a08bef4eccf267948b1884da68f905ecf6a7a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a09b81aadbc25a9b48866bfcbb2f60654ef1f7c849e2f0c138ffe0cbb74807cf",
+    "key": "4c706471f8066fb73dfbb307fd02e5ee63386be0d3872e39cf6d7c63f38b3404"
+   }
+  },
+  {
+   "reviewId": "mc1-6b-e4",
+   "contextId": "isolated-agent-folder-mc1-6b-e4",
+   "role": "confirmation",
+   "candidateFingerprint": "1ab0e47fc9e54f5809563e51aa4a08bef4eccf267948b1884da68f905ecf6a7a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6b41dd1288e96948778890f744256b2b1e04c92d777d2760de114d376b16b991",
+    "key": "98360a7a505d8b14270a58e1861d1d6c59c5cf6380db2482419ff094655278be"
+   }
+  },
+  {
    "reviewId": "mc1-6b-ledger2",
    "contextId": "isolated-agent-folder-mc1-6b-ledger2",
    "role": "ledger",
-   "candidateFingerprint": "7e435e4c79387b3bacde6ecd97a5b46af95f641cfd8e3cd7ee8be0c218e263c2",
+   "candidateFingerprint": "1ab0e47fc9e54f5809563e51aa4a08bef4eccf267948b1884da68f905ecf6a7a",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -66,18 +104,18 @@
     "S3": 0
    },
    "evidence": {
-    "ledger": "45d00f47fac8412dedc431805a08aafee08b0c3b171dbb50256c6d5c4a8cc1fb"
+    "ledger": "b2356f8c53e5c8ca5babcab60a03229b0d57cf22fbd587380e31a57fd1427c99"
    },
    "ledgerEntries": 149,
    "ledgerClaims": 549,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "ac3a3f5e52290c96b40287d0056f233203e2f6d1051f1dd7c67730639ed35937",
+ "adjudicationSha256": "842e0a0b69a70ad1d41d6d954ab8c3df7e835604f7ad7f2a9435aaef6d66fd76",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [
   "Shown English of segment l04 names Rav Shimi from Neharde'a as the one refuted; the name is not on this amud (Sefaria layer, not changed)."
@@ -90,10 +128,8 @@
  ],
  "notes": [
   "This record replaces the one withdrawn on 2026-12-11. That record was withdrawn because the seed keys of the reviews it counted as final could not be bound to the committed page. The page itself has not changed since. On 2026-12-16 two new blind reviewers (mc1-6b-e1, mc1-6b-e2) each read a freshly seeded packet built from the committed page, and only these two are counted here. The earlier reviews (mc1-6b-d1, mc1-6b-d2, mc1-6b-c1, mc1-6b-c2, mc1-6b-recheck, mc1-6b-c3, mc1-6b-c4, mc1-6b-recheck2) are not counted and are not listed as reviews; their findings and key files stay in the evidence folder as history, and the repairs they led to are listed above.",
-  "The claim ledger (mc1-6b-ledger2) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn ahead of re-measurement: Rashi words on this page are being corrected to match the Vilna print (owner approved on 2026-12-16), which changes the page."
- }
+  "The claim ledger (mc1-6b-ledger2) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes.",
+  "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 11 (demishkavah to demishkavo), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-6b-e3, mc1-6b-e4) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. Counting the earlier reviews that are kept as history and not listed (mc1-6b-d1, d2; c1, c2; c3, c4, which read the same page as e1 and e2), four versions of this page have gone to reviewers, which is the limit of the stop rule. No further version of this page may go to reviewers without the owner. The earlier record is kept beside the evidence as a withdrawn copy.",
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it."
+ ]
 }

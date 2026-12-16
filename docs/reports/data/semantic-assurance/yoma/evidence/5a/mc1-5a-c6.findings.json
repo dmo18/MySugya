@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-5a-c6",
+ "daf": "5a",
+ "pageReading": "Lines 1-4: Rav Yosef answers the question left from 4b (what differs between the two views on the milu'im): semikha. For the view that everything written in them holds back, semikha holds back; for the view that what does not hold back for generations does not hold back in them, it does not. Lines 4-9: for generations it does not hold back, from a baraita on 'vesamakh... venirtza': does semikha atone? atonement is only by blood ('ki hadam hu banefesh yekhaper'); rather if he made semikha shirei mitzva Scripture counts him as though he did not atone, and he atoned. Lines 10-13: Rav Nachman bar Yitzchak: tenufah is the difference, same two-sided statement. Lines 13-18: for generations, baraita on 'litnufa lekhaper', same form. Lines 18-21: Rav Pappa: separation of seven. Lines 22-23: for generations, since it teaches 'matkinin' and not 'mafrishin'. Lines 23-27: Ravina: ribui seven and anointing seven. Lines 27-34: for generations, baraita on 'vekhiper hakohen asher yimshach oto va'asher yemalle et yado': from 'shiv'at yamim yilbasham' I have only increased seven and anointed seven; increased seven and anointed one day, or increased one day and anointed seven, from 'asher yimshach... va'asher yemalle' - in any case. Lines 34-37: we found ribui seven lekhatchila; anointing seven lekhatchila from where? Either since a verse was needed to exclude it, or from the hekesh in 'uvigdei hakodesh... lemoshcha vahem ulemalle vam et yadam': as ribui is seven so anointing is seven. Lines 38-40: what is the reason of the one who says everything written holds back? R. Yitzchak bar Bisna: 've'asita le'Aharon ulevanav kakha' - kakha is indispensability. 'Tinach kol milta' - the page ends mid-sentence. Rashi: 1-5 on davar she'ein me'akev, shirei mitzva, ke'ilu lo khiper (not in the choicest way), vekhiper (main atonement is blood); 5-8 on 'velo katani mafrishin'; 9-14 ribui seven (eight garments against four); 14-16 anointing seven; 16-23 'kol hakatuv bahen' (milui yadayim is wearing garments; anointing likewise by the hekesh); 23-29 the Yom Kippur verse and 'ma talmud lomar'; 29-34 'lefi shene'emar'; 34-38 'ein li ella'; 39 'afilu sha'a achat' not read; 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 (two names exchanged through the topic)",
+   "quote": "R. Yochanan says semikha is the difference",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "אמר רב יוסף סמיכה איכא בינייהו"
+   },
+   "problem": "The Hebrew names Rav Yosef as the one who gives semikha as the difference; the topic calls him R. Yochanan throughout. In the background item the names are exchanged the other way: the dispute on 4b is between R. Yochanan and R. Chanina and it is R. Yochanan who was identified as holding 'everything written holds back', not Rav Yosef. The topic's own source note and the summary and glossary say Rav Yosef.",
+   "fix": "Write 'Rav Yosef' wherever the topic names the first answer (oneLine, shortSummary, whats, memoryAnchor, step-01 label and speaker, quiz question 1); in prerequisiteKnowledge write 'R. Yochanan and R. Chanina dispute the milu'im ... the Gemara identified R. Yochanan as the one who says everything written holds back'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "רב נחמן בר יצחק אמר תנופה איכא בינייהו"
+   },
+   "problem": "The step on tenufah is spoken by Rav Nachman bar Yitzchak (as the step's own label says); the speaker field says Rav Pappa, who speaks only from line 18 on the separation of seven days.",
+   "fix": "speaker: Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita reads the Mishnah as speaking of one who made semikha remnants of a mitzva",
+   "hebrew": {
+    "src": "g",
+    "lines": 5,
+    "quote": "דתניא וסמך ונרצה"
+   },
+   "problem": "The baraita expounds a verse ('and he shall lean... and it shall be accepted'), not a Mishnah. No Mishnah is being read on these lines.",
+   "fix": "The baraita reads the verse as speaking of one who made semikha remnants of a mitzva: ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number changed through the topic)",
+   "quote": "the Gemara gives three sources that anointing seven is required ab initio / the difference between the three positions / the Gemara's three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "איבעית אימא מדאיצטריך קרא למעוטה ואיבעית אימא"
+   },
+   "problem": "The Gemara gives two answers (two 'if you wish, say'), not three, and the dispute on the milu'im has two positions, not three. The same fields elsewhere (coreMove, step-04 label, the quiz answer itself) list two.",
+   "fix": "oneLine: 'the Gemara gives two sources'; shortSummary: 'the difference between the two positions'; quiz question: 'What are the Gemara's two answers ...'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 38,
+    "quote": "כל הכתוב בהן מעכב אמר רבי יצחק בר ביסנא"
+   },
+   "problem": "Nothing on the page says anything became accepted practice in later generations; the lines only give R. Yitzchak bar Bisna's source for one side of an undecided dispute and then break off.",
+   "fix": "Delete the sentence 'This became the accepted practice in later generations.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Ravina's ribui seven and anointing seven do not hold back for generations: ...",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "עיכובא הוא תינח כל"
+   },
+   "problem": "The topic is analytical and ends mid-sentence on this amud ('tinach kol milta'); its lines state no halachic ruling, and 'the halacha follows' is not said by anyone on the page. By P3 the bottom line must be empty.",
+   "fix": "finalRuling: \"\" (empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (helper English of two lines exchanged)",
+   "quote": "'What does Scripture teach?' - if it is to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "לקמיה מפרש לה"
+   },
+   "problem": "The English of entries 1 and 25 is exchanged. Entry 1 (davar she'ein me'akev... lekamei mefaresh lah; shirei mitzva, kelomar) carries the English of entry 25 (ma talmud lomar, im lelamed), and entry 25 carries the English of entry 1.",
+   "fix": "rashi[1].en: 'Something that does not invalidate for future generations' - the Gemara explains this below. 'A residual mitzvah' - [meaning]; rashi[25].en: 'What does Scripture teach?' - if it is to teach"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (helper English of two lines exchanged)",
+   "quote": "garments, since he serves in eight while the ordinary priest",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "כדאמרינן בזבחים"
+   },
+   "problem": "The English of entries 3 and 13 is exchanged. Entry 3 (vekhiper... as we say in Zevachim 6a) carries the English about eight garments, and entry 13 (begadim shehu meshamesh bishmona vehahedyot) carries the English about 'he atoned' and Zevachim.",
+   "fix": "rashi[3].en: 'And he atoned' - (since atonement is only through blood) as we say in Zevachim (6a): 'he atoned'; rashi[13].en: garments, since he serves in eight while the ordinary priest"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (helper English of two lines exchanged)",
+   "quote": "is juxtaposed to increase. 'And the priest shall atone, whom they shall anoint",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "שישמש כ\"ג שבעה"
+   },
+   "problem": "The English of entries 9 and 23 is exchanged. Entry 9 (ribui shiv'a: that the High Priest serves seven) carries the English of entry 23 (leribui; vekhiper hakohen asher yimshach), and the reverse.",
+   "fix": "rashi[9].en: 'Seven days of increase' - that the Kohen Gadol serves for seven; rashi[23].en: is juxtaposed to increase. 'And the priest shall atone, whom they shall anoint"
+  },
+  {
+   "id": "F10",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "endVilnaLine: 22",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "מתקינין ולא קתני מפרישין"
+   },
+   "problem": "The last four words of topic 1 (the end of segment l22) stand at the head of Vilna line 23, which the range leaves to topic 2. By P11 this is a coordinate point only.",
+   "fix": "Declare the shared line (endVilnaLine 23) when the page is next opened, or leave as the tool convention."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[2]",
+    "sugyot[0].quizSeeds[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 (right segment, segment's first line instead of the line the words stand on)",
+   "quote": "vilnaLine: 7 ('If he made semikha remnants of a mitzva...')",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "שאם עשאה לסמיכה שירי מצוה"
+   },
+   "problem": "The quoted words stand on Vilna line 8; the link gives line 7, the first line of the named segment l07.",
+   "fix": "vilnaLine: 8"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "rashi[39].links: the lemma 'afilu sha'a achat' is a variant Rashi rejects and does not stand in any Gemara line of the page, so the link to yoma-005a-l35 could not be confirmed or refuted from the page (by its place in Rashi's order it may belong to the baraita in segment l30).",
+  "segmentEn was read for agreement with the write-up only; the Sefaria English was not judged word by word (owner-only layer). The rendering of 'matkinin / mafrishin' in segments[yoma-005a-l22] ('designate another priest' / 'remove') differs from the write-up's 'they prepare' / 'they separate'; the write-up follows the Hebrew and Rashi.",
+  "The Hebrew letters themselves were not checked against a printed Vilna.",
+  "sugyot[1].argumentFlow[5].type 'challenge' and reasoningPattern.notes 'begins a response' describe the cut-off words 'tinach kol milta'; the formula itself is on the page, so not reported, but what the challenge is can only be seen on 5b."
+ ]
+}

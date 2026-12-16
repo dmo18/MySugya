@@ -1,0 +1,209 @@
+{
+ "reviewId": "mc1-4a-c6",
+ "daf": "4a",
+ "pageReading": "Line 1: the words 'letum'at beito' close the previous amud's clause (the mishna follows R. Yehuda ben Beteira who is concerned for the impurity of his house); Rashi 1-2: his wife may see blood and he would be impure seven days and unable to serve. Lines 1-6: R. Yochanan to Reish Lakish: for me, deriving from the inauguration, this is the baraita (detanya) that both priests are sprinkled all seven days from all the chata'ot there, since the inauguration had sprinkling; for you, deriving from Sinai, was there sprinkling at Sinai? Lines 6-7: Reish Lakish: and for you is it fine? inauguration blood, here water. Lines 7-8: R. Yochanan: no difficulty, R. Chiyya taught water entered in place of blood; but for you, was there sprinkling at Sinai? Line 9: Reish Lakish: merely a ma'alah (Rashi 14-16: for the parah as said, and on Yom Kippur for the honor of entering the camp of the Shekhina). Lines 9-11: headers, a baraita for each. Lines 11-28: baraita for R. Yochanan: 'bezot' = what is stated in the matter of the inauguration; Aaron separated seven and served one day, Moses handed over to him all seven to train him; so too for the generations the High Priest separates seven and serves one, and two Torah scholars of Moses' disciples (Gemara gloss: excluding Sadducees; Rashi 25-28: they altered the incense service) train him; from here they said: seven days before Yom Kippur the High Priest is separated to the Parhedrin chamber, and likewise the priest who burns the parah to the chamber facing the bira northeast (Rashi 28-30: not from a verse, a mere ma'alah); both sprinkled all seven days; water in place of blood; 'and it says: as he did this day ... to do, to atone': to do = acts of the parah, to atone = acts of Yom Kippur. Lines 28-31: Gemara: bezot is needed for itself (bull and ram); answer: for the offering alone it would say bezeh or be'eleh; learn two (tartei) from bezot (Rashi 31-34: feminine, bull and ram are not; the inauguration matter, perishah is feminine). Lines 31-35: why 'and it says': lest only the first Yom Kippur or only the first High Priest (Rashi: Aaron) need separation; come hear 'as he did'. Lines 35-40: baraita for Reish Lakish: Moses went up, was covered and was sanctified in the cloud to receive the Torah for Israel in sanctity; 'the glory of the Lord dwelt on Mount Sinai' was after the Ten Commandments, the start of the forty days: R. Yose HaGelili. Lines 40-41: R. Akiva: 'the glory of the Lord dwelt' from Rosh Chodesh (Rashi 50-55: before the Ten Commandments; no separation of Moses at all). Line 42: catchword 'vaykhasehu'; R. Akiva's statement is left unfinished and nothing is decided between the two amoraim on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; a Rashi line whose English says the opposite of the Hebrew",
+   "quote": "he is pure for seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says he is impure (tamei) seven days like one who has relations with a niddah; the English says pure.",
+   "fix": "he is impure for seven days like one who has relations with a menstruant, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "so that he is pure seven days like one who has relations with a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says the High Priest would be impure seven days; the step says pure, which also makes the sentence senseless (a pure priest could serve).",
+   "fix": "so that he is impure seven days like one who has relations with a niddah and cannot serve on Yom Kippur"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "the Yom Kippur incense, as will be explained below in 'when he brought it out to him' (daf",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "עשה להם כחוק יום הראשון"
+   },
+   "problem": "The English of entries 11 and 26 is exchanged. Entry 11 (all seven days he did for them as the first day's rule) carries the English of entry 26 (the Yom Kippur incense, as below in Hotzi'u lo, daf), and entry 26 carries the English of entry 11.",
+   "fix": "rashi[11].en: \"seven days he did for them as on the first day's rule\"; rashi[26].en: \"the Yom Kippur incense, as will be explained below in 'Hotzi'u lo' (daf\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "but one might think it does not apply to later generations, since",
+   "hebrew": {
+    "src": "r",
+    "lines": 32,
+    "quote": "לשון נקבה פר ואיל"
+   },
+   "problem": "The English of entries 32 and 36 is exchanged. Entry 32 (a feminine term; the bull and ram written after it) carries the English of entry 36 (but for the coming generations it would not apply, since), and entry 36 carries the English of entry 32.",
+   "fix": "rashi[32].en: \"a feminine term, though the bull and ram written after it\"; rashi[36].en: \"but for the coming generations it would not apply, since\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "R. Yochanan argues that a Mishnah requiring 'this one and that one'",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "דתניא זה וזה מזין עליו"
+   },
+   "problem": "The Gemara introduces the source with 'detanya', a baraita, as the rest of the write-up and the English shown say. It is not a Mishnah.",
+   "fix": "R. Yochanan argues that a baraita requiring 'this one and that one' ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "אמר ליה ולטעמיך מי ניחא במלואים"
+   },
+   "problem": "The objection 'at the inauguration blood, here water' is Reish Lakish's reply to R. Yochanan (the step's own label and the English shown say Reish Lakish). The speaker field names R. Yochanan.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the exchange ends with Reish Lakish's answer and no decision. The sentence is also unclear about which view is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].alternateAngles[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (two changed to three through the whole topic)",
+   "quote": "three Torah scholars from Moses' disciples ... 'bezot' teaches three things ... three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": 16,
+    "quote": "ושני תלמידי חכמים"
+   },
+   "problem": "Throughout topic 2 the number two is given as three: the baraita says two Torah scholars (ushnei talmidei chakhamim, line 16), the Gemara says learn two things from bezot (shemat minah tartei, line 31), and there are two baraitot / two headers (lines 9-11), one per side. The same fields list only two things learned (offerings and inauguration reference), so they also contradict themselves and the summary and glossary.",
+   "fix": "Replace three with two in every listed field: two Torah scholars; 'bezot' teaches two things; two baraitot; the two headers."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for baraita)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": 15,
+    "quote": "ואף לדורות כהן גדול פורש"
+   },
+   "problem": "The step's content (so too for the generations the High Priest separates seven days and two scholars train him) is the continuation of the baraita taught for R. Yochanan; only the two words 'to exclude Sadducees' are the Gemara's gloss, as the step's own text says. Crediting the step to the Gemara tells the learner the rule for the generations is the Gemara's.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: filled on an analytical topic whose dispute the page does not decide",
+   "quote": "The halacha follows this conclusion: The baraita learns the High Priest's seven-day separation from the inauguration through the word 'bezot'",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "תניא כוותיה דריש לקיש"
+   },
+   "problem": "The topic sets a baraita for each side in parallel and decides nothing (its own misconception field says so); no line states a halachic ruling. Declaring that the halacha follows R. Yochanan's baraita presents an undecided dispute as decided. P3 requires the field to be empty here.",
+   "fix": "Empty string."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna, and the Sefaria English beyond a read for agreement with the Hebrew and the write-up (no disagreement found).",
+  "Cross-references Rashi gives to other places (Parah 3:11, Yoma 53a, Makkot 24a) and the 3b background beyond the context lines in the packet.",
+  "Whether related/required topic ids on other amudim (yoma-003b-s04, yoma-004b-s01) exist; they are not in the packet.",
+  "Known P2 coordinate points not filed: sugyot[0].argumentFlow[5] and sugyot[0].quizSeeds[1] give Vilna line 8 for words on line 9 (last line of segment l06, shared with l09), and sugyot[1].argumentFlow[1] gives line 9 for a baraita that opens on line 11 of the same segment; S3 at most under P2.",
+  "sugyot[1].lineRange ends at 41 while the catchword segment on line 42 is placed in the topic; treated as the P1 catchword, not a finding."
+ ]
+}

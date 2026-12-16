@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-9b-c6",
+ "daf": "9b",
+ "pageReading": "L1-2: end of the Eli's sons unit carried over from 9a: because they delayed the women's bird-offerings, scripture counts it as if they lay with them (Rashi 1-2: the women brought them after childbirth, waited, were kept from their husbands and from procreation). L2-10: bizayon kodashim, from the verse (I Samuel 2): before the fat is burned the priest's servant demands raw meat to roast, the man asks that the fat be burned first, the servant threatens force; the sin of the young men was very great. L10-11: First Temple destroyed for three things: idolatry, sexual immorality, bloodshed. L11-13 idolatry from 'the bed is too short'; R. Yonatan: too short for two companions to rule on it together (Rashi 2-3: notarikon; the image Manasseh set in the Sanctuary). L13-15: 'the cover is too narrow'; R. Shmuel bar Nachmani: R. Yonatan wept at this verse: He who gathers the sea's waters as a heap got a molten image as rival. L15-22: sexual immorality from the daughters of Zion verse, expounded phrase by phrase (tall beside short, upright stature, kohl-filled eyes, heel beside toe); R. Yitzchak on the last phrase: myrrh and balsam in the shoes, kicked and sprayed at the young men, bringing in the evil inclination like venom. L22-24: bloodshed, Manasseh shed very much innocent blood. L24-27: Second Temple, busy with Torah, mitzvot and kindness, destroyed for baseless hatred, which is weighed against the three sins. L27-32: they were wicked but put their trust in God; this refers to the First Temple (Micah: heads judge for bribes ... yet lean on the Lord); therefore three decrees against three sins (field, ruins, forest high places; Rashi 4-8). L32-34: challenge: was there no baseless hatred in the First Temple? Ezekiel's verse, and R. (Eliezer, in parentheses): people who eat and drink together and stab one another with the swords of their tongues. L34-35: answer: that was among the princes of Israel; verse and baraita ('might it be all? ... all the princes of Israel'). L35-36: R. Yochanan and R. Elazar both say: earlier ones, sin revealed, end revealed; later ones, neither (Rashi 9-14: did not hide sins; seventy years of Babylon; Second Temple people wicked in secret). L36-39: R. Yochanan: the fingernail of the earlier ones is better than the belly of the later; Reish Lakish: on the contrary, the later are better, they study Torah despite subjugation; R. Yochanan: the Temple proves it, it returned to the earlier and not the later. L39-40: R. Elazar asked which are greater: 'set your eyes on the Temple' / some say 'your witness is the Temple' (Rashi 15-16). L40-43: Reish Lakish bathing in the Jordan, Rabbah bar bar Chana gives him a hand; 'By God, I hate you' (Rashi 17-19: the Babylonians who did not go up); wall = all going up in Ezra's days = silver that does not rot; doors = cedar that rots (Rashi 20-26). L43-45: What is cedar? Ulla: sasmagor (Rashi: a worm). What is sasmagor? R. Abba: bat kol, with the baraita on Haggai, Zechariah, Malachi. L45-47: the Gemara asks whether Reish Lakish would speak with Rabbah bar bar Chana, when he would not speak even with R. (Eliezer in parentheses; pointed text and English: Elazar), master of the Land of Israel, and anyone he spoke with in the market got business without witnesses. L47-48: Rav Papa: put a man between them: Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar (Rashi 34-38: Ze'iri gave Reish Lakish the hand, or Rabbah bar bar Chana gave the hand and R. Elazar bathed). L48-49: when he came before R. Yochanan (Rashi 38-40: Reish Lakish), R. Yochanan said: that is not the reason; even had all gone up in Ezra's days the Shechina would not have rested in the Second Temple, 'May God enlarge Yefet and dwell in the tents of Shem'. L50: catchword 'af'; the exposition is left open and continues on 10a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning; P7 (helper English must translate that printed line)",
+   "quote": "'That they delayed their bird-offerings' - for the women would bring them at the completion of their days of childbirth, to be purified so as to eat consecrated food, and they were arrogant men and were lax in offering them, and the women",
+   "hebrew": {
+    "src": "r",
+    "lines": 26,
+    "quote": "שכינה היה שם וכלו לא היה"
+   },
+   "problem": "The helper English of Rashi entries 1 and 26 is exchanged. Entry 26 (end of the rot comment plus the lemma 'What is') carries the English of entry 1 (the bird-offerings comment), and entry 1 carries 'the Divine Presence was there, but not all of it. What is'.",
+   "fix": "rashi[26].en: \"the Divine Presence was there, but not all of it. 'What is'\"; rashi[1].en: \"'That they delayed their bird-offerings' - for the women would bring them at the completion of their days of childbirth, to be purified so as to eat consecrated food, and they were arrogant men and were lax in offering them, and the women\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning; P7",
+   "quote": "'and you shall not take a woman to her sister, to be a rival to her' (Leviticus 18). 'Its heads judge for a bribe' - the end of the verse is 'yet they lean upon the Lord, saying, is not the Lord in our midst' etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "בדבר שלא חזר לנו וחזר לראשונים"
+   },
+   "problem": "The helper English of Rashi entries 4 and 16 is exchanged. Entry 16 (the end of the 'your witness is the Temple' comment) carries the English of entry 4 (Leviticus 18 and 'its heads judge for a bribe'), and entry 4 carries 'in a matter that did not return to us but did return to the former ones'.",
+   "fix": "rashi[16].en: \"in a matter that did not return to us but did return to the former ones.\"; rashi[4].en: \"'and you shall not take a woman to her sister, to be a rival to her' (Leviticus 18). 'Its heads judge for a bribe' - the end of the verse is 'yet they lean upon the Lord, saying, is not the Lord in our midst' etc.\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning; P7",
+   "quote": "in secret. 'The Temple will prove it' - the Temple building.",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "מתוכו ומקצתו קיים כך קצת חזון"
+   },
+   "problem": "The helper English of Rashi entries 14 and 25 is exchanged. Entry 25 (the worm eats the cedar from within and part remains, so too part of the vision of the Shechina) carries the English of entry 14 ('in secret. The Temple will prove it'), and entry 14 carries the cedar English.",
+   "fix": "rashi[25].en: \"from within, and part of it remains; so too part of the vision of\"; rashi[14].en: \"in secret. 'The Temple will prove it' - the Temple building.\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (number changed through a whole topic)",
+   "quote": "this bed is too short for three companions to rule over it together",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "שני רעים כאחד"
+   },
+   "problem": "R. Yonatan says the bed is too short for TWO companions (shnei re'im) to rule over it together, and Rashi's lemma is 'two companions'. The topic says 'three companions' / 'bed too short for three' throughout, and attributes 'three companions' to Rashi.",
+   "fix": "Replace 'three companions' with 'two companions' and 'too short for three' with 'too short for two' in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "In the Mishnah, the worshipper asks only that the fat be burned first",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "בזיון קדשים דכתיב"
+   },
+   "problem": "The exchange between the man sacrificing and the priest's servant is a verse (I Samuel 2) that the Gemara cites with 'as it is written'. There is no Mishnah on this page.",
+   "fix": "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'Give it now, and if not, I will take it by force.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty for a narrative topic; a ruling the write-up derives itself",
+   "quote": "The halacha follows this conclusion: Eli's sons delayed the women's bird-offerings, and scripture regards this as if they had lain with the women; Rashi explains that the delay kept the women from returning to their husbands.",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "מעלה עליהן הכתוב"
+   },
+   "problem": "The topic is aggadic narrative about the sins of Eli's sons. Its lines state no halachic ruling, and nothing on the page says 'the halacha follows'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about a later authority's ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 33,
+    "quote": "שאוכלין ושותין זה עם זה ודוקרין"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the lines hold only an aggadic exposition of Ezekiel's verse brought as a challenge.",
+   "fix": "Delete the sentence 'The Rambam rules in accordance with this view.'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.oneLine",
+    "sugyot[5].display.shortSummary",
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.reasoningPattern.notes",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].argumentFlow[5].label",
+    "sugyot[5].argumentFlow[5].speaker",
+    "sugyot[5].argumentFlow[5].text",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].quizSeeds[1].answer",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].misconceptions[1].misconception",
+    "sugyot[5].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through a whole topic)",
+   "quote": "R. Elazar said to him that this is not the reason",
+   "hebrew": {
+    "src": "g",
+    "lines": 48,
+    "quote": "לקמיה דרבי יוחנן"
+   },
+   "problem": "R. Yochanan and R. Elazar are exchanged through the whole topic. On the page the one Reish Lakish would not converse with, 'master of the Land of Israel', is R. Elazar (line 45-46, name printed in parentheses as Eliezer, pointed text and shown English: R. Elazar); Rav Papa's second pair is Rabbah bar bar Chana and R. Elazar (line 48; Rashi 38: R. Elazar was the bather); and the one he came before, who says 'that is not the reason' and cites the Yefet verse, is R. Yochanan (line 48). The write-up has each name where the other belongs. The page summary has them right, so the screen also contradicts itself.",
+   "fix": "In every listed field: the rejection 'that is not the reason' and the Yefet verse belong to R. Yochanan (he came before R. Yochanan); the master of the Land of Israel whom Reish Lakish would not converse with, and the second member of Rav Papa's second pair (the bather according to Rashi), is R. Elazar."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "וריש לקיש מי משתעי בהדי רבה בר בר חנה"
+   },
+   "problem": "The question whether Reish Lakish would speak with Rabbah bar bar Chana is the anonymous Gemara's own question, as the step's own label and text say. R. Yochanan does not speak on these lines.",
+   "fix": "speaker: \"Gemara\""
+  },
+  {
+   "id": "F10",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges: last words of the topic's segment stand at the head of the next topic's first line, shared line not declared",
+   "quote": "\"endVilnaLine\": 9",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "נאצו האנשים את מנחת ה'"
+   },
+   "problem": "The last four words of the verse in segment l02 (topic 1) stand at the head of line 10, which the range does not declare; topics 4 and 5 on this page do declare their shared end line.",
+   "fix": "endVilnaLine: 10 (shared with the next topic)"
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "\"endVilnaLine\": 23",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "ירושלם פה לפה"
+   },
+   "problem": "The last three words of the Manasseh verse (segment l22, topic 2) stand at the head of line 24, not declared in the range.",
+   "fix": "endVilnaLine: 24 (shared with the next topic)"
+  },
+  {
+   "id": "F12",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "\"endVilnaLine\": 31",
+   "hebrew": {
+    "src": "g",
+    "lines": 32,
+    "quote": "לבמות יער"
+   },
+   "problem": "The last two words of Micah 3:12 (segment l27, topic 3) stand at the head of line 32, not declared in the range.",
+   "fix": "endVilnaLine: 32 (shared with the next topic)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 469,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (outside the packet).",
+  "Verse chapter and verse numbers given in the write-up and in the shown English (for example Micah 3:11-12, II Kings) where the page prints no reference; only Rashi's own chapter references were compared.",
+  "relatedSugyot and requiresUnderstanding ids and reasons that point to 9a topics (yoma-009a-s02, yoma-009a-s03): only the last lines of 9a are in the packet.",
+  "segmentEn (Sefaria English) was read for agreement with the write-up, not audited phrase by phrase; I flag nothing in it. Note for the owner only: the print has the name (Eliezer) in parentheses on lines 33 and 46, and the shown English gives Eliezer for the first and Elazar for the second.",
+  "The catalogue ids in conceptRefs and reasoningPattern.id were not checked against any list."
+ ]
+}
