@@ -1,0 +1,205 @@
+{
+ "reviewId": "mc1-6b-e2",
+ "daf": "6b",
+ "pageReading": "Lines 1-4: end of a challenge begun on 6a from a baraita (ba'al keri like one who touched a sheretz, bo'el niddah like a tamei met). The Gemara: 'rather, is it not for their immersion?' (line 1); rejected: no, for their tumah, and the seifa was needed: except that the bo'el niddah is more severe, in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids (lines 1-4). Rashi 1-13: even ten mattresses; a tamei met defiles only by contact; 'foods and liquids' and not people and vessels, unlike zav, zavah, niddah, metzora whose mishkav is an av hatumah; the verse severed the bo'el niddah from the severe tumah of the niddah's own mishkav and brought him to the light one. Lines 4-7: ta shema, Rabbi Chiyya taught: zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet at night; teyuvta (line 7). Lines 7-8: anonymous Gemara question: before you separate him from the tumah of his house, separate him from tumat hamet (Rashi 13-17: others come and go near him, lest someone die near him). Lines 9-11: Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur (Rashi 17-22: 'a man is pushed aside, the community is not'; on Yom Kippur all is a communal offering, and even his own offering overrides tumah since its time is fixed and his offering depends on him). Lines 11-14: Ravina: even if you say it is dechuya in the tzibbur, tumat hamet is not common, the tumah of his house is common (Rashi 22-26: dechuya = permitted with difficulty, not a full heter; whatever can be sought is sought so it is done in purity). Lines 14-16: itmar: tumat hamet, Rav Nachman said hutra in the tzibbur, Rav Sheshet said dechuya in the tzibbur. Lines 16-20: where there are impure and pure in that beit av (Rashi 26-28: the one serving that day; according to all the pure do that day's temidim although they are communal offerings) all agree the pure serve and the impure do not; they disagree about seeking out and bringing pure priests from another beit av. Lines 20-22: Rav Nachman: heter in the tzibbur, we do not seek; Rav Sheshet: dechuya, we seek. Lines 22-23: ika de-amrei: even where there are pure and impure in that beit av Rav Nachman disagrees and says the impure serve too. Line 24 'dekhol' is the catchword (P1); the sentence is unfinished and the dispute is left undecided on this page. Rashi 29 'kol' is the Rashi catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning; P7 (helper English must translate what that printed line says)",
+   "quote": "it is only permitted with difficulty, not a complete permission, and wherever",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "אינו מטמא אלא מגעו"
+   },
+   "problem": "The helper English of Rashi entries 2 and 24 is exchanged. Entry 2 (on a tamei met defiling only by contact, and on 'to defile foods and liquids, not people and vessels') carries the English of entry 24 ('permitted with difficulty, not a full permission, and whatever'), and entry 24 carries the English of entry 2.",
+   "fix": "rashi[2].en: \"does not render impure except through his own direct contact. 'To render food and drink impure' - but not to render a person or vessels impure,\"; rashi[24].en: \"it is permitted with difficulty and is not a complete permission, and whatever\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7",
+   "quote": "a father of impurity that renders persons and vessels pure",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "אב הטומאה לטמא אדם וכלים"
+   },
+   "problem": "Rashi says an av hatumah renders persons and vessels impure (letamei). The English says 'pure', the opposite.",
+   "fix": "a father of impurity that renders persons and vessels impure. But regarding a bo'el niddah it is written (Leviticus 15):"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew; P7",
+   "quote": "everyone disagrees that the pure ones perform the daily offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "דכולי עלמא טהורין עבדי תמידים"
+   },
+   "problem": "Rashi says that according to everyone (dekhulei alma) the pure priests perform that day's tamid offerings; the Gemara's words are 'kulei alma la peligi'. The English says everyone disagrees.",
+   "fix": "day: according to everyone the pure ones perform the daily offerings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "what the Mishnah needed was its latter clause",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "סיפא אצטריכא ליה"
+   },
+   "problem": "The text whose latter clause (seifa) was needed is the baraita brought as a challenge ('ba'al keri is like one who touched a sheretz, bo'el niddah like a tamei met ... except that the bo'el niddah is more severe'), not a Mishnah. The summary, shortSummary and step-02 of the same topic all say baraita.",
+   "fix": "what the baraita needed was its latter clause"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Tachlifa, father of Rav Huna, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ועד שאתה מפרישו"
+   },
+   "problem": "The question 'before you separate him from the tumah of his house, separate him from tumat hamet' is asked anonymously by the Gemara on lines 7-8. Rav Tachlifa in the name of Rava only enters on line 9 with the answer ('amar Rav Tachlifa ... zot omeret').",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the same screen contradict each other (reversed term: lenient for stringent)",
+   "quote": "Learners may assume tumat hamet is in every respect more lenient than the tumah of a bo'el niddah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא שחמור ממנו"
+   },
+   "problem": "The baraita says 'except that the bo'el niddah is more severe than him', which presupposes that tumat hamet is otherwise the more stringent one. The assumption to be corrected is therefore that tumat hamet is in every respect more stringent, as misconceptions[0] of the same topic says. With 'more lenient' the blocker contradicts that field, and its own second sentence (one respect in which the bo'el niddah is more stringent) no longer corrects it.",
+   "fix": "Learners may assume tumat hamet is in every respect more stringent than the tumah of a bo'el niddah.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice; undecided dispute presented as decided",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "פליג רב נחמן ואמר עבדי נמי טמאין"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any decision. The page ends mid sentence in the second version of an undecided dispute (the topic's own resolution says it is not decided on this amud).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disagree only about seeking from another beit av / The three versions differ.",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "ורב ששת אמר דחויה היא"
+   },
+   "problem": "The page has two disputants (Rav Nachman and Rav Sheshet) and two versions of the dispute (the first version, and 'ika de-amrei' on line 22). The correction itself goes on to list only 'the first' and 'the second'. 'Three' is wrong in both fields.",
+   "fix": "resolution: \"In the first version the two disagree only about seeking from another beit av\"; misconceptions[0].correction: \"The two versions differ.\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty when the topic's resolution says the dispute is undecided or cut off on this amud",
+   "quote": "The halacha follows this conclusion: Rav Nachman (hutra: we do not seek) and Rav Sheshet (dechuya: we seek) differ over bringing pure priests from another beit av",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רב נחמן אמר היתר היא בציבור"
+   },
+   "problem": "The topic's lines state no ruling: they report an undecided dispute in two versions, and the passage is cut off at the page end. learning.resolution says 'The dispute is not decided on this amud'. A bottom line that says 'the halacha follows this conclusion' presents an open dispute as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the same screen contradict each other (reversed term: pure for impure)",
+   "quote": "For Rav Nachman, hutra means the pure always serve in every case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דטהורין עבדי טמאין לא עבדי"
+   },
+   "problem": "On the page the pure do serve for Rav Nachman in both versions (line 18: the pure serve; line 23: the impure serve also, 'nami'), so this statement is not a mistake, and the correction beside it (in the first version the impure of a mixed beit av do not serve) answers a different claim: that the impure always serve. Labelling a true statement as a misconception tells the learner the pure do not always serve for Rav Nachman.",
+   "fix": "For Rav Nachman, hutra means the impure always serve in every case.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 97,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Rashi's verse references (Leviticus 15, 'ibid.') against a Tanakh: no outside text was consulted.",
+  "The Sefaria English (segmentEn) was read against the Hebrew and nothing was found to flag; its added explanatory matter (for example the naming of Rav Shimi of Neharde'a in segment l04, which rests on 6a) was not judged, as it is an owner-only layer.",
+  "Whether requiresUnderstanding id yoma-006a-s03 exists and is the right topic: the previous amud's write-up is not in the packet.",
+  "Layout: line breaks inside segments were compared with the Vilna line list by reading only, not by program."
+ ]
+}

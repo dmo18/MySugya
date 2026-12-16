@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-8b-e1",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: end of the baraita begun on 8a: this one's (the Yom Kippur high priest's) separation is for holiness and his fellow priests touch him; that one's (the parah priest's) is for purity and they do not touch him. Rashi 1-5: holiness = to enter the camp of the Shekhinah with awe; purity = stringency because they make him impure that day and immerse him against the Sadducees. Lines 3-4: the Gemara: whose view? R. Meir or R. Yosei; for R. Chanina Segan HaKohanim there is also this (Rashi 5-7: one is sprinkled all seven, the other not). Lines 4-10: R. Yosei b'R. Chanina objects: days 1, 2, 3 perhaps the third (Rashi: perhaps he became impure an hour before separating); days 5, 6, 7 perhaps the seventh; but the fourth, why sprinkle at all, no doubt of a third nor of a seventh (Rashi 14-21: no corpse impurity since separating; if it were the seventh, the third fell a day before separation unsprinkled, and a seventh without a third is nothing). Lines 10-14: anonymous answer: by your reasoning is there sprinkling all seven? Sprinkling is a shvut and does not override Shabbat; seven apart from Shabbat, so also seven apart from the fourth. Lines 14-21: Rava: therefore the Yom Kippur high priest, not dependent on us but on the fixing of the month, is separated on 3 Tishrei whenever it falls (Rashi 21-24: even if his fourth is not Shabbat and he loses two days); the parah priest, dependent on us, is separated on the fourth day of the week so his fourth falls on Shabbat (Rashi 25-27: only one day lost). Lines 21-28: Mishnah lemma 'to the Chamber of Parhedrin'; baraita, R. Yehuda: was it Parhedrin? It was the Chamber of Balvati. At first called Balvati; since money was given for the priesthood and they changed it every twelve months like the parhedrin, it was called Parhedrin. Rashi 27-43: parhedrin = king's officers; balvati = nobles; at first = days of Shimon HaTzaddik; Second Temple priests paid the Hasmonean kings, were wicked, did not finish their year, each new one rebuilt the chamber for his own name. No ruling. Lines 29-31: 'We learned there' (Mishnah): the Sages obligated bakers to separate only terumat maaser and challah (two items). Rashi 43-49: bakers buying from an am haaretz; spared the second tithe of demai; others must bring it up; first and poor tithe separated, not given; a chaver baker selling at every hour. Line 31: Gemara: granted terumah gedolah not, as it was taught (baraita): line 32 'lefi', the catchword; the citation is left open and continues on 9a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through the whole topic)",
+   "quote": "assigned to R. Meir or Rava; Rava b'R. Chanina asks why sprinkling is needed on the fourth day ... and R. Yosei concludes when each priest is separated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "או ר\"מ או רבי יוסי"
+   },
+   "problem": "Throughout topic 1 the names R. Yosei and Rava are exchanged. The Hebrew assigns the teaching to R. Meir or R. Yosei (line 3), the objector is R. Yosei b'R. Chanina (line 5: לה רבי יוסי ברבי חנינא), and the concluding 'therefore' is Rava's (line 14: אמר רבא הלכך). The write-up says 'R. Meir or Rava', 'Rava b'R. Chanina' and 'R. Yosei' concludes/rules. The page summary and the source-link notes have the names right.",
+   "fix": "Read 'R. Meir or R. Yosei', 'R. Yosei b'R. Chanina' for the objector, and 'Rava' for the concluding ruling in every listed field (including the step speakers and the bottom line)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure) in a Rashi paraphrase",
+   "quote": "(Rashi: perhaps he became pure an hour before separating)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "פרישתו נטמא"
+   },
+   "problem": "Rashi says he may have become impure (נטמא) an hour before his separation, which is why even the third day could be the third of his impurity. 'Became pure' reverses it and makes the reasoning senseless. quizSeeds[0].answer has it right.",
+   "fix": "(Rashi: perhaps he became impure an hour before separating)"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "his separation he became pure.",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "פרישתו נטמא"
+   },
+   "problem": "The Hebrew is נטמא, he became impure. The helper English says 'pure'.",
+   "fix": "his separation he became impure. 'The fifth, perhaps the seventh' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "to render him pure",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "שעושין בו לטמאו"
+   },
+   "problem": "The Hebrew is לטמאו, to render him impure (they make him impure that day and then immerse him, entries 3-4). 'To render him pure' reverses it.",
+   "fix": "'And this one's separation is for purity' - to be stringent in his purity, because of the leniency they practice with him: to render him impure"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English of two Rashi lines exchanged",
+   "quote": "upon every other person they imposed the duty to bring up the second tithe of demai to Jerusalem;",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "והזאת שביעי בלא שלישי"
+   },
+   "problem": "The English of entries 20 and 46 is exchanged. Entry 20 (בשלישי והזאת שביעי בלא שלישי) is shown with the English of entry 46 (שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים), and entry 46 is shown with 'on the third; and a seventh-day sprinkling without a third'.",
+   "fix": "rashi[20].en: 'on the third; and a seventh-day sprinkling without a third'. rashi[46].en: 'upon every other person they imposed the duty to bring up the second tithe of demai to Jerusalem;'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the baraita is a historical explanation of a name and ends with 'therefore they called it the Chamber of Parhedrin'. The sentence is a claim from outside the page, and there is nothing here to rule on.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on a narrative topic",
+   "quote": "The halacha follows this conclusion: R. Yehuda's baraita explains that the Mishnah's name 'Chamber of Parhedrin' replaced an earlier name, Balvati, because money was given for the priesthood and it was changed every twelve months, like the parhedrin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+   },
+   "problem": "The topic is a historical account of the chamber's name. Its lines state no ruling, and nothing says 'the halacha follows'. Under P3 the bottom line must be empty for a narrative topic.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items did the Sages obligate bakers to separate",
+   "hebrew": {
+    "src": "g",
+    "lines": 30,
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah names two items, terumat maaser and challah, not three. The quiz's own answer lists two.",
+   "fix": "Which two items did the Sages obligate bakers to separate"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "The amud ends after the first word of a cited Mishnah ('lefi')",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "לא דתניא"
+   },
+   "problem": "The citation that breaks off at 'lefi' is introduced by דתניא, a baraita. The Mishnah on this topic is the earlier one (תנן התם, line 29), which is quoted in full. display.whats correctly says 'starts to cite a baraita'.",
+   "fix": "The amud ends after the first word of a cited baraita ('lefi'); the rest of the citation and the discussion are on the next amud."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S3",
+   "rule": "S3 strawman misconception",
+   "quote": "'Parhedrin' is an honorary title for the high priest.",
+   "problem": "No wording on the page invites this reading; a loose strawman. Logged only.",
+   "fix": "Optional: replace with an error the page invites, for example that the chamber was always called Parhedrin."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 261,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "The Sefaria English (segmentEn) was read against the Hebrew for names, numbers and direction only; its long editorial additions were not judged, and no finding was filed in that layer.",
+  "Layout (segment breaks) was not judged beyond confirming each segment starts on its stated Vilna line.",
+  "Related-topic ids and reasons pointing to 8a and 9a topics could not be checked beyond the context lines given."
+ ]
+}

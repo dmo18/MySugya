@@ -14,46 +14,8 @@
  },
  "reviews": [
   {
-   "reviewId": "mc1-8b-d1",
-   "contextId": "isolated-agent-folder-mc1-8b-d1",
-   "role": "discovery",
-   "candidateFingerprint": "4a9239bd2d7355a0dbdf244b3033afa7da8af199544300f0bfe899f4effcd286",
-   "seeds": {
-    "planted": 10,
-    "caught": 10
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 1,
-    "S3": 1
-   },
-   "evidence": {
-    "findings": "3fabc8c4560b5fbdc42ee3a506ba5b654df5af51e9176872cf5ce641b769caca",
-    "key": "eda52ab6de8df8fd3d72eb87456aa7cc9560cc0edbd2f3a459c62cff13f7f4a9"
-   }
-  },
-  {
-   "reviewId": "mc1-8b-d2",
-   "contextId": "isolated-agent-folder-mc1-8b-d2",
-   "role": "discovery",
-   "candidateFingerprint": "4a9239bd2d7355a0dbdf244b3033afa7da8af199544300f0bfe899f4effcd286",
-   "seeds": {
-    "planted": 10,
-    "caught": 10
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 1,
-    "S3": 1
-   },
-   "evidence": {
-    "findings": "e7e28d506eb335b2657836acc5f84bae297dd9a1f145536c6e8e84df04c6c408",
-    "key": "290bbb4b25332c632b739c4a9c59210b594e672979c2b2e5e2ee309bc0d6fed5"
-   }
-  },
-  {
-   "reviewId": "mc1-8b-c1",
-   "contextId": "agent-ad48b25046e295632",
+   "reviewId": "mc1-8b-e1",
+   "contextId": "isolated-agent-folder-mc1-8b-e1",
    "role": "confirmation",
    "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
    "seeds": {
@@ -66,13 +28,13 @@
     "S3": 1
    },
    "evidence": {
-    "findings": "e4b8c45c0f085a99694c9155550a50ec97c54bcf78d28130faddaa73e1991aa2",
-    "key": "60d2c5ebce3c59728f55697c2335fa939cf9231a82a7c096a11525076252a29e"
+    "findings": "088712fa0768d834e2cc189d6aee6727f98f14779bd4abf260fc334753c60e78",
+    "key": "a07a5810396a987b2d25044457f5eafe0c3615394b9e4fd379b2e9fd29c1e670"
    }
   },
   {
-   "reviewId": "mc1-8b-c2",
-   "contextId": "agent-a877f30ee9b709f1d",
+   "reviewId": "mc1-8b-e2",
+   "contextId": "isolated-agent-folder-mc1-8b-e2",
    "role": "confirmation",
    "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
    "seeds": {
@@ -82,16 +44,16 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 1
+    "S3": 0
    },
    "evidence": {
-    "findings": "5dddd84cc15b211673f389307ce3e4b6d3b53802c1cb277a935889339ec3d7da",
-    "key": "c6c5b7f5b66602f2d313fb6511a0ee328fb2e26d480c23b5233014ae3b413f5a"
+    "findings": "7dd7458e78ed66114aab935f6dabcd4fd66e68d8af31083ed3ecb15542e0135e",
+    "key": "77ae499922ab3560ddf087373b28de78614e143f0578e1ea9b7c9f502a82aa05"
    }
   },
   {
    "reviewId": "mc1-8b-ledger",
-   "contextId": "agent-aaed6b6849e603bc6",
+   "contextId": "isolated-agent-folder-mc1-8b-ledger",
    "role": "ledger",
    "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
    "seeds": {
@@ -109,31 +71,13 @@
    "ledgerEntries": 176,
    "ledgerClaims": 529,
    "ledgerCheck": "PASS"
-  },
-  {
-   "reviewId": "mc1-8b-recheck",
-   "contextId": "agent-aaf881c23b785a149",
-   "role": "blind-recheck",
-   "candidateFingerprint": "ee59a013d8c49d4658c32f7bd29ba3a939cba88498adca76aea87ccd2a96af0f",
-   "seeds": {
-    "planted": 0,
-    "caught": 0
-   },
-   "confirmed": {
-    "S1": 0,
-    "S2": 0,
-    "S3": 5
-   },
-   "evidence": {
-    "findings": "721c67feea2c2164749bf354bd7246716c6a39ccfe30c658e4aeb884276a099d"
-   }
   }
  ],
- "adjudicationSha256": "05da970d1665770fc854381ffaaf90c1f3eb410bf0e24b4bf4996f7b74cfe105",
+ "adjudicationSha256": "bbfa3ce43c67ea7c57859256b426051ddc25acaa4c54d8dc6ca5d90f54b13802",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 7
+  "S3": 1
  },
  "leadFindingsBeforeRepair": [
   {
@@ -153,15 +97,14 @@
    "foundBy": "independent audit"
   }
  ],
- "ownerLayerFlags": [],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
   "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
- "withdrawn": {
-  "date": "2026-12-11",
-  "reason": "Withdrawn by the 2026-12-11 pipeline re-review: the seed keys of the reviews counted as final were built from a different packet than this page produces, so nothing binds those reviews to the final text, and the old validator accepted an earlier review relabelled as final. The page needs a fresh measurement under the packet-binding rule."
- }
+ "notes": [
+  "This record replaces the one withdrawn on 2026-12-11. That record was withdrawn because the seed keys of the reviews it counted as final could not be bound to the committed page. The page itself has not changed since. On 2026-12-16 two new blind reviewers (mc1-8b-e1, mc1-8b-e2) each read a freshly seeded packet built from the committed page, and only these two are counted here. The earlier reviews (mc1-8b-d1, mc1-8b-d2, mc1-8b-c1, mc1-8b-c2, mc1-8b-recheck) are not counted and are not listed as reviews; their findings and key files stay in the evidence folder as history, and the repairs they led to are listed above.",
+  "The claim ledger (mc1-8b-ledger) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes."
+ ]
 }
