@@ -89,5 +89,9 @@
   "The page was reviewed after one Rashi helper English line had a verse number cut back to the chapter the print gives; the write-up was not changed.",
   "Both reviewers reported one source link (topic 2, step 3) that gives Vilna line 14 where the words stand on line 15, and rated it S2. The lead ruled it S3 under P2, extended in this pull request, because the line is inside the named segment and the source-link checker refuses line 15 for that segment. A repair to line 15 was prepared and reviewed clean by two further reviewers (mc1-7b-c3, mc1-7b-c4, 10 of 10 planted errors each), but it failed that checker in CI and was not merged; those two reviews are not counted here. The owner may prefer the checker to be changed so the link can be exact.",
   "No discovery round was needed beyond these two reviews: neither confirmed an S1 or S2 after the lead's ruling, so the page was not changed."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn because the page is being measured again: one source link moves to its exact printed line (the checker accepts it since PR 834) and one segment that was labelled a printed line too early is renumbered. The earlier measurement described the page before those changes; the new record follows the content change."
+ }
 }
