@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-5a-c4",
+ "daf": "5a",
+ "pageReading": "Lines 1-4: Rav Yosef answers the question left at the end of 4b (what differs between the two positions on the milu'im): semikha. For the one who says everything written in them holds back, semikha holds back; for the one who says what does not hold back for generations does not hold back in them, it does not. Lines 4-9: for generations, from where that it does not hold back? Baraita on 'vesamakh... venirtza': does semikha atone? atonement is only by blood ('ki hadam hu banefesh yekhaper'); rather, if he made semikha sheyarei mitzva, Scripture counts him as though he did not atone, and he atoned. Rashi 1-5: he did not bother to count it a mitzva and did not lean; 'as though he did not atone' = in the choicest way; 'and he atoned' = for the man, since the main atonement is the blood (Zevachim 6a). Lines 10-13: Rav Nachman bar Yitzchak: tenufah, same two sides. Lines 13-18: for generations, baraita on 'litnufa lekhaper', same form. Lines 18-21: Rav Pappa: separation of seven, same two sides. Lines 22-23: for generations, from the wording 'matkinin' and not 'mafrishin'; Rashi 5-8: though the second was not separated, he serves if the first is disqualified. Lines 23-27: Ravina: ribui seven and anointing seven, same two sides; Rashi 9-16 defines them (seven consecutive days in eight garments on appointment; oil on the head and between the eyelashes seven days); Rashi 16-23: 'all that is written' - seven days of filling hands = wearing garments, and anointing too all seven by the juxtaposition. Lines 27-34: for generations, baraita on 'vekhiper hakohen asher yimshach oto va'asher yemale et yado' (Rashi 23-29: Yom Kippur passage; the whole passage already speaks of Aaron): from 'seven days shall wear them' only increased seven and anointed seven; increased seven and anointed one day, or increased one day and anointed seven, from 'asher yimshach... va'asher yemale' - in any case. Lines 34-37: we found ribui seven ab initio, anointing seven ab initio from where? Either because a verse was needed to exclude it, or from 'uvigdei hakodesh... lemoshcha vahem ulemale vam et yadam', anointing juxtaposed to ribui. Lines 38-40: what is the reason of the one who says everything written holds back? R. Yitzchak bar Bisna: 've'asita le'Aharon ulevanav kakha' - kakha is indispensability. 'Tinach kol / milta' - the sentence is cut off at the end of the amud (line 40 is the catchword). Left open: the reason of that position for matters not written in the passage, and the other position's reason, are not on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].alternateAngles[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number wrong through the topic)",
+   "quote": "the three positions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "למ\"ד דבר שאין מעכב לדורות אין מעכב"
+   },
+   "problem": "The page has two positions on the milu'im (the one who says everything written holds back, and the one who says what does not hold back for generations does not), not three; the topic itself then lists only two. The same two-to-three change gives 'For the first three: as though he did not atone' in memoryAnchor (the formula is for the first two acts, semikha and tenufah; lines 8-9 and 17-18), 'three-part formula' (it has two halves) and 'three different kinds of evidence' (two kinds: a baraita formula and the wording of a teaching).",
+   "fix": "Write 'the two positions' in every listed field; memoryAnchor 'For the first two'; 'two-part formula'; 'two different kinds of evidence'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number wrong through the topic)",
+   "quote": "the Gemara gives three sources that anointing seven is required ab initio",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "מנא לן איבעית אימא מדאיצטריך קרא למעוטה ואיבעית אימא דאמר"
+   },
+   "problem": "The Gemara gives two answers (two 'if you wish, say'), not three; the quiz question asks for three answers and its own answer lists two. shortSummary likewise says 'the three positions' where the page has two positions on the milu'im.",
+   "fix": "'two sources' / 'two answers' / 'the two positions'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement not on the page (beyond the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "כאילו לא כפר וכפר"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency; the baraita only says that one who treated semikha as remnants of a mitzva is considered as though he did not atone, and he atoned.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement not on the page (beyond the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "ככה ככה עיכובא הוא"
+   },
+   "problem": "The page derives indispensability from 'thus'; it says nothing about doubt or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation given as the Gemara's)",
+   "quote": "The Gemara states ribui seven as serving as High Priest seven consecutive days when appointed, wearing the eight garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ריבוי שבעה. שישמש כ\"ג שבעה"
+   },
+   "problem": "The definitions of ribui seven and anointing seven (seven consecutive days, eight garments against four, oil on the head and between the eyelashes) are Rashi's (entries 9-16); the Gemara on lines 23-24 only names the two terms.",
+   "fix": "'Rashi explains ribui seven as serving as High Priest seven consecutive days when appointed ...'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an analytical topic cut off at the end of the amud",
+   "quote": "The halacha follows this conclusion: Ravina's ribui seven and anointing seven do not hold back for generations",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "עיכובא הוא תינח כל"
+   },
+   "problem": "The topic's lines state no halachic ruling; it is an analysis of sources whose last sentence is cut off at the end of the amud, and its resolution says the discussion continues. 'The halacha follows this conclusion' is the write-up's own claim.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi English exchanged between two lines",
+   "quote": "garments, since he serves in eight while the ordinary priest",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "כדאמרינן בזבחים"
+   },
+   "problem": "The helper English of entries 3 and 13 is exchanged. Entry 3 (the lemma 'and he atoned', atonement only through blood, Zevachim 6a) carries the English of entry 13 (garments, he serves in eight and the ordinary priest), and entry 13 carries entry 3's.",
+   "fix": "rashi[3].en: \"'And he atoned' - (since atonement is only through blood) as we say in Zevachim (6a): 'he atoned'\"; rashi[13].en: \"garments, since he serves in eight while the ordinary priest\"."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi English exchanged between two lines",
+   "quote": "only one who had seven [days] of increase",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "אחריו למשחה בהם"
+   },
+   "problem": "The helper English of entries 21 and 36 is exchanged. Entry 21 (end of the verse 'after him, to be anointed in them' etc., and anointing too) carries the English of entry 36 ('Yom Kippur, only one who was increased seven'), and the reverse.",
+   "fix": "rashi[21].en: \"to be anointed in them' etc.; and anointing too\"; rashi[36].en: \"only one who had seven [days] of increase\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi English exchanged between two lines",
+   "quote": "'Even one hour' - we do not read this [variant].",
+   "hebrew": {
+    "src": "r",
+    "lines": 24,
+    "quote": "גבי יוה\"כ באחרי מות כתיב"
+   },
+   "problem": "The helper English of entries 24 and 39 is exchanged. Entry 24 says the verse is written about Yom Kippur in Acharei Mot; entry 39 is 'Even one hour - we do not read this'.",
+   "fix": "rashi[24].en: \"him' - this is written regarding Yom Kippur, in Acharei Mot.\"; rashi[39].en: \"'Even one hour' - we do not read this [variant].\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[39].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 Rashi line under a Gemara line it does not explain; lowered for doubt (the lemma is on no line of the page)",
+   "quote": "yoma-005a-l35",
+   "hebrew": {
+    "src": "r",
+    "lines": 39,
+    "quote": "אפילו שעה אחת"
+   },
+   "problem": "Rashi rejects a reading 'even one hour'. Those words are in no segment; by Rashi's order (after 'I know only', entries 34-38) and by sense they belong to the baraita's one-day cases in segment l30, not to the two answers in l35.",
+   "fix": "Link entry 39 to yoma-005a-l30 (or leave for the lead to rule).",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].argumentFlow[5].type"
+   ],
+   "severity": "S3",
+   "rule": "P1 / P4: names what the cut-off sentence is (a response, a challenge); lowered for doubt because 'tinach' itself signals an objection",
+   "quote": "The Gemara begins a response with 'tinach kol milta' as the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": 39,
+    "quote": "תינח כל"
+   },
+   "problem": "The page shows only the opening words 'tinach kol milta'; calling the sentence a response/challenge states its nature before the page shows it.",
+   "fix": "'The Gemara begins a sentence with tinach kol milta as the amud ends.'",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[2]",
+    "sugyot[0].quizSeeds[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 right segment, segment's first line instead of the line the quoted words stand on",
+   "quote": "vilnaLine 7",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "שאם עשאה לסמיכה שירי מצוה"
+   },
+   "problem": "The quoted words 'if he made semikha remnants of a mitzva' stand on Vilna line 8 (and 9); line 7 is only where segment l07 begins.",
+   "fix": "vilnaLine 8."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (outside the packet).",
+  "Verse and tractate references in the Sefaria English and in Rashi (Leviticus 1:4, 14:21, 16:32, 17:11; Exodus 29:29-30, 29:35; Zevachim 6a) could not be checked from the packet.",
+  "Ids of related topics on other amudim (yoma-004b-s04, yoma-005b-s01) and concept ids could not be resolved from the packet.",
+  "Whether the Rashi variant 'even one hour' (entry 39) belongs to the baraita in l30: the words are on no Gemara line of the packet.",
+  "segmentEn and layout were read but only for disagreement with the Hebrew; no finding raised. Sefaria's rendering of 'matkinin'/'mafrishin' in l22 as 'designate'/'remove' differs in wording from the write-up's 'prepare'/'separate' without contradicting the Hebrew."
+ ]
+}
