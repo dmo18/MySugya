@@ -31,12 +31,19 @@ import validate_source_refs as vsr  # noqa: E402  (same-directory helper)
 LEARN_DIR = vsr.LEARN_DIR
 
 
-def plan_for_daf(daf, sugyot):
+def plan_for_daf(daf, sugyot, printed_rows=None):
     """Return (proposals, blocked, stats) for one daf.
 
     A proposal is only produced when the target is uniquely determined by
     data already in the repository.
+
+    printed_rows is {lineId: printed row count}; by default it is read from
+    the built bundle, so this preview and validate_source_refs.py accept the
+    same coordinates (including a segment's own last printed row when the
+    next segment starts on it).
     """
+    if printed_rows is None:
+        printed_rows = vsr.load_printed_rows()
     anchors = vsr.build_anchor_table(vsr.derive_line_ids(sugyot))
     by_id = {a["id"]: a for a in anchors}
     by_sefaria = defaultdict(list)
@@ -109,7 +116,8 @@ def plan_for_daf(daf, sugyot):
                         stats["blocked_no_vilna"] += 1
                         blocked.append({**loc, "reason": "object ref has no vilnaLine",
                                         "before": ref})
-                    elif anchor["start"] <= vilna < anchor["end"]:
+                    elif (anchor["start"] <= vilna < anchor["end"]
+                          or vilna == anchor["end"] == vsr.own_last_row(anchor, printed_rows)):
                         stats["already_canonical"] += 1
                     else:
                         stats["blocked_conflict"] += 1
