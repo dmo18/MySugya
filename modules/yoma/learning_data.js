@@ -14867,7 +14867,7 @@ const DAF_CONTENT = {
         sourceType: "rashi",
         daf: "6b",
         vilnaLine: 11,
-        he: "קרא מיניה ואנא ידענא דמשכבה",
+        he: "קרא מיניה ואנא ידענא דמשכבו",
         en: "about it, and I would have known on my own that his bedding is",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
