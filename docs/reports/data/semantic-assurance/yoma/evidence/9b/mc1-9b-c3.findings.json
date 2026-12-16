@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-9b-c3",
+ "daf": "9b",
+ "pageReading": "Lines 1-10 (head): end of the Shiloh passage carried over from 9a. Because Eli's sons delayed the women's bird-offerings, scripture counts it as if they lay with them (1-2); Rashi: the women came after childbirth to become pure, waited and were kept from their husbands. Degradation of offerings is shown from I Samuel 2:15-17, the priest's servant demanding raw meat before the fat is burned and threatening force (2-10). Lines 10-24: why was the First Temple destroyed? Three things: idolatry, forbidden relations, bloodshed. Idolatry from 'the bed is too short' (10-12); R. Yonatan: too short for two companions to rule together (12-13; Rashi: Manasseh's image in the Sanctuary); R. Shmuel bar Nachmani reports that R. Yonatan wept at 'the cover is too narrow': a molten image became a rival to Him who gathers the sea (13-15). Forbidden relations from Isaiah 3:16, expounded phrase by phrase anonymously (15-20), the last phrase by R. Yitzchak: myrrh and balsam in the shoes, kicked onto the young men (20-22). Bloodshed from Manasseh's innocent blood (22-24). Lines 24-32: the Second Temple, where they engaged in Torah, mitzvot and kindness, fell for baseless hatred, which is weighed against the three sins (24-27). 'They were wicked but put their trust in God' refers to the First Temple (27-28), Micah 3:11; therefore three decrees for three sins, Micah 3:12 (30-32). Lines 32-35: challenge, was there no baseless hatred in the First Temple? Ezekiel's verse with R. (Eliezer)'s exposition: they eat and drink together and stab each other with the swords of their tongues (32-34). Answer: that was among the princes of Israel, with a verse and a baraita, 'might it be all? the verse says: all the princes of Israel' (34-35). Lines 35-40: R. Yochanan and R. Elazar both say: the earlier ones' sin was revealed and so was their end; the later ones' neither (35-36; Rashi: seventy years of Babylon; Second Temple people wicked in secret). R. Yochanan: the fingernail of the earlier ones is better than the belly of the later ones; Reish Lakish: on the contrary, the later ones are better, they study Torah under subjugation; R. Yochanan: the Temple proves it, it returned to the earlier ones and not to the later (36-39). R. Elazar was asked and said 'set your eyes on the Temple' / 'your witness is the Temple' (39-40). Lines 40-50: Reish Lakish bathing in the Jordan; Rabbah bar bar Chana gives him a hand; 'By God, I hate you', with the wall/door, silver/cedar verse about not all going up in Ezra's days (40-43; Rashi: a gate of two doors, one opens and the other closes, so they came up in halves; rot = only part of the Divine Presence). What is the cedar? Ulla: sasmagor (Rashi: a worm). What is sasmagor? R. Abba: bat kol, with the baraita on the last prophets (43-45). The Gemara asks whether Reish Lakish would speak with Rabbah bar bar Chana, when he did not speak even with R. (Eliezer/Elazar), master of the Land of Israel (45-47). Rav Papa: replace one man, either Reish Lakish and Ze'iri or Rabbah bar bar Chana and R. Elazar (47-48). When he came before R. Yochanan, the latter said that is not the reason: even had all gone up, the Shechina would not have rested in the Second Temple, 'God enlarge Japheth and dwell in the tents of Shem' (48-49). Line 50 is the catchword; the exposition of the verse is left open for 10a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure); contradicts Rashi on the lines",
+   "quote": "brought these offerings after childbirth in order to become impure",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "ליטהר לאכול בקדשים"
+   },
+   "problem": "Rashi says the women brought the bird-offerings to become pure (ליטהר) so as to eat consecrated food. The summary says the opposite, and contradicts the same topic's step-01 and quiz answer, which say 'to become pure'.",
+   "fix": "brought these offerings after childbirth in order to become pure"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names (two sages exchanged through the topic)",
+   "quote": "R. Yitzchak reports that R. Yonatan wept when he reached this verse ... with R. Shmuel bar Nachmani interpreting its final phrase as placing myrrh and balsam in their shoes",
+   "hebrew": {
+    "src": "g",
+    "lines": 20,
+    "quote": "יצחק שהיו מביאות"
+   },
+   "problem": "The two names are exchanged throughout topic s02. On line 14 it is R. Shmuel bar Nachmani who reports that R. Yonatan wept (א\"ר שמואל בר נחמני כי מטי רבי יונתן להאי קרא בכי); on line 20 it is R. Yitzchak who expounds 'with their feet they tinkle' as myrrh and balsam in the shoes. The topic's own sourceRef notes and the English shown beside the lines have the names the right way round.",
+   "fix": "Everywhere in s02: 'R. Shmuel bar Nachmani reports that R. Yonatan wept' and 'R. Yitzchak' as the expounder of the final phrase (label, speaker and text of step-04; shortSummary, coreMove, resolution, learningBlocker, visualizableElements[0].item)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty on an aggadic topic; ruling derived by the write-up",
+   "quote": "The halacha follows this conclusion: The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "מקדש ראשון מפני מה חרב"
+   },
+   "problem": "Lines 10-24 are aggadic: an account of why the First Temple was destroyed, with proof verses. Nothing in them states a halachic ruling, and no 'halacha follows' appears on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (a general rule the page does not state)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 26,
+    "quote": "ששקולה שנאת חנם כנגד שלש עבירות"
+   },
+   "problem": "Lines 24-32 say only that baseless hatred is weighed against the three sins and that three decrees matched the three sins. Nothing on the page speaks of doubts or of a rule of stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for a verse cited in a baraita)",
+   "quote": "so the Mishnah says 'upon all the princes of Israel.'",
+   "hebrew": {
+    "src": "g",
+    "lines": 35,
+    "quote": "תלמוד לומר היא בכל נשיאי ישראל"
+   },
+   "problem": "The baraita says 'talmud lomar', the verse says. 'Upon all the princes of Israel' is the continuation of Ezekiel's verse, not a Mishnah; the rest of the topic says 'the verse says'.",
+   "fix": "so the verse says 'upon all the princes of Israel.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (two changed to three through the topic)",
+   "quote": "a gate with three doors ... a gate whose three doors open one at a time ... Rav Papa proposes three alternative pairings ... Rav Papa's three alternative pairings",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "בו שני דלתות"
+   },
+   "problem": "'Two' has become 'three' through topic s06. Rashi (entries 21-23) says a gate with two doors, one opening while its fellow closes, hence 'in halves'. Rav Papa (Gemara lines 47-48: או ריש לקיש הוה וזעירי או רבה בר בר חנה הוה ור\"א) gives two alternative pairings, and visualizableElements[1] itself lists only (A) and (B).",
+   "fix": "'a gate with two doors, one opening while the other closes' in coreMove and step-02; 'two alternative pairings' in resolution and visualizableElements[1].item."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": 45,
+    "quote": "וריש לקיש מי משתעי בהדי רבה בר בר חנה"
+   },
+   "problem": "The question whether Reish Lakish would have spoken with Rabbah bar bar Chana is asked by the anonymous Gemara about Reish Lakish; he is not its speaker. The step's own text begins 'The Gemara asks'.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi helper English does not translate its line (English of two entries exchanged)",
+   "quote": "'sasmagor' - that is to say, why were they in the Second",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "אמקדש ראשון קאי"
+   },
+   "problem": "The English of entries 5 and 30 is exchanged. Entry 5 (ועליהם. אמקדש ראשון קאי: ושלש) carries the sasmagor English; entry 30 (ססמגור. כלומר למה נמשלו בבית) carries the 'And upon them' English.",
+   "fix": "rashi[5].en: \"'And upon them' - it refers to the First Temple. 'And three'\"; rashi[30].en: \"'sasmagor' - that is to say, why were they in the Second\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi helper English does not translate its line (English of two entries exchanged)",
+   "quote": "and Rabbi Elazar was the one bathing. 'When he came' - Rabbi Shimon",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "בדבר שלא חזר לנו וחזר לראשונים"
+   },
+   "problem": "The English of entries 16 and 38 is exchanged. Entry 16 says 'in a matter that did not return to us but did return to the former ones'; entry 38 (ור\"א היה הרוחץ: כי אתא. ר\"ש) says 'and R. Elazar was the bather. When he came - R. Shimon'.",
+   "fix": "rashi[16].en: 'in a matter that did not return to us but did return to the former ones.'; rashi[38].en: \"and Rabbi Elazar was the one bathing. 'When he came' - Rabbi Shimon\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi helper English does not translate its line (English of two entries exchanged)",
+   "quote": "Temple likened to sasmagor with regard to the resting of the Divine Presence?",
+   "hebrew": {
+    "src": "r",
+    "lines": 26,
+    "quote": "שכינה היה שם וכלו לא היה"
+   },
+   "problem": "The English of entries 26 and 31 is exchanged. Entry 26 says 'the Divine Presence was there, but not all of it. What is'; entry 31 (שני לססמגור לענין שריית שכינה) says 'Temple likened to sasmagor with regard to the resting of the Divine Presence'.",
+   "fix": "rashi[26].en: \"the Divine Presence was there, but not all of it. 'What is'\"; rashi[31].en: 'Temple likened to sasmagor with regard to the resting of the Divine Presence?'"
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange",
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 last words of a topic's final segment stand at the head of the next topic's first line, shared line not declared",
+   "quote": "endVilnaLine 9 / 23 / 31",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "נאצו האנשים את מנחת"
+   },
+   "problem": "Each of these topics ends with a verse whose last words stand at the head of the next line (line 10: נאצו האנשים את מנחת ה'; line 24: ירושלם פה לפה; line 32: לבמות יער), but the range stops one line earlier. Topics s04 and s05 do declare their shared lines (35, 40). Coordinate point only.",
+   "fix": "endVilnaLine 10, 24 and 32, or leave as is under P11."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 472,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (outside the packet).",
+  "Bible chapter and verse numbers (Micah 3:11-12, I Samuel 2, II Kings 21, Isaiah 14/28, Jeremiah 29) beyond what Rashi's own references on the page show.",
+  "Whether the parenthesised name in lines 33 and 46 should read Eliezer or Elazar: the page prints (אליעזר) in parentheses in both places; the write-up follows the shown English (Eliezer in s04, Elazar in s06, the latter matching Rav Papa's ר\"א on line 48). Not decidable from the page.",
+  "relatedSugyot and requiresUnderstanding ids pointing to 9a topics (yoma-009a-s02, s03): those topics are not in the packet.",
+  "segmentEn (Sefaria English) was read against the Hebrew for meaning only; no finding raised in the owner-only layers."
+ ]
+}
