@@ -1,0 +1,369 @@
+{
+ "reviewId": "mc1-6a-c2",
+ "contextId": "isolated-agent-folder-mc1-6a-c2",
+ "daf": "6a",
+ "pageReading": "L1-2: (continuing 5b) the 'at once' view answers: that verse (he girded him / he girded them) teaches the High Priest's belt is NOT the ordinary priest's belt. L2-5: the 'Aaron then sons' view is asked from 'vechagarta otam avnet'; answers it teaches the High Priest's belt IS the ordinary priest's belt. L6-7: then why two verses 'vayachgor oto avnet' / 'vayachgor otam'? Learn from it: Aaron and then his sons. L7-8: can 'at once' be found? No, needed where he went first (d'akdim). Rashi 1-10: command verse literally at once, performance split to teach belts differ: HP belt kilaim (Ex 39, shesh = flax, techelet = wool), ordinary of butz; on the other view both kilaim. Rashi 11-27: Moses alone girding five; not literally at once but one after another in one order with no other garment between; all agree Aaron first. L8-11: mishna quote 'mafrishin kohen gadol'; why separate? wonder: as said, R. Yochanan as he holds (Rashi: inauguration), Reish Lakish as he holds (Rashi: Sinai). Reread: why did he separate from his house (Rashi: his wife; Parhedrin chamber not sanctified). L11-13: baraita, R. Yehuda ben Beteira: lest his wife be found safek niddah and he come upon her. L13-15: are we dealing with wicked people? Rather: lest he come upon his wife and she be found safek niddah (Rashi: blood on the cloth, unknown whether at time of relations; bo'el niddah impure seven days, barred from Temple on Yom Kippur). L15-18: the Rabbis say before Rav Chisda: like R. Akiva, a niddah renders her bo'el impure; the Rabbis say she does not (Rashi: retroactive 24 hours; mishna Niddah 14a; found after a delay = impure out of doubt). L18-21: Rav Chisda: even the Rabbis disagree only in 'achar achar', in 'chad achar' they agree. L21-26: R. Zeira: learn that bo'el niddah is not like a niddah and immerses by day; else he immerses at night and next day cannot serve, needing sunset. L26-28: Rav Shimi of Nehardea: even if like a niddah, we separate him one hour before sunset (Rashi: eight days before, small part not counted). L28-31: objection, baraita: all obligated in immersion immerse by day, niddah and yoledet at night; niddah yes, bo'el niddah no. L31: niddah and whatever comes from the inclusion. L31-33: objection: baal keri like one touching a sheretz, bo'el niddah like tamei met; is it not for immersion? No, for their impurity. L33-34: their impurity is explicit: seven-day impurity is written of each. L35: 'ela', the catchword / start of the next sentence; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The amud does not decide between the three views / read three ways / whether the three belts are the same / The three belts according to Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דאמר אהרן ואח\"כ בניו"
+   },
+   "problem": "The page has two views (Aaron and then his sons; Aaron and his sons at once), two readings of the verses and two belts (High Priest's and ordinary priest's). 'Three' is wrong in all four fields.",
+   "fix": "two views / read two ways / the two belts"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states this as one after another in a single order.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "בבת אחת ממש קאמר אלא זה אחר"
+   },
+   "problem": "'One after another in a single order' is Rashi's explanation (entries 13-15), not the Gemara's words; the Gemara says only 'la tzricha d'akdim'.",
+   "fix": "Rashi explains this as one after another in a single order."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Reish Lakish ben Beteira ... according to Rabbi Yochanan as he holds and according to Rabbi Yehuda as he holds (Rashi: ... Rabbi Yehuda from Sinai)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ר' יהודה בן בתירה אומר"
+   },
+   "problem": "Two names are exchanged through the whole topic. The baraita's tanna is Rabbi Yehuda ben Beteira (line 12), not 'Reish Lakish ben Beteira'; and the pair whose reasons were already given is Rabbi Yochanan and Reish Lakish (line 10: אי לריש לקיש כדאית; Rashi 29: who derives from Sinai), not 'Rabbi Yehuda'.",
+   "fix": "Rabbi Yehuda ben Beteira for the baraita; Rabbi Yochanan and Reish Lakish (Reish Lakish learns it from Sinai) for the earlier explanation."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S1 wrong speaker (lower level chosen in doubt)",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אלא שמא יבא על אשתו ותמצא"
+   },
+   "problem": "The rewording 'ela shema yavo...' is the Gemara's own correction after its objection 'are we dealing with wicked people'; it is not said by Rabbi Yehuda ben Beteira in the baraita. Every other field of the topic says the Gemara rewords it.",
+   "fix": "Gemara (rewording the baraita)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The separation from his house is explained by Rabbi Yehuda ben Beteira's concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "עסקינן אלא שמא יבא"
+   },
+   "problem": "The topic's lines state no halachic ruling and never say 'the halacha follows'; they explain a reason for the separation (analytical). finalRuling must be empty.",
+   "fix": "\"\" (empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דמפרשינן ליה שעה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) says Rav Shimi's one hour before sunset became accepted practice later; the discussion is still open at the end of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "to immerse on the seventh day until nightfall, but rather he immerses on the seventh day by day; therefore he needs only seven days of separation, and if he came to a safek niddah on the day of his separation, he counts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לא צריכא דאקדים"
+   },
+   "problem": "The English of entries 13 and 55 is exchanged. Entry 13 (כאחת: לא צריכא דאקדים. לא) carries the translation of entry 55 (לטבול בשביעי עד הלילה...), and entry 55 carries 'at once? No, it is needed where he put [him] first - not'.",
+   "fix": "rashi[13]: \"at once. 'No, it is needed where he put [him] first' - not\"; rashi[55]: \"to immerse on the seventh [day] until the night, but rather he immerses on the seventh by day; therefore he needs only seven days of separation, and if he came upon a safek niddah on the day of separation, he counts part of\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "they are uncertainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "טמאים מספק"
+   },
+   "problem": "Rashi says they are impure out of doubt (טמאים מספק); the English says 'pure'.",
+   "fix": "they are impure out of doubt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "'All who are exempt in immersions, their immersion is by day'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "כל חייבי טבילות טבילתן ביום"
+   },
+   "problem": "חייבי means obligated, not exempt; the English reverses the sense.",
+   "fix": "'All who are obligated in immersions, their immersion is by day'"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P1 saying what the continuation is",
+   "quote": "the answer continues on 6b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "טומאת שבעה כתיב ביה"
+   },
+   "problem": "The amud ends at the bare word 'ela'. Saying that what follows on 6b is 'the answer' states what the continuation is, which only the next amud shows (and the context lines show 'ela lav litvilatan', the objector's conclusion, not an answer). Allowed wording: the sentence is cut off and continues on 6b.",
+   "fix": "The amud ends at the word 'ela' (rather), and the sentence continues on 6b."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "\"vilnaLine\": 6",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לא צריכא דאקדים"
+   },
+   "problem": "The answer 'la tzricha d'akdim' stands on Vilna line 8, not line 6 (the neighbouring step-05 correctly uses line 7 for the same segment).",
+   "fix": "vilnaLine 8"
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[6].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P2 wrong Vilna line",
+   "quote": "\"vilnaLine\": 30",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "נדה וכל דאתי מרבוייא"
+   },
+   "problem": "The answer 'niddah vechol de'atei meribuya' stands wholly on Vilna line 31 (after the word 'lo'); line 30 holds the end of the baraita and the inference. The link follows the segment's wrong start line (see F13).",
+   "fix": "vilnaLine 31"
+  },
+  {
+   "id": "F13",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-006a-l30].layout"
+   ],
+   "severity": "S3",
+   "rule": "layout, owner-only layer: flagged for the owner",
+   "quote": "startVilnaLine 30, break after the first word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "לא נדה וכל דאתי"
+   },
+   "problem": "Segment l30 is given start line 30 with a line break after 'niddah', but in the printed line list all of its words are on line 31 (the 'niddah' on line 30 belongs to the previous segment's 'niddah in').",
+   "fix": "startVilnaLine 31, no internal break"
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 claims rest on lines outside the topic's range / P11",
+   "quote": "\"endVilnaLine\": 6",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "שמע מינה אהרן ואח\"כ בניו ובבת אחת מי"
+   },
+   "problem": "The topic's text runs to 'd'akdim' on line 8. The range ends at 6 (the start line of its last segment), leaving all of line 7 and the head of line 8 outside it, although steps 04-06 and several fields rest on them and step-05 links line 7. May be a tool convention (end = start line of last segment); if so, not a finding.",
+   "fix": "endVilnaLine 8 (shared with the next topic)"
+  },
+  {
+   "id": "F15",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 claims rest on lines outside the topic's range / P11",
+   "quote": "\"endVilnaLine\": 13",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אלא שמא יבא על אשתו ותמצא"
+   },
+   "problem": "The topic's text runs to 'safek niddah' at the head of line 15. The range ends at 13, leaving all of line 14 (the reworded concern, linked by step-06 as line 14) outside it. Same possible convention as F14.",
+   "fix": "endVilnaLine 15 (shared with the next topic)"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying word without brackets",
+   "quote": "knowingly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שיבא על ספק נדה"
+   },
+   "problem": "'knowingly' is not in the line; a correct clarification but unbracketed.",
+   "fix": "that he would [knowingly] come upon a safek niddah"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn, owner-only layer: flagged for the owner",
+   "quote": "within twenty-fours after having relations ... the man who had with relations with her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר נדה מטמאה"
+   },
+   "problem": "Typos in the shown English ('twenty-fours', 'had with relations', twice).",
+   "fix": "within twenty-four hours ... the man who had relations with her"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "sugyot[0].requiresUnderstanding id yoma-005b-s02 and all conceptRefs ids: cannot be resolved from the packet",
+  "Hebrew letters against a printed Vilna, and Rashi's external citations (Niddah 14a, Megillah 20a, Pesachim 67b, verse numbers): not checkable from the page",
+  "Rashi entry 53 reads 'ואח\"כ מטמאה את בועלה' beside a marginal-note mark, which seems textually odd; the helper English follows the printed line, so not filed",
+  "segmentEn was read for agreement with the write-up only, not audited sentence by sentence against Sefaria"
+ ]
+}
