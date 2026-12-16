@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-6a-c4",
+ "daf": "6a",
+ "pageReading": "Lines 1-8 (end of the belt discussion from 5b): 1-2 the Gemara answers for the view that Aaron and his sons were girded at once: that verse teaches the High Priest's belt is not the ordinary priest's belt. 2-5 question to the view 'Aaron and then his sons' from 'vechagarta otam avnet'; answer: that verse teaches the High Priest's belt is the ordinary priest's belt. 6-7 then why both 'vayachgor oto avnet' and 'vayachgor otam'? Learn from it: Aaron and then his sons. 7-8 and can 'at once' be found? It is needed only 'de'akdim'. Rashi 1-27: High Priest's belt is kilaim (shesh = linen, techelet = wool), sons' belt unspecified, of butz on the first view, both kilaim on the second; Moses alone cannot gird five at once; not literally at once but one after another in one order with no garment between. Lines 8-15: mishna quotation 'mafrishin kohen gadol'; why do they separate? Wonder: as we said, per R. Yochanan and per Reish Lakish (Rashi: inauguration / Sinai). Line 11 the Gemara rereads: why did he separate from his house (Rashi: from his wife; the Parhedrin chamber was not sanctified). 11-13 baraita, R. Yehuda ben Beteira: lest his wife be found a doubtful niddah and he come upon her. 13-15 Gemara: are we dealing with wicked people? Rather: lest he come upon his wife and she be found a doubtful niddah (Rashi 39-43: blood on the cloth, unknown whether present at relations; bo'el niddah impure seven days, barred from the Temple on Yom Kippur). Lines 15-35: 15-18 the Sages say before Rav Chisda: this is like R. Akiva, who says a niddah renders her bo'el impure; the Rabbis say she does not. 18-21 Rav Chisda: even the Rabbis disagree with R. Akiva only in 'achar achar'; in a single 'achar' they agree (Rashi 44-54 cites the mishna in Niddah 14a: otiyom = certain impurity, 'after a time' = impure out of doubt, longer = retroactive for pure things only, R. Akiva: also her bo'el). 21-26 R. Zeira: learn from it that a bo'el niddah is not like a niddah and immerses by day; otherwise he immerses at night and the next day still needs sunset. 26-28 Rav Shimi of Nehardea: even if he is like a niddah, we separate him one hour before sunset (Rashi: eight days before Yom Kippur, the small part not counted). 28-31 objection: all who must immerse do so by day, niddah and yoledet at night; niddah yes, bo'el niddah no. 31 answer: niddah and whoever comes from an inclusion. 31-33 objection: baal keri like one who touched a sheretz, bo'el niddah like one impure from a corpse; is that not for immersion? No, for their impurity. 33-34 their impurity is written explicitly, seven days of each. 35 'ela' is the catchword / opening word of 6b; the matter is left open on this amud.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "The Sages before Rabbi Zeira say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     21
+    ],
+    "quote": "אמרוה רבנן קמיה דרב חסדא"
+   },
+   "problem": "Rabbi Zeira and Rav Chisda are exchanged through the whole topic. In the Hebrew the Sages speak before Rav Chisda (line 15) and Rav Chisda gives the 'afterward of afterward' distinction (lines 18-21: אמר להו רב חסדא); Rabbi Zeira makes the inference that a bo'el niddah is not like a niddah and immerses by day (lines 21-26: אמר ר' זירא שמע מינה), and Rav Shimi answers Rabbi Zeira. The page summary and glossary have the names right, so the screen also contradicts itself.",
+   "fix": "Swap the two names back in every listed field: Sages before Rav Chisda; Rav Chisda: the Rabbis agree in a single 'afterward'; Rabbi Zeira: learn from it that a bo'el niddah is not like a niddah and immerses by day; Rav Shimi answers Rabbi Zeira.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a bo'el niddah is impure eight days",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says a bo'el niddah is impure seven days, not eight. The wrong number is attributed to Rashi in every listed field of this topic (the glossary correctly says seven).",
+   "fix": "a bo'el niddah is impure seven days",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "הכי קאמר מביתו למה פירש"
+   },
+   "problem": "The rereading of the question ('this is what it means: why does he separate from his house?') is the anonymous Gemara. Rabbi Yehuda ben Beteira's baraita begins only afterward with 'tanya' and gives the answer, not the question.",
+   "fix": "Gemara",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for verse)",
+   "quote": "the Mishnahs 'he girded him' and 'he girded them'",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "ויחגור אותו אבנט ויחגור אותם למה לי"
+   },
+   "problem": "'He girded him' and 'he girded them' are Torah verses, not Mishnahs. No Mishnah is cited in this topic.",
+   "fix": "the verses 'he girded him' and 'he girded them'",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The same belt verses are read two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא צריכא דאקדים"
+   },
+   "problem": "The topic is purely analytical (how each view reads the belt verses about Moses dressing Aaron and his sons); its lines state no halachic ruling and the topic's own resolution says the amud does not decide between the two views. A 'halacha follows' bottom line is not on the page.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא שמא יבא על אשתו ותמצא"
+   },
+   "problem": "Nothing in the topic's lines or in Rashi on them says anything about later generations or accepted practice. The Gemara only rewords the baraita's concern.",
+   "fix": "Delete the sentence.",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (helper English must translate its own printed line) - English of two entries exchanged",
+   "quote": "because of that small amount [of time] he does not count it, and he immerses on the night that begins the eve of Yom Kippur",
+   "hebrew": {
+    "src": "r",
+    "lines": 38,
+    "quote": "אלא שמא יבא על אשתו"
+   },
+   "problem": "The English of entries 38 and 58 is exchanged. Entry 38 (Hebrew: 'Rather, lest he come upon his wife and afterward') carries the English of entry 58, and entry 58 (Hebrew: 'because of that small part he does not count it, and he immerses on the night of the eve of Yom Kippur ... All who are obligated in immersions immerse by day') carries the English of entry 38.",
+   "fix": "rashi[38].en: \"'Rather, lest he come to his wife and afterward\"; rashi[58].en: \"because of that small amount [of time] he does not count it, and he immerses on the night that begins the eve of Yom Kippur, and on the following day, the eve of Yom Kippur, he has his sunset. 'All who are obligated in immersions, their immersion is by day' -\"",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7",
+   "quote": "uncertainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "מספק ולא פליגי עם"
+   },
+   "problem": "Rashi says 'tme'im misafek' (entry 52 ends 'teme'im', entry 53 opens 'misafek'): they are impure out of doubt, and that is why the Rabbis do not disagree with Rabbi Akiva there. 'Uncertainly pure' reverses it (entry 49 has it right: 'uncertainly impure').",
+   "fix": "uncertainly impure, and they do not disagree with Rabbi Akiva; ...",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7",
+   "quote": "'like the days of her niddah impurity she shall be pure'",
+   "hebrew": {
+    "src": "r",
+    "lines": 60,
+    "quote": "כימי נדת דוותה תטמא"
+   },
+   "problem": "The verse Rashi quotes ends 'titma', she shall be impure. The English says 'she shall be pure', the opposite.",
+   "fix": "'like the days of her niddah impurity she shall be impure' (ibid. 12)",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "of the High Priest - this is not the ordinary priest's belt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גדול לא זהו אבנטו של כהן הדיוט"
+   },
+   "problem": "Entry 7's English already ends 'the High Priest's belt'; entry 8 repeats 'of the High Priest', so the two lines read with a doubled phrase. Meaning is unaffected.",
+   "fix": "rashi[7].en: '... that the belt of the High' / rashi[8].en: 'Priest is not the ordinary priest's belt,' (or drop the repeated words in entry 8)",
+   "id": "F10"
+  },
+  {
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-006a-l30].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 coordinate point; owner-only layer, flag only",
+   "doubt": true,
+   "quote": "startVilnaLine 30",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "לא נדה וכל דאתי מרבוייא"
+   },
+   "problem": "Segment l30 (nidda vechol de'atei meribuya) is given as starting on Vilna line 30 with a line break after its first word, but on the printed page all of its words stand on line 31, after the word 'lo' that ends the previous segment. Owner-only layer; flagged, not a write-up error. The source link on sugyot[2].argumentFlow[6] already gives line 31.",
+   "fix": "Segment l30 starts on Vilna line 31, with no internal break.",
+   "id": "F11"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 349,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-005b-s02 and conceptRefs ids: cannot be resolved from the packet.",
+  "Hebrew letters against a printed Vilna, and Rashi's outside citations (Niddah 14a, Megillah 20a, Pesachim 67b, verse chapters): not checkable from the packet.",
+  "Sefaria English (enShown) was read for agreement with the Hebrew and the write-up but its editorial expansions were not audited in detail (owner-only layer).",
+  "Rashi entry 53 translates a printed reading with a marginal emendation mark; the emendation itself is not in the packet."
+ ]
+}
