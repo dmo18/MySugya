@@ -62,6 +62,16 @@ when:
                line id's Vilna interval (containment, never equality), and
                sourceType is one of LEGAL_SOURCE_TYPES
 
+One printed row lies outside that half-open interval and is still the line
+id's own: when a segment's last printed row is also the row on which the
+next segment starts, the segment's closing words stand on that shared row.
+The built learning_data.js carries each segment's Hebrew with its printed
+line breaks, so the segment's own last printed row is known
+(start + rows - 1). A ref naming that row is accepted, and only that row:
+any row past the segment's own printed rows is still a conflict. When the
+built bundle is absent the printed rows are unknown and only the half-open
+interval is accepted.
+
 Line ids are derived here with the same rule build_learning_data.py uses
 (zero-padded daf, zero-padded Vilna line, letter suffix when one Vilna line
 carries more than one segment), so this runs offline against the enrichment
@@ -172,6 +182,32 @@ def build_global_anchors(paths):
     return global_anchors
 
 
+BUILT_LINE_RE = re.compile(
+    r'\{ id: "(yoma-\d{3}[ab]-l\d{2}[a-z]?)", kind: "[^"]*", he: "((?:[^"\\]|\\.)*)"')
+
+
+def load_printed_rows(bundle=None):
+    """Return {lineId: number of printed rows} read from the built
+    learning_data.js, where each segment's Hebrew carries one line break
+    per printed line break. Empty when the bundle is absent, which leaves
+    only the half-open interval rule in force."""
+    bundle = bundle or (ROOT / "learning_data.js")
+    if not bundle.exists():
+        return {}
+    text = bundle.read_text(encoding="utf-8")
+    return {m.group(1): m.group(2).count("\\n") + 1 for m in BUILT_LINE_RE.finditer(text)}
+
+
+def own_last_row(anchor, printed_rows):
+    """The last printed row of this line id's own text, or None when it is
+    unknown. Never past the row on which the next segment starts: a
+    segment cannot own a row beyond the one it shares with its successor."""
+    n = (printed_rows or {}).get(anchor["id"])
+    if not n:
+        return None
+    return min(anchor["start"] + n - 1, anchor["end"])
+
+
 def build_anchor_table(lines):
     """Attach each line id's half-open Vilna interval [start, end).
 
@@ -199,7 +235,7 @@ def load_daf(path):
     return daf, sugyot
 
 
-def classify_daf(daf, sugyot, global_anchors=None):
+def classify_daf(daf, sugyot, global_anchors=None, printed_rows=None):
     """Classify every sourceRefs element on one daf.
 
     global_anchors is {daf: anchor_table} for every daf in the corpus,
@@ -209,6 +245,11 @@ def classify_daf(daf, sugyot, global_anchors=None):
     (this daf only) when not supplied, which is enough for tests that
     exercise one daf in isolation and correctly reports any crossDaf ref
     in that data as unresolvable, since no other daf's data was supplied.
+
+    printed_rows is {lineId: printed row count} from load_printed_rows().
+    With it, a same-daf object ref may also name the segment's own last
+    printed row when that row is shared with the next segment. Without it
+    only the half-open interval is accepted.
 
     Returns (counts:Counter, findings:list). Each finding is a dict with a
     'class' key; see CLASSES below for the vocabulary.
@@ -343,7 +384,8 @@ def classify_daf(daf, sugyot, global_anchors=None):
 
                 if vilna is None:
                     add("OBJECT_NO_VILNALINE", sugya, step, ref)
-                elif anchor["start"] <= vilna < anchor["end"]:
+                elif (anchor["start"] <= vilna < anchor["end"]
+                      or vilna == anchor["end"] == own_last_row(anchor, printed_rows)):
                     if ref.get("sourceType") not in LEGAL_SOURCE_TYPES:
                         add("OBJECT_SOURCETYPE_INVALID", sugya, step, ref,
                             legalValues=sorted(LEGAL_SOURCE_TYPES))
@@ -382,11 +424,12 @@ JUDGMENT_CLASSES = ["OBJECT_DANGLING_AMBIGUOUS", "OBJECT_COORDINATE_CONFLICT"]
 
 def run(paths):
     global_anchors = build_global_anchors(paths)
+    printed_rows = load_printed_rows()
     counts = Counter()
     findings = []
     for path in paths:
         daf, sugyot = load_daf(path)
-        c, f = classify_daf(daf, sugyot, global_anchors)
+        c, f = classify_daf(daf, sugyot, global_anchors, printed_rows)
         counts.update(c)
         findings.extend(f)
     return counts, findings

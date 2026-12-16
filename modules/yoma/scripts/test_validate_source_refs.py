@@ -137,6 +137,37 @@ c, _ = classes([sugya("s1", "10a", base,
                       [[{"sourceType": "gemara", "lineId": "yoma-010a-l04"}]])])
 check("object ref without vilnaLine", c["OBJECT_NO_VILNALINE"] == 1, str(dict(c)))
 
+# A segment's own last printed row, shared with the next segment. base is
+# lines at 1, 4, 9: with three printed rows l01 ends on row 3 (not shared),
+# with four it ends on row 4, the row l04 starts on.
+def with_rows(rows, line_id, vl):
+    c, _ = vsr.classify_daf("10a", [sugya("s1", "10a", base, [[oref(line_id, vl)]])],
+                            printed_rows=rows)
+    return c
+
+check("shared last row of the named segment is accepted when its rows reach it",
+      with_rows({"yoma-010a-l01": 4}, "yoma-010a-l01", 4)["OK"] == 1)
+check("the same row is refused when the segment ends before it",
+      with_rows({"yoma-010a-l01": 3}, "yoma-010a-l01", 4)["OBJECT_COORDINATE_CONFLICT"] == 1)
+check("the same row is refused when the printed rows are unknown",
+      with_rows({}, "yoma-010a-l01", 4)["OBJECT_COORDINATE_CONFLICT"] == 1 and
+      classes([sugya("s1", "10a", base, [[oref("yoma-010a-l01", 4)]])])[0]
+      ["OBJECT_COORDINATE_CONFLICT"] == 1)
+check("a row past the shared row is refused even if the row count claims it",
+      with_rows({"yoma-010a-l01": 9}, "yoma-010a-l01", 5)["OBJECT_COORDINATE_CONFLICT"] == 1 and
+      with_rows({"yoma-010a-l01": 9}, "yoma-010a-l01", 9)["OBJECT_COORDINATE_CONFLICT"] == 1)
+check("a row before the named segment is still refused",
+      with_rows({"yoma-010a-l04": 6}, "yoma-010a-l04", 3)["OBJECT_COORDINATE_CONFLICT"] == 1)
+check("rows inside the half-open interval are unaffected",
+      with_rows({"yoma-010a-l01": 4}, "yoma-010a-l01", 2)["OK"] == 1)
+
+rows_table = vsr.load_printed_rows()
+built_ids = __import__("re").findall(r'\{ id: "(yoma-\d{3}[ab]-l\d{2}[a-z]?)"',
+                                     (vsr.ROOT / "learning_data.js").read_text(encoding="utf-8"))
+check("printed rows are read for every built line id",
+      len(built_ids) > 0 and set(built_ids) == set(rows_table) and len(built_ids) == len(rows_table),
+      f"{len(built_ids)} ids, {len(rows_table)} with rows")
+
 c, f = classes([sugya("s1", "10a", base, [[oref("yoma-010a-l04", 4, sourceType="talmud")]])])
 check("sourceType outside the legal set is flagged even with sound geometry",
       c["OBJECT_SOURCETYPE_INVALID"] == 1 and f[0]["legalValues"] == ["gemara", "mishnah", "unknown"],
