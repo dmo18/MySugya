@@ -299,14 +299,22 @@ def test_live_smoke() -> None:
 
 def test_review_bound_to_page() -> None:
     """Re-review 2026-12-11: a review counts for the final page only if its
-    packet was built from exactly that page. 8b's record, read without its
-    withdrawal, counts a review whose packet came from another version."""
+    packet was built from exactly that page. 8b's first record counted a
+    review whose packet came from another version and was withdrawn for it.
+    That record is kept beside the evidence; its review row, added to the
+    current record of the same page, must be refused."""
     import json as _json
     p = mc.assurance_dir("yoma") / "8b.json"
+    old_p = mc.evidence_dir("yoma", "8b") / "record-withdrawn-2026-12-11.json"
     if not p.exists():
         return
     rec = _json.loads(p.read_text(encoding="utf-8"))
     rec.pop("withdrawn", None)
+    if old_p.exists():
+        old = _json.loads(old_p.read_text(encoding="utf-8"))
+        check(old["candidateFingerprint"] == rec["candidateFingerprint"], "the withdrawn 8b record describes the same page as the current one")
+        have = {r["reviewId"] for r in rec["reviews"]}
+        rec["reviews"] = rec["reviews"] + [r for r in old["reviews"] if r["reviewId"] == "mc1-8b-c1" and r["reviewId"] not in have]
     state, problems = mc.validate_record("yoma", rec)
     check(state == "INVALID" and any("different page" in x for x in problems),
           "a review whose packet was built from another version of the page is refused")
