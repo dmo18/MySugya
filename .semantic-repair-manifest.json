@@ -2,12 +2,13 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "7b",
+  "daf": "6a",
   "sugyaIds": [
-    "yoma-007b-s01",
-    "yoma-007b-s02"
+    "yoma-006a-s01",
+    "yoma-006a-s02",
+    "yoma-006a-s03"
   ],
-  "firstReviewId": "mc1-7b-c3",
+  "firstReviewId": "mc1-6a-c4",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
@@ -19,10 +20,11 @@
     "authorization": "ownerApprovedSegmentPlacement",
     "approval": "Owner approved on a decision card on 2026-12-16 16:21 UTC (Allow the guard change): fix the two line labels on 6a and 7b and re-measure both pages. The printed line was confirmed on a typeset Vilna-layout page (daf-yomi.com page PDF) and agrees with the stored printed line list.",
     "changes": [
-      "Segment Yoma.7b.2 (R. Yehuda omer) is renumbered from printed line 4 to line 5 and the display break after its first word is removed: line 4 ends with 'divrei Rabbi Shimon' and line 5 opens with this segment"
+      "Segment Yoma.6a.13 (niddah vechol de'atei meribuya) is renumbered from printed line 30 to line 31 and the display break after its first word is removed: all of its words stand on line 31, after the word 'lo' that ends the previous segment"
     ],
     "lineIdRenames": {
-      "yoma-007b-l04": "yoma-007b-l05"
+      "yoma-006a-l30": "yoma-006a-l31a",
+      "yoma-006a-l31": "yoma-006a-l31b"
     }
   }
 }

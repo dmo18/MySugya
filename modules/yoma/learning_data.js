@@ -13085,10 +13085,10 @@ const DAF_CONTENT = {
           { id: "yoma-006a-l28", kind: "gemara", he: "מֵיתִיבִי: כׇּל\nחַיָּיבֵי טְבִילוֹת טְבִילָתָן בַּיּוֹם, נִדָּה וְיוֹלֶדֶת\nטְבִילָתָן בַּלַּיְלָה. נִדָּה אִין, בּוֹעֵל נִדָּה\nלָא!",
             vilna_line: 28, en: "The Gemara <b>raises an objection</b> to the opinion that one who is impure because he had relations with a menstruating woman immerses at night: With regard to <b>all</b> those <b>obligated in immersions, their immersion is during the day.</b> The exceptions are <b>a menstruating woman and a woman after childbirth, whose immersion is at night.</b> It can be learned by inference: With regard to <b>a menstruating woman, yes,</b> she immerses at night; with regard to one who is impure because <b>he had relations with a menstruating woman, no,</b> he does not immerse at night.", en_lit: "raises an objection all obligated in immersions, their immersion is during the day. a menstruating woman and a woman after childbirth, whose immersion is at night. a menstruating woman, yes, he had relations with a menstruating woman, no,",
             sefaria_ref: "Yoma.6a.12", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-006a-l30", kind: "gemara", he: "נִדָּה\nוְכׇל דְּאָתֵי מֵרִבּוּיָיא.",
-            vilna_line: 30, en: "The Gemara rejects that proof because the term <b>menstruating woman</b> in that <i>baraita</i> includes the woman <b>and everyone whose inclusion</b> in the impurity <b>is derived</b> from her status. The understanding is that a man who has relations with a menstruating woman assumes her impurity, and therefore his immersion would be identical to hers.", en_lit: "menstruating woman and everyone whose inclusion is derived",
+          { id: "yoma-006a-l31a", kind: "gemara", he: "נִדָּה וְכׇל דְּאָתֵי מֵרִבּוּיָיא.",
+            vilna_line: 31, en: "The Gemara rejects that proof because the term <b>menstruating woman</b> in that <i>baraita</i> includes the woman <b>and everyone whose inclusion</b> in the impurity <b>is derived</b> from her status. The understanding is that a man who has relations with a menstruating woman assumes her impurity, and therefore his immersion would be identical to hers.", en_lit: "menstruating woman and everyone whose inclusion is derived",
             sefaria_ref: "Yoma.6a.13", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-006a-l31", kind: "gemara", he: "מֵיתִיבִי:\nבַּעַל קֶרִי כְּמַגַּע שֶׁרֶץ, בּוֹעֵל נִדָּה כִּטְמֵא\nמֵת. מַאי לָאו לִטְבִילָה? לֹא, לְטוּמְאָתָן.",
+          { id: "yoma-006a-l31b", kind: "gemara", he: "מֵיתִיבִי:\nבַּעַל קֶרִי כְּמַגַּע שֶׁרֶץ, בּוֹעֵל נִדָּה כִּטְמֵא\nמֵת. מַאי לָאו לִטְבִילָה? לֹא, לְטוּמְאָתָן.",
             vilna_line: 31, en: "The Gemara <b>raises</b> another <b>objection:</b> The halakhic status of <b>one</b> who is ritually impure due to <b>a seminal emission</b> is <b>like</b> that of one who came into <b>contact with a creeping animal,</b> whereas the legal status of <b>one</b> who is ritually impure because he <b>had relations with a menstruating woman is like</b> that of one who became <b>impure</b> with ritual impurity imparted by <b>a corpse.</b> The Gemara asks: <b>What,</b> does the <i>baraita</i> <b>not</b> mean that one who had relations with a menstruating woman is like one impure with impurity imparted by a corpse in terms of <b>immersion,</b> which he may perform during the day? The Gemara rejects that conclusion. <b>No,</b> the <i>baraita</i> is merely comparing the duration of <b>their impurity.</b> One who experiences a seminal emission is impure for one day, like one who came into contact with a creeping animal; one who has relations with a menstruating woman is impure for seven days, like one impure with impurity imparted by a corpse.", en_lit: "raises objection: one a seminal emission like contact with a creeping animal, one had relations with a menstruating woman is like impure a corpse. What, not immersion, No, their impurity.",
             sefaria_ref: "Yoma.6a.14", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-006a-l33", kind: "gemara", he: "טוּמְאָתָן?! בְּהֶדְיָא כְּתִיב בְּהוּ.\nהַאי טוּמְאַת שִׁבְעָה כְּתִיב בֵּיהּ, וְהַאי טוּמְאַת שִׁבְעָה כְּתִיב בֵּיהּ,",
@@ -13198,7 +13198,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l30",
+                lineId: "yoma-006a-l31a",
                 vilnaLine: 31,
                 note: "Answer to the first baraita (Sefaria Yoma.6a.13)"
               }
@@ -13213,7 +13213,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l31",
+                lineId: "yoma-006a-l31b",
                 vilnaLine: 31,
                 note: "Second baraita objection"
               }
@@ -13228,7 +13228,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-006a-l31",
+                lineId: "yoma-006a-l31b",
                 vilnaLine: 33,
                 note: "Answer to the second baraita (Sefaria Yoma.6a.14, same segment as step-08)"
               }
@@ -14212,7 +14212,7 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "yoma-006a-l28",
-          "yoma-006a-l31"
+          "yoma-006a-l31b"
         ]
       },
       {
@@ -14226,7 +14226,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-006a-l31"
+          "yoma-006a-l31b"
         ]
       },
       {
@@ -14240,7 +14240,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-006a-l31",
+          "yoma-006a-l31b",
           "yoma-006a-l33"
         ]
       },
