@@ -16929,7 +16929,7 @@ const DAF_CONTENT = {
         daf: "7b",
         vilnaLine: 17,
         he: "אהרן את עון הקדשים (שמות כח) :",
-        en: "'the iniquity of the holy things' (Exodus 28:38).",
+        en: "'the iniquity of the holy things' (Exodus 28).",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
