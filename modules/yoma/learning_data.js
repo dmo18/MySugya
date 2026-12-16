@@ -16299,8 +16299,8 @@ const DAF_CONTENT = {
           { id: "yoma-007b-l01", kind: "gemara", he: "הָא אֵינוֹ נוֹשֵׂא אֶלָּא עֲוֹן טוּמְאָה שֶׁהוּתְּרָה\nמִכְּלָלָהּ בְּצִיבּוּר. וְקַשְׁיָא לְרַב שֵׁשֶׁת! תַּנָּאֵי\nהִיא. דְּתַנְיָא: צִיץ, בֵּין שֶׁיֶּשְׁנוֹ עַל מִצְחוֹ בֵּין\nשֶׁאֵינוֹ עַל מִצְחוֹ — מְרַצֶּה, דִּבְרֵי רַבִּי שִׁמְעוֹן.",
             vilna_line: 1, en: "Apparently, the frontplate <b>gains forgiveness only</b> for <b>the sin of impurity, which was exempted from its general</b> prohibition <b>in</b> cases involving <b>the public.</b> This poses <b>a difficulty to</b> the opinion of <b>Rav Sheshet,</b> who said that the prohibition of impurity is overridden in cases involving the public, as the <i>baraita</i> clearly states that impurity is permitted. The Gemara responds: According to Rav Sheshet, the question of whether the prohibition of impurity is permitted or overridden in cases involving the public <b>is</b> the subject of <b>a dispute between <i>tanna'im</i>, as it was taught</b> in a <i>baraita</i>: <b>The frontplate effects acceptance whether it is on</b> the High Priest's <b>forehead or whether it is not on</b> the High Priest's <b>forehead</b> when the offering becomes impure. This is <b>the statement of Rabbi Shimon.</b>", en_lit: "gains forgiveness only the sin of impurity, which was exempted from its general in the public. a difficulty to Rav Sheshet, is a dispute between tanna’im, as it was taught The frontplate effects acceptance whether it is on forehead or whether it is not on forehead the statement of Rabbi Shimon.",
             sefaria_ref: "Yoma.7b.1", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-007b-l04", kind: "gemara", he: "רַבִּי\nיְהוּדָה אוֹמֵר: עוֹדֵהוּ עַל מִצְחוֹ — מְרַצֶּה.\nאֵין עוֹדֵהוּ עַל מִצְחוֹ — אֵינוֹ מְרַצֶּה. אָמַר לוֹ\nרַבִּי שִׁמְעוֹן: כֹּהֵן גָּדוֹל בְּיוֹם הַכִּפּוּרִים יוֹכִיחַ, שֶׁאֵין עוֹדֵהוּ\nעַל מִצְחוֹ, וּמְרַצֶּה!",
-            vilna_line: 4, en: "<b>Rabbi Yehuda says: As long as it is on his forehead it effects acceptance;</b> if <b>it is no longer on his forehead it does not effect acceptance. Rabbi Shimon said to</b> Rabbi Yehuda: <b>The</b> case of the <b>High Priest on Yom Kippur</b> can <b>prove</b> that your statement is incorrect, <b>as</b> on Yom Kippur when the High priest wears only four linen garments the frontplate is <b>no longer on his forehead, and</b> it still <b>effects acceptance.</b>", en_lit: "Rabbi Yehuda says: As long as it is on his forehead it effects acceptance; it is no longer on his forehead it does not effect acceptance. Rabbi Shimon said to The High Priest on Yom Kippur prove as no longer on his forehead, and effects acceptance.",
+          { id: "yoma-007b-l05", kind: "gemara", he: "רַבִּי יְהוּדָה אוֹמֵר: עוֹדֵהוּ עַל מִצְחוֹ — מְרַצֶּה.\nאֵין עוֹדֵהוּ עַל מִצְחוֹ — אֵינוֹ מְרַצֶּה. אָמַר לוֹ\nרַבִּי שִׁמְעוֹן: כֹּהֵן גָּדוֹל בְּיוֹם הַכִּפּוּרִים יוֹכִיחַ, שֶׁאֵין עוֹדֵהוּ\nעַל מִצְחוֹ, וּמְרַצֶּה!",
+            vilna_line: 5, en: "<b>Rabbi Yehuda says: As long as it is on his forehead it effects acceptance;</b> if <b>it is no longer on his forehead it does not effect acceptance. Rabbi Shimon said to</b> Rabbi Yehuda: <b>The</b> case of the <b>High Priest on Yom Kippur</b> can <b>prove</b> that your statement is incorrect, <b>as</b> on Yom Kippur when the High priest wears only four linen garments the frontplate is <b>no longer on his forehead, and</b> it still <b>effects acceptance.</b>", en_lit: "Rabbi Yehuda says: As long as it is on his forehead it effects acceptance; it is no longer on his forehead it does not effect acceptance. Rabbi Shimon said to The High Priest on Yom Kippur prove as no longer on his forehead, and effects acceptance.",
             sefaria_ref: "Yoma.7b.2", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-007b-l08", kind: "gemara", he: "אָמַר לוֹ רַבִּי יְהוּדָה: הַנַּח\nלְכֹהֵן גָּדוֹל בְּיוֹם הַכִּפּוּרִים, שֶׁטּוּמְאָה הוּתְּרָה לוֹ\nבְּצִיבּוּר. מִכְּלָל דְּרַבִּי שִׁמְעוֹן סָבַר טוּמְאָה דְּחוּיָה\nהִיא בְּצִיבּוּר.",
             vilna_line: 8, en: "<b>Rabbi Yehuda said to him: Leave</b> the case of <b>the High Priest on Yom Kippur, as</b> the atonement of the frontplate is unnecessary because the prohibition of performing the Temple service in <b>impurity is permitted in</b> cases involving <b>the public.</b> Learn <b>by inference</b> that <b>Rabbi Shimon holds that impurity is overridden in</b> cases involving <b>the public,</b> and that is why the atonement of the frontplate is necessary. The dispute between Rav Sheshet and Rav Naḥman is based on a tannaitic dispute, and the <i>baraita</i> cited above is in accordance with the opinion of Rabbi Yehuda.", en_lit: "Rabbi Yehuda said to him: Leave the High Priest on Yom Kippur, as impurity is permitted in the public. by inference Rabbi Shimon holds that impurity is overridden in the public,",
@@ -16343,7 +16343,7 @@ const DAF_CONTENT = {
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-007b-l04",
+                lineId: "yoma-007b-l05",
                 vilnaLine: 5,
                 note: "R. Yehuda's position in the baraita"
               }
@@ -16358,7 +16358,7 @@ const DAF_CONTENT = {
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-007b-l04",
+                lineId: "yoma-007b-l05",
                 vilnaLine: 7,
                 note: "R. Shimon's proof from the Kohen Gadol on Yom Kippur"
               }
@@ -16806,7 +16806,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-007b-l04"
+          "yoma-007b-l05"
         ]
       },
       {
@@ -16820,7 +16820,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-007b-l04"
+          "yoma-007b-l05"
         ]
       },
       {
@@ -16834,7 +16834,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-007b-l04",
+          "yoma-007b-l05",
           "yoma-007b-l08"
         ]
       },

@@ -15,12 +15,6 @@
   },
   {
    "kind": "label",
-   "key": "yoma-007b-l04",
-   "finding": "7b: yoma-007b-l04 is labelled line 4 but its first word is on printed line 5",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
-   "kind": "label",
    "key": "yoma-011b-l41b",
    "finding": "11b: yoma-011b-l41b is labelled line 41 but its first word is on printed line 42",
    "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
@@ -1055,12 +1049,6 @@
    "kind": "break",
    "key": "yoma-006a-l30",
    "finding": "6a: yoma-006a-l30 line breaks differ from the print: remove break after נדה, before וכל (printed line 31 starts there)",
-   "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
-  },
-  {
-   "kind": "break",
-   "key": "yoma-007b-l04",
-   "finding": "7b: yoma-007b-l04 line breaks differ from the print: remove break after רבי, before יהודה (printed line 5 starts there)",
    "reason": "Same defect as this segment's listed label finding: the segment is labelled one printed line off, so its internal breaks sit one printed line off too. Fixed together with the label."
   },
   {
