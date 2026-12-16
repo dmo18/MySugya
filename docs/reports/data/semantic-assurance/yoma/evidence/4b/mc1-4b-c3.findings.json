@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-4b-c3",
+ "contextId": "isolated-agent-folder-mc1-4b-c3",
+ "daf": "4b",
+ "pageReading": "Lines 1-3: end of R. Akiva's statement in the baraita begun on 4a: 'the cloud covered it' = the mountain; 'He called to Moses' while Moses and all Israel stood, the verse coming only to honor Moses. Lines 3-5: R. Natan: the verse came only to purge the food and drink in his innards, to make him like the ministering angels. Lines 5-8: R. Matya ben Charash: only to put awe on him so the Torah be given in awe, dread and trembling, citing 'serve the Lord in fear and rejoice in trembling'. Lines 9-10: Gemara asks what 'rejoice in trembling' means; Rav Adda bar Mattana in the name of Rav: where there is joy there shall be trembling. Rashi: cloud not on Moses since he went up and down those six days; R. Natan and R. Matya both hold like R. Yosi HaGalili that the separation was for Moses; place of joy = giving of the Torah of the tablets (Ps. 19). Lines 10-16: Gemara: on what do R. Yosi HaGalili and R. Akiva disagree? On the dispute of the tannaim in a baraita: first tanna, Torah given on the sixth of the month; R. Yosi, on the seventh. Sixth view: given on the sixth, went up on the seventh; seventh view: given and went up on the seventh. Lines 16-21: R. Yosi HaGalili holds like the first tanna, so the six days of cloud (covering Moses) were after the Ten Commandments and the seventh-day call was to receive the rest of the Torah; otherwise they had already received them on the sixth and the cloud had left. Lines 21-25: R. Akiva holds like R. Yosi (seventh). Granted for R. Akiva: 24 of Sivan + 16 of Tammuz = 40 days on the mountain, on 17 Tammuz he came down and broke the tablets. Lines 25-27: for R. Yosi HaGalili, 6 of separation + 40 gives 23 Tammuz; Gemara answers for him that the forty include the six. Lines 27-29: 'The Master said: Moses and all Israel standing' supports R. Elazar, who said the same. Lines 29-31: objection (meitivei): 'a voice to him / unto him', Moses heard and all Israel did not; two alternative answers: Sinai vs Tent of Meeting, or calling vs speaking. Lines 31-34: R. Zerika raised a contradiction before R. Elazar (some say R. Zerika said R. Elazar raised it): Moses could not come into the Tent because the cloud dwelt on it, yet Moses came into the cloud; teaches the Holy One took hold of Moses and brought him in the cloud. Lines 34-36: school of R. Yishmael: 'betokh' here and at the sea; as there a path, so here a path. Lines 36-39: 'He called... and spoke': calling before speaking, etiquette; supports R. Chanina. Lines 39-41: 'lemor': R. (Musya grandson of R. Masya in the name of R. Musya) Rabba: one told something is under 'do not say' until told 'go, say'; Rashi: lo emor. Lines 41-44: by inference both (Reish Lakish and R. Yochanan, per Rashi referring back to Reish Lakish's 'if just as the inauguration...' which R. Yochanan conceded) hold that in the inauguration everything written is indispensable; as it was stated, R. Yochanan and R. Chanina: one says everything written is indispensable, one says only what is indispensable for generations. Lines 44-46: conclude that R. Yochanan is the one who says everything is indispensable, since R. Shimon ben Lakish said it to him and he answered nothing; concluded. Line 46: what is the difference between them? Line 47: catchword 'amar'; question left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Natan",
+   "problem": "Step 1 (the cloud covered the mountain; the call was to give Moses honor) is the end of R. Akiva's statement carried over from 4a; R. Natan only begins speaking at the end of line 3 with a different view. The step's own label says R. Akiva.",
+   "fix": "R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "רבי נתן אומר לא בא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah came only to give honor to Moses",
+   "problem": "The Hebrew says the verse (ha-katuv) came only to give honor to Moses. No Mishnah is involved; this is a baraita speaking about a verse.",
+   "fix": "the verse came only to give honor to Moses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ולא בא הכתוב אלא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "follow the three sides of a baraita's dispute",
+   "problem": "The baraita has two sides only: the first tanna (the sixth) and R. Yosi (the seventh). R. Yosi HaGalili and R. Akiva each follow one of the two.",
+   "fix": "follow the two sides of a baraita's dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "רבי יוסי אומר בשבעה בו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita, then Gemara",
+   "problem": "The answer 'R. Yosi HaGalili can say to you' is in Aramaic and is the Gemara's own answer on his behalf; no baraita is quoted in this step (the other steps of this exchange are credited to the Gemara).",
+   "fix": "Gemara (answering on behalf of R. Yosi HaGalili)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר לך ר' יוסי הגלילי ארבעין דהר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: For R. Akiva, 24 days of Sivan and 16 of Tammuz complete the forty days on the mountain",
+   "problem": "The topic is purely analytical/aggadic calendar reckoning; the lines state no halachic ruling and decide nothing between R. Akiva and R. Yosi HaGalili. A bottom line may hold only a ruling the lines state in so many words.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר לך ר' יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later ruling; the sentence adds content from beyond the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שהוא בבל יאמר עד שיאמר לו לך אמור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.reasoningPattern.notes",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through the topic)",
+   "quote": "A dispute is cited between R. Yochanan and Reish Lakish ... since R. Chanina said to him",
+   "problem": "Throughout topic 4 the names R. Chanina and Reish Lakish are exchanged. The Hebrew dispute on the inauguration is between R. Yochanan and R. Chanina (line 42), and the unanswered challenge to R. Yochanan was said by R. Shimon ben Lakish (line 45: מדקאמר ליה ר' שמעון בן לקיש לר' יוחנן; Rashi 56: מדאמר ליה ריש לקיש לר' יוחנן; Rashi 59-60: פלוגתא דרבי יוחנן ורבי חנינא). 'Both of them' are R. Yochanan and Reish Lakish. The page summary, the glossary and the topic's own sourceRef notes have it the right way round, so the screen also contradicts itself.",
+   "fix": "In every listed field read 'R. Chanina' where it says 'Reish Lakish' and 'Reish Lakish' where it says 'R. Chanina': the dispute is R. Yochanan / R. Chanina; the challenge is Reish Lakish's; the remaining view is R. Chanina's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ר' יוחנן ורבי חנינא חד אמר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "of the Torah of the tablets, as it is written (Psalms 19):",
+   "problem": "The helper English of entries 15 and 19 is exchanged. Entry 15 (דפרישה למשה ולהבדילו מבני) carries the English of entry 19 (תורה של לוחות דכתיב (תהלים יט)) and the reverse.",
+   "fix": "rashi[15].en: 'that the separation was for Moses, and to set him apart from'; rashi[19].en: 'of the Torah of the tablets, as it is written (Psalms 19):'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דפרישה למשה ולהבדילו מבני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged)",
+   "quote": "etc., and he conceded to him; it follows that both of them, etc.",
+   "problem": "The helper English of entries 49 and 58 is exchanged. Entry 49 (נשמע לישראל דהאי קרא דוישמע את) carries the English of entry 58 (וכו' ואודי ליה מכלל דתרוייהו כו') and the reverse.",
+   "fix": "rashi[49].en: 'heard by Israel; for this verse of \"and he heard'; rashi[58].en: 'etc., and he conceded to him; it follows that both of them, etc.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "נשמע לישראל דהאי קרא דוישמע את"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "all that is written concerning them is dispensable",
+   "problem": "Me'akkeva means it invalidates, i.e. indispensable. The English says the opposite.",
+   "fix": "...that Rabbi Yochanan is the one who says that all that is written concerning them is indispensable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כל הכתוב בהן מעכבא בהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S3",
+   "rule": "P12 unshown boundary entry (P1 wording)",
+   "quote": "Rashi's comment continues on 5a, where the lemma is completed as 'Something that does not invalidate for future generations.'",
+   "problem": "Entry 61 is only the catchword 'דבר' and has no links (boundary entry, drawn nowhere). Its English says the comment is cut mid-word and states what follows on 5a, although entry 60 ends with a closing colon. Under P12 this is S3.",
+   "fix": "'Something' [catchword: the first word of the next amud's Rashi]."
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[2].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "'It is concluded', just before the question",
+   "problem": "The closing word תסתיים stands on Vilna line 46 but belongs to segment yoma-004b-l44; the link names segment l46 (the question that begins later on that line). Right Vilna line, neighbouring segment.",
+   "fix": "Point to lineId yoma-004b-l44 with vilnaLine 46 if the checker allows it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 415,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids that point to other amudim (3b, 4a) could not be checked from the packet.",
+  "Segment English (Sefaria) and layout were read against the Hebrew but are owner-only layers; nothing flagged.",
+  "Hebrew letters were not compared with a printed Vilna.",
+  "Whether rashi[61] is on the boundary authorization list could not be checked; assumed from its empty links."
+ ]
+}

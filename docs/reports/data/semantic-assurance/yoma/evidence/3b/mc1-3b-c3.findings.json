@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-3b-c3",
+ "daf": "3b",
+ "pageReading": "L1-2: the Gemara finishes the sentence from 3a (aseh lecha = from your own) and asks: for the one who holds 'from the community', what is there to say? L2-7: baraita. R. Yoshiya: kach lecha and aseh lecha = from your own, veyikchu eilecha = communal. R. Yonatan: both kach lecha and veyikchu eilecha are communal; kach lecha = as it were, I want yours more than theirs. L7-12: Abba Chanan in the name of R. Elazar: two verses, 'make for yourself an ark of wood' and 'they shall make an ark of acacia wood'; one when Israel do God's will, one when they do not (Rashi: then the work is called by their name). L12-16: the Gemara's answer (Rashi: tirutza): they differ only on takings and makings in general (take spices; make two silver trumpets); here the verses specify 'from your own'. L16-20: inauguration: Israel told 'take a goat', Aaron 'take for yourself a calf', why needed? so kach lecha = from your own (Rashi: the verse changed its wording). L20-25: Yom Kippur: bull for Aaron, two goats from the congregation, 'the bull of the sin-offering which is his' = from his own. L25-28: Rav Ashi: bull for sin-offering and ram for burnt-offering from the same pair, excluding Rosh Hashana and Atzeret where both are burnt-offerings. L28-30: Ravina: service by the High Priest from service by the High Priest, excluding all the difficulties. L30-35: some say Ravina said first service from first service; what is first? if first by the High Priest that is the first version; rather first service in a place (Rashi: innermost place on the first Yom Kippur, outer altar on the eighth day; Moses in a white robe does not count). L35-40: Rav Dimi: R. Yochanan taught one (la'asot lechaper = Yom Kippur), R. Yehoshua ben Levi two (la'asot = heifer, lechaper = Yom Kippur). L40-41: challenge from the mishna's seven days before the heifer; answer: a mere added stringency (Rashi: because of the leniency of deliberately making the burning priest impure). L41-45: challenge from R. Minyomi bar Chilkiya / R. Machseya bar Idi / R. Yochanan teaching two; answer: that is his teacher's, Ravin: R. Yochanan in the name of R. Yishmael. L45-47: Reish Lakish to R. Yochanan: if from the inauguration, all that is written there is indispensable, so here too. L47-50: and if you say so, the mishna says 'they prepare another priest', not 'they separate'; and prepare cannot mean separate or one verb would be used for both. L50-53: R. Yochanan: and you, from where? Reish Lakish: from Sinai, cloud six days, called on the seventh; binyan av: whoever enters the camp of the Shechinah needs six days of separation. L53-54: but we learned seven; the mishna is R. Yehuda ben Beteira who is concerned for the impurity of ... (cut off; L54 is the catchword).",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ark verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כתוב אחד אומר ועשית לך ארון"
+   },
+   "problem": "Abba Chanan sets two verses against each other ('one verse says ... and one verse says'), not three.",
+   "fix": "two ark verses",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "make for yourself three silver trumpets",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "עשה לך שתי"
+   },
+   "problem": "The verse quoted on the page says two silver trumpets (shtei chatzotzrot), not three.",
+   "fix": "'make for yourself two silver trumpets'",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita (R. Yoshiya, R. Yonatan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למ\"ד משל צבור"
+   },
+   "problem": "The opening question 'according to the one who says communal, what is there to say?' is the Gemara's own question; the baraita only begins with 'detanya' on line 2.",
+   "fix": "Gemara",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If 'take for yourself' can mean individual property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא למ\"ד משל צבור"
+   },
+   "problem": "The difficulty on the page is for the view that 'take for yourself' means communal property; the hint reverses it to individual property, which makes the question senseless and contradicts line 1 and the topic's own learnerQuestion.",
+   "fix": "If 'take for yourself' can mean communal property, why does ...",
+   "doubt": true,
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi put in the Gemara's mouth)",
+   "quote": "The Gemara states the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דשני קרא בדיבוריה"
+   },
+   "problem": "The Gemara only asks 'why do I need it'; the explanation that the verse changed its wording from how it began is Rashi's (entries 8-9), as the same topic's 'whats' field says.",
+   "fix": "Rashi explains the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged), P8",
+   "quote": "Ravina derives bull for a sin-offering and ram for a burnt-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     28
+    ],
+    "quote": "רב אשי אמר דנין פר לחטאת"
+   },
+   "problem": "The names are exchanged through the whole topic. On the page Rav Ashi gives the bull-and-ram derivation (line 25) and Ravina gives 'service by the High Priest' (line 28) and, in the 'some say' report, 'first service' (lines 30-31). The write-up credits Ravina with the pair and Rav Ashi with both versions of the service derivation.",
+   "fix": "Rav Ashi: bull for a sin-offering and ram for a burnt-offering. Ravina: service by the High Priest; some say Ravina said first service from first service.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty on an analytical topic",
+   "quote": "The halacha follows this conclusion: Here Yom Kippur is matched to the inauguration in several ways by different speakers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואיכא דאמרי"
+   },
+   "problem": "The topic is purely analytical (several alternative derivations, one in two versions); no line states a ruling or says the halacha follows anything. The bottom line must be empty.",
+   "fix": "\"\" (empty)",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ההוא דרביה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the lines only attribute the two-case reading to R. Yochanan's teacher.",
+   "fix": "Delete the sentence.",
+   "id": "F8"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]",
+    "sugyot[2].quizSeeds[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "\"lineId\": \"yoma-003b-l41\", \"vilnaLine\": 41",
+   "hebrew": {
+    "src": "g",
+    "lines": 41,
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "'Maalah be'alma' stands on Vilna line 41 but belongs to segment yoma-003b-l40; the link names the neighbouring segment that begins later on the same line.",
+   "fix": "lineId yoma-003b-l40, vilnaLine 41 (if the checker allows it)",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged), P7",
+   "quote": "'Why do I need [the extra phrase] take for yourself?' - because the verse changed its own wording within the same divine speech from",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "על כרחינו יאמר כן"
+   },
+   "problem": "The English of entries 4 and 8 is exchanged. Entry 4 (al korcheinu yomar ken ... vechen kol kivyachol) carries the translation of entry 8 (kach lecha lama li, deshani kera bediburei), and entry 8 carries the translation of entry 4.",
+   "fix": "rashi[4]: 'we are forced to say this, as though it were possible to say so; and so it is with every kivyachol'. rashi[8]: ''Why do I need take for yourself?' - because the verse changed its wording in its speech'",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two lines exchanged), P7",
+   "quote": "'And the cloud covered him' - [refers] to Moses. 'Rabbi Yehuda ben Beteira' -",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "בה לטמא מדעת הכהן השורפה"
+   },
+   "problem": "The English of entries 37 and 47 is exchanged. Entry 37 (bah letamei mida'at hakohen hasorfah) carries the translation of entry 47 (vaychasehu he'anan. leMoshe: R. Yehuda ben), and entry 47 carries the translation of entry 37.",
+   "fix": "rashi[37]: 'in it, to deliberately render impure the priest who burns it,'. rashi[47]: ''And the cloud covered him' - Moses. 'R. Yehuda ben'",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "all that is written is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "כל הכתוב מעכב בהן"
+   },
+   "problem": "Me'akev means indispensable (its omission invalidates); the English says the opposite.",
+   "fix": "'at the inauguration all that is written is indispensable' -",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 unbracketed clarifying words",
+   "quote": "the same personal phrasing",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "כמו עשה לך שתי חצוצרות כסף"
+   },
+   "problem": "Rashi only says 'like make for yourself two silver trumpets'; the gloss 'the same personal phrasing' is added without brackets.",
+   "fix": "Put the gloss in square brackets or drop it.",
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 388,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (packet only).",
+  "Cross-references to other amudim (requiresUnderstanding and relatedSugyot ids on 2a, 3a, 4a; s03 lists 2a-s02 in one field and 2a-s03 in the other) could not be checked from the packet.",
+  "Rashi's chapter and daf references (Leviticus 9, 5a, 6a) were checked only against the printed Rashi line, not the cited places.",
+  "Segment English (Sefaria) was read against the Hebrew for speakers and direction only; no finding raised in the owner layers.",
+  "Line ranges: topic boundaries fall mid line at 20, 35 and 45 (tail of the previous topic's last segment at the head of the next topic's first line); treated as covered by P11 as ruled on 3b, not filed."
+ ]
+}

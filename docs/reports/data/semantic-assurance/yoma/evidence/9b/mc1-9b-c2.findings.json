@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-9b-c2",
+ "contextId": "isolated-agent-folder-mc1-9b-c2",
+ "daf": "9b",
+ "pageReading": "Lines 1-2 (start of 10): end of the Shiloh passage from 9a. Because Eli's sons delayed the women's bird-offerings, scripture counts it as if they lay with them (Rashi 1-2: the women brought them after childbirth to be purified, waited, and were kept from their husbands). Lines 2-10: bizayon kodashim, proven from the verse of the priest's servant demanding raw meat before the fat is burned, threatening force. Lines 10-24: anonymous statement: the First Temple was destroyed for three things, idolatry, sexual immorality, bloodshed. Idolatry from 'the bed is too short'; line 12 R. Yonatan: too short for two companions to rule together (Rashi 3: the image Manasseh set in the Sanctuary); lines 13-15 R. Shmuel bar Nachmani: R. Yonatan wept at this verse: for Him who gathers the sea's waters a molten image became a rival. Lines 15-22 sexual immorality from the daughters of Zion verse, expounded phrase by phrase anonymously (tall beside short, upright stature, kohl, heel beside toe); line 20 R. Yitzchak on the last phrase: myrrh and balsam in shoes, kicked and sprayed on young men. Lines 22-24 bloodshed: Manasseh shed very much innocent blood. Lines 24-27: Second Temple, engaged in Torah, mitzvot and kindness, destroyed for baseless hatred, which equals the three sins. Lines 27-32: they were wicked but trusted in God; this refers to the First Temple (Micah verse); therefore three decrees for three sins (field, ruins, forest high places; Rashi 5-8). Lines 32-35: challenge: was there no baseless hatred in the First Temple? Ezekiel verse, with R. (Eliezer, bracketed in print): people who eat and drink together and stab each other with the swords of their tongues. Answer: that was among the princes of Israel, with verse and baraita. Lines 35-40: R. Yochanan and R. Elazar both: the earlier ones' sin was revealed and their end revealed; the later ones' neither (Rashi 9-14: not concealing; seventy years of Babylon; Second Temple people wicked in secret). R. Yochanan: fingernail of the earlier better than belly of the later; Reish Lakish: the later are better, studying Torah under subjugation; R. Yochanan: the Temple proves, it returned to the earlier and not the later. R. Elazar asked: set your eyes on the Temple / your witness is the Temple (Rashi 15-16). Lines 40-49: Reish Lakish bathing in the Jordan, Rabba bar bar Chana gives him a hand; 'By God, I hate you' (Rashi 17-19: the Babylonians who did not go up); wall/silver, door/cedar exposition (Rashi 20-26). What is cedar? Ulla: sasmagor (Rashi: a worm). What is sasmagor? R. Abba: bat kol, with baraita on the last prophets. Lines 45-47: would Reish Lakish speak with Rabba bar bar Chana, when he would not with R. (Eliezer, bracketed; Elazar per line 48), master of the Land of Israel? Lines 47-48 Rav Papa: cast a man between them: Reish Lakish and Ze'iri, or Rabba bar bar Chana and R. Elazar (Rashi 34-38). Lines 48-49: when he came before R. Yochanan (Rashi: Reish Lakish), he said that is not the reason; even had all gone up the Shechina would not have rested in the Second Temple, 'God enlarge Yefet'. Line 50 is the catchword; the exposition is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7",
+   "quote": "in secret. 'The Temple will prove it' - the Temple building.",
+   "hebrew": {
+    "src": "r",
+    "lines": 14,
+    "quote": "בירה תוכיח"
+   },
+   "problem": "The English of entries 4 and 14 is exchanged. Entry 4 (Leviticus 18 verse, then 'Its heads judge for a bribe' and the end of that verse) carries the English of entry 14, and entry 14 ('in secret. The Temple will prove: the Temple') carries the English of entry 4.",
+   "fix": "rashi[4].en: 'and you shall not take a woman to her sister, to be a rival to her' (Leviticus 18). 'Its heads judge for a bribe' - the end of the verse is 'yet they lean upon the Lord, saying, is not the Lord in our midst' etc. rashi[14].en: in secret. 'The Temple will prove' - the Temple."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7",
+   "quote": "'Your witness is the Temple' - the building of the Temple is a witness for you",
+   "hebrew": {
+    "src": "r",
+    "lines": 10,
+    "quote": "נתגלה קצם"
+   },
+   "problem": "The English of entries 10 and 15 is exchanged. Entry 10 says 'their transgressions. Their end was revealed - at the completion of'; entry 15 says 'Your witness is the Temple - the building of the House is a witness for you'.",
+   "fix": "rashi[10].en: their transgressions. 'Their end was revealed' - 'when seventy years are completed. rashi[15].en: 'Your witness is the Temple' - the building of the Temple is a witness for you"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7",
+   "quote": "(Jeremiah 29). 'The latter, whose sin was not revealed'",
+   "hebrew": {
+    "src": "r",
+    "lines": 18,
+    "quote": "ומנעו שכינה מלבוא"
+   },
+   "problem": "The English of entries 12 and 18 is exchanged. Entry 18 says 'in the days of Ezra, and prevented the Divine Presence from coming'; entry 12 says '(Jeremiah 29). The latter, [whose sin] was not revealed'.",
+   "fix": "rashi[12].en: (Jeremiah 29). 'The latter, whose sin was not revealed'. rashi[18].en: in the days of Ezra, and who thereby prevented the Divine Presence from coming"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sins of Eli's sons are completed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כאילו שכבום בזיון קדשים דכתיב"
+   },
+   "problem": "The page gives two matters for Eli's sons: the attributed sexual sin (delayed bird-offerings) and bizayon kodashim. The same topic's other fields say 'both sins' and 'two sins'; no third sin is on the page.",
+   "fix": "The two sins of Eli's sons are completed: ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation attributed to the Gemara)",
+   "quote": "The Gemara states that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהיו מביאות במלאות ימי לידתן"
+   },
+   "problem": "The Gemara (line 1) says only that they delayed the bird-offerings. Childbirth, purification, waiting and the delay in returning to husbands are Rashi's words (entries 1-2), as the topic's own learningBlocker says.",
+   "fix": "Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "R. Yitzchak says the bed is too short for two companions to rule over it together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "א\"ר יונתן"
+   },
+   "problem": "R. Yonatan and R. Yitzchak are exchanged throughout the topic. The Hebrew has R. Yonatan expound 'the bed is too short' (line 12) and R. Shmuel bar Nachmani report that R. Yonatan wept (line 14); R. Yitzchak expounds the final phrase 'with their feet they would tinkle' (line 20: א\"ר יצחק שהיו מביאות). The write-up gives the bed exposition and the weeping to R. Yitzchak and the perfume exposition to R. Yonatan. The source-link notes in the same steps still give the right names, so the screen also contradicts itself.",
+   "fix": "Read R. Yonatan for the bed/cover exposition and the weeping, and R. Yitzchak for the myrrh-and-balsam exposition, in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "מקדש ראשון מפני מה חרב"
+   },
+   "problem": "The statement that the First Temple was destroyed for three things is anonymous (lines 10-11). R. Yonatan appears only at line 12, expounding the idolatry verse. No sage is named for the three-sin statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an aggadic, analytical topic",
+   "quote": "The halacha follows this conclusion: The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Elazar describes but by saying it was among the princes of Israel.",
+   "hebrew": {
+    "src": "g",
+    "lines": 34,
+    "quote": "ההיא בנשיאי ישראל הואי"
+   },
+   "problem": "The topic is an aggadic challenge and answer about which generation had baseless hatred. The lines state no halachic ruling, and nothing says 'the halacha follows'.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (a general halachic rule the page does not state)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "לא הוה שריא שכינה במקדש שני"
+   },
+   "problem": "Nothing on lines 40-50 speaks of doubt or stringency, and no general rule is derived. R. Yochanan only says the Shechina would not have rested in the Second Temple even had all gone up. The sentence is unsupported and also false as a statement of what the passage teaches.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[0].sourceRefs[0].note",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P8 names as the Hebrew names them; P10 same-screen agreement",
+   "quote": "R. Elazar said these are people who eat and drink with one another and stab one another with the swords of their tongues",
+   "hebrew": {
+    "src": "g",
+    "lines": 33,
+    "quote": "אלו בני אדם שאוכלין ושותין"
+   },
+   "problem": "The Hebrew on line 33 names the expounder as R. (Eliezer), with the name in parentheses (pointed: רַבִּי (אֱלִיעֶזֶר)), and the English shown beside it says 'Rabbi Eliezer'. The write-up says R. Elazar throughout the topic, so the two parts of the screen disagree. The parentheses may mark an emended reading (as on line 46, where the shown English itself says Elazar and line 48 confirms that name), which is why this is filed with doubt; unlike line 46, nothing on the page confirms Elazar for line 33.",
+   "fix": "Name him as the page does, for example 'R. Eliezer (the printed name is bracketed; some read R. Elazar)', or have the owner align the shown English."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 463,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not possible from the packet).",
+  "Chapter and verse numbers that the write-up takes from the shown English (Micah 3:11-12, II Kings, Isaiah) are not on the Hebrew page and were not verified.",
+  "Whether the bracketed name on lines 33 and 46 should read Eliezer or Elazar cannot be settled from the page (see F10).",
+  "relatedSugyot ids on 9a and requiresUnderstanding ids could not be resolved from the packet.",
+  "Topic ranges 1-9, 10-23 and 24-31 each end a word or more into the next topic's first line (P11, S3 by precedent); not filed as separate findings."
+ ]
+}

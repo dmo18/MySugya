@@ -6231,7 +6231,7 @@ const DAF_CONTENT = {
         daf: "3b",
         vilnaLine: 16,
         he: "(ויקרא ט) ויקרב אהרן אל המזבח:",
-        en: "(Leviticus 9:8), 'and Aaron drew near to the altar.'",
+        en: "(Leviticus 9), 'and Aaron drew near to the altar.'",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -6555,7 +6555,7 @@ const DAF_CONTENT = {
         daf: "3b",
         vilnaLine: 39,
         he: "ילפת לה. להך פרישה: אי מה",
-        en: "do you derive it - [that is,] that Yom Kippur separation. 'Just as'",
+        en: "do you derive it - [that is,] that separation. 'Just as'",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -7320,7 +7320,7 @@ const DAF_CONTENT = {
         daf: "4a",
         vilnaLine: 1,
         he: "לטומאת ביתו. שמא אם יזקק לאשתו ותראה דם בשעת ביאה ונמצא",
-        en: "'Concerning the impurity of his wife' - lest, if he unites with his wife, she sees blood during intercourse and it turns out",
+        en: "'Concerning the impurity of his house' - lest, if he unites with his wife, she sees blood during intercourse and it turns out",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -7390,7 +7390,7 @@ const DAF_CONTENT = {
         daf: "4a",
         vilnaLine: 6,
         he: "(פ\"ג משנה יא) ואני שמעתי אפר",
-        en: "(3:11) - and I have heard that the ashes",
+        en: "(chapter 3, mishnah 11) - and I have heard that the ashes",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -8116,7 +8116,7 @@ const DAF_CONTENT = {
   "4b": {
     canonicalRef: "Yoma 4b",
     daf: "4b",
-    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends at the first word of the answer, which continues on the next amud.",
+    summary: "4b continues a baraita begun on the previous amud. R. Akiva reads 'and the cloud covered it' as the mountain, and says that 'He called to Moses' was said while Moses and all Israel stood, the verse coming only to give honor to Moses. R. Natan says the verse comes only to purge the food and drink in Moses's innards, to make him like the ministering angels. R. Matya ben Charash says it comes only to put awe on him, so that the Torah would be given with awe, dread and trembling, citing 'Serve the Lord with fear and rejoice with trembling'; Rav Adda bar Mattana, in the name of Rav, explains 'rejoice with trembling': in the place of joy, there shall be trembling. The Gemara then ties the dispute of R. Yosi HaGalili and R. Akiva to a baraita's dispute over whether the Torah was given on the sixth or the seventh of the month (R. Yosi HaGalili follows the first tanna, R. Akiva follows R. Yosi). R. Akiva's dating fits the tablets being broken on 17 Tammuz after forty days; for R. Yosi HaGalili, six days of separation plus forty would reach 23 Tammuz, and he answers that the forty include the six. The baraita's 'Moses and all Israel were standing' is said to support R. Elazar. An objection follows from 'a voice to him, a voice unto him' (Moses heard, all Israel did not), answered either as Sinai versus the Tent of Meeting or as the calling versus the speaking. A contradiction between Moses being unable to enter the Tent because of the cloud and Moses coming into the cloud teaches that the Holy One took hold of Moses and brought him in; the school of R. Yishmael reads 'into the midst' as a path, as in the sea. From 'He called... and spoke' the Torah teaches that a person should not say something to another unless he calls him first, supporting R. Chanina, and from 'lemor' R. Musya, grandson of R. Masya, in the name of R. Musya the Great (the printed text sets most of this name in parentheses) derives that one who is told something may not repeat it until told 'go, say it.' The amud ends on the inauguration: by inference both hold that everything written in the inauguration is indispensable; a dispute of R. Yochanan and R. Chanina is cited, and R. Yochanan is identified as the one who says everything written is indispensable, since he gave no answer to Reish Lakish's challenge. The Gemara asks what the difference between them is; the amud ends on the word 'amar' (said) with the question still open; the discussion continues on the next amud.",
     sugyot: [
       {
         id: "yoma-004b-s01",
@@ -8839,16 +8839,16 @@ const DAF_CONTENT = {
         },
         display: {
           title: "R. Yochanan identified as holding that everything written in the inauguration is indispensable",
-          oneLine: "By implication, both hold that in the inauguration everything written is indispensable. A dispute is cited between R. Yochanan and R. Chanina: one says everything written in the inauguration is indispensable, the other that only what is indispensable for later generations is indispensable there. The Gemara concludes it is R. Yochanan who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable...' and he gave no answer. It then asks what the difference between them is; the answer continues on the next amud.",
-          shortSummary: "The Gemara infers that both hold that in the inauguration everything written is indispensable; Rashi explains that this refers back to Reish Lakish's challenge to R. Yochanan, 'if just as the inauguration...', which R. Yochanan accepted. A dispute is then cited between R. Yochanan and R. Chanina without saying who holds which view: one says everything written in the inauguration is indispensable; the other says that what is indispensable for later generations is indispensable in the inauguration, and what is not indispensable for later generations is not. The Gemara concludes that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable' and R. Yochanan gave no answer at all; the other view is therefore R. Chanina's. The Gemara then asks what the difference between them is; the amud ends at the first word of the answer ('said'), which continues on the next amud.",
-          whats: "The Gemara says: by implication, both of them hold that in the inauguration everything written is indispensable. Rashi explains that this refers back to Reish Lakish's words to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', which R. Yochanan accepted, so both hold it. As it was stated: concerning the inauguration, R. Yochanan and R. Chanina disagree. One says everything written in it is indispensable; the other says that what is indispensable for later generations is indispensable in it, and what is not indispensable for later generations is not indispensable in it. The statement does not say which sage holds which view. The Gemara proposes: let it be concluded that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to R. Yochanan 'if just as the inauguration, everything written in it is indispensable', and he gave him no answer at all. It is concluded. Rashi explains that the R. Yochanan/R. Chanina dispute is a general one, and from here it is concluded that R. Yochanan is the one who holds that everything written is indispensable. The other view is therefore R. Chanina's. The Gemara then asks: what is the difference between them? The amud ends with the first word of the answer, 'said', and the answer continues on the next amud.",
+          oneLine: "By implication, both hold that in the inauguration everything written is indispensable. A dispute is cited between R. Yochanan and R. Chanina: one says everything written in the inauguration is indispensable, the other that only what is indispensable for later generations is indispensable there. The Gemara concludes it is R. Yochanan who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable...' and he gave no answer. It then asks what the difference between them is; the discussion continues on the next amud.",
+          shortSummary: "The Gemara infers that both hold that in the inauguration everything written is indispensable; Rashi explains that this refers back to Reish Lakish's challenge to R. Yochanan, 'if just as the inauguration...', which R. Yochanan accepted. A dispute is then cited between R. Yochanan and R. Chanina without saying who holds which view: one says everything written in the inauguration is indispensable; the other says that what is indispensable for later generations is indispensable in the inauguration, and what is not indispensable for later generations is not. The Gemara concludes that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to him 'if just as the inauguration, everything written in it is indispensable' and R. Yochanan gave no answer at all; the Gemara does not go on to name who holds the other view. The Gemara then asks what the difference between them is; the amud ends on the word 'said' with the question still open; the discussion continues on the next amud.",
+          whats: "The Gemara says: by implication, both of them hold that in the inauguration everything written is indispensable. Rashi explains that this refers back to Reish Lakish's words to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', which R. Yochanan accepted, so both hold it. As it was stated: concerning the inauguration, R. Yochanan and R. Chanina disagree. One says everything written in it is indispensable; the other says that what is indispensable for later generations is indispensable in it, and what is not indispensable for later generations is not indispensable in it. The statement does not say which sage holds which view. The Gemara proposes: let it be concluded that R. Yochanan is the one who says everything written is indispensable, since Reish Lakish said to R. Yochanan 'if just as the inauguration, everything written in it is indispensable', and he gave him no answer at all. It is concluded. Rashi explains that the R. Yochanan/R. Chanina dispute is a general one, and from here it is concluded that R. Yochanan is the one who holds that everything written is indispensable. The Gemara does not spell out who holds the other view. The Gemara then asks: what is the difference between them? The amud ends on the word 'said' with the question still open, and the discussion continues on the next amud.",
           hint: "How does Reish Lakish's unanswered challenge to R. Yochanan show which side of the dispute with R. Chanina R. Yochanan holds?"
         },
         learning: {
           learnerQuestion: "How do we know which of R. Yochanan and R. Chanina holds that everything written in the inauguration is indispensable, when the dispute itself doesn't say which sage held which side?",
           coreTension: "A transmitted dispute states two positions on inauguration invalidation without saying which sage holds which. The Gemara must infer who holds which view from an earlier, separate exchange and from a silence in it.",
-          coreMove: "Reish Lakish's challenge to R. Yochanan assumed that in the inauguration everything written is indispensable, and R. Yochanan gave no answer. The Gemara matches that to one side of the separately cited R. Yochanan/R. Chanina dispute and concludes that R. Yochanan holds it; the other side remains for R. Chanina.",
-          resolution: "R. Yochanan is identified as the one who says everything written in the inauguration is indispensable. R. Chanina therefore holds that only what is indispensable for later generations is indispensable in the inauguration. The Gemara then asks what the difference between them is, and the answer continues on the next amud.",
+          coreMove: "Reish Lakish's challenge to R. Yochanan assumed that in the inauguration everything written is indispensable, and R. Yochanan gave no answer. The Gemara matches that to one side of the separately cited R. Yochanan/R. Chanina dispute and concludes that R. Yochanan holds it; it does not spell out who holds the other side.",
+          resolution: "R. Yochanan is identified as the one who says everything written in the inauguration is indispensable. The Gemara then asks what the difference between them is, and the discussion continues on the next amud.",
           takeaway: {
             type: "logical_principle",
             text: "Because R. Yochanan gave no answer to Reish Lakish's challenge, which assumed that everything written in the inauguration is indispensable, the Gemara concludes that R. Yochanan is the one in his dispute with R. Chanina who holds that view."
@@ -8860,7 +8860,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "The cited dispute does not say who holds which view. The Gemara settles it from something R. Yochanan did not do: he gave no answer when Reish Lakish's challenge assumed that everything written in the inauguration is indispensable.",
           learningBlocker: "A learner may assume 'both of them' at the start refers to R. Yochanan and R. Chanina. Rashi explains that it refers back to Reish Lakish's challenge to R. Yochanan, which R. Yochanan accepted. Keeping that inference separate from the R. Yochanan/R. Chanina dispute is needed to follow the identification.",
-          memoryAnchor: "Reish Lakish: 'if just as the inauguration...' - R. Yochanan: no answer. So R. Yochanan = everything written is indispensable; R. Chanina = only what is indispensable for later generations."
+          memoryAnchor: "Reish Lakish: 'if just as the inauguration...' - R. Yochanan: no answer. So R. Yochanan = everything written is indispensable."
         },
         lines: [
           { id: "yoma-004b-l41", kind: "gemara", he: "מִכְלָל דְּתַרְוַויְיהוּ סְבִירָא לְהוּ מִלּוּאִים כׇּל\nהַכָּתוּב בָּהֶן מְעַכֵּב בָּהֶן. דְּאִיתְּמַר: מִלּוּאִים, רַבִּי יוֹחָנָן וְרַבִּי חֲנִינָא, חַד אָמַר: כׇּל\nהַכָּתוּב בָּהֶן מְעַכֵּב בָּהֶן, וְחַד אָמַר: דָּבָר הַמְעַכֵּב לְדוֹרוֹת — מְעַכֵּב בָּהֶן, שֶׁאֵין\nמְעַכֵּב לְדוֹרוֹת — אֵין מְעַכֵּב בָּהֶן.",
@@ -8916,9 +8916,9 @@ const DAF_CONTENT = {
           {
             id: "step-03",
             type: "identification",
-            label: "R. Yochanan holds that everything written is indispensable; R. Chanina holds the other view",
+            label: "R. Yochanan is identified as the one who holds that everything written is indispensable",
             speaker: "Gemara",
-            text: "Let it be concluded that R. Yochanan is the one who says everything written in it is indispensable, since Reish Lakish said to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', and he gave him no answer at all. It is concluded. The other view, that only what is indispensable for later generations is indispensable in the inauguration, is therefore R. Chanina's.",
+            text: "Let it be concluded that R. Yochanan is the one who says everything written in it is indispensable, since Reish Lakish said to R. Yochanan, 'if just as the inauguration, everything written in it is indispensable...', and he gave him no answer at all. It is concluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8939,7 +8939,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is the difference between them?",
             speaker: "Gemara",
-            text: "The Gemara asks: what is the difference between them? The amud ends with the first word of the answer, 'said'; the answer continues on the next amud.",
+            text: "The Gemara asks: what is the difference between them? The amud ends on the word 'said' with the question still open; the discussion continues on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -8951,7 +8951,7 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-004b-l47",
                 vilnaLine: 47,
-                note: "The amud ends with 'amar' (said); the answer continues on the next amud"
+                note: "The amud ends with 'amar' (said); the discussion continues on the next amud"
               }
             ]
           }
@@ -9009,8 +9009,8 @@ const DAF_CONTENT = {
             ]
           },
           {
-            question: "How is R. Chanina's position determined, since he is never named with either view?",
-            answer: "By elimination: once R. Yochanan is identified as holding that everything written is indispensable, the other view in the same dispute, that only what is indispensable for later generations is indispensable in the inauguration, is R. Chanina's.",
+            question: "Does the Gemara say in words who holds the second view, that only what is indispensable for later generations is indispensable in the inauguration?",
+            answer: "No. The dispute between R. Yochanan and R. Chanina is cited as 'one said... and one said', and the conclusion names only R. Yochanan, as the one who says everything written in the inauguration is indispensable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -10562,7 +10562,7 @@ const DAF_CONTENT = {
         daf: "5a",
         vilnaLine: 3,
         he: "וכיפר. (דאין כפרה אלא בדם) כדאמרינן בזבחים (דף ו.) כיפר",
-        en: "'And he shall be atoned' - since atonement is only through blood, as we say in Zevachim (6a): 'he atoned'",
+        en: "'And he atoned' - (since atonement is only through blood) as we say in Zevachim (6a): 'he atoned'",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -10759,7 +10759,7 @@ const DAF_CONTENT = {
         daf: "5a",
         vilnaLine: 17,
         he: "בהן. ז' ימים ימלא וגו' (ויקרא ח)",
-        en: "'seven days shall he fill' etc. (Leviticus 8:33), and every filling-of-hands",
+        en: "'seven days shall he fill' etc. (Leviticus 8), and every filling-of-hands",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -10787,7 +10787,7 @@ const DAF_CONTENT = {
         daf: "5a",
         vilnaLine: 19,
         he: "בגדים הוא שנאמר (שמות כט) ובגדי",
-        en: "(Exodus 29:29): 'and the sacred garments which are Aaron's",
+        en: "(Exodus 29): 'and the sacred garments which are Aaron's",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -10928,7 +10928,7 @@ const DAF_CONTENT = {
         daf: "5a",
         vilnaLine: 29,
         he: "ובא אהרן (ויקרא טז) : לפי שנאמר.",
-        en: "'and Aaron shall come' (Leviticus 16:3). 'Because it is said' -",
+        en: "'and Aaron shall come' (Leviticus 16). 'Because it is said' -",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
@@ -20174,7 +20174,7 @@ const DAF_CONTENT = {
         display: {
           title: "Eli's sons: delayed bird-offerings and desecration of sacrifices",
           oneLine: "The two sins of Eli's sons are completed: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim is shown from the verse in which the priest's servant demands raw meat before the fat is burned.",
-          shortSummary: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands. Their second sin, bizayon kodashim, is shown from the verse: before the fat was burned, the priest's servant would come and say to the man sacrificing, 'Give meat to roast for the priest; he will not take cooked meat from you, only raw.' When the man answered, 'Let them first burn the fat, then take as you desire,' the servant said, 'No, give it now, and if not, I will take it by force.' The verse continues that the sin of the young men was very great before the Lord.",
+          shortSummary: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands. Their second sin, bizayon kodashim, is shown from the verse: before the fat was burned, the priest's servant would come and say to the man sacrificing, 'Give meat to roast for the priest; he will not take cooked meat from you, only raw.' When the man answered, 'Let them first burn the fat, then take as you desire,' the servant said, 'Give it now, and if not, I will take it by force.' The verse continues that the sin of the young men was very great before the Lord.",
           whats: "This section completes the account of the sins of Eli's sons: the delayed bird-offerings, which scripture regards as if they had lain with the women, and the demand for raw meat before the fat was burned, backed by a threat to take it by force.",
           hint: "What did Eli's sons do with the women's bird-offerings, and what did their servant demand before the fat was burned?"
         },
@@ -20192,7 +20192,7 @@ const DAF_CONTENT = {
             category: "aggadic",
             notes: "The Gemara reads the verse's language of lying with the women as scripture's attribution for delaying their offerings; Rashi supplies how the delay affected the women."
           },
-          ahaMoment: "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'No, give it now, and if not, I will take it by force.'",
+          ahaMoment: "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'Give it now, and if not, I will take it by force.'",
           learningBlocker: "The Gemara states only that Eli's sons delayed the bird-offerings. That the women were waiting to become pure after childbirth and were kept from their husbands is Rashi's explanation, not a statement of the Gemara itself.",
           memoryAnchor: "Two sins of Eli's sons: delaying the kinim (bird-offerings), which scripture regards as if they lay with the women; and demanding raw meat before the fat was burned, under threat of force - bizayon kodashim."
         },
@@ -20225,7 +20225,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Bizayon kodashim: raw meat seized before fat was burned",
             speaker: "Gemara",
-            text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'No, give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
+            text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'Give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20657,28 +20657,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Was there no sinat chinam in the First Temple? It was among the princes",
-          oneLine: "The Gemara challenges: was there no sinat chinam in the First Temple, given Ezekiel's verse as R. Elazar expounds it about people who eat and drink together and stab each other with their tongues? It answers that this was among the princes of Israel.",
-          shortSummary: "The Gemara asks: was there no sinat chinam in the First Temple era? Ezekiel writes, 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said these are people who eat and drink with one another and stab one another with the swords of their tongues. The Gemara answers: that was among the princes of Israel, as it is written, 'Cry and wail, son of man, for it is upon My people'; and a baraita teaches: 'Cry and wail, son of man' - one might think it applies to all, so the verse says 'it is upon all the princes of Israel.'",
-          whats: "This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Elazar expounds it; the answer limits that behavior to the princes of Israel, supported by a verse and a baraita.",
+          oneLine: "The Gemara challenges: was there no sinat chinam in the First Temple, given Ezekiel's verse as R. Eliezer expounds it about people who eat and drink together and stab each other with their tongues? It answers that this was among the princes of Israel.",
+          shortSummary: "The Gemara asks: was there no sinat chinam in the First Temple era? Ezekiel writes, 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Eliezer (the printed text sets this name in parentheses) said these are people who eat and drink with one another and stab one another with the swords of their tongues. The Gemara answers: that was among the princes of Israel, as it is written, 'Cry and wail, son of man, for it is upon My people'; and a baraita teaches: 'Cry and wail, son of man' - one might think it applies to all, so the verse says 'it is upon all the princes of Israel.'",
+          whats: "This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Eliezer expounds it; the answer limits that behavior to the princes of Israel, supported by a verse and a baraita.",
           hint: "How does the Gemara answer the evidence that sinat chinam also existed in the First Temple era?"
         },
         learning: {
           learnerQuestion: "What evidence suggests sinat chinam existed in the First Temple era, and how does the Gemara answer it?",
-          coreTension: "If sinat chinam was the Second Temple's sin, R. Elazar's exposition of Ezekiel seems to show it in the First Temple era as well: people eating and drinking together while stabbing each other with their tongues.",
+          coreTension: "If sinat chinam was the Second Temple's sin, R. Eliezer's exposition of Ezekiel seems to show it in the First Temple era as well: people eating and drinking together while stabbing each other with their tongues.",
           coreMove: "The Gemara answers by locating the behavior among the princes of Israel, citing the verse 'Cry and wail, son of man, for it is upon My people,' and a baraita that reads the verse as 'upon all the princes of Israel' rather than upon all.",
           resolution: "The challenge is answered: the sinat chinam Ezekiel describes was among the princes of Israel. A baraita supports this: one might think the verse applies to all, but it says 'upon all the princes of Israel.'",
           takeaway: {
             type: "conceptual",
-            text: "The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Elazar describes but by saying it was among the princes of Israel."
+            text: "The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Eliezer describes but by saying it was among the princes of Israel."
           },
           reasoningPattern: {
             id: "challenge-narrowed-by-scope",
             category: "aggadic",
             notes: "The Gemara answers the challenge by restricting the verse's subject to the princes of Israel."
           },
-          ahaMoment: "In R. Elazar's exposition, the people who stab one another with the swords of their tongues are people who eat and drink with one another.",
-          learningBlocker: "R. Elazar's statement is part of the challenge, not the answer: it shows what Ezekiel's verse describes. The answer is the Gemara's statement that this was among the princes of Israel.",
-          memoryAnchor: "Challenge: Ezekiel's verse, per R. Elazar - eating and drinking together, stabbing with the tongue. Answer: that was among the princes of Israel."
+          ahaMoment: "In R. Eliezer's exposition, the people who stab one another with the swords of their tongues are people who eat and drink with one another.",
+          learningBlocker: "R. Eliezer's statement is part of the challenge, not the answer: it shows what Ezekiel's verse describes. The answer is the Gemara's statement that this was among the princes of Israel.",
+          memoryAnchor: "Challenge: Ezekiel's verse, per R. Eliezer - eating and drinking together, stabbing with the tongue. Answer: that was among the princes of Israel."
         },
         lines: [
           { id: "yoma-009b-l32", kind: "gemara", he: "וּבְמִקְדָּשׁ רִאשׁוֹן לָא הֲוָה בֵּיהּ שִׂנְאַת חִנָּם? וְהָכְתִיב: ״מְגוּרֵי אֶל\nחֶרֶב הָיוּ אֶת עַמִּי לָכֵן סְפוֹק אֶל יָרֵךְ״, וְאָמַר רַבִּי (אֱלִיעֶזֶר): אֵלּוּ בְּנֵי אָדָם שֶׁאוֹכְלִין וְשׁוֹתִין זֶה עִם זֶה וְדוֹקְרִין\nזֶה אֶת זֶה בַּחֲרָבוֹת שֶׁבִּלְשׁוֹנָם.",
@@ -20694,13 +20694,13 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Challenge: was there no sinat chinam in the First Temple?",
             speaker: "Gemara",
-            text: "And in the First Temple was there no sinat chinam? Isn't it written (Ezekiel): 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said: these are people who eat and drink with one another and stab one another with the swords of their tongues.",
+            text: "And in the First Temple was there no sinat chinam? Isn't it written (Ezekiel): 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Eliezer said: these are people who eat and drink with one another and stab one another with the swords of their tongues.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l32",
                 vilnaLine: 32,
-                note: "Challenge from Ezekiel's verse as expounded by R. Elazar"
+                note: "Challenge from Ezekiel's verse as expounded by R. Eliezer"
               }
             ]
           },
@@ -20731,7 +20731,7 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "R. Elazar's statement about eating and drinking together is the Gemara's answer to the challenge.",
+            misconception: "R. Eliezer's statement about eating and drinking together is the Gemara's answer to the challenge.",
             correction: "It is part of the challenge: it shows that Ezekiel's verse describes sinat chinam. The answer is that this was among the princes of Israel."
           }
         ],
@@ -20749,14 +20749,14 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "People eating and drinking together while stabbing one another 'with the swords of their tongues' - R. Elazar's reading of Ezekiel's verse, which the Gemara and a baraita place among the princes of Israel.",
+            item: "People eating and drinking together while stabbing one another 'with the swords of their tongues' - R. Eliezer's reading of Ezekiel's verse, which the Gemara and a baraita place among the princes of Israel.",
             type: "action",
             label: "Sinat chinam among the nesi'im"
           }
         ],
         quizSeeds: [
           {
-            question: "In the challenge, what does R. Elazar say Ezekiel's verse describes?",
+            question: "In the challenge, what does R. Eliezer say Ezekiel's verse describes?",
             answer: "People who eat and drink with one another and stab one another with the swords of their tongues."
           },
           {
