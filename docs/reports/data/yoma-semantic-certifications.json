@@ -64764,10 +64764,10 @@
    "sugyaId": "yoma-005b-s02"
   },
   "yoma-006a-s01": {
-   "certifiedAtCommit": "88ef05cd9cc3b010d12cb2eba066c937758f75bf",
+   "certifiedAtCommit": "a0d13a11ecf4d191ee09f76683aa9919edb11454",
    "daf": "6a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "27fd6230b397c5520895c34dc153431c2b827ebe09881a6ec682131f46976988",
+    "auditedSemanticFingerprint": "8713c72a6d9ba88001c0df0c53dc28de8d01f1ee2a217e1835667b5809b5dfe9",
     "auditedSourceFingerprint": "74e5d610646de694d1edaf81bdb71b141004fb761e709ff060d725056c358fcc",
     "auditorContextId": "isolated-agent-folder-mc1-6a-L3",
     "boundaryLeakageSweep": [
@@ -67390,30 +67390,30 @@
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-6a-c1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-6a-c1 read the Hebrew first from a seeded packet of the page as found. The page needs repair: see the lead's rulings in the assurance record evidence for this page. The shared page summary and two line ranges are among the fields repaired, so every topic of the page is re-reviewed."
-    },
-    "reviewId": "mc1-6a-c1",
-    "reviewedSemanticFingerprint": "e867dcae34f4cab4236bcd071d8a52157edc5e9a9579abeda695708d0af42a59",
-    "reviewedSourceFingerprint": "2fee0a1fe0441c9d2fc5f0e0d3ab83af5308f5568ebad80f9e5657577682ccd1",
-    "reviewerContextId": "isolated-agent-folder-mc1-6a-c1",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "48b977219f1a16ea7758bcad55095f255da601fe",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-6a-c5",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-6a-c5 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-6a-c5 read the Hebrew first from a seeded packet of the page as found. The page needs repair: see the lead's rulings in the assurance record evidence for this page. The change is three source links moved to the Vilna line their words stand on (lines 8, 31 and 33); the source-link checker accepts those lines since PR 834."
     },
     "reviewId": "mc1-6a-c5",
     "reviewedSemanticFingerprint": "27fd6230b397c5520895c34dc153431c2b827ebe09881a6ec682131f46976988",
     "reviewedSourceFingerprint": "74e5d610646de694d1edaf81bdb71b141004fb761e709ff060d725056c358fcc",
     "reviewerContextId": "isolated-agent-folder-mc1-6a-c5",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "23404d9a7c9400c4fd814b0111b2fc2c3bed5528",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-6a-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-6a-c3 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+    },
+    "reviewId": "mc1-6a-c3",
+    "reviewedSemanticFingerprint": "8713c72a6d9ba88001c0df0c53dc28de8d01f1ee2a217e1835667b5809b5dfe9",
+    "reviewedSourceFingerprint": "74e5d610646de694d1edaf81bdb71b141004fb761e709ff060d725056c358fcc",
+    "reviewerContextId": "isolated-agent-folder-mc1-6a-c3",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "27fd6230b397c5520895c34dc153431c2b827ebe09881a6ec682131f46976988",
+   "semanticFingerprint": "8713c72a6d9ba88001c0df0c53dc28de8d01f1ee2a217e1835667b5809b5dfe9",
    "sourceFingerprint": "74e5d610646de694d1edaf81bdb71b141004fb761e709ff060d725056c358fcc",
    "state": "CERTIFIED",
    "sugyaId": "yoma-006a-s01"
@@ -70034,10 +70034,10 @@
    "sugyaId": "yoma-006a-s02"
   },
   "yoma-006a-s03": {
-   "certifiedAtCommit": "88ef05cd9cc3b010d12cb2eba066c937758f75bf",
+   "certifiedAtCommit": "a0d13a11ecf4d191ee09f76683aa9919edb11454",
    "daf": "6a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "26e8636b0bca305cea4116d751f350b026a21f4ae4d5f4197204bc3e580a6078",
+    "auditedSemanticFingerprint": "bf386b7cde863097510f779efddcd7699e803b33aefe56da7596eae4b3e07088",
     "auditedSourceFingerprint": "1f2894794f0c2a83808724e4489f3584d09a6b74263c33156110544516226762",
     "auditorContextId": "isolated-agent-folder-mc1-6a-L3",
     "boundaryLeakageSweep": [
@@ -73670,30 +73670,30 @@
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-6a-c1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-6a-c1 read the Hebrew first from a seeded packet of the page as found. The page needs repair: see the lead's rulings in the assurance record evidence for this page. The shared page summary and two line ranges are among the fields repaired, so every topic of the page is re-reviewed."
-    },
-    "reviewId": "mc1-6a-c1",
-    "reviewedSemanticFingerprint": "6590881a52fd4de7b9c527859dc61cdc6985eb31ef5a132ccdd2c737ec46791f",
-    "reviewedSourceFingerprint": "1f2894794f0c2a83808724e4489f3584d09a6b74263c33156110544516226762",
-    "reviewerContextId": "isolated-agent-folder-mc1-6a-c1",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "48b977219f1a16ea7758bcad55095f255da601fe",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-6a-c5",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-6a-c5 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-6a-c5 read the Hebrew first from a seeded packet of the page as found. The page needs repair: see the lead's rulings in the assurance record evidence for this page. The change is three source links moved to the Vilna line their words stand on (lines 8, 31 and 33); the source-link checker accepts those lines since PR 834."
     },
     "reviewId": "mc1-6a-c5",
     "reviewedSemanticFingerprint": "26e8636b0bca305cea4116d751f350b026a21f4ae4d5f4197204bc3e580a6078",
     "reviewedSourceFingerprint": "1f2894794f0c2a83808724e4489f3584d09a6b74263c33156110544516226762",
     "reviewerContextId": "isolated-agent-folder-mc1-6a-c5",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "23404d9a7c9400c4fd814b0111b2fc2c3bed5528",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-6a-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-6a-c3 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+    },
+    "reviewId": "mc1-6a-c3",
+    "reviewedSemanticFingerprint": "bf386b7cde863097510f779efddcd7699e803b33aefe56da7596eae4b3e07088",
+    "reviewedSourceFingerprint": "1f2894794f0c2a83808724e4489f3584d09a6b74263c33156110544516226762",
+    "reviewerContextId": "isolated-agent-folder-mc1-6a-c3",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "26e8636b0bca305cea4116d751f350b026a21f4ae4d5f4197204bc3e580a6078",
+   "semanticFingerprint": "bf386b7cde863097510f779efddcd7699e803b33aefe56da7596eae4b3e07088",
    "sourceFingerprint": "1f2894794f0c2a83808724e4489f3584d09a6b74263c33156110544516226762",
    "state": "CERTIFIED",
    "sugyaId": "yoma-006a-s03"
