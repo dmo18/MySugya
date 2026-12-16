@@ -1,0 +1,135 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "7b",
+ "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+ "layerFingerprints": {
+  "writeup": "607bb1b4858718b27a503a2ecb1ddf17c980aa3963e98e3d0654edae149e9e3c",
+  "rashiEn": "e8ef00fec17b843677c2553837ffd11ee16287b0d5378bd5604062eae6854a17",
+  "rashiLink": "9742d2069c6b8bda167a421d1c1687ec93570ddec4fcd14c6f1a9da5d2e18380",
+  "segmentEn": "4d1cc46f08fb2dfca63f4ee734e2962a958d4752202ad99ea3fe0a964caed944",
+  "layout": "0f68dfd1f1332762e688d6f7bb8c94306af5d0efbd7488caa3ba49a33263150c",
+  "rashiHe": "5d024804b71e58f6c4c41aee21aabca4519aaf24d30ee26ed9e9bf816f1848a9"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-7b-c1",
+   "contextId": "isolated-agent-folder-mc1-7b-c1",
+   "role": "discovery",
+   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "931ab6780bea179b525a3ab6fa4d2d3b433584e7ab0d824db8ce2a1f48771be4",
+    "key": "adcadb36557a6f7929f9f1cf3a291c411f46167cd5e60aeef2bdebd304b461fb"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c2",
+   "contextId": "isolated-agent-folder-mc1-7b-c2",
+   "role": "discovery",
+   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "cc66be8330177333967646e9d55321a53ef405b170a307cebb694f2b9738cc44",
+    "key": "41ce8a12106811e0b656e77d5cd181e87c0fd24aee04761b3661be303233202c"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c3",
+   "contextId": "isolated-agent-folder-mc1-7b-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "8f9701a5ffaf0f0e4d7a118bd3c895cbd2b3260697ef842e4f76f1f7c17ce4ad",
+    "key": "a0eae0fe92bd481bd4026e5ba27621600433c54e689a60936ac6c9eb846b6606"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c4",
+   "contextId": "isolated-agent-folder-mc1-7b-c4",
+   "role": "confirmation",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "d9e875e184bf6ee39b59bcda6abaccf27bfa36cdb43e1b49c7b7051bc3bc80d1",
+    "key": "45f9fc50bf1e154ac89ea8ae9d133726e71ae8eeec745c31aac5983e3d3b9397"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-L",
+   "contextId": "isolated-agent-folder-mc1-7b-L",
+   "role": "ledger",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "4094a68133e1ce418b04809b2fbfc487967ab310a2ef62300e0648ee455b9b03"
+   },
+   "ledgerEntries": 128,
+   "ledgerClaims": 376,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "9a6965a70ef1fd5b3a0dcdb628d2e325c1af29063426ee1b39319a2f7f1082cd",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 6
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Two versions of the page went to reviewers, within the stop rule of four: the page as measured earlier on 2026-12-16 (mc1-7b-c1, mc1-7b-c2), and the final page, which moves one source link from Vilna line 14 to line 15 where the words stand (mc1-7b-c3, mc1-7b-c4). The second pair read the final page before it could be merged: the source-link checker refused line 15 until PR 834, so the page was first measured with the link on line 14. The packet those two reviewers read equals the packet the page builds now. The earlier record is kept beside the evidence as record-withdrawn-2026-12-16.json.",
+  "A third version, which also renumbers the segment that opens 'R. Yehuda omer' from printed line 4 to line 5, was read by reviewers mc1-7b-c6 and mc1-7b-c7 (10 of 10 planted errors each, no S1 or S2) and by mc1-7b-c5, whose paths the scorer could not match (3 of 10) and who was replaced. That version is not merged: it renames a line id, and the stored Rashi pilot cohort that names the old id cannot follow without a change to the repair scope guard, which is held for the owner. Those reviews are not counted or kept here. The wrong line label therefore remains, as a layout point flagged for the owner.",
+  "Ledger: auditor mc1-7b-L wrote the ledger of the page as first measured. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the one source-link entry as repaired."
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn ahead of re-measurement: the printed line label of Yoma.7b.2 is being corrected from line 4 to line 5 (owner approved on 2026-12-16), which changes the page."
+ }
+}

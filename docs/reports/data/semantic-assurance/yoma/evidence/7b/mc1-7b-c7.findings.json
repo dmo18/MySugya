@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-7b-c7",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: the tail of the baraita begun on 7a: 'so it bears only the sin of tumah, which was permitted from its general rule in the community'; the Gemara: this is difficult for Rav Sheshet. Lines 2-4: answer, it is a tannaitic dispute (tannai hi); baraita: the tzitz effects acceptance whether or not it is on his forehead, the words of R. Shimon. Lines 5-6: R. Yehuda: while still on his forehead it effects acceptance, otherwise not. Lines 6-8: R. Shimon to him: the Kohen Gadol on Yom Kippur proves it, not on his forehead and it effects acceptance (Rashi 8-10: during the inner service of the day, which he does not enter in golden garments). Lines 8-10: R. Yehuda to him: leave the Kohen Gadol on Yom Kippur, for tumah was permitted to him in the community (Rashi 10-12: it is all a communal offering and needs no appeasement by the tzitz). Lines 10-11: the Gemara infers that R. Shimon holds tumah is overridden (dchuya) in the community (Rashi 12-13: and the tzitz appeases for it, and this is the tannaitic dispute). Lines 11-12: Abaye: when the tzitz is broken all agree it does not effect acceptance; they disagree when it hangs on a peg (Rashi 13-15: an independent statement to explain their dispute; sichta = yated). Line 13: R. Yehuda holds 'on the forehead ... and he shall bear'; R. Shimon holds 'always, for acceptance before the Lord'. Lines 14-15: what is 'always'? If always on his forehead, is that possible, must he not go to the privy and sleep? Rather it always effects acceptance. Lines 15-17: and for R. Yehuda too 'always' is written? That 'always' means he must not divert his mind from it, as Rabba bar Rav Huna, who said: a person is obligated to touch his tefillin every hour, a fortiori from the tzitz. Line 18: 'umah', the first word of the a fortiori and of the next amud (catchword); the argument itself is on 8a. Nothing is decided on the page. Rashi 1-5 explain 'ha eino nose' (ha = 'it follows'; only the sin of an offering's tumah, treated leniently because it was permitted to the community; the baraita says 'permitted', so it is a permission in the community); Rashi 6-7: on the High Priest's forehead when tumah befell the offering; Rashi 16-17 give the verse Exodus 28; Rashi 18 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7 anything added that is wrong",
+   "quote": "the sin of an pure offering",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "עון קרבן טומאה"
+   },
+   "problem": "Rashi says the tzitz bears only the sin of an offering's impurity (tumah); the English says 'pure offering', the opposite.",
+   "fix": "anything except the sin of an offering's impurity. And why do we rule leniently here? Because we find"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "teaches that it was forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "קתני מיהא שהותרה"
+   },
+   "problem": "Rashi says the baraita teaches that it was permitted (hutrah) for the community; the English says 'forbidden', which also contradicts the next line's conclusion that it is a permission.",
+   "fix": "Yet [the baraita] nonetheless teaches that it was permitted"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines",
+   "quote": "what they are actually disputing. 'On a peg' - meaning a wooden peg [where the tzitz hangs when removed].",
+   "hebrew": {
+    "src": "r",
+    "lines": 7,
+    "quote": "כשאירעה טומאה על הקרבן"
+   },
+   "problem": "The English of entries 7 and 15 is exchanged. Entry 7 (Hebrew: of the High Priest, when impurity befell the offering) carries the English of entry 15 (to explain their dispute; 'on a peg': a yated), and entry 15 carries the English of entry 7.",
+   "fix": "rashi[7].en: \"[Kohen] Gadol's forehead, at the time impurity befell the offering.\" rashi[15].en: \"what they are actually disputing. 'On a peg' - meaning a peg (yated).\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "מכלל דר\"ש סבר טומאה דחויה"
+   },
+   "problem": "The page only infers that R. Shimon holds tumah is overridden in the community. Nothing on the page speaks of doubts or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disagree about more than the forehead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי שמעון ר' יהודה"
+   },
+   "problem": "The baraita has two disputants, R. Shimon and R. Yehuda; there is no third party to the exchange.",
+   "fix": "So the exchange reveals that the two disagree about more than the forehead",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this baraita R. Shimon says the tzitz effects acceptance even off the forehead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "טומאה דחויה היא בציבור"
+   },
+   "problem": "The topic's lines set out an undecided tannaitic dispute and an inference about R. Shimon's view; no line states a ruling or says the halacha follows anyone. finalRuling must be empty here.",
+   "fix": "\"\" (empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names; two sages exchanged through the topic",
+   "quote": "Rabba relies on 'on the forehead... and he shall bear' ... as R. Yehuda bar Rav Huna said",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "רבי יהודה סבר על מצח ונשא"
+   },
+   "problem": "Through the whole topic R. Shimon's opponent is called 'Rabba' and the amora of the tefillin teaching is called 'R. Yehuda bar Rav Huna'. The Hebrew has R. Yehuda as the tanna (line 13, and 'ולרבי יהודה נמי' on line 15) and Rabba bar Rav Huna as the amora (lines 16-17, 'כדרבה בר רב הונא'). The page summary and the source-link notes have the names right.",
+   "fix": "Replace 'Rabba' with 'R. Yehuda' and 'R. Yehuda bar Rav Huna' with 'Rabba bar Rav Huna' in every listed field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker (rated lower, in doubt)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "מאי תמיד אילימא תמיד על מצחו"
+   },
+   "problem": "The question 'what is always?' is the anonymous Gemara's analysis of R. Shimon's verse, not marked as Abaye's words; the write-up itself gives the answer and the following steps of the same back-and-forth to 'Gemara', and the summary says 'The Gemara asks what always means'.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / wrong ruling",
+   "quote": "A person is exempt to touch his tefillin every hour",
+   "hebrew": {
+    "src": "g",
+    "lines": 17,
+    "quote": "חייב אדם למשמש בתפיליו"
+   },
+   "problem": "The Hebrew says a person is obligated (chayav) to touch his tefillin every hour; the answer says 'exempt'.",
+   "fix": "A person is obligated to touch his tefillin every hour, a fortiori from the tzitz."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it as a peg (yated)",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "בסיכתא. יתד"
+   },
+   "problem": "The Gemara only says 'דתלי בסיכתא'. The gloss 'yated' is Rashi's (entry 15), not the Gemara's.",
+   "fix": "Sichta: Rashi explains it as a peg (yated); the case is a tzitz hanging on a peg rather than worn."
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "\"endVilnaLine\": 10",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "היא בציבור אמר אביי"
+   },
+   "problem": "The last two words of the topic's final segment (yoma-007b-l08), 'היא בציבור', stand at the head of line 11, which the range does not declare as shared.",
+   "fix": "Per P11 this is a coordinate point only; optionally declare line 11 as shared."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 224,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (only the packet was available).",
+  "Whether the 7a and 8a topic ids named in relatedSugyot and requiresUnderstanding exist; only the context lines of those amudim are in the packet.",
+  "segmentEn and layout are owner-only layers; I read them against the Hebrew and found nothing to flag, but Sefaria's bracketed elaborations were not judged as findings."
+ ]
+}
