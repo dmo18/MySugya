@@ -20174,7 +20174,7 @@ const DAF_CONTENT = {
         display: {
           title: "Eli's sons: delayed bird-offerings and desecration of sacrifices",
           oneLine: "The two sins of Eli's sons are completed: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim is shown from the verse in which the priest's servant demands raw meat before the fat is burned.",
-          shortSummary: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands. Their second sin, bizayon kodashim, is shown from the verse: before the fat was burned, the priest's servant would come and say to the man sacrificing, 'Give meat to roast for the priest; he will not take cooked meat from you, only raw.' When the man answered, 'Let them first burn the fat, then take as you desire,' the servant said, 'No, give it now, and if not, I will take it by force.' The verse continues that the sin of the young men was very great before the Lord.",
+          shortSummary: "Because Eli's sons delayed the women's bird-offerings, scripture regards them as if they had lain with the women. Rashi explains that the women brought these offerings after childbirth in order to become pure, waited there until the offerings were brought, and were delayed from returning to their husbands. Their second sin, bizayon kodashim, is shown from the verse: before the fat was burned, the priest's servant would come and say to the man sacrificing, 'Give meat to roast for the priest; he will not take cooked meat from you, only raw.' When the man answered, 'Let them first burn the fat, then take as you desire,' the servant said, 'Give it now, and if not, I will take it by force.' The verse continues that the sin of the young men was very great before the Lord.",
           whats: "This section completes the account of the sins of Eli's sons: the delayed bird-offerings, which scripture regards as if they had lain with the women, and the demand for raw meat before the fat was burned, backed by a threat to take it by force.",
           hint: "What did Eli's sons do with the women's bird-offerings, and what did their servant demand before the fat was burned?"
         },
@@ -20192,7 +20192,7 @@ const DAF_CONTENT = {
             category: "aggadic",
             notes: "The Gemara reads the verse's language of lying with the women as scripture's attribution for delaying their offerings; Rashi supplies how the delay affected the women."
           },
-          ahaMoment: "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'No, give it now, and if not, I will take it by force.'",
+          ahaMoment: "In the verse, the worshipper asks only that the fat be burned first, and the priest's servant answers, 'Give it now, and if not, I will take it by force.'",
           learningBlocker: "The Gemara states only that Eli's sons delayed the bird-offerings. That the women were waiting to become pure after childbirth and were kept from their husbands is Rashi's explanation, not a statement of the Gemara itself.",
           memoryAnchor: "Two sins of Eli's sons: delaying the kinim (bird-offerings), which scripture regards as if they lay with the women; and demanding raw meat before the fat was burned, under threat of force - bizayon kodashim."
         },
@@ -20225,7 +20225,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Bizayon kodashim: raw meat seized before fat was burned",
             speaker: "Gemara",
-            text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'No, give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
+            text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'Give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20657,28 +20657,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Was there no sinat chinam in the First Temple? It was among the princes",
-          oneLine: "The Gemara challenges: was there no sinat chinam in the First Temple, given Ezekiel's verse as R. Elazar expounds it about people who eat and drink together and stab each other with their tongues? It answers that this was among the princes of Israel.",
-          shortSummary: "The Gemara asks: was there no sinat chinam in the First Temple era? Ezekiel writes, 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said these are people who eat and drink with one another and stab one another with the swords of their tongues. The Gemara answers: that was among the princes of Israel, as it is written, 'Cry and wail, son of man, for it is upon My people'; and a baraita teaches: 'Cry and wail, son of man' - one might think it applies to all, so the verse says 'it is upon all the princes of Israel.'",
-          whats: "This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Elazar expounds it; the answer limits that behavior to the princes of Israel, supported by a verse and a baraita.",
+          oneLine: "The Gemara challenges: was there no sinat chinam in the First Temple, given Ezekiel's verse as R. Eliezer expounds it about people who eat and drink together and stab each other with their tongues? It answers that this was among the princes of Israel.",
+          shortSummary: "The Gemara asks: was there no sinat chinam in the First Temple era? Ezekiel writes, 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Eliezer (the printed text sets this name in parentheses) said these are people who eat and drink with one another and stab one another with the swords of their tongues. The Gemara answers: that was among the princes of Israel, as it is written, 'Cry and wail, son of man, for it is upon My people'; and a baraita teaches: 'Cry and wail, son of man' - one might think it applies to all, so the verse says 'it is upon all the princes of Israel.'",
+          whats: "This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Eliezer expounds it; the answer limits that behavior to the princes of Israel, supported by a verse and a baraita.",
           hint: "How does the Gemara answer the evidence that sinat chinam also existed in the First Temple era?"
         },
         learning: {
           learnerQuestion: "What evidence suggests sinat chinam existed in the First Temple era, and how does the Gemara answer it?",
-          coreTension: "If sinat chinam was the Second Temple's sin, R. Elazar's exposition of Ezekiel seems to show it in the First Temple era as well: people eating and drinking together while stabbing each other with their tongues.",
+          coreTension: "If sinat chinam was the Second Temple's sin, R. Eliezer's exposition of Ezekiel seems to show it in the First Temple era as well: people eating and drinking together while stabbing each other with their tongues.",
           coreMove: "The Gemara answers by locating the behavior among the princes of Israel, citing the verse 'Cry and wail, son of man, for it is upon My people,' and a baraita that reads the verse as 'upon all the princes of Israel' rather than upon all.",
           resolution: "The challenge is answered: the sinat chinam Ezekiel describes was among the princes of Israel. A baraita supports this: one might think the verse applies to all, but it says 'upon all the princes of Israel.'",
           takeaway: {
             type: "conceptual",
-            text: "The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Elazar describes but by saying it was among the princes of Israel."
+            text: "The Gemara answers the challenge from Ezekiel's verse not by denying the behavior R. Eliezer describes but by saying it was among the princes of Israel."
           },
           reasoningPattern: {
             id: "challenge-narrowed-by-scope",
             category: "aggadic",
             notes: "The Gemara answers the challenge by restricting the verse's subject to the princes of Israel."
           },
-          ahaMoment: "In R. Elazar's exposition, the people who stab one another with the swords of their tongues are people who eat and drink with one another.",
-          learningBlocker: "R. Elazar's statement is part of the challenge, not the answer: it shows what Ezekiel's verse describes. The answer is the Gemara's statement that this was among the princes of Israel.",
-          memoryAnchor: "Challenge: Ezekiel's verse, per R. Elazar - eating and drinking together, stabbing with the tongue. Answer: that was among the princes of Israel."
+          ahaMoment: "In R. Eliezer's exposition, the people who stab one another with the swords of their tongues are people who eat and drink with one another.",
+          learningBlocker: "R. Eliezer's statement is part of the challenge, not the answer: it shows what Ezekiel's verse describes. The answer is the Gemara's statement that this was among the princes of Israel.",
+          memoryAnchor: "Challenge: Ezekiel's verse, per R. Eliezer - eating and drinking together, stabbing with the tongue. Answer: that was among the princes of Israel."
         },
         lines: [
           { id: "yoma-009b-l32", kind: "gemara", he: "וּבְמִקְדָּשׁ רִאשׁוֹן לָא הֲוָה בֵּיהּ שִׂנְאַת חִנָּם? וְהָכְתִיב: ״מְגוּרֵי אֶל\nחֶרֶב הָיוּ אֶת עַמִּי לָכֵן סְפוֹק אֶל יָרֵךְ״, וְאָמַר רַבִּי (אֱלִיעֶזֶר): אֵלּוּ בְּנֵי אָדָם שֶׁאוֹכְלִין וְשׁוֹתִין זֶה עִם זֶה וְדוֹקְרִין\nזֶה אֶת זֶה בַּחֲרָבוֹת שֶׁבִּלְשׁוֹנָם.",
@@ -20694,13 +20694,13 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Challenge: was there no sinat chinam in the First Temple?",
             speaker: "Gemara",
-            text: "And in the First Temple was there no sinat chinam? Isn't it written (Ezekiel): 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Elazar said: these are people who eat and drink with one another and stab one another with the swords of their tongues.",
+            text: "And in the First Temple was there no sinat chinam? Isn't it written (Ezekiel): 'They are thrust to the sword with My people; therefore strike your thigh,' and R. Eliezer said: these are people who eat and drink with one another and stab one another with the swords of their tongues.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-009b-l32",
                 vilnaLine: 32,
-                note: "Challenge from Ezekiel's verse as expounded by R. Elazar"
+                note: "Challenge from Ezekiel's verse as expounded by R. Eliezer"
               }
             ]
           },
@@ -20731,7 +20731,7 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "R. Elazar's statement about eating and drinking together is the Gemara's answer to the challenge.",
+            misconception: "R. Eliezer's statement about eating and drinking together is the Gemara's answer to the challenge.",
             correction: "It is part of the challenge: it shows that Ezekiel's verse describes sinat chinam. The answer is that this was among the princes of Israel."
           }
         ],
@@ -20749,14 +20749,14 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "People eating and drinking together while stabbing one another 'with the swords of their tongues' - R. Elazar's reading of Ezekiel's verse, which the Gemara and a baraita place among the princes of Israel.",
+            item: "People eating and drinking together while stabbing one another 'with the swords of their tongues' - R. Eliezer's reading of Ezekiel's verse, which the Gemara and a baraita place among the princes of Israel.",
             type: "action",
             label: "Sinat chinam among the nesi'im"
           }
         ],
         quizSeeds: [
           {
-            question: "In the challenge, what does R. Elazar say Ezekiel's verse describes?",
+            question: "In the challenge, what does R. Eliezer say Ezekiel's verse describes?",
             answer: "People who eat and drink with one another and stab one another with the swords of their tongues."
           },
           {
