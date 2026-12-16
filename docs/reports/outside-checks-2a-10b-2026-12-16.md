@@ -72,9 +72,9 @@ Each stored printed line was looked for on the typeset page as a run of letters 
 |---|---|---|---|---|
 | Gemara | 611 | 593 | 8 | 10 |
 | Rashi | 748 | 702 | 15 | 31 |
-| Tosafot | 1004 | 896 | 24 | 84 |
+| Tosafot | 1000 | 896 | 24 | 80 |
 
-Every line in the last two columns was then read against the typeset row it belongs to. No line break difference was found in any of the three layers. The unmatched lines are explained by type the program does not read as part of the line (parenthesised and bracketed words, citations in small type, the opening words of a comment, which are set in another face) and by the word differences listed in 6.3. For Tosafot, 61 of the 84 match at the line end only because the large opening word is not measured, 12 match at the start only because a citation runs over the line end, and 7 short lines (an opening word and little else) are not confirmed either way.
+Every line in the last two columns was then read against the typeset row it belongs to. No line break difference was found in any of the three layers. The unmatched lines are explained by type the program does not read as part of the line (parenthesised and bracketed words, citations in small type, the opening words of a comment, which are set in another face) and by the word differences listed in 6.3. For Tosafot, 61 of the 80 match at the line end only because the large opening word is not measured, 12 match at the start only because a citation runs over the line end, and 7 short lines (an opening word and little else) are not confirmed either way.
 
 ### 6.2 Gemara line breaks against the photographed print
 
