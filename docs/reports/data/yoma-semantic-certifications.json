@@ -100632,7 +100632,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "4604b7ceb62632b47c6f5139ce00e46f987bf5b2",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-9b-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-9b-c3 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+    },
+    "reviewId": "mc1-9b-c3",
+    "reviewedSemanticFingerprint": "0cf0865e9b48cf898db19d4a28ddb509f1efa110f997f891e25a9d9def203979",
+    "reviewedSourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
+    "reviewerContextId": "isolated-agent-folder-mc1-9b-c3",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "0cf0865e9b48cf898db19d4a28ddb509f1efa110f997f891e25a9d9def203979",
+   "sourceFingerprint": "2eef43bd382e3d953ee0d37c7f06cee38b802450a365e09ad187809f86040aca",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-009b-s01"
   },
   "yoma-009b-s02": {
@@ -104164,7 +104178,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "4604b7ceb62632b47c6f5139ce00e46f987bf5b2",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-9b-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-9b-c3 read the Hebrew first from a seeded packet of this exact page and confirmed no S1 or S2 against the page as it stands; a second blind reviewer did the same. Planted-error scores are in the assurance record."
+    },
+    "reviewId": "mc1-9b-c3",
+    "reviewedSemanticFingerprint": "21f432b07ed71fb70d268769fdeca5ed2340d580a60a85686a111b69c1ed1808",
+    "reviewedSourceFingerprint": "f6da94462ce522a6f25ca7e179bd7af32a36b92a716ac209616dc22ecba10502",
+    "reviewerContextId": "isolated-agent-folder-mc1-9b-c3",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "21f432b07ed71fb70d268769fdeca5ed2340d580a60a85686a111b69c1ed1808",
+   "sourceFingerprint": "f6da94462ce522a6f25ca7e179bd7af32a36b92a716ac209616dc22ecba10502",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-009b-s04"
   },
   "yoma-009b-s05": {
