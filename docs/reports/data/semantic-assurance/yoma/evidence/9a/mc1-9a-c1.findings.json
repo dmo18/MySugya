@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-9a-c1",
+ "contextId": "isolated-agent-folder-mc1-9a-c1",
+ "daf": "9a",
+ "pageReading": "Lines 1-2 (seg l01): end of the baraita begun on 8b: 'because he sent throughout the borders of Israel and saw that they separate only teruma gedola' (Rashi 1-2: Yochanan Kohen Gadol who decreed on demai, Sotah 48a). Lines 2-4 (seg l02): Gemara: maaser rishon and maaser ani also not, hamotzi mechaveiro alav hare'ayah (Rashi 2-7: once separated and no longer tevel there is only doubtful robbery of Levites and poor, except terumat maaser which goes to a kohen because of a prohibition and sin of death in eating it; to Levite and poor he says bring proof that the am ha'aretz I bought from did not tithe). Lines 4-5: challenge: but maaser sheni, let them separate, take up and eat it in Jerusalem (Rashi 7-11: it has the prohibition 'you may not eat in your gates', and they lose nothing since they eat it themselves in Jerusalem). Lines 5-8 (seg l05): Ulla: since these parhedrin beat them all twelve months and tell them 'sell cheap, sell cheap', the Rabbis did not burden them (Rashi 11-17: 'them' = the bakers; appointees are renewed yearly and press for pretexts to collect money; they relied on most amei ha'aretz tithing). What are parhedrin? Pursei (Rashi 17: king's officers). Lines 8-13 (seg l08): Rabba bar bar Chana in the name of R. Yochanan on Proverbs 10:27: 'fear of the Lord adds days' = First Temple, stood 410 years, only 18 High Priests. Lines 13-17 (seg l13): 'years of the wicked shortened' = Second Temple, stood 420 years, more than 300 priests; take out 40 years of Shimon HaTzaddik, 80 of Yochanan Kohen Gadol, 10 of Yishmael ben Pavi, and some say 11 of R. Elazar ben Charsom; from there on calculate: each one did not complete his year. Lines 17-21 (seg l17): R. Yochanan ben Torta: why was Shiloh destroyed? Two things were in it, gilui arayot and bizayon kodashim. Gilui arayot as written (1 Sam 2:22) about Eli's sons and the women at the Tent of Meeting. The Gemara: and although R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is only mistaken, 'since' (line 21) ... Line 22 'sheshahu' is the catchword; sentence continues on 9b. Nothing halachic is decided; bizayon kodashim not reached. Rashi 18 is the catchword. No Rashi on lines 8-21.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "all thirty months",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "כל י\"ב חדש"
+   },
+   "problem": "Ulla says the parhedrin beat them all twelve months (y\"b chodesh; pointed text: shneim asar chodesh). The write-up says thirty months in seven fields, and contradicts its own oneLine and memoryAnchor ('all year') and the English shown.",
+   "fix": "all twelve months"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation put in the Gemara's mouth)",
+   "quote": "The Gemara states that once separated and released from tevel, only a doubt of robbing the Levites and the poor remains",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "ואפקעיה משום טבל אין בו אלא ספק גזל לויים ועניים"
+   },
+   "problem": "The Gemara on lines 2-4 says only 'maaser rishon and maaser ani also not: hamotzi mechaveiro alav hare'ayah'. The reasoning about release from tevel, doubtful robbery of Levites and the poor, and terumat maaser going to a kohen is Rashi (entries 2-7), not the Gemara.",
+   "fix": "Rashi explains that once separated and released from tevel, only a doubt of robbing the Levites and the poor remains ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / mistranslation that changes the meaning",
+   "quote": "there is a prohibition and a sin exempt to death in eating it",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "שיש איסור ועון"
+   },
+   "problem": "Rashi (entries 4-5) says eating terumat maaser carries a prohibition and a sin [punishable by] death (issur va'avon mitah ba'akhilatah). 'Exempt to death' reverses or garbles the sense; it is presented as Rashi's own words.",
+   "fix": "there is a prohibition and a sin liable to death in eating it",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[4].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-009a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "מאי פרהדרין פורסי"
+   },
+   "problem": "'Mai parhedrin? Pursei' stands on Vilna line 8 but belongs to segment yoma-009a-l05; the link names yoma-009a-l08, the segment that begins later on that same line (Amar Rabba bar bar Chana). Right Vilna line, neighbouring segment.",
+   "fix": "lineId yoma-009a-l05, vilnaLine 8"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged (P8)",
+   "quote": "Rabbah bar bar Chana in R. Elazar ben Charsom's name ... and some say the 11 R. Yochanan served",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "א\"ר יוחנן מאי דכתיב"
+   },
+   "problem": "The statement is by Rabba bar bar Chana in the name of R. Yochanan (lines 8-9), and the 'some say eleven years' tenure is that of R. Elazar ben Charsom (line 16: y\"a sheshimesh R. Elazar ben Charsom). Throughout this topic the two names are exchanged: R. Elazar ben Charsom is made the author and R. Yochanan the High Priest who served 11 years. The page summary has them the right way round.",
+   "fix": "Rabbah bar bar Chana in R. Yochanan's name ...; and some say the 11 years R. Elazar ben Charsom served"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim the page does not make (false general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "מפני שהיו בה שני דברים"
+   },
+   "problem": "Nothing on lines 17-22 states or implies a rule about doubts; the topic is an aggadic statement on why Shiloh was destroyed. The sentence is an invented addition (and such a rule is not even true as stated).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on a narrative topic whose resolution is not reached",
+   "quote": "The halacha follows this conclusion: On 9a, R. Yochanan ben Torta attributes Shiloh's destruction to gilui arayot and bizayon kodashim",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "חרבה שילה מפני שהיו בה שני דברים"
+   },
+   "problem": "The topic is aggadic and its own resolution says 'Not reached on 9a'. No halachic ruling is stated on these lines, so finalRuling must be empty; calling the narrative 'the halacha' is misleading.",
+   "fix": "\"\" (empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan ben Torta",
+   "hebrew": {
+    "src": "g",
+    "lines": 20,
+    "quote": "ואע\"ג דאמר ר' שמואל בר"
+   },
+   "problem": "The 'even though R. Shmuel bar Nachmani said in R. Yochanan's name ...' qualification is the Gemara's anonymous Aramaic comment on the proof verse (ve'af al gav de'amar), as the write-up itself says in shortSummary, whats and coreMove ('the Gemara continues'). The step credits it to R. Yochanan ben Torta.",
+   "fix": "Gemara (qualifying the verse; citing R. Shmuel bar Nachmani in R. Yochanan's name)",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7",
+   "quote": "did not tithe. 'Let them separate it and bring it up' - for it carries",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "לפי ששלח. יוחנן כהן גדול שגזר על הדמאי"
+   },
+   "problem": "Entry 1 (lefi sheshalach - Yochanan Kohen Gadol who decreed on demai, in Sotah, chapter Egla Arufa) carries the English of entry 7 (mimenu: nafrishu venasku - sheharei yesh bo), and entry 7 carries the English of entry 1.",
+   "fix": "rashi[1].en: 'Because he sent' - Yochanan the High Priest, who decreed concerning demai; in Sotah, in the chapter Egla Arufa. rashi[7].en: did not tithe. 'Let them separate it and bring it up' - for it carries"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7",
+   "quote": "do tithe. 'Pursei' - officers of the king.",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "מיתה באכילתה וללוי ועני יאמר הביאו"
+   },
+   "problem": "Entry 5 (mitah ba'akhilatah, ulelevi ve'ani yomar havi'u) carries the English of entry 17 (ma'asrin hen: pursei - pekidei hamelekh), and entry 17 carries the English of entry 5. The pursei gloss is thus shown under the burden-of-proof segment and the terumat maaser words under Ulla's segment.",
+   "fix": "rashi[5].en: of death in eating it; but to the Levite and the poor man he may say: bring. rashi[17].en: do tithe. 'Pursei' - officers of the king."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two entries exchanged); P7, P1",
+   "quote": "'That they delayed' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "ראיה שלא עישר עם הארץ שלקחתי"
+   },
+   "problem": "Entry 6 (re'ayah shelo isser am ha'aretz shelakachti) carries the catchword note that belongs to entry 18 (sheshahu), and entry 18, the catchword, carries the English of entry 6.",
+   "fix": "rashi[6].en: proof that the am haaretz from whom I bought. rashi[18].en: 'That they delayed' - the printed catchword: the first word of Rashi on the next amud."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (outside the packet).",
+  "Whether the related-topic ids on 8b and 9b (yoma-008b-s02, yoma-008b-s03, yoma-009b-s01) exist and are the right topics; only five lines of 9b and the 8b lines given were visible.",
+  "Rashi's 'Sotah 48a' reference and the verse references (Proverbs 10:27, 1 Samuel 2:22) were not checked against outside texts.",
+  "The segment English (Sefaria) and layout were read for agreement with the Hebrew but are owner-only layers; nothing flagged beyond the empty English on the catchword segment yoma-009a-l22, which is expected."
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-9a-c2",
+ "contextId": "isolated-agent-folder-mc1-9a-c2",
+ "daf": "9a",
+ "pageReading": "Lines 1-2: end of the baraita begun on 8b: because he (Rashi: Yochanan the High Priest, who decreed on demai, Sotah 48a) sent through all the borders of Israel and saw they separated only terumah gedolah. Lines 2-4: Gemara: first tithe and poor man's tithe are also not required - hamotzi mechaveiro alav hareaya (Rashi: once separated only a doubt of robbing Levites and the poor remains, except terumat maaser which goes to a kohen because of a death-liable prohibition; the Levite and poor must bring proof the am haaretz did not tithe). Lines 4-5: challenge: second tithe - let them separate it, take it up and eat it in Jerusalem (Rashi: prohibition of eating within your gates; they lose nothing). Lines 5-8: Ulla: since these parhedrin beat them (Rashi: the bakers) all twelve months and say sell cheaply, the Rabbis did not burden them (Rashi: relied on most amei haaretz tithing). What are parhedrin? Pursei (Rashi: king's officers). Lines 8-13: Rabbah bar bar Chana in R. Yochanan's name on Proverbs 10:27: 'fear of the Lord adds days' is the First Temple, 410 years, only 18 High Priests. Lines 13-17: 'years of the wicked shortened' is the Second Temple, 420 years, more than 300 priests; take out 40 years of Shimon HaTzaddik, 80 of Yochanan the High Priest, 10 of Yishmael ben Pavi, some say 11 of R. Elazar ben Charsom; from there on each did not complete his year. Lines 17-20: R. Yochanan ben Torta: why was Shiloh destroyed? Two things: gilui arayot and bizayon kodashim. Gilui arayot from 1 Samuel 2:22. Lines 20-22: and although R. Shmuel bar Nachmani said in R. Yochanan's name that whoever says Eli's sons sinned is mistaken, 'since' - line 22 is the catchword ששהו. Sentence left open; bizayon kodashim not reached.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (English does not translate its printed line)",
+   "quote": "and they relied on saying that most amei haaretz",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "ואפקעיה משום טבל אין בו אלא ספק גזל לויים ועניים חוץ"
+   },
+   "problem": "The helper English of Rashi lines 3 and 16 is exchanged. Line 3 (ואפקעיה משום טבל...) carries the English of line 16 (וסמכו לומר שרוב עמי הארץ), and line 16 carries the English of line 3.",
+   "fix": "rashi[3].en: 'and released it from tevel status, there is in it only a doubt of robbing the Levites and the poor; except'. rashi[16].en: 'and they relied on saying that most amei haaretz'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 / P1",
+   "quote": "'That they delayed' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "מתרומת מעשר שבתוך מעשר ראשון אותה יתן לכהן שיש איסור ועון"
+   },
+   "problem": "The helper English of Rashi lines 4 and 18 is exchanged. Line 4 (about terumat maaser inside first tithe, given to a kohen) carries the catchword note, and the catchword entry 18 (ששהו) carries the translation of line 4.",
+   "fix": "rashi[4].en: 'for the terumat maaser within the first tithe - that he must give to a priest, since there is a prohibition, and the sin'. rashi[18].en: ''That they delayed' - the printed catchword: the first word of Rashi on the next amud.'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "from year to year the appointees are replaced,",
+   "hebrew": {
+    "src": "r",
+    "lines": 6,
+    "quote": "ראיה שלא עישר עם הארץ שלקחתי"
+   },
+   "problem": "The helper English of Rashi lines 6 and 13 is exchanged. Line 6 (ראיה שלא עישר עם הארץ שלקחתי) carries the English of line 13 (משנה לשנה הממונים מתחדשין), and line 13 carries the English of line 6.",
+   "fix": "rashi[6].en: 'proof that the am haaretz from whom I bought'. rashi[13].en: 'from year to year the appointees are replaced,'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": 5,
+    "quote": "אמר עולא מתוך שפרהדרין"
+   },
+   "problem": "The answer about the parhedrin is said by Ulla by name (אמר עולא), not by the anonymous Gemara; the step's own label says Ulla.",
+   "fix": "Ulla"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation put in the Gemara's mouth)",
+   "quote": "The Gemara states that the buyer can tell the Levite and the poor man to bring proof that the am ha'aretz seller did not tithe.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "וללוי ועני יאמר הביאו"
+   },
+   "problem": "The Gemara says only המוציא מחבירו עליו הראיה. That the buyer tells the Levite and the poor man to bring proof that the am ha'aretz did not tithe is Rashi's explanation (Rashi lines 5-7), as the other fields of this topic correctly say.",
+   "fix": "Rashi explains that the buyer can tell the Levite and the poor man to bring proof that the am ha'aretz seller did not tithe."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page; a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא אטרחונהו רבנן"
+   },
+   "problem": "Nothing on the page states such a general rule or calls this passage its source. The page in fact shows leniency in a doubt (burden of proof on the claimant; the Rabbis did not burden the bakers, and Rashi: they relied on most amei ha'aretz tithing).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 reversed term in background (obligated rendered as exempt)",
+   "quote": "the Sages exempt bakers to separate only terumat maaser and challah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא אטרחונהו רבנן"
+   },
+   "problem": "The Mishnah quoted on 8b (context lines 29-30: לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה) says the Sages obligated the bakers to separate only terumat maaser and challah. 'Exempt ... to separate only' reverses or garbles this: those two are the gifts they must separate, the rest is what they are spared (as 9a's לא אטרחונהו רבנן shows).",
+   "fix": "a Mishnah quoted there says the Sages obligated bakers to separate only terumat maaser and challah",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[4].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-009a-l08",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "מאי פרהדרין פורסי"
+   },
+   "problem": "The words מאי פרהדרין פורסי stand on Vilna line 8 but belong to segment yoma-009a-l05; the link names yoma-009a-l08, the segment that begins later on that same line (Rabbah bar bar Chana's statement). Vilna line is right.",
+   "fix": "lineId yoma-009a-l05, vilnaLine 8 (if the checker allows)."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (through the topic)",
+   "quote": "the three halves of the verse as the three Temples",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "זה מקדש ראשון שעמד"
+   },
+   "problem": "The verse has two halves and the statement assigns them to two Temples: 'the fear of the Lord adds days' to the First Temple and 'the years of the wicked will be shortened' to the Second (זה מקדש ראשון ... זה מקדש שני). There are no three halves and no third Temple on the page.",
+   "fix": "'two halves' everywhere; in whats: 'reads the two halves of the verse as the two Temples'."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty on a narrative/aggadic topic",
+   "quote": "The halacha follows this conclusion: The Proverbs contrast is illustrated through the High Priests: in the First Temple only 18 served in 410 years, whereas in the Second Temple, apart from the tenures removed, each did not complete his year.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מאי דכתיב יראת ה'"
+   },
+   "problem": "The topic is an aggadic exposition of a verse (מאי דכתיב). The page states no halachic ruling, and nothing says 'the halacha follows'.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; two sages exchanged through the topic (P8)",
+   "quote": "R. Shmuel bar Nachmani says Shiloh was destroyed for gilui arayot and bizayon kodashim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "א\"ר יוחנן בן תורתא מפני מה"
+   },
+   "problem": "The two sages are exchanged throughout this topic. On the page R. Yochanan ben Torta asks and answers why Shiloh was destroyed (line 17), and R. Shmuel bar Nachmani in R. Yochanan's name says that whoever says Eli's sons sinned is mistaken (lines 20-21: דאמר ר' שמואל בר נחמני א\"ר יוחנן). The page summary and the step-01 source note have it right.",
+   "fix": "Everywhere in this topic: R. Yochanan ben Torta gives the two causes of Shiloh's destruction; R. Shmuel bar Nachmani in R. Yochanan's name says whoever says Eli's sons sinned is mistaken."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 226,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna edition (not possible from the packet).",
+  "Whether the related/prerequisite sugya ids on other amudim (yoma-008b-s02, yoma-008b-s03, yoma-009b-s01) exist and are described correctly; only the five context lines were available.",
+  "The Sefaria English (segmentEn) was read for agreement with the write-up but its interpolated explanations were not judged; yoma-009a-l17 enShown adds bridging words about an alternative interpretation that anticipate the next amud (owner layer, not filed).",
+  "F7 rests on the previous amud's context lines 29-30, which cannot be quoted in the on-page hebrew field; the on-page quote given is only supporting."
+ ]
+}

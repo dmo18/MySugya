@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-5b-c6",
+ "contextId": "isolated-agent-folder-mc1-5b-c6",
+ "daf": "5b",
+ "pageReading": "L1-2: the end of a question begun on 5a: 'kachah' covers a matter written in this passage; a matter not written in this passage, from where? (Rashi 1-10: the passage is the command of the milu'im in Ve'ata tetzaveh; the unwritten matter is placing the Urim and Tumim, written only in the performance in Tzav.) L2-3: Rav Nachman bar Yitzchak: gezerah shavah petach-petach. L3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi 19-21: written in the performance passage, no gezerah shavah needed). L4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. L5-9: baraita (tanu rabbanan) on three phrases: ki chen tzuveiti - they shall eat it in aninut; ka'asher tziveiti - he said it to them at the time of the event; ka'asher tziva Hashem - not on my own do I say it. Rashi 21-53: the baraita was fixed here because of Rav Ashi's verse; its verses are of the eighth day (mincha, the burned goat, thigh and breast); onenim over Nadav and Avihu; Moses erred because only the offerings of the hour were permitted to an onen, while the Rosh Chodesh goat, an offering for generations, was not permitted; three goats were offered that day. L9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem' includes the trousers and the tenth of the ephah. L12-15: Gemara: granted the trousers, written in the matter of the garments; the tenth of the ephah from where? zeh-zeh from 'zeh korban Aharon uvanav'. L15-18: R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'zeh hadavar asher tziva Hashem' - even speech. L19-22 (new unit): anonymous Gemara: how did he dress them? What was, was. Rather, for the future? Then too Moses will be with them. L22: rather, to understand the verses. L23-25: the sons of R. Chiya and R. Yochanan dispute: Aaron then his sons, or Aaron and his sons at once. L25-28: Abaye: tunic and mitre all agree Aaron first, as Aaron precedes in command and performance; the dispute is the belt. L28-31: Aaron-first: 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; at-once: 'vechagarta otam'. L31-33: challenge to the at-once view from the two performance verses. L34: catchword 'amar'; the challenge is open at the end of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara rejects the trousers, written in the matter of the garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בשלמא מכנסים כתיבי בענינא דבגדים"
+   },
+   "problem": "The Gemara grants (bishlama) the trousers because they are written in the matter of the garments; it does not reject them. It only asks about the tenth of the ephah.",
+   "fix": "The Gemara accepts this for the trousers, written in the matter of the garments, and supplies a gezerah shavah ... for the tenth of the ephah."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "מכנסים אין כתובין בפרשה כשהוא אומר וזה הדבר"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling; the topic is a set of derivations, not a decided halakhic dispute.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "אלא עשירית האיפה מנא לן אתיא זה זה"
+   },
+   "problem": "The page says nothing about later practice; the lines only give the derivation for the tenth of the ephah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "Rashi: the Mishnah is placed here because Rav Ashi expounded 'ki chen tzuveiti'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "קבעה לה ברייתא הכא למדרש כי כן צויתי דשמיני"
+   },
+   "problem": "The text is a baraita (tanu rabbanan); Rashi says 'the baraita' was fixed here. It is not a Mishnah. The step's own speaker field and the other fields say baraita.",
+   "fix": "Rashi: the baraita is placed here because Rav Ashi expounded 'ki chen tzuveiti'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an analytical topic",
+   "quote": "The halacha follows this conclusion: On this amud, three Amoraim give three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "רב משרשיא אמר ושמרתם את משמרת ה' עכובא רב אשי אמר כי כן צויתי עכובא"
+   },
+   "problem": "The topic's lines give three alternative derivations and further expositions; no line states a halakhic ruling in so many words, and nothing says 'the halacha follows'. finalRuling must be empty here.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged)",
+   "quote": "the sons of R. Yochanan and R. Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": 23,
+    "quote": "פליגי בה בני ר' חייא ורבי יוחנן"
+   },
+   "problem": "The Hebrew names the disputants as the sons of R. Chiya, and R. Yochanan. The write-up exchanges the names, making them the sons of R. Yochanan, and R. Chiya. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "the sons of R. Chiya and R. Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sons of R. Chiya and R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כיצד הלבישן מאי דהוה הוה אלא כיצד מלבישן לעתיד לבוא"
+   },
+   "problem": "The objections 'what was, was' and 'in the future Moses is with them' are the anonymous Gemara's, before the sons of R. Chiya and R. Yochanan are introduced on line 23. They are not the speakers of this step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English exchanged between two lines",
+   "quote": "after another. 'What was, was' - and why do we need to ask? 'To explain the verses' - so that they should not contradict each other.",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "אכל תאכלו אותה במקום קדוש כאשר"
+   },
+   "problem": "The English of entries 33 and 60 is exchanged. Entry 33 (the verse 'you should surely have eaten it in a holy place, as') carries the translation of entry 60 ('one after another. What was, was ... vechagarta otam avnet Aharon'), and entry 60 carries the translation of entry 33.",
+   "fix": "rashi[33].en: 'you should surely have eaten it in a holy place, as'. rashi[60].en: \"after another. 'What was, was' - and why do we need to ask? 'To explain the verses' - so that they should not contradict each other. For in the command it is written (Exodus 29): 'and you shall gird them with a belt, Aaron\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English exchanged between two lines",
+   "quote": "he said to them, to the community, on the twenty-third of Adar, when the inauguration began",
+   "hebrew": {
+    "src": "r",
+    "lines": 36,
+    "quote": "תאכלו במקום טהור וגו' כאשר צוה"
+   },
+   "problem": "The English of entries 36 and 58 is exchanged. Entry 36 (the verse 'you shall eat in a pure place etc., as [the Lord] commanded') carries the translation of entry 58 (Moses said it to the community on the 23rd of Adar ...), and entry 58 carries the translation of entry 36.",
+   "fix": "rashi[36].en: \"'you shall eat in a pure place' etc., 'as\". rashi[58].en: \"he said to them, to the community, on the twenty-third of Adar, when the inauguration began, and he assembled the congregation to the opening of the Tent of Meeting, as it is said: 'and the congregation assembled' etc., 'and Moses said\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (reversed term)",
+   "quote": "was not forbidden to a mourner",
+   "hebrew": {
+    "src": "r",
+    "lines": 52,
+    "quote": "לא הותר לאונן"
+   },
+   "problem": "Rashi says the Rosh Chodesh goat, being an offering for all generations, was NOT PERMITTED to an onen. The English says it was not forbidden, the opposite, which also destroys Rashi's point that Moses erred.",
+   "fix": "but the Rosh Chodesh goat, which is an ongoing sacred offering, was not permitted to a mourner."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 224,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-005a-s02 and conceptRefs ids: cannot be resolved from the packet.",
+  "Verse chapter references in the shown Sefaria English and in Rashi (for example Exodus 29, Leviticus 10, Menachot 51b, Shevuot 9b) were not checked against a Bible or other tractates; no outside text was used.",
+  "Hebrew letters were not checked against a printed Vilna.",
+  "Rashi 68 (catchword) is linked to segment l25 rather than the catchword segment l34; not filed, P1."
+ ]
+}

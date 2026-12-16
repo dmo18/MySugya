@@ -1,0 +1,92 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "7a",
+ "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+ "layerFingerprints": {
+  "writeup": "1b80baaab6e4890e1f6b0612c6c1b7becdd268e08ed3c8688d7d8073c88ba3b9",
+  "rashiEn": "3eea5572947f70773c5642201dc9877bb59581d51affd5108d2a8a76c923545d",
+  "rashiLink": "8554fb97c5c3d5a46242286531d1519d4bf2c670ac8cd4e6af3befef98cb4f5c",
+  "segmentEn": "b0f92578747067b279d261448177dcfc3fb9ec846043f06a76857dd64ef30b74",
+  "layout": "66dda6050795c3091f01cb565de3f7ecd77e7655270f5bb83122cd0889aea502",
+  "rashiHe": "9c4098293d8ef32df16c45fc185339d74f8304f90c07909155c14b37ebdd0b25"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-7a-c1",
+   "contextId": "isolated-agent-folder-mc1-7a-c1",
+   "role": "confirmation",
+   "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8a71ab263aff412c5684e3b1e0c934fe5fea256036036519d95590c26dc37c51",
+    "key": "0bd27ef995446af1658cdaea59499a80f3b30edeccae32f09f0c78884178517e"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-c3",
+   "contextId": "isolated-agent-folder-mc1-7a-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "0c1dd84c4ca69e2c2c22983c5870eaf621d3fb2371a64636862cab714622d0e1",
+    "key": "a9ece3d1414c44fc13e06f7575a5a3cac34aeba145576349c9633fc2b3fdfd05"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-L",
+   "contextId": "isolated-agent-folder-mc1-7a-L",
+   "role": "ledger",
+   "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "e7a5bac39912e43cbf1c68f9e50b708d766e41f1e52ad0b457e0155556deac58"
+   },
+   "ledgerEntries": 113,
+   "ledgerClaims": 344,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "cdbc2b0e36abb0e11c9a2013667fed6fdb743b6c709ab7e3fe0c9953ef10f5c1",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "No discovery round was run under the measured process: the page had been repaired earlier after an independent audit, and the two seeded reviews here were run on the page exactly as it stands. Neither confirmed an S1 or S2, so the page was not changed.",
+  "A third blind reviewer (mc1-7a-c2) also reviewed this page and reported no real S1 or S2 (one minor point on Rashi entry 39), but its findings file broke a format rule of the program check, so it is not counted and its file is not kept. Reviewer mc1-7a-c3 replaced it."
+ ]
+}

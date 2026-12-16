@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-5b-d2",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: end of a question carried from 5a: granted a matter written in this passage [is indispensable]; a matter not written in this passage, from where? (Rashi 1-10: 'this passage' is the milu'im command in Ve'ata tetzaveh; the unwritten matter is placing the Urim and Tumim in the breastplate, written in the performance passage Tzav; the mention in Tetzaveh belongs to the making of the garments, where 'kachah' for indispensability is not written.) Lines 2-3: Rav Nachman bar Yitzchak: learn 'petach' - 'petach'. Lines 3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi 18-21: written in the performance passage, so no gezerah shavah needed). Lines 4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. Lines 5-9: baraita (tanu rabbanan) on three phrases: 'ki chen tzuveiti' - they shall eat it in aninut; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - I do not say it on my own. Rashi 21-53: brought here because of Rav Ashi's verse, but these are eighth-day verses (mincha, burned sin-offering goat = Rosh Chodesh goat, thigh and breast); onenim over Nadav and Avihu. Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. Lines 12-15: Gemara: granted trousers, written in the matter of the garments; tenth of the ephah from where? Learned 'zeh' - 'zeh' from 'zeh korban Aharon uvanav ... asirit ha'eifah'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable. Topic 2, lines 19-22: How did he dress them? Objection: what was, was. Rather, how will he dress them in the future? In the future too, Aaron and his sons will come and Moses with them. Rather: how did he dress them, to understand the verses (Rashi 60-62: so the command 'vechagarta otam avnet Aharon uvanav' and the performance 'vayachgor oto ba'avnet' do not contradict). Lines 23-25: the sons of R. Chiya and R. Yochanan disagree: one says Aaron and afterward his sons, one says Aaron and his sons at once. Lines 25-28: Abaye: for tunic and mitre all agree Aaron then sons, since in both command and performance Aaron precedes; they disagree about the belt. Lines 28-31: Aaron-first view: 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; at-once view: 'vechagarta otam'. Lines 31-33: challenge to the at-once view from 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'. Line 34: catchword 'amar'; the answer is on 6a, left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "משום ר\"ש בן יוחאי"
+   },
+   "problem": "The derivation that even the reading of the passage is indispensable is said by R. Yochanan in the name of R. Shimon ben Yochai (lines 15-16), not by Rav Nachman bar Yitzchak. The step's own source note and the rest of the topic say R. Yochanan.",
+   "fix": "R. Yochanan in the name of R. Shimon ben Yochai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "the sons of R. Yochanan and R. Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "בני ר' חייא ורבי יוחנן"
+   },
+   "problem": "The disputants are the sons of R. Chiya on one side and R. Yochanan himself on the other. The topic names them as the sons of R. Yochanan and R. Chiya throughout, exchanging the two sages. The page summary has it right.",
+   "fix": "the sons of R. Chiya and R. Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / wrong layer",
+   "quote": "keeps the question only as a way to understand the Mishnahs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "למיסבר קראי"
+   },
+   "problem": "The Gemara says the question is asked to understand the verses (kera'ei), not Mishnahs. No Mishnah is involved on this amud.",
+   "fix": "keeps the question only as a way to understand the verses."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Here the question of how Moses dressed them is asked to understand the verses; Abaye limits the dispute to the belt, and the challenge to the at-once view is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הכתיב ויחגור"
+   },
+   "problem": "The topic is analytical and ends on an open challenge (the answer begins only at the catchword 'amar'); the lines state no ruling and the dispute is undecided. The bottom line must be empty, and its own text says the challenge is still open.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "המכנסים ועשירית האיפה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later ruling; the sentence is added in two fields and presents exegetical derivations as a decided halachic view.",
+   "fix": "Delete the sentence from both fields."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "'kachah' is not written as an dispensable condition",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כתיב ככה לעיכובא"
+   },
+   "problem": "Rashi says that in the garments passage 'kachah' is not written to make it indispensable (le'ikuva). The English says 'dispensable', the opposite term.",
+   "fix": "'kachah' is not written to mark indispensability. 'Opening, opening' -"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the Hebrew (exchanged lines)",
+   "quote": "I commanded' (ibid.). 'Ka'asher tzivah Hashem' (as the Lord commanded) - regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ושמרתם משמרת משמע תשמור ככל"
+   },
+   "problem": "The English of entries 20 and 34 is exchanged. Entry 20 (Hebrew: 'ushmartem mishmeret' implies keep everything) shows the English of entry 34, and entry 34 (Hebrew: 'tziviti (ibid.). Ka'asher tziva Hashem - regarding') shows the English of entry 20.",
+   "fix": "rashi[20]: 'and you shall keep the charge' implies: keep everything. rashi[34]: I commanded' (ibid.). 'Ka'asher tzivah Hashem' - regarding"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the Hebrew (exchanged lines)",
+   "quote": "as I commanded you regarding the meal-offering, which I told you [about], since I was commanded by the Holy One.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "למידרש כי כן צויתי לענינא דמלואים"
+   },
+   "problem": "The English of entries 23 and 48 is exchanged. Entry 23 (Hebrew: to expound 'ki chen tzuviti' for the matter of the inauguration) shows the English of entry 48, and entry 48 (Hebrew: as I commanded you about the mincha, of which I told you that I was commanded by the Holy One) shows the English of entry 23.",
+   "fix": "rashi[23]: the exposition of 'ki chen tzuviti' for the matter of the inauguration, rashi[48]: as I commanded you regarding the meal-offering, about which I told you that I was commanded from the mouth of the Holy One."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].distractors[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (reversed term in a distractor)",
+   "quote": "The source that even the reading of the passage is dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "שאף מקרא פרשה"
+   },
+   "problem": "The page says the reading of the passage is indispensable (me'akev). The distractor speaks of it being 'dispensable', which names a teaching the page does not have; as a wrong option it does not assert it, but the term is reversed against every other field.",
+   "fix": "The source that even the reading of the passage is indispensable",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "'and the entire congregation was assembled at",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואת כל העדה הקהילו"
+   },
+   "problem": "Rashi's citation is of the instruction to assemble the congregation (object marker 'et', active verb), not a passive 'was assembled'. Sense is unchanged for the gezerah shavah.",
+   "fix": "'and assemble the entire congregation at",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 96,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "requiresUnderstanding id yoma-005a-s02 and conceptRefs ids: cannot be resolved from the packet.",
+  "Verse chapter and verse numbers added in Rashi English and in the Sefaria English (for example Leviticus 10:12, 10:17, Deuteronomy 26:14, Exodus 29:9): not checked against a Chumash, no source in the packet.",
+  "Hebrew letters of the Gemara and Rashi against a printed Vilna: outside the packet.",
+  "Sefaria English editorial additions (segmentEn, owner layer) were read for agreement with the write-up only; the gloss of 'at once' as 'consecutively' in segments[yoma-005b-l22] is Sefaria's interpretation and was not judged."
+ ]
+}
