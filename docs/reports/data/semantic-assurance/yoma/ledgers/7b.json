@@ -1,7 +1,7 @@
 {
  "module": "yoma",
  "daf": "7b",
- "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+ "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
  "topics": [
   {
    "sugyaId": "yoma-007b-s01",
@@ -3489,8 +3489,8 @@
      "note": "",
      "defect": "S3: the link gives Vilna line 14, but the words \"ela tamid meratzeh hu\" stand on line 15; line 14 is inside the named segment yoma-007b-l13 (lines 13-15), which the app shows, so the learner lands on the right text (P2, same reasoning as the first-line case; line 15 is shared with the next segment).",
      "leadRuling": {
-      "severity": "S3",
-      "ruling": "Line 14 is inside the named segment (lines 13 to 15) and the source-link checker refuses line 15 for it, because the next segment starts on that line. Under P2 as extended in this pull request a line inside the named segment is S3. Logged."
+      "severity": "NONE",
+      "ruling": "Repaired on this version of the page: the link now gives Vilna line 15, where the words stand. The source-link checker accepts the segment's own last printed row since PR 834, so the earlier S3 ruling no longer applies."
      }
     },
     {

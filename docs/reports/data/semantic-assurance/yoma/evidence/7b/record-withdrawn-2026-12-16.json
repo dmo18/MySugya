@@ -1,0 +1,97 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "7b",
+ "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+ "layerFingerprints": {
+  "writeup": "893ceb3bd8c9146482eda4030efe2820217a9fec7775dd325cd50886bcf63edc",
+  "rashiEn": "e8ef00fec17b843677c2553837ffd11ee16287b0d5378bd5604062eae6854a17",
+  "rashiLink": "9742d2069c6b8bda167a421d1c1687ec93570ddec4fcd14c6f1a9da5d2e18380",
+  "segmentEn": "4d1cc46f08fb2dfca63f4ee734e2962a958d4752202ad99ea3fe0a964caed944",
+  "layout": "0f68dfd1f1332762e688d6f7bb8c94306af5d0efbd7488caa3ba49a33263150c",
+  "rashiHe": "5d024804b71e58f6c4c41aee21aabca4519aaf24d30ee26ed9e9bf816f1848a9"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-7b-c1",
+   "contextId": "isolated-agent-folder-mc1-7b-c1",
+   "role": "confirmation",
+   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "931ab6780bea179b525a3ab6fa4d2d3b433584e7ab0d824db8ce2a1f48771be4",
+    "key": "adcadb36557a6f7929f9f1cf3a291c411f46167cd5e60aeef2bdebd304b461fb"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c2",
+   "contextId": "isolated-agent-folder-mc1-7b-c2",
+   "role": "confirmation",
+   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "cc66be8330177333967646e9d55321a53ef405b170a307cebb694f2b9738cc44",
+    "key": "41ce8a12106811e0b656e77d5cd181e87c0fd24aee04761b3661be303233202c"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-L",
+   "contextId": "isolated-agent-folder-mc1-7b-L",
+   "role": "ledger",
+   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "2ada5ae5cbe3cceccfa44d4a08f98591956f9b34bc6d7c197451d9541db88fe5"
+   },
+   "ledgerEntries": 128,
+   "ledgerClaims": 376,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "1b23e5eeea97a1ad3202595b97cae8708e0fb0ceb596eab20be7fbb3839948c3",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 9
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The page was reviewed after one Rashi helper English line had a verse number cut back to the chapter the print gives; the write-up was not changed.",
+  "Both reviewers reported one source link (topic 2, step 3) that gives Vilna line 14 where the words stand on line 15, and rated it S2. The lead ruled it S3 under P2, extended in this pull request, because the line is inside the named segment and the source-link checker refuses line 15 for that segment. A repair to line 15 was prepared and reviewed clean by two further reviewers (mc1-7b-c3, mc1-7b-c4, 10 of 10 planted errors each), but it failed that checker in CI and was not merged; those two reviews are not counted here. The owner may prefer the checker to be changed so the link can be exact.",
+  "No discovery round was needed beyond these two reviews: neither confirmed an S1 or S2 after the lead's ruling, so the page was not changed."
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn because the page is being measured again: one source link moves to its exact printed line (the checker accepts it since PR 834) and one segment that was labelled a printed line too early is renumbered. The earlier measurement described the page before those changes; the new record follows the content change."
+ }
+}
