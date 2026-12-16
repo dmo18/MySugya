@@ -12747,7 +12747,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l06",
-                vilnaLine: 6,
+                vilnaLine: 8,
                 note: "Answer 'la tzricha d'akdim' (end of segment l06)"
               }
             ]
@@ -13199,7 +13199,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l30",
-                vilnaLine: 30,
+                vilnaLine: 31,
                 note: "Answer to the first baraita (Sefaria Yoma.6a.13)"
               }
             ]
@@ -13229,7 +13229,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-006a-l31",
-                vilnaLine: 31,
+                vilnaLine: 33,
                 note: "Answer to the second baraita (Sefaria Yoma.6a.14, same segment as step-08)"
               }
             ]
