@@ -2,22 +2,19 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "5b",
+  "daf": "4b",
   "sugyaIds": [
-    "yoma-005b-s01",
-    "yoma-005b-s02"
+    "yoma-004b-s01",
+    "yoma-004b-s02",
+    "yoma-004b-s03",
+    "yoma-004b-s04"
   ],
-  "firstReviewId": "mc1-5b-d1",
+  "firstReviewId": "mc1-4b-c1",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": "except the one catchword row named in catchwordRow",
+    "rawSourceImmutable": true,
     "rashiTranslationsImmutable": true,
     "certificationRegistryRequired": true
-  },
-  "catchwordRow": {
-    "vilnaLine": 34,
-    "authorization": "ownerApprovedCatchwordRow",
-    "approval": "Owner (D) wrote 'Approve and yes' in the project chat on 2026-12-13 00:49 UTC, answering the request of 00:22 UTC to approve or reject adding the catchword row on 5b."
   }
 }
