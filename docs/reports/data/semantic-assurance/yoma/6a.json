@@ -3,9 +3,9 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "6a",
- "candidateFingerprint": "907936bc701eaa3a8e3b6583db93257f6d5a4b3aea72a3d46efd7d7716c262d2",
+ "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
  "layerFingerprints": {
-  "writeup": "309f13227c9e867faf4499063c550739bb892a94d99f16f5266d79a1d4766e1b",
+  "writeup": "442810ff4a3d7d2f362b0e4a5e4f97f52b38f27777ac0893863b60cf6c9c102a",
   "rashiEn": "ba65de307cc74c2665bda655ea2c65b0e7f9e6604d074b3f8eae5950b0358b6d",
   "rashiLink": "4726d25dd39ee7d3b45fbb9b589c8cc9ebee0b5d3a7b0ea734bf8313980fc4ef",
   "segmentEn": "7988fe7001cd7309ca8c8a8ebdb7cfff84e322fc4331e762bb4fdff6315dd4e6",
@@ -54,7 +54,7 @@
   {
    "reviewId": "mc1-6a-c5",
    "contextId": "isolated-agent-folder-mc1-6a-c5",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "907936bc701eaa3a8e3b6583db93257f6d5a4b3aea72a3d46efd7d7716c262d2",
    "seeds": {
     "planted": 10,
@@ -73,7 +73,7 @@
   {
    "reviewId": "mc1-6a-c6",
    "contextId": "isolated-agent-folder-mc1-6a-c6",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "907936bc701eaa3a8e3b6583db93257f6d5a4b3aea72a3d46efd7d7716c262d2",
    "seeds": {
     "planted": 10,
@@ -90,10 +90,48 @@
    }
   },
   {
+   "reviewId": "mc1-6a-c3",
+   "contextId": "isolated-agent-folder-mc1-6a-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "aaf7917ade10bfbe3099844a373f9a35ca769b24ffd4daf2ae2be68930174b52",
+    "key": "5775f67f8a6df1dc319d89fc31593dff7941f1e375b5c818b6f60c5a6be08363"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-c4",
+   "contextId": "isolated-agent-folder-mc1-6a-c4",
+   "role": "confirmation",
+   "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "cfee1712e28dc5c488798f6abec4a8616f73abcba5c3bbc37af0fe1526aa184d",
+    "key": "eba01e72c84d50f61e582e0268a9da11501af211980b7b2d17cf001ccaf62b1f"
+   }
+  },
+  {
    "reviewId": "mc1-6a-L3",
    "contextId": "isolated-agent-folder-mc1-6a-L3",
    "role": "ledger",
-   "candidateFingerprint": "907936bc701eaa3a8e3b6583db93257f6d5a4b3aea72a3d46efd7d7716c262d2",
+   "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -101,21 +139,21 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 3
+    "S3": 0
    },
    "evidence": {
-    "ledger": "c72e3b00fb14179d2eb7701804c83132e8035e4d17336e982ae6608a0ed5e133"
+    "ledger": "085d167efb59f69670ac03c2bb672a84d990ed74045e558691bb2d96b0665904"
    },
    "ledgerEntries": 249,
    "ledgerClaims": 613,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2fad4602e777afca50c73e4beaba574eb7ffc3d276cda05b272ca2c1e342ef0c",
+ "adjudicationSha256": "01243e2fface4c925a7500360073a780f57c38484d9885cd2336c861ddde114c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 11
+  "S3": 2
  },
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -124,13 +162,8 @@
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
  "notes": [
-  "Three versions of the page went to reviewers, within the stop rule of four: the page as it stood after an earlier independent audit and repair (mc1-6a-c1, mc1-6a-c2); a repaired version that also moved three source links to the line their words stand on (mc1-6a-c3, mc1-6a-c4, both clean), which was not merged because the repository's source-link checker refuses those lines; and the final page (mc1-6a-c5, mc1-6a-c6). Only the last two count as clean reviews of the final page; the middle two are not kept in this record.",
-  "Compared with the first version the final page fixes three Rashi helper English lines (two verse numbers cut back to the chapter the print gives, one added word removed), rewords six fields that said 'the answer' continues on 6b, and extends the line ranges of topics 1 and 2 to the shared line where their words end. The three source links still give their segment's first line and are logged as S3 under P2.",
-  "Segment yoma-006a-l30 is labelled as starting on Vilna line 30 although its words stand on line 31. This is the layout layer, flagged for the owner and not changed here; the content lint reports it and the record does not count it.",
-  "Ledger: auditor mc1-6a-L wrote the ledger of the first version; auditor mc1-6a-L2 wrote the entries of the six reworded fields; auditor mc1-6a-L3 wrote the three source-link entries and refilled the stale-content sweep of all three topics for the final page. Entries whose field text did not change were carried over by program, and the program check was run on the final page."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn because the page is being measured again: three source links move to the printed line their words stand on, which the source-link checker accepts since PR 834. The earlier measurement described the page before that change; the new record follows the content change."
- }
+  "Three versions of the page went to reviewers and count toward the stop rule of four: the page as it stood after an earlier independent audit and repair (mc1-6a-c1, mc1-6a-c2); the page as measured earlier on 2026-12-16, with three source links left on their segment's first line (mc1-6a-c5, mc1-6a-c6); and the final page, which moves those three links to the Vilna line their words stand on, lines 8, 31 and 33 (mc1-6a-c3, mc1-6a-c4). The last pair read the final page before it could be merged: the source-link checker refused those lines until PR 834. The packet those two reviewers read equals the packet the page builds now. The earlier record is kept beside the evidence as record-withdrawn-2026-12-16.json.",
+  "A fourth version, which also renumbers segment Sefaria Yoma.6a.13 from printed line 30 to line 31, was read by reviewers mc1-6a-c7 and mc1-6a-c8 (10 of 10 planted errors each, no S1 or S2). It is not merged: it renames line ids, and the stored Rashi data that names the old ids cannot follow without a change to the repair scope guard, which is held for the owner. Those reviews are not counted or kept here. With it the page has used its four versions; no further version may go to reviewers without the owner. The wrong line label therefore remains, as a layout point flagged for the owner.",
+  "Ledger: auditors mc1-6a-L, mc1-6a-L2 and mc1-6a-L3 wrote the ledger of the page as measured earlier on 2026-12-16. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the three source-link entries as repaired."
+ ]
 }

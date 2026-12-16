@@ -1,0 +1,181 @@
+{
+ "reviewId": "mc1-6a-c3",
+ "daf": "6a",
+ "pageReading": "Lines 1-8 (end of belt discussion from 5b): 'amar lakh' - for the view that Aaron and sons were girded at once, the verse(s) 'vayachgor oto / otam' teach that the High Priest's belt is not the ordinary priest's belt (l.1-2; Rashi 1-9: HP belt is kilaim per Ex. 39, sons' belt unspecified, of butz). For the view Aaron then sons, 'vechagarta otam avnet' is asked (l.2-4) and answered: it teaches the HP belt is the ordinary priest's belt (l.4-5; Rashi 9-10 both kilaim). Then why 'vayachgor oto avnet' and 'vayachgor otam'? Learn from it Aaron then sons (l.6-7). 'At once' - can it be found? (Rashi 11-13: Moses alone girding five at once.) Not needed except that he put first (l.7-8; Rashi 13-27: not literally at once, one after another in one order with no other garment between; Aaron dressed fully without belt, sons trousers/tunic/turban, then belts Aaron then sons). Lines 8-15: mishna lemma 'mafrishin kohen gadol'; why separate? Wonder: as we said, for R. Yochanan as he holds, for Reish Lakish as he holds (Rashi 27-29: R. Yochanan from miluim, Reish Lakish from Sinai). Reread: why did he separate from his house (Rashi 30-34: from his wife; let her come, Parhedrin chamber not sanctified). Baraita, R. Yehuda ben Beteira: lest his wife be found safek niddah and he come upon her (l.11-13). Are we dealing with wicked people? Rather lest he come upon his wife and she be found safek niddah (l.13-15; Rashi 37-43: blood on the cloth, unknown whether at the time of relations; bo'el niddah impure seven days and forbidden to enter the Temple on Yom Kippur). Lines 15-35: the Rabbis before Rav Chisda: like R. Akiva who says a niddah renders her bo'el impure, for the Rabbis say she does not (l.15-18; Rashi 44-51 retroactive me'et le'et, mishna Niddah 14a). Rav Chisda: even the Rabbis differ only in achar achar, in one achar they agree (l.18-21; Rashi 51-54). R. Zeira: learn from it bo'el niddah is not like a niddah and immerses by day; otherwise immerses at night and needs sunset before service next day (l.21-26; Rashi 54-57). Rav Shimi of Nehardea: even if like a niddah, we separate him one hour close to sunset (l.26-28; Rashi 57-58: eight days before, small part not counted). Objection 1 (l.28-31): all who must immerse do so by day, niddah and yoledet at night - niddah yes, bo'el niddah no; answer: niddah and all that comes by inclusion. Objection 2 (l.31-33): baal keri like touching a sheretz, bo'el niddah like tamei met - is it not for immersion? No, for their impurity. Objection: their impurity is written explicitly, seven days of each (l.33-34). Line 35 'ela' is the catchword / start of 6b; the matter is left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (Rashi English of two lines exchanged); P7",
+   "quote": "came to a niddah on the day of his separation: [he would immerse] on the night of Yom Kippur, so tomorrow how would he perform the service? 'Close to sunset' - eight days before Yom Kippur, and it is called seven",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "בגד אחר בנתיים הלביש לאהרן כל"
+   },
+   "problem": "The helper English of Rashi entries 16 and 57 is exchanged. Entry 16 (belt passage: 'another garment in between; he dressed Aaron in all') carries the English of entry 57 (bo'el niddah on the day of separation, close to sunset, eight days), and entry 57 carries the English of entry 16.",
+   "fix": "rashi[16].en: \"any other garment interrupting in between. He dressed Aaron in all\"; rashi[57].en: \"came to a niddah on the day of his separation: [he would immerse] on the night of Yom Kippur, so tomorrow how would he perform the service? 'Close to sunset' - eight days before Yom Kippur, and it is called seven\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (Rashi English of two lines exchanged); P7",
+   "quote": "says Aaron and afterward his sons, as it is literally written",
+   "hebrew": {
+    "src": "r",
+    "lines": 33,
+    "quote": "קדושה שאין ישיבה בעזרה אלא"
+   },
+   "problem": "The helper English of Rashi entries 21 and 33 is exchanged. Entry 33 (the Parhedrin chamber was not 'sacred, since there is no sitting in the azara except') carries the belt-passage English of entry 21 ('says Aaron and afterward his sons, as written'), and entry 21 carries the English of entry 33.",
+   "fix": "rashi[33].en: \"sacred, since sitting in the [Temple] courtyard is permitted only\"; rashi[21].en: \"says Aaron and afterward his sons, as it is literally written\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line whose English says the opposite of the Hebrew",
+   "quote": "permitted to enter the Temple on Yom Kippur.",
+   "hebrew": {
+    "src": "r",
+    "lines": 43,
+    "quote": "אסור לבוא במקדש ביום הכפורים"
+   },
+   "problem": "Rashi says the bo'el niddah would be forbidden (asur) to enter the Temple on Yom Kippur; the English says permitted.",
+   "fix": "forbidden to enter the Temple on Yom Kippur."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for verses)",
+   "quote": "Rashi frames the Mishnahs as the command (tzava'ah) and the making (asiyah)",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "קרא דצוואה דווקא בבת אחת ובעשייה"
+   },
+   "problem": "Rashi speaks of the verse of the command (kra de-tzava'ah) and the verses of the performance; these are Torah verses, not Mishnahs. No Mishnah is involved in this topic.",
+   "fix": "Rashi frames the verses as the command (tzava'ah) and the performance (asiyah): ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later ruling added; undecided dispute presented as decided",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 8,
+    "quote": "משכחת לה לא צריכא דאקדים"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the topic ends with 'la tzricha de-akdim' and decides nothing, as the topic's own resolution says. The sentence also has no clear referent ('this view').",
+   "fix": "Delete the sentence 'The Rambam rules in accordance with this view.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].prerequisiteKnowledge[1]",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 two sages exchanged through the topic (wrong attribution); P8",
+   "quote": "Rashi: Reish Lakish learns it from the inauguration, Rabbi Yochanan from Sinai",
+   "hebrew": {
+    "src": "r",
+    "lines": 28,
+    "quote": "יוחנן כדאית ליה. דיליף ממלואים"
+   },
+   "problem": "Rabbi Yochanan and Reish Lakish are exchanged through the topic. The Gemara (lines 10-11) names Rabbi Yochanan first and Reish Lakish second, and Rashi (entries 28-29) says Rabbi Yochanan derives from the inauguration (miluim) and Reish Lakish from Sinai. whats and argumentFlow[1].text state the reverse outright; shortSummary, quizSeeds[1].answer and prerequisiteKnowledge[1] give the names in reversed order with 'one from the inauguration, the other from Sinai', implying the reverse; the label, coreTension and misconception correction carry the reversed order of names.",
+   "fix": "Everywhere: 'according to Rabbi Yochanan as he holds, and according to Reish Lakish as he holds (Rashi: Rabbi Yochanan learns it from the inauguration, Reish Lakish from Sinai)'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "Rashi: a man who has relations with a niddah is pure seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says a bo'el niddah is impure (tamei) seven days; the item says pure. It also contradicts the same topic's whats and resolution.",
+   "fix": "Rashi: a man who has relations with a niddah is impure seven days"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot are brought as objections, the second still open when the amud ends",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "מרבוייא מיתיבי"
+   },
+   "problem": "Only two objections from baraitot are brought on the page (meitivei on line 28 and meitivei on line 31), as the summary and the rest of the topic say. Likewise the first baraita sets out two groups (those who immerse by day; niddah and yoledet who immerse at night), not 'three groups'.",
+   "fix": "oneLine: 'two baraitot are brought as objections, the second still open when the amud ends'; visualizableElements[1]: 'The baraita's two groups: ...'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when the topic is unresolved or cut off",
+   "quote": "The halacha follows this conclusion: Rabbi Zeira infers from the separation that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers that the separation works even if he is like a niddah, and the objection from 'a bo'el niddah is like one impure from a corpse' is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": 34,
+    "quote": "והאי טומאת שבעה כתיב ביה"
+   },
+   "problem": "The topic states no ruling: the discussion is undecided and cut off at 'ela' (line 35), as learning.resolution itself says ('The amud does not settle it'). A finalRuling claiming 'the halacha follows this conclusion' presents an open dispute as decided.",
+   "fix": "finalRuling: \"\" (empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 382,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (packet text taken as given).",
+  "Citations Rashi gives to other tractates (Niddah 14a, Megillah 20a, Pesachim 67b) were not verified outside the packet.",
+  "Sefaria English (segmentEn) was read against the Hebrew only for agreement with the write-up; its long explanatory additions were not judged.",
+  "Content of 5b and 6b beyond the context lines."
+ ]
+}
