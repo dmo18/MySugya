@@ -111,9 +111,13 @@ A program scan of the English on these 18 pages (doubled words, spacing and punc
 
 They are not corrected here; a correction goes through `en_corrections.json` with the owner's approval and would make the page's measured record stale.
 
+### 6.5 The same Rashi letter check on the whole tractate
+
+The program check of 6.1 was then run on the Rashi lines of all 173 pages. Of 8,740 lines compared, 8,281 have the same letters and the same start and end as the typeset page. 156 lines on 90 pages differ by a letter or a word, and 43 could not be placed by program. The list is in `docs/reports/data/yoma-rashi-vilna-letter-candidates.json`. These are candidates, not findings: only the six in 6.3 were read on a photograph. The list is meant to be read against the photographed page when each page is certified.
+
 ### What this round did not check
 
 - The letters of whole pages against the photographs. Only the places listed above were read on a photograph.
 - Whether Sefaria's English translates the Hebrew correctly. The scan finds slips of typing, not of meaning.
 - Tosafot wording against the photograph.
-- Pages after 10b. The six Rashi differences on 18 pages suggest the same kind of difference exists across the tractate.
+- Pages after 10b, beyond the program list of 6.5.
