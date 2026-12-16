@@ -1,0 +1,4438 @@
+{
+ "module": "yoma",
+ "daf": "10b",
+ "candidateFingerprint": "48acd1a0c94878b58b86a805e0ba67217450c6d5beac18719cee4e48b896fc27",
+ "topics": [
+  {
+   "sugyaId": "yoma-010b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 17
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "10a",
+    "startVilnaLine": 41,
+    "endVilnaLine": 48,
+    "justification": "Line 1 resumes mid-sentence Abaye's objection from the festival sukka, which begins on 10a line 46 and breaks off at the page-end word 'dilma' (line 48), the same word that opens 10b. The discussion it belongs to starts with the baraita about the Parhedrin chamber's mezuza on 10a lines 41-43, quoted for the background prerequisite."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read lines 1-17 against every field for a leftover wrong direction (who obligates, who exempts, which period is disputed); none found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Abaye (line 2), Rava (lines 6, 7), the Rabbis and Rabbi Yehuda on each view in every field; all match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with summary, shortSummary, coreMove and quiz answers; steps 05-06 say Rava where the shown English says 'The Gemara explains', but no authored field contradicts another."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, memoryAnchor, glossary entries and quiz answers; all give Rava's placement in the seven days and the same two reasons."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "finalRuling is empty; resolution reports Rava's answer as the amud leaves it and no field says the law is decided."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for anything from 11a (the gates, Nicanor gate, decree on a decree); none in this topic's fields."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every sentence was matched to lines 1-17 or Rashi 1-20; 'High Priest's' and 'chamber' in Abaye's step come from Rashi and are marked as Rashi; the two prerequisites are marked background from 10a."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs checked: Rava's wording on lines 6-7 with Rashi 12-13, and the two reasons on lines 10-17."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is null, which fits an analytical topic with no stated ruling (P3)."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary and shortSummary follow lines 1-18 in order with nothing left over from another version."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learnerQuestion, coreTension, coreMove, ahaMoment, learningBlocker and memoryAnchor all describe the Abaye-then-Rava sequence on these lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions are answered from line 9 and lines 10-15; neither correction states anything off the page."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty, so there is no description to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The single two-column element matches lines 11-16."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All 19 source notes were checked against their Vilna lines; each line carries the words described (three name the later segment on a shared line, P2)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "The last word of the prison phrase (ha-asurin) stands on line 18, outside 1-17; the write-up declares this and the topic owns that segment (P11), so not counted as found."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Permanent dwelling; Rabbi Yehuda holds a sukka requires this, which is why it is obligated in mezuza.",
+     "claims": [
+      {
+       "claim": "The term means a permanent dwelling, which Rabbi Yehuda requires of a sukka",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "That requirement is why the sukka is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומיחייבא במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "דִּירַת קֶבַע",
+     "claims": [
+      {
+       "claim": "The glossary term stands on the page in Rabbi Yehuda's sukka view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דירת קבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Dirat Keva",
+     "claims": [
+      {
+       "claim": "Transliteration follows the pointed construct form dirat keva",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-010b-l10",
+        "quote": "דִּירַת קֶבַע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A dwelling occupied against one's will. The Rabbis hold this is called a dwelling; Rabbi Yehuda holds it is not, and that the chamber's mezuza was instituted rabbinically so people should not say the High Priest is imprisoned.",
+     "claims": [
+      {
+       "claim": "The term: a dwelling against one's will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דירה בעל כרחה"
+       }
+      },
+      {
+       "claim": "The Rabbis: it is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: it is not called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: the chamber's mezuza was instituted rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      },
+      {
+       "claim": "So that people not say the High Priest is imprisoned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "דִּירָה בְּעַל כׇּרְחָהּ",
+     "claims": [
+      {
+       "claim": "The glossary term stands on the page in the chamber dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דירה בעל כרחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Dira Be'al Korchah",
+     "claims": [
+      {
+       "claim": "Transliteration follows the pointed words dira be'al korchah",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-010b-l13",
+        "quote": "דִּירָה בְּעַל כׇּרְחָהּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "'The Rabbis taught': the formula introducing the teaching whose tanna the Gemara asks about at the end of the amud.",
+     "claims": [
+      {
+       "claim": "The formula 'the Rabbis taught' introduces a teaching at the end of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דתנו רבנן"
+       }
+      },
+      {
+       "claim": "The Gemara asks who the tanna of that teaching is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תָּנוּ רַבָּנַן",
+     "claims": [
+      {
+       "claim": "The formula stands on the page, with the prefix d-",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "להא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The page prints the formula with the prefix (de-tanu rabbanan); the glossary gives the bare formula."
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Tanu Rabbanan",
+     "claims": [
+      {
+       "claim": "Transliteration follows the pointed words tanu rabbanan",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-010b-l18",
+        "quote": "דְּתָנוּ רַבָּנַן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Yoma 10b opens with the end of an objection: perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated. Abaye then answers that in the seven days everyone agrees the chamber is obligated in mezuza, and the dispute is about the rest of the year: the Rabbis decree the rest of the year on account of the seven, Rabbi Yehuda does not decree. Rava objects from the taught text 'the festival sukka during the festival' and gives his own answer: for the rest of the year everyone agrees it is exempt, the dispute is in the seven days (Rashi: for both the chamber and the sukka), and the sukka has its own reason and the chamber its own reason. Sukka: Rabbi Yehuda holds a sukka must be a permanent dwelling, so it is obligated in mezuza; the Rabbis hold it must be a temporary dwelling, so it is not. Chamber: the Rabbis hold that a dwelling occupied against one's will is called a dwelling; Rabbi Yehuda holds it is not, and the mezuza there was instituted rabbinically so that people should not say the High Priest is imprisoned in a prison house. The amud ends mid-quotation: the Gemara asks who is the tanna of a teaching the Rabbis taught, and only its first word, 'All', is on 10b; the discussion continues on 11a.",
+     "claims": [
+      {
+       "claim": "Opens with the end of an objection: lest one separate from the obligated for the exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דילמא אתי לאפרושי מן החיוב על הפטור"
+       }
+      },
+      {
+       "claim": "and from the exempt for the obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ומן הפטור על החיוב"
+       }
+      },
+      {
+       "claim": "Abaye then gives an answer about the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי בשבעה"
+       }
+      },
+      {
+       "claim": "In the seven days all agree it is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דכולי עלמא לא פליגי דמיחייבא"
+       }
+      },
+      {
+       "claim": "The dispute is about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כי פליגי בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "The Rabbis decree the rest of the year on account of the seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "רבנן סברי גזרינן שאר ימות השנה אטו שבעה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda does not decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ור' יהודה סבר לא גזרינן"
+       }
+      },
+      {
+       "claim": "Rava objects from the taught text 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Rava gives his own answer, starting from the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "Rest of the year: all agree it is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "The dispute is in the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: for both the chamber and the sukka",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בין בלשכה בין בסוכה"
+       }
+      },
+      {
+       "claim": "The sukka has its own reason and the chamber its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "Sukka: Rabbi Yehuda requires a permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "so it is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "The Rabbis require a temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "so it is not obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ולא מיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "Chamber: the Rabbis hold a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda holds it is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "The mezuza there was instituted rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      },
+      {
+       "claim": "so that people not say the High Priest is imprisoned (the phrase's last word, 'the prisoners', heads line 18)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      },
+      {
+       "claim": "The Gemara asks who is the tanna of a teaching the Rabbis taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "Only the teaching's first word, 'All', is on 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The summary says only that the discussion continues on 11a, not what the continuation is (P1)."
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "The end of an objection about separating",
+     "claims": [
+      {
+       "claim": "The amud's first words are the tail of an objection about separating tithes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דילמא אתי לאפרושי מן החיוב על הפטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The separation concern",
+     "claims": [
+      {
+       "claim": "Line 1 carries the concern about separating from the obligated for the exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לאפרושי מן החיוב על הפטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Concern concludes before Abaye's proposal begins",
+     "claims": [
+      {
+       "claim": "The concern's last clause ends on line 2",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ומן הפטור על החיוב"
+       }
+      },
+      {
+       "claim": "Abaye's proposal begins straight after it on the same line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "החיוב אלא אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 2 is right; the concern's closing words belong to segment l01 while the link names l02, which begins later on the same line (P2 convention, S3 at most; not recorded as a defect)."
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye (objection continued from 10a)",
+     "claims": [
+      {
+       "claim": "On 10a it is Abaye who raises the objection from the festival sukka",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "איתיביה אביי סוכת החג בחג"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "The objection's last step on 10a (tithes cannot be merely rabbinic) breaks off at the page-end word 'perhaps'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "מעשר מי איכא למימר מדרבנן דילמא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Line 1 resumes that sentence from the same word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דילמא אתי לאפרושי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of an objection: perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated.",
+     "claims": [
+      {
+       "claim": "Perhaps one will come to separate from the obligated for the exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דילמא אתי לאפרושי מן החיוב על הפטור"
+       }
+      },
+      {
+       "claim": "and from the exempt for the obligated; the sentence closes before 'Rather, Abaye said'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ומן הפטור על החיוב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 finish the challenge begun on 10a (a 'lest one come to' concern against the 'rabbinic' reply), so 'objection' fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: agreement on the seven days, dispute about the rest of the year",
+     "claims": [
+      {
+       "claim": "Abaye is the speaker and starts with the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי בשבעה"
+       }
+      },
+      {
+       "claim": "Agreement on the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דכולי עלמא לא פליגי דמיחייבא"
+       }
+      },
+      {
+       "claim": "Dispute about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כי פליגי בשאר ימות השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Proposal opens",
+     "claims": [
+      {
+       "claim": "'Rather, Abaye said' opens the proposal on line 2",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis' decree",
+     "claims": [
+      {
+       "claim": "The Rabbis' decree is stated on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "רבנן סברי גזרינן שאר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda's position",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's 'holds ... not' starts on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ור' יהודה סבר לא"
+       }
+      },
+      {
+       "claim": "and its verb 'we decree' heads line 6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "סבר לא גזרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "The Hebrew names Abaye as the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר אביי בשבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Abaye answers that in the seven days (Rashi: the High Priest's seven days of separation) everyone agrees the chamber is obligated in mezuza. The disagreement is only about the rest of the year: the Rabbis hold that the rest of the year is decreed on account of the seven days; Rabbi Yehuda holds that no such decree is made.",
+     "claims": [
+      {
+       "claim": "Abaye gives an answer about the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: the seven days are the days of separation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בשבעת ימים של פרישה"
+       }
+      },
+      {
+       "claim": "Everyone agrees it is obligated then",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דכולי עלמא לא פליגי דמיחייבא"
+       }
+      },
+      {
+       "claim": "Rashi names the chamber as the subject and mezuza as the obligation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "לשכת פרהדרין בשאר ימות השנה היה לה מזוזה"
+       }
+      },
+      {
+       "claim": "The disagreement is about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כי פליגי בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "The Rabbis: the rest of the year is decreed on account of the seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "רבנן סברי גזרינן שאר ימות השנה אטו שבעה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: no such decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ור' יהודה סבר לא גזרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'The High Priest's' and 'the chamber' are not words of the Gemara lines; Rashi 1-2 and 6-10 (seven days of separation, the Parhedrin chamber, 'the priest') supply them."
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Rather, Abaye said' offers a new way to place the dispute, which Rava then challenges, so 'proposal' fits lines 2-6."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rava's objection from 'the festival sukka during the festival'",
+     "claims": [
+      {
+       "claim": "Rava addresses Abaye with a challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ל רבא והא"
+       }
+      },
+      {
+       "claim": "The challenge is the wording 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "סוכת החג בחג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava's objection begins",
+     "claims": [
+      {
+       "claim": "Rava's objection begins on line 6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ל רבא והא סוכת החג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The cited wording completes the objection",
+     "claims": [
+      {
+       "claim": "The citation's closing word 'it teaches' heads line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בחג קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 7 is right; the word belongs to segment l06 while the link names l07, which begins later on that line (P2 convention, S3 at most; not recorded as a defect)."
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "The Hebrew names Rava as the one speaking to Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ל רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rava objects: but the teaching speaks of 'the festival sukka during the festival'. Rashi explains: and the Rabbis exempt it, so even in the seven days there is one who exempts.",
+     "claims": [
+      {
+       "claim": "Rava: but it teaches 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Rashi: and the Rabbis exempt it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ופטרי רבנן"
+       }
+      },
+      {
+       "claim": "Rashi: so in the seven days too there is one who exempts",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא בשבעה נמי איכא למאן דפטר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'But it teaches ...' (ve-ha ... katanei) challenges Abaye's claim that all agree on the seven days, so 'objection' fits lines 6-7."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Rava: agreement on the rest of the year, disagreement about the seven days themselves",
+     "claims": [
+      {
+       "claim": "Rava speaks, beginning with the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "Agreement that the rest of the year is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "Disagreement about the seven days themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava's resolution begins",
+     "claims": [
+      {
+       "claim": "'Rather, Rava said' begins on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rest of year exempt, dispute is about the seven",
+     "claims": [
+      {
+       "claim": "Line 8: all agree it is exempt, the dispute is in the seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כ\"ע לא פליגי דפטורה כי פליגי בשבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Sukka and chamber declared to have separate reasons",
+     "claims": [
+      {
+       "claim": "Line 9 says the sukka has its own reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "and the chamber its own reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "The Hebrew names Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אמר רבא בשאר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Rather, Rava says: for the rest of the year, everyone agrees it is exempt from mezuza. The disagreement is in the seven days (Rashi: for both the chamber and the sukka), and the sukka has its own reason and the chamber its own reason.",
+     "claims": [
+      {
+       "claim": "Rather, Rava says, about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "everyone agrees it is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "The disagreement is in the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: for both the chamber and the sukka",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בין בלשכה בין בסוכה"
+       }
+      },
+      {
+       "claim": "Sukka and chamber each have their own reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'From mezuza' is the subject carried over from the discussion; the line itself says only 'exempt' (the mezuza is named on lines 12-13 and in Rashi 7)."
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Rather, Rava said' replaces Abaye's framing and is not challenged on this amud, so 'resolution' fits lines 7-9."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Sukka's own reason: permanent versus temporary dwelling",
+     "claims": [
+      {
+       "claim": "The sukka's own reason is taken up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סוכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "Permanent dwelling on one side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "temporary dwelling on the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "סוכה דירת עראי בעינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sukka's reason introduced",
+     "claims": [
+      {
+       "claim": "Line 10 opens the sukka's reason with Rabbi Yehuda 'following his reasoning'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סוכה טעמא לחוד רבי יהודה לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: permanent dwelling required, and obligated",
+     "claims": [
+      {
+       "claim": "Line 11: a permanent dwelling is required, and it is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דאמר סוכה דירת קבע בעינן ומיחייבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis: temporary dwelling required",
+     "claims": [
+      {
+       "claim": "Line 12: the Rabbis, following their reasoning, on the sukka's dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת"
+       }
+      },
+      {
+       "claim": "the word 'temporary' itself heads line 13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דירת עראי בעינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[3].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis' conclusion: not obligated in mezuza",
+     "claims": [
+      {
+       "claim": "Line 13: and it is not obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "עראי בעינן ולא מיחייבא במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 13 is right; these words close segment l10 while the link names l13, which begins later on that line (P2 convention, S3 at most; not recorded as a defect)."
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava is the last named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא"
+       }
+      },
+      {
+       "claim": "and lines 10-13 unpack the first half of his own statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד סוכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "No new speaker is named on lines 10-13; the lines read as the unpacking of Rava's statement. The English shown for segment l10 opens 'The Gemara explains' (P10 point; the Hebrew does not decide between Rava and the anonymous Gemara). Not recorded as a defect."
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda follows his view that a sukka must be a permanent dwelling, and so it is obligated in mezuza. The Rabbis follow their view that a sukka must be a temporary dwelling, and so it is not obligated in mezuza.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda follows his view: a sukka must be a permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "and so it is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "The Rabbis follow their view: a temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "and so it is not obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ולא מיחייבא במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10-13 spell out the 'sukka has its own reason' half of Rava's answer through each side's standing view, so 'explanation' fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "The chamber's own reason: compelled residence and a rabbinic mezuza",
+     "claims": [
+      {
+       "claim": "The chamber's own reason is taken up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "The test is a dwelling against one's will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דירה בעל כרחה"
+       }
+      },
+      {
+       "claim": "and a mezuza instituted rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Chamber's reason introduced",
+     "claims": [
+      {
+       "claim": "The word 'and the chamber' closes line 13 and opens its reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "במזוזה ולשכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis: a dwelling against one's will is a dwelling",
+     "claims": [
+      {
+       "claim": "Line 14: the Rabbis hold, a dwelling against one's will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה"
+       }
+      },
+      {
+       "claim": "'is called a dwelling' heads line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "בעל כרחה שמה דירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: a dwelling against one's will is not a dwelling",
+     "claims": [
+      {
+       "claim": "Line 15: Rabbi Yehuda holds, a dwelling against one's will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה"
+       }
+      },
+      {
+       "claim": "'is not called a dwelling' heads line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "בעל כרחה לא שמה דירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[3].note",
+     "class": "SEMANTIC",
+     "value": "The rabbinic enactment",
+     "claims": [
+      {
+       "claim": "Line 16: it is rabbinically that they instituted it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[4].note",
+     "class": "SEMANTIC",
+     "value": "The rabbinic-enactment phrase: 'so that they should not say the High Priest is imprisoned in the house of' (the phrase's last word, ha-asurin, opens line 18)",
+     "claims": [
+      {
+       "claim": "Line 17: so that they not say the High Priest is imprisoned in the house of",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      },
+      {
+       "claim": "The phrase's last word, ha-asurin, ends the topic's own segment (it stands at the head of line 18)",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-010b-l13",
+        "quote": "חָבוּשׁ בְּבֵית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The note itself declares that the last word stands on line 18, outside the 1-17 range (P11: the topic owns the segment; a coordinate point, not recorded as a defect)."
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava is the last named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אמר רבא"
+       }
+      },
+      {
+       "claim": "and lines 13-17 unpack the second half of his own statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "No new speaker is named on lines 13-17; they unpack 'the chamber has its own reason' from Rava's statement. Same P10 point as step-05; not recorded as a defect."
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "The chamber's reason is separate: the Rabbis hold that a dwelling occupied against one's will is called a dwelling. Rabbi Yehuda holds that such a dwelling is not called a dwelling, and that the mezuza was instituted there rabbinically, so that people should not say the High Priest is imprisoned in a prison house.",
+     "claims": [
+      {
+       "claim": "The chamber's reason is separate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "The Rabbis: a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: such a dwelling is not called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "The mezuza was instituted there rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      },
+      {
+       "claim": "so that people not say the High Priest is imprisoned in a prison house (last word on line 18)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 13-17 spell out the 'chamber has its own reason' half of Rava's answer, with each side's view and the purpose of the enactment, so 'explanation' fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two successive framings (Abaye, then Rava) and two separate tests for sukka and chamber, resting on background from 10a, make 'intermediate' a fair level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "After Rava objects to Abaye from 'the festival sukka during the festival', where does Rava place the dispute, and what separate reason does he give for the sukka and for the chamber?",
+     "claims": [
+      {
+       "claim": "Premise: Rava objects to Abaye from 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Asked: where Rava places the dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Asked: the separate reason for the sukka and for the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "After Rava objects to Abaye's answer from the taught text about the festival sukka, he places the sukka and chamber mezuza dispute in the seven days and gives each a separate reason.",
+     "claims": [
+      {
+       "claim": "Rava objects to Abaye's answer from the taught text about the festival sukka",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "He places the dispute in the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: that covers both the chamber and the sukka",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בין בלשכה בין בסוכה"
+       }
+      },
+      {
+       "claim": "He gives each a separate reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The passage opens with the end of an objection: perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated. Abaye then answers that in the seven days (Rashi: the High Priest's seven days of separation) everyone agrees the chamber is obligated in mezuza, and the Rabbis and Rabbi Yehuda disagree only about the rest of the year: the Rabbis decree the rest of the year on account of the seven, Rabbi Yehuda does not decree. Rava objects: but the teaching speaks of 'the festival sukka during the festival' (Rashi: and the Rabbis exempt it, so even in the seven days someone exempts). Rava's own answer: for the rest of the year everyone agrees it is exempt; the dispute is in the seven days (Rashi: for both the chamber and the sukka), and the sukka has its own reason and the chamber its own reason. For the sukka, Rabbi Yehuda follows his view that a sukka must be a permanent dwelling, and so it is obligated in mezuza; the Rabbis follow their view that it must be a temporary dwelling, and so it is not obligated. For the chamber, the Rabbis hold that a dwelling occupied against one's will is called a dwelling, while Rabbi Yehuda holds that it is not called a dwelling, and that the mezuza was instituted there rabbinically so that people should not say the High Priest is imprisoned in a prison house.",
+     "claims": [
+      {
+       "claim": "Opens with the end of an objection: separating from the obligated for the exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דילמא אתי לאפרושי מן החיוב על הפטור"
+       }
+      },
+      {
+       "claim": "and from the exempt for the obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ומן הפטור על החיוב"
+       }
+      },
+      {
+       "claim": "Abaye then answers about the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: the seven days of separation",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בשבעת ימים של פרישה"
+       }
+      },
+      {
+       "claim": "everyone agrees it is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דכולי עלמא לא פליגי דמיחייבא"
+       }
+      },
+      {
+       "claim": "they disagree only about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כי פליגי בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "the Rabbis decree the rest of the year on account of the seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "רבנן סברי גזרינן שאר ימות השנה אטו שבעה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda does not decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ור' יהודה סבר לא גזרינן"
+       }
+      },
+      {
+       "claim": "Rava objects: it teaches 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Rashi: the Rabbis exempt it, so even in the seven days someone exempts",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ופטרי רבנן אלמא בשבעה נמי איכא למאן דפטר"
+       }
+      },
+      {
+       "claim": "Rava's own answer starts from the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "everyone agrees it is exempt then",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "the dispute is in the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: for both the chamber and the sukka",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בין בלשכה בין בסוכה"
+       }
+      },
+      {
+       "claim": "sukka and chamber each have their own reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "Sukka: Rabbi Yehuda follows his view that it must be a permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "so it is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "the Rabbis follow their view that it must be temporary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "so it is not obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ולא מיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "Chamber: the Rabbis hold a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda holds it is not called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "the mezuza was instituted there rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      },
+      {
+       "claim": "so that people not say the High Priest is imprisoned (last word on line 18)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Abaye's rejected proposal and Rava's two separate reasons",
+     "claims": [
+      {
+       "claim": "Abaye makes a proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר אביי"
+       }
+      },
+      {
+       "claim": "It is rejected: Rava challenges it and a new 'Rather' follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני אלא אמר רבא"
+       }
+      },
+      {
+       "claim": "Rava's two separate reasons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "In this sugya Rava objects to Abaye's answer from the wording of a teaching, moves the dispute from the rest of the year to the seven days, and then gives the sukka and the chamber two separate reasons instead of one shared explanation.",
+     "claims": [
+      {
+       "claim": "Rava objects to Abaye from the wording of a teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "He moves the dispute away from the rest of the year, where Abaye put it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשאר ימות השנה כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "to the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "and gives sukka and chamber two separate reasons, not one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The word dwelling carries two different tests here: for the sukka, whether it must be permanent or temporary; for the chamber, whether a dwelling occupied against one's will counts.",
+     "claims": [
+      {
+       "claim": "Sukka test: permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סוכה דירת קבע"
+       }
+      },
+      {
+       "claim": "or temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דירת עראי"
+       }
+      },
+      {
+       "claim": "Chamber test: whether a dwelling against one's will counts as a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דירה בעל כרחה שמה דירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'The word dwelling carries two tests' is the write-up's own observation, worded as such (P5)."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rava moves the disagreement into the seven days (Rashi: for both the chamber and the sukka) and gives each a separate reason: for the sukka, whether it must be a permanent or a temporary dwelling; for the chamber, whether a dwelling occupied against one's will is called a dwelling.",
+     "claims": [
+      {
+       "claim": "Rava moves the disagreement into the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אמר רבא בשאר ימות השנה כ\"ע לא פליגי דפטורה כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Rashi: for both the chamber and the sukka",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בין בלשכה בין בסוכה"
+       }
+      },
+      {
+       "claim": "each gets a separate reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "Sukka: permanent dwelling required, per Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "or temporary, per the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "Chamber: is a dwelling against one's will called a dwelling (the Rabbis: yes)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דירה בעל כרחה לא שמה דירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Abaye places the dispute only in the rest of the year, as a question of decree. Rava objects from the teaching's wording 'the festival sukka during the festival' (Rashi: the Rabbis exempt it then, so even in the seven days someone exempts).",
+     "claims": [
+      {
+       "claim": "Abaye places the dispute only in the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אמר אביי בשבעה דכולי עלמא לא פליגי דמיחייבא כי פליגי בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "as a question of decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "גזרינן שאר ימות השנה אטו שבעה ור' יהודה סבר לא גזרינן"
+       }
+      },
+      {
+       "claim": "Rava objects from the wording 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Rashi: the Rabbis exempt it then, so even in the seven days someone exempts",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ופטרי רבנן אלמא בשבעה נמי איכא למאן דפטר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Once Rava objects to Abaye's answer - that everyone agrees on the seven days and the dispute is only about the rest of the year - where does Rava place the disagreement, and what separate reasons explain the sukka and the chamber?",
+     "claims": [
+      {
+       "claim": "Premise: Abaye's answer that all agree on the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בשבעה דכולי עלמא לא פליגי"
+       }
+      },
+      {
+       "claim": "and the dispute is only about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כי פליגי בשאר ימות השנה"
+       }
+      },
+      {
+       "claim": "Premise: Rava objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ל רבא והא"
+       }
+      },
+      {
+       "claim": "Asked: where Rava places the disagreement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Asked: the separate reasons for sukka and chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Students may assume that one principle must explain both of Rabbi Yehuda's positions. Rava says instead that the sukka has its own reason and the chamber its own reason.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda has a position on the sukka",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה"
+       }
+      },
+      {
+       "claim": "and a position on the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורבי יהודה סבר דירה"
+       }
+      },
+      {
+       "claim": "Rava: the sukka has its own reason and the chamber its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The first sentence describes a learner's assumption, not the page."
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Sukka: permanent versus temporary dwelling. Chamber: a dwelling against one's will counted as a dwelling or not - for Rabbi Yehuda it is not, and the mezuza is rabbinic so people will not say the High Priest is imprisoned.",
+     "claims": [
+      {
+       "claim": "Sukka: permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דירת קבע"
+       }
+      },
+      {
+       "claim": "versus temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "סוכה דירת עראי"
+       }
+      },
+      {
+       "claim": "Chamber: a dwelling against one's will counted as a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: it is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "and the mezuza is rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא"
+       }
+      },
+      {
+       "claim": "so people will not say the High Priest is imprisoned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "legal-analysis",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic works out when and why two structures are obligated in mezuza, a question of law, so 'legal-analysis' fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "A first proposed framing of a dispute is tested against, and rejected by, an explicit source; the resolution then supplies two independent principles rather than one shared explanation.",
+     "claims": [
+      {
+       "claim": "A first framing of the dispute is proposed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר אביי"
+       }
+      },
+      {
+       "claim": "It is tested against an explicit taught text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "והא סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "and replaced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אמר רבא"
+       }
+      },
+      {
+       "claim": "The resolution supplies two independent reasons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "טעמא לחוד ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "For the rest of the year, all agree it is exempt. In the seven days: for the sukka, Rabbi Yehuda holds a sukka must be a permanent dwelling (so it is obligated in mezuza), while the Rabbis hold it must be a temporary dwelling (so it is not). For the chamber, the Rabbis hold that a dwelling occupied against one's will is called a dwelling; Rabbi Yehuda holds that it is not, and that the mezuza there was instituted rabbinically so that people should not say the High Priest is imprisoned in a prison house.",
+     "claims": [
+      {
+       "claim": "Rest of the year: all agree it is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בשאר ימות השנה כ\"ע לא פליגי דפטורה"
+       }
+      },
+      {
+       "claim": "The dispute is in the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כי פליגי בשבעה"
+       }
+      },
+      {
+       "claim": "Sukka: Rabbi Yehuda holds it must be a permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "so it is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "the Rabbis hold it must be a temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "so it is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ולא מיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "Chamber: the Rabbis hold a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda holds it is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "the mezuza there was instituted rabbinically",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      },
+      {
+       "claim": "so that people not say the High Priest is imprisoned (last word on line 18)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שלא יאמרו כהן גדול חבוש בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava gives the sukka and the chamber separate reasons. The sukka's mezuza depends on whether a sukka must be a permanent or a temporary dwelling; the chamber's depends on whether a dwelling occupied against one's will is called a dwelling, and for Rabbi Yehuda, who says it is not, the chamber's mezuza is a rabbinic enactment.",
+     "claims": [
+      {
+       "claim": "Rava gives sukka and chamber separate reasons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "Sukka's mezuza: permanent dwelling means obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דירת קבע בעינן ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "temporary dwelling means not obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דירת עראי בעינן ולא מיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "Chamber: whether a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda says it is not, and the chamber's mezuza is a rabbinic enactment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא שמה דירה ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states the two tests (permanent or temporary dwelling; dwelling against one's will) that decide the mezuza obligation, so 'legal_principle' fits; it claims no final ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The sukka question is whether a sukka must be a permanent dwelling (Rabbi Yehuda) or a temporary dwelling (the Rabbis). Whether a dwelling occupied against one's will is called a dwelling is the separate question for the chamber, not for the sukka.",
+     "claims": [
+      {
+       "claim": "Sukka question: permanent dwelling, Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע"
+       }
+      },
+      {
+       "claim": "or temporary dwelling, the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי"
+       }
+      },
+      {
+       "claim": "The against-one's-will question is stated under the chamber's separate reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ולשכה טעמא לחוד רבנן סברי דירה בעל כרחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The sukka/chamber distinction is about voluntariness: Rabbi Yehuda requires a sukka to be lived in voluntarily.",
+     "claims": [
+      {
+       "claim": "Voluntariness (a dwelling against one's will) is raised only under the chamber's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "טעמא לחוד רבנן סברי דירה בעל כרחה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's stated sukka requirement is permanence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סוכה דירת קבע בעינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The misconception is the learner's error; the quotes show what the page says instead."
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rava's resolution is explicit that sukka's reason and the chamber's reason are each discrete - two independent tests, not one shared principle.",
+     "claims": [
+      {
+       "claim": "Rava's answer says the sukka's reason is by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "and the chamber's reason is by itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "each is then unpacked on its own: the sukka",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סוכה טעמא לחוד רבי יהודה"
+       }
+      },
+      {
+       "claim": "and the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Since Rabbi Yehuda's sukka and chamber rulings both concern mezuza, one shared principle must explain both.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's sukka ruling concerns mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "סוכה דירת קבע בעינן ומיחייבא במזוזה"
+       }
+      },
+      {
+       "claim": "His chamber position also concerns the mezuza instituted there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The 'one shared principle' is the learner's error, answered by line 9."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background only (Yoma 10a): a baraita that no chamber in the Temple had a mezuza except the Parhedrin chamber, a dwelling for the High Priest, where Rabbi Yehuda said that mezuza was a decree.",
+     "claims": [
+      {
+       "claim": "10a baraita: no chamber in the Temple had a mezuza except the Parhedrin chamber",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ת\"ר כל הלשכות שהיו במקדש לא היו להן מזוזה חוץ מלשכת פרהדרין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "which had a dwelling for the High Priest",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שהיה בה בית דירה לכהן גדול"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Yehuda: the Parhedrin chamber's mezuza was a decree",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "אמר ר' יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "his words: 'it was a decree'",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "אלא לשכת פרהדרין גזירה היתה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background only (Yoma 10a): Abaye's challenge from a teaching that Rabbi Yehuda obligates the festival sukka in eruv, mezuza and ma'aser while the Sages exempt it, and that ma'aser cannot be called merely rabbinic.",
+     "claims": [
+      {
+       "claim": "Abaye challenges from the festival sukka: Rabbi Yehuda obligates, the Sages exempt",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "איתיביה אביי סוכת החג בחג ר' יהודה מחייב וחכמים פוטרין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "It is taught on it: Rabbi Yehuda obligates in eruv, mezuza and ma'aser",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         46,
+         47
+        ],
+        "quote": "ותני עלה ר' יהודה מחייב בעירוב ובמזוזה ובמעשר"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Ma'aser cannot be called merely rabbinic",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אלא מעשר מי איכא למימר מדרבנן"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "'The festival sukka during the festival'. Rashi explains that the Rabbis exempt the sukka then, so even in the seven days there is one who exempts.",
+     "claims": [
+      {
+       "claim": "The wording: 'the festival sukka during the festival'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "סוכת החג בחג קתני"
+       }
+      },
+      {
+       "claim": "Rashi: the Rabbis exempt it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ופטרי רבנן אלמא"
+       }
+      },
+      {
+       "claim": "so even in the seven days there is one who exempts",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "בשבעה נמי איכא למאן דפטר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "With what wording does Rava object to Abaye's answer that the dispute is only about the rest of the year?",
+     "claims": [
+      {
+       "claim": "Rava objects to Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "א\"ל רבא והא סוכת החג בחג"
+       }
+      },
+      {
+       "claim": "Abaye's answer: the dispute is only about the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דמיחייבא כי פליגי בשאר ימות השנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "For the sukka: whether it must be a permanent dwelling (Rabbi Yehuda) or a temporary dwelling (the Rabbis). For the chamber: whether a dwelling occupied against one's will is called a dwelling (the Rabbis: yes; Rabbi Yehuda: no, and the mezuza there is a rabbinic enactment).",
+     "claims": [
+      {
+       "claim": "Sukka: permanent dwelling, Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רבי יהודה לטעמיה דאמר סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "temporary dwelling, the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ורבנן לטעמייהו דאמרי סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "Chamber: the Rabbis say a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "רבנן סברי דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ורבי יהודה סבר דירה בעל כרחה לא שמה דירה"
+       }
+      },
+      {
+       "claim": "and the mezuza there is a rabbinic enactment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What are the two separate reasons Rava gives for the sukka dispute and the chamber dispute?",
+     "claims": [
+      {
+       "claim": "Rava gives two separate reasons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "one for the sukka dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סוכה טעמא לחוד"
+       }
+      },
+      {
+       "claim": "one for the chamber dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ולשכה טעמא לחוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two-column comparison: sukka (permanent versus temporary dwelling) beside the chamber (a dwelling against one's will counted as a dwelling or not)",
+     "claims": [
+      {
+       "claim": "Column one, sukka: permanent dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סוכה דירת קבע בעינן"
+       }
+      },
+      {
+       "claim": "versus temporary dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "סוכה דירת עראי בעינן"
+       }
+      },
+      {
+       "claim": "Column two, chamber: a dwelling against one's will is called a dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דירה בעל כרחה שמה דירה"
+       }
+      },
+      {
+       "claim": "or is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דירה בעל כרחה לא שמה דירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets the sukka test beside the chamber test, the two halves of Rava's answer on lines 9-17, so 'contrast' fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-010b-s02",
+   "lineRange": {
+    "startVilnaLine": 18,
+    "endVilnaLine": 19
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": {
+    "continuesFromPreviousAmud": false,
+    "previousAmud": null,
+    "startVilnaLine": null,
+    "endVilnaLine": null,
+    "justification": "The question 'man tanna' starts fresh on line 18 of this amud, after the previous topic's last word; nothing in it rests on 10a."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read lines 18-19 against every field; the question and the single word are reported as printed."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Both steps give 'Gemara'; lines 18-19 name no speaker, and the teaching is credited to 'the Rabbis taught' as printed."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field names a different speaker or a tanna for the baraita."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "resolution, takeaway, memoryAnchor and quiz answers all say the question is open on this amud."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "No field claims an answer; takeaway type is open_question and finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared with the first lines of 11a in the packet (the gates, Nicanor gate, 'shall we say it is the Rabbis'); none of that appears, fields say only that the matter continues."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every statement rests on 'man tanna le-ha de-tanu rabbanan' and 'kol'; the mention of line 17's word is a declared coordinate only."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs checked against line 18's formula and line 19's word."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is null, as P3 requires for a cut-off topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "shortSummary and oneLine describe exactly lines 18-19."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields describe the open question and the one quoted word."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The one misconception (that the baraita's subject is on 10b) is answered by lines 18-19 themselves."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot is empty."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The element names the cutoff after 'kol', which is line 19."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "The three source notes point at lines 18, 18 and 19, which carry ha-asurin, the question and 'kol'."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "shortSummary mentions the prior line (17) only to place the word ha-asurin; no claim rests on it."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Line 18 completes the prior phrase, then opens a new question",
+     "claims": [
+      {
+       "claim": "Line 18's first word completes the prior phrase and the new question follows at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "האסורין מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The completing word of the prior phrase, 'a prison house,' physically opens this line",
+     "claims": [
+      {
+       "claim": "'The prisoners', the word that completes 'the house of' from line 17, opens line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "האסורין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word belongs to the previous topic's segment l13; the link names l18, the segment that begins later on line 18 (P2 convention)."
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Attribution question posed",
+     "claims": [
+      {
+       "claim": "The question 'who taught' is posed on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The question is anonymous, in the Gemara's own voice, with no named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Line 18 begins with the word completing the previous sugya's phrase, 'a prison house,' and then immediately opens a new question: 'Who is the tanna of that which the Rabbis taught?'",
+     "claims": [
+      {
+       "claim": "Line 18 begins with the word completing 'a prison house'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "האסורין מאן"
+       }
+      },
+      {
+       "claim": "Then the new question: who is the tanna of that which the Rabbis taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Man tanna' (who taught) on line 18 is an interrogative about the teaching's author, so 'question' fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "The baraita's quotation begins and the daf ends",
+     "claims": [
+      {
+       "claim": "The quotation formula is followed by the baraita's first word, where the page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The daf's final word",
+     "claims": [
+      {
+       "claim": "The last printed word of the amud, standing alone on line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 is the single word 'kol' (two letters, also the printed catchword of 11a, P1); quoted together with the preceding word so the checker can place it."
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The quotation is introduced anonymously by the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "להא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara begins quoting the baraita with its first word, 'All,' and the daf ends there. The baraita's content, any proposed attribution, and any resolution are not given on this daf.",
+     "claims": [
+      {
+       "claim": "The quotation begins with the first word 'All' and the page ends there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "No content, proposed attribution or resolution follows the question on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מאן תנא להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 is the opening word of the cited teaching after 'the Rabbis taught', so 'quotation' fits; it is only the first word."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic is one question formula and one word with no argument to follow, so 'intro' fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What question does the Gemara open at the end of 10b, and how much of the baraita is quoted before the amud ends?",
+     "claims": [
+      {
+       "claim": "Asked: the question the Gemara opens at the end of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      },
+      {
+       "claim": "Asked: how much of the baraita is quoted (one word)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The Gemara opens a new attribution question - who is the tanna behind a baraita the Rabbis taught - and the daf breaks off after the baraita's first word.",
+     "claims": [
+      {
+       "claim": "A new attribution question: who is the tanna behind a teaching the Rabbis taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "The page breaks off after the first word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Line 18 first completes the previous sugya's phrase with its opening word, 'the prisoners' (together with the prior line, 'a prison house'), then immediately opens a new question: 'Who is the tanna of that which the Rabbis taught?' Line 19 supplies only the baraita's first word, 'All,' and the daf physically breaks off there. The baraita's content and the resolution of this attribution question are not stated on this daf; the quotation and the question continue beyond it.",
+     "claims": [
+      {
+       "claim": "Line 18's opening word, 'the prisoners', completes the previous topic's phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "האסורין"
+       }
+      },
+      {
+       "claim": "then at once the new question: who is the tanna of that which the Rabbis taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "האסורין מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "Line 19 supplies only the first word 'All' and the page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "No content or resolution is stated; quotation and question run past the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תנא להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Together with the prior line' refers to line 17's 'be-veit', which is outside this topic's range; it is mentioned only as a coordinate (P11). The field says the quotation continues, not what it says (P1)."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The daf ends mid-question: attributing an unquoted baraita",
+     "claims": [
+      {
+       "claim": "An attribution question about a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "the amud ends with the baraita still to be quoted, one word in",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Unquoted' is loose: one word of the baraita is quoted. 'Mid-question' is fair, since the question's object, the cited teaching, is cut off. Wording only; not recorded as a defect."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "This sugya is a transition: it poses a 'who is the tanna' attribution question and begins quoting the baraita, without finishing the quotation or answering the question before the amud ends.",
+     "claims": [
+      {
+       "claim": "It poses a 'who is the tanna' question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא"
+       }
+      },
+      {
+       "claim": "and begins quoting the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "The amud ends with neither the quotation finished nor the question answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Here the amud ends in the middle of the citation: of the baraita whose tanna is asked about, only the word 'All' is on 10b.",
+     "claims": [
+      {
+       "claim": "The amud ends inside the citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "Of the baraita whose tanna is asked about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו"
+       }
+      },
+      {
+       "claim": "only the word 'All' is on 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara names the question and begins quoting the baraita with its first word, 'All,' but breaks off there; the daf's physical boundary falls before any content, attribution, or resolution is given.",
+     "claims": [
+      {
+       "claim": "The Gemara names its question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      },
+      {
+       "claim": "and begins quoting with the first word 'All', then the page breaks off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "The page boundary comes before any content, attribution or resolution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Gemara raises an attribution question - who is the tanna behind this baraita - but the daf ends after only the baraita's first word, before its content is even quoted.",
+     "claims": [
+      {
+       "claim": "An attribution question: who is the tanna behind this baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "The amud ends after only the first word, before the content is quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What exactly does Yoma 10b tell us about the baraita named at its end, and what does it leave unanswered?",
+     "claims": [
+      {
+       "claim": "What 10b tells about the baraita: that the Rabbis taught it and its first word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "What is left unanswered: who its tanna is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is tempting to read 11a's discussion backward into 10b. Nothing about the baraita's subject, its proposed attribution, or its resolution is present on 10b - only the question and its first word.",
+     "claims": [
+      {
+       "claim": "Only the question is on 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "and the baraita's first word; no subject, attribution or resolution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The first sentence is advice to the learner and names 11a only as where the discussion is; it states nothing of 11a's content."
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "10b ends at the word 'All' - a question opened, not a question answered.",
+     "claims": [
+      {
+       "claim": "10b ends at the word 'All'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "A question opened and left without an answer on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "source-analysis",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic asks which tanna stands behind a cited baraita, a question about a source, so 'source-analysis' fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "A 'who is the tanna' question is posed and the baraita's quotation begins, but its content and resolution are deferred to the next daf - a formal marker of continuation, not itself an answer.",
+     "claims": [
+      {
+       "claim": "A 'who is the tanna' question is posed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו"
+       }
+      },
+      {
+       "claim": "and the baraita's quotation begins, with its content not on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Deferred to the next daf' says where the rest stands, not what it is (P1)."
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "None is given on this daf. The attribution question and the baraita's content remain entirely open and continue on 11a.",
+     "claims": [
+      {
+       "claim": "No answer follows the question on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מאן תנא להא דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "The baraita's content is still to come; the amud's last word is its first word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the question and the baraita continue on 11a, not what they are (P1)."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Yoma 10b poses an attribution question and quotes only the first word of the relevant baraita before the daf ends. Nothing about the baraita's content or this question's resolution is given here; the quotation and question continue beyond this daf.",
+     "claims": [
+      {
+       "claim": "10b poses an attribution question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "and quotes only the first word of the baraita before the amud ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "Nothing of its content or of the answer is here; both run past the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18-19 hold a question with no answer on the amud, so 'open_question' fits and claims no resolution (P4)."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "10b states only the attribution question and the baraita's first word, 'All'; the baraita's content is not given here.",
+     "claims": [
+      {
+       "claim": "10b states the attribution question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      },
+      {
+       "claim": "and the baraita's first word 'All'; no content is given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita's subject matter is already introduced or described on 10b.",
+     "claims": [
+      {
+       "claim": "On 10b the baraita is represented by its introduction and one word only, so no subject matter is introduced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The misconception is the learner's error; the quote shows all that the page holds."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Only that there is a baraita taught by the Rabbis beginning with the word 'All,' and a question about which tanna holds its view. Nothing else about its content or resolution is stated on 10b.",
+     "claims": [
+      {
+       "claim": "There is a baraita taught by the Rabbis beginning with 'All'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      },
+      {
+       "claim": "and a question about which tanna taught it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא"
+       }
+      },
+      {
+       "claim": "Nothing else of its content or resolution is on 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "'Which tanna holds its view' paraphrases 'man tanna' (who taught); same sense."
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does Yoma 10b actually state about the baraita quoted at its end?",
+     "claims": [
+      {
+       "claim": "A baraita is quoted at the end of 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "להא דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "A baraita introduced by 'tanu rabbanan' ('the Rabbis taught'); only its first word, 'All,' is on 10b.",
+     "claims": [
+      {
+       "claim": "A teaching introduced by 'the Rabbis taught'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דתנו רבנן"
+       }
+      },
+      {
+       "claim": "only its first word 'All' is on 10b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Whose teaching does the Gemara begin to ask about at the end of 10b?",
+     "claims": [
+      {
+       "claim": "The Gemara begins to ask whose teaching this is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The daf's physical cutoff: the quoted baraita stops after its first word, 'All' (kol)",
+     "claims": [
+      {
+       "claim": "The quoted baraita stops after its first word, kol, at the foot of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דתנו רבנן כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element shows the printed words at the page's foot (the question formula and 'kol'), so 'text' fits."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-4a-c1",
+ "contextId": "isolated-agent-folder-mc1-4a-c1",
+ "daf": "4a",
+ "pageReading": "Line 1: 'letum'at beito' closes the 3b clause (the mishna's seven days follow R. Yehuda ben Beteira, who is concerned for impurity of his house); Rashi 1-2: wife may see blood, he is IMPURE seven days as a bo'el niddah and cannot serve. Lines 1-6: R. Yochanan to Reish Lakish: for me, who learn from the milu'im, that is why the baraita says 'zeh vazeh' (Rashi: Yom Kippur priest and parah priest) are sprinkled all seven from all the chata'ot there (Rashi: ash kept from each parah in the Chel, Parah 3:11), since there was sprinkling at the milu'im; for you who learn from Sinai, was there sprinkling at Sinai? Lines 6-7: Reish Lakish: and for you is it fine? milu'im blood, here water. Lines 7-8: R. Yochanan: no difficulty, R. Chiyya taught water entered in place of blood; but for you, was there sprinkling at Sinai? Line 9: Reish Lakish: ma'alah be'alma (Rashi 14-16: for parah as said, on Yom Kippur for the honor of entering machaneh Shekhina). Lines 9-11: header: a baraita like R. Yochanan, a baraita like Reish Lakish. Lines 11-28 baraita like R. YOCHANAN: 'bezot yavo Aharon' = with what is said in the matter of milu'im: Aaron separated seven and served one day (Rashi: eighth-day service), Moses handed over to him all seven to train him; so for generations the High Priest separates seven, serves one, and two scholars of Moses' disciples (le'afukei Tzadukin; Rashi 25-28: they altered the incense, placing it on the fire outside, 53a) train him. 'From here they said': seven days before Yom Kippur the High Priest is separated to lishkat Parhedrin, and likewise the priest who burns the parah to the chamber facing the bira, north-east (Rashi 29-30: not from a verse, ma'alah be'alma); both sprinkled all seven; if you say blood/water: water entered in place of blood; 've'omer': ka'asher asah... la'asot = parah, lechaper = Yom Kippur. Lines 28-31 anonymous Gemara: bezot is needed for itself (bull and ram)? Answer (amri): for the offering alone say bezeh or be'eleh; bezot: learn two (Rashi 31-34: feminine, bull and ram are not; refers to milu'im matter, perishah feminine). Lines 31-35 Gemara: why 've'omer'? lest only the first Yom Kippur, or only the first High Priest (Rashi: Aaron), needs separation: ta shema ka'asher asah. Lines 35-40 baraita like REISH LAKISH: Moses went up, was covered and was sanctified in the cloud to receive Torah in sanctity, 'vayishkon kevod Hashem al har Sinai': an event after the Ten Commandments, the start of the forty days, words of R. Yose HaGelili (Rashi 37-49). Lines 40-41: R. Akiva: 'vayishkon kevod Hashem' from Rosh Chodesh (Rashi 50-55: before the Ten Commandments; no separation at all). Line 42 'vaychasehu' is the catchword; R. Akiva's statement is unfinished on this amud and nothing is decided between the two baraitot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure); P7 wrong content",
+   "quote": "he is pure for seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים כמשפט בועל נדה"
+   },
+   "problem": "Rashi says he would be impure (tamei) seven days like one who has relations with a niddah; the English says pure, the opposite.",
+   "fix": "he is impure for seven days like one who has relations with a menstruant, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "so that he is pure seven days like one who has relations with a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים כמשפט בועל נדה"
+   },
+   "problem": "The step reports Rashi as saying the High Priest would be pure seven days; Rashi says impure. It also contradicts display.whats of the same topic, which says impure.",
+   "fix": "so that he is impure seven days like one who has relations with a niddah and cannot serve on Yom Kippur"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "The topic ends with Reish Lakish answering \"merely a ma'alah\". Nothing in lines 1-9 or in Rashi on them says anything about what became accepted practice later.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+   "quote": "The Gemara states the ma'alah: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בפרה כדאמרן וביוה\"כ לכבוד כניסת"
+   },
+   "problem": "The explanation of the ma'alah (parah as stated; Yom Kippur for the honor of entering the camp of the Shekhina) is Rashi (entries 14-16). The Gemara says only \"ma'alah be'alma\".",
+   "fix": "Rashi explains the ma'alah: for the parah as stated, and on Yom Kippur for the honor of entering the camp of the Shekhina."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: filled where the topic is an analytical exchange with no ruling stated",
+   "quote": "The halacha follows this conclusion: R. Yochanan accounts for the sprinkling from his inauguration source, with water in place of blood as R. Chiyya taught; Reish Lakish, whose Sinai source had no sprinkling, treats the sprinkling as merely a ma'alah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מי הואי אמר ליה מעלה בעלמא"
+   },
+   "problem": "Lines 1-9 are an exchange of challenges between R. Yochanan and Reish Lakish about the source of the sprinkling. No halachic ruling is stated in so many words, and the dispute is not decided; the field restates both positions as \"the halacha\".",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name: two sages exchanged through the topic; P8",
+   "quote": "A baraita supports Reish Lakish: 'bezot' refers to the inauguration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כוותיה דר' יוחנן בזאת יבא אהרן אל הקדש"
+   },
+   "problem": "Throughout this topic the two baraitot are assigned to the wrong sages. The Hebrew gives the bezot / inauguration baraita as support for R. Yochanan (lines 9-11) and the Moses-in-the-cloud baraita as support for Reish Lakish (lines 35-36: תניא כוותיה דריש לקיש משה עלה בענן); the header order is also R. Yochanan first, then Reish Lakish. The fields listed say the reverse (the page summary, the sourceRef notes and the English shown have it right, so the screen contradicts itself).",
+   "fix": "In every listed field: the bezot / inauguration baraita supports R. Yochanan, the Moses-in-the-cloud baraita supports Reish Lakish; header: \"A baraita is taught in accordance with R. Yochanan, and a baraita is taught in accordance with Reish Lakish\"; misconception: the greater length of R. Yochanan's baraita is not a verdict."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "והאי בזאת מיבעי ליה לגופיה"
+   },
+   "problem": "The objection that bezot is needed for its own content is the anonymous Gemara analysing the baraita (the step text itself says \"The Gemara objects\"). R. Akiva speaks only at lines 40-41, inside the second baraita.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: Rashi English exchanged between two lines",
+   "quote": "since during those six days he ascended and descended",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ובמלואים דם. הזאת מלואים של דם"
+   },
+   "problem": "The English of entries 12 and 42 is exchanged. Entry 12 (ובמלואים דם. הזאת מלואים של דם) carries the English of entry 42 (שהרי אותן ששה ימים עלה וירד), and entry 42 carries \"And at the inauguration, blood - the sprinkling of the inauguration was with blood\".",
+   "fix": "rashi[12].en: 'And at the inauguration, blood' - the sprinkling of the inauguration was with blood, ; rashi[42].en: since during those six days he ascended and descended"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7: Rashi English exchanged between two lines",
+   "quote": "at the start of the forty days when he entered the camp of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שהיו נותנין הקטורת על האש"
+   },
+   "problem": "The English of entries 27 and 46 is exchanged. Entry 27 (נג.) שהיו נותנין הקטורת על האש) carries the English of entry 46 (בתחילת ארבעים יום שנכנס למחנה), and entry 46 carries \"53a), for they would place the incense on the fire\".",
+   "fix": "rashi[27].en: 53a), for they would place the incense on the fire ; rashi[46].en: at the start of the forty days when he entered the camp of"
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[0].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P2 (wrong Vilna line is S2; rated lower in doubt because the note itself declares the words are on line 9 and the segment id is right)",
+   "quote": "\"vilnaLine\": 8",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "Reish Lakish's answer 'ma'alah be'alma' stands on Vilna line 9, not line 8 (line 8 holds R. Yochanan's repeated question). The link's own note says 'physically on line 9'.",
+   "fix": "vilnaLine 9 (segment yoma-004a-l06), if the source-reference checker allows it on the shared line."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "S3 source link, right segment, neighbouring line",
+   "quote": "\"vilnaLine\": 28",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אמרי אי"
+   },
+   "problem": "The answer ('amri: i lekorban lechudeih...') begins at the end of line 29 and runs to line 31; line 28 holds the objection. The segment id is right.",
+   "fix": "vilnaLine 29"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "'Concerning the impurity of his wife'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לטומאת ביתו. שמא אם יזקק לאשתו"
+   },
+   "problem": "The lemma is 'beito', his house; 'his wife' is Rashi's explanation, not the lemma. The write-up renders it 'the impurity of his house'.",
+   "fix": "'For the impurity of his house' - lest, if he unites with his wife, ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 270,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (outside the packet).",
+  "Content of related topics on other amudim (yoma-003b-s04, yoma-004b-s01) named in requiresUnderstanding/relatedSugyot: ids only, not resolvable from the packet.",
+  "Rashi cross-references (Parah 3:11, Yoma 53a, Makkot 24a, Leviticus 8 and 9) were not checked against those texts, only against the printed Rashi line.",
+  "Segment English (owner layer) was read against the Hebrew for meaning only, not word by word against Sefaria."
+ ]
+}

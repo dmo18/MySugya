@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-3b-c2",
+ "contextId": "isolated-agent-folder-mc1-3b-c2",
+ "daf": "3b",
+ "pageReading": "Lines 1-19: the Gemara asks what can be said for the view that 'take/make for yourself' means communal (1-2). Baraita: R. Yoshiya - kach lekha and aseh lekha from your own, veyikchu elekha communal; R. Yonatan - both kach lekha and veyikchu elekha communal, kach lekha meaning 'as it were, I want yours more than theirs' (2-7). Abba Chanan in the name of R. Elazar: 'make for yourself an ark of wood' against 'they shall make an ark of acacia wood', one when Israel do God's will, one when they do not (7-12). Answer: they disagree only about takings and makings in general (spices, two silver trumpets); here the verses specify personal property (12-16). Inauguration: Israel told 'take a goat kid', Aaron 'take for yourself a calf', so kach lekha is from his own (16-20). Lines 20-35: Yom Kippur: Aaron comes with a bull, takes two goats from the congregation, so 'the bull of the sin-offering which is his' means from his own (20-25). Rav Ashi: bull for sin-offering and ram for burnt-offering from the same pair, excluding Rosh Hashana and Atzeret where both are burnt-offerings (25-28). Ravina: service by the High Priest from service by the High Priest, excluding all the difficulties (28-30). Some say Ravina said first service from first service; what is first? If first by the High Priest that is the first version; rather first service in a place (30-35). Two versions of Ravina. Lines 35-45: Rav Dimi: R. Yochanan taught one (to do, to atone = Yom Kippur), R. Yehoshua ben Levi two (to do = heifer, to atone = Yom Kippur) (35-40). Challenge from the mishna's seven days before the heifer; answer: a mere added stringency (40-41). Challenge from R. Minyomi bar Chilkiya - R. Machseya bar Idi - R. Yochanan teaching two; answer: that is his teacher's, as Ravin reported R. Yochanan in the name of R. Yishmael (41-45). Lines 45-54: Reish Lakish to R. Yochanan: you derive it from the inauguration; then everything written should be indispensable; if you say so, the mishna says they prepare another priest and not separate; and prepare cannot mean separate or one verb would be used for both (45-50). R. Yochanan: from where does the Master derive it? Reish Lakish: from Sinai, cloud six days, call on the seventh, a binyan av that whoever enters the camp of the Shechinah needs six days of separation (50-53). But we learned seven; the mishna is R. Yehuda ben Beteira, who is concerned (53); line 54 is the catchword 'letumat'. Left open: the answer is cut off. Rashi 1-6 on kivyachol and the ark verses; 7 'this is an answer'; 8-9 the verse changed its wording; 10-13 the bull and ram pair; 14-16 High Priest service with Lev. 9 'and Aaron drew near'; 17-22 first by the High Priest; 23-33 first in a place (innermost place on Yom Kippur, outer altar on the eighth day; Moses served in a white robe); 33-35 R. Yochanan expounds only one separation; 36-38 lenient about making the burning priest impure, hence many stringencies; 38-41 'this separation', all that is written is indispensable, derived below 5a; 42-43 the replacement serves without separation; 44-46 Moses separated before entering the camp of the Shechinah; 47 the cloud covered Moses; 47-48 R. Yehuda ben Beteira below 6a; 49 catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.reasoningPattern.notes",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "R. Yochanan challenges Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "א\"ל ריש לקיש לרבי"
+   },
+   "problem": "Throughout this topic the two sages are exchanged. In the Hebrew Reish Lakish challenges R. Yochanan's inauguration derivation (line 45), R. Yochanan asks back 'but from where does the Master derive it' (line 50), and Reish Lakish answers 'from Sinai'. The topic credits the challenge and the Sinai source to R. Yochanan and the counter-question to Reish Lakish. The page summary, the glossary and Rashi 44 have it the right way round.",
+   "fix": "Reish Lakish challenges R. Yochanan's derivation from the inauguration; R. Yochanan asks Reish Lakish for his source; Reish Lakish derives it from Sinai. Exchange the names in every listed field.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when the discussion is cut off",
+   "quote": "The halacha follows this conclusion: Reish Lakish argues that deriving the separation from the inauguration would make all that is written there indispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "והא אנן שבעה תנן"
+   },
+   "problem": "The topic is an undecided exchange that is challenged and cut off at the end of the amud (its own resolution says so). No line states a halachic ruling, and nothing on the page says the halacha follows Reish Lakish.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Baraita (R. Yoshiya, R. Yonatan)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אבא חנן אמר משום"
+   },
+   "problem": "The ark-verses step is said by Abba Chanan in the name of R. Elazar, not by R. Yoshiya or R. Yonatan.",
+   "fix": "Abba Chanan in the name of R. Elazar",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שני שעירי עזים לחטאת"
+   },
+   "problem": "The verse quoted on the page says two goats, not three.",
+   "fix": "two goats",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Ravina in three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואיכא דאמרי"
+   },
+   "problem": "The page records Ravina's statement in two versions (his statement on line 28 and one 'some say' on line 30), not three. 'First by the High Priest' is a rejected reading of the second version, not a third version.",
+   "fix": "Ravina in two versions",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא עבודה תחלה במקום מעבודה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the passage is a derivation, not a halachic decision.",
+   "fix": "Delete the sentence.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "because they were stringent to deliberately render impure the priest who burns it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מפני הקל שהקילו"
+   },
+   "problem": "Rashi says the stringencies were made because they were lenient (heikilu) in deliberately making the burning priest impure. 'Stringent' reverses it; the same topic's whats, learningBlocker and quiz say 'lenient'.",
+   "fix": "Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it.",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "at the inauguration all that is written is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "כל הכתוב מעכב בהן"
+   },
+   "problem": "me'akev means indispensable (its omission invalidates); the English says the opposite.",
+   "fix": "at the inauguration all that is written is indispensable [so too here] -",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines; P7",
+   "quote": "more than a single [obligation of] sequestering.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ויקרב אהרן אל המזבח"
+   },
+   "problem": "The English of entries 16 and 35 is exchanged. Entry 16 is the verse '(Leviticus 9) and Aaron drew near to the altar'; entry 35 is 'was done on this day, only one separation'.",
+   "fix": "rashi[16]: (Leviticus 9) 'and Aaron drew near to the altar.' rashi[35]: 'was done on this day,' only one separation.",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines; P7",
+   "quote": "'One' - he does not expound from this verse, 'as has been done on this day,'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "עבודת כהנים שהוא בלבוש בגדי"
+   },
+   "problem": "The English of entries 31 and 34 is exchanged. Entry 31 is 'priestly service, which is [done] clothed in the priestly'; entry 34 is 'one. He does not expound from this verse, as [was done on this day]'.",
+   "fix": "rashi[31]: priestly service, which is [performed] clothed in the garments of. rashi[34]: 'one' - he does not expound from this verse, 'as",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 wrong layer credited (Rashi's explanation given as the Gemara's)",
+   "quote": "The Gemara states the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דשני קרא בדיבוריה"
+   },
+   "problem": "The Gemara only asks 'why do I need it'. The explanation that the verse changed its wording within the speech is Rashi's (entries 8-9); the sentence credits it to the Gemara. The same topic's whats credits it to Rashi.",
+   "fix": "Rashi explains the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "id": "F11"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0].lineId",
+    "sugyot[2].quizSeeds[0].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "yoma-003b-l41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "'A mere added stringency' is on Vilna line 41 but in segment yoma-003b-l40; the link names the segment that begins later on that line. The Vilna line is right.",
+   "fix": "lineId yoma-003b-l40 (vilnaLine 41)",
+   "id": "F12"
+  },
+  {
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange",
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "endVilnaLine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "משלך הוא ביום הכפורים"
+   },
+   "problem": "Each of the first three topics ends with a few words at the head of the next topic's first line (line 20 'meshelkha hu', line 35 'techila bamakom', line 45 the end of Ravin's report) and the range does not declare the shared line.",
+   "fix": "End the ranges at 20, 35 and 45, or leave as a logged coordinate point.",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 unbracketed clarifying words",
+   "quote": "that Yom Kippur separation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "להך פרישה"
+   },
+   "problem": "Rashi says only 'this separation'; 'Yom Kippur' is an unbracketed clarification (correct in context).",
+   "fix": "[that is,] this separation [before Yom Kippur].",
+   "id": "F14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 442,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids pointing to other amudim (2a, 3a, 4a): the packet does not show those topics, so I could not check that the ids resolve or fit (sugyot[2] lists yoma-002a-s02 under requiresUnderstanding but yoma-002a-s03 under relatedSugyot).",
+  "Whether the Hebrew letters match a printed Vilna, and the verse and daf references in brackets (Leviticus 9, 5a, 6a), beyond what the packet shows.",
+  "segmentEn (Sefaria English) was read for agreement with the write-up but its editorial additions were not reviewed in detail; no finding raised in the owner-only layers."
+ ]
+}

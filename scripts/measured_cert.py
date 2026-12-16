@@ -371,7 +371,7 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
                 cands.append({"kind": "layer-swap", "severity": "S2", "edits": [(f"{base}.{p}", v, v.replace(a, b, 1))]})
         take = ((authored.get("learning") or {}).get("takeaway") or {}).get("text")
         if not (authored.get("finalRuling") or "").strip() and take:
-            cands.append({"kind": "ruling-fill", "severity": "S2", "edits": [(f"{base}.finalRuling", authored.get("finalRuling") or "", "The halacha follows this conclusion: " + take)]})
+            cands.append({"kind": "ruling-fill", "severity": "S2", "edits": [(f"{base}.finalRuling", authored.get("finalRuling"), "The halacha follows this conclusion: " + take)]})
         for p in ("learning.ahaMoment", "learning.takeaway.text", "display.whats"):
             try:
                 v = _get(authored, p)

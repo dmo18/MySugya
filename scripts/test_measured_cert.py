@@ -85,6 +85,19 @@ def test_seeds() -> None:
     sc = mc.score_seeds(k1, findings)
     check(sc["caught"] == sc["planted"] - 1, "score counts caught plants")
     check(sc["valid"] is False, "a review with fewer than the minimum plants is not valid")
+    # A page whose finalRuling is null (10b, 2026-12-16): the key must record
+    # the field as it is, or the record rejects the review as "not planted".
+    pn = packet()
+    for sg in pn["writeup"]["sugyot"]:
+        sg["authored"]["finalRuling"] = None
+    for rng in range(1, 30):
+        _, kn = mc.seed_packet(pn, rng)
+        fills = [e for sd in kn["seeds"] if sd["kind"] == "ruling-fill" for e in sd["edits"]]
+        if fills:
+            check(all(e["before"] is None for e in fills), "a ruling planted on a null finalRuling records the null")
+            break
+    else:
+        check(False, "no ruling-fill was planted on a null finalRuling in 29 tries")
     findings["findings"][0]["severity"] = "S3"
     check(mc.score_seeds(k1, findings)["underrated"] == 1, "a plant reported below the bar is counted as underrated")
     spam = {"findings": [{"id": f"S{i}", "severity": "S3", "paths": [s["paths"][0]]} for i, s in enumerate(k1["seeds"])]}

@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-3b-c4",
+ "daf": "3b",
+ "pageReading": "Lines 1-2: end of the question carried from 3a: 'make for yourself' = from your own; but for the one who says communal, what is there to say? Lines 2-7: baraita. R. Yoshiya: 'take for yourself' and 'make for yourself' = from your own, 'they shall take to you' = communal. R. Yonatan: both 'take for yourself' and 'they shall take to you' = communal; 'take for yourself' = as it were, I want yours more than theirs. Lines 7-12: Abba Chanan in the name of R. Elazar: 'make for yourself an ark of wood' against 'they shall make an ark of acacia wood'; one when Israel do the will of the Omnipresent, one when they do not (Rashi 5-6: when they do, the work is called by their name). Lines 12-16: the Gemara's answer (Rashi 7: tirutza): they differ only on takings and makings in general ('take for yourself spices', 'make for yourself two silver trumpets'); these cases specify 'from your own'. Lines 16-20: inauguration: Israel told 'take a goat kid', Aaron told 'take for yourself a calf'; why needed? 'take for yourself' = from your own (Rashi 8-9: the verse changed its wording). Lines 20-25: Yom Kippur: Aaron comes with a bull, takes two goats from the congregation; 'the bull of the sin-offering which is his' teaches 'his' = from his own. Lines 25-28: Rav Ashi: bull for sin-offering and ram for burnt-offering from the same pair, excluding Rosh Hashana and Atzeret where both are burnt-offerings (Rashi 10-13). Lines 28-30: Ravina: service by the High Priest from service by the High Priest, excluding all the difficulties (Rashi 14-16). Lines 30-35: some say Ravina said first service from first service; what is first? if first by the High Priest, that is the first version; rather first service in a place (Rashi 17-33: first Yom Kippur first in the innermost place, with communal offerings imposed on the High Priest; eighth day of inauguration first on the outer altar; Moses served in a white robe valid only for the time). Lines 35-40: Rav Dimi: R. Yochanan taught one ('to do, to atone' = Yom Kippur), R. Yehoshua ben Levi two ('to do' = heifer, 'to atone' = Yom Kippur). Lines 40-41: challenge from the mishna (seven days before Yom Kippur and before burning the heifer); answer: a mere added stringency (Rashi 36-38: because of the leniency of deliberately making the burning priest impure they made many stringencies). Lines 41-45: challenge: R. Minyomi bar Chilkiya - R. Machseya bar Idi - R. Yochanan teaches two; answer: that is his teacher's, as Ravin reported R. Yochanan in the name of R. Yishmael. Lines 45-47: Reish Lakish to R. Yochanan: you derive from the inauguration; then all that is written there should be indispensable here too (Rashi 40-41: as derived below, 5a). Lines 47-50: and if you say so, the mishna says 'they prepare another priest' and not 'they separate' (Rashi 42-43: the replacement serves without separation); 'prepare' cannot mean 'separate' or one verb would be used for both. Lines 50-53: R. Yochanan asks: from where do you derive it? Reish Lakish: from Sinai: the cloud covered six days and He called to Moses on the seventh; 'six days' is a binyan av that whoever enters the camp of the Shechinah requires six days of separation (Rashi 45-47: Moses withdrew; the cloud covered Moses). Lines 53-54: but we learned seven; the mishna is R. Yehuda ben Beteira, who is concerned - the sentence is cut off; line 54 is the catchword. Left open: the answer's reason and R. Yochanan's reply are on 4a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names (two sages exchanged through the topic)",
+   "quote": "R. Elazar: 'take for yourself' means from your own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "דברי רבי יאשיה"
+   },
+   "problem": "The baraita's first view (take/make for yourself = from your own) is R. Yoshiya's (line 4: דברי רבי יאשיה), and Abba Chanan speaks in the name of R. Elazar (lines 7-8: אבא חנן אמר משום ר' אלעזר). Through this topic the two names are exchanged: the baraita's sage is called R. Elazar and Abba Chanan is said to speak 'in the name of R. Yoshiya'.",
+   "fix": "Name the baraita's disputant R. Yoshiya everywhere in the topic ('R. Yoshiya and R. Yonatan'), and write 'Abba Chanan in the name of R. Elazar' in display.whats and argumentFlow[2].speaker."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (lenient/stringent); contradicts Rashi on the lines",
+   "quote": "Rashi: because they were stringent to deliberately render impure the priest who burns it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מפני הקל שהקילו"
+   },
+   "problem": "Rashi says the stringencies were made because of the leniency they allowed (deliberately making the burning priest impure). The step says they were 'stringent', the opposite; other fields of the same topic say 'lenient'.",
+   "fix": "Rashi: because they were lenient to deliberately render impure the priest who burns it, they made many stringencies for it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's reason put in the Gemara's mouth)",
+   "quote": "The Gemara states it as one of many stringencies made because of the leniency of deliberately rendering the burning priest impure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "עשו בה מעלות רבות"
+   },
+   "problem": "The Gemara says only 'a mere added stringency' (line 41: מעלה בעלמא). The reason (leniency of deliberately making the priest impure, many stringencies) is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains it as one of many stringencies made because of the leniency of deliberately rendering the burning priest impure."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: finalRuling filled on an analytical topic with no ruling stated on its lines",
+   "quote": "The halacha follows this conclusion: For R. Yochanan as presented here, only Yom Kippur is derived from 'to do, to atone'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "מתני חדא"
+   },
+   "problem": "The topic records a dispute of R. Yochanan and R. Yehoshua ben Levi about what the verse teaches and defends R. Yochanan against two challenges. No line states a halachic ruling or decides between them; 'the halacha follows' is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "א\"ל ריש לקיש לרבי"
+   },
+   "problem": "The challenge 'from where do you derive it? From the inauguration...' is said by Reish Lakish to R. Yochanan (lines 45-46); the step names R. Yochanan as speaker (its own note says 'Reish Lakish to R. Yochanan').",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (changed through the topic)",
+   "quote": "whoever enters the camp of the Shechinah requires seven days of separation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "טעון פרישת ששה"
+   },
+   "problem": "At Sinai the cloud covered six days (line 51: ויכסהו הענן ששת ימים; line 52: מאי ששת ימים) and the binyan av is six days of separation (line 53: טעון פרישת ששה). The topic says 'seven' for the cloud and for the derived separation, which also empties the challenge 'but we learned seven' (argumentFlow[4].text reads 'seven days in the mishna, not seven'; coreTension 'yields seven days while the mishna says seven').",
+   "fix": "Write six for the days of cloud and the derived separation: 'the cloud covered it six days ... what is \"six days\"? ... requires six days of separation'; challenge: 'But we learned seven days in the mishna, not six.'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later ruling/practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 48,
+    "quote": "ולא קתני מפרישין"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling; the Gemara here only raises Reish Lakish's challenge from the mishna's wording.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (communal/individual); P7 wrong content",
+   "quote": "imposed on the Kohen Gadol with individual offerings,",
+   "hebrew": {
+    "src": "r",
+    "lines": 19,
+    "quote": "בקרבנות צבור"
+   },
+   "problem": "The Hebrew says communal offerings (קרבנות צבור); the English says individual offerings.",
+   "fix": "imposed on the Kohen Gadol with communal offerings,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what the line says (English of two lines exchanged)",
+   "quote": "discussed further in this chapter (Yoma 6a).",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "הראשון היתה תחלה"
+   },
+   "problem": "Entry 25 (הכיפורים הראשון היתה תחלה) means '[on] the first Yom Kippur it was the first time', but carries the English of entry 48; entry 48 (בתירא. לקמן בפרקין (דף ו.)) is a cross-reference but carries 'that first Yom Kippur it was the very first time'. The two English lines are exchanged.",
+   "fix": "rashi[25].en: 'that first Yom Kippur it was the very first time'; rashi[48].en: '[Beteira] - discussed further in this chapter (Yoma 6a).'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "at the inauguration all that is written is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "כל הכתוב מעכב בהן"
+   },
+   "problem": "מעכב means indispensable (its omission invalidates); the English says 'dispensable'.",
+   "fix": "at the inauguration all that is written is indispensable [so too here] -"
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]",
+    "sugyot[2].quizSeeds[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line: right Vilna line, neighbouring segment",
+   "quote": "\"lineId\": \"yoma-003b-l41\", \"vilnaLine\": 41",
+   "hebrew": {
+    "src": "g",
+    "lines": 41,
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "The answer 'maalah be'alma' stands on Vilna line 41 but belongs to segment yoma-003b-l40 (which begins on line 40 and ends with these words); the link names yoma-003b-l41, the segment that begins later on the same line.",
+   "fix": "Link to yoma-003b-l40 (Vilna line 41) if the checker allows; otherwise log as P2 tooling debt."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying words added without brackets",
+   "quote": "the same personal phrasing",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "כמו עשה לך שתי חצוצרות כסף"
+   },
+   "problem": "The words 'the same personal phrasing' are not in the Rashi line; a harmless clarification, but not bracketed.",
+   "fix": "Put the clarification in square brackets or drop it."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "allowing the priest who burns [the red heifer] to become deliberately impure,",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "לטמא מדעת הכהן השורפה"
+   },
+   "problem": "לטמא is active: they deliberately made the priest impure. 'Allowing the priest to become deliberately impure' reads as the priest's own choice. Sense is close.",
+   "fix": "to deliberately render impure the priest who burns it,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 383,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (packet text taken as given).",
+  "requiresUnderstanding / relatedSugyot ids on other amudim (2a, 3a, 4a) and conceptRefs ids: cannot be resolved from the packet. Noted only that sugyot[2] lists yoma-002a-s02 under requiresUnderstanding but yoma-002a-s03 under relatedSugyot.",
+  "Rashi's page references (5a, 6a) and verse citations in the Sefaria English: not checkable on the page.",
+  "segmentEn was read for agreement with the Hebrew and the write-up; no finding raised in that owner-only layer."
+ ]
+}
