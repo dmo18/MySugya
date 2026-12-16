@@ -1,0 +1,131 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "9b",
+ "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+ "layerFingerprints": {
+  "writeup": "a907d7c940d7d31ecad1606605d0acf0320018e564805693bddb8be30e4af820",
+  "rashiEn": "0bf346245f98f01dbbd7b2c22895d67bab8c3956fe51685f202b33a738968d65",
+  "rashiLink": "245b87bd6a3a6fd3b05eb69a7c882c4786837369b51cd4cc8806b1afa20ea6cc",
+  "segmentEn": "9890d40c59fdfec6b369c908d08c4621e8dc65635096610a1facfd589a660270",
+  "layout": "abf166c4020d1e400eaff85d5da6484537954750f06a89d71c6add00d2734fa1",
+  "rashiHe": "8a112cd30a78b504b79088d8b52ae22d971be85e193c3ff89e52be42f36a269c"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-9b-c1",
+   "contextId": "isolated-agent-folder-mc1-9b-c1",
+   "role": "discovery",
+   "candidateFingerprint": "7a1d64884b74b83138426bf823cb1486b8b8a2caa4ab78a7b6ac36a1a493eb0a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 1,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "86ede4fab9127347229dc76c6a0beee5988d7551907b48ad7f3788d7b4e956ce",
+    "key": "e3d2932593d3ba24e98cd0caa449ded88bf812821f102229b7193153e4254060"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c2",
+   "contextId": "isolated-agent-folder-mc1-9b-c2",
+   "role": "discovery",
+   "candidateFingerprint": "7a1d64884b74b83138426bf823cb1486b8b8a2caa4ab78a7b6ac36a1a493eb0a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 1,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "09a68805a3d6472eb5b33d28e12e80c726d2d9a6d8f36a56bb0c4483aba6f178",
+    "key": "140960a7d022eb4d71ae6015169900999a540d207a54a8021ceca0c41de465b1"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c3",
+   "contextId": "isolated-agent-folder-mc1-9b-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "dbe3c811066e27279f6a6026c46a31b45f36f60c8d480f53e1842a7b780d02a2",
+    "key": "960deaf695a057d332a21e3ca0d12915b17e8b80469b0fdabf6ab0bca0942b61"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c4",
+   "contextId": "isolated-agent-folder-mc1-9b-c4",
+   "role": "confirmation",
+   "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "18e917f1bc58f86b765ef5520bba35e255b105ff39de85ff9f3893ca2d91aa15",
+    "key": "544aeca42be2b98dcd3bf3c789cc34321cec461923d245651399114cd8b10c1b"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-L2",
+   "contextId": "isolated-agent-folder-mc1-9b-L2",
+   "role": "ledger",
+   "candidateFingerprint": "e29654e687320d3d16e35005784053a3ec6180b797103f0a9cd0613aeb3f76d6",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "734b192059b03ffb6e3635c2a4bdbda54ce7de7ddead5acb0986bc273277ad2a"
+   },
+   "ledgerEntries": 307,
+   "ledgerClaims": 725,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "7713c91901d398727ef723666f1f47721c540b071342956e7ee015af5c10f7b1",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-9b-c1, mc1-9b-c2), and the final page, in which topic 4 names R. Eliezer as line 33 prints him and three fields of topic 1 no longer open the servant's reply with 'No', a word line 7 does not print. Only mc1-9b-c3 and mc1-9b-c4 count as clean reviews of the final page.",
+  "Topic 6 still writes R. Elazar for the parenthesised name on line 46. The same story names R. Elazar without parentheses on line 47 and the English shown reads Elazar, so this was logged as S3 and not changed.",
+  "Ledger: auditor mc1-9b-L wrote the ledger of the first version; auditor mc1-9b-L2 wrote the sixteen entries of the changed fields and refilled the stale-content sweep of topics 1 and 4. The ledger entries whose field text did not change were carried over by program from the earlier ledger; the entries of changed fields were written afresh by the named auditor against the final page, and the program check was run on the final page."
+ ]
+}
