@@ -10575,7 +10575,7 @@ const DAF_CONTENT = {
         sourceType: "rashi",
         daf: "5a",
         vilnaLine: 4,
-        he: "לגברא דעיקר כפרה בדם אבל לא כיפר נמי (שלא קיים) מצות קונו",
+        he: "לגברא דעיקר כפרה בדם אבל לא כיפר כמי (שלא קיים) מצות קונו",
         en: "refers to the man, since the essential atonement is through blood; but he has not also atoned, (that is, he did not fulfil) his Creator's commandment",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
