@@ -7997,7 +7997,7 @@ const DAF_CONTENT = {
         sourceType: "rashi",
         daf: "4a",
         vilnaLine: 49,
-        he: "עשרת הדברות היה ששה ימים הללו:",
+        he: "עשרת הדברות היו ששה ימים הללו:",
         en: "the Ten Commandments these six days occurred",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
