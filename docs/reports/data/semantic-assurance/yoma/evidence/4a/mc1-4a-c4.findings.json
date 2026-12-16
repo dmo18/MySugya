@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-4a-c4",
+ "daf": "4a",
+ "pageReading": "Line 1: last words of the 3b clause, 'for the impurity of his house' (Rashi 1-2: his wife may see blood and he would be impure seven days and unable to serve). Lines 1-6: R. Yochanan to Reish Lakish: for me, deriving from the inauguration, the baraita 'this one and that one are sprinkled upon all seven days from all the chata'ot that were there' fits, since the inauguration had sprinkling; for you, deriving from Sinai, was there sprinkling at Sinai? Lines 6-7: Reish Lakish: is it fine for you? The inauguration was blood, here water. Lines 7-8: R. Yochanan: no difficulty, R. Chiyya taught water entered in place of blood; but for you, was there sprinkling at Sinai? Line 9: Reish Lakish: merely a ma'alah (Rashi 14-16: for the parah as said, on Yom Kippur for the honour of entering the camp of the Shekhina). Lines 9-11: header, a baraita for R. Yochanan and a baraita for Reish Lakish. Lines 11-15: baraita for R. Yochanan: 'bezot' means what is stated in the inauguration section; Aaron separated seven and served one day, Moses handed over to him all seven to train him. Lines 15-18: so for the generations, High Priest separates seven and serves one, two scholars of Moses' disciples (to exclude Sadducees; Rashi 25-28: they altered the incense service) train him. Lines 18-24: from here they said: seven days before Yom Kippur the High Priest goes to the Parhedrin chamber, the parah priest to the chamber before the bira, northeast (Rashi 28-30: not from a verse, merely a ma'alah), both sprinkled all seven. Lines 24-28: blood versus water, water in place of blood; 'and it says: as he did this day... to do = parah, to atone = Yom Kippur'. Lines 28-31: anonymous Gemara: 'bezot' is needed for itself (bull and ram); they say (amri): for the offering alone it would say bezeh or be'eleh; bezot teaches two (Rashi 31-34: feminine; the inauguration matter; perishah is feminine). Lines 31-35: why 'and it says': lest only the first Yom Kippur, or only the first High Priest (Rashi 35-37: Aaron), needs separation. Lines 35-40: baraita for Reish Lakish: Moses went up, was covered and sanctified in the cloud to receive the Torah in sanctity; 'the glory of the Lord dwelt on Mount Sinai' was after the Ten Commandments, the start of the forty days: R. Yose HaGelili. Lines 40-41: R. Akiva: 'the glory dwelt' from Rosh Chodesh (Rashi 50-55: before the Ten Commandments, no separation). Line 42: catchword. Nothing is decided between the two amoraim on this amud; R. Akiva's statement is left unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number wrong through a whole topic)",
+   "quote": "all eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "מזין עליו כל שבעה"
+   },
+   "problem": "Throughout the first topic the number is given as eight: sprinkled 'all eight days', 'impure eight days', 'eight-day separation', 'the mishna's eight days'. The baraita says all seven (line 3), Rashi says impure seven days (Rashi 2: טמא שבעת ימים), and the previous amud's mishna has seven (שבעה תנן).",
+   "fix": "Replace 'eight' with 'seven' in every listed field (seven days of sprinkling, impure seven days, seven-day separation, the mishna's seven days)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any ruling; the exchange ends with Reish Lakish's answer and no decision. It is also unclear which of the two views 'this view' is.",
+   "fix": "Delete the sentence 'The Rambam rules in accordance with this view.'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: ruling the page does not state",
+   "quote": "The halacha follows this conclusion: R. Yochanan accounts for the sprinkling from his inauguration source, with water in place of blood as R. Chiyya taught; Reish Lakish, whose Sinai source had no sprinkling, treats the sprinkling as merely a ma'alah.",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "The topic is an analytical exchange between two amoraim about the source of the sprinkling; its lines state no halachic ruling and decide nothing between them. The bottom line claims 'the halacha follows this conclusion'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[3].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through a whole topic)",
+   "quote": "R. Akiva HaGelili places this after the Ten Commandments, and R. Yose's view ('from Rosh Chodesh')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דברי רבי יוסי הגלילי"
+   },
+   "problem": "The two tannaim are exchanged through the second topic. The view that the event was after the Ten Commandments, at the start of the forty days, is R. Yose HaGelili's (line 40: דברי רבי יוסי הגלילי); 'from Rosh Chodesh' is R. Akiva's (lines 40-41: ר\"ע אומר ... מראש חודש). The write-up says 'R. Akiva HaGelili' and 'R. Yose'. The page summary and the source-link notes have the names right.",
+   "fix": "Write 'R. Yose HaGelili' for the after-the-Ten-Commandments view and 'R. Akiva' for 'from Rosh Chodesh' (and for Rashi's 'before the Ten Commandments') in every listed field, including the step-09 speaker."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah for each side",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "תניא כוותיה דריש לקיש"
+   },
+   "problem": "The Gemara introduces two baraitot (תניא), not Mishnayot. The step's own text and note say baraita.",
+   "fix": "A baraita for each side"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": 29,
+    "quote": "אמרי אי"
+   },
+   "problem": "The answer that the verse could have said 'bezeh' or 'be'eleh' is the anonymous Gemara's (אמרי, 'they say'), in its analysis of the baraita. R. Akiva does not speak until line 40, in a different baraita.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "שמעת מינה תרתי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling; the Gemara sets the two baraitot side by side and does not decide between R. Yochanan and Reish Lakish.",
+   "fix": "Delete the sentence 'The Rambam rules in accordance with this view.'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (reversed term)",
+   "quote": "he is pure for seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says he would be impure (טמא) for seven days like one who has relations with a niddah, which is why he could not serve. The English says 'pure'.",
+   "fix": "he is impure for seven days like one who has relations with a menstruant, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "seven days he did for them as on the first day's rule",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "האפר בחיל"
+   },
+   "problem": "The English of entries 5 and 11 is exchanged. Entry 5 (האפר בחיל כך שנינו במסכת פרה) carries the translation of entry 11, and entry 11 (ז' עשה להם כחוק יום הראשון) carries the translation of entry 5.",
+   "fix": "rashi[5].en: 'the ashes, in the Chel; so we learned in tractate Parah'. rashi[11].en: 'seven days he did for them as on the first day's rule'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: Rashi English exchanged between two lines",
+   "quote": "they sequester' - he does not derive it from a verse; it is merely",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "ויז על אהרן"
+   },
+   "problem": "The English of entries 9 and 29 is exchanged. Entry 9 (דכתיב (ויקרא ח) ויז על אהרן וגו') carries the translation of entry 29, and entry 29 (שמפרישים. לא מקרא יליף לה אלא) carries the translation of entry 9.",
+   "fix": "rashi[9].en: 'as it is written (Leviticus 8), 'and he sprinkled upon Aaron,' etc.,'. rashi[29].en: 'they sequester' - he does not derive it from a verse; it is merely'."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[0].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2: right segment, a line inside the segment, but not the line the words stand on",
+   "quote": "\"vilnaLine\": 8",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "Reish Lakish's answer 'merely a ma'alah' stands on Vilna line 9 (the note on the step says so itself), while the link gives line 8. The segment yoma-004a-l06 is the right one and line 8 is inside it.",
+   "fix": "vilnaLine: 9",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 / S3 wording",
+   "quote": "'when he brought it out to him'",
+   "hebrew": {
+    "src": "r",
+    "lines": 26,
+    "quote": "כדלקמן בהוציאו לו"
+   },
+   "problem": "Rashi cites the chapter by its name, Hotzi'u Lo ('they brought out to him'); the English renders it as a singular 'when he brought it out to him'. The reference (daf 53a) is unaffected.",
+   "fix": "as will be explained below in [chapter] Hotzi'u Lo ('They brought out to him') (daf",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 268,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Ids in requiresUnderstanding, relatedSugyot and conceptRefs that point outside this page (3b, 4b, global concept ids) could not be resolved from the packet.",
+  "Claims about the previous amud in sugyot[0].prerequisiteKnowledge[0] were checked only against the context lines of 3b given in the packet.",
+  "Rashi's cross references (Parah 3:11, Makkot 24a, daf 53a, Leviticus 8 and 9) were not checked against those texts.",
+  "Several source links give the first line of the right segment rather than the line the quoted words stand on (for example the Sadducees gloss on line 17 linked at line 15); under P2 these are S3 at most and were not filed one by one."
+ ]
+}

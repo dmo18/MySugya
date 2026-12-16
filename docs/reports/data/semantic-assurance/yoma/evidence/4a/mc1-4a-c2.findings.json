@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-4a-c2",
+ "contextId": "isolated-agent-folder-mc1-4a-c2",
+ "daf": "4a",
+ "pageReading": "L1: 'letum'at beito' closes the clause from 3b (the mishna's seven days as R. Yehuda ben Beteira, who is concerned for impurity of his house); Rashi: if his wife sees blood during relations he is IMPURE seven days as a bo'el niddah and cannot serve on Yom Kippur. L1-6: R. Yochanan to Reish Lakish: for me, deriving from the milu'im, the baraita 'zeh vezeh mazin alav kol shiv'ah mikol chata'ot shehayu sham' fits, since there was sprinkling at the milu'im; for you who derive from Sinai, was there sprinkling at Sinai? L6-7: Reish Lakish: and for you is it fine? at the milu'im blood, here water. L7-8: R. Yochanan: no difficulty, R. Chiyya taught water entered in place of blood; L8-9 he repeats: but for you, sprinkling at Sinai? L9: Reish Lakish: ma'alah be'alma (Rashi: for the parah as said, on Yom Kippur for honor of entering machaneh Shekhinah). L9-11: headers: a baraita like R. Yochanan, a baraita like Reish Lakish. L11-28 baraita like R. Yochanan: 'bezot yavo Aharon' = with what is said in the matter of milu'im: Aaron separated seven and served one day, Moses transmitted to him all seven to train him; so for generations the High Priest separates seven, serves one, and two scholars from Moses' students (le'afukei Tzadukin) transmit to him all seven. From here they said: seven days before Yom Kippur the High Priest is separated to the Parhedrin chamber, and likewise the priest who burns the parah to the chamber facing the bira north-east; both sprinkled all seven from all the chata'ot there; if you say milu'im blood, here water - water entered in place of blood; and it says 'ka'asher asah bayom hazeh...': la'asot = acts of parah, lechaper = acts of Yom Kippur. L28-31 Gemara: bezot is needed for itself (bull and ram)? Answer: for the offering alone say bezeh or be'eleh; bezot - learn two. L31-35: why 'and it says'? lest only the first Yom Kippur, or only the first High Priest, needs separation - come hear 'ka'asher asah'. L35-40 baraita like Reish Lakish: Moses went up in the cloud, was covered and sanctified in the cloud to receive Torah for Israel in sanctity, 'vayishkon kevod Hashem al har Sinai' - this was after the Ten Commandments, at the start of the forty days: words of R. Yose HaGelili. L40-41: R. Akiva: 'vayishkon kevod Hashem' from Rosh Chodesh; L42 catchword 'vaychasehu', statement continues on 4b. Nothing is decided on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi English says the opposite of the Hebrew",
+   "quote": "he is pure for seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים"
+   },
+   "problem": "Rashi says he is impure (tamei) seven days; the English says pure.",
+   "fix": "he is impure for seven days like one who has relations with a menstruant, and he would be unable to serve on Yom Kippur"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "he would be pure seven days like one who has relations with a niddah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "טמא שבעת ימים כמשפט בועל נדה"
+   },
+   "problem": "Rashi says he would be impure seven days; 'pure' reverses it and contradicts the rest of the sentence.",
+   "fix": "he would be impure seven days like one who has relations with a niddah"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7: wrong content)",
+   "quote": "53a), for they would place the incense on the fire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "פרה של משה לא כלה"
+   },
+   "problem": "The English of entries 7 and 27 is exchanged. Entry 7 says the ashes of Moses' heifer never ran out and opens the lemma 'that there was also'; entry 27 (נג.) שהיו נותנין הקטורת על האש is the incense line.",
+   "fix": "rashi[7]: of Moses' heifer never ran out. 'That there was also' / rashi[27]: 53a), for they would place the incense on the fire"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines (P7: wrong content)",
+   "quote": "the Ten Commandments these six days occurred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "בתחילת ארבעים יום שנכנס למחנה"
+   },
+   "problem": "The English of entries 46 and 49 is exchanged. Entry 46 says 'at the start of the forty days when he entered the camp of'; entry 49 (עשרת הדברות היה ששה ימים הללו) says 'the Ten Commandments these six days occurred'.",
+   "fix": "rashi[46]: at the start of the forty days when he entered the camp of / rashi[49]: the Ten Commandments these six days occurred"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ליה ר' יוחנן לריש לקיש"
+   },
+   "problem": "The challenge 'granted for me who derive from the inauguration ... was there sprinkling at Sinai?' is said by R. Yochanan to Reish Lakish; the step's own label says R. Yochanan.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא לדידך הזאה בסיני"
+   },
+   "problem": "The repeated question 'but for you, was there sprinkling at Sinai?' is R. Yochanan's, addressed to Reish Lakish (who derives from Sinai, line 5: לדידך דילפת מסיני); the label says R. Yochanan.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "Nothing on the page says the ma'alah (or either view) became accepted practice in later generations; the exchange ends with Reish Lakish's answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].visualizableElements[3].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names: two sages exchanged through the topic",
+   "quote": "A baraita supports R. Yose ... Reish Lakish HaGelili places this after the Ten Commandments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דברי רבי יוסי הגלילי"
+   },
+   "problem": "Throughout the topic the names are exchanged: the second baraita is taught in accordance with Reish Lakish (תניא כוותיה דריש לקיש, lines 10, 35-36), and the tanna who dates the event after the Ten Commandments is R. Yose HaGelili. 'Reish Lakish HaGelili' does not exist and 'baraita for R. Yose' is wrong.",
+   "fix": "Baraita for Reish Lakish; R. Yose HaGelili places it after the Ten Commandments (in every listed field)."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "the very word the Mishnah uses to point to the inauguration",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תניא כוותיה דר' יוחנן בזאת יבא אהרן"
+   },
+   "problem": "The reading of 'bezot' as pointing to the inauguration is in the baraita (tanya), not in the Mishnah.",
+   "fix": "the very word the baraita uses to point to the inauguration"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty for an analytical/undecided topic",
+   "quote": "The halacha follows this conclusion: The baraita learns the High Priest's seven-day separation from the inauguration through the word 'bezot'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תניא כוותיה דריש לקיש"
+   },
+   "problem": "The topic gives a baraita for each side and decides nothing; no line states a halachic ruling. The field presents one side of an undecided dispute (R. Yochanan's source) as 'the halacha', and the topic's own misconception says the Gemara does not decide.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[0].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link (right segment, neighbouring Vilna line)",
+   "quote": "\"vilnaLine\": 8",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה מעלה בעלמא"
+   },
+   "problem": "Reish Lakish's answer stands on Vilna line 9 (the link's own note admits it), while the link says line 8. Segment is right; line is one off.",
+   "fix": "vilnaLine 9",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not possible from the packet).",
+  "Verse and tractate references inside Rashi (Parah 3:11, Makkot 24a, daf 53a) were not checked against those sources.",
+  "Existence of the cross-referenced sugya ids on other amudim (yoma-003b-s04, yoma-004b-s01).",
+  "Other source links follow the segment's start line (e.g. sugyot[1].argumentFlow[5] cites line 28 for an answer on lines 29-31); treated as tool convention, not filed.",
+  "writeupFieldsChecked is an approximate count; every field of both topics, the summary and the glossary was read."
+ ]
+}

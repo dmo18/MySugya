@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-3b-c1",
+ "contextId": "isolated-agent-folder-mc1-3b-c1",
+ "daf": "3b",
+ "pageReading": "3b, my reading from the Hebrew. L1-2: end of the sentence from 3a ('aseh lecha' = from your own), then the question: for the one who says communal, what is there to say? L2-7: baraita: 'kach lecha' and 'aseh lecha' = from your own, 'veyikchu elecha' = communal, words of R. Yoshiya; R. Yonatan: both 'kach lecha' and 'veyikchu elecha' are communal, and 'kach lecha' means kivyachol 'I want yours more than theirs'. L7-12: Abba Chanan in the name of R. Elazar: 'make for yourself an ark of wood' against 'they shall make an ark of acacia wood': one when Israel do the will of the Omnipresent, one when they do not (Rashi: when they do, the work is called by their name). L12-16: answer (Rashi: tirutza): they differ only on takings and makings in general ('take for yourself spices', 'make for yourself two silver trumpets'); these cases spell out 'from your own'. L16-20: inauguration: Israel told 'take a goat kid', Aaron 'take for yourself a calf' - why? so 'take for yourself' = from your own (Rashi: the verse changed its wording). L20-25: Yom Kippur: 'with this Aaron shall come... bull', 'from the congregation two goats', so why 'the bull of the sin-offering which is his'? 'his' = from his own. L25-28: Rav Ashi: bull for sin-offering and ram for burnt-offering from the same pair, excluding Rosh Hashana and Atzeret where both are burnt-offerings. L28-30: Ravina: service by the High Priest from service by the High Priest, excluding all the difficulties. L30-35: some say Ravina said first service from first service; what is first? if first by High Priest that is the first version; rather first service in a place (Rashi: first Yom Kippur inside, eighth day of inauguration on the outer altar; Moses' service in a white robe does not count). L35-40: when Rav Dimi came: R. Yochanan taught one ('to do, to atone' = Yom Kippur), R. Yehoshua ben Levi two ('to do' = heifer, 'to atone' = Yom Kippur). L40-41: did R. Yochanan teach one? the mishna has seven days before Yom Kippur and before burning the heifer; answer: a mere stringency (Rashi: because they were lenient to defile the burning priest deliberately, they made many stringencies). L41-45: R. Minyomi bar Chilkiya / R. Machseya bar Idi / R. Yochanan taught two; answer: that is his teacher's, as Ravin: R. Yochanan in the name of R. Yishmael. L45-47: Reish Lakish to R. Yochanan: you derive from the inauguration; then all written there should be indispensable here too. L47-50: if you say so, the mishna says 'they prepare another priest' and not 'separate'; and prepare cannot mean separate, else one verb for both. L50-53: R. Yochanan: where do you derive it? From Sinai: cloud covered six days, called on the seventh; binyan av: whoever enters the camp of the Shechinah needs six days of separation. L53-54: but we learned seven; the mishna is R. Yehuda ben Beteira who is concerned (catchword 'for the impurity of'), sentence continues on 4a. No ruling stated; the R. Yochanan / Reish Lakish dispute is open at the end of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Yonatan says 'take for yourself' and 'make for yourself' mean from your own and 'they shall take to you' means communal; R. Yoshiya says 'take for yourself' and 'they shall take to you' are both communal",
+   "problem": "R. Yoshiya and R. Yonatan are exchanged through this topic. In the baraita the first view (own / own / communal) is 'the words of R. Yoshiya' and R. Yonatan says both are communal with 'kivyachol'. The page summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "R. Yoshiya: 'take for yourself' and 'make for yourself' mean from your own, 'they shall take to you' communal. R. Yonatan: both communal; 'take for yourself' means, as it were, 'I want it from yours more than from theirs.' Misconception: '...rules for R. Yoshiya...'; coreTension: 'R. Yonatan reads take for yourself as communal'; quiz question: 'According to R. Yonatan...'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דברי רבי יאשיה ר' יונתן אומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an analytical topic",
+   "quote": "The halacha follows this conclusion: Here the dispute over 'take for yourself' is limited to takings and makings in general",
+   "problem": "The lines state no halachic ruling; this is an exegetical answer in a purely analytical discussion. 'The halacha follows this conclusion' is the write-up's own claim.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "עד כאן לא פליגי אלא בקיחות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi explanation put in the mouth of the Gemara)",
+   "quote": "The Gemara states the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "problem": "The Gemara only asks 'why do I need it'. The explanation that the verse changed its wording from how it began is Rashi's (entries 8-9), as the same topic's whats field says.",
+   "fix": "Rashi explains the question 'why do I need it': the verse changed its wording within the speech from how it began.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דשני קרא בדיבוריה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing in lines 20-34 or in Rashi on them says anything about later practice; the unit is a set of exegetical matches between Yom Kippur and the inauguration.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אלא עבודה תחלה במקום מעבודה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (stringent for lenient)",
+   "quote": "because they were stringent to deliberately render impure the priest who burns the heifer",
+   "problem": "Rashi says they were lenient in it (deliberately rendering the burning priest impure) and therefore made many stringencies. The quiz answer says 'stringent', the opposite; the rest of the topic says 'lenient'.",
+   "fix": "Rashi: because they were lenient to deliberately render impure the priest who burns the heifer, they made many stringencies for it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מפני הקל שהקילו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.oneLine",
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the cloud covered it seven days, and He called to Moses on the seventh day ... whoever enters the camp of the Shechinah requires seven days of separation",
+   "problem": "The verse and the binyan av say six days (ששת ימים, פרישת ששה); the topic says seven throughout. That removes the whole point of the next challenge ('but we learned seven', printed here as 'seven days in the mishna, not seven'). Summary and glossary correctly say six.",
+   "fix": "Six days of cloud, called on the seventh; whoever enters the camp of the Shechinah requires six days of separation; 'But we learned seven days in the mishna, not six'; coreTension 'Sinai yields six days while the mishna says seven'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "טעון פרישת ששה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "problem": "The answer that the mishna is R. Yehuda ben Beteira defends Reish Lakish's six-day source against the mishna's seven; the Hebrew names no speaker and it cannot be R. Yochanan, whose own source (the inauguration) has no six-versus-seven problem.",
+   "fix": "Gemara (answering for Reish Lakish).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "מתניתין רבי יהודה בן בתירא היא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the Hebrew (English exchanged between two lines)",
+   "quote": "they enacted many stringencies regarding it. 'From where'",
+   "problem": "The helper English of entries 1 and 38 is exchanged. Entry 1 (ועשה לך. כמו עשה לך שתי חצוצרות כסף: כביכול. אני שמעתי) shows the English of entry 38, and entry 38 (עשו בה מעלות רבות: מהיכא) shows the English of entry 1.",
+   "fix": "rashi[1].en: 'And make for yourself' - like 'make for yourself two silver trumpets'. 'As it were' (kivyachol) - I have heard: ; rashi[38].en: they made many stringencies for it. 'From where'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "עשו בה מעלות רבות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (communal for individual)",
+   "quote": "through what belongs to an communal",
+   "problem": "Rashi says: if the community could be atoned for with what belongs to an individual (יחיד). The English says 'communal', which makes the sentence meaningless and reverses the term.",
+   "fix": "if it were possible for the community to atone through what belongs to an individual, I would want [that]. And I say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "להתכפר בשל יחיד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (individual for communal)",
+   "quote": "imposed on the Kohen Gadol with individual offerings,",
+   "problem": "Rashi says the first service imposed on the High Priest with communal offerings (קרבנות צבור). The English says 'individual'.",
+   "fix": "imposed on the Kohen Gadol with communal offerings,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "בקרבנות צבור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct verse number added without brackets",
+   "quote": "(Leviticus 9:8)",
+   "problem": "Rashi's reference is to the chapter only (ויקרא ט); the verse number is added without brackets.",
+   "fix": "(Leviticus 9[:8])"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 correct clarifying words added without brackets",
+   "quote": "that Yom Kippur separation",
+   "problem": "Rashi says only להך פרישה ('this separation'); 'Yom Kippur' is an unbracketed addition.",
+   "fix": "do you derive it - this separation. 'Just as'"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs[0]",
+    "sugyot[2].quizSeeds[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2 right Vilna line, neighbouring segment",
+   "quote": "yoma-003b-l41",
+   "problem": "'מעלה בעלמא' stands on Vilna line 41 but inside segment yoma-003b-l40; the link names l41, which begins later on the same line.",
+   "fix": "lineId yoma-003b-l40, vilnaLine 41 (if the checker allows)."
+  },
+  {
+   "id": "F14",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 last word or two at the head of the next topic first line",
+   "quote": "endVilnaLine",
+   "problem": "Topic 1's last words 'משלך הוא' stand at the head of line 20 (range ends 19); topic 2's last words 'תחלה במקום' stand at the head of line 35 (range ends 34).",
+   "fix": "Declare the shared lines (end 20 and end 35)."
+  },
+  {
+   "id": "F15",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edge",
+   "quote": "\"endVilnaLine\": 44",
+   "problem": "The end of Ravin's report ('אלו מעשה פרה לכפר אלו מעשה יום הכפורים') is the first half of line 45, which the range (35-44) does not declare. This is seven words rather than one or two, so the lead may rate it higher.",
+   "fix": "endVilnaLine 45 (shared with topic 4).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 442,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "requiresUnderstanding / relatedSugyot / conceptRefs ids that point to other pages (2a, 3a, 4a): the target topics are not in the packet, so only their form was checked. In topic 3 requiresUnderstanding names yoma-002a-s02 while relatedSugyot names yoma-002a-s03; I could not tell which is meant.",
+  "Rashi's forward references (5a, 6a) and the added verse number Leviticus 9:8 were not checked against the cited places, which are not in the packet.",
+  "The Hebrew letters themselves and the segment English (owner layers) were read but not checked against any outside text. Noted for the owner only: the English shown for l53 names Reish Lakish as answering, where the Hebrew names no speaker."
+ ]
+}

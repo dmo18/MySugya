@@ -1,0 +1,112 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.1",
+ "module": "yoma",
+ "daf": "5a",
+ "candidateFingerprint": "a208a95af892bfd6b1fc450be4fff18822a87fa4101eafddee8b7a026c1d6793",
+ "layerFingerprints": {
+  "writeup": "7101c1c45b99dfe666bc61216d25bfcbdb4cee8f17534cab25a5a18b6b132f4f",
+  "rashiEn": "ebc702ac307648c91304b0f9362eb3222bbc090dcc24e762159d3fda23a09476",
+  "rashiLink": "59be8c46b4065ac6983034ba38976ac0429ed50d5c482dbe490e7ae918ac8770",
+  "segmentEn": "e5410a220944a7f064d3c473e8f58b3286dfc993af544f0e7e41a6da3bd430fa",
+  "layout": "98e30953076c6355f46822bf6aec06b51b9c71e7761b20fad6ba142ec1613460",
+  "rashiHe": "34ba2f4aba07143c75310780cda48698d652fe3e99bc5bb8fa3582046e4afe78"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-5a-c1",
+   "contextId": "isolated-agent-folder-mc1-5a-c1",
+   "role": "confirmation",
+   "candidateFingerprint": "d6bd6193dd0ccf0a360c4e46eb782089a4fcb59db5684d13f07d229cab09c255",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+   },
+   "evidence": {
+    "findings": "12575be77afe41cb43b7d2602872e5babe94a2ce734684a7ab912ed03ad29de6",
+    "key": "a33db116675a68f3e18c2a2171a619165e61a82d026bab3ba2883c840fe11ce0"
+   }
+  },
+  {
+   "reviewId": "mc1-5a-c3",
+   "contextId": "isolated-agent-folder-mc1-5a-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "a208a95af892bfd6b1fc450be4fff18822a87fa4101eafddee8b7a026c1d6793",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fad833a2df30b735cdcdca604a10fd8ad3a5cc4ca8b5541059b8a9a45e204e4a",
+    "key": "4279c901ed6aa8817318182fb1a6f212427f226ff33839a07a4feb5b79e3d6c3"
+   }
+  },
+  {
+   "reviewId": "mc1-5a-c4",
+   "contextId": "isolated-agent-folder-mc1-5a-c4",
+   "role": "confirmation",
+   "candidateFingerprint": "a208a95af892bfd6b1fc450be4fff18822a87fa4101eafddee8b7a026c1d6793",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "46b3cc313a6b0adc866889c76e6dea9a2c4330f2bcf35b66b041c03dac1bf4c4",
+    "key": "3a9717a58f0d59c9d9211cebb31ca3889832f62f0da484e050dc1299d7e93273"
+   }
+  },
+  {
+   "reviewId": "mc1-5a-L",
+   "contextId": "isolated-agent-folder-mc1-5a-L",
+   "role": "ledger",
+   "candidateFingerprint": "a208a95af892bfd6b1fc450be4fff18822a87fa4101eafddee8b7a026c1d6793",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "8fa39f407a68054e7aa2471cec6fc737f17b822266cb37fd4be15837040cc4ab"
+   },
+   "ledgerEntries": 151,
+   "ledgerClaims": 449,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "bc8c93b625e829a7e9d2484f44cf5f611b325e393c4da3299b16ab21d6f89f86",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 6
+ },
+ "limitations": [
+  "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Not checked: the Hebrew letters against a printed Vilna page, the shown Sefaria English (owner layer), and whether ids that point to other amudim resolve to the right topic.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-5a-c1), and the final page, which differs from it only in Rashi helper English lines (entries 17, 19 and 29, where verse numbers the print does not give were cut back to the chapter, and entry 3, a wording fix). Only the two later reviews count as clean reviews of the final page.",
+  "The ledger was written by auditor mc1-5a-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page.",
+  "A second review of the first version (mc1-5a-c2, 9 of 10 planted errors caught) is not counted and not kept here: its findings file did not meet the format rules, so it cannot be scored as evidence."
+ ]
+}
