@@ -1082,8 +1082,13 @@ def test_39_segment_placement_may_move_a_segment_but_never_a_letter():
         good = {"segmentPlacement": {"authorization": "ownerApprovedSegmentPlacement", "approval": approval,
                                      "changes": ["a segment is renumbered"], "lineIdRenames": {old_id: old_id + "x"}}}
 
-        def attempt(store_lines, manifest_extra, sugya_ids=ids, rashi=None):
+        cohort_path = dest / "docs/reports/data/rashi-pilot-cohort.json"
+        cohort_base = cohort_path.read_text(encoding="utf-8")
+        assert '"%s"' % old_id in cohort_base, "the pilot cohort must name the renamed 2a line for this test"
+
+        def attempt(store_lines, manifest_extra, sugya_ids=ids, rashi=None, cohort=None):
             store.write_text("\n".join(store_lines), encoding="utf-8")
+            cohort_path.write_text(cohort(cohort_base) if cohort else cohort_base, encoding="utf-8")
             doc = json.loads(json.dumps(base_doc))
             doc["sugyot"][-1]["lineRange"]["endVilnaLine"] += 1
             if rashi:
@@ -1155,6 +1160,25 @@ def test_39_segment_placement_may_move_a_segment_but_never_a_letter():
         assert code != 0 and "declared line id renames" in out, out
         code, out = attempt(moved, good, rashi=english_edit)
         assert code != 0 and "declared line id renames" in out, out
+
+        # The frozen Rashi pilot cohort also stores line ids. It may follow the
+        # declared rename, only with a placement declaration, and nothing else.
+        def cohort_ok(text):
+            return text.replace('"%s"' % old_id, '"%sx"' % old_id)
+
+        def cohort_bad(text):
+            return cohort_ok(text).replace('"yoma-002a-l04"', '"yoma-002a-l99"')
+
+        assert cohort_bad(cohort_base) != cohort_ok(cohort_base)
+        code, out = attempt(moved, good, rashi=rename_ok, cohort=cohort_ok)
+        assert code == 0, out
+        code, out = attempt(moved, good, rashi=rename_ok, cohort=cohort_bad)
+        assert code != 0 and "rashi-pilot-cohort.json: changed beyond the declared line id renames" in out, out
+        no_renames = {"segmentPlacement": dict(good["segmentPlacement"], lineIdRenames={})}
+        code, out = attempt(moved, no_renames, cohort=cohort_ok)
+        assert code != 0 and "rashi-pilot-cohort.json: outside one-daf semantic scope" in out, out
+        code, out = attempt(moved, {}, cohort=cohort_ok)
+        assert code != 0 and "rashi-pilot-cohort.json: outside one-daf semantic scope" in out, out
     finally:
         shutil.rmtree(dest.parent, ignore_errors=True)
 
