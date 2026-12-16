@@ -207,6 +207,17 @@ class CheckAllowlistRatchetTestCase(unittest.TestCase):
                         for p in (repo / "verification" / "yoma").glob(pattern))
         self.assertEqual(listed, sorted(scope.KNOWN_FINDING_LISTS))
 
+    def test_pilot_cohort_needs_an_authorized_placement_with_renames(self):
+        # Owner decision 2026-12-16. The cohort file is never always-allowed.
+        self.assertNotIn(scope.RASHI_PILOT_COHORT, scope.ALWAYS_ALLOWED)
+        good = {"authorization": "ownerApprovedSegmentPlacement", "lineIdRenames": {"yoma-002a-l01": "yoma-002a-l02"}}
+        self.assertTrue(scope.placement_declares_renames(good))
+        self.assertFalse(scope.placement_declares_renames(dict(good, authorization="self")))
+        self.assertFalse(scope.placement_declares_renames(dict(good, lineIdRenames={})))
+        self.assertFalse(scope.placement_declares_renames({"authorization": "ownerApprovedSegmentPlacement"}))
+        self.assertFalse(scope.placement_declares_renames({}))
+        self.assertFalse(scope.placement_declares_renames(None))
+
 
 if __name__ == "__main__":
     unittest.main()

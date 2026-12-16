@@ -39,6 +39,11 @@ def run(*args: str) -> subprocess.CompletedProcess[str]:
 
 SEGMENT_PLACEMENT_AUTHORIZATION = "ownerApprovedSegmentPlacement"
 RASHI_INVENTORY = "docs/reports/data/rashi-translation-quality-inventory.json"
+# The frozen Rashi pilot cohort stores each entry's linkedGemaraLineIds, and its
+# test resolves them against the live data. A printed line renumbering renames
+# a line id, so the cohort must follow, by the declared renames and nothing else.
+RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
+RENAME_FOLLOWERS = (RASHI_INVENTORY, RASHI_PILOT_COHORT)
 _DAF_HEADER_RE = re.compile(r'^  "(\d+[ab])": \{\s*$')
 _VILNA_LINE_RE = re.compile(r"\bvilna_line\s*:\s*\d+")
 
@@ -439,7 +444,7 @@ def main() -> None:
             or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
             or (path == f"modules/{module}/source_store.js" and placement is not None)
             or (path == f"modules/{module}/source_store.js" and structure is not None)
-            or (path == RASHI_INVENTORY and placement is not None and placement["lineIdRenames"])
+            or (path in RENAME_FOLLOWERS and placement is not None and placement["lineIdRenames"])
         )
         if not allowed:
             errors.append(f"{path}: outside one-daf semantic scope")
@@ -470,11 +475,13 @@ def main() -> None:
             new_store = (ROOT / source_store).read_text(encoding="utf-8")
             errors.extend(segment_placement_errors(
                 old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
-        if RASHI_INVENTORY in files:
-            old_inv = git_json(args.base, RASHI_INVENTORY)
-            new_inv = json.loads((ROOT / RASHI_INVENTORY).read_text(encoding="utf-8"))
-            if _apply_renames(old_inv, placement["lineIdRenames"]) != new_inv:
-                errors.append(f"{RASHI_INVENTORY}: changed beyond the declared line id renames")
+        for follower in RENAME_FOLLOWERS:
+            if follower not in files:
+                continue
+            old_doc = git_json(args.base, follower)
+            new_doc = json.loads((ROOT / follower).read_text(encoding="utf-8"))
+            if _apply_renames(old_doc, placement["lineIdRenames"]) != new_doc:
+                errors.append(f"{follower}: changed beyond the declared line id renames")
     if structure is not None:
         if source_store not in files:
             errors.append("sugyaStructure is declared but the source store did not change")
