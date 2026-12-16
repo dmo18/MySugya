@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-10b-c4",
+ "daf": "10b",
+ "pageReading": "Line 1 to line 2 (first four words): the tail of Abaye's objection from 10a - perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated. Lines 2-6: 'Rather, Abaye said': in the seven [days] all agree it is obligated; they differ about the rest of the year - the Rabbis decree the rest of the year on account of the seven, Rabbi Yehuda does not decree. Lines 6-7: Rava said to him: but it teaches 'the festival sukka during the festival' (Rashi 11-13: and the Rabbis exempt, so in the seven too someone exempts). Lines 7-9: 'Rather, Rava said': in the rest of the year all agree it is exempt; they differ in the seven (Rashi 13-15: both chamber and sukka, and the one who exempts here obligates there); the sukka has its own reason and the chamber its own. Lines 10-13: sukka - Rabbi Yehuda, by his view that a sukka must be a permanent dwelling, obligates it in mezuza (Rashi 16-20: Sukka 7b, he validates a sukka over twenty amot, which needs permanent walls, so it counts as a house for mezuza); the Rabbis, by their view that it must be a temporary dwelling, do not. Lines 13-18 (first word): chamber - the Rabbis hold a dwelling against one's will is called a dwelling; Rabbi Yehuda holds it is not, and the mezuza was instituted rabbinically so people should not say the High Priest is imprisoned in a prison house. Line 18: new unit - who is the tanna of that which the Rabbis taught. Line 19: 'כל', the catchword / first word of the baraita; the question is left open on this amud. Rashi 1-11 explain Abaye (seven days of separation; Rabbi Yehuda certainly obligates then, like the sukka; for him the chamber had a mezuza the rest of the year only so that it be known as a full dwelling and people not say the priest is confined in prison during the seven days). Rashi 21 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P1, P7)",
+   "quote": "'All' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "מיחייב דומיא דסוכה"
+   },
+   "problem": "Entry 3 says 'obligated, similar to the sukka. When they disagree is regarding the rest of', but its English is the catchword note; entry 21 (the catchword 'כל') carries entry 3's English. The two are exchanged.",
+   "fix": "rashi[3].en: \"obligated, similar to the sukka. 'when they disagree is regarding the rest of\"; rashi[21].en: \"'All' - the printed catchword: the first word of Rashi on the next amud.\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P7)",
+   "quote": "in the prison house. 'but it teaches: the sukka of the Festival, during the Festival' -",
+   "hebrew": {
+    "src": "r",
+    "lines": 8,
+    "quote": "כדי שתהא מוחזקת לכל יודעיה"
+   },
+   "problem": "Entry 8 says 'so that it be established, for all who know it, as a [house of]', but shows the English of entry 11; entry 11 ('חבוש: והא סוכת החג בחג קתני') shows the English of entry 8. The two are exchanged.",
+   "fix": "rashi[8].en: \"so that it be established, for all who know it, as a\"; rashi[11].en: \"in the prison house. 'but it teaches: the sukka of the Festival, during the Festival' -\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "and the Rabbis liable it",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "ופטרי רבנן"
+   },
+   "problem": "Rashi says the Rabbis exempt it (ופטרי); the English says they make it liable, the opposite, and contradicts the rest of the line ('there is one who exempts').",
+   "fix": "and the Rabbis exempt it; evidently, during the seven as well there is"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (P7)",
+   "quote": "considered a significant house",
+   "problem": "'בית חשיבא' means 'it is considered a house'; 'significant' doubles the word חשיבא and is not in the line.",
+   "fix": "therefore it is also considered a house regarding mezuza."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from the obligated onto the liable",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "מן החיוב על הפטור"
+   },
+   "problem": "The Hebrew says from the obligated onto the exempt (הפטור). 'Onto the liable' reverses the term and makes the concern meaningless; it also contradicts the summary and shortSummary.",
+   "fix": "perhaps one will come to separate from the obligated onto the exempt and from the exempt onto the obligated."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "א\"ל רבא והא סוכת החג"
+   },
+   "problem": "The objection from 'the festival sukka during the festival' is said by Rava to Abaye, as the step's own label and text say. The speaker field names Abaye.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (objection continued from 10a)",
+   "hebrew": {
+    "src": "g",
+    "lines": 7,
+    "quote": "אלא אמר רבא"
+   },
+   "problem": "The chamber's separate reason (lines 13-17) is part of Rava's answer that opens on line 7, not Abaye's objection carried over from 10a (which ends on line 2).",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דירה בעל כרחה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of stringency in doubt; lines 9-17 only give two separate reasons for the sukka and the chamber. The sentence adds a general rule the page does not state.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Rava gives the sukka and the chamber separate reasons.",
+   "hebrew": {
+    "src": "g",
+    "lines": 9,
+    "quote": "וסוכה טעמא לחוד ולשכה טעמא לחוד"
+   },
+   "problem": "The topic is analytical: Rava explains the reasons of two disputing sides, and the lines state no ruling and never say the halacha follows anyone. A bottom line filled in from the takeaway presents an undecided dispute as decided.",
+   "fix": "Leave finalRuling empty (null)."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "מאן תנא להא דתנו רבנן"
+   },
+   "problem": "The page only asks who the tanna of a baraita is and gives its first word; no view is stated and no later ruling (Rambam) appears on the page. It also contradicts the topic's own statement that nothing about the baraita is given here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita); P9 background item",
+   "quote": "a Mishnah that no chamber in the Temple had a mezuza",
+   "hebrew": {
+    "src": "g",
+    "lines": 18,
+    "quote": "דתנו רבנן"
+   },
+   "problem": "The background text on 10a is introduced by ת\"ר (previous amud line 41: 'ת\"ר כל הלשכות'), a baraita, not a Mishnah. The supporting words stand on the previous amud (10a lines 41-43), so the quote given here from 10b line 18 only shows the same 'the Rabbis taught' formula; the lead should check 10a line 41.",
+   "fix": "Background only (Yoma 10a): a baraita that no chamber in the Temple had a mezuza except the Parhedrin chamber ...",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[0].sourceRefs[1]",
+    "sugyot[0].argumentFlow[2].sourceRefs[1]",
+    "sugyot[0].argumentFlow[4].sourceRefs[3]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "lineId yoma-010b-l02 / vilnaLine 2; lineId yoma-010b-l07 / vilnaLine 7; lineId yoma-010b-l13 / vilnaLine 13",
+   "problem": "In each case the Vilna line is right but the words referred to (end of the concern on line 2; 'קתני' on line 7; 'ולא מיחייבא במזוזה' on line 13) belong to the previous segment (l01, l06, l10), while the link names the segment that begins later on that line.",
+   "fix": "Name the segment that holds the words (l01, l06, l10) if the tooling allows; otherwise log."
+  },
+  {
+   "id": "F13",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edge",
+   "quote": "endVilnaLine 17",
+   "problem": "The topic's last word, 'האסורין', stands at the head of line 18, the next topic's first line; the range does not declare the shared line. The write-up of topic 2 does explain this.",
+   "fix": "Log; or declare the shared line 18."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 183,
+  "rashiLinesChecked": 21,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Rashi's reference to Sukka 7b and the content of 11a: outside the packet.",
+  "F11: the supporting words are on 10a (context lines 41-43), so the program quote check for that finding uses a 10b line with the same formula only.",
+  "Sefaria English (segmentEn) was read against the Hebrew; its phrase 'taught in the mishna cited above' for the sukka teaching (segment yoma-010b-l06) was not filed because the layer of that teaching cannot be settled from this page alone (10a line 46 introduces it without a layer word)."
+ ]
+}
