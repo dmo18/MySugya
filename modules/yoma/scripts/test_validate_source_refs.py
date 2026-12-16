@@ -161,6 +161,12 @@ check("a row before the named segment is still refused",
 check("rows inside the half-open interval are unaffected",
       with_rows({"yoma-010a-l01": 4}, "yoma-010a-l01", 2)["OK"] == 1)
 
+shared_row = [sugya("s1", "10a", base, [[oref("yoma-010a-l01", 4)]])]
+_, b_ok, _ = pre.plan_for_daf("10a", shared_row, printed_rows={"yoma-010a-l01": 4})
+_, b_no, _ = pre.plan_for_daf("10a", shared_row, printed_rows={"yoma-010a-l01": 3})
+check("the migration preview accepts and refuses the shared row exactly as the validator does",
+      len(b_ok) == 0 and len(b_no) == 1, f"{len(b_ok)} / {len(b_no)}")
+
 rows_table = vsr.load_printed_rows()
 built_ids = __import__("re").findall(r'\{ id: "(yoma-\d{3}[ab]-l\d{2}[a-z]?)"',
                                      (vsr.ROOT / "learning_data.js").read_text(encoding="utf-8"))
