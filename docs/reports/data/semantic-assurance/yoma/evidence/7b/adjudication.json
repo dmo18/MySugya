@@ -1,0 +1,45 @@
+{
+ "module": "yoma",
+ "daf": "7b",
+ "reviews": {
+  "mc1-7b-c1": {
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words 'ela tamid meratzeh hu' stand on Vilna line 15 and the link gives line 14, a line inside the named segment (lines 13 to 15). The repository's source-link checker does not accept line 15 for this segment, because the next segment starts on that line, so the link cannot be made exact without a tooling change. The app opens the named segment, so the learner lands on the right text. Ruled S3 under P2 as extended in this pull request (any line inside the named segment). Logged, with the tooling limit flagged for the owner."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   }
+  },
+  "mc1-7b-c2": {
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words 'ela tamid meratzeh hu' stand on Vilna line 15 and the link gives line 14, a line inside the named segment (lines 13 to 15). The repository's source-link checker does not accept line 15 for this segment, because the next segment starts on that line, so the link cannot be made exact without a tooling change. The app opens the named segment, so the learner lands on the right text. Ruled S3 under P2 as extended in this pull request (any line inside the named segment). Logged, with the tooling limit flagged for the owner."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   }
+  }
+ }
+}

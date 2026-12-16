@@ -1,0 +1,5485 @@
+{
+ "module": "yoma",
+ "daf": "7b",
+ "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+ "topics": [
+  {
+   "sugyaId": "yoma-007b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 10
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "7a",
+    "startVilnaLine": 2,
+    "endVilnaLine": 30,
+    "justification": "7b line 1 opens with the last clause of the baraita that begins on 7a line 26 (\"מיתיבי ונשא אהרן את עון הקדשים\") and that is brought in the 7a discussion of Rav Sheshet's and Rav Nachman's positions (7a lines 2-25); the 7a page ends on the catchword \"הא\", the first word of 7b. Used only for the background prerequisite and the related-topic reason."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1-10 and Rashi 1-13: no statement contradicts the Hebrew (speakers, hutrah/dchuya sides, direction of the proof all match)."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each speaker: difficulty and mikhlal are anonymous Gemara; proof is \"amar lo R\"Sh\" (lines 6-7), reply is \"amar lo R. Yehuda\" (line 8); Rashi items are marked as Rashi and found in entries 8-13."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with summary, quiz, misconception and anchor: R. Shimon always owns the Yom Kippur proof and dchuya, R. Yehuda always owns hutrah."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution with takeaway, aha, anchor, quiz and visual: all end at the inference that R. Shimon holds dchuya; none adds another conclusion."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution claims only the mikhlal of line 10 and Rashi's \"v'haynu tannai\"; it does not say the Rav Sheshet / Rav Nachman question is decided; finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field of this topic mentions 8a; the topic ends at line 10 and its last sentence is complete on line 11's first two words."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each sentence was matched to a quote. \"Does not answer about the forehead at all\" and \"disagree about more than the forehead\" are the write-up's own readings of lines 8-10, worded as such."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs match lines 8-10 and Rashi 11-13."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, as P3 requires for an analytical topic with no ruling stated."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "shortSummary and the page summary follow lines 1-10 in order with nothing extra."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learnerQuestion, coreTension, coreMove, resolution, takeaway, pattern notes, aha, blocker and anchor all rest on lines 7-10 and Rashi 11-13."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The correction is accurate (lines 6-10). The misconception itself is a strawman; recorded as an S3 defect on that entry, not as stale content."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "7a reason checked against the previous-amud lines 2 and 26-30; 7b-s02 reason checked against lines 11-14."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The contrast item repeats lines 3-10 and Rashi 9-10 correctly."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All seven source links checked: lines 1, 2, 3, 5, 7, 9, 10 each carry the words their note names (line 3 note: the word \"tannai\" is the last word of line 2, the rest on line 3)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes are in lines 1-10 except the pointer to the next topic in relatedSugyot[1]. The inference's last two words (\"hi b'tzibbur\") stand at the head of line 11, outside the declared range 1-10: a P11 coordinate point (S3 at most), in the lineRange layer and not in any field."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The Kohen Gadol's forehead plate. At issue on this amud: does it effect acceptance when it is not on his forehead?",
+     "claims": [
+      {
+       "claim": "it is the plate on the forehead of the Kohen (Gadol), per Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "הציץ על מצחו. של כהן"
+       }
+      },
+      {
+       "claim": "Rashi completes: the forehead of the Kohen Gadol",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "גדול כשאירעה טומאה על הקרבן"
+       }
+      },
+      {
+       "claim": "issue on the amud: does it effect acceptance when not on his forehead (R. Shimon: yes)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: not on his forehead, it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אין עודהו על מצחו אינו מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "צִיץ",
+     "claims": [
+      {
+       "claim": "the term tzitz is the subject of the baraita cited on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "היא דתניא ציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Tzitz",
+     "claims": [
+      {
+       "claim": "the word read as tzitz (here with the article)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Overridden. The Gemara infers that R. Shimon holds tumah is only overridden in the community; Rashi adds that the tzitz then appeases for it.",
+     "claims": [
+      {
+       "claim": "the Gemara infers that R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "overridden in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "Rashi adds: and the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וציץ"
+       }
+      },
+      {
+       "claim": "Rashi: it is the tzitz that appeases for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הוא דמרצה עלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "דְּחוּיָה",
+     "claims": [
+      {
+       "claim": "the term dchuya as printed in the inference about R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Dchuya",
+     "claims": [
+      {
+       "claim": "the word read as dchuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Permitted. R. Yehuda's words: tumah was permitted for the Kohen Gadol on Yom Kippur in the community; Rashi explains that, being all a communal offering, it needs no appeasement by the tzitz.",
+     "claims": [
+      {
+       "claim": "these are R. Yehuda's words in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "tumah was permitted for the Kohen Gadol on Yom Kippur in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: it is all a communal offering and needs no appeasement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "Rashi: ... by the tzitz (end of that comment)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ציץ: מכלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הוּתְּרָה",
+     "claims": [
+      {
+       "claim": "the term hutrah as printed in R. Yehuda's reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Hutrah",
+     "claims": [
+      {
+       "claim": "the word read as hutrah (here with the prefix she-)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עון טומאה שהותרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "7b opens with the last words of the baraita begun on 7a: the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says this is difficult for Rav Sheshet, and answers that it is a tannaitic dispute. It cites a baraita: R. Shimon says the tzitz effects acceptance whether or not it is on the Kohen Gadol's forehead; R. Yehuda says it effects acceptance only while it is still on his forehead. R. Shimon offers the Kohen Gadol on Yom Kippur as proof: the tzitz is not on his forehead, and it effects acceptance (Rashi: during the inner service, which he does not enter in the golden garments). R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community (Rashi: it is all a communal offering and needs no appeasement by the tzitz). The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community. Abaye says that when the tzitz is broken, everyone agrees it does not effect acceptance; they disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'; R. Shimon on 'always, for acceptance before the Lord'. The Gemara asks what 'always' means: it cannot mean always on his forehead, since he must go to the restroom and must sleep, so it means it always effects acceptance. For R. Yehuda, 'always' means he must not divert his attention from it, as Rabba bar Rav Huna said: a person must touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument begins with the word 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the page opens with the close of a taught text: the tzitz bears only the sin of tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינו נושא אלא עון טומאה"
+       }
+      },
+      {
+       "claim": "Rashi treats these opening words as the text of the baraita (katani)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קתני מיהא שהותרה"
+       }
+      },
+      {
+       "claim": "which was permitted from its general prohibition in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שהותרה מכללה בציבור"
+       }
+      },
+      {
+       "claim": "the Gemara: this is difficult for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      },
+      {
+       "claim": "answer: it is a tannaitic dispute, and a baraita is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "R. Shimon: whether it is on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בין שישנו על מצחו בין"
+       }
+      },
+      {
+       "claim": "or not on his forehead it effects acceptance, the words of R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: while still on his forehead it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      },
+      {
+       "claim": "only then: not on his forehead, it does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אין עודהו על מצחו אינו מרצה"
+       }
+      },
+      {
+       "claim": "R. Shimon offers the Kohen Gadol on Yom Kippur as proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "the tzitz is not on his forehead and it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "Rashi: not on his forehead during the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אינו על מצחו בשעת עבודת"
+       }
+      },
+      {
+       "claim": "Rashi: the inner service of the day, since he does not enter inside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היום הפנימית שאינו נכנס לפנים"
+       }
+      },
+      {
+       "claim": "Rashi: in the golden garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בבגדי זהב"
+       }
+      },
+      {
+       "claim": "R. Yehuda answers: leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: all of it is a communal offering and needs no appeasement by the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "the Gemara infers that R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Abaye: when the tzitz is broken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי בנשבר הציץ"
+       }
+      },
+      {
+       "claim": "everyone agrees it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "they disagree when it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda relies on \"on the forehead ... and he shall bear\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon relies on \"always, for acceptance before the Lord\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "the Gemara asks what \"always\" means; not always on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד אילימא תמיד על מצחו"
+       }
+      },
+      {
+       "claim": "since he must go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and must sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      },
+      {
+       "claim": "so it means it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "for R. Yehuda too \"always\" is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      },
+      {
+       "claim": "for R. Yehuda \"always\" means he must not divert his attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "as Rabba bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "a person must touch his tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      },
+      {
+       "claim": "the page ends on the word u'mah after \"a fortiori from the tzitz\"; the sentence is not completed on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Begun on 7a\" and \"continues on the next amud\" are navigation statements only; no content of 7a or 8a is stated (P1). That the unfinished words are the a fortiori argument is read from \"ק\"ו מציץ ומה\" on this page."
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "End of the 7a baraita is difficult for Rav Sheshet",
+     "claims": [
+      {
+       "claim": "the closing words of the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שהותרה מכללה בציבור"
+       }
+      },
+      {
+       "claim": "are difficult for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"7a baraita\" is a navigation label; the baraita text itself is on lines 1-2."
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "End of the baraita: tumah permitted from its general prohibition in the community",
+     "claims": [
+      {
+       "claim": "line 1 carries the end of the baraita: tumah that was permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עון טומאה שהותרה"
+       }
+      },
+      {
+       "claim": "from its general prohibition in the community (runs on to line 2)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שהותרה מכללה בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The difficulty for Rav Sheshet",
+     "claims": [
+      {
+       "claim": "line 2 carries the difficulty for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara voices the difficulty right after the baraita ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בציבור וקשיא לרב ששת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The baraita concludes that the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says: and this is difficult for Rav Sheshet.",
+     "claims": [
+      {
+       "claim": "the baraita concludes: it bears only the sin of tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא אינו נושא אלא עון טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: this is what the baraita teaches (katani)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קתני מיהא שהותרה"
+       }
+      },
+      {
+       "claim": "which was permitted from its general prohibition in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שהותרה מכללה בציבור"
+       }
+      },
+      {
+       "claim": "the Gemara: and this is difficult for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1-2 quote the baraita's wording \"permitted\" and then say \"v'kashya l'Rav Sheshet\", an objection raised against an amora, so \"objection\" fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Tannai hi: R. Shimon vs. R. Yehuda on the tzitz off the forehead",
+     "claims": [
+      {
+       "claim": "tannai hi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "R. Shimon is one side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda is the other side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר"
+       }
+      },
+      {
+       "claim": "the subject is the tzitz off the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Tannai hi, and R. Shimon's position in the baraita",
+     "claims": [
+      {
+       "claim": "line 3: \"(tannai) hi, d'tanya\" opens the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "היא דתניא ציץ"
+       }
+      },
+      {
+       "claim": "line 3 begins R. Shimon's position, completed on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בין שישנו על מצחו בין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word \"tannai\" itself is the last word of line 2; \"hi d'tanya\" and the position are on line 3. Not a finding."
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's position in the baraita",
+     "claims": [
+      {
+       "claim": "line 5 carries R. Yehuda's position in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (citing a baraita)",
+     "claims": [
+      {
+       "claim": "the Gemara's own answer to the difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ששת תנאי"
+       }
+      },
+      {
+       "claim": "introduced with d'tanya, a baraita citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דתניא ציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that it is a tannaitic dispute, and cites a baraita: R. Shimon says the tzitz effects acceptance whether or not it is on his forehead. R. Yehuda says: while it is still on his forehead it effects acceptance; when it is no longer on his forehead it does not.",
+     "claims": [
+      {
+       "claim": "the Gemara answers it is a tannaitic dispute and cites a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "R. Shimon: whether it is on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בין שישנו על מצחו בין"
+       }
+      },
+      {
+       "claim": "or not, it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: while still on his forehead it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      },
+      {
+       "claim": "no longer on his forehead, it does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אין עודהו על מצחו אינו מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2-6 answer by quoting a baraita verbatim (\"d'tanya\") with both tannaim's positions, so the step is a citation."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "R. Shimon: the Kohen Gadol on Yom Kippur will prove it",
+     "claims": [
+      {
+       "claim": "R. Shimon speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר לו ר\"ש"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur will prove (yokhiach)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Shimon's proof from the Kohen Gadol on Yom Kippur",
+     "claims": [
+      {
+       "claim": "line 7 carries R. Shimon's proof from the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ר\"ש כהן גדול ביוה\"כ יוכיח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Shimon (in the baraita)",
+     "claims": [
+      {
+       "claim": "\"R. Shimon said to him\", inside the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר לו ר\"ש כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "R. Shimon says to R. Yehuda: the Kohen Gadol on Yom Kippur will prove it, for the tzitz is not on his forehead and it effects acceptance. Rashi explains that this is during the inner service of the day, which he does not enter in the golden garments.",
+     "claims": [
+      {
+       "claim": "said to him, i.e. to R. Yehuda, whose words precede",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מרצה אמר לו"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur will prove it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "it is not on his forehead and it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "Rashi: not on his forehead at the time of the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אינו על מצחו בשעת עבודת"
+       }
+      },
+      {
+       "claim": "Rashi: the inner service of the day, as he does not enter inside",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היום הפנימית שאינו נכנס לפנים"
+       }
+      },
+      {
+       "claim": "Rashi: in the golden garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בבגדי זהב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Shimon brings a case with the word \"yokhiach\" (will prove) to support his own side on lines 6-8, which is a proof."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda: leave Yom Kippur, where tumah was permitted in the community",
+     "claims": [
+      {
+       "claim": "R. Yehuda: leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לכהן גדול ביוה\"כ"
+       }
+      },
+      {
+       "claim": "where tumah was permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "הותרה לו בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's answer: tumah was permitted for him in the community",
+     "claims": [
+      {
+       "claim": "line 9 carries R. Yehuda's answer: tumah was permitted for him (the word \"in the community\" opens line 10)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ביוה\"כ שטומאה הותרה לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda (in the baraita)",
+     "claims": [
+      {
+       "claim": "\"R. Yehuda said to him\", inside the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומרצה אמר לו ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz.",
+     "claims": [
+      {
+       "claim": "R. Yehuda answers: leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: it is all a communal offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור"
+       }
+      },
+      {
+       "claim": "Rashi: and needs no appeasement (by the tzitz)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ואינו צריך לרצויי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Yehuda sets R. Shimon's proof case aside with \"hanach\" (leave it) on lines 8-10, so the step rejects the proof."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Inference: R. Shimon holds dchuya",
+     "claims": [
+      {
+       "claim": "by inference R. Shimon holds dchuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Mikhlal: R. Shimon holds tumah is overridden in the community",
+     "claims": [
+      {
+       "claim": "line 10 carries \"mikhlal\": R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בציבור מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The last two words of the inference (\"hi b'tzibbur\") stand at the head of line 11; see P11."
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara draws the inference after the baraita ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community. Rashi adds that for R. Shimon the tzitz appeases for it, and that this is the tannaitic dispute the Gemara invoked.",
+     "claims": [
+      {
+       "claim": "the Gemara infers R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Rashi's heading for this inference",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מכלל דר\"ש סבר דחויה היא"
+       }
+      },
+      {
+       "claim": "Rashi: and the tzitz is what appeases for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הוא דמרצה עלה"
+       }
+      },
+      {
+       "claim": "Rashi: and this is the tannaitic dispute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והיינו תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 10 opens with \"mikhlal\" and derives R. Shimon's unstated view from the exchange, which is an inference."
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "YK-service",
+     "claims": [
+      {
+       "claim": "the case argued over is the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "Rashi: at the time of the service (of the day)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בשעת עבודת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic needs the hutrah/dchuya distinction, a difficulty carried over from the previous amud and an inference drawn from a rebuttal on line 10, so \"advanced\" is reasonable."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why does R. Yehuda answer R. Shimon's Yom Kippur proof by saying that tumah was permitted in the community, and what does the Gemara infer from that about R. Shimon?",
+     "claims": [
+      {
+       "claim": "R. Yehuda answers the Yom Kippur proof with \"tumah was permitted\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "the reason is given by Rashi: a communal offering needs no appeasement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "and the Gemara infers something about R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers a difficulty for Rav Sheshet with a tannaitic dispute: R. Shimon says the tzitz effects acceptance whether or not it is on the forehead, R. Yehuda only while it is on the forehead; R. Yehuda deflects R. Shimon's proof from the Kohen Gadol on Yom Kippur, and the Gemara infers that R. Shimon holds dchuya.",
+     "claims": [
+      {
+       "claim": "a difficulty for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      },
+      {
+       "claim": "answered with a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "R. Shimon: effects acceptance also when not on the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: not when it is no longer on the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אין עודהו על מצחו אינו מרצה"
+       }
+      },
+      {
+       "claim": "R. Shimon's proof from the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "R. Yehuda deflects it (\"leave\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Gemara infers R. Shimon holds dchuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of the baraita from 7a: the tzitz bears only the sin of tumah, which was permitted from its general prohibition in the community. The Gemara says this is difficult for Rav Sheshet and answers that it is a tannaitic dispute (tannai hi). A baraita: R. Shimon says the tzitz effects acceptance whether or not it is on the Kohen Gadol's forehead; R. Yehuda says only while it is still on his forehead. R. Shimon says: the Kohen Gadol on Yom Kippur proves it, for the tzitz is not on his forehead and it effects acceptance. Rashi explains that this is during the inner service of the day, which he does not enter in the golden garments. R. Yehuda answers: leave the Kohen Gadol on Yom Kippur, for whom tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz. The Gemara infers that R. Shimon holds tumah is only overridden (dchuya) in the community; Rashi adds that for R. Shimon the tzitz appeases for it, and that this is the tannaitic dispute.",
+     "claims": [
+      {
+       "claim": "opens with the end of the baraita: the tzitz bears only the sin of tumah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינו נושא אלא עון טומאה"
+       }
+      },
+      {
+       "claim": "permitted from its general prohibition in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שהותרה מכללה בציבור"
+       }
+      },
+      {
+       "claim": "difficult for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      },
+      {
+       "claim": "answer: tannai hi, with a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "R. Shimon: whether on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בין שישנו על מצחו בין"
+       }
+      },
+      {
+       "claim": "or not, it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "R. Yehuda: only while still on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      },
+      {
+       "claim": "R. Shimon: the Kohen Gadol on Yom Kippur proves it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "not on his forehead and it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "Rashi: during the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אינו על מצחו בשעת עבודת"
+       }
+      },
+      {
+       "claim": "Rashi: the inner service of the day, where he does not enter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היום הפנימית שאינו נכנס לפנים"
+       }
+      },
+      {
+       "claim": "Rashi: in the golden garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בבגדי זהב"
+       }
+      },
+      {
+       "claim": "R. Yehuda: leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur, tumah permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: all a communal offering, no appeasement needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "the Gemara infers R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Rashi: for R. Shimon the tzitz appeases for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הוא דמרצה עלה"
+       }
+      },
+      {
+       "claim": "Rashi: this is the tannaitic dispute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והיינו תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"From 7a\" is navigation only."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "R. Shimon vs. R. Yehuda on tzitz off-forehead; YK proof deflected; dchuya inferred",
+     "claims": [
+      {
+       "claim": "R. Shimon's side on the tzitz off the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "against R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו"
+       }
+      },
+      {
+       "claim": "the Yom Kippur proof is deflected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "dchuya is inferred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "R. Shimon says that on Yom Kippur the tzitz is not on the Kohen Gadol's forehead and still effects acceptance. R. Yehuda does not answer about the forehead at all: he says that for the Kohen Gadol on Yom Kippur tumah was permitted in the community. From that exchange the Gemara infers R. Shimon's position: tumah is only overridden in the community.",
+     "claims": [
+      {
+       "claim": "R. Shimon: on Yom Kippur it is not on his forehead and still effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda's reply speaks of tumah being permitted, not of the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "from the exchange the Gemara infers R. Shimon's position: overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Does not answer about the forehead at all\" is the write-up's own observation of what lines 8-10 contain (P5, worded as the write-up's)."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "R. Shimon said that on Yom Kippur the tzitz 'effects acceptance' even though it is not on the forehead. R. Yehuda answered that there tumah was permitted in the community. So the exchange reveals that the two disagree about more than the forehead: the Gemara infers that R. Shimon holds tumah is only overridden in the community.",
+     "claims": [
+      {
+       "claim": "R. Shimon: not on the forehead on Yom Kippur, yet it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: there tumah was permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "the Gemara infers R. Shimon holds tumah is only overridden, so they differ on more than the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Disagree about more than the forehead\" is the write-up's summary of the mikhlal on line 10."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda sets the Yom Kippur case aside by calling tumah permitted there, and the Gemara reads R. Shimon's use of that case as showing that he holds tumah is only overridden in the community (Rashi: so the tzitz does appease for it).",
+     "claims": [
+      {
+       "claim": "R. Yehuda sets the Yom Kippur case aside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "by calling tumah permitted there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "the Gemara infers that R. Shimon, who used the case, holds tumah is only overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Rashi: so the tzitz does appease for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הוא דמרצה עלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Shimon says the Kohen Gadol on Yom Kippur shows that the tzitz effects acceptance when it is not on his forehead. R. Yehuda says to leave that case, because there tumah was permitted in the community; per Rashi, a communal offering there needs no appeasement by the tzitz.",
+     "claims": [
+      {
+       "claim": "R. Shimon: the Kohen Gadol on Yom Kippur shows it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "acceptance when not on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: leave that case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "because there tumah was permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "Rashi: a communal offering needs no appeasement by the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does R. Yehuda answer R. Shimon's proof from the Kohen Gadol on Yom Kippur, and what does the Gemara infer from it?",
+     "claims": [
+      {
+       "claim": "R. Yehuda's answer to the Yom Kippur proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "what the Gemara infers from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Students may read R. Yehuda's answer as a statement about where the tzitz is worn. It is not: R. Yehuda says that for the Kohen Gadol on Yom Kippur tumah was permitted in the community. Rashi explains that the whole is a communal offering and needs no appeasement by the tzitz.",
+     "claims": [
+      {
+       "claim": "R. Yehuda's answer is about tumah being permitted, not about where the tzitz is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: a communal offering, needing no appeasement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "Rashi: (appeasement by) the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ציץ: מכלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "R. Shimon: Yom Kippur proves it - off the forehead, still effects acceptance. R. Yehuda: leave Yom Kippur - tumah was permitted there in the community. Gemara: so R. Shimon holds dchuya.",
+     "claims": [
+      {
+       "claim": "R. Shimon: Yom Kippur proves it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "off the forehead, still effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: leave Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "tumah was permitted there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "Gemara: so R. Shimon holds dchuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "analytical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step on line 10 is a logical inference from one tanna's rebuttal to the other's premise, not a textual derivation or a ruling, so \"analytical\" fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda rejects R. Shimon's example by saying tumah was permitted there for the community. The Gemara draws an inference (mikhlal) from this exchange about R. Shimon's own view: he holds tumah is overridden in the community.",
+     "claims": [
+      {
+       "claim": "R. Yehuda rejects R. Shimon's example",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "saying tumah was permitted there for the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "the Gemara uses the word mikhlal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש"
+       }
+      },
+      {
+       "claim": "the inferred view: tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara infers that R. Shimon holds tumah is overridden (dchuya) in the community, while R. Yehuda said it was permitted. Per Rashi, this is the tannaitic dispute the Gemara invoked to answer the difficulty for Rav Sheshet.",
+     "claims": [
+      {
+       "claim": "the Gemara infers R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "while R. Yehuda said it was permitted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה לו"
+       }
+      },
+      {
+       "claim": "Rashi: this is the tannaitic dispute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והיינו תנאי"
+       }
+      },
+      {
+       "claim": "the one the Gemara invoked (tannai hi)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "תנאי היא דתניא"
+       }
+      },
+      {
+       "claim": "to answer the difficulty for Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וקשיא לרב ששת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this baraita R. Shimon says the tzitz effects acceptance even off the forehead and cites Yom Kippur; R. Yehuda says it does only while on the forehead and sets Yom Kippur aside because tumah was permitted there in the community. The Gemara infers from this that R. Shimon holds tumah is overridden in the community.",
+     "claims": [
+      {
+       "claim": "R. Shimon: effects acceptance even off the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "and cites Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "R. Yehuda: while on the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      },
+      {
+       "claim": "and not otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אין עודהו על מצחו אינו מרצה"
+       }
+      },
+      {
+       "claim": "he sets Yom Kippur aside: tumah was permitted there in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "the Gemara infers R. Shimon holds tumah is overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "What the learner keeps from lines 3-10 is the pairing of two concepts (hutrah for R. Yehuda, dchuya for R. Shimon) rather than a ruling, so \"conceptual\" fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "R. Shimon offers it as proof of his own view, that the tzitz effects acceptance off the forehead. R. Yehuda rejects the example, saying that for the Kohen Gadol on Yom Kippur tumah was permitted in the community.",
+     "claims": [
+      {
+       "claim": "R. Shimon himself offers the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אמר לו ר\"ש"
+       }
+      },
+      {
+       "claim": "as proof that it effects acceptance off the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "שאין עודהו על מצחו ומרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda rejects the example",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "for the Kohen Gadol on Yom Kippur tumah was permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Shimon's proof from the Kohen Gadol on Yom Kippur supports R. Yehuda's position.",
+     "claims": [
+      {
+       "claim": "the proof is introduced in R. Shimon's name against R. Yehuda, so the page leaves no room to read it as support for R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ר\"ש כהן גדול ביוה\"כ יוכיח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: a strawman misconception (the standard's own S3 example): the baraita says in so many words that R. Shimon said the proof to R. Yehuda, so no careful learner would hold it; nothing false is taught.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "The misconception is an unlikely one for a careful reader, but its correction is accurate and nothing false is stated. Quality point only. Logged."
+     }
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background only, from 7a: Rav Sheshet's position that tumah is overridden (dchuya) in the community, and the baraita on which sin the tzitz bears, whose last words open 7b.",
+     "claims": [
+      {
+       "claim": "7a: Rav Sheshet argues for his position there (background only)",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר רב ששת מנא אמינא לה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "7a: the question debated there is whether tumah is permitted in the community or needs the tzitz's appeasement",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "ואי ס\"ד טומא' היתר היא בציבור למה לי לרצויי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "7a: the baraita on \"Aaron shall bear the sin of the holy things\" begins",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "מיתיבי ונשא אהרן את עון הקדשים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "7a: the baraita asks which sin the tzitz bears",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "וכי איזה עון הוא נושא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Background-only item on a topic starting at line 1 (P9). The word \"dchuya\" itself is not on the 7a lines shown; the 7a lines show Rav Sheshet arguing against \"heter\"."
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "What 'dchuya' (overridden) and 'hutrah' (permitted) mean for tumah in the community.",
+     "claims": [
+      {
+       "claim": "hutrah (permitted) as used on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שטומאה הותרה"
+       }
+      },
+      {
+       "claim": "dchuya (overridden) as used on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Rashi names the \"permitted\" side: heter in the community",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלמא היתר היא בצבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He says to leave the Kohen Gadol on Yom Kippur, because for him tumah was permitted in the community. Rashi explains that it is all a communal offering and needs no appeasement by the tzitz.",
+     "claims": [
+      {
+       "claim": "he says to leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה הנח"
+       }
+      },
+      {
+       "claim": "the Kohen Gadol on Yom Kippur, because tumah was permitted in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: all a communal offering, no appeasement needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שכולו קרבן צבור ואינו צריך לרצויי"
+       }
+      },
+      {
+       "claim": "Rashi: by the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ציץ: מכלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does R. Yehuda answer R. Shimon's proof from the Kohen Gadol on Yom Kippur?",
+     "claims": [
+      {
+       "claim": "R. Shimon's proof from the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "R. Yehuda answers it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר לו ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That R. Shimon holds tumah is only overridden (dchuya) in the community; Rashi adds that for him the tzitz appeases for it.",
+     "claims": [
+      {
+       "claim": "R. Shimon holds tumah is only overridden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר טומאה דחויה"
+       }
+      },
+      {
+       "claim": "Rashi: dchuya, and the tzitz",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "סבר דחויה היא. וציץ"
+       }
+      },
+      {
+       "claim": "Rashi: appeases for it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הוא דמרצה עלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara infer about R. Shimon from this exchange?",
+     "claims": [
+      {
+       "claim": "the Gemara infers something about R. Shimon from the exchange",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מכלל דר\"ש סבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The 7a sugya in which the baraita that ends at the start of 7b begins, and in which Rav Sheshet's dchuya position is discussed",
+     "claims": [
+      {
+       "claim": "the baraita whose last words open 7b begins on 7a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מיתיבי ונשא אהרן את עון"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "7a breaks off inside that baraita",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עון נותר הרי כבר נאמר לא יחשב הא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Sheshet's position is discussed on 7a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמר רב ששת מנא אמינא לה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "7b line 1 carries the end of that baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "הא אינו נושא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Which 7a topic id owns those lines cannot be checked from this packet."
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "Abaye localizes this dispute to the peg case and the 'tamid' analysis follows",
+     "claims": [
+      {
+       "claim": "\"this dispute\": R. Shimon's side of the baraita in this topic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "\"this dispute\": R. Yehuda's side of the baraita in this topic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר"
+       }
+      },
+      {
+       "claim": "Rashi entry 13, shown under this topic, already opens the heading of Abaye's statement that follows",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "והיינו תנאי: אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The description of the other topic (Abaye places the dispute in the peg case; the \"always\" analysis follows) was read against lines 11-14 of topic 2 (\"אמר אביי\", \"כי פליגי דתלי בסיכתא\", \"מאי תמיד\") and is accurate; those lines are outside this topic's range, so the checker does not let them be cited here. The quotes above support only the part that lies in this topic."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two sides of the baraita: R. Shimon - the tzitz effects acceptance on or off the forehead, citing the Kohen Gadol on Yom Kippur (Rashi: the inner service, not entered in the golden garments); R. Yehuda - only while on the forehead, setting Yom Kippur aside because tumah was permitted there in the community.",
+     "claims": [
+      {
+       "claim": "R. Shimon: on the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בין שישנו על מצחו בין"
+       }
+      },
+      {
+       "claim": "or off, it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       }
+      },
+      {
+       "claim": "citing the Kohen Gadol on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כהן גדול ביוה\"כ יוכיח"
+       }
+      },
+      {
+       "claim": "Rashi: the inner service, where he does not enter",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היום הפנימית שאינו נכנס לפנים"
+       }
+      },
+      {
+       "claim": "Rashi: in the golden garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בבגדי זהב"
+       }
+      },
+      {
+       "claim": "R. Yehuda: only while on the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       }
+      },
+      {
+       "claim": "setting Yom Kippur aside: tumah was permitted there in the community",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לכהן גדול ביוה\"כ שטומאה הותרה לו בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets R. Shimon's and R. Yehuda's opposed statements from lines 3-10 side by side, so \"contrast\" fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-007b-s02",
+   "lineRange": {
+    "startVilnaLine": 11,
+    "endVilnaLine": 18
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 11-18 and Rashi 13-18: broken/peg cases, the two verse phrases and the two readings of \"always\" all match the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Abaye owns lines 11-13; the \"mai tamid\" exchange is anonymous Gemara; the tefillin rule is Rabba bar Rav Huna (pointed Rabba, lines 16-17), named as printed."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared steps with summary, anchor, quiz and visual: R. Yehuda always has \"al metzach v'nasa\" and \"not diverting attention\", R. Shimon always has \"tamid l'ratzon\" and \"always effects acceptance\"."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution says no decision; takeaway, anchor, quiz and visual add none."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "No field says the dispute is decided or that the a fortiori is completed here; step 6, resolution and quiz 2 all say it is cut off at u'mah. finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked every mention of the next amud (oneLine, shortSummary, resolution, step 6, quiz 2, anchor, related 8a reason): each says only that the argument continues, never its content (no \"one mention of the Name\", no reply for R. Shimon)."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each sentence matched to a quote. coreMove's \"requiring the tzitz to actually be on the forehead\" and \"whether worn or not\" unpack the verse phrases of line 13 and line 15 and are not put in a speaker's mouth beyond \"reads\"."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz 1 matches lines 11-12; quiz 2 matches lines 16-18."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and resolution says no decision is given, consistent with P3."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "shortSummary follows lines 11-18 in order."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields checked against lines 11-17; none carries a claim from another page."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception is the reading the Gemara itself raises with \"ileima\" on line 14 and the correction matches lines 14-16."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "7b-s01 reason matches Abaye's \"ki pligi\" and Rashi 14-15; the 8a reason says only that the cut-off argument continues."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The two panels repeat lines 11-13 correctly."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Nine links checked. Step 3's link gives line 14 while \"ela tamid meratzeh hu\" stands on line 15 (same segment, lines 13-15): recorded as an S3 defect on that entry under P2. The others land on the lines their notes name."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes are in lines 11-18 and all Rashi quotes are entries 13-18, which are linked to this topic's segments."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: broken tzitz agreed; the dispute is a tzitz hanging on a peg",
+     "claims": [
+      {
+       "claim": "Abaye, on a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי בנשבר הציץ"
+       }
+      },
+      {
+       "claim": "no dispute there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "the dispute is where it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abaye: broken tzitz agreed; dispute on the peg; R. Yehuda's verse",
+     "claims": [
+      {
+       "claim": "line 11 opens Abaye: broken tzitz, everyone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי בנשבר הציץ דכ\"ע"
+       }
+      },
+      {
+       "claim": "the segment continues: dispute on the peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דלא מרצה כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "and ends with R. Yehuda's verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The link gives the first line of a three-line segment (11-13) and the note describes the whole segment."
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "R. Shimon's verse: always, for acceptance",
+     "claims": [
+      {
+       "claim": "line 13 carries R. Shimon's verse: always, for acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "\"Abaye said\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "When the tzitz is broken, everyone agrees it does not effect acceptance. They disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'. R. Shimon relies on 'always, for acceptance before the Lord'.",
+     "claims": [
+      {
+       "claim": "when the tzitz is broken, everyone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ דכ\"ע"
+       }
+      },
+      {
+       "claim": "agrees it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "they disagree when it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: \"on the forehead ... and he shall bear\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon: \"always, for acceptance before the Lord\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye separates a case with no dispute (\"d'khulei alma lo pligi\") from the case in dispute (\"ki pligi\") on lines 11-12, which is a distinction."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "What does 'always' mean?",
+     "claims": [
+      {
+       "claim": "what is \"always\"?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The question on 'always'",
+     "claims": [
+      {
+       "claim": "line 14 opens with the question on \"always\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד אילימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara asks and tests a reading (\"if we say\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אילימא תמיד על מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "What is 'always'? If it means always on his forehead, is that possible? Does he not need to go to the restroom, and does he not need to sleep?",
+     "claims": [
+      {
+       "claim": "what is \"always\"?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד"
+       }
+      },
+      {
+       "claim": "if always on his forehead, is that found?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אילימא תמיד על מצחו מי משכחת לה"
+       }
+      },
+      {
+       "claim": "does he not need to go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and does he not need to sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 14 asks \"mai tamid\" and rejects one reading with rhetorical questions; it is the question that the next step answers."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "For R. Shimon: 'always' effects acceptance",
+     "claims": [
+      {
+       "claim": "the word is R. Shimon's proof text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד"
+       }
+      },
+      {
+       "claim": "\"always\": it effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, it always effects acceptance",
+     "claims": [
+      {
+       "claim": "the words \"rather, it always effects acceptance\" stand on line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the link gives Vilna line 14, but the words \"ela tamid meratzeh hu\" stand on line 15; line 14 is inside the named segment yoma-007b-l13 (lines 13-15), which the app shows, so the learner lands on the right text (P2, same reasoning as the first-line case; line 15 is shared with the next segment).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Line 14 is inside the named segment (lines 13 to 15) and the source-link checker refuses line 15 for it, because the next segment starts on that line. Under P2 as extended in this pull request a line inside the named segment is S3. Logged."
+     }
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara concludes its own question with \"rather\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מינם אלא תמיד מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rather, 'always' means it always effects acceptance.",
+     "claims": [
+      {
+       "claim": "rather, \"always\" means it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Ela\" on line 15 gives the reading that survives the question of step 2, so the step is its answer."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "For R. Yehuda too, 'always' is written",
+     "claims": [
+      {
+       "claim": "for R. Yehuda too, \"always\" is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The challenge from 'always' to R. Yehuda",
+     "claims": [
+      {
+       "claim": "line 15 carries the challenge to R. Yehuda (the word \"always\" opens line 16)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara turns to R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ולרבי יהודה נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "And for R. Yehuda too, is 'always' not written?",
+     "claims": [
+      {
+       "claim": "and for R. Yehuda too, is \"always\" not written?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Ha ketiv tamid\" on lines 15-16 presses R. Yehuda with the verse the other side relies on, which is a challenge."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "For R. Yehuda: do not divert attention; Rabba bar Rav Huna on tefillin",
+     "claims": [
+      {
+       "claim": "for R. Yehuda: do not divert attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "as Rabba bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "on tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למשמש בתפיליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Not diverting attention; Rabba bar Rav Huna introduced",
+     "claims": [
+      {
+       "claim": "line 16: not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "line 16: Rabba bar Rav Huna is introduced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא דאמר רבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Touching tefillin every hour, a fortiori from the tzitz",
+     "claims": [
+      {
+       "claim": "line 17: touching tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "line 17: a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara answers for R. Yehuda, then quotes Rabba bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "That 'always' means he must not divert his attention from it, in line with Rabba bar Rav Huna, who said: a person is obligated to touch his tefillin every hour, a fortiori from the tzitz.",
+     "claims": [
+      {
+       "claim": "that \"always\" means he must not divert his attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "in line with Rabba bar Rav Huna, who said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כדרבה בר רב הונא דאמר רבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "a person is obligated to touch his tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Hahu tamid\" on line 16 answers the challenge of step 4 by giving R. Yehuda his own reading of the word, so \"answer\" fits."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "The a fortiori argument breaks off at the end of the amud",
+     "claims": [
+      {
+       "claim": "after \"a fortiori from the tzitz\" the page ends on u'mah, unfinished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The amud ends at the word 'u'mah'",
+     "claims": [
+      {
+       "claim": "line 18, the last of the amud, is the single word u'mah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 18 is the printed catchword (P1)."
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the printed text of the Gemara stops here; no new speaker is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Whether u'mah is still Rabba bar Rav Huna's wording or the Gemara's cannot be told from this amud; \"Gemara\" is the neutral label."
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "The a fortiori argument begins with the word 'u'mah' ('and if...') and the amud ends there; the argument continues on the next amud.",
+     "claims": [
+      {
+       "claim": "an a fortiori argument from the tzitz is announced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      },
+      {
+       "claim": "it opens with u'mah and the amud ends there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the argument continues on the next amud, not what it says (P1)."
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 18 holds no move of its own, only the first word of a sentence finished on the next amud, so \"transition\" fits."
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "kal-v'chomer",
+     "claims": [
+      {
+       "claim": "the page names a kal v'chomer (abbreviated) from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 11-17 combine a localization of a dispute, two readings of one verse word and a cross-reference to the tefillin rule, so \"advanced\" is reasonable."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Neither R. Yehuda nor R. Shimon can read 'tamid' as meaning the tzitz is literally always on the Kohen Gadol's forehead - so what does each side think the word is teaching instead?",
+     "claims": [
+      {
+       "claim": "\"always on the forehead\" is rejected as impossible",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מי משכחת לה"
+       }
+      },
+      {
+       "claim": "R. Shimon's side: it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "the word is written for R. Yehuda as well",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      },
+      {
+       "claim": "R. Yehuda's side: not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Abaye: with a broken tzitz all agree it does not effect acceptance; they disagree when it hangs on a peg. 'Always' cannot mean always on the forehead, so for R. Shimon it means always effecting acceptance and for R. Yehuda not diverting attention, as in Rabba bar Rav Huna's a fortiori teaching on tefillin, which breaks off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "Abaye: with a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי בנשבר הציץ"
+       }
+      },
+      {
+       "claim": "all agree it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "they disagree when it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "\"always\" as always on the forehead is tested and rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד אילימא תמיד על מצחו"
+       }
+      },
+      {
+       "claim": "so (for R. Shimon) it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "for R. Yehuda: not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "as in Rabba bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "his teaching on tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori, with the page ending on u'mah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Abaye says: when the tzitz is broken, everyone agrees it does not effect acceptance; they disagree when it hangs on a peg. R. Yehuda relies on 'on the forehead... and he shall bear'; R. Shimon on 'always, for acceptance before the Lord'. The Gemara asks what 'always' means: if always on his forehead, is that possible? Must he not go to the restroom and sleep? Rather, it always effects acceptance. And for R. Yehuda too, 'always' is written? That 'always' means he must not divert his attention from it, as Rabba bar Rav Huna said: a person must touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument begins with the word 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Abaye: when the tzitz is broken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי בנשבר הציץ"
+       }
+      },
+      {
+       "claim": "everyone agrees it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "they disagree when it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: \"on the forehead ... and he shall bear\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon: \"always, for acceptance before the Lord\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "what is \"always\": if always on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד אילימא תמיד על מצחו"
+       }
+      },
+      {
+       "claim": "is that possible?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מי משכחת לה"
+       }
+      },
+      {
+       "claim": "must he not go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      },
+      {
+       "claim": "rather, it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "for R. Yehuda too \"always\" is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      },
+      {
+       "claim": "that \"always\": he must not divert his attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "as Rabba bar Rav Huna said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "a person must touch his tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      },
+      {
+       "claim": "the page ends on u'mah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Continues on the next amud\" is the only statement about 8a (P1)."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Abaye: peg case is the real dispute; 'tamid' analyzed; kal v'chomer to tefillin",
+     "claims": [
+      {
+       "claim": "Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי"
+       }
+      },
+      {
+       "claim": "the peg case is where they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "\"tamid\" analyzed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד"
+       }
+      },
+      {
+       "claim": "kal v'chomer linking tzitz and tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בתפיליו בכל שעה ושעה ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Abaye names one case all agree on (a broken tzitz does not effect acceptance) and one case they dispute (the tzitz hanging on a peg), and ties each side to a phrase of the verse. The Gemara then explains how each side reads 'always'; for R. Yehuda it is not diverting attention, the basis Rabba bar Rav Huna uses for touching tefillin every hour.",
+     "claims": [
+      {
+       "claim": "one case all agree on: broken, no acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "one disputed case: hanging on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda tied to a phrase of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon tied to another phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "R. Shimon's reading of \"always\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "R. Yehuda's reading: not diverting attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "linked by the Gemara to Rabba bar Rav Huna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "who learns touching tefillin every hour a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "למשמש בתפיליו בכל שעה ושעה ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"The basis Rabba bar Rav Huna uses\" restates \"kal vachomer mi-tzitz\" together with the Gemara's \"ki-d'Rabba\"; an entailed reading in the write-up's voice (P5), not recorded as a finding."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "'Always' cannot mean the tzitz is always on his forehead: the Gemara asks whether he does not need to go to the restroom and to sleep. So R. Shimon reads 'always' as always effecting acceptance, and R. Yehuda, for whom the word is also written, reads it as not diverting his attention from it.",
+     "claims": [
+      {
+       "claim": "\"always\" cannot mean always on his forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד אילימא תמיד על מצחו"
+       }
+      },
+      {
+       "claim": "he needs to go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and to sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      },
+      {
+       "claim": "so R. Shimon: always effecting acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "the word is written for R. Yehuda too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ולרבי יהודה נמי הא כתיב תמיד"
+       }
+      },
+      {
+       "claim": "R. Yehuda: not diverting his attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Once the dispute is localized to the peg case, the verse analysis reveals the real disagreement: R. Yehuda reads 'al metzach v'nasa' ('on the forehead ... and he shall bear') as requiring the tzitz to actually be on the forehead; R. Shimon reads 'tamid l'ratzon' as the tzitz always effecting acceptance, whether worn or not.",
+     "claims": [
+      {
+       "claim": "the dispute is localized to the peg case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: al metzach v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "Rashi gives the verse in full: it shall be on Aaron's forehead and he shall bear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "והיה על מצח אהרן ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon: tamid l'ratzon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תמיד לרצון"
+       }
+      },
+      {
+       "claim": "read as always effecting acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Requiring the tzitz to actually be on the forehead\" and \"whether worn or not\" spell out what the two verse phrases mean for the peg case; not stated in more words on lines 11-18."
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Abaye says a broken tzitz does not effect acceptance according to everyone, and places the dispute in the case of a tzitz hanging on a peg. R. Shimon's verse says 'always', but the Gemara shows it cannot mean the tzitz is always on the forehead, since he must go to the restroom and sleep.",
+     "claims": [
+      {
+       "claim": "broken: no acceptance according to everyone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "the dispute is a tzitz hanging on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Shimon's verse says \"always\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "always on the forehead is not found",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מי משכחת לה"
+       }
+      },
+      {
+       "claim": "he must go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "According to Abaye, where exactly do R. Yehuda and R. Shimon disagree, and how does each read 'always'?",
+     "claims": [
+      {
+       "claim": "according to Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי"
+       }
+      },
+      {
+       "claim": "where they disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "how \"always\" is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מאי תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Students may think Abaye's statement means R. Yehuda and R. Shimon no longer disagree about any case. They still disagree about a tzitz hanging on a peg; Abaye only states that for a broken tzitz both agree it does not effect acceptance.",
+     "claims": [
+      {
+       "claim": "they still disagree about a tzitz hanging on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "only for a broken tzitz does everyone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ דכ\"ע"
+       }
+      },
+      {
+       "claim": "agree it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Broken tzitz = all agree, no acceptance. Peg = the dispute. R. Yehuda: 'on the forehead... and he shall bear'. R. Shimon: 'always, for acceptance'. 'Always' for R. Yehuda = do not divert attention, like touching tefillin every hour - and the a fortiori breaks off at 'u'mah'.",
+     "claims": [
+      {
+       "claim": "broken: all agree, no acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "peg: the dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: on the forehead ... and he shall bear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon: always, for acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "\"always\" for R. Yehuda: do not divert attention",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "like touching tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "the a fortiori stops at u'mah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "analytical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye's move on lines 11-12 narrows where two opinions actually part ways, a logical sorting of cases, so \"analytical\" fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Abaye states a case both sides agree on (a broken tzitz does not effect acceptance) and names the case they dispute (the tzitz hanging on a peg), then gives each side's verse.",
+     "claims": [
+      {
+       "claim": "a case both sides agree on: broken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ דכ\"ע"
+       }
+      },
+      {
+       "claim": "it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "the disputed case: hanging on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "then R. Yehuda's verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "and R. Shimon's verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "No halachic decision is given on this amud: Abaye and the Gemara set out each side's reading. Rabba bar Rav Huna's teaching that one must touch tefillin every hour, a fortiori from the tzitz, is cited; the a fortiori argument begins with 'u'mah' and breaks off at the end of the amud, continuing on the next amud.",
+     "claims": [
+      {
+       "claim": "the dispute is left standing; no ruling follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי"
+       }
+      },
+      {
+       "claim": "R. Yehuda's reading is set out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר"
+       }
+      },
+      {
+       "claim": "R. Shimon's reading is set out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר"
+       }
+      },
+      {
+       "claim": "Rabba bar Rav Huna is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       }
+      },
+      {
+       "claim": "one must touch tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      },
+      {
+       "claim": "the page ends on u'mah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"No halachic decision\" is a negative statement: lines 11-18 contain no ruling word. Continuation is stated without content (P1)."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Abaye places the dispute in the case of a tzitz hanging on a peg, R. Yehuda reading 'on the forehead... and he shall bear' and R. Shimon reading 'always, for acceptance'. For R. Yehuda, 'always' means not diverting attention from the tzitz.",
+     "claims": [
+      {
+       "claim": "Abaye: the dispute is a tzitz hanging on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda reads \"on the forehead ... and he shall bear\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon reads \"always, for acceptance\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר תמיד לרצון לפני ה'"
+       }
+      },
+      {
+       "claim": "for R. Yehuda \"always\" means not diverting attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines kept in the takeaway (13-16) are about which verse phrase each tanna derives his view from, so \"derivation_principle\" fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara rejects that reading, since he needs to go to the restroom and to sleep. For R. Shimon 'always' means it always effects acceptance; for R. Yehuda it means he must not divert his attention from it.",
+     "claims": [
+      {
+       "claim": "the Gemara rejects the literal reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מי משכחת לה"
+       }
+      },
+      {
+       "claim": "he needs to go to the restroom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מי לא בעי מיעל לבית הכסא"
+       }
+      },
+      {
+       "claim": "and to sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ומי לא בעי מינם"
+       }
+      },
+      {
+       "claim": "R. Shimon: it always effects acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אלא תמיד מרצה הוא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: he must not divert his attention from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "'Always' means the Kohen Gadol must literally never remove the tzitz from his forehead.",
+     "claims": [
+      {
+       "claim": "the reading \"always on his forehead\" is the one the Gemara itself raises",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אילימא תמיד על מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Sichta: Rashi explains it as a peg (yated); the case is a tzitz hanging on a peg rather than worn.",
+     "claims": [
+      {
+       "claim": "Rashi: sikhta is a peg (yated)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בסיכתא. יתד"
+       }
+      },
+      {
+       "claim": "the case: it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דתלי בסיכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Rather than worn\" is the plain sense of \"hangs on a peg\"."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "When the tzitz is broken, all agree it does not effect acceptance. They disagree when it hangs on a peg.",
+     "claims": [
+      {
+       "claim": "when the tzitz is broken",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ"
+       }
+      },
+      {
+       "claim": "all agree it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "they disagree when it hangs on a peg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Abaye, in which case do R. Yehuda and R. Shimon not disagree, and in which do they disagree?",
+     "claims": [
+      {
+       "claim": "according to Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי"
+       }
+      },
+      {
+       "claim": "a case with no disagreement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי"
+       }
+      },
+      {
+       "claim": "and a case with disagreement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "A person is obligated to touch his tefillin every hour, a fortiori from the tzitz. The a fortiori argument itself begins with 'u'mah' ('and if...') and breaks off at the end of the amud; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "a person is obligated to touch his tefillin every hour",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה"
+       }
+      },
+      {
+       "claim": "a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       }
+      },
+      {
+       "claim": "the argument opens with u'mah and the page ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "States only that it continues on the next amud (P1)."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does Rabba bar Rav Huna teach a fortiori from the tzitz, and how far does the argument get on this amud?",
+     "claims": [
+      {
+       "claim": "Rabba bar Rav Huna's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "דאמר רבה"
+       }
+      },
+      {
+       "claim": "taught a fortiori from the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שעה ושעה ק\"ו מציץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The tannaitic dispute that Abaye localizes in this sugya",
+     "claims": [
+      {
+       "claim": "Abaye speaks of an existing dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי"
+       }
+      },
+      {
+       "claim": "between R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר"
+       }
+      },
+      {
+       "claim": "and R. Shimon, whose baraita is the previous topic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורבי שמעון סבר"
+       }
+      },
+      {
+       "claim": "Rashi: Abaye's statement is a point of its own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מילתא באפי נפשיה היא"
+       }
+      },
+      {
+       "claim": "Rashi: to explain their dispute",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לפרושי פלוגתייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "The a fortiori argument that breaks off at the end of 7b continues on 8a",
+     "claims": [
+      {
+       "claim": "the sentence begun with u'mah after \"a fortiori from the tzitz\" is unfinished at the end of 7b",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That 8a continues it is shown by the catchword; which 8a topic id owns it cannot be checked from this packet."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two panels from Abaye: (1) broken tzitz - all agree it does not effect acceptance; (2) tzitz hanging on a peg - disputed, R. Yehuda relying on 'on the forehead... and he shall bear', R. Shimon on 'always, for acceptance'.",
+     "claims": [
+      {
+       "claim": "from Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמר אביי"
+       }
+      },
+      {
+       "claim": "panel 1: broken tzitz, everyone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "בנשבר הציץ דכ\"ע"
+       }
+      },
+      {
+       "claim": "agrees it does not effect acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פליגי דלא מרצה"
+       }
+      },
+      {
+       "claim": "panel 2: hanging on a peg, disputed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כי פליגי דתלי בסיכתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda: on the forehead ... and he shall bear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רבי יהודה סבר על מצח ונשא"
+       }
+      },
+      {
+       "claim": "R. Shimon: always, for acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תמיד לרצון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item places Abaye's agreed case and disputed case from lines 11-13 in two parallel panels, so \"comparison\" fits."
+    }
+   ]
+  }
+ ]
+}
