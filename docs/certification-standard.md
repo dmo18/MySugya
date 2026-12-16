@@ -118,8 +118,12 @@ added here in the same pull request, and applies to all later pages.
   report). A wrong Vilna line is S2. A link that names the right segment and
   gives a line inside that segment, but the segment's first line instead of
   the line the quoted words stand on, is S3: the app shows the segment, so
-  the learner lands on the right text (ruled on 4a, 5a and 6a). A line
-  outside the named segment stays S2.
+  the learner lands on the right text (ruled on 4a, 5a and 6a). The same
+  holds for any other line inside the named segment when the words stand on
+  the segment's last line and that line is shared with the next segment: the
+  source-reference checker refuses that line for this segment (ruled on 7b,
+  2026-12-16; tooling debt, the checker should learn each segment's printed
+  rows). A line outside the named segment stays S2.
 - **P3 Bottom line.** `finalRuling` may hold only a ruling that the topic's
   own lines state in so many words (a Mishnah's rule, an amora's "therefore"),
   named as that source's ruling. It must be empty when the topic's

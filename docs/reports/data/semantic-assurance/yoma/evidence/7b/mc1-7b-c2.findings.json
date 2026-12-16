@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-7b-c2",
+ "daf": "7b",
+ "pageReading": "Line 1-2: end of the 7a baraita: [the tzitz] bears only the sin of tumah, which was permitted out of its general prohibition in the community. Line 2: 'vekashya leRav Sheshet'. Lines 2-3: answer 'tannai hi'. Lines 3-6: baraita: tzitz, whether on his forehead or not, effects acceptance - R. Shimon (3-4); R. Yehuda: while on his forehead it effects acceptance, not on his forehead it does not (5-6). Lines 6-8: R. Shimon to him: the Kohen Gadol on Yom Kippur proves it, not on his forehead and it effects acceptance. Lines 8-10: R. Yehuda to him: leave the Kohen Gadol on Yom Kippur, for tumah was permitted to him in the community. Lines 10-11: Gemara infers (mikhlal) that R. Shimon holds tumah is dchuya in the community. Lines 11-13: Abaye: broken tzitz, all agree it does not effect acceptance; they differ when it hangs on a peg; R. Yehuda: 'al metzach venasa'; R. Shimon: 'tamid leratzon lifnei Hashem'. Lines 14-15: what is 'tamid'? not always on the forehead (restroom, sleep); rather it always effects acceptance. Lines 15-17: for R. Yehuda too 'tamid' is written: it means he must not divert his attention from it, as Rabba bar Rav Huna: one must touch his tefillin every hour, kal vachomer from the tzitz. Line 18: 'umah', the argument is cut off; nothing decided on the page. Rashi 1-5: 'ha' means 'it follows'; lenient because tumah was permitted to the community, so the tzitz appeases even for an individual's offering; the baraita teaches 'permitted', so it is heter in the community. 6-7: on the High Priest's forehead when tumah befell the offering. 8-10: Yom Kippur, not on his forehead in the inner service, which he does not enter in golden garments. 10-12: all a communal offering, needs no appeasement of the tzitz. 12-13: R. Shimon holds dchuya and the tzitz appeases; this is the tannaim. 13-15: Abaye's statement is independent, to explain their dispute; sichta = yated. 16-17: the verse, Exodus 28. 18: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (Rashi English exchanged between two lines); P7",
+   "quote": "what they are actually disputing. 'On a peg' - meaning a wooden peg [where the tzitz hangs when removed].",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "עון קרבן טומאה"
+   },
+   "problem": "The helper English of entries 2 and 15 is exchanged. Entry 2's Hebrew continues the opening comment (bears only the sin of an impure offering, and why are we lenient, since we find); entry 15's Hebrew is 'lefarushei plugtayhu: besichta - yated'. Each line's English says something its Hebrew does not.",
+   "fix": "rashi[2].en: \"anything except the sin of an impure offering. And why do we rule leniently here? Because we find\"; rashi[15].en: \"what they are actually disputing. 'On a peg' - meaning a peg.\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line whose English says the opposite of the Hebrew",
+   "quote": "Yet [the baraita] nonetheless teaches that it was forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "קתני מיהא שהותרה"
+   },
+   "problem": "The Hebrew says the baraita teaches that it was permitted (shehutrah) for the community; the English says forbidden, the opposite, and contradicts entry 5 ('a full permission').",
+   "fix": "Yet [the baraita] nonetheless teaches that it was permitted"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning (Rashi English exchanged between two lines); P7",
+   "quote": "'On the forehead, and he shall bear' - [the verse] 'and it shall be on Aaron's forehead, and Aaron shall bear'",
+   "hebrew": {
+    "src": "r",
+    "lines": 7,
+    "quote": "כשאירעה טומאה על הקרבן"
+   },
+   "problem": "The helper English of entries 7 and 16 is exchanged. Entry 7's Hebrew is '[the High Priest's], when impurity befell the offering'; entry 16's Hebrew is the lemma 'al metzach venasa' with the verse. As shown, the verse comment appears under the baraita and the 'when impurity befell the offering' words under Abaye's verse.",
+   "fix": "rashi[7].en: \"[forehead], at the time impurity befell the offering.\"; rashi[16].en: \"'On the forehead, and he shall bear' - [the verse] 'and it shall be on Aaron's forehead, and Aaron shall bear'\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disagree about more than the forehead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דברי רבי שמעון"
+   },
+   "problem": "The baraita has two disputants, R. Shimon and R. Yehuda. No third party disagrees in this exchange.",
+   "fix": "So the exchange reveals that the two disagree about more than the forehead"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "End of the 7a Mishnah is difficult for Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וקשיא לרב ששת"
+   },
+   "problem": "The text that ends on lines 1-2 is the baraita brought on 7a as an objection (the step's own text and the summary call it a baraita), not a Mishnah. The label also contradicts the step text on the same screen.",
+   "fix": "End of the 7a baraita is difficult for Rav Sheshet"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda (in the baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תנאי היא דתניא"
+   },
+   "problem": "The step is the Gemara answering 'tannai hi' and citing a baraita that gives R. Shimon's view first and then R. Yehuda's. R. Yehuda is not the speaker of the answer nor of R. Shimon's statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: undecided dispute / self-derived ruling presented as halacha",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "טומאה דחויה היא בציבור"
+   },
+   "problem": "The topic's lines state no ruling: they record a tannaitic dispute and the Gemara's inference about R. Shimon's view. Nothing on the page says the halacha follows anyone. The field must be empty.",
+   "fix": "\"\" (empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": 16,
+    "quote": "שלא יסיח דעתו ממנו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the topic's own resolution says no halachic decision is given on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / reversed term",
+   "quote": "everyone disagrees it does not effect acceptance",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לא פליגי דלא מרצה"
+   },
+   "problem": "Abaye says that with a broken tzitz no one disagrees: all hold it does not effect acceptance. The text says the opposite, and contradicts the step's own label.",
+   "fix": "When the tzitz is broken, everyone agrees it does not effect acceptance."
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line (inside the named segment but neither the words' line nor the segment's first line)",
+   "quote": "\"vilnaLine\": 14 (note: Rather, it always effects acceptance)",
+   "hebrew": {
+    "src": "g",
+    "lines": 15,
+    "quote": "אלא תמיד מרצה הוא"
+   },
+   "problem": "The words 'ela tamid meratzeh hu' stand on Vilna line 15, not 14. Line 14 holds only the question. The line is still inside segment l13 (lines 13-15), so the lead may rule this S3 under P2.",
+   "fix": "vilnaLine: 15",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "The Gemara states it as a peg (yated)",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "בסיכתא. יתד"
+   },
+   "problem": "The Gemara only says 'detalei besichta'. The gloss 'yated' is Rashi's (entry 15), not the Gemara's.",
+   "fix": "Sichta: Rashi explains it as a peg (yated); the case is a tzitz hanging on a peg rather than worn."
+  },
+  {
+   "id": "F12",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 last words at head of the next topic's first line without declaring the shared line",
+   "quote": "\"endVilnaLine\": 10",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "היא בציבור"
+   },
+   "problem": "The last two words of the inference (hi betzibbur) stand at the head of line 11, where topic 2 begins; the range ends at 10. The segment begins inside the range, so P11 makes this a coordinate point.",
+   "fix": "endVilnaLine: 11 (shared line), or leave as logged S3"
+  },
+  {
+   "id": "F13",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-007b-l04].layout"
+   ],
+   "severity": "S3",
+   "rule": "layout (owner-only): line break one word off the printed line",
+   "quote": "startVilnaLine 4; pointed text breaks after the first word 'Rabbi'",
+   "hebrew": {
+    "src": "g",
+    "lines": 5,
+    "quote": "ר' יהודה אומר"
+   },
+   "problem": "In print, line 4 ends with 'divrei Rabbi Shimon' and line 5 opens with 'R. Yehuda omer'. The segment puts its opening word 'Rabbi' on line 4 and starts at line 4. Flag for the owner; does not affect meaning.",
+   "fix": "Start the segment on Vilna line 5 (no break after the first word).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 224,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (packet only).",
+  "Whether relatedSugyot and requiresUnderstanding ids on other amudim (yoma-007a-s01, yoma-008a-s01) exist and say what the reasons claim; only the 7a/8a context lines in the packet were available.",
+  "Rav Sheshet's own position (dchuya) is stated on an earlier amud, not on this page; the background item and the Sefaria English agree with each other but could not be checked against Hebrew in the packet beyond the 7a context lines."
+ ]
+}
