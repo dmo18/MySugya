@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-2b-e1",
+ "daf": "2b",
+ "pageReading": "All anonymous Gemara except lines 27-29. L1-4: 'and say' the tzivah is that of Yom Kippur ('and he did as the Lord commanded Moses'); answer: a tzivah before the act is derived from a tzivah before the act, not one after the act. L4-6: 'and say' the tzivah of the offerings ('on the day of his commanding, tzavoto'; Rashi: every serving kohen would need separation for communal offerings); answer: tzivah from tzivah, not tzavoto from tzivah. L7-9: what difference does it make - the school of R. Yishmael taught ve-shav / u-va, 'this is returning, this is coming' (Rashi: a gezerah shavah, both remove, scrape and plaster). L9-11: that is only where nothing similar exists; where something similar exists we derive from it. L11-12: 'le-chaper - these are the acts of Yom Kippur'; and say the atonement of offerings (Rashi: individual offerings, 'the kohen shall atone for him'). L12-14: do we know which kohen will happen to serve (Rashi: by lottery)? They say, why not: require the whole beit av of the watch (Rashi: each beit av serves its day of the week, separate seven days before its day). L14-16: a matter with a fixed time from a matter with a fixed time (Rashi: Yom Kippur from the milu'im, Exodus 40, eighth day of the milu'im), excluding offerings, which are every day. L16-19: and say the Festivals; once a year from once a year (Rashi: the milu'im were once), excluding Festivals. L19-22: and say one Festival; and if you say we do not know which, Matzot since Scripture opens with it, or Sukkot since its mitzvot are many (Rashi: sukkah, lulav, aravah, water libation). L22-23: rather, seven for one day from seven for one day, not seven for seven. L23-26: and say Shemini (Rashi: Atzeret), which is seven for one day; no sanctity before it from no sanctity before it. L26-27: is it not a kal va-chomer? L27: Rav Mesharshiyya: no, 'this' is written, like this (Rashi: only for its like). L28-29: Rav Ashi: is there a case where the primary Festival needs no separation and what is secondary to it does? And even for the one who says Shemini is a Festival of its own, that applies regarding - page ends mid-sentence; L30 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P7)",
+   "quote": "a matter fixed to it a time, the inauguration, as it is said (Exodus",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "ואימא צוואה דקרבנות"
+   },
+   "problem": "The English of entries 1 and 16 is exchanged. Entry 1 (the offerings proposal: every serving kohen would need separation) shows the English of entry 16 (a fixed time, the inauguration, Exodus), and entry 16 shows the English of entry 1.",
+   "fix": "rashi[1].en: 'And say the command is that of the offerings - to require every priest who serves in the Temple to separate'. rashi[16].en: 'a matter fixed to it a time, the inauguration, as it is said (Exodus'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; Rashi English exchanged between two lines (P7)",
+   "quote": "you shall erect,' etc., and that was the eighth day of the inauguration.",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "הרי יש לומר על כל בית"
+   },
+   "problem": "The English of entries 11 and 18 is exchanged. Entry 11 (separation for them? one can say of every beit...) shows the English of entry 18 (you shall erect, the eighth day of the inauguration), and entry 18 shows the English of entry 11.",
+   "fix": "rashi[11].en: 'separation for them? Surely one can say, of every patrilineal'. rashi[18].en: 'you shall erect,' etc., and that was the eighth day of the inauguration.'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi English says the opposite of the Hebrew",
+   "quote": "such as communal offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "כגון קרבנות יחיד"
+   },
+   "problem": "Rashi says individual offerings (korbanot yachid), where 'and the priest shall atone for him' is written. The English says communal offerings.",
+   "fix": "it means the atonement of offerings - such as individual offerings, regarding which it is written in many places,"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; misreports the Rashi on those lines",
+   "quote": "to separate for the individual offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "לקרבנות ציבור"
+   },
+   "problem": "Rashi on the tzavoto proposal says every kohen serving in the Mikdash would need separation for the communal offerings (korbanot tzibbur), not individual offerings.",
+   "fix": "Rashi: this would require every kohen who serves in the Mikdash to separate for the communal offerings."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (a general rule the page does not state)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואין דנין צוה דלאחר עשיה"
+   },
+   "problem": "The lines only say that a tzivah before the act is derived from a tzivah before the act and not one after the act. Nothing on the page speaks of doubt or stringency, and no general rule is derived.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (verse called Mishnah)",
+   "quote": "the 'tzivah' of the Mishnah 'as he did on this day, the Lord commanded to do'",
+   "hebrew": {
+    "src": "g",
+    "lines": 27,
+    "quote": "הזה כתיב"
+   },
+   "problem": "'As he did on this day, the Lord commanded to do' is a verse (the page itself says of its word 'this': ketiv, it is written), not a Mishnah.",
+   "fix": "the 'tzivah' of the verse 'as he did on this day, the Lord commanded to do'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: purely analytical topic, no ruling stated in so many words",
+   "quote": "The halacha follows this conclusion: Among available verbal-analogy candidates, the more similar one takes priority.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "מדדמי ליה ילפינן"
+   },
+   "problem": "The topic is an analytical point about which verbal analogy to derive from. The lines state no halachic ruling and no 'the halacha follows'; the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.shortSummary",
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (one number wrong through a whole topic)",
+   "quote": "its separation would be eight days for one day",
+   "hebrew": {
+    "src": "g",
+    "lines": 24,
+    "quote": "דפרישת שבעה ליום אחד"
+   },
+   "problem": "The Gemara says Shemini Atzeret would be separation of seven days for one day, and the sanctity before it is the seven days of the Festival. The topic says eight throughout (including 'the eight days before Shemini Atzeret' in the hint).",
+   "fix": "Replace 'eight' with 'seven' in every listed field."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mesharshiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דנין דבר שאין קדושה לפניו"
+   },
+   "problem": "The exclusion of Shemini Atzeret because sanctity precedes it is the anonymous Gemara. Rav Mesharshiyya is first named on line 27, answering the kal va-chomer.",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: analytical topic, cut off on this amud, no ruling stated",
+   "quote": "The halacha follows this conclusion: A kal va-chomer for separation before Shemini Atzeret is answered twice",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואפילו למאן דאמר שמיני רגל בפני עצמו הוא הני מילי לענין"
+   },
+   "problem": "The topic is an analytical exclusion with two answers to a kal va-chomer and ends mid-sentence; its own resolution says the daf ends mid-sentence. No ruling is stated, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[1]",
+    "sugyot[0].quizSeeds[0].sourceRefs[2]",
+    "sugyot[2].argumentFlow[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[3].sourceRefs[1]",
+    "sugyot[2].quizSeeds[0].sourceRefs[1]",
+    "sugyot[2].argumentFlow[5].sourceRefs[1]",
+    "sugyot[2].quizSeeds[1].sourceRefs[2]",
+    "sugyot[3].argumentFlow[0].sourceRefs[2]",
+    "sugyot[3].argumentFlow[1].sourceRefs[1]",
+    "sugyot[3].quizSeeds[0].sourceRefs[1]",
+    "sugyot[3].quizSeeds[1].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "The determinative 'tzivah after performance' contrast",
+   "problem": "In each of these links the Vilna line is right, but the quoted words stand at the head of that line and belong to the previous segment, while the link names the segment that begins later on the line (lines 4, 12, 16, 19, 22, 23).",
+   "fix": "Tooling debt per P2; name the previous segment once the checker allows it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 468,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna (not in the packet).",
+  "Verse chapter and verse numbers given in the write-up and in the Sefaria English (Leviticus 16:34, 14:39, 14:44, 7:38, 8:34), which the page does not state; only Rashi's own references (Exodus 40, daf 22a) were checked against his words.",
+  "The prerequisite item's account of 2a was checked only against the five context lines of 2a in the packet.",
+  "Rashi entry 26 reads 'for the eighth day alone' on the words 'for one day'; the English follows the printed words, and whether the print is right was not checked."
+ ]
+}

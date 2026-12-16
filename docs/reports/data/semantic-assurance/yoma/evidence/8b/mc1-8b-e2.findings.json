@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-8b-e2",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: end of the baraita begun on 8a (the only difference between the parah priest and the Yom Kippur kohen gadol): this one's separation is for holiness and his fellow priests touch him, that one's is for purity and they do not touch him. The Gemara asks whose view (line 3): R. Meir or R. Yosei, for according to R. Chanina Segan HaKohanim there is also 'this' difference (Rashi 5-7: one is sprinkled all seven days, the other not). Lines 4-10: R. Yosei b'R. Chanina objects: granted days 1, 2, 3 (perhaps the third of his impurity) and 5, 6, 7 (perhaps the seventh), but why sprinkle on the fourth at all, when there is doubt neither of a third nor of a seventh (Rashi 14-21: since separating he has had no corpse impurity; if it were the seventh, the third fell the day before separation unsprinkled, and a seventh without a third is nothing). Lines 10-14: anonymous Gemara: by your reasoning is there sprinkling all seven? Sprinkling is a shvut and does not override Shabbat; so 'seven apart from Shabbat', and here too 'seven apart from the fourth'. Lines 14-21: Rava: therefore the Yom Kippur kohen gadol, whose matter depends not on us but on the fixing of the month, must be separated on 3 Tishrei whenever it falls (Rashi 22-24: even if his fourth is not Shabbat and two days of sprinkling lapse); the parah priest, whose matter depends on us, is separated on the fourth day of the week so his fourth day falls on Shabbat (Rashi 26-27: only one day interrupted). Lines 21-28: Mishnah lemma 'to the Chamber of Parhedrin'; baraita, R. Yehuda: was it the Chamber of Parhedrin? Was it not the Chamber of Balvati? At first it was called Balvati; since money was given for the priesthood and they changed it every twelve months, like the parhedrin who are changed every twelve months, it was called Parhedrin. Rashi 27-43: parhedrin are the king's officers, balvati means nobles; 'at first' is all the days of Shimon HaTzaddik; Second Temple priests bought office from the Hasmonean kings, were wicked, did not finish their year, and each new one demolished and rebuilt the chamber to be called by his name. Lines 29-31: 'We learned there' (Mishnah): the Sages obligated bakers to separate only terumat maaser and challah (Rashi 43-49: a chaver baker buying from an am haaretz, spared the second tithe of demai; others must bring it up; first and poor tithe separated but not given). Line 31: Gemara: granted terumah gedolah not, as it was taught - line 32 is the catchword 'lefi'; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged through the topic)",
+   "quote": "R. Chanina concludes when each priest is separated",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "אמר רבא הלכך כהן גדול"
+   },
+   "problem": "Throughout topic 0 the names Rava and R. Chanina are exchanged. The Hebrew has the objection by R. Yosei b'R. Chanina (lines 4-5: מתקיף לה רבי יוסי ברבי חנינא), the excluded tanna is R. Chanina Segan HaKohanim (lines 3-4), and the concluding ruling is Rava's (line 14). The write-up says 'R. Yosei b'Rava', 'Rava Segan HaKohanim' and 'R. Chanina' for the ruling.",
+   "fix": "Read 'R. Yosei b'R. Chanina' for the objector, 'R. Chanina Segan HaKohanim' for the tanna, and 'Rava' for the ruling in every listed field (title, oneLine, shortSummary, whats, hint, coreTension, resolution, takeaway, reasoningPattern notes, step labels, speakers and texts, quiz questions, misconception, finalRuling)."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate the line (English exchanged between two entries)",
+   "quote": "a building finer than the first, so that it should be called",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "וזה פרישתו לטהרה"
+   },
+   "problem": "The helper English of entries 3 and 39 is exchanged. Entry 3 (וזה פרישתו לטהרה. להחמיר בטהרתו...) shows the English of entry 39 (בנין נאה מן הראשון שתהא קרויה), and entry 39 shows the English of entry 3.",
+   "fix": "rashi[3].en: \"'And this one's separation is for purity' - to be stringent in his purity, because of the leniency they practice with him: to render him impure\"; rashi[39].en: \"a building finer than the first, so that it should be called\"."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate the line (English exchanged between two entries)",
+   "quote": "called, the Chamber of Nobles. 'At first' - all",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "זמנה קבוע: דניתרמי רביעי שלו"
+   },
+   "problem": "The helper English of entries 25 and 29 is exchanged. Entry 25 (זמנה קבוע: דניתרמי רביעי שלו) shows the English of entry 29 (נקראת לשכת שרים: בתחלה. כל), and the reverse.",
+   "fix": "rashi[25].en: \"its time is not fixed. 'So that his fourth should fall'\"; rashi[29].en: \"called, the Chamber of Nobles. 'At first' - all\"."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; Rashi English says the opposite of the Hebrew",
+   "quote": "therefore they were lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "לכך החמירו בטהרתו"
+   },
+   "problem": "Rashi says they were stringent (החמירו) about his purity; the English says lenient, the opposite.",
+   "fix": "on that very day and immerse him, so as to drive the notion from the heart of the Sadducees; therefore they were stringent in his purity,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation put in the Gemara's mouth)",
+   "quote": "The Gemara states the yearly change: the wicked high priests did not finish their year, and each successor rebuilt the chamber to bear his own name.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "שרשעים היו ולא היו מוציאין שנתן"
+   },
+   "problem": "That the high priests were wicked, did not finish their year and rebuilt the chamber is Rashi (entries 36-40), not the Gemara or the baraita, which says only that money was given and they changed it every twelve months. The same topic's learningBlocker and misconceptions[1] say so, so the screen also contradicts itself.",
+   "fix": "Rashi explains the yearly change: the wicked high priests did not finish their year, and each successor rebuilt the chamber to bear his own name."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on a narrative/analytical topic",
+   "quote": "The halacha follows this conclusion: R. Yehuda's baraita explains that the Mishnah's name 'Chamber of Parhedrin' replaced an earlier name, Balvati",
+   "hebrew": {
+    "src": "g",
+    "lines": 28,
+    "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+   },
+   "problem": "The topic is a historical explanation of a name; its lines state no ruling, and nothing on the page says 'the halacha follows'. P3 requires finalRuling to be empty for a narrative or purely analytical topic.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items did the Sages obligate bakers to separate",
+   "hebrew": {
+    "src": "g",
+    "lines": 30,
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah names two items, terumat maaser and challah, not three. The quiz answer itself lists two.",
+   "fix": "Which two items did the Sages obligate bakers to separate ..."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence about later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הנחתומין לא חייבו אותן"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or any later ruling; the Mishnah is only cited and the discussion is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; contradicts Rashi on the line",
+   "quote": "They were not exempt to bring up the second tithe of demai to Jerusalem",
+   "hebrew": {
+    "src": "r",
+    "lines": 44,
+    "quote": "לא חייבו עליהן להעלות מעשר שני"
+   },
+   "problem": "Rashi says the bakers were NOT obligated (לא חייבו) to bring up the second tithe of demai; 'not exempt' says the opposite and also contradicts the end of the same step and the shortSummary.",
+   "fix": "They were not obligated to bring up the second tithe of demai to Jerusalem, only terumat maaser ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": 31,
+    "quote": "בשלמא תרומה גדולה לא דתניא"
+   },
+   "problem": "'Granted, terumah gedolah not, as it was taught' is the Gemara's own analysis of the Mishnah (and it starts to cite a baraita); it is not the Mishnah speaking. The step's own label says 'Gemara begins a citation'.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 255,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids and reasons that point to other amudim (8a s02, 9a s01): those pages are not in the packet beyond the context lines.",
+  "Hebrew letters against a printed Vilna, and the Sefaria English wording beyond agreement with the Hebrew on the page.",
+  "Whether conceptRefs, topicTags and reasoningPattern ids resolve to any registry: not in the packet."
+ ]
+}
