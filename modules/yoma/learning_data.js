@@ -21306,7 +21306,7 @@ const DAF_CONTENT = {
         sourceType: "rashi",
         daf: "9b",
         vilnaLine: 7,
-        he: "ועיין חורבא במטאטא השמד (ישעיה",
+        he: "ועיין חורבה במטאטא השמד (ישעיה",
         en: "And 'iyin' means ruin, from 'with the broom of destruction' (Isaiah 14),",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
