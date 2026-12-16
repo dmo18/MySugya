@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-5b-c7",
+ "daf": "5b",
+ "pageReading": "Line 1-2: end of the question carried from 5a: granted a matter written in this passage; a matter not written in this passage, from where (Rashi 1-10: 'this passage' is the milu'im command in Ve'ata tetzaveh; example, placing the Urim and Tumim, written only in the performance passage Tzav). Lines 2-3: Rav Nachman bar Yitzchak: gezerah shavah petach-petach. Lines 3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi 18-21: written in the performance passage, no gezerah shavah needed). Lines 4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. Lines 5-9: baraita (tanu rabbanan) on three phrases: ki chen tzuveiti - in aninut they shall eat it; ka'asher tziveiti - he said it to them at the time of the event; ka'asher tziva Hashem - not on my own do I say it (Rashi 21-53: placed here because of Rav Ashi's verse; the verses are of the eighth day: the mincha, the burned sin-offering goat of Rosh Chodesh, thigh and breast). Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes two things, the trousers and the tenth of the ephah. Lines 12-15: anonymous Gemara: granted trousers, written in the matter of the garments; the tenth of the ephah from where? Answer (anonymous): zeh-zeh from 'zeh korban Aharon uvanav'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable, from 'vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem'; even speech is indispensable. Lines 19-22: how did he dress them? Objection: what was, was. Rather, how will he dress them in the future? Rejected too: Aaron, his sons and Moses will be with them. Rather: how did he dress them, to understand the verses (line 22). Lines 23-25: the sons of R. Chiya and R. Yochanan dispute: one says Aaron and afterward his sons, one says Aaron and his sons at once (who holds which is not stated). Lines 25-28: Abaye: for tunic and mitre all agree Aaron first, since Aaron precedes in both command and performance; they differ about the belt. Lines 28-31: Aaron-first cites 'vayachgor oto ba'avnet' then 'vayachgor otam avnet'; at-once cites 'vechagarta otam'. Lines 31-33: challenge to the at-once view from the two performance verses. Line 34: 'amar', the catchword; the challenge is left open on this amud. No ruling is stated anywhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; planted kind: two sages exchanged through a whole topic; P8",
+   "quote": "the sons of Abaye and R. Yochanan dispute Aaron-then-sons versus at once, R. Chiya limits the dispute to the belt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "פליגי בה בני ר' חייא ורבי יוחנן חד אמר"
+   },
+   "problem": "Throughout topic 2 the disputants are named 'the sons of Abaye and R. Yochanan' and the statement limiting the dispute to the belt is given to 'R. Chiya'. The Hebrew has the sons of R. Chiya and R. Yochanan disputing (line 23) and Abaye saying 'bekhutonet umitznefet kulei alma la pligi' (line 25). The page summary, the glossary, the source-link note on step 5 and the topic tag already say Abaye.",
+   "fix": "Everywhere in topic 2: 'the sons of R. Chiya and R. Yochanan' for the disputants, and 'Abaye' for the one who limits the dispute to the belt and compares command and performance."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: must be empty when the discussion is cut off on this amud and the topic is analytical",
+   "quote": "The halacha follows this conclusion: Here the question of how Moses dressed them is asked to understand the verses; Abaye limits the dispute to the belt, and the challenge to the at-once view is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "דאמר אהרן ובניו בבת אחת הכתיב ויחגור"
+   },
+   "problem": "The bottom line is filled in and announces 'the halacha follows this conclusion', but the topic states no ruling: it is an undecided dispute about reading verses, and it ends on an unanswered challenge (lines 31-34). The topic's own resolution says the challenge is still open.",
+   "fix": "Empty string (\"\")."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "also accepts reading it as a question about the future",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "לבוא נמי לכשיבואו אהרן ובניו ומשה"
+   },
+   "problem": "The Gemara rejects the reading as a question about the future ('le'atid lavo nami, likhsheyavo'u Aharon uvanav uMoshe imahem', then 'ela'), it does not accept it. The rest of the topic says so correctly.",
+   "fix": "The Gemara objects 'what was, was', also rejects reading it as a question about the future (Moses will be with them), and says the question is asked to understand the verses (Rashi: so that they do not contradict each other)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; planted kind: a number changed through a whole topic",
+   "quote": "R. Yosei bar Chanina names three items from one phrase",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "המכנסים ועשירית האיפה"
+   },
+   "problem": "R. Yosei bar Chanina includes two items through 've-zeh hadavar', the trousers and the tenth of the ephah (lines 11-12); the same fields then list only two. The same two-to-three change appears in the prerequisite item, which says a gezerah shavah links 'three passages', while both gezerot shavot on the page link two (petach-petach, zeh-zeh; the glossary says two).",
+   "fix": "'two items' in ahaMoment, visualizableElements[2].item and quizSeeds[3].question ('What two items ...'); 'links two passages' in prerequisiteKnowledge[1]."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "מנא לן אתיא זה זה מוזה קרבן אהרן ובניו"
+   },
+   "problem": "The answer 'atya zeh zeh' is the anonymous Gemara answering its own question 'bishlama mikhnasayim ... ela asirit ha'eifah mena lan'; it is not attributed to R. Yosei bar Chanina. Every other field of the topic credits the Gemara.",
+   "fix": "speaker: \"Gemara\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (baraita called Mishnah)",
+   "quote": "receive the same gloss in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": 5,
+    "quote": "ת\"ר כי כן צויתי"
+   },
+   "problem": "The three phrases are glossed in a baraita ('tanu rabbanan', line 5), not in a Mishnah; the correction in the same item says 'the baraita'.",
+   "fix": "'Ki chen tzuveiti', 'ka'asher tziveiti' and 'ka'asher tziva Hashem' receive the same gloss in the baraita."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence stating a general rule the page does not contain",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אפילו דיבור מעכב"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubts stringently. R. Yochanan's statement says only that even the reading of the passage (speech) is indispensable for the inauguration.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (reversed term)",
+   "quote": "'kachah' is not written as an dispensable condition",
+   "hebrew": {
+    "src": "r",
+    "lines": 10,
+    "quote": "כתיב ככה לעיכובא"
+   },
+   "problem": "'Le'ikuva' means as an indispensable condition; the English says 'dispensable', the opposite.",
+   "fix": "'kachah' is not written as an indispensable condition. 'Opening, opening' -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; planted kind: Rashi English exchanged between two lines",
+   "quote": "brought its blood' etc.; surely no disqualification occurred to it, so you should have eaten it in sanctity,",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "ושמרתם משמרת משמע תשמור ככל"
+   },
+   "problem": "The helper English of entries 20 and 47 is exchanged. Entry 20 (Rav Mesharshiya's verse: 'ushmartem mishmeret' implies keep everything) carries the English of entry 47 ('huva et damah ... halo lo ira bo pesul, hayah lakhem le'okhlo bakodesh'), and entry 47 carries the English of entry 20.",
+   "fix": "rashi[20].en: \"'and you shall keep the charge' implies: keep everything\"; rashi[47].en: \"brought its blood' etc.; surely no disqualification occurred to it, so you should have eaten it in sanctity,\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "'Everyone disagrees that Aaron [was dressed] and afterward his sons'",
+   "hebrew": {
+    "src": "r",
+    "lines": 64,
+    "quote": "כולי עלמא לא פליגי דאהרן"
+   },
+   "problem": "The lemma is 'kulei alma la pligi': everyone agrees (no one disagrees). The English says everyone disagrees.",
+   "fix": "'Everyone agrees [lit. no one disagrees] that Aaron [was dressed] and afterward his sons' - Aaron he first dressed in all his other garments except"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 wording (P7)",
+   "quote": "in the sequence of dressing the garments etc., 'and he dressed him in all the garments,'",
+   "hebrew": {
+    "src": "r",
+    "lines": 62,
+    "quote": "וגמר והלבישו כל המלבושין"
+   },
+   "problem": "'Vegamar vehilbisho kol hamalbushin' is Rashi's own narration (he finished and dressed him in all the garments), not 'etc.' followed by a verse quotation. The sense for the learner is unchanged.",
+   "fix": "in the sequence of dressing the garments, and he finished dressing him in all the garments, and only afterward ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 276,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse chapter and verse numbers in the Sefaria English (segmentEn) and in Rashi's bracketed references could not be checked against a Bible: no outside text was consulted.",
+  "The Hebrew letters themselves were not compared with a printed Vilna; the packet's lines were taken as the page.",
+  "Whether a Rashi entry is an authorized unshown boundary entry (P12) cannot be seen from the packet.",
+  "Rashi lemmas with no matching Gemara words on the page (entry 37 'velamah li chad mikol hanei', entry 40 'onenin') were left linked to the baraita segment they explain; whether the Gemara text once carried those words cannot be shown from the packet."
+ ]
+}

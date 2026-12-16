@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-5b-c8",
+ "daf": "5b",
+ "pageReading": "Topic 1 (lines 1-18). Lines 1-2: the end of a question carried over from 5a: granted a matter written in this passage, but a matter not written in it, from where (that it is indispensable)? Rashi: 'this passage' is the command passage of the milu'im (Ve'ata tetzaveh); the example is placing the Urim and Tumim into the breastplate, written only in the performance passage (Tzav). Lines 2-3: Rav Nachman bar Yitzchak: gezerah shavah petach-petach. Lines 3-4: Rav Mesharshiya: 'ushmartem et mishmeret Hashem' is indispensability (Rashi: written in the performance passage itself, so no gezerah shavah is needed). Lines 4-5: Rav Ashi: 'ki chen tzuveiti' is indispensability. Lines 5-9: baraita (tanu rabbanan) on three phrases: 'ki chen tzuveiti' - in aninut they shall eat it; 'ka'asher tziveiti' - he said it to them at the time of the event; 'ka'asher tziva Hashem' - I do not say it on my own. Rashi: brought here because 'ki chen tzuveiti' was just expounded; these verses are of the eighth day (the mincha, the burned sin-offering goat which was the Rosh Chodesh goat, the thigh and breast); sacred food is forbidden to an onen by kal vachomer from ma'aser. Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar asher ta'aseh lahem lekadesh otam lechahen' includes the trousers and the tenth of the ephah. Lines 12-15: Gemara: granted trousers, written in the matter of the garments, but the tenth of the ephah from where? It comes by zeh-zeh from 'zeh korban Aharon uvanav ... asirit ha'eifah'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: from where that even the reading of the passage is indispensable? 'Vayomer Moshe el ha'eida zeh hadavar asher tziva Hashem' - even speech is indispensable. Topic 2 (lines 19-34). Line 19: how did he dress them? Objection: what was, was. Lines 20-22: rather, how will he dress them in the future? Objection: in the future too, when Aaron and his sons come, Moses is with them. Line 22: rather, how did he dress them - to explain the verses (Rashi: so they do not contradict each other). Lines 23-25: the sons of R. Chiya and R. Yochanan disagree: one says Aaron and afterward his sons, one says Aaron and his sons at once. Lines 25-28: Abaye: for tunic and mitre all agree Aaron and then his sons, since in both command and performance Aaron comes first; they disagree about the belt. Lines 28-31: Aaron-first view: 'vayachgor oto ba'avnet' and then 'vayachgor otam avnet'; at-once view: 'vechagarta otam'. Lines 31-33: challenge to the at-once view from the two 'vayachgor' verses. Line 34: 'amar', the catchword; the challenge is open at the end of the amud. No ruling is stated anywhere on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "R. Shimon ben Yochai: 'ki chen tzuveiti' - indispensable ... R. Yochanan in the name of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": 4,
+    "quote": "עכובא רב אשי"
+   },
+   "problem": "Throughout topic 0 Rav Ashi and R. Shimon ben Yochai are exchanged. On the page Rav Ashi gives 'ki chen tzuveiti' as the third source (lines 4-5), and R. Yochanan speaks in the name of R. Shimon ben Yochai about the reading of the passage (lines 15-16: א\"ר יוחנן משום ר\"ש בן יוחאי). The page summary and the English beside the lines have it right.",
+   "fix": "Rav Ashi: 'ki chen tzuveiti' - indispensable. R. Yochanan in the name of R. Shimon ben Yochai: even the reading of the passage is indispensable. Rashi: the baraita is placed here because 'ki chen tzuveiti' (Rav Ashi's verse) was expounded here."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": 3,
+    "quote": "רב משרשיא אמר"
+   },
+   "problem": "The step on 'ushmartem et mishmeret Hashem' names Rav Nachman bar Yitzchak as speaker. The Hebrew gives that verse to Rav Mesharshiya (the step's own source note says so too).",
+   "fix": "Rav Mesharshiya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / wrong ruling",
+   "quote": "From where that even the reading of the passage is dispensable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מניין שאף מקרא פרשה"
+   },
+   "problem": "The Hebrew asks from where the reading of the passage is indispensable (מעכב, line 17; and line 18 אפילו דיבור מעכב). The step says 'dispensable', the opposite, and contradicts its own last clause.",
+   "fix": "From where that even the reading of the passage is indispensable?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (a general rule the page does not state)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": 14,
+    "quote": "אתיא זה זה"
+   },
+   "problem": "Nothing on lines 9-15 or in Rashi mentions doubt or stringency. The page only derives the tenth of the ephah by 'zeh' - 'zeh'. The sentence adds a general rule that is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: purely analytical topic, no ruling stated in so many words",
+   "quote": "The halacha follows this conclusion: On this amud, three Amoraim give three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": 2,
+    "quote": "מנא לן אמר רב נחמן"
+   },
+   "problem": "The topic is a search for scriptural sources (מנא לן) with three alternative answers and further derivations. No line states a halachic ruling or says the halacha follows anything. The bottom line is a copy of the takeaway with 'the halacha follows' put in front.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+   "quote": "The Gemara states: so that the verses do not contradict each other.",
+   "hebrew": {
+    "src": "r",
+    "lines": 60,
+    "quote": "דלא לירמו אהדדי"
+   },
+   "problem": "The Gemara says only למיסבר קראי (line 22). 'So that they do not contradict each other' is Rashi's explanation (entry 60), as every other field of this topic says.",
+   "fix": "(Rashi: so that the verses do not contradict each other.)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 22,
+    "quote": "למיסבר קראי"
+   },
+   "problem": "The page says the question is asked only to explain the verses and says nothing about any practice or later generations. The sentence also runs against the page, which denies the question any practical bearing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7 (helper English must translate that printed line): English of two lines exchanged",
+   "quote": "as I commanded you regarding the meal-offering, about which I told you that I was commanded by the mouth of the Holy One.",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "איידי דנקט הכא"
+   },
+   "problem": "The English of entries 22 and 48 is exchanged. Entry 22 (כי כן צויתי וכו'. איידי דנקט הכא) carries the translation of entry 48, and entry 48 (כאשר צויתי אתכם במנחה שאמרתי לכם בה שמפי הקב\"ה נצטויתי) carries the translation of entry 22.",
+   "fix": "rashi[22].en: \"'ki chen tzuviti' etc. - since [the Gemara] cited here\". rashi[48].en: \"as I commanded you regarding the meal-offering, about which I told you that I was commanded by the mouth of the Holy One.\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "are permitted to a mourner",
+   "hebrew": {
+    "src": "r",
+    "lines": 41,
+    "quote": "אסורין לאונן"
+   },
+   "problem": "Rashi says sacred foods are forbidden (אסורין) to an onen, by a kal vachomer from ma'aser. The English says 'permitted', which reverses it and makes the kal vachomer and the need for 'ki chen tzuviti' senseless.",
+   "fix": "are forbidden to a mourner, by a kal vachomer from the lenient case of ma'aser,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "'Everyone disagrees that Aaron [was dressed] and afterward his sons'",
+   "hebrew": {
+    "src": "r",
+    "lines": 64,
+    "quote": "לא פליגי"
+   },
+   "problem": "The lemma is כולי עלמא לא פליגי: everyone agrees (no one disagrees) that Aaron came first and then his sons. The English says 'Everyone disagrees'.",
+   "fix": "'Everyone agrees [lit. no one disagrees] that Aaron [was dressed] and afterward his sons'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; P7",
+   "doubt": true,
+   "quote": "etc., 'and he dressed him in all the garments,'",
+   "hebrew": {
+    "src": "r",
+    "lines": 62,
+    "quote": "וגמר והלבישו"
+   },
+   "problem": "וגמר והלבישו כל המלבושין reads 'and he finished dressing him in all the garments' (Rashi's own words, not a verse). The English renders וגמר as 'etc.' and puts the rest in quotation marks as if it were a verse. The sense of the line is not changed.",
+   "fix": "in the sequence of dressing the garments, and he finished and dressed him in all the garments, and only afterward ..."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; P7",
+   "doubt": true,
+   "quote": "'Why do I need one of all these' etc. -",
+   "hebrew": {
+    "src": "r",
+    "lines": 37,
+    "quote": "ולמה לי חד מכל הני"
+   },
+   "problem": "The words are Rashi's own question (why is each one of these needed), not a lemma from the Gemara on this page; the English sets it in quotation marks as a lemma and reads 'one of all these' for 'each one of these'. Minor.",
+   "fix": "And why do I need each one of all these? etc. -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 242,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Chapter and verse references in the English shown beside the Gemara (segmentEn) and in Rashi, beyond what the packet itself shows; no Bible text is in the packet.",
+  "requiresUnderstanding id yoma-005a-s02 and the conceptRefs ids: the packet does not show what they resolve to.",
+  "The Tractate references Rashi gives (Shevuot 9b, Menachot 51b) were compared only with Rashi's printed Hebrew."
+ ]
+}

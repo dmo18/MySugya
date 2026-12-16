@@ -1,0 +1,190 @@
+{
+ "reviewId": "mc1-6b-e4",
+ "daf": "6b",
+ "pageReading": "Lines 1-4: end of the challenge carried over from 6a. 'Rather, is it not about their immersion?' - 'No, about their tumah; the latter clause was needed: the bo'el niddah is more stringent in that he defiles mishkav and moshav with a light tumah, to defile foods and liquids.' Rashi (1-13): even ten mattresses; a tamei met defiles only by contact; light tumah = foods and liquids, not people and vessels, learned from the verse. Lines 4-7: ta shema, a baraita taught by Rabbi Chiyya: zav, zavah, metzora, metzoraat, bo'el niddah and tamei met immerse by day; niddah and yoledet at night. Teyuvta. Lines 7-11: the Gemara asks: before separating him from the tumah of his house, separate him from tumat hamet (Rashi 13-17: stop people coming and going lest someone die by him). Rav Tachlifa father of Rav Huna (bar Tachlifa) in the name of Rava: this says tumat hamet is hutra in the tzibbur (Rashi 17-22: 'a man is pushed off, the community is not'; on Yom Kippur all is a communal offering, and his own offering also overrides tumah since its time is fixed). Lines 11-14: Ravina: even if dechuya, tumat hamet is not common, the tumah of his house is common (Rashi 22-26: dechuya = permitted with difficulty, not a full heter; whatever can be sought is sought so it is done in purity). Lines 14-16: itmar: Rav Nachman - hutra in the tzibbur; Rav Sheshet - dechuya. Lines 16-20: where that beit av (Rashi 26-28: the one serving that day) has impure and pure, all agree the pure serve and the impure do not (Rashi: the pure do that day's temidim although they are communal offerings); the dispute is about seeking and bringing pure priests from another beit av. Lines 20-22: Rav Nachman: heter in the tzibbur, we do not seek; Rav Sheshet: dechuya, we seek. Lines 22-23: some say Rav Nachman disagrees even where that beit av has pure and impure and says the impure also serve; the sentence is unfinished. Line 24 and Rashi 29 are the catchwords (דכל / כל). Nothing is decided on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning; P7 (helper English must translate its own printed line)",
+   "quote": "'All' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": 2,
+    "quote": "אינו מטמא אלא מגעו"
+   },
+   "problem": "The English of entries 2 and 29 is exchanged. Entry 2 (a tamei met defiles only by his contact; 'to defile foods and liquids' - not people and vessels) carries the catchword note, and entry 29 (the one-word catchword כל) carries the translation of entry 2.",
+   "fix": "rashi[2].en: \"does not render [anything] impure except through his own direct contact. 'To render food and drink impure' - but not to render a person or vessels impure,\"; rashi[29].en: \"'All' - the printed catchword: the first word of Rashi on the next amud.\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (reversed term)",
+   "quote": "it is only forbidden with difficulty",
+   "hebrew": {
+    "src": "r",
+    "lines": 24,
+    "quote": "בקושי הותרה"
+   },
+   "problem": "Rashi says it was permitted with difficulty (הותרה), not forbidden.",
+   "fix": "it was permitted only with difficulty, not a complete permission, and wherever"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (pure/impure reversed)",
+   "quote": "everyone agrees that the impure ones perform the daily offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "טהורין עבדי תמידים"
+   },
+   "problem": "Rashi says the pure priests (טהורין) perform that day's tamid offerings; the English says the impure ones.",
+   "fix": "day: everyone agrees that the pure ones perform the daily offerings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 13,
+    "quote": "טומאת המת לא שכיחא"
+   },
+   "problem": "Nothing on lines 7-14 says that either explanation became accepted practice; the page leaves Rav Tachlifa's and Ravina's explanations side by side, as the topic's own resolution says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (baraita called Mishnah)",
+   "quote": "Gemara citing Rabbi Chiyya's Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": 4,
+    "quote": "דתני רבי"
+   },
+   "problem": "The text is a baraita taught by Rabbi Chiyya (דתני רבי חייא), not a Mishnah; the rest of the write-up and the English shown call it a baraita.",
+   "fix": "Gemara citing Rabbi Chiyya's baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: no ruling stated on the topic's lines; topic left with two explanations",
+   "quote": "The halacha follows this conclusion: The lack of separation from tumat hamet is read by Rav Tachlifa as showing it is hutra in the tzibbur, while Ravina explains it even if it is dechuya, because tumat hamet is not common and the tumah of his house is.",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "רבינא אמר אפילו"
+   },
+   "problem": "The lines state no halachic ruling; two explanations stand side by side (the resolution says so and the takeaway is typed open_question). A bottom line claiming 'the halacha follows' is not on the page and contradicts the same screen.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / mistranslation that changes the meaning",
+   "quote": "It is heter (forbidden) in the tzibbur",
+   "hebrew": {
+    "src": "g",
+    "lines": 20,
+    "quote": "היתר היא בציבור"
+   },
+   "problem": "Heter means permitted; glossing it as forbidden reverses Rav Nachman's position.",
+   "fix": "It is heter (permitted) in the tzibbur, and we do not seek out pure priests from another beit av."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": 21,
+    "quote": "ורב ששת אמר דחויה היא"
+   },
+   "problem": "The statement 'dechuya, and we seek' is Rav Sheshet's (the step's own label says so); the speaker field names Rav Nachman.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disagree only about seeking from another beit av / The three versions differ.",
+   "hebrew": {
+    "src": "g",
+    "lines": 15,
+    "quote": "אמר הותרה היא בציבור ורב ששת אמר"
+   },
+   "problem": "There are two disputants (Rav Nachman and Rav Sheshet, lines 14-15) and two versions of the dispute (the first, and the 'some say' version from line 22). 'Three' is wrong in both fields; the misconception itself speaks of 'both versions'.",
+   "fix": "resolution: \"In the first version the two disagree only about seeking from another beit av\"; correction: \"The two versions differ.\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice; contradicts the open_question type and the resolution",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 22,
+    "quote": "איכא דאמרי"
+   },
+   "problem": "The amud ends mid sentence with the dispute undecided; nothing on lines 14-24 says anything became accepted practice.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 225,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Whether the English shown for the segments matches Sefaria; it was only compared with the Hebrew and the write-up, and no disagreement was found.",
+  "Rashi's verse references (Leviticus 15; 'a man is pushed aside') were not checked against a Bible text.",
+  "The background-only prerequisiteKnowledge items about 6a were checked only against the five context lines and the previous-amud lines given in the packet."
+ ]
+}
