@@ -2,18 +2,27 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "6a",
+  "daf": "7b",
   "sugyaIds": [
-    "yoma-006a-s01",
-    "yoma-006a-s02",
-    "yoma-006a-s03"
+    "yoma-007b-s01",
+    "yoma-007b-s02"
   ],
-  "firstReviewId": "mc1-6a-c1",
+  "firstReviewId": "mc1-7b-c1",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": true,
-    "rashiTranslationsImmutable": true,
+    "rawSourceImmutable": "Hebrew and English letter for letter; segment placement only (segmentPlacement)",
+    "rashiTranslationsImmutable": "except linkedGemaraLineIds that follow a declared line id rename",
     "certificationRegistryRequired": true
+  },
+  "segmentPlacement": {
+    "authorization": "ownerApprovedSegmentPlacement",
+    "approval": "Owner instruction of 2026-12-16 (project chat, 14:04 and 14:17 UTC): decide without asking whatever does not change the goal or cannot be undone, and keep going. Decided by Claude under that instruction; the printed line was confirmed on a typeset Vilna-layout page (daf-yomi.com page PDF) and agrees with the stored printed line list.",
+    "changes": [
+      "Segment Yoma.7b.2 (R. Yehuda omer) is renumbered from printed line 4 to line 5 and the display break after its first word is removed: line 4 ends with 'divrei Rabbi Shimon' and line 5 opens with this segment"
+    ],
+    "lineIdRenames": {
+      "yoma-007b-l04": "yoma-007b-l05"
+    }
   }
 }
