@@ -50,7 +50,7 @@ How: the page PDFs published by daf-yomi.com (a modern typesetting that keeps th
 
 Result: 581 of 607 lines were found as one row with the same words. The other 26 differ only by what looks like text-extraction noise (a dropped letter, a word next to a colon, bracketed words); in each the neighbouring words show the same line boundary. Four of them (3a line 16, 4a line 31, 7a lines 22 and 23) could not be confirmed either way by program.
 
-This check confirmed the two known wrong line labels: 6a segment Yoma.6a.13 starts on line 31 (labelled 30) and 7b segment Yoma.7b.2 starts on line 5 (labelled 4). Corrected versions of both pages were read by blind reviewers (10 of 10 planted errors caught, four reviews, no S1 or S2). They are not merged: the fix renames a line id, the frozen Rashi pilot cohort names the old id, and the repair scope guard does not let that file follow. Changing the guard is held for the owner.
+This check confirmed the two known wrong line labels: 6a segment Yoma.6a.13 starts on line 31 (labelled 30) and 7b segment Yoma.7b.2 starts on line 5 (labelled 4). Both labels are now corrected and both pages measured again on the corrected text: the owner approved the two guard changes this needed on decision cards on 2026-12-16 (PR 842), 7b was corrected in PR 843 and 6a in PR 845. Each corrected page was read by two blind reviewers who caught 10 of 10 planted errors and reported no S1 or S2.
 
 Not checked: a photograph of the 1880s print. The typeset edition can differ from it.
 

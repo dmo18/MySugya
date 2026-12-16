@@ -3,13 +3,13 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "6a",
- "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
+ "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
  "layerFingerprints": {
-  "writeup": "442810ff4a3d7d2f362b0e4a5e4f97f52b38f27777ac0893863b60cf6c9c102a",
+  "writeup": "37764757642928761b700eccbe7608f60f7cc1cb8fcbe7de371f4a89bc968b91",
   "rashiEn": "ba65de307cc74c2665bda655ea2c65b0e7f9e6604d074b3f8eae5950b0358b6d",
-  "rashiLink": "4726d25dd39ee7d3b45fbb9b589c8cc9ebee0b5d3a7b0ea734bf8313980fc4ef",
-  "segmentEn": "7988fe7001cd7309ca8c8a8ebdb7cfff84e322fc4331e762bb4fdff6315dd4e6",
-  "layout": "3d8064080899a4aefea590802f10f3142197190d8f3e305a34296f6038e97bc6",
+  "rashiLink": "6c2baa3435586935f055de3acf0d48746fc6245110f7f4bd5aff4661e7f5cdc1",
+  "segmentEn": "12215d5ee88c9430678473cac2ac2decb5b3f4fddc19012a4a9ba03ffc389c1f",
+  "layout": "92ce5a371c95040867bf353eb50639b9ed368d2b1e64ce75107b2cbde75cd402",
   "rashiHe": "79b34205db5a6b300e9ea5ac49aabf06f609aefd8a595d6fd7841c39d51e8103"
  },
  "reviews": [
@@ -92,7 +92,7 @@
   {
    "reviewId": "mc1-6a-c3",
    "contextId": "isolated-agent-folder-mc1-6a-c3",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
    "seeds": {
     "planted": 10,
@@ -111,7 +111,7 @@
   {
    "reviewId": "mc1-6a-c4",
    "contextId": "isolated-agent-folder-mc1-6a-c4",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
    "seeds": {
     "planted": 10,
@@ -128,10 +128,48 @@
    }
   },
   {
+   "reviewId": "mc1-6a-c7",
+   "contextId": "isolated-agent-folder-mc1-6a-c7",
+   "role": "confirmation",
+   "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "2282838e50805d90840437fea5f8dddc78e18c8a1fa69b14cc2cdbf7901a1680",
+    "key": "db656b1ce393e4888566b9685f9291d536f14daece1d376eb883e984f493a22c"
+   }
+  },
+  {
+   "reviewId": "mc1-6a-c8",
+   "contextId": "isolated-agent-folder-mc1-6a-c8",
+   "role": "confirmation",
+   "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "0d7fa9b7fdc16f287b86bbfff32c8dcb1dd2a123517622c7a1933b3f8598b7e0",
+    "key": "7f8eac573f2ba2fa24127644c90dba8885aa5d18bdda6492395a1f5e7e53349c"
+   }
+  },
+  {
    "reviewId": "mc1-6a-L3",
    "contextId": "isolated-agent-folder-mc1-6a-L3",
    "role": "ledger",
-   "candidateFingerprint": "45aa5a33d637a93c27dabe66f563d5b803e89bccb806c3f00740777e92f8a870",
+   "candidateFingerprint": "00cbac521d917aaf7ad2204f0422f9ac8146969d19ae1bb15145152c6e1c1b20",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -142,18 +180,18 @@
     "S3": 0
    },
    "evidence": {
-    "ledger": "085d167efb59f69670ac03c2bb672a84d990ed74045e558691bb2d96b0665904"
+    "ledger": "2d2866b2daf4aa172186a73ff898e362e8f331f80184566059bc80ba473628fa"
    },
    "ledgerEntries": 249,
    "ledgerClaims": 613,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "01243e2fface4c925a7500360073a780f57c38484d9885cd2336c861ddde114c",
+ "adjudicationSha256": "9a8233a8af3c20c4a1a32804e21f15435c3ffc043daeb8132f1e5ee242c142bd",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 4
  },
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -162,12 +200,8 @@
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
  "notes": [
-  "Three versions of the page went to reviewers and count toward the stop rule of four: the page as it stood after an earlier independent audit and repair (mc1-6a-c1, mc1-6a-c2); the page as measured earlier on 2026-12-16, with three source links left on their segment's first line (mc1-6a-c5, mc1-6a-c6); and the final page, which moves those three links to the Vilna line their words stand on, lines 8, 31 and 33 (mc1-6a-c3, mc1-6a-c4). The last pair read the final page before it could be merged: the source-link checker refused those lines until PR 834. The packet those two reviewers read equals the packet the page builds now. The earlier record is kept beside the evidence as record-withdrawn-2026-12-16.json.",
-  "A fourth version, which also renumbers segment Sefaria Yoma.6a.13 from printed line 30 to line 31, was read by reviewers mc1-6a-c7 and mc1-6a-c8 (10 of 10 planted errors each, no S1 or S2). It is not merged: it renames line ids, and the stored Rashi data that names the old ids cannot follow without a change to the repair scope guard, which is held for the owner. Those reviews are not counted or kept here. With it the page has used its four versions; no further version may go to reviewers without the owner. The wrong line label therefore remains, as a layout point flagged for the owner.",
-  "Ledger: auditors mc1-6a-L, mc1-6a-L2 and mc1-6a-L3 wrote the ledger of the page as measured earlier on 2026-12-16. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the three source-link entries as repaired."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn ahead of re-measurement: the printed line label of Yoma.6a.13 is being corrected from line 30 to line 31 (owner approved on 2026-12-16), which changes the page."
- }
+  "Four versions of the page went to reviewers, which is the limit of the stop rule: the page as it stood after an earlier independent audit and repair (mc1-6a-c1, mc1-6a-c2); the page as first measured on 2026-12-16 (mc1-6a-c5, mc1-6a-c6); the page with three source links moved to the Vilna line their words stand on, lines 8, 31 and 33 (mc1-6a-c3, mc1-6a-c4), which was measured and merged earlier the same day; and the final page (mc1-6a-c7, mc1-6a-c8), which also renumbers segment Sefaria Yoma.6a.13 from printed line 30 to line 31 and removes the display break after its first word. The packet the last two reviewers read equals the packet the page builds now. No further version of this page may go to reviewers without the owner.",
+  "The label correction renames two line ids. The owner approved it and the two guard changes it needed on decision cards on 2026-12-16 (PR 842). The printed line was confirmed on a typeset Vilna-layout page and agrees with the stored printed line list. The two earlier records are kept beside the evidence as withdrawn copies.",
+  "Ledger: auditors mc1-6a-L, mc1-6a-L2 and mc1-6a-L3 wrote the ledger of the page as first measured on 2026-12-16. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the three source-link entries as repaired."
+ ]
 }
