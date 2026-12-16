@@ -16556,7 +16556,7 @@ const DAF_CONTENT = {
               {
                 sourceType: "gemara",
                 lineId: "yoma-007b-l13",
-                vilnaLine: 14,
+                vilnaLine: 15,
                 note: "Rather, it always effects acceptance"
               }
             ]
