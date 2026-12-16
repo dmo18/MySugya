@@ -91,5 +91,9 @@
  "notes": [
   "This record replaces the one withdrawn on 2026-12-11. That record was withdrawn because the seed keys of the reviews it counted as final could not be bound to the committed page. The page itself has not changed since. On 2026-12-16 two new blind reviewers (mc1-6b-e1, mc1-6b-e2) each read a freshly seeded packet built from the committed page, and only these two are counted here. The earlier reviews (mc1-6b-d1, mc1-6b-d2, mc1-6b-c1, mc1-6b-c2, mc1-6b-recheck, mc1-6b-c3, mc1-6b-c4, mc1-6b-recheck2) are not counted and are not listed as reviews; their findings and key files stay in the evidence folder as history, and the repairs they led to are listed above.",
   "The claim ledger (mc1-6b-ledger2) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn ahead of re-measurement: Rashi words on this page are being corrected to match the Vilna print (owner approved on 2026-12-16), which changes the page."
+ }
 }

@@ -89,13 +89,13 @@ The Rashi Hebrew the app shows comes from the stored printed line list. On these
 | 4a line 49 | היה ששה ימים | היו ששה ימים | grammar only |
 | 5a line 4 | לא כיפר נמי (שלא קיים) | לא כיפר כמי (שלא קיים) | "also" against "like one who"; the helper English follows the stored word |
 | 5b line 56 | וי"ו מוסיף | מוי"ו מוסיף | none for the reader |
-| 5b line 62 | בגדים וגו' והלבישו | בגדים וגמר והלבישו | "etc." against "and finished"; the helper English says "etc." |
+| 5b line 62 | בגדים וגו' והלבישו | בגדים וגמר והלבישו | none: וגמר is "etc." written out, and the helper English says "etc." |
 | 6b line 11 | דמשכבה | דמשכבו | "her bedding" against "his bedding"; the helper English already says "his" |
 | 9b line 7 | חורבא | חורבה | spelling |
 
 Four more are spelling only and were not read on the photograph: 2b line 2 (ציבור / צבור), 5b line 57 (שנצטווה / שנצטוה), 6a line 38 (יבא / יבוא), 6a line 43 (לבוא / לבא).
 
-Sefaria's Rashi has the stored reading at 5a, 6b and 9b, so the existing witness gate (which compares with Sefaria) could not see these. None of them is corrected here: the Rashi Hebrew is protected source text, each page has a measured record that a change would make stale, and 5b has used its four review versions. They are logged for the owner's decision.
+Sefaria's Rashi has the stored reading at 5a, 6b and 9b, so the existing witness gate (which compares with Sefaria) could not see these. None of them is corrected here: the Rashi Hebrew is protected source text, each page has a measured record that a change would make stale, and 5b has used its four review versions. They are logged for the owner's decision. The owner approved correcting all six on a decision card on 2026-12-16 ("Fix all six now"), including a fifth review round for 5b and recording them as known differences from Sefaria. The five measured records are withdrawn until each page is measured again.
 
 Tosafot (shown as a text-only column): seven places where the stored line and the typeset page differ by a letter or a word were found and not read on the photograph: 5a line 16 (ונתה / ונתת), 5a line 53 (ביה / ב), 5b line 45, 6b line 56 (דוהזב / דהזב), 8a line 38 (לשנויא / לשנויי), 8a line 44 (פלוגתא / פלוגתיה), 8a line 58 (אזנך / אזניך).
 
