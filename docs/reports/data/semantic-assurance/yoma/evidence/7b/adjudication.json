@@ -6,7 +6,7 @@
    "F11": {
     "verdict": "CONFIRMED",
     "severity": "S3",
-    "reason": "The words 'ela tamid meratzeh hu' stand on Vilna line 15 and the link gives line 14, a line inside the named segment (lines 13 to 15). The repository's source-link checker does not accept line 15 for this segment, because the next segment starts on that line, so the link cannot be made exact without a tooling change. The app opens the named segment, so the learner lands on the right text. Ruled S3 under P2 as extended in this pull request (any line inside the named segment). Logged, with the tooling limit flagged for the owner."
+    "reason": "Confirmed against the earlier version this reviewer read: the link gave a line of the named segment other than the one the words stand on. Repaired on the final page: the link now gives the exact Vilna line, which the source-link checker accepts since PR 834."
    },
    "F12": {
     "verdict": "CONFIRMED",
@@ -21,16 +21,45 @@
    "F14": {
     "verdict": "CONFIRMED",
     "severity": "S3",
-    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+    "reason": "Layout layer, flagged for the owner: the segment is labelled printed line 4 and starts on line 5. A corrected version was reviewed but is held, because the line id rename needs a change to the repair scope guard. Logged, not repaired on this page."
    }
   },
   "mc1-7b-c2": {
    "F10": {
     "verdict": "CONFIRMED",
     "severity": "S3",
-    "reason": "The words 'ela tamid meratzeh hu' stand on Vilna line 15 and the link gives line 14, a line inside the named segment (lines 13 to 15). The repository's source-link checker does not accept line 15 for this segment, because the next segment starts on that line, so the link cannot be made exact without a tooling change. The app opens the named segment, so the learner lands on the right text. Ruled S3 under P2 as extended in this pull request (any line inside the named segment). Logged, with the tooling limit flagged for the owner."
+    "reason": "Confirmed against the earlier version this reviewer read: the link gave a line of the named segment other than the one the words stand on. Repaired on the final page: the link now gives the exact Vilna line, which the source-link checker accepts since PR 834."
    },
    "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Layout layer, flagged for the owner: the segment is labelled printed line 4 and starts on line 5. A corrected version was reviewed but is held, because the line id rename needs a change to the repair scope guard. Logged, not repaired on this page."
+   }
+  },
+  "mc1-7b-c3": {
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   }
+  },
+  "mc1-7b-c4": {
+   "F4": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
+   },
+   "F10": {
     "verdict": "CONFIRMED",
     "severity": "S3",
     "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."

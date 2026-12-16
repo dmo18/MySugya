@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-7b-c3",
+ "daf": "7b",
+ "pageReading": "Lines 1-2: the last words of the baraita brought as an objection at the end of 7a: so the tzitz bears only the sin of tumah, which was permitted out of its general prohibition in the community; the Gemara: this is difficult for Rav Sheshet. Lines 2-3: answer, it is a dispute of tannaim (tannai hi), for it was taught. Lines 3-4: R. Shimon - the tzitz effects acceptance whether or not it is on his forehead. Lines 4-6: R. Yehuda - while it is still on his forehead it effects acceptance, otherwise not. Lines 6-8: R. Shimon to him - the Kohen Gadol on Yom Kippur proves it, the tzitz is not on his forehead and it effects acceptance (Rashi 8-10: during the inner service of the day, since he does not enter inside in the golden garments). Lines 8-10: R. Yehuda to him - leave the Kohen Gadol on Yom Kippur, for tumah was permitted to him in the community (Rashi 10-12: it is all a communal offering and needs no appeasement by the tzitz). Lines 10-11: the Gemara infers that R. Shimon holds tumah is overridden (dchuya) in the community (Rashi 12-13: and the tzitz appeases for it, and this is the tannaim dispute). Lines 11-13: Abaye - with a broken tzitz all agree it does not effect acceptance; they differ when it hangs on a peg (Rashi 15: yated); R. Yehuda holds 'on the forehead ... and he shall bear', R. Shimon holds 'always for acceptance before the Lord'. Lines 14-15: what is 'always'? Not always on his forehead - he must go to the privy and sleep; rather, it always effects acceptance. Lines 15-17: and for R. Yehuda too 'always' is written? That 'always' means he must not take his mind off it, as Rabba bar Rav Huna said: a person is obligated to touch his tefillin every hour, a fortiori from the tzitz. Line 18: 'u'mah', the catchword / start of the a fortiori, which is left unfinished on this amud. No ruling is given anywhere on the page. Rashi 1-5 explain the opening words (ha = 'it follows'; the leniency; so it is a permission in the community); 6-7 'whether it is on his forehead' = the Kohen Gadol's, when tumah befell the offering; 16-17 complete the verse Exodus 28; 18 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "Rav Huna says: when the tzitz is broken, everyone agrees it does not effect acceptance",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "אמר אביי בנשבר הציץ"
+   },
+   "problem": "Two names are exchanged through the whole topic. The speaker who localizes the dispute (broken tzitz agreed, peg disputed) is Abaye (line 11), not Rav Huna; and the tefillin teaching is by Rabba bar Rav Huna (lines 16-17: כדרבה בר רב הונא דאמר רבה בר רב הונא), not 'Rabba bar Abaye'. The summary, the tags and the source-link notes on the same screen say Abaye and Rabba bar Rav Huna.",
+   "fix": "Replace 'Rav Huna' with 'Abaye' and 'Rabba bar Abaye' with 'Rabba bar Rav Huna' in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": 16,
+    "quote": "ההוא תמיד שלא יסיח דעתו ממנו"
+   },
+   "problem": "The answer for R. Yehuda ('that always means he must not divert his attention') is the anonymous Gemara's reply to its own challenge (line 15: ולרבי יהודה נמי הא כתיב תמיד), not a statement of Abaye. Abaye's statement ends with the two verses.",
+   "fix": "speaker: \"Gemara (citing Rabba bar Rav Huna)\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / wrong ruling",
+   "quote": "A person is exempt to touch his tefillin every hour",
+   "hebrew": {
+    "src": "g",
+    "lines": 17,
+    "quote": "חייב אדם למשמש בתפיליו"
+   },
+   "problem": "The Hebrew says a person is obligated (חייב) to touch his tefillin every hour; the answer says exempt, the opposite. It also contradicts argumentFlow[4].text on the same screen.",
+   "fix": "A person is obligated to touch his tefillin every hour, a fortiori from the tzitz."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "End of the 7a Mishnah is difficult for Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": 1,
+    "quote": "אינו נושא אלא עון טומאה"
+   },
+   "problem": "The text that ends on lines 1-2 is the end of a baraita brought as an objection on 7a (מיתיבי; Rashi entry 4: קתני מיהא), not a Mishnah. The step's own text and the summary call it a baraita.",
+   "fix": "End of the 7a baraita is difficult for Rav Sheshet"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three disagree about more than the forehead",
+   "hebrew": {
+    "src": "g",
+    "lines": 4,
+    "quote": "דברי רבי שמעון"
+   },
+   "problem": "The baraita has two disputants only, R. Shimon (line 4) and R. Yehuda (line 5). There is no third party to the exchange.",
+   "fix": "So the exchange reveals that the two disagree about more than the forehead",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "סבר טומאה דחויה"
+   },
+   "problem": "Nothing on the page says anything about accepted practice or later generations; the topic ends with an inference about R. Shimon's view and decides nothing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": 10,
+    "quote": "סבר טומאה דחויה"
+   },
+   "problem": "The topic's lines state no ruling: they record a tannaitic dispute and an inference about R. Shimon's view. Saying the halacha follows it presents an undecided dispute as decided; under P3 the field must be empty.",
+   "fix": "finalRuling: \"\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English exchanged between two lines",
+   "quote": "'By inference, R. Shimon holds it is [only] overridden' -",
+   "hebrew": {
+    "src": "r",
+    "lines": 3,
+    "quote": "שהותרה לצבור מכלל איסור שביחיד"
+   },
+   "problem": "The English of entries 3 and 12 is exchanged. Entry 3's Hebrew (בה קל אחר שהותרה לצבור מכלל איסור שביחיד הלכך שדי ביה) says 'a related leniency in it: it was permitted for the community out of the individual's prohibition, therefore we apply to it'; that English stands under entry 12. Entry 12's Hebrew (ציץ: מכלל דר\"ש סבר דחויה היא. וציץ) is the lemma 'By inference R. Shimon holds it is overridden'; that English stands under entry 3.",
+   "fix": "rashi[3].en: \"another leniency in it: it was permitted for the community, out of the prohibition that applies to the individual; therefore we apply to it\"; rashi[12].en: \"[by] the tzitz. 'By inference, R. Shimon holds it is overridden' - and the tzitz\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 Rashi English exchanged between two lines",
+   "quote": "this is an independent point [Abaye makes] in order to clarify",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "אלמא היתר היא בצבור"
+   },
+   "problem": "The English of entries 5 and 14 is exchanged. Entry 5's Hebrew (בצבור אלמא היתר היא בצבור) says 'for the community - so it is a permission for the community'; entry 14's Hebrew (אביי כו'. מילתא באפי נפשיה היא) says 'Abaye etc. - it is a statement on its own'.",
+   "fix": "rashi[5].en: \"for the community - which shows it is a full permission for the community.\"; rashi[14].en: \"'Abaye' etc. - this is an independent statement,\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7 wrong",
+   "quote": "since the whole [service] is a individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": 11,
+    "quote": "שכולו קרבן צבור"
+   },
+   "problem": "Rashi says it is entirely a communal offering (קרבן צבור); the English says individual offering, the opposite, and contradicts the write-up's own account of this Rashi.",
+   "fix": "since it is entirely a communal offering, and does not need the appeasement of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 unbracketed clarifying word",
+   "quote": "meaning a wooden peg",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "בסיכתא. יתד"
+   },
+   "problem": "Rashi's gloss is the single word יתד (peg); 'wooden' is an unbracketed addition. Harmless.",
+   "fix": "'On a peg' - a peg [where the tzitz hangs when removed]."
+  },
+  {
+   "id": "F12",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 last words at head of next topic's first line",
+   "quote": "\"endVilnaLine\": 10",
+   "hebrew": {
+    "src": "g",
+    "lines": 11,
+    "quote": "היא בציבור"
+   },
+   "problem": "The last two words of the inference (היא בציבור) stand at the head of line 11, which the range of topic 1 does not declare. Segment l08 begins inside the range, so under P11 this is a coordinate point only.",
+   "fix": "Optionally declare endVilnaLine 11 as a shared line."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "The Hebrew letters themselves against a printed Vilna (not possible from the packet).",
+  "Whether the related-sugya ids for 7a and 8a exist and what those amudim contain beyond the context lines given.",
+  "segmentEn (Sefaria English) was read against the Hebrew and nothing was filed; its editorial additions (for example the reason the tzitz is removed in the privy) were not judged.",
+  "Layout: line breaks inside segments were compared only with the vilnaLines in the packet."
+ ]
+}

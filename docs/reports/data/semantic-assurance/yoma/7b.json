@@ -3,9 +3,9 @@
  "standardVersion": "1.1",
  "module": "yoma",
  "daf": "7b",
- "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+ "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
  "layerFingerprints": {
-  "writeup": "893ceb3bd8c9146482eda4030efe2820217a9fec7775dd325cd50886bcf63edc",
+  "writeup": "607bb1b4858718b27a503a2ecb1ddf17c980aa3963e98e3d0654edae149e9e3c",
   "rashiEn": "e8ef00fec17b843677c2553837ffd11ee16287b0d5378bd5604062eae6854a17",
   "rashiLink": "9742d2069c6b8bda167a421d1c1687ec93570ddec4fcd14c6f1a9da5d2e18380",
   "segmentEn": "4d1cc46f08fb2dfca63f4ee734e2962a958d4752202ad99ea3fe0a964caed944",
@@ -16,7 +16,7 @@
   {
    "reviewId": "mc1-7b-c1",
    "contextId": "isolated-agent-folder-mc1-7b-c1",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
    "seeds": {
     "planted": 10,
@@ -35,7 +35,7 @@
   {
    "reviewId": "mc1-7b-c2",
    "contextId": "isolated-agent-folder-mc1-7b-c2",
-   "role": "confirmation",
+   "role": "discovery",
    "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
    "seeds": {
     "planted": 10,
@@ -52,13 +52,13 @@
    }
   },
   {
-   "reviewId": "mc1-7b-L",
-   "contextId": "isolated-agent-folder-mc1-7b-L",
-   "role": "ledger",
-   "candidateFingerprint": "6e84a518663ee1cdd20c092effee6079f215fd2f5e1007a6766fb91bedfd7e7f",
+   "reviewId": "mc1-7b-c3",
+   "contextId": "isolated-agent-folder-mc1-7b-c3",
+   "role": "confirmation",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
    "seeds": {
-    "planted": 0,
-    "caught": 0
+    "planted": 10,
+    "caught": 10
    },
    "confirmed": {
     "S1": 0,
@@ -66,18 +66,56 @@
     "S3": 2
    },
    "evidence": {
-    "ledger": "2ada5ae5cbe3cceccfa44d4a08f98591956f9b34bc6d7c197451d9541db88fe5"
+    "findings": "8f9701a5ffaf0f0e4d7a118bd3c895cbd2b3260697ef842e4f76f1f7c17ce4ad",
+    "key": "a0eae0fe92bd481bd4026e5ba27621600433c54e689a60936ac6c9eb846b6606"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-c4",
+   "contextId": "isolated-agent-folder-mc1-7b-c4",
+   "role": "confirmation",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "d9e875e184bf6ee39b59bcda6abaccf27bfa36cdb43e1b49c7b7051bc3bc80d1",
+    "key": "45f9fc50bf1e154ac89ea8ae9d133726e71ae8eeec745c31aac5983e3d3b9397"
+   }
+  },
+  {
+   "reviewId": "mc1-7b-L",
+   "contextId": "isolated-agent-folder-mc1-7b-L",
+   "role": "ledger",
+   "candidateFingerprint": "fbd682e208407606f6e756c6f7df6a12f51ef36796f8c1eeadabf808a569ba3f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "4094a68133e1ce418b04809b2fbfc487967ab310a2ef62300e0648ee455b9b03"
    },
    "ledgerEntries": 128,
    "ledgerClaims": 376,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "1b23e5eeea97a1ad3202595b97cae8708e0fb0ceb596eab20be7fbb3839948c3",
+ "adjudicationSha256": "9a6965a70ef1fd5b3a0dcdb628d2e325c1af29063426ee1b39319a2f7f1082cd",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 9
+  "S3": 6
  },
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -86,12 +124,8 @@
   "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
  ],
  "notes": [
-  "The page was reviewed after one Rashi helper English line had a verse number cut back to the chapter the print gives; the write-up was not changed.",
-  "Both reviewers reported one source link (topic 2, step 3) that gives Vilna line 14 where the words stand on line 15, and rated it S2. The lead ruled it S3 under P2, extended in this pull request, because the line is inside the named segment and the source-link checker refuses line 15 for that segment. A repair to line 15 was prepared and reviewed clean by two further reviewers (mc1-7b-c3, mc1-7b-c4, 10 of 10 planted errors each), but it failed that checker in CI and was not merged; those two reviews are not counted here. The owner may prefer the checker to be changed so the link can be exact.",
-  "No discovery round was needed beyond these two reviews: neither confirmed an S1 or S2 after the lead's ruling, so the page was not changed."
- ],
- "withdrawn": {
-  "date": "2026-12-16",
-  "reason": "Withdrawn because the page is being measured again: one source link moves to its exact printed line (the checker accepts it since PR 834) and one segment that was labelled a printed line too early is renumbered. The earlier measurement described the page before those changes; the new record follows the content change."
- }
+  "Two versions of the page went to reviewers, within the stop rule of four: the page as measured earlier on 2026-12-16 (mc1-7b-c1, mc1-7b-c2), and the final page, which moves one source link from Vilna line 14 to line 15 where the words stand (mc1-7b-c3, mc1-7b-c4). The second pair read the final page before it could be merged: the source-link checker refused line 15 until PR 834, so the page was first measured with the link on line 14. The packet those two reviewers read equals the packet the page builds now. The earlier record is kept beside the evidence as record-withdrawn-2026-12-16.json.",
+  "A third version, which also renumbers the segment that opens 'R. Yehuda omer' from printed line 4 to line 5, was read by reviewers mc1-7b-c6 and mc1-7b-c7 (10 of 10 planted errors each, no S1 or S2) and by mc1-7b-c5, whose paths the scorer could not match (3 of 10) and who was replaced. That version is not merged: it renames a line id, and the stored Rashi pilot cohort that names the old id cannot follow without a change to the repair scope guard, which is held for the owner. Those reviews are not counted or kept here. The wrong line label therefore remains, as a layout point flagged for the owner.",
+  "Ledger: auditor mc1-7b-L wrote the ledger of the page as first measured. No field text changed since, so every entry was carried over by program and the program check was run on the final page; the lead marked the one source-link entry as repaired."
+ ]
 }

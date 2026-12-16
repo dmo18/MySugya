@@ -128,5 +128,9 @@
   "Compared with the first version the final page fixes three Rashi helper English lines (two verse numbers cut back to the chapter the print gives, one added word removed), rewords six fields that said 'the answer' continues on 6b, and extends the line ranges of topics 1 and 2 to the shared line where their words end. The three source links still give their segment's first line and are logged as S3 under P2.",
   "Segment yoma-006a-l30 is labelled as starting on Vilna line 30 although its words stand on line 31. This is the layout layer, flagged for the owner and not changed here; the content lint reports it and the record does not count it.",
   "Ledger: auditor mc1-6a-L wrote the ledger of the first version; auditor mc1-6a-L2 wrote the entries of the six reworded fields; auditor mc1-6a-L3 wrote the three source-link entries and refilled the stale-content sweep of all three topics for the final page. Entries whose field text did not change were carried over by program, and the program check was run on the final page."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-16",
+  "reason": "Withdrawn because the page is being measured again: three source links move to the printed line their words stand on, which the source-link checker accepts since PR 834. The earlier measurement described the page before that change; the new record follows the content change."
+ }
 }
