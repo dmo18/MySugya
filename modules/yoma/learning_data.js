@@ -36591,7 +36591,7 @@ const DAF_CONTENT = {
         daf: "15b",
         vilnaLine: 9,
         he: "במסכת מדות (פ\"ג משנה א') היסוד",
-        en: "in tractate Middot (3:1): the base",
+        en: "in tractate Middot [3:1]: the base",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
