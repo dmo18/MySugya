@@ -1,0 +1,5138 @@
+{
+ "module": "yoma",
+ "daf": "13b",
+ "candidateFingerprint": "adb14cba2e99b00e6ffe0240fc2ef6b5f4d20d7ccc5e3391f5a60406b06b180e",
+ "topics": [
+  {
+   "sugyaId": "yoma-13b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 19
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the original page's known errors against lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every named speaker (Rav Asi, Ravina, Rava, Abaye, Rabbi Yehuda, Rabbi Yosei) in lines 1-19: nothing found."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked whether two fields name different speakers for the same move in lines 1-19: nothing found."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked hint, takeaway, quiz and misconception conclusions against lines 1-19: nothing found."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether any field presents the open parts of lines 1-19 as settled: nothing found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked whether any field states what 14a concludes; only the cut-off at line 29 is shown, in lines 1-19: nothing found."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each authored claim against the Hebrew and Rashi of lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked quiz questions and answers against lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling is empty and the topic in lines 1-19 states no ruling: nothing found."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked the page summary clause for lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learning fields against lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both misconceptions against lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked relatedSugyot entry against the topic of lines 1-19: nothing found."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable items against lines 1-19: nothing found."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked sourceRefs lineId, vilnaLine and note against lines 1-19: nothing found."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked sourceRefs, Rashi links and quotes stay inside lines 1-19: nothing found."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Levirate marriage: when a man dies childless, his brother marries the widow (or performs chalitza). On this page, objections from levirate law test the reading of 'his house'.",
+     "claims": [
+      {
+       "claim": "Levirate marriage concerns the yevamot, the widows of a brother, as the page uses it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "on this page levirate objections test the reading of his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "אלא מעתה שתי יבמות"
+       }
+      },
+      {
+       "claim": "the levirate verses 'yevimto yevimto' are the answer text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "יִבּוּם",
+     "claims": [
+      {
+       "claim": "the term is the root of the word yevamot on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "yibum",
+     "claims": [
+      {
+       "claim": "yibum is the levirate marriage of the yevamot named in the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "לא יתייבמו יבמתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A betrothed woman (after kiddushin, before he has brought her into his home). The Gemara asks whether she undergoes levirate marriage; 'hachutza' includes her.",
+     "claims": [
+      {
+       "claim": "a betrothed woman is one he has not yet brought in",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "the Gemara asks whether the betrothed woman undergoes levirate marriage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "hachutza includes her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אֲרוּסָה",
+     "claims": [
+      {
+       "claim": "the term arusah appears in the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "arusah",
+     "claims": [
+      {
+       "claim": "arusah is the transliteration of ארוסה in the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "An acute mourner, on the day a close relative has died. The baraita here says a High Priest offers sacrifices as an onen but does not eat; Rashi: the Torah permits his service, and sacred food is forbidden to an onen.",
+     "claims": [
+      {
+       "claim": "a relative of his has died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "ושמע שמת לו מת"
+       }
+      },
+      {
+       "claim": "the baraita says the High Priest offers as an onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rashi: the Torah permits the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7
+        ],
+        "quote": "דרחמנא שרייה דכתיב"
+       }
+      },
+      {
+       "claim": "Rashi: sacred food is forbidden to an onen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16
+        ],
+        "quote": "וקדשים אסורין לאונן קל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אוֹנֵן",
+     "claims": [
+      {
+       "claim": "the word onen in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "onen",
+     "claims": [
+      {
+       "claim": "onen transliterates אונן of the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "'The whole day': Rabbi Yehuda's words in the baraita on the onen High Priest. Their meaning is debated on this page and the discussion continues on 14a.",
+     "claims": [
+      {
+       "claim": "kol hayom is Rabbi Yehuda's statement in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "its meaning is debated: Rava answers and Abaye objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "מאי כל היום אמר רבא לא נצרכה"
+       }
+      },
+      {
+       "claim": "a new explanation begins at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "כָּל הַיּוֹם",
+     "claims": [
+      {
+       "claim": "the phrase is Rabbi Yehuda's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "אומר כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "kol hayom",
+     "claims": [
+      {
+       "claim": "kol hayom transliterates the phrase in the baraita and Rava's question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "מאי כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The page opens by finishing the 13a objection: the formula 'on condition your counterpart does not die' could leave the High Priest retroactively married to two wives. Two further formulas are tried and refuted: a get 'on condition your counterpart dies' (he could be left with no wife), and a pair of gets, one 'on condition your counterpart does not die' and one 'on condition you do not enter the synagogue' (both could take effect, leaving him with no wife). The last formula pairs 'on condition your counterpart does not die' with 'on condition that I enter the synagogue': if one wife dies the other remains, and if he sees the second wife about to die he enters the synagogue first, making her get valid retroactively. Rav Asi (or Rav Avira) and Ravina (or Rav Sherevya) object to the reasoning that 'his house' means one wife and not a betrothed one: then two yevamot of one man, and a betrothed woman, should not undergo levirate marriage. Each is answered from a word in the levirate verses ('yevimto yevimto'; 'hachutza'). A new baraita follows: a High Priest offers sacrifices as an onen (acute mourner) but does not eat; Rabbi Yehuda says 'the whole day.' Rava first explains this as bringing him from his house (Rashi: a mitzva, to ease his distress). Abaye objects from Rabbi Yehuda's ruling that a priest who hears of a death mid-service leaves. Rava begins a new explanation that is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the page finishes the 13a objection: counterpart may die and he served retroactively with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1
+        ],
+        "quote": "למפרע דגיטא דהא לאו גיטא הוא"
+       }
+      },
+      {
+       "claim": "two houses in the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2
+        ],
+        "quote": "ליה עבודה בשני בתים"
+       }
+      },
+      {
+       "claim": "formula that the counterpart dies leaves him without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "זה גיטיך על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "he remains without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      },
+      {
+       "claim": "pair of gets: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "לחדא אמר לה הרי זה גיטיך על מנת שלא"
+       }
+      },
+      {
+       "claim": "you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "על מנת שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "both gets are valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "והוה ליה גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "last formula: I enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if one dies the other remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      },
+      {
+       "claim": "he enters the synagogue first, making the get valid retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת ומשוי לגיטא"
+       }
+      },
+      {
+       "claim": "Rav Asi or Rav Avira objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20
+        ],
+        "quote": "מתקיף לה רב אסי ואיתימא רב"
+       }
+      },
+      {
+       "claim": "Ravina or Rav Sherevya objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "מתקיף לה רבינא ואיתימא רב"
+       }
+      },
+      {
+       "claim": "his house does not include two (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "a woman he has not brought in is not his house (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "two yevamot of one man",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "answer from yevimto yevimto",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "answer from hachutza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      },
+      {
+       "claim": "new baraita: High Priest offers as onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda says the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "Rava: needed only to bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: a mitzva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19
+        ],
+        "quote": "להביאו מתוך ביתו. מצוה הוא"
+       }
+      },
+      {
+       "claim": "Rashi: to ease his distress",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21
+        ],
+        "quote": "לפכח צערו"
+       }
+      },
+      {
+       "claim": "Abaye objects from Rabbi Yehuda's ruling that a priest who hears of a death leaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "Rava begins a new explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      },
+      {
+       "claim": "cut off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Formula refuted: a get 'on condition your counterpart dies'",
+     "claims": [
+      {
+       "claim": "get on condition the counterpart dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "זה גיטיך על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "the formula is refuted by remaining without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Formula 'on condition your counterpart dies' and its refutation",
+     "claims": [
+      {
+       "claim": "formula that the counterpart dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "its refutation: perhaps she dies and the get is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4
+        ],
+        "quote": "מייתא חברתה והוה ליה גיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara raises the perhaps-objection in its own voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4
+        ],
+        "quote": "מייתא חברתה והוה ליה גיטא דהא גיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "After finishing the 13a objection (the counterpart may die mid-service, so he served retroactively with two houses), the Gemara proposes that he tell her: 'This is your get on condition your counterpart dies.' It objects: perhaps the counterpart dies, this get becomes a valid get, and he is left without a house.",
+     "claims": [
+      {
+       "claim": "finishing the 13a objection: retroactively not a get",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1
+        ],
+        "quote": "דהא לאו גיטא הוא ועביד"
+       }
+      },
+      {
+       "claim": "served with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2
+        ],
+        "quote": "ליה עבודה בשני בתים"
+       }
+      },
+      {
+       "claim": "the Gemara proposes the formula the counterpart dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "זה גיטיך על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "perhaps the counterpart dies and the get is valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4
+        ],
+        "quote": "מייתא חברתה והוה ליה גיטא"
+       }
+      },
+      {
+       "claim": "he is left without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proposal fits because the lines put forward a new wording, 'on condition your counterpart dies', as a way out before the Gemara refutes it."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Formula refuted: 'counterpart does not die' / 'you do not enter the synagogue'",
+     "claims": [
+      {
+       "claim": "one get on condition the counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "לחדא אמר לה הרי זה גיטיך על מנת שלא"
+       }
+      },
+      {
+       "claim": "the other on condition you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "שלא תכנסי לבית הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Second, rejected (paired) formula",
+     "claims": [
+      {
+       "claim": "the paired formula is rejected because neither event may happen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "לא מייתא חברתה ולא עיילא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara objects with perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "ודילמא לא מייתא חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "He divorces both: to one, 'This is your get on condition your counterpart does not die'; to the other, 'This is your get on condition you do not enter the synagogue' (Rashi: on Yom Kippur). The Gemara objects: perhaps the counterpart does not die and she does not enter the synagogue; then both gets are valid and he is left without a house.",
+     "claims": [
+      {
+       "claim": "he divorces both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "דמגרש להו לתרוייהו"
+       }
+      },
+      {
+       "claim": "to one: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "לחדא אמר לה הרי זה גיטיך על מנת שלא"
+       }
+      },
+      {
+       "claim": "to the other: you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "גיטיך על מנת שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "Rashi: on Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "ביום הכפורים"
+       }
+      },
+      {
+       "claim": "perhaps neither happens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "ודילמא לא מייתא חברתה ולא עיילא"
+       }
+      },
+      {
+       "claim": "both gets are valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "he is left without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proposal fits because lines 5-11 offer a second wording, a pair of conditional gets, that the Gemara then objects to."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Last formula: one get depends on his entering the synagogue",
+     "claims": [
+      {
+       "claim": "one get depends on his entering the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "the last formula works because he can enter in time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת ומשוי לגיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The working formula and its retroactivity explanation",
+     "claims": [
+      {
+       "claim": "the working formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "the retroactivity explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks and answers in its own voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16
+        ],
+        "quote": "למימר דילמא מייתא חברתה בפלגא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "To Wife 1: 'This is your get on condition your counterpart does not die.' To Wife 2: 'This is your get on condition that I enter the synagogue.' If this one dies, that one remains; if that one dies, this one remains (so if Wife 2 dies, Wife 1's condition fails and she remains his wife). The Gemara asks: perhaps her counterpart dies mid-service and he served retroactively with two houses? It answers: if he sees that she is about to die, he enters the synagogue first and makes her get valid retroactively.",
+     "claims": [
+      {
+       "claim": "to Wife 1: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12
+        ],
+        "quote": "זה גיטיך על מנת שלא תמות חברתיך"
+       }
+      },
+      {
+       "claim": "to Wife 2: that I enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if this one dies that one remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      },
+      {
+       "claim": "and the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15
+        ],
+        "quote": "הא ואי מייתא הא קיימא הא"
+       }
+      },
+      {
+       "claim": "if Wife 2 dies Wife 1's condition (counterpart does not die) fails so she remains his wife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12
+        ],
+        "quote": "על מנת שלא תמות חברתיך"
+       }
+      },
+      {
+       "claim": "perhaps the counterpart dies mid-service and he served retroactively with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17
+        ],
+        "quote": "עבודה ועבד ליה עבודה למפרע בשני"
+       }
+      },
+      {
+       "claim": "answer: if he sees she is about to die he enters first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      },
+      {
+       "claim": "making her get valid retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "ומשוי לגיטא דהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "solution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Solution fits because these lines give the formula that the Gemara's perhaps-question is met with, and the answer stands at line 18-19."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.1",
+     "claims": [
+      {
+       "claim": "segment 13b.1 holds the end of the 13a objection and the counterpart-dies formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "על מנת שתמות חברתיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.2",
+     "claims": [
+      {
+       "claim": "segment 13b.2 holds the paired formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "דמגרש להו לתרוייהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.3",
+     "claims": [
+      {
+       "claim": "segment 13b.3 holds the last formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits because the lines chain three conditional-get formulas and a retroactivity argument, each tested with perhaps, over eleven printed lines."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why do the earlier formulas fail, and how does the last formula use the High Priest's own entry into the synagogue to keep him from having two wives or none?",
+     "claims": [
+      {
+       "claim": "earlier formulas fail: both gets valid, no wife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "the last formula uses his own entry into the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "so as not to have two wives",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17
+        ],
+        "quote": "עבודה ועבד ליה עבודה למפרע בשני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "After the 13a formula is refuted, two more formulas fail; the last one makes the second wife's get depend on the High Priest's own entry into the synagogue, so that if one wife dies the other remains.",
+     "claims": [
+      {
+       "claim": "after the 13a formula, a get on condition the counterpart dies is refuted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "the pair is refuted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "לא מייתא חברתה ולא עיילא"
+       }
+      },
+      {
+       "claim": "the last makes the second get depend on his entry into the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if one wife dies the other remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The last formula: one get depends on the High Priest entering the synagogue",
+     "claims": [
+      {
+       "claim": "the last formula depends on the High Priest entering the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "one get depends on his act",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Lines 1-2 finish the 13a objection: with 'on condition your counterpart does not die', the counterpart may die in the middle of the service, revealing retroactively that this get is not a get and that he served with two houses. Next he tells her: 'This is your get on condition your counterpart dies.' But perhaps the counterpart does die, the get becomes a valid get, and he is left without a house; the Gemara moves on. Next he divorces both: to one, 'on condition your counterpart does not die'; to the other, 'on condition you do not enter the synagogue' (Rashi: on Yom Kippur). But perhaps the counterpart does not die and she does not enter the synagogue; both gets are valid and he is left without a house. Finally: to one (Wife 1), 'on condition your counterpart does not die'; to the other (Wife 2), 'on condition that I enter the synagogue.' If this one dies, that one remains; if that one dies, this one remains. The Gemara asks: perhaps her counterpart dies in the middle of the service, and he turns out retroactively to have served with two houses? It answers: if he sees that she is about to die, he enters the synagogue first and makes her get a valid get retroactively.",
+     "claims": [
+      {
+       "claim": "lines 1-2 finish the 13a objection: not a get, two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1
+        ],
+        "quote": "דהא לאו גיטא הוא ועביד"
+       }
+      },
+      {
+       "claim": "two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2
+        ],
+        "quote": "ליה עבודה בשני בתים"
+       }
+      },
+      {
+       "claim": "he tells her on condition your counterpart dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "זה גיטיך על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "perhaps she dies and he is left without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      },
+      {
+       "claim": "he divorces both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "דמגרש להו לתרוייהו"
+       }
+      },
+      {
+       "claim": "one: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7
+        ],
+        "quote": "תמות חברתיך ולחדא אמר לה הרי זה"
+       }
+      },
+      {
+       "claim": "other: you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "גיטיך על מנת שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "Rashi: on Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "ביום הכפורים"
+       }
+      },
+      {
+       "claim": "perhaps neither happens, both valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "והוה ליה גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "he is left without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      },
+      {
+       "claim": "finally to one counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12
+        ],
+        "quote": "זה גיטיך על מנת שלא תמות חברתיך"
+       }
+      },
+      {
+       "claim": "to the other that I enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if this one dies, that one remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      },
+      {
+       "claim": "perhaps counterpart dies mid-service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16
+        ],
+        "quote": "דילמא מייתא חברתה בפלגא"
+       }
+      },
+      {
+       "claim": "retroactively with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17
+        ],
+        "quote": "ועבד ליה עבודה למפרע בשני"
+       }
+      },
+      {
+       "claim": "answer: if he sees she is about to die he enters first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      },
+      {
+       "claim": "makes her get valid retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "ומשוי לגיטא דהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In the last formula one condition is an act of the High Priest himself, so when he sees the second wife about to die he can fulfil it at once by entering the synagogue.",
+     "claims": [
+      {
+       "claim": "one condition is the High Priest's own entry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "when he sees her about to die he enters at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת ומשוי לגיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The last formula ties Wife 2's get to the High Priest entering the synagogue. If one wife dies, the other remains. When the Gemara raises the case of her dying mid-service, it answers that he enters the synagogue first, making her get valid retroactively.",
+     "claims": [
+      {
+       "claim": "ties Wife 2's get to his entering the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if one dies the other remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      },
+      {
+       "claim": "the Gemara raises the case of her dying mid-service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16
+        ],
+        "quote": "דילמא מייתא חברתה בפלגא"
+       }
+      },
+      {
+       "claim": "he enters first, valid retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "ומשוי לגיטא דהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Each formula on this page fails on one side or the other: the 13a formula can leave him retroactively with two houses, 'on condition your counterpart dies' can leave him with none, and the paired wives' conditions can both be met, again leaving him with none.",
+     "claims": [
+      {
+       "claim": "13a formula can leave him retroactively with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2
+        ],
+        "quote": "ליה עבודה בשני בתים"
+       }
+      },
+      {
+       "claim": "counterpart dies can leave him with none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      },
+      {
+       "claim": "paired conditions both met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "so no wife again",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Can conditional gets be worded so that the High Priest is never left with two wives or with none during the Yom Kippur service?",
+     "claims": [
+      {
+       "claim": "two wives at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17
+        ],
+        "quote": "עבודה ועבד ליה עבודה למפרע בשני"
+       }
+      },
+      {
+       "claim": "or none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think one of the earlier formulas ('counterpart dies' alone, or 'counterpart does not die' paired with 'you do not enter the synagogue') is the Gemara's answer. Both are refuted on the page; the last formula replaces the second wife's condition with the High Priest's own entry into the synagogue.",
+     "claims": [
+      {
+       "claim": "counterpart dies alone is refuted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3
+        ],
+        "quote": "על מנת שתמות חברתיך"
+       }
+      },
+      {
+       "claim": "pair with you do not enter is refuted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "על מנת שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "last formula replaces it with the High Priest's own entry",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'Counterpart dies' fails (no wife left); 'counterpart does not die' plus 'you do not enter the synagogue' fails (both divorced); 'counterpart does not die' plus 'I enter the synagogue' answers, because he can enter in time.",
+     "claims": [
+      {
+       "claim": "counterpart dies fails, no wife left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      },
+      {
+       "claim": "pair: you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "both divorced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "last formula answers because he can enter in time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this sugya the formula that survives is the one in which the second wife's get depends on the High Priest's own act of entering the synagogue, which he can do in time if she is about to die.",
+     "claims": [
+      {
+       "claim": "the surviving formula depends on his entering the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "which he can do in time if she is about to die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "logical_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Logical principle fits because the lines test each wording by whether it can leave him with two wives or none and keep the one that cannot."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "That formula is refuted: the counterpart may not die and the wife may not enter the synagogue, so both gets are valid and he has no wife. The last formula makes the second get depend on the High Priest entering the synagogue.",
+     "claims": [
+      {
+       "claim": "both gets are valid and he has no wife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "the last formula depends on the High Priest entering the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The pair of gets 'counterpart does not die' / 'you do not enter the synagogue' is the Gemara's accepted formula.",
+     "claims": [
+      {
+       "claim": "the pair of gets: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "על מנת שלא"
+       }
+      },
+      {
+       "claim": "you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "שלא תכנסי לבית הכנסת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara does raise one: the second wife may die mid-service, leaving him retroactively with two houses. It answers that when he sees she is about to die he enters the synagogue first, making her get valid retroactively.",
+     "claims": [
+      {
+       "claim": "the Gemara raises mid-service death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16
+        ],
+        "quote": "דילמא מייתא חברתה בפלגא"
+       }
+      },
+      {
+       "claim": "he enters first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת ומשוי לגיטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The last formula leaves no risk of two wives at any moment, so the Gemara raises no objection to it.",
+     "claims": [
+      {
+       "claim": "the Gemara does ask what is there to say about the last formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15
+        ],
+        "quote": "מאי איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The conditional-divorce formulas proposed and refuted on 13a for the High Priest's second wife",
+     "claims": [
+      {
+       "claim": "the page opens inside the 13a formulas: this one fails as retroactively not a get",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1
+        ],
+        "quote": "דהא לאו גיטא הוא ועביד"
+       }
+      },
+      {
+       "claim": "the formula on condition the counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12
+        ],
+        "quote": "זה גיטיך על מנת שלא תמות חברתיך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 13a: the High Priest must have one 'house' (wife) on Yom Kippur, not two",
+     "claims": [
+      {
+       "claim": "two houses in the service are the problem the formulas avoid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2
+        ],
+        "quote": "ליה עבודה בשני בתים"
+       }
+      },
+      {
+       "claim": "one house, not two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "How a get given on a condition takes effect when the condition is met",
+     "claims": [
+      {
+       "claim": "a get on condition takes effect if the condition is met",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14
+        ],
+        "quote": "דאי מייתא הא קיימא"
+       }
+      },
+      {
+       "claim": "retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "ומשוי לגיטא דהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The counterpart may not die and the wife may not enter the synagogue. Then both gets are valid and the High Priest is left without a house.",
+     "claims": [
+      {
+       "claim": "counterpart may not die and she may not enter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "לא מייתא חברתה ולא עיילא"
+       }
+      },
+      {
+       "claim": "both gets valid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10
+        ],
+        "quote": "גיטא דתרוייהו גיטא"
+       }
+      },
+      {
+       "claim": "left without a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11
+        ],
+        "quote": "וקם ליה בלא בית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does the second conditional divorce formula ('counterpart doesn't die' / 'you don't enter the synagogue') fail?",
+     "claims": [
+      {
+       "claim": "the second formula: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "לחדא אמר לה הרי זה גיטיך על מנת שלא"
+       }
+      },
+      {
+       "claim": "you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "על מנת שלא תכנסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'Perhaps her counterpart does not die and she does not enter the synagogue'",
+     "claims": [
+      {
+       "claim": "perhaps her counterpart does not die and she does not enter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "ודילמא לא מייתא חברתה ולא עיילא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He enters the synagogue first, fulfilling the condition of her get, so her get becomes valid retroactively and he is not left with two houses.",
+     "claims": [
+      {
+       "claim": "he enters the synagogue first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "איהו ועייל לבית הכנסת"
+       }
+      },
+      {
+       "claim": "her get is valid retroactively",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19
+        ],
+        "quote": "ומשוי לגיטא דהא"
+       }
+      },
+      {
+       "claim": "so he is not left with two houses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17
+        ],
+        "quote": "ועבד ליה עבודה למפרע בשני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the last formula, what does the High Priest do if he sees the second wife about to die mid-service?",
+     "claims": [
+      {
+       "claim": "if he sees the second wife about to die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'If he sees that she is about to die, he enters the synagogue first'",
+     "claims": [
+      {
+       "claim": "if he sees that she is about to die he enters first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Refuted pair: Wife 1's get takes effect if Wife 2 does not die; Wife 2's get takes effect if she does not enter the synagogue. Both can happen, leaving him with no wife.",
+     "claims": [
+      {
+       "claim": "Wife 1: get takes effect if the counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6
+        ],
+        "quote": "לחדא אמר לה הרי זה גיטיך על מנת שלא"
+       }
+      },
+      {
+       "claim": "Wife 2: you do not enter the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8
+        ],
+        "quote": "על מנת שלא תכנסי לבית הכנסת"
+       }
+      },
+      {
+       "claim": "both can happen, leaving him with no wife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9
+        ],
+        "quote": "לא מייתא חברתה ולא עיילא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence fits because the item lays out two conditions that can both be met in turn, as lines 6-11 do."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Last formula: Wife 1's get takes effect if Wife 2 does not die; Wife 2's get takes effect when the High Priest enters the synagogue. If Wife 2 is about to die, he enters first.",
+     "claims": [
+      {
+       "claim": "Wife 1: counterpart does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12
+        ],
+        "quote": "על מנת שלא תמות חברתיך"
+       }
+      },
+      {
+       "claim": "Wife 2: when the High Priest enters the synagogue",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13
+        ],
+        "quote": "על מנת שאכנס"
+       }
+      },
+      {
+       "claim": "if about to die he enters first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18
+        ],
+        "quote": "אי חזי לה דקא בעיא למימת קדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Text is a loose but acceptable label for a plain two-line description of the last formula; no diagram form is claimed."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-13b-s02",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 23
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the original page's known errors against lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every named speaker (Rav Asi, Ravina, Rava, Abaye, Rabbi Yehuda, Rabbi Yosei) in lines 20-23: nothing found."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked whether two fields name different speakers for the same move in lines 20-23: nothing found."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked hint, takeaway, quiz and misconception conclusions against lines 20-23: nothing found."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether any field presents the open parts of lines 20-23 as settled: nothing found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked whether any field states what 14a concludes; only the cut-off at line 29 is shown, in lines 20-23: nothing found."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each authored claim against the Hebrew and Rashi of lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked quiz questions and answers against lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling is empty and the topic in lines 20-23 states no ruling: nothing found."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked the page summary clause for lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learning fields against lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both misconceptions against lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked relatedSugyot entry against the topic of lines 20-23: nothing found."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable items against lines 20-23: nothing found."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked sourceRefs lineId, vilnaLine and note against lines 20-23: nothing found."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked sourceRefs, Rashi links and quotes stay inside lines 20-23: nothing found."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Objection: two yevamot of one house; answered by 'yevimto yevimto'",
+     "claims": [
+      {
+       "claim": "objection about two yevamot of one house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "answered by yevimto yevimto",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "First yibum objection",
+     "claims": [
+      {
+       "claim": "first objection about the yevamot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "אלא מעתה שתי יבמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Asi (or, some say, Rav Avira)",
+     "claims": [
+      {
+       "claim": "Rav Asi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20
+        ],
+        "quote": "מתקיף לה רב אסי ואיתימא"
+       }
+      },
+      {
+       "claim": "or Rav Avira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "עוירא אלא מעתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "If 'his house' means one wife and not two, then two yevamot who come from one house should not undergo levirate marriage (Rashi: not even one of them, since 'one house' is written). The Gemara answers: 'yevimto' 'yevimto', written twice, includes them.",
+     "claims": [
+      {
+       "claim": "if his house means one wife (Rashi: his house does not include two)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "two yevamot from one house should not undergo levirate marriage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "they should not undergo levirate marriage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "אחד לא יתייבמו יבמתו"
+       }
+      },
+      {
+       "claim": "Rashi: not even one of them, since one house is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4
+        ],
+        "quote": "תתייבם אפילו אחת מהן דהא בית אחד כתיב"
+       }
+      },
+      {
+       "claim": "answer: yevimto yevimto written twice includes them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because the line opens with 'but if so' and presses a consequence against the earlier reading."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Objection: betrothed wife (arusah) cannot do yibum - resolved by 'outside' (hachutza)",
+     "claims": [
+      {
+       "claim": "betrothed woman cannot undergo yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "resolved by hachutza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Arusah objection and its resolution via 'outside' (hachutza)",
+     "claims": [
+      {
+       "claim": "arusah objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "אלא מעתה ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "its resolution via hachutza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Ravina (or Rav Sherevya)",
+     "claims": [
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "מתקיף לה רבינא ואיתימא רב"
+       }
+      },
+      {
+       "claim": "or Rav Sherevya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "שרביה אלא מעתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Ravina (or, some say, Rav Sherevya) objects: if so, a betrothed woman (arusah) should not be eligible for yibum either. The Gemara resolves this from the word 'outside' (hachutza) in the yibum verse, which is read to amplify and include the betrothed woman.",
+     "claims": [
+      {
+       "claim": "Ravina or Rav Sherevya objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "מתקיף לה רבינא ואיתימא רב"
+       }
+      },
+      {
+       "claim": "a betrothed woman should not be eligible for yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "אלא מעתה ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "hachutza includes the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection fits because line 23 begins 'but if so, a betrothed woman will not undergo yibum', a consequence pressed against the reading."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.4",
+     "claims": [
+      {
+       "claim": "segment 13b.4 holds the first yibum objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.5",
+     "claims": [
+      {
+       "claim": "segment 13b.5 holds the arusah objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits because the objections turn on how verse words (his house, yevimto, hachutza) widen or narrow a term from another sugya, in four printed lines."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If 'his house' means one wife who has been brought in, why would two yevamot of one man, or a betrothed widow, seem excluded from levirate marriage, and which words include them?",
+     "claims": [
+      {
+       "claim": "two yevamot of one man seem excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "a betrothed widow is not his house until brought in",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "the words that include them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "If 'his house' means one wife, and not a betrothed one, then two yevamot of one man, and a betrothed woman, should not undergo levirate marriage; each objection is answered from a word in the levirate verses.",
+     "claims": [
+      {
+       "claim": "his house means one wife and not a betrothed one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5
+        ],
+        "quote": "דהא בית כתיב ואת אמרת לעיל כל"
+       }
+      },
+      {
+       "claim": "then two yevamot of one man should not undergo yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "and a betrothed woman should not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "each answered from a word in the verses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Two objections from levirate marriage to reading 'his house' narrowly",
+     "claims": [
+      {
+       "claim": "two objections from levirate marriage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "the second about the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Asi, and some say Rav Avira, objects: if so (Rashi: since we said above that 'his house' does not include two), then two yevamot who come from one house should not undergo levirate marriage (Rashi: a man who had two wives; not even one of them, since 'one house' is written). Answer: 'yevimto' 'yevimto', written twice, includes them. Ravina, and some say Rav Sherevya, objects: if so, a betrothed woman should not undergo levirate marriage (Rashi: since 'house' is written, and you said above that as long as he has not brought her in she is not his house). Answer: 'hachutza' ('outside') comes to include the betrothed woman.",
+     "claims": [
+      {
+       "claim": "Rav Asi or Rav Avira objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20
+        ],
+        "quote": "מתקיף לה רב אסי ואיתימא"
+       }
+      },
+      {
+       "claim": "Rashi: since we said above his house does not include two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "two yevamot from one house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "Rashi: a man who had two wives",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3
+        ],
+        "quote": "שתי יבמות הבאות מאדם אחד"
+       }
+      },
+      {
+       "claim": "Rashi: not even one of them, since one house is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4
+        ],
+        "quote": "תתייבם אפילו אחת מהן דהא בית אחד כתיב"
+       }
+      },
+      {
+       "claim": "answer: yevimto yevimto written twice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "Ravina or Rav Sherevya objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "מתקיף לה רבינא ואיתימא רב"
+       }
+      },
+      {
+       "claim": "a betrothed woman should not undergo yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "Rashi: since house is written and you said above",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5
+        ],
+        "quote": "דהא בית כתיב ואת אמרת לעיל כל"
+       }
+      },
+      {
+       "claim": "Rashi: as long as he has not brought her in she is not his house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "answer: hachutza includes the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The objections do not undo the reading of 'his house'; the Gemara answers each by pointing to another word in the levirate verses that includes the case.",
+     "claims": [
+      {
+       "claim": "the doubled yevimto includes the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza includes the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Each objection is answered by a different word in the levirate passage: the doubled 'yevimto' includes two yevamot of one house, and 'hachutza' includes the betrothed woman.",
+     "claims": [
+      {
+       "claim": "yevimto doubled includes two yevamot of one house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza includes the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The reasoning on 13a that 'his house' means one wife, and not a merely betrothed one, seems to imply that two yevamot of one man, and a betrothed widow, could not undergo levirate marriage.",
+     "claims": [
+      {
+       "claim": "his house means one wife, not two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "not a merely betrothed one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "two yevamot of one man could not undergo yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "a betrothed widow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If 'his house' excludes a second wife and a betrothed woman, does levirate marriage, where 'house' is also written, exclude them too?",
+     "claims": [
+      {
+       "claim": "does yibum exclude a second wife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "and a betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "where house is also written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5
+        ],
+        "quote": "דהא בית כתיב ואת אמרת לעיל כל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may think the objections attack the conditional-divorce formula. Rashi shows they attack the reasoning that 'his house' does not include two and that a betrothed woman is not 'his house'.",
+     "claims": [
+      {
+       "claim": "Rashi shows the objection attacks the reasoning that his house does not include two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "and that a betrothed woman is not his house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Two objections, two separate amplifications: 'yevamato yevamato' lifts the two-yevamot problem; 'hachutza' lifts the arusah problem - neither relies on redefining 'bayto'.",
+     "claims": [
+      {
+       "claim": "yevimto yevimto lifts the two-yevamot problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza lifts the arusah problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      },
+      {
+       "claim": "neither answer redefines bayto: each cites a verse word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the memory anchor spells the printed יבמתו as 'yevamato yevamato' while the rest of the page uses 'yevimto'; same sense, variant spelling (P6).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged as S3, not repaired on this page: the memory anchor spells the printed יבמתו as 'yevamato yevamato' while the rest of the page uses 'yevimto'; same sense, variant spelling (P6). True or orienting and not misleading; fixed when the page is next opened. An independent adjudicator confirmed S3."
+     }
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Here two objections from levirate law are each answered by its own word in the levirate verses: 'yevimto yevimto' for two yevamot of one house, 'hachutza' for the betrothed woman.",
+     "claims": [
+      {
+       "claim": "yevimto yevimto for two yevamot of one house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza for the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation principle fits because both answers draw an inclusion (ריבה, לרבות) from a word in the verse."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi says they are aimed at the reasoning that 'his house' does not include two, and that a woman he has not brought in is not 'his house'.",
+     "claims": [
+      {
+       "claim": "aimed at the reasoning that his house does not include two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2
+        ],
+        "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+       }
+      },
+      {
+       "claim": "a woman he has not brought in is not his house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "These objections are aimed at the conditional-divorce formula.",
+     "claims": [
+      {
+       "claim": "the objections open with but if so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "אלא מעתה שתי יבמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Each answer cites a different word in the levirate passage: 'yevimto yevimto' for the first objection, 'hachutza' for the second.",
+     "claims": [
+      {
+       "claim": "yevimto yevimto for the first objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza for the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers the objections by reading 'his house' more broadly.",
+     "claims": [
+      {
+       "claim": "the answers are given as inclusions from verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The yibum (levirate marriage) obligation and its conditions",
+     "claims": [
+      {
+       "claim": "the yibum obligation and its coverage of yevamot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "אחד לא יתייבמו יבמתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The distinction between erusin (betrothal) and nisuin (marriage)",
+     "claims": [
+      {
+       "claim": "a betrothed woman not yet brought in is not his house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6
+        ],
+        "quote": "כמה דלא כניס לה לאו ביתו היא"
+       }
+      },
+      {
+       "claim": "the arusah question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "If so, a betrothed woman should not undergo levirate marriage, since (Rashi) 'house' is written and a woman he has not brought in is not his house. The Gemara answers that 'hachutza' includes the betrothed woman.",
+     "claims": [
+      {
+       "claim": "a betrothed woman should not undergo yibum",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "Rashi: house is written, and a woman not yet brought in is not his house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5
+        ],
+        "quote": "דהא בית כתיב ואת אמרת לעיל כל"
+       }
+      },
+      {
+       "claim": "hachutza includes her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What is the second objection, raised by Ravina (or Rav Sherevya)?",
+     "claims": [
+      {
+       "claim": "the second objection of Ravina or Rav Sherevya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "מתקיף לה רבינא ואיתימא רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Arusah objection and its resolution via 'outside' (hachutza)",
+     "claims": [
+      {
+       "claim": "arusah objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "אלא מעתה ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "resolution via hachutza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Two yevamot of one house: the doubled 'yevimto yevimto' includes them. A betrothed woman: 'hachutza' ('outside') includes her.",
+     "claims": [
+      {
+       "claim": "yevimto yevimto includes two yevamot of one house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      },
+      {
+       "claim": "hachutza includes the betrothed woman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara answer each of the two objections from levirate law?",
+     "claims": [
+      {
+       "claim": "the first objection and its answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "the second objection and its answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Objection 1: two yevamot of one house would be excluded; answer: 'yevimto yevimto' includes them",
+     "claims": [
+      {
+       "claim": "two yevamot of one house would be excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21
+        ],
+        "quote": "שתי יבמות הבאות מבית"
+       }
+      },
+      {
+       "claim": "yevimto yevimto includes them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22
+        ],
+        "quote": "יבמתו יבמתו ריבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Text is a loose label for a one-line objection and answer; no diagram form is claimed."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Objection 2: a betrothed woman would be excluded; answer: 'hachutza' includes her",
+     "claims": [
+      {
+       "claim": "a betrothed woman would be excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "ארוסה לא תתייבם"
+       }
+      },
+      {
+       "claim": "hachutza includes her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23
+        ],
+        "quote": "החוצה לרבות את הארוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because the item sets the exclusion the objection pressed against the inclusion that hachutza gives."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-13b-s03",
+   "lineRange": {
+    "startVilnaLine": 24,
+    "endVilnaLine": 29
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the original page's known errors against lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every named speaker (Rav Asi, Ravina, Rava, Abaye, Rabbi Yehuda, Rabbi Yosei) in lines 24-29: nothing found."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Checked whether two fields name different speakers for the same move in lines 24-29: nothing found."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked hint, takeaway, quiz and misconception conclusions against lines 24-29: nothing found."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether any field presents the open parts of lines 24-29 as settled: nothing found."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked whether any field states what 14a concludes; only the cut-off at line 29 is shown, in lines 24-29: nothing found."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each authored claim against the Hebrew and Rashi of lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked quiz questions and answers against lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked finalRuling is empty and the topic in lines 24-29 states no ruling: nothing found."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Checked the page summary clause for lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learning fields against lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked both misconceptions against lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Checked relatedSugyot entry against the topic of lines 24-29: nothing found."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked visualizable items against lines 24-29: nothing found."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked sourceRefs lineId, vilnaLine and note against lines 24-29: nothing found."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked sourceRefs, Rashi links and quotes stay inside lines 24-29: nothing found."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: onen KG serves but does not eat",
+     "claims": [
+      {
+       "claim": "baraita: High Priest offers as an onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Baraita ruling",
+     "claims": [
+      {
+       "claim": "the baraita's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "the Sages taught in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "תנו רבנן כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The baraita: a High Priest offers sacrifices while an onen, but does not eat. Rashi: the Torah permits him to serve (Leviticus 21), and sacred food is forbidden to an onen.",
+     "claims": [
+      {
+       "claim": "a High Priest offers sacrifices as an onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rashi: the Torah permits him to serve",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7
+        ],
+        "quote": "דרחמנא שרייה דכתיב"
+       }
+      },
+      {
+       "claim": "Rashi cites Leviticus 21",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8
+        ],
+        "quote": "לאביו ולאמו לא יטמא"
+       }
+      },
+      {
+       "claim": "Rashi: sacred food is forbidden to an onen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16
+        ],
+        "quote": "וקדשים אסורין לאונן קל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling fits because the baraita states in so many words what the onen High Priest does and does not do."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda: 'the whole day'",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda says the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's addition (within the same baraita line)",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's addition on the same line as the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda is the named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda says: 'the whole day.' The Gemara asks what this means.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda says the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "the Gemara asks what the whole day means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "מאי כל היום אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "addition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Addition fits because Rabbi Yehuda adds the words 'the whole day' to the baraita's rule without disputing it."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rava: 'kol hayom' means a mitzva to bring him from home",
+     "claims": [
+      {
+       "claim": "kol hayom means bring him from home",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: a mitzva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19
+        ],
+        "quote": "מצוה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava's first explanation",
+     "claims": [
+      {
+       "claim": "Rava's first explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר רבא לא נצרכה אלא להביאו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר רבא לא נצרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rava says 'the whole day' is needed only to bring him from his house. Rashi explains: it is a mitzva to bring him to the Temple to serve the whole day, to ease his distress.",
+     "claims": [
+      {
+       "claim": "Rava: needed only to bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: a mitzva that they bring him to serve the whole day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20
+        ],
+        "quote": "שיביאוהו למקדש לעבוד כל היום כדי"
+       }
+      },
+      {
+       "claim": "to ease his distress",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21
+        ],
+        "quote": "לפכח צערו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Interpretation fits because Rava explains what the phrase 'the whole day' is for rather than ruling or objecting."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: R. Yehuda's own ruling contradicts bringing the onen in",
+     "claims": [
+      {
+       "claim": "Abaye cites Rabbi Yehuda's own ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "the priest leaves mid-service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abaye's challenge (spanning vilna lines 25-28), citing R. Yehuda's own ruling that an onen leaves mid-service",
+     "claims": [
+      {
+       "claim": "Abaye's challenge begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר ליה אביי"
+       }
+      },
+      {
+       "claim": "it ends with and you say we bring him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה מתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר ליה אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Abaye objects: according to Rabbi Yehuda we remove him, as a baraita teaches that a priest standing and offering on the altar who hears that a relative died leaves his service and goes out (Rabbi Yehuda); Rabbi Yosei says he completes it. Rashi: that baraita refers to a common priest. And you say we bring him from his house? Rava then begins another explanation, cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "according to Rabbi Yehuda we remove him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "a priest standing and offering on the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "היה עומד ומקריב על גבי"
+       }
+      },
+      {
+       "claim": "hears that a relative died, leaves his service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "המזבח ושמע שמת לו מת מניח עבודתו"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei says he completes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "ר' יוסי אומר"
+       }
+      },
+      {
+       "claim": "and you say we bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: this refers to a common priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27
+        ],
+        "quote": "בכהן הדיוט קאי"
+       }
+      },
+      {
+       "claim": "Rashi: for the High Priest they reversed positions",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26
+        ],
+        "quote": "וגבי כהן גדול החליפו שיטתן"
+       }
+      },
+      {
+       "claim": "Rava then begins another explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      },
+      {
+       "claim": "cut off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because Abaye sets a baraita in Rabbi Yehuda's name against Rava's explanation and asks 'and you say'."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.6",
+     "claims": [
+      {
+       "claim": "segment 13b.6 holds the baraita and Rava's first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.13b.8",
+     "claims": [
+      {
+       "claim": "segment 13b.8 holds Rava's new question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits because the lines hold one baraita, one reading and one objection, in six printed lines, with Rashi's help on the common priest."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What may the onen High Priest do and not do according to the baraita, and why does Abaye reject Rava's first explanation of Rabbi Yehuda's 'the whole day'?",
+     "claims": [
+      {
+       "claim": "what the onen High Priest may do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "why Abaye rejects Rava's first explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "אפוקי מפקינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "A baraita says a High Priest offers sacrifices as an onen but does not eat; Rabbi Yehuda says 'the whole day', Rava's first explanation is refuted by Abaye, and Rava begins another explanation that is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "a baraita: offers as an onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda says the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "Rava's first explanation refuted by Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "Rava begins another explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      },
+      {
+       "claim": "cut off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The onen High Priest: he offers sacrifices, but he does not eat",
+     "claims": [
+      {
+       "claim": "the onen High Priest offers but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A baraita: a High Priest offers sacrifices while an onen (Rashi: the Torah permits it, Leviticus 21) but does not eat (Rashi: sacred food is forbidden to an onen). Rabbi Yehuda says: 'the whole day.' The Gemara asks what 'the whole day' means. Rava says it is needed only to bring him from his house (Rashi: it is a mitzva to bring him to serve the whole day, to ease his distress). Abaye objects: according to Rabbi Yehuda we remove him, as a baraita teaches that a priest standing and offering on the altar who hears that a relative died leaves his service and goes out, the words of Rabbi Yehuda; Rabbi Yosei says he completes it. And you say we bring him from his house? (Rashi: that baraita speaks of a common priest; Rabbi Yehuda is strict there and the Rabbis lenient, and for the High Priest they reverse their positions.) Rava then gives another explanation of 'the whole day', which is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "a baraita: offers while an onen but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rashi: the Torah permits",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7
+        ],
+        "quote": "דרחמנא שרייה דכתיב"
+       }
+      },
+      {
+       "claim": "Leviticus 21",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8
+        ],
+        "quote": "לאביו ולאמו לא יטמא"
+       }
+      },
+      {
+       "claim": "sacred food is forbidden to an onen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16
+        ],
+        "quote": "וקדשים אסורין לאונן קל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda says the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "the Gemara asks what it means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "מאי כל היום"
+       }
+      },
+      {
+       "claim": "Rava: only to bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: a mitzva to bring him to serve the whole day to ease his distress",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21
+        ],
+        "quote": "לפכח צערו"
+       }
+      },
+      {
+       "claim": "Abaye: according to Rabbi Yehuda we remove him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "the baraita of the priest standing and offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "היה עומד ומקריב על גבי"
+       }
+      },
+      {
+       "claim": "he leaves, the words of Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei says he completes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "ר' יוסי אומר"
+       }
+      },
+      {
+       "claim": "and you say we bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה"
+       }
+      },
+      {
+       "claim": "Rashi: that baraita speaks of a common priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27
+        ],
+        "quote": "בכהן הדיוט קאי"
+       }
+      },
+      {
+       "claim": "Rashi: Rabbi Yehuda strict, Rabbis lenient, reversed for the High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25
+        ],
+        "quote": "בהקרבת אנינות לחומרא ורבנן לקולא"
+       }
+      },
+      {
+       "claim": "Rava gives another explanation, cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      },
+      {
+       "claim": "cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Abaye's objection pits Rabbi Yehuda against himself: in one baraita he removes a priest who becomes an onen, so how could he require bringing the onen High Priest from his house?",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda removes a priest who hears of a death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "so how can we bring the High Priest from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה מתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The baraita rules that the onen High Priest offers but does not eat. Rava first reads 'the whole day' as bringing him from his house; Abaye objects from Rabbi Yehuda's ruling that a priest who hears of a death mid-service leaves; Rava begins a new explanation.",
+     "claims": [
+      {
+       "claim": "the onen High Priest offers but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rava first: bring him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Abaye objects from the priest who leaves mid-service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "Rava begins a new explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rava's first reading has Rabbi Yehuda bringing the onen High Priest from his house to serve, but another baraita has Rabbi Yehuda sending a priest who hears of a death away from the altar.",
+     "claims": [
+      {
+       "claim": "Rava has Rabbi Yehuda bringing him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "להביאו מתוך ביתו"
+       }
+      },
+      {
+       "claim": "another baraita has Rabbi Yehuda sending the priest out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does Rabbi Yehuda's 'the whole day' add to the rule that a High Priest offers sacrifices as an onen but does not eat?",
+     "claims": [
+      {
+       "claim": "what the whole day adds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "to the rule that he offers but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take Rava's first explanation as final. Abaye refutes it on the page, and Rava's new explanation breaks off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rava's first explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו"
+       }
+      },
+      {
+       "claim": "Abaye refutes it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "Rava's new explanation breaks off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The onen High Priest offers but does not eat; 'the whole day' is not 'bring him from home', says Abaye, because Rabbi Yehuda sends a mourning priest out.",
+     "claims": [
+      {
+       "claim": "the onen High Priest offers but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "the whole day is not bring him from home, says Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה מתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda sends the mourning priest out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "What Rabbi Yehuda's 'the whole day' means is still open on this amud: Rava's first explanation is refuted by Abaye, and his second is cut off and continues on 14a.",
+     "claims": [
+      {
+       "claim": "the meaning of the whole day is open on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "רבי יהודה אומר כל היום"
+       }
+      },
+      {
+       "claim": "Rava's first explanation is refuted by Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "אפוקי מפקינן ליה"
+       }
+      },
+      {
+       "claim": "his second is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "אלא אמר רבא מאי כל היום"
+       }
+      },
+      {
+       "claim": "at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Open question fits because the page ends with Rava's first explanation challenged and his new explanation cut off after 'לומר'."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says he offers sacrifices while an onen; Rashi explains that the Torah permits it and that he does not profane his service. Only eating is forbidden.",
+     "claims": [
+      {
+       "claim": "the baraita says he offers while an onen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rashi: the Torah permits it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7
+        ],
+        "quote": "דרחמנא שרייה דכתיב"
+       }
+      },
+      {
+       "claim": "he does not profane his service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13
+        ],
+        "quote": "כי לא חילל עבודתו בכך"
+       }
+      },
+      {
+       "claim": "only eating is forbidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "ואינו אוכל רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The onen KG's service is invalid because he is in a state of mourning.",
+     "claims": [
+      {
+       "claim": "the onen High Priest's service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita Abaye cites gives Rabbi Yehuda's own ruling that a priest who hears of a death mid-service leaves; the point is a contradiction within Rabbi Yehuda's position. Rava's new explanation is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the baraita Abaye cites gives Rabbi Yehuda's ruling that a priest leaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "contradiction with Rava's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה"
+       }
+      },
+      {
+       "claim": "Rava's new explanation is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29
+        ],
+        "quote": "לומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Abaye's challenge is that 'the Rabbanan' forbid the onen KG from leaving the Temple.",
+     "claims": [
+      {
+       "claim": "Abaye's challenge is from a baraita, not from the Rabbanan forbidding him to leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26
+        ],
+        "quote": "דתניא היה עומד ומקריב על גבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Aninut: the status of a mourner on the day a close relative dies",
+     "claims": [
+      {
+       "claim": "a mourner on the day a relative has died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "ושמע שמת לו מת"
+       }
+      },
+      {
+       "claim": "the onen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Leviticus 21 on the High Priest and mourning, which Rashi cites here",
+     "claims": [
+      {
+       "claim": "Rashi cites Leviticus 21 on his father and mother",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8
+        ],
+        "quote": "לאביו ולאמו לא יטמא"
+       }
+      },
+      {
+       "claim": "and from the Sanctuary he shall not leave",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9
+        ],
+        "quote": "ומן המקדש לא יצא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He offers sacrifices, but he does not eat (Rashi: sacred food is forbidden to an onen).",
+     "claims": [
+      {
+       "claim": "he offers sacrifices but does not eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      },
+      {
+       "claim": "Rashi: sacred food is forbidden to an onen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16
+        ],
+        "quote": "וקדשים אסורין לאונן קל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the baraita, what may an onen High Priest do and what may he not do?",
+     "claims": [
+      {
+       "claim": "what an onen High Priest does and does not do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Baraita ruling",
+     "claims": [
+      {
+       "claim": "the baraita's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Abaye cites a baraita in R. Yehuda's own name ruling that a priest already mid-service who hears of a relative's death must stop and leave - seemingly contradicting Rava's claim that R. Yehuda mandates actively bringing an onen in to begin service.",
+     "claims": [
+      {
+       "claim": "a baraita in Rabbi Yehuda's name: a priest mid-service who hears of a death leaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "מניח עבודתו ויוצא דברי"
+       }
+      },
+      {
+       "claim": "against Rava's claim of bringing him from his house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה מתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What challenge does Abaye raise against Rava's interpretation of 'kol hayom'?",
+     "claims": [
+      {
+       "claim": "Abaye's challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר ליה אביי"
+       }
+      },
+      {
+       "claim": "against Rava's interpretation of kol hayom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "לא נצרכה אלא להביאו מתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abaye's challenge (spanning vilna lines 25-28)",
+     "claims": [
+      {
+       "claim": "Abaye's challenge begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25
+        ],
+        "quote": "אמר ליה אביי"
+       }
+      },
+      {
+       "claim": "and continues to its end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28
+        ],
+        "quote": "ואת אמרת מייתינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The High Priest offering a sacrifice on the day a relative has died",
+     "claims": [
+      {
+       "claim": "the High Priest offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "כהן גדול מקריב אונן"
+       }
+      },
+      {
+       "claim": "on the day a relative has died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27
+        ],
+        "quote": "שמת לו מת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Action fits because the item shows the High Priest performing the sacrifice described in line 24."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "What the onen High Priest does (offers sacrifices) vs. what he does not do (eat)",
+     "claims": [
+      {
+       "claim": "what he does: offers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "מקריב אונן"
+       }
+      },
+      {
+       "claim": "what he does not do: eat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24
+        ],
+        "quote": "ואינו אוכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because the baraita sets what he does against what he does not do in one clause."
+    }
+   ]
+  }
+ ]
+}

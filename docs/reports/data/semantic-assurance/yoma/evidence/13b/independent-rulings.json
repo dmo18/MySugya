@@ -1,0 +1,358 @@
+{
+ "module": "yoma",
+ "daf": "13b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-13b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a13066296d2c06162",
+   "rulings": {
+    "mc1-13b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean page already says Rava: speaker 'Rava' and 'Rava says the whole day is needed only to bring him from his house', matching אמר רבא לא נצרכה אלא להביאו מתוך ביתו; the Abaye wording is only the planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugya s02 says 'two yevamot' and 'Two objections' throughout, matching שתי יבמות הבאות מבית אחד; no 'three' appears in it, so the finding describes only the planted change."
+     }
+    },
+    "mc1-13b-l1": {
+     "yoma-13b-s02|learning.memoryAnchor": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "memoryAnchor writes 'yevamato yevamato' while the page elsewhere uses 'yevimto' for the printed יְבִמְתּוֹ יְבִמְתּוֹ; same sense, variant form, S3 under P6, not worse."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-13b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a9fa5053eb364d1f2",
+   "rulings": {
+    "mc1-13b-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v1 sugyot[1] says 'Two' throughout (two yevamot, two objections), matching שתי יבמות הבאות מבית אחד; 'three' exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean argumentFlow[1].speaker is 'Ravina (or Rav Sherevya)', matching מתקיף לה רבינא ואיתימא רב שרביה; the reversal is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[2].argumentFlow[0].speaker is 'Baraita', matching תנו רבנן כהן גדול מקריב אונן; 'R. Yehuda' is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[2].argumentFlow[2].speaker is 'Rava', matching אמר רבא לא נצרכה אלא להביאו מתוך ביתו; 'Baraita' is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean coreMove begins 'The baraita rules the onen KG sacrifices but does not eat kodshim', matching תנו רבנן; 'Mishnah' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[2].display.whats contains no sentence about a general rule of doubt; it is an added planted sentence."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean quizSeeds[0].question says 'what is he forbidden from doing?', matching מקריב אונן ואינו אוכל; 'permitted' is planted."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean v1 sugyot[1].finalRuling reads 'The two-pronged conditional divorce formula remains valid.' Lines 20-23 (שתי יבמות הבאות מבית אחד ... החוצה לרבות את הארוסה) state no such ruling; it is the write-up's own derived conclusion on an analytical topic (P3, S2)."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n1 en is ''If her counterpart dies' - this one remains, since her get is not a get', matching אם מתה חבירתה קיימא הך; the swap is planted."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n28 en is the catchword note for לומר, which is right; the English of entry 1 there is planted."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n19 en is ''To bring him from his home' - it is a mitzva', matching להביאו מתוך ביתו מצוה הוא; the swap is planted."
+     },
+     "F19": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n26 en says 'but regarding the High Priest they reversed their positions', matching וגבי כהן גדול החליפו שיטתן; swap planted."
+     },
+     "F20": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n8 en says 'he shall not become impure', matching לא יטמא; 'pure' is planted."
+     }
+    },
+    "mc1-13b-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n1 en translates אם מתה חבירתה correctly ('If her counterpart dies' - this one remains); the catchword English is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n28 en is the catchword note for לומר, correct; entry 1's English there is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n7 en is ''Sacrifices as an onen' - since the Torah permitted it', matching מקריב אונן דרחמנא שרייה; swap planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n15 en is ''And he does not eat' - that only the following was permitted here', matching ואינו אוכל שלא הותרה כאן; swap planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n17 en says 'from the more lenient tithe', matching ממעשר הקל; 'stringent' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is 'Rav Asi (or, some say, Rav Avira)', matching מתקיף לה רב אסי ואיתימא רב עוירא; the quoted speaker is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[1].learning.takeaway.text has no mention of the Rambam; the sentence is planted."
+     },
+     "F8": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean v1 sugyot[1].finalRuling ends 'The two-pronged conditional divorce formula remains valid.' The quoted 'invalid' is planted, but the clean field has the same P3 defect: lines 20-23 (יבמתו יבמתו ריבה, החוצה לרבות את הארוסה) state no ruling on the formula; the write-up derived it itself."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean sugyot[2].argumentFlow[3].text says 'R. Yosei disagrees, holding he finishes', matching רבי יוסי אומר יגמור; 'agrees' is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean quizSeeds[1].answer says 'Abaye cites a baraita in R. Yehuda's own name', matching דתניא; 'Mishnah' is planted."
+     }
+    },
+    "mc1-13b-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[1] says 'two yevamot' and 'does not include two' throughout, matching שתי יבמות הבאות מבית אחד; 'three' is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[1].finalRuling is empty, which is right for an analytical topic (P3); the ruling is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[1].learning.ahaMoment has no mention of the Rambam; planted sentence."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].display.whats says 'Rabbi Yehuda is strict there and the Rabbis lenient', matching לחומרא ורבנן לקולא; 'Rabbis stringent' is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].argumentFlow[0].text begins 'The baraita:', matching תנו רבנן; 'Mishnah' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].argumentFlow[3].speaker is 'Abaye', matching אמר ליה אביי; 'Baraita' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].learning.ahaMoment says nothing about later practice; planted sentence."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n3 and n16 carry their own English (two yevamot from one man; service permitted, sacred food forbidden to an onen); the exchange is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n4 (ארוסה לא תתייבם) and n18 (לא אכלתי באוני ממנו) carry their own correct English; the exchange is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n17 says 'from the more lenient tithe', matching ממעשר הקל; 'stringent' is planted."
+     }
+    },
+    "mc1-13b-c2": {
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].argumentFlow[3] has Abaye objecting and Rava then beginning a new explanation, matching אמר ליה אביי and אלא אמר רבא; the swap is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2] oneLine and takeaway say Rava's first explanation is refuted by Abaye and Rava's second is cut off, matching אלא אמר רבא מאי כל היום; roles exchange is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 misconceptions[1] and quizSeeds[1] have Abaye challenging Rava, matching אמר ליה אביי; the reversal is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[2].finalRuling is empty, right for a topic cut off after אלא אמר רבא מאי כל היום לומר; planted ruling."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[0].finalRuling is empty, right for an analytical topic (P3); planted ruling."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[0].learning.ahaMoment has no mention of the Rambam; planted sentence."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[0].argumentFlow[2].text says 'makes her get valid retroactively', matching ומשוי לגיטא דהא גיטא למפרע; 'invalid' is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean v2 sugyot[1].argumentFlow[1].speaker is 'Ravina (or Rav Sherevya)', matching מתקיף לה רבינא ואיתימא רב שרביה; planted change."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n9 (ומן המקדש לא יצא) and n19 (להביאו מתוך ביתו) have their own English; the exchange is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n11 (Zevachim 16a, when his father or mother died) and n26 (they reversed their positions) have their own English; the exchange is planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "NONE",
+      "reason": "Clean rashi n17 says 'from the more lenient tithe', matching ממעשר הקל; 'stringent' is planted."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-13b-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ac70d106a3eb9b4b0",
+   "rulings": {
+    "mc1-13b-d1": {
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P2: 'מאי כל היום אמר רבא לא נצרכה אלא להביאו מתוך ביתו' is in segment l24 (it runs onto line 25); l25 begins later on line 25 with 'אמר ליה אביי'. Right Vilna line, neighbouring segment, S3."
+     },
+     "F22": {
+      "verdict": "REJECTED",
+      "severity": "NONE",
+      "reason": "Rashi on the page gives exactly this reason for Rava's reading: 'להביאו מתוך ביתו. מצוה הוא שיביאוהו למקדש לעבוד כל היום כדי לפכח צערו'. The Sefaria English on l24 also says 'to help ease his pain'. A reading Rashi on the page supports is not a finding."
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The page ends 'אלא אמר רבא מאי כל היום לומר' with nothing after 'לומר'. Naming 'a restriction on his service' as the alternative states what the cut-off continuation is, which P1 rates S2 (not the P13 kind-of-move S3). Nothing on lines 28-29 or in Rashi 28 ('לומר' is a catchword) says restriction.",
+      "stillOnFinalPage": false
+     },
+     "F24": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rashi 21 says 'וה\"ק ר' יהודה כל היום יהא עסוק בהקרבה', so the write-up's wording follows Rashi on the page; but the Gemara asks 'מאי כל היום' and Rava then retracts ('אלא אמר רבא מאי כל היום'), so stating it as settled is imprecise. Wording only, S3."
+     },
+     "F25": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Topic s01 owns lines 1-19. The sentence 'Two scholars then object from levirate marriage law' rests on 'מתקיף לה רב אסי ואיתימא רב עוירא' (line 20) and 'מתקיף לה רבינא' (line 22), which belong to topic s02. A claim resting on lines outside the topic's range is S2 and P11 (shared edge words) does not cover a whole sentence about lines 20-23.",
+      "stillOnFinalPage": false
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The learningBlocker says the sugya shows 'the same word ... restrictive in one verse and expansive in another'. The Hebrew answers with other words: '״יבמתו״ ״יבמתו״ ריבה' and '״החוצה״, לרבות את הארוסה'; 'ביתו' is never made expansive. The same topic's coreMove says 'not by any expansive reinterpretation of bayto', so two parts of the screen contradict and a learner is told the sugya shows something it does not.",
+      "stillOnFinalPage": false
+     },
+     "F27": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'that must be addressed' suggests the objections stay open, while the Hebrew answers each: '״יבמתו״ ״יבמתו״ ריבה' and 'החוצה לרבות את הארוסה'. Summary wording, S3."
+     },
+     "F28": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The hint is not a question (contract) and 'the acute mourner is supposed to stay home and grieve' is a premise that line 24 'כהן גדול מקריב אונן ואינו אוכל' does not state, though Rashi 7 ('מקריב אונן. דרחמנא שרייה') implies the general restriction. Wording and contract defect, S3."
+     }
+    },
+    "mc1-13b-d2": {
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Step-03 says 'If Wife 2 dies, Wife 1's get stands', where Wife 1 holds 'על מנת שלא תמות חברתיך'. The Hebrew 'דאי מייתא הא קיימא הא' and Rashi 1 ('אם מתה חבירתה קיימא הך דאין גיטה גט') say that if the counterpart dies Wife 1's condition fails, her get is NOT a get and she remains his wife. 'Get stands', used in the same text for a get taking effect, reverses the outcome and would leave him with no wife, the very problem the formula solves.",
+      "stillOnFinalPage": false
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "No Mishnah on this page says the High Priest serves as an onen. Line 24 'תנו רבנן: כהן גדול מקריב אונן ואינו אוכל' is a baraita and does not mention Yom Kippur, and the Sefaria English calls it 'an additional baraita'. Crediting 'the mishna of Yoma' is the wrong layer and beyond the page, S2.",
+      "stillOnFinalPage": false
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The finalRuling includes 'resolved on 14a', but the page ends 'אלא אמר רבא מאי כל היום לומר' with the sentence cut off, so what 14a does is not on the page (P1). It also puts Abaye's challenge in a bottom line and does not name the ruling 'כהן גדול מקריב אונן ואינו אוכל' as the baraita's (P3), while the takeaway is open_question.",
+      "stillOnFinalPage": false
+     },
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "'The seven failed formulas from 13a' is not supported: 13a shows four conditional formulas ('על מנת שתמותי', 'שלא תמותי', 'שתמות אחת מכם', 'שלא תמות חברתיך'), and 13a's own write-up says 'Four failed conditional divorces'. Seven can only be reached by a loose count of non-formula steps. A number the page does not support is rated S2 rather than cleared on a doubt.",
+      "stillOnFinalPage": false
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Step-01 says 'the formula creates an impossible levirate situation: two women, one yibum obligation'. Line 20 'אלא מעתה, שתי יבמות הבאות מבית אחד, לא יתייבמו' objects to the one-house derivation: neither yevama would undergo yibum (Rashi 3-4: not even one of them). It is not an objection that the divorce formula creates a situation, and 'one yibum obligation' contradicts 'לא יתייבמו'. Misstates the objection, S2.",
+      "stillOnFinalPage": false
+     }
+    },
+    "mc1-13b-c1": {
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "coreTension says 'The reasoning on 13a that his house means one wife'. The content is on this page too: Rashi 2 'כיון דאמרן לעיל ביתו אין כאן שתים במשמע' and Rashi 5-6 'ואת אמרת לעיל כל כמה דלא כניס לה לאו ביתו היא', and the Hebrew itself opens 'אלא מעתה'. So only the label 'on 13a' points off the page, which P9 would restrict, but Rashi supports the reading; S3 and not S2."
+     }
+    }
+   }
+  }
+ ]
+}

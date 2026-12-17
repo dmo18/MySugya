@@ -1,0 +1,594 @@
+{
+ "reviewId": "mc1-13b-d1",
+ "daf": "13b",
+ "pageReading": "Lines 1-2 end the 13a refutation: with 'on condition your counterpart does not die', she may die mid-service, the get turns out void and he served with two houses. Lines 2-5: proposal 'on condition your counterpart dies' - rejected: she may die, the get is valid and he is left with no house. Lines 5-11: divorce both, one 'on condition your counterpart does not die', the other 'on condition you do not enter the synagogue' - rejected: both conditions may hold, both gets valid, no house. Lines 11-20: one 'on condition your counterpart does not die', the other 'on condition I enter the synagogue': if one dies the other remains; the worry that the counterpart dies mid-service (two houses retroactively) is answered: if he sees she is about to die he enters the synagogue first and makes that get valid retroactively. Lines 20-22: Rav Asi (or Rav Avira) objects: if 'his house' means one, two yevamot from one house should not undergo yibum; answer: 'yevimto yevimto' includes. Lines 22-23: Ravina (or Rav Sherevya) objects: then a betrothed woman should not undergo yibum; answer: 'hachutza' includes the arusa. Line 24: baraita (tanu rabbanan): a High Priest sacrifices as an onen and does not eat; R. Yehuda says 'all day'. Line 25: what is 'all day'? Rava: to bring him from his house. Lines 25-28: Abaye: according to R. Yehuda we remove him, as taught in a baraita: a priest standing at the altar who hears of a death leaves his service (R. Yehuda); R. Yosei says he finishes; and you say we bring him from his house? Lines 28-29: Rather Rava said: what is 'all day' - 'to say' (catchword, continues on 14a). Rashi 1-6 on the divorce and yibum lines; 7-27 on the onen baraita (Lev 21 permission, ban on eating from tithe a fortiori, mitzva to bring him to relieve his grief, R. Yehuda and the Rabbis reverse positions for a High Priest, the cited baraita is about a common priest); 28 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.title",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שתי יבמות הבאות מבית אחד"
+   },
+   "problem": "The Gemara speaks of two yevamot from one house (and two objections, two amplifications); the topic says three yevamot, three wives, three objections, three amplifications.",
+   "fix": "Replace 'three' with 'two' throughout (two yevamot, two wives, two objections, two amplifications)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sherevya (or Ravina)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מתקיף לה רבינא ואיתימא רב שרביה"
+   },
+   "problem": "The Hebrew names Ravina as the objector, with Rav Sherevya as the alternative attribution; the step reverses them.",
+   "fix": "Ravina (or, some say, Rav Sherevya)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן כהן גדול מקריב אונן ואינו אוכל"
+   },
+   "problem": "The ruling that the onen KG sacrifices but does not eat is the anonymous first clause of the baraita (tanna kamma); R. Yehuda only adds 'kol hayom' afterwards.",
+   "fix": "Baraita (tanna kamma)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי כל היום אמר רבא לא נצרכה"
+   },
+   "problem": "The interpretation 'to bring him from his house' is Rava's, not the baraita's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah rules the onen KG sacrifices but does not eat kodshim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן כהן גדול מקריב אונן"
+   },
+   "problem": "The ruling is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "The baraita rules the onen KG sacrifices but does not eat kodshim."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added sentence)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כהן גדול מקריב אונן ואינו אוכל"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubts; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / beyond the page",
+   "quote": "The mishna of Yoma says the KG performs the Yom Kippur service even as an onen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן כהן גדול מקריב אונן"
+   },
+   "problem": "No Mishnah is on this page; the source is a baraita (tanu rabbanan) and it does not mention Yom Kippur.",
+   "fix": "A baraita teaches that the High Priest sacrifices as an onen."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term",
+   "quote": "what is he permitted from doing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מקריב אונן ואינו אוכל"
+   },
+   "problem": "The question asks what he is 'permitted' from doing, but the baraita's point is what he is forbidden to do (eat).",
+   "fix": "what is he forbidden from doing?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Wife 1's get stands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דאי מייתא הא קיימא הא ואי מייתא הא קיימא הא"
+   },
+   "problem": "The Gemara says that if one wife dies the other remains (married). If Wife 2 dies, Wife 1's condition (that her counterpart not die) fails, so her get is void and she remains his wife; the write-up says her get stands, i.e. she is divorced.",
+   "fix": "If Wife 2 dies, Wife 1's get fails and she remains his wife; if Wife 1 dies, Wife 2 remains his wife (he does not enter the synagogue)."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The working conditional-divorce formula ties Wife 2's condition to the husband's own entry into the synagogue. Both subsequent yibum objections (covered in yoma-13b-s02) are resolved.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "ולחדא אמר לה ה\"ז גיטיך על מנת שאכנס"
+   },
+   "problem": "The topic is purely analytical (constructing a case); no ruling is stated in so many words, and the second sentence rests on lines 20-23 outside the topic's range.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The three-pronged conditional divorce formula remains valid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "יבמתו יבמתו ריבה"
+   },
+   "problem": "The topic answers two derashot-based objections; it states no halachic ruling, and 'three-pronged formula remains valid' is the write-up's own conclusion not on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, P1",
+   "quote": "resolved on 14a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא אמר רבא מאי כל היום לומר"
+   },
+   "problem": "The topic's own takeaway says the discussion is unresolved and cut off on this amud, so finalRuling must be empty; it also asserts what happens on 14a and adds 'on Yom Kippur', which the baraita does not say.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "glossary[2].en",
+    "glossary[3].en",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (single case turned general / added context)",
+   "quote": "Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תנו רבנן כהן גדול מקריב אונן ואינו אוכל"
+   },
+   "problem": "The baraita says a High Priest sacrifices as an onen, with no mention of Yom Kippur; Rashi (entries 7-14) grounds it in the general Torah permission of Lev 21 ('דרחמנא שרייה'), not in a Yom Kippur obligation overriding mourning. The write-up repeatedly frames it as Yom Kippur service and an obligation that overrides mourning.",
+   "fix": "Say the High Priest may sacrifice while an onen (the Torah permits it, per Rashi), without tying it to Yom Kippur or an overriding Yom Kippur duty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "glossary[0].en",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading target of the objection",
+   "quote": "They concern how the conditional divorce formula interacts with the separate law of levirate marriage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כיון דאמרן לעיל ביתו אין כאן שתים"
+   },
+   "problem": "Both objections attack the derivations from 'ביתו' (his house means one, not two; a betrothed woman is not 'his house'), as Rashi 2 and 5-6 explain, not the conditional divorce formula.",
+   "fix": "They challenge the derivation that 'his house' means one wife and excludes a betrothed woman, by applying it to the yibum verses."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact",
+   "quote": "the KG's brother dies childless and both wives face yibum",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שהיה לו שתי נשים"
+   },
+   "problem": "The objection concerns any man who had two wives and died; nothing on the page involves the KG's brother.",
+   "fix": "a man who had two wives dies childless and both wives face yibum",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "This ('to say') is the catchword anticipating 14a's opening comment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם מתה חבירתה קיימא הך"
+   },
+   "problem": "English is the catchword note belonging to entry 28; it does not translate this line ('If her counterpart dies, this one remains, since her get is not a get; on condition you do not enter, etc.').",
+   "fix": "'If her counterpart dies' - this one remains, since her get is not a get. 'On condition you do not enter [the synagogue], etc.' -"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "'If her counterpart dies' - this one remains, since her get is not a get.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם מתה חבירתה קיימא הך"
+   },
+   "problem": "English translates entry 1's Hebrew; this entry is only the catchword 'לומר'.",
+   "fix": "This ('to say') is the catchword anticipating 14a's opening comment."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "but regarding the High Priest they reversed their positions.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "להביאו מתוך ביתו מצוה הוא"
+   },
+   "problem": "English ('they reversed their positions') belongs to entry 26; this line reads 'To bring him from his house - it is a mitzva'.",
+   "fix": "'To bring him from his home' - it is a mitzva"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "'To bring him from his home' - it is a mitzva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וגבי כהן גדול החליפו שיטתן"
+   },
+   "problem": "English ('To bring him from his home - it is a mitzva') belongs to entry 19; this line says that regarding the High Priest they reversed their positions.",
+   "fix": "but regarding the High Priest they reversed their positions. 'he was"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he shall not become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולאמו לא יטמא"
+   },
+   "problem": "לא יטמא means 'he shall not become impure'; the English reverses it.",
+   "fix": "he shall not become impure"
+  },
+  {
+   "id": "F21",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Rava's first interpretation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי כל היום אמר רבא"
+   },
+   "problem": "Rava's interpretation stands in segment yoma-013b-l24 (lines 24-25); the link names l25, which begins later on line 25 with Abaye.",
+   "fix": "lineId yoma-013b-l24, vilnaLine 25"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P5 (Rashi's reason put in Rava's mouth)",
+   "quote": "because engagement in holy service alleviates his grief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כדי לפכח צערו"
+   },
+   "problem": "Rava says only 'to bring him from his house'; the reason (to relieve his distress) is Rashi's. Credit Rashi.",
+   "fix": "Rava interprets ... to bring him from his home to serve; Rashi explains this eases his grief."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "P1/P13",
+   "quote": "or a restriction on his service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא אמר רבא מאי כל היום לומר"
+   },
+   "problem": "The page breaks off at 'לומר'; naming the alternative reading ('a restriction on his service') anticipates 14a's content.",
+   "fix": "Say only that Rava offers a new explanation that continues on 14a.",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 settled meaning of an open phrase",
+   "quote": "specifying that the onen KG is engaged in service for the whole day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי כל היום"
+   },
+   "problem": "The Gemara asks what 'kol hayom' means and Rava's first reading is retracted; the step states one reading as R. Yehuda's meaning.",
+   "fix": "R. Yehuda adds 'kol hayom'; the Gemara asks what it means.",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 claim outside topic range",
+   "quote": "Two scholars then object from levirate marriage law; both are resolved by scriptural amplifications.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מתקיף לה רב אסי"
+   },
+   "problem": "This sentence describes lines 20-23, which belong to the next topic.",
+   "fix": "Delete the sentence or move it to sugyot[1].",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 same-screen tension",
+   "quote": "the same word can be restrictive in one verse and expansive in another",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "יבמתו יבמתו ריבה"
+   },
+   "problem": "The rest of the topic stresses that 'bayto' is not reinterpreted; the answers use other words (yevimto, hachutza), so the page does not show one word being expansive elsewhere.",
+   "fix": "Learners may assume a restriction derived from one word blocks a law elsewhere; here other words in the yibum verses include those cases."
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "two scholars raise objections from levirate marriage law that must be addressed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "יבמתו יבמתו ריבה"
+   },
+   "problem": "Both objections are answered on the page; 'must be addressed' suggests they are left open.",
+   "fix": "two scholars raise objections from levirate law, each answered from a verse"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 contract/wording",
+   "quote": "the acute mourner is supposed to stay home and grieve",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כהן גדול מקריב אונן"
+   },
+   "problem": "The hint is not a question and adds a premise not on the page.",
+   "fix": "Make it a question, e.g. What may the onen High Priest do and not do, and what does 'kol hayom' add?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 28,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "sugyot[0].prerequisiteKnowledge[0] 'seven failed formulas from 13a': the context gives only the last lines of 13a, so the count cannot be verified from the packet.",
+  "relatedSugyot ids on 13a and 14a: not in the packet.",
+  "conceptRefs: compared with segment refs only; sugyot[2].conceptRefs omits Yoma.13b.7 (Abaye's segment), noted but not judged.",
+  "Segment English (owner layer) read; no finding filed."
+ ]
+}

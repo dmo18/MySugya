@@ -1,0 +1,12 @@
+Ledger for 13b filled at /tmp/rev/mc1-13b-l1/ledger.json (review id mc1-13b-l1). I wrote no leadRuling and used no dashes.
+
+1. Entries filled: all 3 topics (yoma-13b-s01, s02, s03), 168 entries in total. SEMANTIC entries carry claims. METADATA entries (step types, takeaway types, difficulty, visualizable types) carry a specific one-sentence note. Every topic has dafEndState (s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE) and all 16 staleContentSweep categories noted, with found=false.
+2. Claims quoted: roughly 330, taken from Gemara lines (g) and Rashi entries (r). Multi-sentence fields such as dafLevel.summary and display.whats have one claim per sentence. importsNextDafConclusion is false everywhere. The page only shows that Rava's new explanation is cut off at line 29; it does not show what comes next.
+3. Defects recorded: S1=0, S2=0, S3=1. The one S3 is on yoma-13b-s02 learning.memoryAnchor, where the text spells the printed יבמתו as "yevamato yevamato" while the rest of the page uses "yevimto". It is the same sense in a variant spelling (P6).
+4. Checker result: FAIL, but the only remaining problems are that one recorded S3, which needs a lead repair or a lead ruling. Every quote is verified on its cited line and inside its topic's range.
+5. Judgement calls and observations:
+   - The s01 prerequisiteKnowledge items rest on 13a background. The topic starts at line 1, but the ledger has no continuity declaration, and the checker refuses previous-amud ("p") quotes without one. I quoted the current page's lines 1-2, 12, 14, 17 and 19 instead and recorded no defect.
+   - Two source links in s02 give Vilna line 22 for the arusah objection and its answer, which stand on line 23 (step-02 and quizSeeds[0]). Under P2 these are S3 and sit in the sourceRef line numbers, which the ledger has no path for, so they are not in the ledger and not counted below.
+   - The s01 lineRange ends at 19, but its last words "גיטא למפרע" stand at the head of line 20. Under P11 this is an S3 coordinate point, not recorded because the ledger has no path for it.
+
+mc1-13b-l1: defects S1=0 S2=0 S3=1

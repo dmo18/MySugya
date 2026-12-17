@@ -1,0 +1,322 @@
+{
+ "reviewId": "mc1-13b-d2",
+ "daf": "13b",
+ "pageReading": "1-4 retroactivity objection to 'counterpart dies' formula; 5-10 paired formula (counterpart not die / not enter synagogue) refuted, both gets valid; 11-19 working formula: wife one 'counterpart not die', wife two 'I enter synagogue'; mid-service death objection answered by his preemptive entry. 20-22 Rav Asi/Rav Avira objection: two yevamot of one house; answered by yevamto yevamto ribah. 22-23 Ravina/Rav Sherevya: arusah; answered by hachutza. 24-25 baraita: KG sacrifices as onen, does not eat; R. Yehuda: all day; Rava: only to bring him from his house. 25-28 Abaye objects from baraita (R. Yehuda: common priest leaves; R. Yosei: completes). 28-29 Rava revises, cut off at 'lomar'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "This ('to say') is the catchword anticipating 14a's opening comment.",
+   "problem": "English of entry 1 is the catchword note that belongs to entry 28; Hebrew says if her counterpart dies this one remains since her get is not a get.",
+   "fix": "'If her counterpart dies' - this one remains, since her get is not a get. 'On condition you do not enter [the synagogue], etc.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אם מתה חבירתה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "'If her counterpart dies' - this one remains, since her get is not a get.",
+   "problem": "Entry 28 is only the catchword 'to say' (line 28 ends 'what is the entire day', segment 29 'לומר'); its English is entry 1's translation.",
+   "fix": "'to say' - catchword anticipating 14a.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מאי כל היום"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "'And he does not eat' - that only the following was permitted here:",
+   "problem": "Entry 7 is 'sacrifices an onen - for the Torah permitted it, as it is written'; English is entry 15's.",
+   "fix": "'Sacrifices as an onen' - for the Torah permitted it, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דרחמנא שרייה דכתיב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "'Sacrifices as an onen' - since the Torah permitted it, as it is written",
+   "problem": "Entry 15 is 'and he does not eat - only service was permitted here, sacred food is forbidden to an onen'; English is entry 7's.",
+   "fix": "'And he does not eat' - only service was permitted here,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שלא הותרה כאן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from the more stringent tithe",
+   "problem": "Hebrew says the lighter (lenient) tithe, English says more stringent; the a fortiori argument is from the lighter to the heavier.",
+   "fix": "from the lenient tithe, about which the Torah says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ממעשר הקל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina (or Rav Sherevya)",
+   "problem": "The first objection (two yevamot from one house, lines 20-22) is by Rav Asi, or some say Rav Avira. Ravina/Rav Sherevya object second (arusah).",
+   "fix": "Rav Asi (or Rav Avira)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתקיף לה רב אסי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Later halakhic ruling not on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "החוצה לרבות את הארוסה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line / contradicts s01",
+   "quote": "The two-pronged conditional divorce formula remains invalid.",
+   "problem": "The page presents the final formula (lines 11-19) as the working one and the objections are to the 'one house' derivation; saying the formula 'remains invalid' contradicts topic 1 and is not on the page.",
+   "fix": "Both objections are answered by an amplification (yevamato yevamato; hachutza); delete the claim about the formula remaining invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דאי מייתא הא קיימא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "R. Yosei agrees, holding he finishes",
+   "problem": "R. Yosei disagrees with R. Yehuda: he says the priest completes the service.",
+   "fix": "R. Yosei disagrees, holding he completes the service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "יגמור ואת אמרת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Abaye cites a Mishnah in R. Yehuda's own name",
+   "problem": "The source Abaye cites is introduced with 'dtanya', a baraita, not a Mishnah.",
+   "fix": "Abaye cites a baraita in R. Yehuda's own name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דתניא היה עומד"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P4/precision",
+   "quote": "If Wife 2 dies, Wife 1's get stands",
+   "problem": "Hebrew/Rashi 1: if the counterpart dies, Wife 1's condition (that she not die) fails and she remains his wife because her get is not a get; 'get stands' reads as valid. Could be S2.",
+   "fix": "If Wife 2 dies, Wife 1 remains his wife (her get is void)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דאי מייתא הא קיימא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added/contradicted by Rashi",
+   "quote": "implies only one can do yibum",
+   "problem": "The objection is that the two yevamot should not do yibum at all (Hebrew 'לא יתייבמו', Rashi 3-4 'not even one of them'), not that only one can.",
+   "fix": "'bayto' (one house) implies that neither can do yibum",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "לא יתייבמו יבמתו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "Name order",
+   "quote": "Rav Sherevya (or Ravina)",
+   "problem": "Hebrew: Ravina, and some say Rav Sherevya; order reversed.",
+   "fix": "Ravina (or, some say, Rav Sherevya)"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "three competing demands",
+   "problem": "Only two demands are listed and the hint is not a question.",
+   "fix": "two competing demands ... ?"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S2 beyond the page, lowered for doubt",
+   "quote": "The mishna of Yoma says the KG performs the Yom Kippur service even as an onen.",
+   "problem": "No Mishnah on this page says that; the baraita on line 24 does not mention Yom Kippur.",
+   "fix": "Delete or mark as background.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P1/P3",
+   "quote": "resolved on 14a",
+   "problem": "Page is cut off; saying the matter is resolved on 14a states what the continuation does. Also the baraita ruling is not named as baraita.",
+   "fix": "Say the baraita rules he sacrifices but does not eat; the discussion continues on 14a.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "unverifiable number",
+   "quote": "The seven failed formulas from 13a",
+   "problem": "The number seven is not checkable from the packet's 13a context.",
+   "fix": "Verify against 13a.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S2 misleading, lowered for doubt",
+   "quote": "the formula creates an impossible levirate situation: two women, one yibum obligation",
+   "problem": "The objection (Hebrew line 21-22) is to the 'one house' derivation: two yevamot of one house would not be able to do yibum; it is not an objection that the formula creates a situation.",
+   "fix": "If 'house' means one wife only, two yevamot from one house should not do yibum.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 28,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Page 13a previous content beyond context lines",
+  "relatedSugyot ids"
+ ]
+}
