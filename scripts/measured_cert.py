@@ -1107,9 +1107,77 @@ def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], ke
     return False
 
 
+OWNER_LAYERS = ("segmentEn",)
+_OWNER_PATH = re.compile(r"segments\[([A-Za-z0-9._-]+)\]\.en")
+
+
+def _plain_en(text: Any) -> str:
+    text = re.sub(r"<[^>]+>", "", str(text or ""))
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def _strings(node: Any):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for v in node.values():
+            yield from _strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _strings(v)
+
+
+def owner_layer_finding(f: Dict[str, Any], packet: Dict[str, Any] | None) -> bool:
+    """A finding is about the owner-only Gemara English when it says so, every
+    path is the shown English of a segment that exists on the reviewed packet
+    and is Sefaria's own text (not a project correction), and its Hebrew is
+    quoted from one of those segments. Layout findings are not exempted: the
+    layout fingerprint also carries topic placement, which overlaps the line
+    ranges the certification repairs (red-team 2026-12-17)."""
+    if not isinstance(packet, dict) or f.get("layer") not in OWNER_LAYERS:
+        return False
+    paths = f.get("paths")
+    if not (isinstance(paths, list) and paths):
+        return False
+    segs = {s.get("id"): s for s in packet.get("segments") or [] if isinstance(s, dict)}
+    ids = []
+    for x in paths:
+        m = _OWNER_PATH.fullmatch(x) if isinstance(x, str) else None
+        if not m or m.group(1) not in segs or segs[m.group(1)].get("enIsProjectCorrection"):
+            return False
+        ids.append(m.group(1))
+    # The English the finding quotes must be in a cited segment's shown
+    # English and nowhere in the write-up or the Rashi English, so a write-up
+    # or Rashi error cannot be filed under a segment path (second red-team of
+    # PR 859, 2026-12-17).
+    quote = _plain_en(f.get("quote"))
+    if len(quote) < 8 or not any(quote in _plain_en(segs[i].get("enShown")) for i in ids):
+        return False
+    if any(quote in _plain_en(t) for t in _strings(packet.get("writeup"))) or any(
+            quote in _plain_en(r.get("en")) for r in packet.get("rashi") or [] if isinstance(r, dict)):
+        return False
+    heb = f.get("hebrew")
+    if not isinstance(heb, dict):
+        return False
+    if heb.get("src") == "s":
+        return heb.get("lines") in ids
+    if heb.get("src") == "g":
+        lines = heb.get("lines")
+        lines = lines if isinstance(lines, list) else [lines]
+        for sid in ids:
+            seg = segs[sid]
+            first = seg.get("startVilnaLine")
+            if not isinstance(first, int):
+                continue
+            last = first + str(seg.get("he") or "").count("\n")
+            if lines and all(isinstance(n, int) and first <= n <= last for n in lines):
+                return True
+    return False
+
+
 def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | None, rulings: Any,
                        v12: bool = False, key: Dict[str, Any] | None = None,
-                       independent: Any = None) -> Tuple[Dict[str, int], List[str]]:
+                       independent: Any = None, packet: Dict[str, Any] | None = None) -> Tuple[Dict[str, int], List[str]]:
     """Count the confirmed real findings of one review from the reviewer's own
     file and the lead's written rulings. A finding matched to a planted error
     is not a real finding. A reviewer S1 or S2 that is not a planted error
@@ -1152,14 +1220,19 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
         if ruling["verdict"] == "PLANTED" and fid not in planted:
             problems.append(f"finding {fid}: PLANTED is only for a finding that touches a planted error")
             continue
-        if v12 and needs_independent_ruling(f, ruling, key):
+        owner = (v12 and ruling.get("verdict") == "CONFIRMED" and f.get("severity") in BLOCKING
+                 and ruling.get("severity", f.get("severity")) in BLOCKING and owner_layer_finding(f, packet))
+        if v12 and (owner or needs_independent_ruling(f, ruling, key)):
             ind = independent.get(fid)
             if not (isinstance(ind, dict) and ind.get("verdict") in VERDICTS
                     and len(str(ind.get("reason") or "").strip()) >= 20):
                 problems.append(f"finding {fid}: the lead's {ruling['verdict']} "
                                 f"{ruling.get('severity', '')} takes a reviewer {f.get('severity')} off the page "
-                                "and needs an independent adjudicator's ruling")
+                                + ("as an owner-layer flag " if owner else "")
+                                + "and needs an independent adjudicator's ruling")
                 continue
+            if owner and not (ind.get("verdict") == "CONFIRMED" and ind.get("ownerLayer") is True):
+                owner = False  # the adjudicator did not confirm it is Sefaria's English, so it counts in full
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
         if v12 and ruling["verdict"] == "REJECTED" and f.get("severity") in BLOCKING:
             counts["rejectedBlocking"] = counts.get("rejectedBlocking", 0) + 1
@@ -1169,6 +1242,14 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                 sev = None
             if sev not in SEVERITIES:
                 problems.append(f"finding {fid}: confirmed ruling needs a severity")
+                continue
+            if v12 and owner and sev in BLOCKING:
+                # Standard: findings in the two owner-only layers (the Gemara
+                # English shown and the Hebrew layout) are flagged for the
+                # owner and never block a page. They are counted apart and
+                # the record must list each one in ownerLayerFlags.
+                counts["ownerFlagged"] = counts.get("ownerFlagged", 0) + 1
+                counts.setdefault("ownerFlaggedIds", []).append(fid)
                 continue
             counts[sev] += 1
     for fid in sorted(set(rulings) - ids):
@@ -1290,6 +1371,7 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
     out["evidence"]["findings"] = file_sha256(fpath)
     score = None
     key = None
+    reviewed_packet = None
     if v12 and not no_provenance:
         _handback(ev, rid, out, problems)
     if kpath.exists():
@@ -1302,6 +1384,7 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         score = score_seeds(key, findings, quote_required=v12)
         if v12:
             stored = load_stored_packet(module, daf, str(key.get("cleanPacketDigest") or ""))
+            reviewed_packet = stored
             if stored is not None:
                 problems.extend(f"{rid}: {x}" for x in check_findings(stored, findings))
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
@@ -1311,7 +1394,8 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         merged, iprobs = load_independent(module, daf, adjudication)
         problems.extend(iprobs)
         independent = merged.get(rid) or {}
-    counts, probs = adjudicated_counts(findings, score, rulings, v12=v12, key=key, independent=independent)
+    counts, probs = adjudicated_counts(findings, score, rulings, v12=v12, key=key, independent=independent,
+                                       packet=reviewed_packet)
     out["confirmed"] = counts
     problems.extend(f"{rid}: {x}" for x in probs)
     return out, problems
@@ -1551,6 +1635,9 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
     final = [r for r in rec["reviews"] if r["candidateFingerprint"] == rec["candidateFingerprint"]]
     rec["openFindings"] = {sev: max((r["confirmed"][sev] for r in final), default=0) if sev in BLOCKING
                            else sum(r["confirmed"][sev] for r in final) for sev in SEVERITIES}
+    owner_flagged = [f"{r['reviewId']} {fid}" for r in rec["reviews"] for fid in r["confirmed"].get("ownerFlaggedIds") or []]
+    if owner_flagged:
+        rec["ownerFlaggedFindings"] = owner_flagged
     for k in ("leadFindingsBeforeRepair", "ownerLayerFlags", "limitations", "notes", "roundLimitWaiver", "escalation"):
         if k in meta:
             rec[k] = copy.deepcopy(meta[k])
@@ -1867,6 +1954,14 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     for r in reviews:
         if r.get("candidateFingerprint") == rec["candidateFingerprint"] and (r["confirmed"]["S1"] or r["confirmed"]["S2"]):
             incomplete.append(f"review {r.get('reviewId')} confirmed S1 or S2 findings on the final candidate")
+    flags = [str(x).strip() for x in (rec.get("ownerLayerFlags") or [])]
+    for r in reviews:
+        for fid in (r.get("confirmed") or {}).get("ownerFlaggedIds") or []:
+            head = f"{r.get('reviewId')} {fid}"
+            # each flag is its own entry that opens with "<reviewId> <findingId>"
+            if not any(x.startswith(head) and (len(x) == len(head) or not (x[len(head)].isalnum() or x[len(head)] == "_"))
+                       for x in flags):
+                incomplete.append(f"owner-layer finding {r.get('reviewId')} {fid} is not listed in ownerLayerFlags")
     if incomplete:
         return "INCOMPLETE", incomplete
     if live:

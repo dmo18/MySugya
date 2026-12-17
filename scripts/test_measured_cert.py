@@ -29,7 +29,7 @@ def packet() -> dict:
     return {
         "module": "demo", "daf": "2a",
         "vilnaLines": [{"n": 1, "he": 'אמר רב נחמן הותרה היא בציבור'}, {"n": 2, "he": 'ורב ששת אמר דחויה היא'}, {"n": 3, "he": "דכל"}],
-        "segments": [{"id": "demo-002a-l01", "startVilnaLine": 1, "topic": "t1", "he": "אָמַר רַב נַחְמָן: הוּתְּרָה הִיא בְּצִיבּוּר", "enShown": "x"}],
+        "segments": [{"id": "demo-002a-l01", "startVilnaLine": 1, "topic": "t1", "he": "אָמַר רַב נַחְמָן: הוּתְּרָה הִיא בְּצִיבּוּר", "enShown": "Rav Nachman said: it is <b>permitted</b> in public."}],
         "rashi": [
             {"n": 1, "he": "הותרה. אין צריך לחזר:", "en": "Permitted - there is no need to seek out pure priests at all.", "linkedGemaraLineIds": ["demo-002a-l01"]},
             {"n": 2, "he": "דחויה. בקושי:", "en": "Overridden - only with difficulty is the impurity set aside here.", "linkedGemaraLineIds": ["demo-002a-l01"]},
@@ -982,9 +982,85 @@ def test_history_check() -> None:
         mc.REPO, mc.assurance_dir = saved
 
 
+def test_owner_layer() -> None:
+    """Owner-only Gemara English (2026-12-17): a confirmed S1 or S2 in Sefaria's
+    shown English is flagged for the owner, never blocks the page, needs an
+    independent ruling and must be listed in ownerLayerFlags. A write-up,
+    layout, invented-segment or project-correction finding cannot be
+    relabelled out of the count (red-team of PR 859)."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            seg = {"id": "O1", "severity": "S2", "layer": "segmentEn", "paths": ["segments[demo-002a-l01].en"],
+                   "problem": "The shown English names the wrong speaker.", "quote": "it is permitted in public",
+                   "hebrew": {"src": "g", "lines": 1, "quote": "רב נחמן"}}
+            confirmed = {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
+                                              "reason": "Real error in the Sefaria English shown; owner layer."}}}
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2", "ownerLayer": True,
+                                                                       "reason": "The English shown names the wrong speaker."}}}}]}
+
+            def build(f, flags=None, independent=True):
+                meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [f]})
+                ev = mc.evidence_dir("demo", "2a")
+                if independent:
+                    mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+                    (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
+                if flags is not None:
+                    meta["ownerLayerFlags"] = flags
+                return mc.build_record("demo", "2a", meta)
+
+            rec, problems = build(seg, independent=False)
+            check(any("owner-layer flag" in x for x in problems), "the lead alone cannot park an owner-layer S2")
+            rec, problems = build(seg)
+            check(not problems and rec["reviews"][0]["confirmed"]["S2"] == 0
+                  and rec["reviews"][0]["confirmed"].get("ownerFlagged") == 1, "an owner-layer S2 is counted apart")
+            res = st(rec)
+            check(res[0] == "INCOMPLETE" and any("ownerLayerFlags" in x for x in res[1]),
+                  "an owner-layer finding must be listed in ownerLayerFlags")
+            for flags in (["see mc1-2a-c1", "O1 whatever"], ["NOT mc1-2a-c1 O1"], ["mc1-2a-c1 O12: other"]):
+                rec, _ = build(seg, flags)
+                check(st(rec)[0] != "MEASURED", f"loose flag text {flags} does not list the finding")
+            rec, _ = build(seg, ["mc1-2a-c1 O1: the shown English names the wrong speaker (Sefaria layer)."])
+            check(st(rec)[0] == "MEASURED", "a listed owner-layer finding does not block the page")
+            plain = copy.deepcopy(ind)
+            del plain["adjudications"][0]["rulings"]["mc1-2a-c1"]["O1"]["ownerLayer"]
+            saved_ind = ind
+            ind = plain
+            rec, _ = build(seg, ["mc1-2a-c1 O1: listed."])
+            check(rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
+                  "without the adjudicator's ownerLayer confirmation the finding counts in full")
+            ind = saved_ind
+            for bad in ({"layer": "writeup"}, {"layer": "layout", "paths": ["segments[demo-002a-l01].layout"]},
+                        {"paths": ["segments[demo-002a-l01]"]}, {"paths": ["segments[demo-002a-l99].en"]},
+                        {"paths": ["segments[sugyot[0].en"]},
+                        {"hebrew": {"src": "g", "lines": 2, "quote": "רב נחמן"}},
+                        {"paths": ["segments[demo-002a-l01].en", "sugyot[0].display.title"]},
+                        {"quote": "It is permitted."}, {"quote": "not on the page anywhere"},
+                        {"severity": "S3"}):
+                f = dict(seg, **bad)
+                rec, _ = build(f, ["mc1-2a-c1 O1: listed."])
+                check(rec["reviews"][0]["confirmed"].get("ownerFlagged", 0) == 0 and st(rec)[0] != "MEASURED",
+                      f"a finding with {bad} is not owner-flagged and blocks")
+            p = packet()
+            check(mc.owner_layer_finding(seg, p), "a finding on Sefaria's shown English is owner-only")
+            p["segments"][0]["enIsProjectCorrection"] = True
+            check(not mc.owner_layer_finding(seg, p), "a project-authored English correction is not owner-only")
+            check(not mc.owner_layer_finding(seg, None), "without the reviewed packet nothing is owner-only")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check):
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")
