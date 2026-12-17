@@ -24848,7 +24848,7 @@ const DAF_CONTENT = {
   "11b": {
     canonicalRef: "Yoma 11b",
     daf: "11b",
-    summary: "11b concludes the baraita about which structures require a mezuza: gatehouses, porticos and balconies are excluded (not for dwelling); bathrooms, tanneries, bathhouses and mikvaot are excluded (not designed for honor); Temple Mount, chambers and courtyards are excluded (sacred, not mundane) - a decisive refutation of Rav Yehuda. A second tannaitic dispute lists six (actually seven) gate types that are exempt, including the Median gate (a domed arch), subject to a dispute between R. Meir and the Rabbis about whether theoretical enlargement completes a measurement. The daf then establishes that synagogue, woman's house and partners' house all require a mezuza and are susceptible to tzaraat; the mezuza verse's leftover restrictive sense is redeployed by Rava to fix the mezuza's placement on the right side of the doorway, while the tzaraat verse's leftover restrictive sense is redeployed to a separate moral - a stingy homeowner who hoards his vessels and falsely denies owning them will be exposed by God through tzaraat, excluding one who lends his vessels to others. A further baraita contradicting the synagogue-tzaraat ruling draws two resolutions - tanna attribution, then a caretaker's-residence distinction - before a third alternative begins and is cut off mid-sentence at the daf's physical end, left unresolved.",
+    summary: "The amud opens in the middle of a baraita on mezuza: from the word 'house' it excludes places not designated for dwelling (a gatehouse, a portico, a balcony), places not made for honor (a bathroom, a tannery, a bathhouse, a ritual bath) and sacred places (the Temple Mount, its chambers and courtyards). The Gemara declares a refutation; Rashi: perforce the unspecified case is a tannaitic dispute. Rav Shmuel bar Yehuda then teaches before Rava that six gates are exempt but names seven; Rava objects, and the reply is that the Median gate is a tannaitic dispute: for a dome, R. Meir obligates and the Rabbis exempt. Abaye limits their dispute to a dome ten handbreadths high with three at its foot that is under four wide but could be carved out to four: R. Meir holds one carves to complete, the Rabbis hold one does not. A baraita obligates a synagogue, a woman's house and a partners' house in mezuza; the Gemara rejects reading 'your house' as excluding a woman or partners, citing 'so that your days and the days of your children be multiplied', and applies 'your house' to Rava's teaching 'the way of your entering'. A parallel baraita makes the same three houses subject to plague impurity; 'in the house of the land of your possession' includes them, and 'his' is read as the man who keeps his house to himself and will not lend his vessels, whom God exposes when he empties his house. The Gemara then challenges the synagogue ruling from a baraita that excludes synagogues and study halls. It answers that one baraita is R. Meir and the other the Rabbis (citing their dispute over mezuza on a synagogue without a residence), or that both are the Rabbis, one speaking of a synagogue with a residence and one without. A third answer begins, that both speak of a synagogue without a residence, and the amud ends in the middle of it.",
     sugyot: [
       {
         id: "yoma-011b-s01",
@@ -24862,29 +24862,29 @@ const DAF_CONTENT = {
           endVilnaLine: 10
         },
         display: {
-          title: "Concluding the baraita - three reasons for exemption",
-          oneLine: "The baraita concludes with three categories of mezuza-exempt structures: not-for-dwelling, not-for-honor, and sacred but non-residential.",
-          shortSummary: "The baraita lists three grounds for mezuza exemption. First: gatehouse, portico, and balcony are exempt because they are not designated as dwellings - people pass through or rest there but do not live there. Second: bathroom, tannery, bathhouse, and mikveh are exempt because they lack the quality of honor (kavod) that a mezuza requires - undressing or undignified work makes the space inappropriate for the sacred text. Third: Temple Mount, Temple chambers and courtyards are exempt because they are sacred but not mundane residences. This third category is a definitive refutation of Rav Yehuda's position that the Parhedrin chamber mezuza was a Torah obligation.",
-          whats: "The baraita that was cut off at the end of 11a now concludes on 11b. Three exclusion principles from the word 'house': (1) not designated for dwelling (gatehouse, portico, balcony); (2) not designed for honor (bathroom, tannery, bathhouse, mikveh); (3) sacred-but-not-residential (Temple precinct) - stated on vilnaLines 8-9 after the hypothetical extension on vilnaLine 7. The third is sealed as the decisive refutation of Rav Yehuda's claim that the Parhedrin chamber required a Torah-level mezuza by the word תיובתא opening vilnaLine 10.",
-          hint: "The Gemara builds its list of exemptions by repeated application of the same verse - each time drawing a different inference from the word 'house.' The sacred/mundane distinction is the most unexpected: one might think a holier space deserves a mezuza, but sanctity and residential character are different categories."
+          title: "End of the baraita: three exclusions from 'house', and a refutation",
+          oneLine: "The amud opens at the end of a baraita, with three exclusions drawn from the word 'house' (not for dwelling, not made for honor, sacred), and the Gemara declares a refutation (teyuvta).",
+          shortSummary: "The amud opens in the middle of a baraita on mezuza, which continues with three proposals, each answered from the word 'house' (bayit). One might include a gatehouse, a portico and a balcony: but a house is designated for dwelling, so places not designated for dwelling are excluded. One might include a bathroom, a tannery, a bathhouse and a ritual bath: but a house is made for honor, so places not made for honor are excluded. One might include the Temple Mount, its chambers and its courtyards: but a house is non-sacred, so sacred places are excluded. The Gemara then says: a refutation (teyuvta). Rashi explains: perforce the unspecified case is a tannaitic dispute.",
+          whats: "Lines 1 to 9 end a baraita on mezuza. Each proposal is answered by 'the verse says house' (ת\"ל בית): a house is designated for dwelling (מיוחד לדירה), made for honor (העשוי לכבוד), and non-sacred (שהוא חול). Line 10 opens with תיובתא, a refutation; Rashi: perforce the unspecified case is a tannaitic dispute (ועל כרחך סתמא תנאי היא). Who is refuted is set out on the previous amud (see Before you start).",
+          hint: "What three things does the baraita learn from the word 'house', and what does Rashi say the refutation on line 10 forces?"
         },
         learning: {
-          learnerQuestion: "Why would the Temple Mount - the holiest place in the world - be exempt from mezuza? Shouldn't holier places have more, not fewer, religious obligations?",
-          coreTension: "Mezuza marks a domestic residence, not a sacred site. The Temple Mount is sacred (kodesh) not residential (dirat adam). These are different halakhic categories: domestic sanctity vs. Temple sanctity. The mezuza belongs in the first category, not the second.",
-          coreMove: "The Gemara identifies three distinct reasons for exemption (not-dwelling, not-honor, not-mundane-residential), showing that mezuza obligation is multi-conditional: a space must be (1) used as a dwelling, (2) used with dignity, and (3) not a sacred precinct reserved for Temple service.",
-          resolution: "The three-part framework is established. The Temple Mount/chamber exemption definitively answers the question of the Parhedrin chamber: since the whole Temple is categorically exempt, the Parhedrin chamber's mezuza must be rabbinic only. This confirms the Sages' position against Rav Yehuda.",
+          learnerQuestion: "If the word 'house' could be stretched to a gatehouse, a bathhouse or the Temple Mount, what does the baraita say a 'house' must be?",
+          coreTension: "Each proposed extension of mezuza is tested against what a 'house' is, so the baraita has to say where the obligation stops.",
+          coreMove: "Three times the baraita answers 'one might think I include...' (יכול שאני מרבה) with 'the verse says house': a house is designated for dwelling, made for honor, and non-sacred. Each proposed place that lacks one of these is excluded.",
+          resolution: "The baraita excludes places not designated for dwelling, places not made for honor, and sacred places, and the Gemara declares a refutation (תיובתא). Rashi: perforce the unspecified case is a tannaitic dispute.",
           takeaway: {
-            type: "legal_principle",
-            text: "A mezuza marks a human home, not divine space. The Temple's exemption from mezuza reveals that mezuza is a domestic institution - it belongs where people live, not where God is formally served. This is why the KG's personal chamber required a special decree: the Temple setting normally exempts everything there from mezuza."
+            type: "derivation_principle",
+            text: "In this baraita the one word 'house' supplies three tests: designated for dwelling, made for honor, and non-sacred. A place that fails any one of them is excluded from mezuza."
           },
           reasoningPattern: {
-            id: "multi-condition-exemption",
-            category: "halakhic condition analysis",
-            notes: "Mezuza requires three positive conditions (dwelling, honor, mundane-residential). The baraita systematically eliminates structures that fail one of these three tests, building a complete framework for mezuza eligibility."
+            id: "yakhol-talmud-lomar",
+            category: "derivation from a verse",
+            notes: "Each step pairs a proposed inclusion (יכול שאני מרבה) with a limiting reading of the same word (ת\"ל בית, מה בית ... יצאו), so the baraita produces three separate tests."
           },
-          ahaMoment: "The Temple exemption is the most counterintuitive: holier = less mezuza obligation, not more. This reveals a deep halakhic principle: domestic law and Temple law operate in different categories. The mezuza tracks the human household, not divine service.",
-          learningBlocker: "Students may confuse 'exempt from mezuza' with 'less holy' or 'not important.' The Temple's exemption has nothing to do with its holiness - it is exempt because it is a sacred precinct, not a domestic residence, and mezuza is specifically a domestic institution.",
-          memoryAnchor: "Three exemptions, three reasons: (1) Gatehouse - you pass through, not live in. (2) Bathroom - undressing, no kavod. (3) Temple Mount - sacred but not your house. The third is the knockout punch against Rav Yehuda's Torah-level claim."
+          ahaMoment: "The Temple Mount is not excluded for lack of honor. The baraita gives it its own test: a house is non-sacred (מה בית שהוא חול), so sacred places are excluded.",
+          learningBlocker: "Learners may read the three exclusions as one reason. The baraita gives a different reason for each group: not designated for dwelling, not made for honor, sacred.",
+          memoryAnchor: "Dwelling, honor, non-sacred: the gatehouse fails dwelling, the bathhouse fails honor, the Temple Mount fails non-sacred. Then: teyuvta."
         },
         lines: [
           { id: "yoma-011b-l01", kind: "gemara", he: "בֵּית שַׁעַר, אַכְסַדְרָה וּמִרְפֶּסֶת — תַּלְמוּד לוֹמַר: ״בַּיִת״, מָה\nבַּיִת מְיוּחָד לְדִירָה, יָצְאוּ אֵלּוּ שֶׁאֵין מְיוּחָדִין\nלְדִירָה.",
@@ -24900,58 +24900,73 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "assertion",
-            label: "Exemption 1: not-dwelling structures",
+            type: "derivation",
+            label: "Not designated for dwelling: excluded",
             speaker: "Baraita",
-            text: "Gatehouse, portico, and balcony are exempt from mezuza because they are not designated as dwellings. People may pass through or rest there, but these spaces are not someone's home.",
+            text: "One might include a gatehouse, a portico and a balcony; the verse says 'house': as a house is designated for dwelling, places not designated for dwelling are excluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l01",
                 vilnaLine: 1,
-                note: "First exemption category: structures not used as dwellings"
+                note: "בית שער אכסדרה ומרפסת ת\"ל בית מה"
               }
             ]
           },
           {
             id: "step-02",
-            type: "assertion",
-            label: "Exemption 2: structures lacking honor",
+            type: "derivation",
+            label: "Not made for honor: excluded",
             speaker: "Baraita",
-            text: "Bathroom, tannery, bathhouse, and mikveh are exempt because these spaces lack the quality of kavod (honor/dignity) that makes a space appropriate for a mezuza containing the Shema.",
+            text: "One might include even a bathroom, a tannery, a bathhouse and a ritual bath; the verse says 'house': as a house is made for honor, all that is made for honor is included, and places not made for honor are excluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l03",
                 vilnaLine: 3,
-                note: "Second exemption category: undignified spaces"
+                note: "יכול שאני מרבה אף בית הכסא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l03",
+                vilnaLine: 5,
+                note: "מה בית העשוי לכבוד"
               }
             ]
           },
           {
             id: "step-03",
-            type: "resolution",
-            label: "Exemption 3: Temple precinct - refutation of Rav Yehuda",
+            type: "derivation",
+            label: "Sacred places: excluded",
             speaker: "Baraita",
-            text: "The hypothetical extension on vilnaLine 7 asks whether the Temple Mount, chambers and courtyards should also be included. The actual exclusion is stated on vilnaLines 8-9: 'house' implies a mundane (non-sacred) structure, so sacred precincts are excluded. This exclusion is sealed as the decisive refutation of Rav Yehuda by the word תיובתא opening vilnaLine 10: since the whole Temple precinct is categorically exempt, the Parhedrin chamber's mezuza must be only rabbinic.",
+            text: "One might include the Temple Mount, the chambers and the courtyards; the verse says 'house': as a house is non-sacred, all that is non-sacred is included, and sacred places are excluded.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l07",
                 vilnaLine: 7,
-                note: "Hypothetical extension to Temple Mount and chambers - not yet resolved"
+                note: "אף הר הבית והלשכות"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l07",
                 vilnaLine: 8,
-                note: "The actual exclusion: 'house' implies mundane, excluding sacred precincts"
-              },
+                note: "מה בית שהוא חול"
+              }
+            ]
+          },
+          {
+            id: "step-04",
+            type: "refutation",
+            label: "The Gemara declares a refutation",
+            speaker: "Gemara",
+            text: "The Gemara concludes: a refutation (תיובתא). Rashi: perforce the unspecified case is a tannaitic dispute.",
+            sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l10",
+                lineId: "yoma-011b-l07",
                 vilnaLine: 10,
-                note: "Opening word תיובתא seals this exclusion as the decisive refutation of Rav Yehuda's Torah-level claim"
+                note: "תיובתא"
               }
             ]
           }
@@ -24959,33 +24974,32 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The three conditions for mezuza obligation: dwelling, honor, mundane residential",
-          "Why sacred Temple space is categorically different from domestic space",
-          "Rav Yehuda's position that the Parhedrin chamber mezuza was Torah-level"
+          "From 11a: Rav Yehuda held that a barn, a storehouse and the like, when nothing more is said of them, are exempt from mezuza according to everyone",
+          "From 11a: the Gemara challenged him with a baraita that obligates barns, coops and storehouses in mezuza; that baraita continues at the top of 11b"
         ],
         misconceptions: [
           {
-            misconception: "The Temple's exemption from mezuza means it is less holy than an ordinary home.",
-            correction: "The opposite: the Temple is exempt because it is too sacred to be classified as an ordinary domestic residence. Mezuza is a domestic institution that marks human habitation, not divine service."
+            misconception: "The Temple Mount is excluded from mezuza because it is not a place of honor.",
+            correction: "The baraita gives it a different test: a house is non-sacred (שהוא חול), so sacred places are excluded. The honor test is the one that excludes the bathroom, the tannery, the bathhouse and the ritual bath."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Three-column diagram: not-dwelling, not-honor, not-mundane-residential structures"
+            item: "Three-column chart: designated for dwelling / made for honor / non-sacred, with the places each test excludes"
           },
           {
-            item: "Temple Mount with 'no mezuza' label - counterintuitive holiness/obligation relationship"
+            item: "The Temple Mount, its chambers and courtyards under the heading 'sacred: excluded'"
           }
         ],
         quizSeeds: [
           {
-            question: "Why is a bathroom exempt from mezuza even though people regularly use it?",
-            answer: "Because it lacks the quality of kavod (honor/dignity) required for a mezuza. Undressing and using the bathroom makes the space inappropriate for a sacred text containing the Shema."
+            question: "Why does the baraita exclude a bathroom from mezuza?",
+            answer: "Because a 'house' is made for honor (העשוי לכבוד), and a bathroom, like a tannery, a bathhouse and a ritual bath, is not made for honor."
           },
           {
-            question: "How does the baraita's third exemption category (Temple Mount and chambers) refute Rav Yehuda?",
-            answer: "Since the entire Temple precinct is categorically exempt from mezuza as sacred (not residential) space, the Parhedrin chamber's mezuza cannot be a Torah obligation. It must be only a rabbinic decree - confirming the Sages' position."
+            question: "What does the Gemara declare at the start of line 10, and what does Rashi say follows from it?",
+            answer: "A refutation (תיובתא). Rashi: perforce the unspecified case is a tannaitic dispute (ועל כרחך סתמא תנאי היא)."
           }
         ],
         finalRuling: "",
@@ -24994,9 +25008,9 @@ const DAF_CONTENT = {
         topicTags: [
           "mezuza",
           "exemptions",
-          "Temple",
-          "kavod",
-          "R. Yehuda refutation"
+          "temple-mount",
+          "honor",
+          "rav-yehuda-refuted"
         ],
         review: "ai_generated"
       },
@@ -25012,29 +25026,29 @@ const DAF_CONTENT = {
           endVilnaLine: 24
         },
         display: {
-          title: "Six gates exempt - the Median gate and the dome dispute",
-          oneLine: "Rav Shmuel bar Yehuda lists six (actually seven) gate types exempt from mezuza, with the Median domed-arch gate generating a dispute between R. Meir and the Rabbis about whether theoretical enlargement counts.",
-          shortSummary: "Rav Shmuel bar Yehuda states six types of gates are exempt from mezuza. But his list actually contains seven - the fifth is the Median gate (sha'ar Madi), which is a domed arch without proper doorposts. Rava explains the Median gate involves a tannaitic dispute: R. Meir holds that if you could theoretically carve the arch to create proper doorposts of the required dimension, treat it as if they already exist (chokkein lehashlem - theoretical completion). The Rabbis disagree: you cannot use theoretical future action to fulfill present requirements.",
-          whats: "VilnaLine 10 opens with the word תיובתא, sealing the refutation of Rav Yehuda that concludes the previous sugya's exclusion of the Temple precinct, before this sugya's own content begins mid-line. Rav Shmuel bar Yehuda claims six gates are exempt, but actually lists seven - the fifth is the Median gate (a domed arch with no doorposts). Rava explains: the Median gate is a tannaitic dispute between R. Meir (theoretical enlargement counts) and the Rabbis (it does not). VilnaLines 23-24 state the dispute's actual positions: R. Meir holds chokkein lehashlem (one carves to complete), and the Rabbis hold ein chokkein lehashlem (one does not) - this sugya's content runs through line 24, where the next sugya's baraita ('תנו רבנן: בית...') begins.",
-          hint: "Chokkein lehashlem (theoretical completion) is one of R. Meir's distinctive rulings: if a space could be enlarged to meet the required measurement, treat it as if it already meets it. The Rabbis disagree. This principle appears in multiple halakhic contexts wherever minimum dimensions matter."
+          title: "Six gates or seven? The dome and the carving dispute",
+          oneLine: "Rav Shmuel bar Yehuda lists six exempt gates but names seven; the Median gate is called a tannaitic dispute, and Abaye explains that R. Meir and the Rabbis disagree over carving out a width of four.",
+          shortSummary: "Rav Shmuel bar Yehuda taught before Rava that six gates are exempt from mezuza, then named seven: a hay storehouse, a cattle barn, a woodshed, a storehouse, a Median gate, an unroofed gate and a gate not ten handbreadths high. Rava objected: you opened with six and closed with seven. The reply: the Median gate is a tannaitic dispute. A baraita: for a dome, R. Meir obligates and the Rabbis exempt, and they agree that if there are ten handbreadths at its foot it is obligated (Rashi: the Rabbis exempt because there is no gate without a width of four, and a dome narrows at its top to less than four). Abaye: all agree that a dome ten high with less than three at its foot, or with three at its foot but not ten high, is nothing. They disagree only where it is ten high and has three at its foot but is not four wide, and there is room to carve it out to complete four: R. Meir holds one carves to complete, the Rabbis hold one does not. The page does not decide between them.",
+          whats: "Lines 10 to 15: Rav Shmuel bar Yehuda's list of six exempt gates names seven, and Rava objects (פתחת בששה וסלקת בשבעה). The reply (line 15, the speaker is not named): the Median gate is a tannaitic dispute. Lines 16 to 18: a baraita on a dome (כיפה): R. Meir obligates, the Rabbis exempt, and all agree it is obligated with ten at its foot. Lines 18 to 24: Abaye limits the dispute to a dome ten high with three at its foot that is under four wide, with room to carve out to four. R. Meir: חוקקין להשלים; the Rabbis: אין חוקקין להשלים.",
+          hint: "In the one case where R. Meir and the Rabbis disagree about a dome, what measure is missing, and what would carving out supply?"
         },
         learning: {
-          learnerQuestion: "What makes a gate a real 'gate' for mezuza purposes? And what is the Median gate's architectural problem?",
-          coreTension: "A domed arch (like the Median gate) has no doorposts - it is a curved opening rather than a rectangular frame with sideposts. The question is whether the curved stone, which could theoretically be carved to create proper doorposts, counts as having doorposts now. R. Meir says yes; the Rabbis say no.",
-          coreMove: "R. Meir's chokkein lehashlem principle: potential or theoretical compliance with a dimensional requirement is treated as actual compliance. This is a legal fiction that the Rabbis reject - for them, what exists currently matters, not what could theoretically be made.",
-          resolution: "The dispute is unresolved - both R. Meir's and the Rabbis' positions are preserved. In practice, the Median gate is treated as exempt by most (since the Rabbis are the majority view against R. Meir on this).",
+          learnerQuestion: "Why does one gate on Rav Shmuel bar Yehuda's list make it seven instead of six, and what exactly do R. Meir and the Rabbis disagree about in a domed gate?",
+          coreTension: "A dome narrows as it rises. Rashi: there is no gate without a width of four handbreadths, and a dome narrows at its top to less than four. The question is whether an opening whose width falls below four before it reaches ten in height can still count as a gate.",
+          coreMove: "Abaye limits the dispute. A dome ten high with less than three at its foot is nothing according to all, and so is one with three at its foot that is not ten high; the baraita already said that ten at the foot is obligated according to all. Only where there are three at the foot and ten in height, less than four in width, and room to carve out to four, do they disagree: R. Meir holds one carves to complete (חוקקין להשלים), the Rabbis hold one does not.",
+          resolution: "The dispute stands: R. Meir holds one carves to complete, the Rabbis hold one does not. The page does not decide between them.",
           takeaway: {
-            type: "legal_principle",
-            text: "Halakhic dimensional requirements are assessed based on the current reality, not on what could theoretically be made. R. Meir's dissenting position (theoretical completion counts) is a significant minority view preserved for its principled basis."
+            type: "open_question",
+            text: "For a domed gate everything turns on one case that Abaye defines: ten high, three at the foot, under four wide, with room to carve. Whether that possible carving counts is the dispute between R. Meir and the Rabbis, and this amud leaves it undecided."
           },
           reasoningPattern: {
-            id: "chokkein-lehashlem",
-            category: "legal fiction / theoretical completion",
-            notes: "R. Meir applies a consistent principle across multiple contexts: theoretical compliance with a minimum satisfies the current requirement. The Rabbis consistently reject this because they require actual current compliance."
+            id: "narrowing-a-dispute",
+            category: "limiting a tannaitic dispute",
+            notes: "Abaye first states two cases all agree are nothing (ten high with less than three at the foot; three at the foot but not ten high) and confines the dispute to one case: whether room to carve out a width of four counts as if carved."
           },
-          ahaMoment: "The Median gate illustrates that architectural form (arch vs. rectangle) has direct halakhic consequences. A domed entry that is visually impressive may have no mezuza obligation at all because it lacks the physical structure (doorposts) that mezuza requires.",
-          learningBlocker: "Students may think the dispute is about measuring existing stones. It is about a theoretical action: could you carve the dome to create doorposts? R. Meir says that possibility changes the current status; the Rabbis say only actual existing doorposts matter.",
-          memoryAnchor: "Six gates, but really seven. The fifth is the Median dome - no doorposts, can't put a mezuza. R. Meir: carve it and it's as if it already has doorposts. Rabbis: not yet built = not yet counted."
+          ahaMoment: "The dispute is about width. In the disputed case the dome already has ten in height and three at its foot; what it lacks is a width of four, which carving could supply.",
+          learningBlocker: "Learners may think R. Meir obligates every dome. Abaye limits the dispute: a dome ten high with less than three at its foot is nothing according to all, and so is one with three at its foot that is not ten high; on the case of less than three at its foot Rashi adds that even R. Meir agrees.",
+          memoryAnchor: "Six said, seven named. Dome: ten high, three at the foot, under four wide, room to carve. R. Meir: carve to complete. Rabbis: do not."
         },
         lines: [
           { id: "yoma-011b-l10", kind: "gemara", he: "תָּנֵי רַב שְׁמוּאֵל בַּר יְהוּדָה קַמֵּיהּ\nדְּרָבָא: שִׁשָּׁה שְׁעָרִים פְּטוּרִין מִן הַמְּזוּזָה: בֵּית\nהַתֶּבֶן, וּבֵית הַבָּקָר, וּבֵית הָעֵצִים, וּבֵית\nהָאוֹצָרוֹת, וְשַׁעַר הַמָּדִי, וְשַׁעַר שֶׁאֵינוֹ מְקוֹרֶה,\nוְשַׁעַר שֶׁאֵינוֹ גָּבוֹהַּ עֲשָׂרָה. אֲמַר לֵיהּ: פָּתְחַתְּ בְּשִׁשָּׁה,\nוְסָלְקַתְּ בְּשִׁבְעָה!",
@@ -25050,52 +25064,106 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "assertion",
-            label: "Rav Shmuel bar Yehuda: six gate types exempt",
+            type: "list",
+            label: "Six gates exempt, seven named",
             speaker: "Rav Shmuel bar Yehuda",
-            text: "VilnaLine 10 opens with תיובתא - the refutation of Rav Yehuda concluding the prior sugya's third exclusion - before this sugya's own statement begins on the same line: six types of gates are exempt from mezuza. The list is given - but a careful count shows seven types.",
+            text: "Rav Shmuel bar Yehuda taught before Rava: six gates are exempt from mezuza: a hay storehouse, a cattle barn, a woodshed, a storehouse, a Median gate, an unroofed gate, and a gate not ten handbreadths high.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l10",
                 vilnaLine: 10,
-                note: "Opens with תיובתא (shared boundary with the prior sugya), then the six (actually seven) gate types"
+                note: "תני רב שמואל בר יהודה קמיה"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l10",
+                vilnaLine: 11,
+                note: "ששה שערים פטורין מן המזוזה"
               }
             ]
           },
           {
             id: "step-02",
-            type: "question",
-            label: "Why does the list have seven items, not six?",
-            speaker: "Gemara",
-            text: "Rava explains: the Median gate (sha'ar Madi, a domed arch) is a tannaitic dispute. When the list says 'six,' it excludes the Median gate because it is subject to R. Meir vs. Rabbis disagreement - one tanna exempts it, the other does not.",
+            type: "objection",
+            label: "You opened with six and closed with seven",
+            speaker: "Rava",
+            text: "Rava said to him: you opened with six and closed with seven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l15",
-                vilnaLine: 15,
-                note: "Rava's explanation of the six vs. seven discrepancy"
+                lineId: "yoma-011b-l10",
+                vilnaLine: 14,
+                note: "א\"ל פתחת בששה"
               }
             ]
           },
           {
             id: "step-03",
-            type: "dispute",
-            label: "R. Meir vs. Rabbis: chokkein lehashlem",
-            speaker: "R. Meir / Rabbis",
-            text: "The Median gate is a domed arch with no doorposts. R. Meir: if you could theoretically carve the arch to create standard doorposts of the required dimension, it is as if they already exist (chokkein lehashlem). The Rabbis: theoretical future action does not create present halakhic status.",
+            type: "answer",
+            label: "The Median gate is a tannaitic dispute",
+            speaker: "Reply to Rava (אמר ליה; the speaker is not named)",
+            text: "The reply: the Median gate is a tannaitic dispute.",
             sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l15",
+                vilnaLine: 15,
+                note: "א\"ל שער המדי תנאי היא"
+              }
+            ]
+          },
+          {
+            id: "step-04",
+            type: "citation",
+            label: "Baraita: a dome",
+            speaker: "Baraita",
+            text: "A dome: R. Meir obligates it in mezuza and the Rabbis exempt it; and they agree that if there are ten handbreadths at its foot, it is obligated. Rashi: the Rabbis exempt because there is no gate without a width of four, and a dome narrows at its top to less than four.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l15",
+                vilnaLine: 16,
+                note: "כיפה ר\"מ מחייב במזוזה וחכמים"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l15",
+                vilnaLine: 17,
+                note: "ושוין שאם יש ברגלה עשרה"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "distinction",
+            label: "Abaye: the only disputed case",
+            speaker: "Abaye",
+            text: "Abaye: all agree that ten high with less than three at its foot is nothing, and three at its foot but not ten high is nothing. They disagree only where it is ten high with three at its foot, but not four wide, and there is room to carve it out to complete four. R. Meir holds one carves to complete; the Rabbis hold one does not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l15",
+                vilnaLine: 18,
+                note: "אמר אביי דכ\"ע"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l21",
+                vilnaLine: 21,
+                note: "לא נחלקו אלא בגבוהה י' ויש ברגלה ג'"
+              },
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l21",
                 vilnaLine: 23,
-                note: "R. Meir holds chokkein lehashlem"
+                note: "ר\"מ סבר חוקקין להשלים"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l24",
+                lineId: "yoma-011b-l21",
                 vilnaLine: 24,
-                note: "The Rabbis hold ein chokkein lehashlem; this shared line then begins the next sugya's baraita"
+                note: "ורבנן סברי אין חוקקין להשלים"
               }
             ]
           }
@@ -25103,33 +25171,31 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "That mezuza requires doorposts (mezuzot, the physical sideposts of a doorway)",
-          "R. Meir's general approach of applying theoretical-completion reasoning to halakhic minima",
-          "Basic architectural distinction between arched/domed and rectangular doorways"
+          "A handbreadth (tefach) is the unit used for the heights and widths in this discussion"
         ],
         misconceptions: [
           {
-            misconception: "The Median gate is exempt because it is foreign/non-Jewish architecture.",
-            correction: "The exemption (for the Rabbis) is purely structural: the arch has no doorposts to attach a mezuza to. Whether it is Median, Roman, or any other style is irrelevant - the physical structure determines the obligation."
+            misconception: "R. Meir obligates every domed gate in mezuza.",
+            correction: "Abaye limits the dispute. A dome ten high with less than three at its foot, or with three at its foot but not ten high, is nothing according to all (on the case of less than three at its foot, Rashi: even R. Meir agrees). They disagree only where it is ten high with three at its foot, under four wide, with room to carve out to four."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Rectangular doorway with doorposts vs. domed arch without doorposts - side by side"
+            item: "Cross-section of a dome: ten handbreadths high, three at the foot before the curve begins, the width dropping below four, and the space that could be carved out"
           },
           {
-            item: "Carving diagram: how the dome could theoretically be carved to create doorposts (R. Meir's position)"
+            item: "Grid of Abaye's cases: under three at the foot (nothing), under ten high (nothing), the disputed case"
           }
         ],
         quizSeeds: [
           {
-            question: "Why is the Median gate (sha'ar haMadi) unique among exempt gate types?",
-            answer: "Because it is the only type that is a tannaitic dispute. All other exempt gate types are agreed upon; the Median gate (a domed arch with no doorposts) is exempt according to the Rabbis but R. Meir holds it is obligated via his chokkein lehashlem principle."
+            question: "Why did Rava object to Rav Shmuel bar Yehuda's list, and what reply is given?",
+            answer: "He said six gates were exempt but named seven (hay storehouse, cattle barn, woodshed, storehouse, Median gate, unroofed gate, a gate not ten high). The reply: the Median gate is a tannaitic dispute."
           },
           {
-            question: "What is R. Meir's chokkein lehashlem principle?",
-            answer: "If a space could theoretically be enlarged or carved to meet a required minimum measurement, treat it as if it already meets that measurement. Applied to the Median gate: since the arch could be carved to create proper doorposts, R. Meir treats it as already having them."
+            question: "According to Abaye, in which case do R. Meir and the Rabbis disagree about a dome?",
+            answer: "When it is ten high and has three at its foot, but is not four wide, and there is room to carve it out to complete four. R. Meir: one carves to complete; the Rabbis: one does not."
           }
         ],
         finalRuling: "",
@@ -25138,9 +25204,11 @@ const DAF_CONTENT = {
         topicTags: [
           "mezuza",
           "gates",
-          "Median gate",
-          "chokkein lehashlem",
-          "R. Meir"
+          "median-gate",
+          "dome",
+          "chokkin-lehashlim",
+          "rabbi-meir",
+          "abaye"
         ],
         review: "ai_generated"
       },
@@ -25156,29 +25224,29 @@ const DAF_CONTENT = {
           endVilnaLine: 36
         },
         display: {
-          title: "Synagogue, woman's house and partners' house: mezuza and tzaraat",
-          oneLine: "Two parallel baraitot establish that synagogues, women's houses, and partners' houses both require a mezuza and are susceptible to tzaraat (house-plague).",
-          shortSummary: "Two baraitot teach in parallel: the same three categories of houses (synagogue, woman's house, partners' house) are obligated in mezuza AND susceptible to tzaraat. In the mezuza baraita, the word 'your house' (masculine singular) might seem to exclude women and partners; the universal reward verse shows it doesn't, and Rava redeploys the leftover restrictive sense to fix the mezuza's placement on the right side of the doorway. In the tzaraat baraita, the word 'his house' might similarly seem to exclude women and partners; the inclusive verse shows it doesn't, and the leftover restrictive sense is redeployed to a different moral: a stingy owner who hoards his vessels and denies owning them will be exposed by God through tzaraat, excluding one who lends his vessels to others.",
-          whats: "Two parallel baraitot teach the same lesson about three categories of houses - synagogue, woman's house and partners' house. Both are obligated in mezuza and both can receive tzaraat. In each case the relevant word (‘your house’ for mezuza, ‘his house’ for tzaraat) might seem to exclude women and partners, but it doesn't: for mezuza, the universal reward verse proves inclusion; for tzaraat, the verse ‘in a house of the land of your possession’ proves inclusion. Each verse's leftover restrictive sense is then redeployed to a separate teaching: Rava uses ‘your house’ to fix the mezuza's placement on the right side of the doorway, while ‘his house’ is redeployed to teach that a stingy owner who hoards his vessels and denies owning them will be exposed by God through tzaraat when forced to empty his house - excluding one who lends his vessels to others.",
-          hint: "Why do 'your house' and 'his house' each get overridden by an inclusive verse, and what does their leftover restrictive sense end up teaching instead - mezuza placement on the right side of the doorway, and which homeowner tzaraat actually exposes?"
+          title: "Synagogue, woman's house and partners' house: mezuza and plague impurity",
+          oneLine: "Two parallel baraitot include a synagogue, a woman's house and a partners' house in mezuza and in the impurity of plagues on a house, and the Gemara asks what 'your house' and 'his' then teach.",
+          shortSummary: "A baraita obligates a synagogue, a woman's house and a partners' house in mezuza. Obvious? Lest you say 'your house' means not hers and not theirs. And why not say so? The verse says 'so that your days and the days of your children be multiplied': do these need life and those not? Then why 'your house'? As Rava taught: 'the way of your entering', and a person lifts his right foot first (Rashi: to the right as one enters the house). A second baraita makes the same three houses subject to plague impurity. Lest you say 'he whose house it is' means his and not hers, his and not theirs: the verse says 'in the house of the land of your possession'. Then why 'his'? It speaks of one who keeps his house to himself, does not want to lend his vessels and says he has none: the Holy One publicizes him when he empties his house; this excludes one who lends his vessels to others.",
+          whats: "Lines 24 to 31: the mezuza baraita, the Gemara's 'lest you say' (ביתך ולא ביתה, ביתך ולא בתיהם), the verse of long life (למען ירבו ימיכם וימי בניכם), and Rava's 'the way of your entering' (דרך ביאתך). Lines 31 to 36: the plague baraita, 'his and not hers, his and not theirs' (לו ולא לה, לו ולא להן), the verse 'the land of your possession' (בבית ארץ אחוזתכם), and the man who keeps his house to himself (מי שמייחד ביתו לו), ending with פרט למשאיל כליו לאחרים at the head of line 36.",
+          hint: "Once the Gemara includes a woman's house and a partners' house, what do the words 'your house' and 'his' teach instead?"
         },
         learning: {
-          learnerQuestion: "If 'your house' and 'his house' might each exclude a synagogue, a woman's house, or a partners' house from mezuza and tzaraat, how does the Gemara justify including them anyway - and what does each excluding word end up teaching instead?",
-          coreTension: "The word 'your house' (beitecha, masculine singular) could exclude a synagogue, a woman's house, and a partners' house from mezuza; the parallel word 'his house' (lo) in the tzaraat verse could exclude the same three categories from tzaraat. The Gemara needs a textual basis to include all three in both laws without discarding either word's exclusionary force entirely.",
-          coreMove: "For mezuza, the Gemara points to the universal reward verse to include all three categories, then Rava redirects 'your house''s leftover exclusionary force to teach the mezuza's placement on the right side of the doorway. For tzaraat, the Gemara points to the inclusive verse 'in a house of the land of your possession' to include all three categories, then redirects 'his house''s leftover exclusionary force to a different moral: it identifies the stingy owner who hoards his vessels and denies owning them as the one tzaraat exposes, excluding the generous lender.",
-          resolution: "Synagogue, woman's house, and partners' house are all obligated in mezuza and susceptible to tzaraat, because inclusive verses override the narrow readings of 'your house' and 'his house.' The leftover exclusionary sense of each phrase is reassigned to its own separate teaching: 'your house' to the mezuza's placement on the right side of the doorway, and 'his house' to the moral that a stingy, lying homeowner who refuses to lend his vessels will be exposed by tzaraat, while one who lends his vessels is excluded.",
+          learnerQuestion: "If 'your house' and 'his' could be read as excluding a woman's house and a partners' house, how does the Gemara include them, and what does each word then teach?",
+          coreTension: "The Gemara suggests that 'your house' (ביתך) means not her house and not their house, and that 'his' (לו) means not hers and not theirs. It must show why these readings fail and what the words are for.",
+          coreMove: "For mezuza the Gemara points to the promise of long life to 'your days and the days of your children': do these need life and those not? 'Your house' then serves Rava's teaching, 'the way of your entering'. For plagues it points to 'the land of your possession' (plural), and 'his' then speaks of the man who keeps his house to himself and will not lend his vessels.",
+          resolution: "In both baraitot the synagogue, the woman's house and the partners' house are included: in mezuza and in plague impurity. 'Your house' is applied to Rava's teaching about the way one enters (Rashi: the right side as one enters), and 'his' to the man who refuses to lend his vessels, whom God publicizes when he empties his house. The synagogue part of the plague ruling is challenged in the next topic.",
           takeaway: {
-            type: "legal_principle",
-            text: "When an inclusive verse exhausts the exclusionary force of a phrase, the Gemara does not discard the leftover restrictive sense - it redeploys that leftover meaning for an unrelated halakhic or moral detail. Here this happens twice: once for mezuza placement, and once for identifying who tzaraat exposes."
+            type: "derivation_principle",
+            text: "Here the Gemara twice sets aside a narrow reading of a word ('your house', 'his') because another verse includes everyone, and then asks what the word teaches: Rava's 'the way of your entering' for mezuza, and the man who will not lend his vessels for plagues."
           },
           reasoningPattern: {
-            id: "derived-inclusion",
+            id: "why-do-i-need-the-word",
             category: "biblical interpretation",
-            notes: "Twice in this sugya, a word that seems to exclude synagogues/women/partners ('your house' for mezuza, 'his house' for tzaraat) is first neutralized by an inclusive verse, then its leftover restrictive sense is redirected to a separate teaching: mezuza placement on the right side of the doorway, and the stingy homeowner exposed by tzaraat - a classic double-duty derash pattern."
+            notes: "Each half follows the same order: obvious? lest you say (the narrow reading); and why not? the verse says (an inclusive verse); then why do I need the word? (a new teaching for it)."
           },
-          ahaMoment: "Woman's house and partners' house require both mezuza and are susceptible to tzaraat even though 'your house'/'his house' might suggest only a sole male owner's house is included. The Gemara uses inclusive verses to include them in both laws, then recycles each verse's exclusionary language for a separate lesson: mezuza's placement, and the stingy owner tzaraat exposes.",
-          learningBlocker: "Students may expect the exclusionary reading of 'your house'/'his house' to simply disappear once the Gemara includes synagogues, women, and partners in both laws. Instead, the Gemara's derash style reassigns each leftover restrictive sense to a new topic entirely - mezuza placement, and the stingy homeowner exposed by tzaraat - rather than treating it as resolved and discarded.",
-          memoryAnchor: "Three categories, same rule twice: mezuza AND tzaraat. Synagogue, woman's house, partners' house - all in, all out together. 'Your house' and 'his house' each seem to exclude them, but inclusive verses include them - and each leftover exclusion is recycled: one to fix the mezuza on the right side of the doorway, the other to expose the stingy homeowner who won't lend his vessels."
+          ahaMoment: "The same three houses appear in both baraitot, and the Gemara treats both the same way, but the word that seemed to exclude ends up teaching something different in each: the way one enters for mezuza, and the stingy owner for plagues.",
+          learningBlocker: "Learners may think 'your house' and 'his' are simply dropped once the houses are included. The Gemara asks 'why do I need' each word and gives each its own teaching.",
+          memoryAnchor: "Synagogue, woman, partners: in for mezuza, in for plagues. 'Your house': the way you enter, right foot first. 'His': the man who will not lend, exposed when he empties his house."
         },
         lines: [
           { id: "yoma-011b-l24", kind: "gemara", he: "תָּנוּ רַבָּנַן: בֵּית\nהַכְּנֶסֶת וּבֵית הָאִשָּׁה וּבֵית הַשּׁוּתָּפִין חַיֶּיבֶת\nבִּמְזוּזָה. פְּשִׁיטָא? מַהוּ דְּתֵימָא: ״בֵּיתֶךָ״ — וְלֹא\nבֵּיתָהּ, ״בֵּיתֶךָ״ — וְלֹא בָּתֵּיהֶם, קָמַשְׁמַע לַן.",
@@ -25201,87 +25269,111 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "assertion",
-            label: "Baraita: three house categories require mezuza",
+            label: "Baraita: three houses are obligated in mezuza",
             speaker: "Baraita",
-            text: "Three types of houses require a mezuza despite the word 'your house' (beitecha) possibly suggesting exclusion: a synagogue, a woman's house, and a partners' house. The universal reward verse shows that women and partners are included in the obligation.",
+            text: "A synagogue, a woman's house and a partners' house are obligated in mezuza. The Gemara asks why this is needed: lest you say 'your house', not her house; 'your house', not their house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l24",
                 vilnaLine: 24,
-                note: "First baraita: mezuza obligation for three house types"
+                note: "ת\"ר בית"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l24",
+                vilnaLine: 26,
+                note: "מהו דתימא ביתך ולא"
               }
             ]
           },
           {
             id: "step-02",
             type: "proof",
-            label: "The universal reward verse includes women and partners",
+            label: "The verse of long life",
             speaker: "Gemara",
-            text: "The Gemara rejects the proposed mezuza exclusion because the reward verse promises long life to all who observe the commandment. Women and partners therefore remain included; this proof is specific to mezuza and is not the later tzaraat derivation.",
+            text: "And why not say so? The verse says 'so that your days and the days of your children be multiplied': do these need life and those not need life? Rashi: whoever desires life is implied to be obligated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l27",
                 vilnaLine: 27,
-                note: "The universal mezuza reward verse includes women and partners"
+                note: "ואימא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l27",
+                vilnaLine: 28,
+                note: "אמר קרא למען ירבו ימיכם וימי"
               }
             ]
           },
           {
             id: "step-03",
             type: "question",
-            label: "What does the leftover exclusionary sense of 'your house' teach, if not exclusion?",
-            speaker: "Gemara",
-            text: "If 'your house' does not exclude synagogues, women, or partners from mezuza, what does its restrictive language teach instead? Rava explains that beitecha is redeployed to fix the mezuza's placement on the right side of the doorway, matching the direction one enters with the right foot first.",
+            label: "Then why 'your house'? Rava: the way of your entering",
+            speaker: "Gemara, citing Rava",
+            text: "Then why do I need 'your house'? As Rava said: 'the way of your entering' (דרך ביאתך); and when a person lifts his foot, he lifts the right one first. Rashi: to the right as one comes into the house, not to the right of one going out.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l29",
                 vilnaLine: 29,
-                note: "Rava redirects the leftover restrictive sense to the mezuza's placement on the right side of the doorway"
+                note: "אלא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l29",
+                vilnaLine: 30,
+                note: "ביתך למה לי כדרבא דאמר רבא דרך"
               }
             ]
           },
           {
             id: "step-04",
             type: "parallel",
-            label: "Parallel baraita: the same three categories, now for tzaraat",
+            label: "Parallel baraita: the same three houses and plague impurity",
             speaker: "Baraita",
-            text: "A second, related baraita teaches that a synagogue, a partners' house, and a woman's house all become impure with tzaraat like other houses. The Gemara again asks why this needs stating, and answers: lest you say the verse ‘the one whom the house is his’ (lo) excludes a house belonging to a woman or to partners.",
+            text: "Another baraita: a synagogue, a partners' house and a woman's house become impure with plagues. The Gemara asks why this is needed: lest you say 'he whose house it is (לו)': his and not hers, his and not theirs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l31",
                 vilnaLine: 31,
-                note: "Second baraita: tzaraat susceptibility for the same three house types, raising the 'lo' exclusion concern"
+                note: "תניא אידך בית"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l31",
+                vilnaLine: 33,
+                note: "ובא אשר לו הבית לו ולא לה"
               }
             ]
           },
           {
             id: "step-05",
-            type: "question",
-            label: "What does the leftover exclusionary sense of 'his house' teach, if not exclusion?",
+            type: "answer",
+            label: "The land of your possession; then why 'his'?",
             speaker: "Gemara",
-            text: "VilnaLine 33 only reaches the point of introducing the inclusive verse ('אמר קרא'); the verse itself - 'in a house of the land of your possession' (vilnaLine 34) - shows tzaraat applies to all houses, so women's and partners' houses are not excluded. If 'his house' (lo) does not exclude them, what does its restrictive language teach instead? VilnaLines 34-35 describe the stingy homeowner who refuses to lend his vessels and falsely denies owning them, whom God exposes through tzaraat. The opening words of vilnaLine 36 complete only this teaching by excluding one who lends his vessels to others; the new synagogue contradiction that follows on the same line belongs to the next sugya.",
+            text: "And why not say so? The verse says 'in the house of the land of your possession'. Then why do I need 'his'? It speaks of one who keeps his house to himself, who does not want to lend his vessels and says he has none: the Holy One publicizes him when he empties his house. This excludes one who lends his vessels to others. Rashi: the plagues come on account of a grudging eye.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l33",
-                vilnaLine: 33,
-                note: "Introduces the inclusive verse ('אמר קרא') but does not yet state it"
+                vilnaLine: 34,
+                note: "בבית ארץ אחוזתכם אלא לו למה לי"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l33",
-                vilnaLine: 34,
-                note: "The inclusive verse itself: 'in a house of the land of your possession'"
+                vilnaLine: 35,
+                note: "הקב\"ה מפרסמו כשמפנה את ביתו"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l36",
+                lineId: "yoma-011b-l33",
                 vilnaLine: 36,
-                note: "Only the opening words, פרט למשאיל כליו לאחרים, complete the stingy-homeowner teaching by excluding one who lends; the synagogue contradiction later on this shared line belongs to s04"
+                note: "פרט למשאיל כליו לאחרים"
               }
             ]
           }
@@ -25289,44 +25381,43 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The basic laws of tzaraat (house-plague) from Leviticus 14",
-          "That tzaraat requires a personal owner to receive the divine warning",
-          "The structure of parallel baraitot sharing the same reasoning across different laws"
+          "A house can become impure with plague marks (tzaraat, nega'im); the verses cited here ('and the one whose house it is shall come', 'in the house of the land of your possession') speak of such a house",
+          "A mezuza is fixed on the doorpost of a house"
         ],
         misconceptions: [
           {
-            misconception: "A synagogue gets tzaraat as a punishment for sins committed there.",
-            correction: "Tzaraat of a house is a divine signal to its owner, not a punishment for the building. This sugya establishes that a synagogue, like a woman's house and a partners' house, is included in tzaraat law because an inclusive verse overrides the narrow reading of 'his house.' The synagogue's sacred character is irrelevant to tzaraat's application."
+            misconception: "The plague baraita's inclusion of a synagogue is the Gemara's last word.",
+            correction: "The next topic at once challenges it with a baraita that excludes synagogues and study halls from plague impurity."
           },
           {
-            misconception: "The word 'his house' (lo) in the tzaraat verse is simply dropped once the Gemara includes women's and partners' houses.",
-            correction: "The Gemara never treats 'his house' as discarded. Its leftover restrictive sense is redeployed to a specific moral: a homeowner who keeps his vessels only to himself, refuses to lend them, and falsely denies owning them is the one God exposes through tzaraat when his house must be emptied. One who lends his vessels to others is excluded from this exposure - 'his house' is not about ownership exclusion at all, but about the stingy owner's comeuppance."
+            misconception: "Once the Gemara includes a woman's house and a partners' house, the word 'his' (לו) in the plague verse teaches nothing.",
+            correction: "The Gemara asks why 'his' is needed and answers: it speaks of one who keeps his house to himself and will not lend his vessels, whom the Holy One publicizes when he empties his house; this excludes one who lends his vessels to others."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Mezuza affixed to the right side of a doorway - the direction one enters with the right foot first"
+            item: "A mezuza on the right as one enters a doorway (Rashi), with a figure stepping in right foot first"
           },
           {
-            item: "Parallel columns: mezuza baraita / tzaraat baraita - same structure, same categories"
+            item: "Parallel columns: mezuza baraita / plague baraita, with the same three houses and the same question-and-answer steps"
           },
           {
-            item: "A homeowner forced to empty his house of hoarded vessels in public, exposing his refusal to lend them - the moral the tzaraat verse's exclusionary word is redeployed to teach"
+            item: "A homeowner emptying his house, with the vessels he refused to lend now on view"
           }
         ],
         quizSeeds: [
           {
-            question: "Why is a woman's house obligated in mezuza if the Torah says 'your house'?",
-            answer: "Because the reward verse for mezuza observance applies universally to all who observe it, including women. 'Your house' cannot be read to exclude women from the obligation - the inclusive reward language proves this."
+            question: "How does the Gemara show that a woman's house and a partners' house are obligated in mezuza despite 'your house'?",
+            answer: "From 'so that your days and the days of your children be multiplied': do these need life and those not? Rashi: whoever desires life is implied to be obligated."
           },
           {
-            question: "Once the reward verse shows 'your house' includes synagogues, women's houses, and partners' houses, what does the word's leftover exclusionary sense end up teaching?",
-            answer: "Rava redirects it to a mezuza-placement teaching: the mezuza is fixed on the right side of the doorway, matching the direction one enters with the right foot first."
+            question: "Once 'your house' does not exclude them, what is it used for?",
+            answer: "Rava's teaching 'the way of your entering': a person lifts his right foot first. Rashi: the mezuza goes on the right as one comes into the house."
           },
           {
-            question: "The tzaraat verse uses the word 'his house' (lo), which might exclude women's and partners' houses from tzaraat. Once the Gemara proves they are included, what does 'his house' end up teaching instead?",
-            answer: "It reveals which kind of owner tzaraat exposes: one who dedicates his house to himself alone, refuses to lend his vessels, and falsely denies owning them. God exposes him by forcing his house to be emptied of its hoarded contents - excluding one who lends his vessels to others."
+            question: "In the plague verse, what does 'his' (לו) teach once the Gemara includes a woman's house and a partners' house?",
+            answer: "It speaks of one who keeps his house to himself, does not want to lend his vessels and says he has none; the Holy One publicizes him when he empties his house. This excludes one who lends his vessels to others."
           }
         ],
         finalRuling: "",
@@ -25348,34 +25439,34 @@ const DAF_CONTENT = {
         sugyaNumber: 4,
         lineRange: {
           startLineId: "yoma-011b-l36",
-          endLineId: "yoma-011b-l41b",
+          endLineId: "yoma-011b-l42",
           startVilnaLine: 36,
-          endVilnaLine: 41
+          endVilnaLine: 42
         },
         display: {
-          title: "Does a synagogue get tzaraat? A contradiction, partly resolved",
-          oneLine: "The contradiction between two baraitot - one saying synagogues get tzaraat, the other saying they do not - is addressed by two resolutions, then a third begins and is cut off mid-sentence at the end of the daf.",
-          shortSummary: "The Gemara faces a direct contradiction: one baraita says synagogues are susceptible to tzaraat; another says they are not (since they are not designated for one specific person). Two resolutions are given in full. First: the first baraita is R. Meir, the second is the Rabbis. Second (both baraitot are the Rabbis): a synagogue with a caretaker's residence attached is included, one without is excluded. A third alternative then begins - proposing that both baraitot concern synagogues without a caretaker's residence, distinguished by some other factor - but the Gemara's text breaks off mid-sentence (the fragment 'and the...') at the physical end of the daf, before stating what that factor is.",
-          whats: "A second baraita contradicts the first: it says synagogues and study halls do NOT get tzaraat (they are not designated for one specific person). The Gemara offers two completed resolutions: (1) First baraita = R. Meir, second = Rabbis. (2) Both baraitot are the Rabbis: a synagogue with a caretaker's residence attached is included, one without a caretaker's residence is excluded. A third resolution then opens - suggesting both baraitot actually concern synagogues WITHOUT a caretaker's residence, divided by some other criterion - but the daf ends before that criterion is stated, leaving the third resolution unresolved.",
-          hint: "Which of the three attempted resolutions does the Gemara actually finish stating before the daf physically ends?"
+          title: "Does a synagogue become impure with plagues? Two answers and a third that breaks off",
+          oneLine: "A baraita excluding synagogues from plague impurity contradicts the previous one; the Gemara answers that the baraitot are R. Meir and the Rabbis, or that both are the Rabbis and differ on a residence, and a third answer breaks off at the end of the amud.",
+          shortSummary: "The Gemara asks: does a synagogue become impure with plagues? A baraita teaches that synagogues and study halls do not: 'he whose house it is' means one designated for him, excluding those not designated for him. Answer one: this baraita is R. Meir and that one the Rabbis, as a baraita teaches: a synagogue with a residence for the synagogue attendant is obligated in mezuza; one without a residence, R. Meir obligates and the Rabbis exempt. Answer two: both are the Rabbis; one speaks of a synagogue with a residence, the other of one without. Answer three begins: both speak of a synagogue without a residence, and 'this one...' (והא). The amud ends there and the answer continues on the next amud.",
+          whats: "Lines 36 to 38: the challenge, with the baraita that excludes synagogues and study halls (מי שמיוחד לו, יצאו אלו שאין מיוחדין לו). Lines 38 to 40: answer one, R. Meir and the Rabbis, proved from their dispute on mezuza for a synagogue without a residence. Lines 40 to 41: answer two, both the Rabbis, with a residence or without. Line 41: answer three, both without a residence (הא והא דלית בה בית דירה). Line 42: the catchword והא at the foot of the page.",
+          hint: "Which answers does the Gemara finish on this amud, and where does the third one stop?"
         },
         learning: {
-          learnerQuestion: "Can a synagogue ever get tzaraat? The two baraitot seem to give opposite answers.",
-          coreTension: "Tzaraat requires a designated owner ('his house'). A synagogue is communally owned. When is communal ownership specific enough to count as personal ownership for tzaraat? Each resolution identifies a different principle for when communal ownership is sufficient - and the daf ends before the discussion is complete.",
-          coreMove: "The Gemara does not simply declare one baraita correct and the other wrong. It finds conditions under which each baraita is true, preserving both as valid rulings in different circumstances - and when a further distinction is proposed, the Gemara's text stops mid-sentence rather than completing it.",
-          resolution: "Two resolutions are stated in full: (1) the baraitot reflect a dispute between R. Meir and the Rabbis; (2) both baraitot are the Rabbis, distinguishing a synagogue with a caretaker's residence attached (included) from one without (excluded). A third alternative then begins, proposing both baraitot concern synagogues without a caretaker's residence - but the text is cut off mid-sentence at the physical end of the daf, before stating the distinguishing factor. That third resolution remains unresolved here; the discussion continues on the next daf.",
+          learnerQuestion: "Can a synagogue become impure with plagues? The two baraitot seem to give opposite answers.",
+          coreTension: "One baraita includes the synagogue in plague impurity; another excludes synagogues and study halls because 'his' means a house designated for him. The Gemara must reconcile them.",
+          coreMove: "First the Gemara assigns the baraitot to R. Meir and the Rabbis, proving the split from their dispute over mezuza for a synagogue without a residence. Then it offers that both are the Rabbis, one speaking of a synagogue with a residence and one without. A third answer, both without a residence, begins and breaks off.",
+          resolution: "Two answers are given in full: R. Meir and the Rabbis; or both the Rabbis, with a residence and without. A third answer, that both speak of a synagogue without a residence, begins and is cut off at the end of the amud. It continues on the next amud.",
           takeaway: {
-            type: "legal_principle",
-            text: "Not every resolution the Gemara begins reaches a stated conclusion on the same daf. A proposed distinction that is cut off at the daf's physical end must be treated as open, not as a settled ruling - even if a later daf eventually completes it."
+            type: "open_question",
+            text: "On this amud the contradiction between the two baraitot on synagogues receives two complete answers, and a third that begins (both baraitot speak of a synagogue without a residence) and is cut off at the foot of the amud."
           },
           reasoningPattern: {
-            id: "contradiction-resolution-unresolved",
-            category: "multi-step resolution, cut off mid-sentence",
-            notes: "Two resolutions are completed, each applying a different principle: (1) tanna attribution, (2) caretaker-residence distinction (both Rabbis). A third alternative then opens but the Gemara's text breaks off before stating its content, at the physical end of the daf."
+            id: "contradiction-resolution",
+            category: "resolving contradicting baraitot",
+            notes: "Answer one assigns the baraitot to two tannaim; answer two keeps both with the Rabbis and splits the cases (residence or none); answer three keeps both in one case (no residence) and is cut off at the end of the amud."
           },
-          ahaMoment: "The second resolution (caretaker vs. no caretaker) is more elegant than the first because it does not require attributing the baraitot to different tannaim - it finds a single factual distinction that reconciles both baraitot as statements of fact rather than conflicting opinions. But even this is not the end: the Gemara immediately proposes a further alternative before the daf runs out.",
-          learningBlocker: "Students may think the second resolution (caretaker vs. no caretaker) is the Gemara's final, settled answer because it is the most refined of the resolutions actually completed. In fact a third alternative begins right after it and is left open, cut off mid-sentence - the sugya does not close on this daf.",
-          memoryAnchor: "Two baraitot: synagogues in, synagogues out. Two completed resolutions: R. Meir vs. Rabbis (broadest), caretaker vs. no caretaker (more precise). A third resolution then starts - and the daf cuts off before it says anything. Nothing after that point is settled here."
+          ahaMoment: "Answer one rests on a baraita about mezuza in which R. Meir obligates a synagogue without a residence and the Sages exempt it; so the Gemara can answer 'this is R. Meir, that is the Rabbis' (הא ר\"מ הא רבנן).",
+          learningBlocker: "Learners may take the residence answer as the Gemara's last word. A third answer begins right after it and is cut off at the end of the amud.",
+          memoryAnchor: "Synagogue and plagues: (1) R. Meir versus the Rabbis; (2) both Rabbis, residence or none; (3) both without a residence, 'and this one...' (cut off)."
         },
         lines: [
           { id: "yoma-011b-l36", kind: "gemara", he: "וּבֵית הַכְּנֶסֶת מִי מִטַּמֵּא בִּנְגָעִים? וְהָתַנְיָא: יָכוֹל יִהְיוּ\nבָּתֵּי כְנֵסִיּוֹת וּבָתֵּי מִדְרָשׁוֹת מִטַּמְּאִין בִּנְגָעִים, תַּלְמוּד לוֹמַר: ״וּבָא אֲשֶׁר לוֹ הַבַּיִת״ — מִי שֶׁמְיוּחָד\nלוֹ, יָצְאוּ אֵלּוּ שֶׁאֵין מְיוּחָדִין לוֹ!",
@@ -25387,77 +25478,89 @@ const DAF_CONTENT = {
           { id: "yoma-011b-l40", kind: "gemara", he: "וְאִיבָּעֵית אֵימָא: הָא וְהָא רַבָּנַן, וְלָא קַשְׁיָא: הָא — דְּאִית בַּהּ בֵּית\nדִּירָה, הָא — דְּלֵית בַּהּ בֵּית דִּירָה.",
             vilna_line: 40, en: "<b>And if you wish, say</b> instead a different resolution to the contradiction between the <i>baraitot</i> with regard to the synagogue. Both <b>this</b> <i>baraita</i> <b>and that</b> <i>baraita</i> are in accordance with the opinion of <b>the Rabbis, and</b> it is <b>not difficult. This</b> <i>baraita</i>, which states that it can become impure, is referring to a synagogue <b>in which there is a place of residence; that</b> <i>baraita</i>, which states that it cannot become impure, is referring to a synagogue <b>in which there is not a place of residence.</b>", en_lit: "And if you wish, say this and that the Rabbis, and not difficult. This in which there is a place of residence; that in which there is not a place of residence.",
             sefaria_ref: "Yoma.11b.14", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-011b-l41a", kind: "gemara", he: "וְאִי בָּעֵית אֵימָא: הָא וְהָא דְּלֵית בָּהּ בֵּית דִּירָה,",
+          { id: "yoma-011b-l41", kind: "gemara", he: "וְאִי בָּעֵית אֵימָא: הָא וְהָא דְּלֵית בָּהּ בֵּית דִּירָה,",
             vilna_line: 41, en: "<b>And if you wish, say</b> instead yet a different resolution to the contradiction between the <i>baraitot</i>: Both <b>this</b> <i>baraita</i> <b>and that</b> <i>baraita</i> are referring to synagogues <b>in which there is not a place of residence,</b>", en_lit: "And if you wish, say this and that in which there is not a place of residence,",
             sefaria_ref: "Yoma.11b.15", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-011b-l41b", kind: "gemara", he: "וְהָא",
-            vilna_line: 41, en: "",
+          { id: "yoma-011b-l42", kind: "gemara", he: "וְהָא",
+            vilna_line: 42, en: "",
             sefaria_ref: "Yoma.11b.16", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {
             id: "step-01",
-            type: "complication",
-            label: "Contradiction: second baraita excludes synagogues from tzaraat",
-            speaker: "Baraita",
-            text: "A baraita states: synagogues and study halls are NOT susceptible to tzaraat because they are not designated for one specific person. This contradicts the previous baraita.",
+            type: "challenge",
+            label: "Challenge: a baraita excludes synagogues from plague impurity",
+            speaker: "Gemara, citing a baraita",
+            text: "Does a synagogue become impure with plagues? But a baraita teaches: one might think synagogues and study halls become impure with plagues; the verse says 'he whose house it is': one for whom it is designated, excluding those not designated for him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l36",
                 vilnaLine: 36,
-                note: "The contradicting baraita"
+                note: "ובית הכנסת מי מטמא בנגעים והתניא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l36",
+                vilnaLine: 37,
+                note: "מי שמיוחד"
               }
             ]
           },
           {
             id: "step-02",
             type: "resolution",
-            label: "Resolution 1: tanna attribution - R. Meir vs. Rabbis",
+            label: "Answer one: R. Meir and the Rabbis",
             speaker: "Gemara",
-            text: "The first baraita (synagogues included) is R. Meir; the second (synagogues excluded) is the Rabbis. R. Meir's general tendency to include communal structures in personal-ownership categories vs. the Rabbis' stricter reading of 'his house.'",
+            text: "It is not difficult: this baraita is R. Meir, that one the Rabbis, as a baraita teaches: a synagogue that has a residence for the synagogue attendant is obligated in mezuza; one that has no residence, R. Meir obligates and the Rabbis exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l38",
                 vilnaLine: 38,
-                note: "First resolution: attribute to different tannaim"
+                note: "לא קשיא הא ר\"מ הא רבנן"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011b-l38",
+                vilnaLine: 39,
+                note: "ושאין בה בית דירה ר\"מ מחייב"
               }
             ]
           },
           {
             id: "step-03",
             type: "resolution",
-            label: "Resolution 2: caretaker's residence vs. none (both baraitot are the Rabbis)",
+            label: "Answer two: both are the Rabbis, with a residence or without",
             speaker: "Gemara",
-            text: "Alternatively: both baraitot are the Rabbis. A synagogue with a caretaker's residence attached is susceptible to tzaraat (the caretaker = the specific personal owner). One without a caretaker's residence is not susceptible. Both baraitot are factually true in their respective cases.",
+            text: "Or say: both baraitot are the Rabbis, and it is not difficult: this one speaks of a synagogue that has a residence in it, that one of a synagogue that has none. The page gives no further reason.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011b-l40",
                 vilnaLine: 40,
-                note: "Second resolution: caretaker-residence distinction"
+                note: "הא והא רבנן ולא קשיא הא דאית בה בית"
               }
             ]
           },
           {
             id: "step-04",
-            type: "complication",
-            label: "A third alternative begins, cut off mid-sentence at the end of the daf",
+            type: "alternative",
+            label: "Answer three begins and breaks off at the end of the amud",
             speaker: "Gemara",
-            text: "The Gemara proposes a further alternative: both baraitot concern synagogues WITHOUT a caretaker's residence, distinguished by some other factor instead. The text breaks off mid-sentence - the surviving fragment is 'and the...' - before stating what that factor is. The daf ends here; the resolution is not completed on 11b.",
+            text: "Or say: both baraitot speak of a synagogue that has no residence, and 'this one...' (והא). The amud ends there; the rest of this answer is on the next amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l41a",
+                lineId: "yoma-011b-l41",
                 vilnaLine: 41,
-                note: "Third resolution begins but is cut off at the physical end of the daf, left unresolved"
+                note: "ואי בעית אימא הא והא דלית בה בית דירה"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-011b-l41b",
-                vilnaLine: 41,
-                note: "The terminal fragment 'and the...' at the physical end of the daf"
+                lineId: "yoma-011b-l42",
+                vilnaLine: 42,
+                note: "The catchword והא, printed at the foot of the page"
               }
             ]
           }
@@ -25465,34 +25568,32 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Basic tzaraat law: requires a personal owner to receive the divine warning",
-          "Standard resolution techniques for contradicting baraitot",
-          "Why the caretaker's residence creates a personal-ownership connection to the whole building",
-          "That a daf's physical end can cut off a discussion before its conclusion is stated"
+          "The previous topic's baraita: a synagogue becomes impure with plagues",
+          "Two baraitot that contradict may be resolved by assigning them to different tannaim or to different cases"
         ],
         misconceptions: [
           {
-            misconception: "The caretaker-residence resolution (resolution 2) is the Gemara's final, settled answer to the contradiction.",
-            correction: "It is the most refined resolution the Gemara actually completes on this daf, but it is not the end of the discussion. A third alternative begins immediately afterward and is cut off mid-sentence at the physical end of 11b. That third resolution is unresolved here - the sugya continues onto the next daf, and nothing about its eventual content should be read back into 11b."
+            misconception: "The residence answer (answer two) is the Gemara's final answer to the contradiction.",
+            correction: "A third answer begins right after it, that both baraitot speak of a synagogue without a residence, and it is cut off at the end of the amud."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Two-column diagram: the two completed resolution principles applied to the same contradiction, with a third marked 'cut off - continues next daf'"
+            item: "Three rows: answer one (R. Meir / the Rabbis), answer two (residence / no residence), answer three marked 'cut off, continues on the next amud'"
           },
           {
-            item: "Synagogue with caretaker's house attached vs. standalone synagogue - showing the resolution-2 distinction"
+            item: "A synagogue with a residence in it beside a synagogue without one"
           }
         ],
         quizSeeds: [
           {
-            question: "What resolutions does the Gemara complete for the contradicting baraitot on synagogue tzaraat, and what happens to the resolution it starts after that?",
-            answer: "(1) Tanna attribution: first baraita = R. Meir, second = Rabbis. (2) Both baraitot are the Rabbis, distinguished by whether a caretaker's residence is attached: with caretaker = included, without = excluded. A third alternative then begins but the Gemara's text is cut off mid-sentence at the physical end of the daf, before stating its content - it remains unresolved on 11b."
+            question: "What answers does the Gemara give on this amud to the contradiction about synagogues and plague impurity?",
+            answer: "(1) One baraita is R. Meir and the other the Rabbis. (2) Both are the Rabbis: one speaks of a synagogue with a residence, the other of one without. A third answer, both without a residence, begins and is cut off at the end of the amud."
           },
           {
-            question: "Why does having a caretaker's residence make a synagogue susceptible to tzaraat, under the second resolution?",
-            answer: "Because the caretaker lives in a residence attached to the synagogue, effectively functioning as the personal owner of the structure. Tzaraat law requires a specific personal owner to receive the divine warning, and the caretaker provides that connection."
+            question: "What baraita does the Gemara cite to show that R. Meir and the Rabbis differ about a synagogue?",
+            answer: "A synagogue with a residence for the synagogue attendant is obligated in mezuza; one without a residence, R. Meir obligates and the Rabbis exempt."
           }
         ],
         finalRuling: "",
@@ -25502,33 +25603,33 @@ const DAF_CONTENT = {
           "tzaraat",
           "synagogue",
           "contradiction-resolution",
-          "caretaker",
-          "r-meir",
-          "unresolved-at-daf-end"
+          "residence",
+          "rabbi-meir",
+          "cut-off-at-amud-end"
         ],
         review: "ai_generated"
       }
     ],
     glossary: [
       {
-        he: "דִּירַת כָּבוֹד",
-        translit: "Dirat kavod",
-        en: "A dwelling of honor - one of the conditions for mezuza obligation. Spaces used for undignified purposes (bathrooms, tanneries, bathhouses, mikvaot) fail this test and are exempt from mezuza."
+        he: "הֶעָשׂוּי לְכָבוֹד",
+        translit: "He'asui lekhavod",
+        en: "Made for honor. The baraita learns from 'house' that a place for mezuza must be made for honor, and so excludes a bathroom, a tannery, a bathhouse and a ritual bath."
       },
       {
         he: "חוֹקְקִין לְהַשְׁלִים",
-        translit: "Chokkein lehashlem",
-        en: "Theoretical completion - R. Meir's principle that if a space could theoretically be carved or enlarged to meet a required minimum measurement, treat it as already meeting that measurement. The Rabbis reject this."
+        translit: "Chokkin lehashlim",
+        en: "One carves out to complete. R. Meir's view, as Abaye explains it, for a dome ten high with three at its foot that is under four wide but could be carved out to four: it is treated as carved. The Rabbis hold that one does not carve to complete."
       },
       {
-        he: "נֶגַע בָּתִּים",
-        translit: "Nega batim",
-        en: "House-plague (tzaraat of a building) - a divine affliction on house walls described in Leviticus 14, requiring personal ownership to apply. For a synagogue, one resolution the Gemara gives ties susceptibility to whether a caretaker's residence is attached; a further distinction is raised but left unresolved at the end of 11b."
+        he: "נְגָעִים",
+        translit: "Nega'im",
+        en: "Plague marks (tzaraat). Here, plague impurity of a house; the baraitot dispute whether a synagogue can become impure with it."
       },
       {
         he: "שַׁעַר הַמָּדִי",
         translit: "Sha'ar haMadi",
-        en: "The Median gate - a domed arch style of entry (popular in Media/Persia) with no rectangular doorposts. The subject of a dispute between R. Meir (chokkein lehashlem applies, obligated) and the Rabbis (exempt, no real doorposts)."
+        en: "The Median gate. Rashi: a gate made as a dome, as they make them in Media. The reply to Rava calls it a tannaitic dispute: for a dome, R. Meir obligates and the Rabbis exempt."
       }
     ],
     rashiLines: [
@@ -26081,7 +26182,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-011b-l41b"
+          "yoma-011b-l42"
         ]
       }
     ],

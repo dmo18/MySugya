@@ -1792,7 +1792,7 @@ const DAF_CONTENT = {
           { kind: "gemara", he: "וְאִי בָּעֵית אֵימָא: הָא וְהָא דְּלֵית בָּהּ בֵּית דִּירָה,",
           vilna_line: 41, en: "<b>And if you wish, say</b> instead yet a different resolution to the contradiction between the <i>baraitot</i>: Both <b>this</b> <i>baraita</i> <b>and that</b> <i>baraita</i> are referring to synagogues <b>in which there is not a place of residence,</b>" },
           { kind: "gemara", he: "וְהָא",
-          vilna_line: 41, en: "" },
+          vilna_line: 42, en: "" },
         ],
         whats: "A second baraita contradicts the first: it says synagogues and study halls do NOT get tzaraat (they aren't designated for one specific person). The Gemara offers three resolutions: (1) First baraita = R. Meir, who treats a synagogue as a private dwelling for all purposes; second baraita = Rabbis, who don't. (2) Both are Rabbis: first case is a synagogue with the caretaker's living quarters (treated as a dwelling), second case is one without. (3) Both are about synagogues WITHOUT a caretaker's residence - and the daf ends here, mid-thought.",
         hint: "Three resolutions are given - each more nuanced than the last. The Talmud's preference is usually the last 'v'ee ba'it eima' as the most refined answer, but all three remain valid. The pattern 'R. Meir vs Rabbis / with residence vs without / even without' is a common Talmudic escalation that refines the case with each step."
