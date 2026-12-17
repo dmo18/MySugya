@@ -982,9 +982,51 @@ def test_history_check() -> None:
         mc.REPO, mc.assurance_dir = saved
 
 
+def test_owner_layer() -> None:
+    """Owner-only layers (2026-12-17): a confirmed S1 or S2 in the Gemara English
+    shown or the layout is flagged for the owner, never blocks the page, and must
+    be listed in ownerLayerFlags. A write-up finding cannot be relabelled out."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            seg = {"id": "O1", "severity": "S2", "layer": "segmentEn", "paths": ["segments[demo-002a-l01].en"],
+                   "problem": "The shown English names the wrong speaker.", "quote": "x"}
+            confirmed = {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
+                                              "reason": "Real error in the Sefaria English shown; owner layer."}}}
+            meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [seg]})
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(not problems and rec["reviews"][0]["confirmed"]["S2"] == 0
+                  and rec["reviews"][0]["confirmed"].get("ownerFlagged") == 1, "an owner-layer S2 is counted apart")
+            res = st(rec)
+            check(res[0] == "INCOMPLETE" and any("ownerLayerFlags" in x for x in res[1]),
+                  "an owner-layer finding must be listed in ownerLayerFlags")
+            meta["ownerLayerFlags"] = ["mc1-2a-c1 O1: the shown English names the wrong speaker (Sefaria layer)."]
+            rec, _ = mc.build_record("demo", "2a", meta)
+            check(st(rec)[0] == "MEASURED", "a listed owner-layer finding does not block the page")
+            for bad in ({"layer": "writeup"}, {"paths": ["sugyot[0].display.title"]},
+                        {"paths": ["segments[demo-002a-l01].en", "sugyot[0].display.title"]}):
+                f = dict(seg, **bad)
+                if "sugyot[0].display.title" in f["paths"]:
+                    f["quote"] = "t"
+                meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [f]})
+                meta["ownerLayerFlags"] = ["mc1-2a-c1 O1: listed."]
+                rec, _ = mc.build_record("demo", "2a", meta)
+                check(rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
+                      f"a finding with {bad} still counts as S2 and blocks")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check):
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

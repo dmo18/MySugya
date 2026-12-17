@@ -1107,6 +1107,20 @@ def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], ke
     return False
 
 
+OWNER_LAYERS = ("segmentEn", "layout")
+_OWNER_PATH = re.compile(r"segments\[[^\]]+\](\.(en|layout))?")
+
+
+def owner_layer_finding(f: Dict[str, Any]) -> bool:
+    """A finding is in an owner-only layer when it says so and every path it
+    names is a Gemara segment's shown English or layout. Write-up, Rashi,
+    source-link and line-range paths never qualify, so a write-up error cannot
+    be relabelled out of the count."""
+    paths = f.get("paths")
+    return (f.get("layer") in OWNER_LAYERS and isinstance(paths, list) and bool(paths)
+            and all(isinstance(x, str) and _OWNER_PATH.fullmatch(x) for x in paths))
+
+
 def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | None, rulings: Any,
                        v12: bool = False, key: Dict[str, Any] | None = None,
                        independent: Any = None) -> Tuple[Dict[str, int], List[str]]:
@@ -1169,6 +1183,14 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                 sev = None
             if sev not in SEVERITIES:
                 problems.append(f"finding {fid}: confirmed ruling needs a severity")
+                continue
+            if v12 and sev in BLOCKING and owner_layer_finding(f):
+                # Standard: findings in the two owner-only layers (the Gemara
+                # English shown and the Hebrew layout) are flagged for the
+                # owner and never block a page. They are counted apart and
+                # the record must list each one in ownerLayerFlags.
+                counts["ownerFlagged"] = counts.get("ownerFlagged", 0) + 1
+                counts.setdefault("ownerFlaggedIds", []).append(fid)
                 continue
             counts[sev] += 1
     for fid in sorted(set(rulings) - ids):
@@ -1867,6 +1889,11 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     for r in reviews:
         if r.get("candidateFingerprint") == rec["candidateFingerprint"] and (r["confirmed"]["S1"] or r["confirmed"]["S2"]):
             incomplete.append(f"review {r.get('reviewId')} confirmed S1 or S2 findings on the final candidate")
+    flags = " ".join(str(x) for x in (rec.get("ownerLayerFlags") or []))
+    for r in reviews:
+        for fid in (r.get("confirmed") or {}).get("ownerFlaggedIds") or []:
+            if not re.search(rf"\b{re.escape(str(r.get('reviewId')))} {re.escape(str(fid))}\b", flags):
+                incomplete.append(f"owner-layer finding {r.get('reviewId')} {fid} is not listed in ownerLayerFlags")
     if incomplete:
         return "INCOMPLETE", incomplete
     if live:

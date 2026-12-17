@@ -48,6 +48,13 @@ one it does not cover.
 
 Findings in the two owner-only layers never get fixed by a reviewer. They are
 listed in the certificate as "flagged for the owner" and do not block it.
+Under standard 1.2 the tool enforces this (2026-12-17): a confirmed S1 or S2
+whose layer is `segmentEn` or `layout` and whose every path is a segment's
+shown English or layout (`segments[<id>].en`, `segments[<id>].layout`) is
+counted as owner-flagged, not as S1 or S2, and the record stays incomplete
+until `ownerLayerFlags` lists it as `<reviewId> <findingId>`. A finding that
+names any write-up, Rashi, source-link or line-range path still counts in
+full, so a write-up error cannot be relabelled out of the count.
 
 ## Severity: the fixed bar
 
