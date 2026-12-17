@@ -173379,7 +173379,1479 @@
    "sugyaId": "yoma-14a-s03"
   },
   "yoma-14b-s01": {
+   "certifiedAtCommit": "acb3484fcfe3fb6a85436cf905eaa0e8886c8e3b",
    "daf": "14b",
+   "finalAudit": {
+    "auditedSemanticFingerprint": "810ad82c80f1000546db66ad96607515fb95e0ffbb53fcc6ce390c7e896b3b5c",
+    "auditedSourceFingerprint": "67cfccbf17e258e256ce1ae7fd2f8917fc1e22885ffc8ca94dc04f6468448687",
+    "auditorContextId": "a8ea28120e1b7875d",
+    "boundaryLeakageSweep": [
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.summary"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step gives Abaye's answer that resolves the difficulty by placing the sprinkling toward evening, so resolution fits.",
+      "path": "argumentFlow[step-01].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "conceptRefs[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "A single short answer with one timing distinction and no layered argument, so intermediate is a fair label.",
+      "path": "difficulty"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.hint"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.oneLine"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.title"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.whats"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.ahaMoment"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreMove"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreTension"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learnerQuestion"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learningBlocker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.memoryAnchor"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.takeaway.text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The takeaway states the logic of Abaye's timing answer as a principle, so logical_principle fits.",
+      "path": "learning.takeaway.type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].correction"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].misconception"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[0].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element lays the events out along the hours of one day, which a timeline shows.",
+      "path": "visualizableElements[0].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[1].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element is an ordered chain of four acts in Abaye's answer, so sequence fits.",
+      "path": "visualizableElements[1].type"
+     }
+    ],
+    "continuity": {
+     "continuesFromPreviousAmud": true,
+     "endVilnaLine": 45,
+     "justification": "Background-only prerequisite: Rav Hisda's statement that the mishna is not R. Akiva's and the discussion of the water measure stand on 14a lines 18-20 and 45; the topic itself rests on lines 1-3 of this amud.",
+     "previousAmud": "14a",
+     "startVilnaLine": 18
+    },
+    "dafBoundary": {
+     "dafEndState": "COMPLETE",
+     "finalRawLine": "בעידן",
+     "rawLineCount": 31
+    },
+    "fieldInventory": [
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lineRange",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lines",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: רבי שמעון איש המצפה הוא | אמר רב הונא מאן תנא תמיד | משנה בתמיד | יוחנן מאן תנא סדר יומא",
+      "path": "dafLevel.glossary[0].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומטיב את הנרות | הטבת הנרות | כאן בהטבת שתי נרות | חמש נרות | ההיא לאבא שאול הא לרבנן | אבא שאול אומר מטיב ואחר",
+      "path": "dafLevel.glossary[1].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב | קטורת ברישא והדר נרות | בבקר בבקר בהיטיבו את הנרות",
+      "path": "dafLevel.glossary[2].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קטורת ברישא",
+      "path": "dafLevel.glossary[2].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שזכה בקטורת",
+      "path": "dafLevel.glossary[2].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר | כך מקטיר | את כולם קודם להקטרת והפסקה בדם התמיד | אלא יקטיר ואחר",
+      "path": "dafLevel.glossary[3].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר",
+      "path": "dafLevel.glossary[3].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש | את הקטורת ומטיב את הנרות | ומי שזכה במנורה | אמר רב הונא מאן תנא תמיד | משנה בתמיד מזרחית | יוחנן מאן תנא סדר יומא | ורמי סדר יומא אסדר יומא | ומי מדשן את המנורה | חדשים לקטורת | כאן בהטבת שתי נרות | והא אביי מסדר מערכה משמיה דגמרא | בדם התמיד מפסיק להו | ההיא לאבא שאול הא לרבנן | אלא יקטיר ואחר | בבקר בבקר בהיטיבו את הנרות | ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "dafLevel.summary",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | כוליה יומא ולפניא מדו",
+      "path": "argumentFlow[step-01].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא",
+      "path": "argumentFlow[step-01].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: עבודה כוליה יומא ולפניא מדו | עליה וטביל",
+      "path": "argumentFlow[step-01].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר",
+      "path": "argumentFlow[step-01].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "argumentFlow[step-01].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step gives Abaye's answer that resolves the difficulty by placing the sprinkling toward evening, so resolution fits.",
+      "path": "argumentFlow[step-01].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אַבָּיֵי אָמַר",
+      "path": "conceptRefs[0]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "A single short answer with one timing distinction and no layered argument, so intermediate is a fair label.",
+      "path": "difficulty",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ולפניא מדו | דעביד עבודה כוליה יומא",
+      "path": "display.hint",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "display.oneLine",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | כוליה יומא ולפניא מדו",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש | ועביד הערב השמש",
+      "path": "display.whats",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "learning.ahaMoment",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "learning.coreMove",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | עבודה כוליה יומא ולפניא מדו",
+      "path": "learning.coreTension",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | ולפניא מדו",
+      "path": "learning.learnerQuestion",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "learning.learningBlocker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דעביד עבודה כוליה יומא ולפניא | וטביל ועביד הערב השמש",
+      "path": "learning.memoryAnchor",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The takeaway states the logic of Abaye's timing answer as a principle, so logical_principle fits.",
+      "path": "learning.takeaway.type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "misconceptions[0].correctedByStepId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "misconceptions[0].correction",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ולפניא מדו",
+      "path": "misconceptions[0].misconception",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "backgroundOnly": true,
+      "boundarySafe": true,
+      "crossReference": true,
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | טמאתו היכי עביד עבודה | במנא צריכה שיעור",
+      "path": "prerequisiteKnowledge[0]",
+      "supportRole": "background",
+      "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 45,
+        "startVilnaLine": 45
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אפילו תימא | כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "quizSeeds[0].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא",
+      "path": "quizSeeds[0].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דעביד עבודה כוליה יומא",
+      "path": "quizSeeds[0].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "quizSeeds[1].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: עבודה כוליה יומא ולפניא | עליה וטביל",
+      "path": "quizSeeds[1].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ולפניא מדו | עליה וטביל",
+      "path": "quizSeeds[1].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].daf",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].sugyaId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[0]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[1]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[2]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[3]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[4]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "visualizableElements[0].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element lays the events out along the hours of one day, which a timeline shows.",
+      "path": "visualizableElements[0].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: עבודה כוליה יומא ולפניא מדו | וטביל ועביד הערב השמש",
+      "path": "visualizableElements[1].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element is an ordered chain of four acts in Abaye's answer, so sequence fits.",
+      "path": "visualizableElements[1].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     }
+    ],
+    "reviewId": "mc1-14b-l2",
+    "staleContentSweep": {
+     "entries": [
+      {
+       "category": "stale_original_error",
+       "found": false,
+       "note": "Compared each field with the Hebrew lines of its topic; no leftover wrong speaker, number or layer found."
+      },
+      {
+       "category": "stale_speaker_or_attribution",
+       "found": false,
+       "note": "Checked Abaye, Rav Huna, R. Yochanan, Abba Shaul and the Rabbis against the lines that name them."
+      },
+      {
+       "category": "contradictory_speaker_attribution",
+       "found": false,
+       "note": "Checked that the same claim is not credited to two speakers in different fields; none found."
+      },
+      {
+       "category": "old_conclusion_in_secondary_field",
+       "found": false,
+       "note": "Read hint, ahaMoment, memoryAnchor and quiz answers against the lines; none states a conclusion the topic lines lack."
+      },
+      {
+       "category": "false_closure",
+       "found": false,
+       "note": "The cut-off ends of the topic were checked; the page does not present an unfinished argument as closed."
+      },
+      {
+       "category": "next_daf_content_leaked_backward",
+       "found": false,
+       "note": "Checked the last topic for the Rabbis' answer from 15a; the write-up names only the opening word בעידן."
+      },
+      {
+       "category": "claim_unsupported_by_physical_daf",
+       "found": false,
+       "note": "Each claim was quoted to a line or Rashi entry shown under the topic."
+      },
+      {
+       "category": "stale_quiz_question_or_answer",
+       "found": false,
+       "note": "Read each quiz seed question and answer against its source line quotes."
+      },
+      {
+       "category": "stale_final_ruling",
+       "found": false,
+       "note": "finalRuling is empty on every topic and each topic is analytical or unresolved."
+      },
+      {
+       "category": "stale_summary",
+       "found": false,
+       "note": "Compared the page summary sentence by sentence with the three topics."
+      },
+      {
+       "category": "stale_learning_field",
+       "found": false,
+       "note": "Read the learning fields of the topic against its lines."
+      },
+      {
+       "category": "stale_misconception",
+       "found": false,
+       "note": "Each misconception names an error and its correction was quoted to a line."
+      },
+      {
+       "category": "stale_related_sugya_description",
+       "found": false,
+       "note": "relatedSugyot lists only ids; no description to go stale."
+      },
+      {
+       "category": "stale_visualizable_element_prose",
+       "found": false,
+       "note": "Each visualizable element was quoted to the lines it draws."
+      },
+      {
+       "category": "source_refs_no_longer_supporting_claim",
+       "found": false,
+       "note": "Each source note was quoted to the Vilna line it cites."
+      },
+      {
+       "category": "reference_outside_declared_line_range",
+       "found": false,
+       "note": "Checked cited Vilna lines and Rashi entries against the topic ranges; the s03 cross-reference to Yoma's earlier mishna was quoted from Rashi 54 inside its range."
+      }
+     ]
+    }
+   },
    "firstPass": {
     "evidence": {
      "reviewId": "mc1-14b-d1",
@@ -173407,11 +174879,2135 @@
    },
    "semanticFingerprint": "810ad82c80f1000546db66ad96607515fb95e0ffbb53fcc6ce390c7e896b3b5c",
    "sourceFingerprint": "67cfccbf17e258e256ce1ae7fd2f8917fc1e22885ffc8ca94dc04f6468448687",
-   "state": "PENDING_FINAL_AUDIT",
+   "state": "CERTIFIED",
    "sugyaId": "yoma-14b-s01"
   },
   "yoma-14b-s02": {
+   "certifiedAtCommit": "acb3484fcfe3fb6a85436cf905eaa0e8886c8e3b",
    "daf": "14b",
+   "finalAudit": {
+    "auditedSemanticFingerprint": "797aab691e6880bc16ce83462901f4a666e2755b44481c4910d026a8ec248c66",
+    "auditedSourceFingerprint": "e4bc151c227bb07ce48d5b6829adb63625bfa73240f9d1f4fa8d19d096720106",
+    "auditorContextId": "a8ea28120e1b7875d",
+    "boundaryLeakageSweep": [
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.summary"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step sets two mishnayot with opposite orders against each other, which is a contradiction.",
+      "path": "argumentFlow[step-01].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Rav Huna puts forward an identification of the tanna for the Gemara to test, so proposal fits.",
+      "path": "argumentFlow[step-02].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step answers Rav Huna with a source against his claim, an objection.",
+      "path": "argumentFlow[step-03].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "R. Yochanan settles the identification by moving R. Shimon to the order of Yoma, so resolution fits.",
+      "path": "argumentFlow[step-04].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "conceptRefs[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "conceptRefs[1]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The topic follows several attributions and a corner-by-corner teaching about blood, so intermediate fits.",
+      "path": "difficulty"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.hint"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.oneLine"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.title"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.whats"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.ahaMoment"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreMove"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreTension"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learnerQuestion"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learningBlocker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.memoryAnchor"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.takeaway.text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The takeaway shows how a source in the page is used to derive who the tanna is, which fits derivation_principle.",
+      "path": "learning.takeaway.type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].correction"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].misconception"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[1].correction"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[1].misconception"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[1]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[0].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element sets two opposite orders side by side, so contrast fits.",
+      "path": "visualizableElements[0].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[1].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element sets the mishna's single gift against R. Shimon's two, so contrast fits.",
+      "path": "visualizableElements[1].type"
+     }
+    ],
+    "dafBoundary": {
+     "dafEndState": "COMPLETE",
+     "finalRawLine": "בעידן",
+     "rawLineCount": 31
+    },
+    "fieldInventory": [
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lineRange",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lines",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: רבי שמעון איש המצפה הוא | אמר רב הונא מאן תנא תמיד | משנה בתמיד | יוחנן מאן תנא סדר יומא",
+      "path": "dafLevel.glossary[0].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומטיב את הנרות | הטבת הנרות | כאן בהטבת שתי נרות | חמש נרות | ההיא לאבא שאול הא לרבנן | אבא שאול אומר מטיב ואחר",
+      "path": "dafLevel.glossary[1].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב | קטורת ברישא והדר נרות | בבקר בבקר בהיטיבו את הנרות",
+      "path": "dafLevel.glossary[2].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קטורת ברישא",
+      "path": "dafLevel.glossary[2].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שזכה בקטורת",
+      "path": "dafLevel.glossary[2].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר | כך מקטיר | את כולם קודם להקטרת והפסקה בדם התמיד | אלא יקטיר ואחר",
+      "path": "dafLevel.glossary[3].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר",
+      "path": "dafLevel.glossary[3].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש | את הקטורת ומטיב את הנרות | ומי שזכה במנורה | אמר רב הונא מאן תנא תמיד | משנה בתמיד מזרחית | יוחנן מאן תנא סדר יומא | ורמי סדר יומא אסדר יומא | ומי מדשן את המנורה | חדשים לקטורת | כאן בהטבת שתי נרות | והא אביי מסדר מערכה משמיה דגמרא | בדם התמיד מפסיק להו | ההיא לאבא שאול הא לרבנן | אלא יקטיר ואחר | בבקר בבקר בהיטיבו את הנרות | ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "dafLevel.summary",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קטורת ברישא והדר נרות | ומי שזכה במנורה | שזכה בקטורת",
+      "path": "argumentFlow[step-01].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב את הנרות | קטורת ברישא והדר נרות",
+      "path": "argumentFlow[step-01].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמינהו מי שזכה | בדישון מזבח הפנימי",
+      "path": "argumentFlow[step-01].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמינהו | אלמא",
+      "path": "argumentFlow[step-01].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב את הנרות | קטורת ברישא והדר נרות | בדישון מזבח הפנימי | ומי שזכה במנורה | שזכה בקטורת",
+      "path": "argumentFlow[step-01].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step sets two mishnayot with opposite orders against each other, which is a contradiction.",
+      "path": "argumentFlow[step-01].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר רב הונא | רבי שמעון איש המצפה הוא",
+      "path": "argumentFlow[step-02].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: רב הונא מאן תנא תמיד",
+      "path": "argumentFlow[step-02].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר רב הונא",
+      "path": "argumentFlow[step-02].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאן תנא תמיד | רבי שמעון איש המצפה הוא",
+      "path": "argumentFlow[step-02].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Rav Huna puts forward an identification of the tanna for the Gemara to test, so proposal fits.",
+      "path": "argumentFlow[step-02].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא איפכא | איש המצפה משנה בתמיד",
+      "path": "argumentFlow[step-03].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא איפכא",
+      "path": "argumentFlow[step-03].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה משנה בתמיד",
+      "path": "argumentFlow[step-03].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא איפכא",
+      "path": "argumentFlow[step-03].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא איפכא | בא לו לקרן מזרחית | צפונית נותן מזרחה צפונה | דרומית נותן מערבה דרומה | שמעון איש המצפה משנה בתמיד | נותן מערבה ואחר כך נותן דרומה",
+      "path": "argumentFlow[step-03].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step answers Rav Huna with a source against his claim, an objection.",
+      "path": "argumentFlow[step-03].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: יוחנן מאן תנא סדר יומא",
+      "path": "argumentFlow[step-04].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: יוחנן מאן תנא סדר יומא",
+      "path": "argumentFlow[step-04].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אלא אמר | יוחנן מאן תנא",
+      "path": "argumentFlow[step-04].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אלא אמר | מאן תנא סדר יומא | רבי שמעון איש",
+      "path": "argumentFlow[step-04].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "R. Yochanan settles the identification by moving R. Shimon to the order of Yoma, so resolution fits.",
+      "path": "argumentFlow[step-04].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: וּרְמִינְהוּ",
+      "path": "conceptRefs[0]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מְשַׁנֶּה בַּתָּמִיד",
+      "path": "conceptRefs[1]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The topic follows several attributions and a corner-by-corner teaching about blood, so intermediate fits.",
+      "path": "difficulty",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משנה בתמיד | מאן תנא סדר יומא | דשמעינן ליה דפליג אסתמיה דתמיד",
+      "path": "display.hint",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאן תנא תמיד | משנה בתמיד | מאן תנא סדר יומא",
+      "path": "display.oneLine",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר רב הונא מאן תנא תמיד | יוחנן מאן תנא סדר יומא",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב את הנרות | ומי שזכה במנורה | רבי שמעון איש המצפה הוא | והא איפכא | דרומית נותן מערבה דרומה | איש המצפה משנה בתמיד | נותן מערבה ואחר כך נותן דרומה | דפליג אסתמיה דמסכת | אלא אמר | מאן תנא סדר יומא | דפליג אמשניות דסדר | דשמעינן ליה דפליג אסתמיה דתמיד",
+      "path": "display.whats",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משנה בתמיד | נותן מערבה ואחר כך נותן דרומה | ולא מיתוקמי סתמיה דתמיד",
+      "path": "learning.ahaMoment",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משנה בתמיד | דשמעינן ליה דפליג אסתמיה דתמיד | מאן תנא סדר יומא | דפליג אמשניות דסדר",
+      "path": "learning.coreMove",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר רב הונא מאן תנא תמיד | משנה בתמיד",
+      "path": "learning.coreTension",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב את הנרות | ומי שזכה במנורה | מאן תנא סדר יומא",
+      "path": "learning.learnerQuestion",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בא לו לקרן מזרחית | משנה בתמיד | דפליג אסתמיה דמסכת",
+      "path": "learning.learningBlocker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאן תנא תמיד | משנה בתמיד | מאן תנא סדר יומא",
+      "path": "learning.memoryAnchor",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משנה בתמיד | מאן תנא תמיד | מאן תנא סדר יומא",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The takeaway shows how a source in the page is used to derive who the tanna is, which fits derivation_principle.",
+      "path": "learning.takeaway.type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "misconceptions[0].correctedByStepId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: נותן מערבה ואחר כך נותן דרומה | דפליג אסתמיה דמסכת",
+      "path": "misconceptions[0].correction",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משנה בתמיד",
+      "path": "misconceptions[0].misconception",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "misconceptions[1].correctedByStepId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא איפכא | מאן תנא סדר יומא",
+      "path": "misconceptions[1].correction",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר רב הונא מאן תנא תמיד",
+      "path": "misconceptions[1].misconception",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאן תנא תמיד | ומי שזכה במנורה",
+      "path": "prerequisiteKnowledge[0]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בא לו לקרן מזרחית | שתי מתנות שהן ארבע בשתי קרנות",
+      "path": "prerequisiteKnowledge[1]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: רבי שמעון איש",
+      "path": "quizSeeds[0].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: יוחנן מאן תנא סדר יומא",
+      "path": "quizSeeds[0].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: יוחנן מאן תנא סדר יומא",
+      "path": "quizSeeds[0].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דרומית נותן מערבה דרומה | נותן מערבה ואחר כך נותן דרומה | דפליג אסתמיה דמסכת",
+      "path": "quizSeeds[1].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאן תנא תמיד | והא איפכא",
+      "path": "quizSeeds[1].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בא לו לקרן מזרחית",
+      "path": "quizSeeds[1].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: איש המצפה משנה בתמיד",
+      "path": "quizSeeds[1].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].daf",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].sugyaId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[0]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[1]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[2]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[3]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[4]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[5]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומי שזכה במנורה | את הקטורת ומטיב את הנרות",
+      "path": "visualizableElements[0].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element sets two opposite orders side by side, so contrast fits.",
+      "path": "visualizableElements[0].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דרומית נותן מערבה דרומה | נותן מערבה ואחר כך נותן דרומה",
+      "path": "visualizableElements[1].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element sets the mishna's single gift against R. Shimon's two, so contrast fits.",
+      "path": "visualizableElements[1].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     }
+    ],
+    "reviewId": "mc1-14b-l2",
+    "staleContentSweep": {
+     "entries": [
+      {
+       "category": "stale_original_error",
+       "found": false,
+       "note": "Compared each field with the Hebrew lines of its topic; no leftover wrong speaker, number or layer found."
+      },
+      {
+       "category": "stale_speaker_or_attribution",
+       "found": false,
+       "note": "Checked Abaye, Rav Huna, R. Yochanan, Abba Shaul and the Rabbis against the lines that name them."
+      },
+      {
+       "category": "contradictory_speaker_attribution",
+       "found": false,
+       "note": "Checked that the same claim is not credited to two speakers in different fields; none found."
+      },
+      {
+       "category": "old_conclusion_in_secondary_field",
+       "found": false,
+       "note": "Read hint, ahaMoment, memoryAnchor and quiz answers against the lines; none states a conclusion the topic lines lack."
+      },
+      {
+       "category": "false_closure",
+       "found": false,
+       "note": "The cut-off ends of the topic were checked; the page does not present an unfinished argument as closed."
+      },
+      {
+       "category": "next_daf_content_leaked_backward",
+       "found": false,
+       "note": "Checked the last topic for the Rabbis' answer from 15a; the write-up names only the opening word בעידן."
+      },
+      {
+       "category": "claim_unsupported_by_physical_daf",
+       "found": false,
+       "note": "Each claim was quoted to a line or Rashi entry shown under the topic."
+      },
+      {
+       "category": "stale_quiz_question_or_answer",
+       "found": false,
+       "note": "Read each quiz seed question and answer against its source line quotes."
+      },
+      {
+       "category": "stale_final_ruling",
+       "found": false,
+       "note": "finalRuling is empty on every topic and each topic is analytical or unresolved."
+      },
+      {
+       "category": "stale_summary",
+       "found": false,
+       "note": "Compared the page summary sentence by sentence with the three topics."
+      },
+      {
+       "category": "stale_learning_field",
+       "found": false,
+       "note": "Read the learning fields of the topic against its lines."
+      },
+      {
+       "category": "stale_misconception",
+       "found": false,
+       "note": "Each misconception names an error and its correction was quoted to a line."
+      },
+      {
+       "category": "stale_related_sugya_description",
+       "found": false,
+       "note": "relatedSugyot lists only ids; no description to go stale."
+      },
+      {
+       "category": "stale_visualizable_element_prose",
+       "found": false,
+       "note": "Each visualizable element was quoted to the lines it draws."
+      },
+      {
+       "category": "source_refs_no_longer_supporting_claim",
+       "found": false,
+       "note": "Each source note was quoted to the Vilna line it cites."
+      },
+      {
+       "category": "reference_outside_declared_line_range",
+       "found": false,
+       "note": "Checked cited Vilna lines and Rashi entries against the topic ranges; the s03 cross-reference to Yoma's earlier mishna was quoted from Rashi 54 inside its range."
+      }
+     ]
+    }
+   },
    "firstPass": {
     "evidence": {
      "reviewId": "mc1-14b-d1",
@@ -173439,11 +177035,2723 @@
    },
    "semanticFingerprint": "797aab691e6880bc16ce83462901f4a666e2755b44481c4910d026a8ec248c66",
    "sourceFingerprint": "e4bc151c227bb07ce48d5b6829adb63625bfa73240f9d1f4fa8d19d096720106",
-   "state": "PENDING_FINAL_AUDIT",
+   "state": "CERTIFIED",
    "sugyaId": "yoma-14b-s02"
   },
   "yoma-14b-s03": {
+   "certifiedAtCommit": "acb3484fcfe3fb6a85436cf905eaa0e8886c8e3b",
    "daf": "14b",
+   "finalAudit": {
+    "auditedSemanticFingerprint": "f73d992b6bc019f728054ad8ff73299323c30269d20d4ef0778227e8874b269e",
+    "auditedSourceFingerprint": "c120300a1cee5d88bb99ed85208f619e08a7280b71ee5ba2705d21a5731374e2",
+    "auditorContextId": "a8ea28120e1b7875d",
+    "boundaryLeakageSweep": [
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[0].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[1].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[2].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].en"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].he"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.glossary[3].translit"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "dafLevel.summary"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].sourceRefs[2].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-01].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step sets one Yoma mishna against another Yoma mishna with an opposite order, so contradiction fits.",
+      "path": "argumentFlow[step-01].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-02].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Abaye separates the two sources by the number of lamps each speaks of, so distinction fits.",
+      "path": "argumentFlow[step-02].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-03].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The Gemara challenges Abaye's own answer with his own tradition, so challenge fits.",
+      "path": "argumentFlow[step-03].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-04].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step answers the challenge by assigning each order to a named opinion, so answer fits.",
+      "path": "argumentFlow[step-04].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-05].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-05].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-05].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-05].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-05].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step brings a verse as the source for Abba Shaul's ruling, so proof fits.",
+      "path": "argumentFlow[step-05].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-06].label"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-06].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-06].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-06].speaker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "argumentFlow[step-06].text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The step is the Gemara's open question about the Rabbis, cut off at the foot of the amud, so question fits.",
+      "path": "argumentFlow[step-06].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "conceptRefs[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "conceptRefs[1]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Six steps, a nested objection, a baraita and a cut-off question make this the hardest topic of the page, so intermediate is at the low end of fair.",
+      "path": "difficulty"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.hint"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.oneLine"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.title"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "display.whats"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.ahaMoment"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreMove"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.coreTension"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learnerQuestion"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.learningBlocker"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.memoryAnchor"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "learning.takeaway.text"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The topic ends with the Rabbis' answer unfinished at the foot of the amud, so open_question fits.",
+      "path": "learning.takeaway.type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].correction"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[0].misconception"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[1].correction"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "misconceptions[1].misconception"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[0]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[1]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "prerequisiteKnowledge[2]"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[0].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].answer"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].question"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].sourceRefs[0].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "quizSeeds[1].sourceRefs[1].note"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[0].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element lists the order of acts for each opinion, so sequence fits.",
+      "path": "visualizableElements[0].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[1].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element draws the menorah and its lamps as physical things, so objects fits.",
+      "path": "visualizableElements[1].type"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "path": "visualizableElements[2].item"
+     },
+     {
+      "importsNextDafConclusion": false,
+      "note": "The element is a quoted verse shown as text, so text fits.",
+      "path": "visualizableElements[2].type"
+     }
+    ],
+    "dafBoundary": {
+     "dafEndState": "MID_SENTENCE",
+     "finalRawLine": "בעידן",
+     "rawLineCount": 31
+    },
+    "fieldInventory": [
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lineRange",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "lines",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: רבי שמעון איש המצפה הוא | אמר רב הונא מאן תנא תמיד | משנה בתמיד | יוחנן מאן תנא סדר יומא",
+      "path": "dafLevel.glossary[0].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שמעון איש המצפה",
+      "path": "dafLevel.glossary[0].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומטיב את הנרות | הטבת הנרות | כאן בהטבת שתי נרות | חמש נרות | ההיא לאבא שאול הא לרבנן | אבא שאול אומר מטיב ואחר",
+      "path": "dafLevel.glossary[1].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הטבת הנרות",
+      "path": "dafLevel.glossary[1].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: את הקטורת ומטיב | קטורת ברישא והדר נרות | בבקר בבקר בהיטיבו את הנרות",
+      "path": "dafLevel.glossary[2].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קטורת ברישא",
+      "path": "dafLevel.glossary[2].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שזכה בקטורת",
+      "path": "dafLevel.glossary[2].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר | כך מקטיר | את כולם קודם להקטרת והפסקה בדם התמיד | אלא יקטיר ואחר",
+      "path": "dafLevel.glossary[3].en",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר",
+      "path": "dafLevel.glossary[3].he",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול",
+      "path": "dafLevel.glossary[3].translit",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אביי אמר אפילו תימא | דעביד עבודה כוליה יומא | ולפניא מדו | וטביל ועביד הערב השמש | את הקטורת ומטיב את הנרות | ומי שזכה במנורה | אמר רב הונא מאן תנא תמיד | משנה בתמיד מזרחית | יוחנן מאן תנא סדר יומא | ורמי סדר יומא אסדר יומא | ומי מדשן את המנורה | חדשים לקטורת | כאן בהטבת שתי נרות | והא אביי מסדר מערכה משמיה דגמרא | בדם התמיד מפסיק להו | ההיא לאבא שאול הא לרבנן | אלא יקטיר ואחר | בבקר בבקר בהיטיבו את הנרות | ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "dafLevel.summary",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמי סדר יומא אסדר יומא | ומי מדשן את המנורה | חדשים לקטורת",
+      "path": "argumentFlow[step-01].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמי סדר יומא אסדר יומא",
+      "path": "argumentFlow[step-01].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומי מדשן את המנורה",
+      "path": "argumentFlow[step-01].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[2].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: פייס השלישי | חדשים לקטורת",
+      "path": "argumentFlow[step-01].sourceRefs[2].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[2].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-01].sourceRefs[2].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמי סדר יומא",
+      "path": "argumentFlow[step-01].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דתנן פייס השני | ומי מדשן את המנורה | חדשים לקטורת בואו | דקתני קטרת ברישא",
+      "path": "argumentFlow[step-01].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step sets one Yoma mishna against another Yoma mishna with an opposite order, so contradiction fits.",
+      "path": "argumentFlow[step-01].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר אביי לא | כאן בהטבת שתי נרות | חמש נרות",
+      "path": "argumentFlow[step-02].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | חמש נרות",
+      "path": "argumentFlow[step-02].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-02].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר אביי",
+      "path": "argumentFlow[step-02].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קשיא כאן בהטבת שתי נרות | חמש נרות",
+      "path": "argumentFlow[step-02].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Abaye separates the two sources by the number of lamps each speaks of, so distinction fits.",
+      "path": "argumentFlow[step-02].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: למימרא דבקטורת מפסיק להו | בדם התמיד מפסיק להו",
+      "path": "argumentFlow[step-03].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: למימרא דבקטורת מפסיק להו",
+      "path": "argumentFlow[step-03].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא אביי מסדר מערכה משמיה דגמרא | בדם התמיד",
+      "path": "argumentFlow[step-03].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-03].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: למימרא",
+      "path": "argumentFlow[step-03].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: למימרא דבקטורת מפסיק להו | מסדר מערכה משמיה דגמרא | בדם התמיד מפסיק להו",
+      "path": "argumentFlow[step-03].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The Gemara challenges Abaye's own answer with his own tradition, so challenge fits.",
+      "path": "argumentFlow[step-03].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול הא לרבנן",
+      "path": "argumentFlow[step-04].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול הא לרבנן | דתניא לא ייטיב",
+      "path": "argumentFlow[step-04].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר",
+      "path": "argumentFlow[step-04].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-04].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמרי לא קשיא",
+      "path": "argumentFlow[step-04].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ההיא לאבא שאול הא לרבנן | דתניא לא ייטיב | אלא יקטיר ואחר | אבא שאול אומר מטיב ואחר | כך מקטיר",
+      "path": "argumentFlow[step-04].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step answers the challenge by assigning each order to a named opinion, so answer fits.",
+      "path": "argumentFlow[step-04].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאי טעמא דאבא שאול דכתיב",
+      "path": "argumentFlow[step-05].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאי טעמא דאבא שאול",
+      "path": "argumentFlow[step-05].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בבקר בבקר בהיטיבו את הנרות",
+      "path": "argumentFlow[step-05].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-05].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאי טעמא",
+      "path": "argumentFlow[step-05].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאי טעמא דאבא שאול דכתיב | בבקר בבקר בהיטיבו את הנרות | יקטירנה",
+      "path": "argumentFlow[step-05].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step brings a verse as the source for Abba Shaul's ruling, so proof fits.",
+      "path": "argumentFlow[step-05].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].id",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "argumentFlow[step-06].label",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורבנן מאי קאמר",
+      "path": "argumentFlow[step-06].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בעידן",
+      "path": "argumentFlow[step-06].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[step-06].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מאי קאמר רחמנא",
+      "path": "argumentFlow[step-06].speaker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "argumentFlow[step-06].text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The step is the Gemara's open question about the Rabbis, cut off at the foot of the amud, so question fits.",
+      "path": "argumentFlow[step-06].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: וּרְמִי סֵדֶר יוֹמָא אַסֵּדֶר יוֹמָא",
+      "path": "conceptRefs[0]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הָהִיא לְאַבָּא שָׁאוּל",
+      "path": "conceptRefs[1]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Six steps, a nested objection, a baraita and a cut-off question make this the hardest topic of the page, so intermediate is at the low end of fair.",
+      "path": "difficulty",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | חמש נרות | ופליגא אבא שאול ורבנן",
+      "path": "display.hint",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | חמש נרות | והא אביי מסדר מערכה משמיה דגמרא | ההיא לאבא שאול הא לרבנן",
+      "path": "display.oneLine",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | ההיא לאבא שאול הא לרבנן | אלא יקטיר ואחר",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ורמי סדר יומא אסדר יומא | ומי מדשן את המנורה | חדשים לקטורת | כאן בהטבת שתי נרות | חמש נרות | בהטבת שתי נרות קאמר | למימרא דבקטורת מפסיק להו | והא אביי מסדר מערכה משמיה דגמרא | בדם התמיד מפסיק להו | ההיא לאבא שאול הא לרבנן | אלא יקטיר ואחר | אבא שאול אומר מטיב ואחר | אלא יקטיר באמצע | את כולם קודם להקטרת והפסקה בדם התמיד | בבקר בבקר בהיטיבו את הנרות | יקטירנה | ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "display.whats",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בדם התמיד מפסיק להו | ההיא לאבא שאול | והפסקה בדם התמיד",
+      "path": "learning.ahaMoment",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | בדם התמיד מפסיק להו | ההיא לאבא שאול הא לרבנן | דתניא לא ייטיב",
+      "path": "learning.coreMove",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומי מדשן את המנורה | חדשים לקטורת | דקתני קטרת ברישא",
+      "path": "learning.coreTension",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דקתני קטרת ברישא | ומי מדשן את המנורה | פייס השלישי",
+      "path": "learning.learnerQuestion",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומי מדשן את המנורה | כאן בהטבת שתי נרות | חמש נרות",
+      "path": "learning.learningBlocker",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אלא יקטיר באמצע | את כולם קודם להקטרת | חמש נרות",
+      "path": "learning.memoryAnchor",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בבקר בבקר בהיטיבו את הנרות | ורבנן מאי קאמר רחמנא | בעידן",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The topic ends with the Rabbis' answer unfinished at the foot of the amud, so open_question fits.",
+      "path": "learning.takeaway.type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "misconceptions[0].correctedByStepId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: ומי מדשן את המנורה | כאן בהטבת שתי נרות",
+      "path": "misconceptions[0].correction",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר אביי לא | חמש נרות",
+      "path": "misconceptions[0].misconception",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "misconceptions[1].correctedByStepId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר | את כולם קודם להקטרת | אלא יקטיר ואחר",
+      "path": "misconceptions[1].correction",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר מטיב ואחר",
+      "path": "misconceptions[1].misconception",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא אביי מסדר מערכה | בדם התמיד",
+      "path": "prerequisiteKnowledge[0]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: משהטיב חמש פוסק | שבעתן ואחר כך",
+      "path": "prerequisiteKnowledge[1]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דתנן פייס השני | בסדר ארבע פייסות",
+      "path": "prerequisiteKnowledge[2]",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | חמש נרות | בהטבת שתי נרות קאמר",
+      "path": "quizSeeds[0].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אמר אביי לא | ורמי סדר יומא אסדר יומא",
+      "path": "quizSeeds[0].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: קשיא כאן בהטבת שתי נרות",
+      "path": "quizSeeds[0].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אלא יקטיר ואחר | כך ייטיב | אבא שאול אומר מטיב ואחר | אלא יקטיר באמצע | את כולם קודם להקטרת",
+      "path": "quizSeeds[1].answer",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דתניא לא ייטיב | ההיא לאבא שאול הא לרבנן",
+      "path": "quizSeeds[1].question",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: דתניא לא ייטיב",
+      "path": "quizSeeds[1].sourceRefs[0].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[0].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אבא שאול אומר",
+      "path": "quizSeeds[1].sourceRefs[1].note",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[1].sourceRefs[1].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].daf",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "relatedSugyot[0].sugyaId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[0]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[1]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[2]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[3]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[4]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[5]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "topicTags[6]",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: אלא יקטיר באמצע | והפסקה בדם התמיד | חמש נרות",
+      "path": "visualizableElements[0].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element lists the order of acts for each opinion, so sequence fits.",
+      "path": "visualizableElements[0].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: כאן בהטבת שתי נרות | חמש נרות | משהטיב חמש פוסק",
+      "path": "visualizableElements[1].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element draws the menorah and its lamps as physical things, so objects fits.",
+      "path": "visualizableElements[1].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בבקר בבקר בהיטיבו את הנרות | יקטירנה",
+      "path": "visualizableElements[2].item",
+      "supportingLines": [
+       {
+        "daf": "14b",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "14b",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "The element is a quoted verse shown as text, so text fits.",
+      "path": "visualizableElements[2].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     }
+    ],
+    "reviewId": "mc1-14b-l2",
+    "staleContentSweep": {
+     "entries": [
+      {
+       "category": "stale_original_error",
+       "found": false,
+       "note": "Compared each field with the Hebrew lines of its topic; no leftover wrong speaker, number or layer found."
+      },
+      {
+       "category": "stale_speaker_or_attribution",
+       "found": false,
+       "note": "Checked Abaye, Rav Huna, R. Yochanan, Abba Shaul and the Rabbis against the lines that name them."
+      },
+      {
+       "category": "contradictory_speaker_attribution",
+       "found": false,
+       "note": "Checked that the same claim is not credited to two speakers in different fields; none found."
+      },
+      {
+       "category": "old_conclusion_in_secondary_field",
+       "found": false,
+       "note": "Read hint, ahaMoment, memoryAnchor and quiz answers against the lines; none states a conclusion the topic lines lack."
+      },
+      {
+       "category": "false_closure",
+       "found": false,
+       "note": "The cut-off ends of the topic were checked; the page does not present an unfinished argument as closed."
+      },
+      {
+       "category": "next_daf_content_leaked_backward",
+       "found": false,
+       "note": "Checked the last topic for the Rabbis' answer from 15a; the write-up names only the opening word בעידן."
+      },
+      {
+       "category": "claim_unsupported_by_physical_daf",
+       "found": false,
+       "note": "Each claim was quoted to a line or Rashi entry shown under the topic."
+      },
+      {
+       "category": "stale_quiz_question_or_answer",
+       "found": false,
+       "note": "Read each quiz seed question and answer against its source line quotes."
+      },
+      {
+       "category": "stale_final_ruling",
+       "found": false,
+       "note": "finalRuling is empty on every topic and each topic is analytical or unresolved."
+      },
+      {
+       "category": "stale_summary",
+       "found": false,
+       "note": "Compared the page summary sentence by sentence with the three topics."
+      },
+      {
+       "category": "stale_learning_field",
+       "found": false,
+       "note": "Read the learning fields of the topic against its lines."
+      },
+      {
+       "category": "stale_misconception",
+       "found": false,
+       "note": "Each misconception names an error and its correction was quoted to a line."
+      },
+      {
+       "category": "stale_related_sugya_description",
+       "found": false,
+       "note": "relatedSugyot lists only ids; no description to go stale."
+      },
+      {
+       "category": "stale_visualizable_element_prose",
+       "found": false,
+       "note": "Each visualizable element was quoted to the lines it draws."
+      },
+      {
+       "category": "source_refs_no_longer_supporting_claim",
+       "found": false,
+       "note": "Each source note was quoted to the Vilna line it cites."
+      },
+      {
+       "category": "reference_outside_declared_line_range",
+       "found": false,
+       "note": "Checked cited Vilna lines and Rashi entries against the topic ranges; the s03 cross-reference to Yoma's earlier mishna was quoted from Rashi 54 inside its range."
+      }
+     ]
+    }
+   },
    "firstPass": {
     "evidence": {
      "reviewId": "mc1-14b-d1",
@@ -173471,7 +179779,7 @@
    },
    "semanticFingerprint": "f73d992b6bc019f728054ad8ff73299323c30269d20d4ef0778227e8874b269e",
    "sourceFingerprint": "c120300a1cee5d88bb99ed85208f619e08a7280b71ee5ba2705d21a5731374e2",
-   "state": "PENDING_FINAL_AUDIT",
+   "state": "CERTIFIED",
    "sugyaId": "yoma-14b-s03"
   },
   "yoma-15a-s01": {
