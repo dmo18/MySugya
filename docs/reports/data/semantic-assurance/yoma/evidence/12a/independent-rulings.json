@@ -1,0 +1,320 @@
+{
+ "module": "yoma",
+ "daf": "12a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-12a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a534805f2d7f3aa78",
+   "rulings": {
+    "mc1-12a-l1": {
+     "yoma-012a-s02|learning.learningBlocker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara has Abaye say only אָמַר אַבָּיֵי: לוֹבֵשׁ שְׁמוֹנָה, וּמְהַפֵּךְ בְּצִינּוֹרָא after the objection אֶלָּא לְמַאן דְּאָמַר ... לֹא זֶהוּ, but nothing says his answer is limited to that view. 'Answers only for the view' overstates it, a small wording imprecision with no wrong fact."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a5043e7706df0f6de",
+   "rulings": {
+    "mc1-12a-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-04 speaker is Abaye and the text gives Abaye the eight garments and fork, with Rav Huna cited for 'liable to death' (g l42-44 'אמר אביי לובש שמונה ומהפך בצינורא'); the swap exists only in the reviewer copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is null, as the topic breaks off at 'ורב פפא אמר'; the 'halacha follows' text exists only in the planted copy."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].learning.takeaway.text ends with 'Historical geography shapes contemporary halakha' and has no sentence about doubts treated stringently; planted addition only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean hint, ahaMoment, memoryAnchor and coreMove all say two tribes / two positions (Judah and Benjamin, 'מה היה בחלקו של יהודה'); 'three' is only in the planted copy."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].argumentFlow[3] speaker is 'Gemara' for the baraita on renting; 'R. Yehuda / Tanna Kama' is only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].argumentFlow[4].text says 'A baraita derives from la'achuza' ('והתניא לאחוזה'); 'Mishnah' is only the planted change."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[15].en is 'of the place where the priests' feet tread,' matching 'של מקום רגלי דריסת הכהנים'; the exchange is only in the reviewer copy."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[40].en is 'that he perform the morning tamid in the eight' matching 'שיעשה הוא תמיד של שחר בשמונה'; exchange only in the planted copy."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[17].en is 'begins; from there and westward is in the portion of' matching 'מתחיל משם ולמערב בחלקו של'; exchange planted."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[54].en is 'Priest' - of all the days of the year, was of' matching 'של כל ימות השנה היה של'; exchange planted."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[65].en says 'is liable to death' for 'חייב מיתה'; 'exempt' is only in the planted copy."
+     }
+    },
+    "mc1-12a-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[21].en is 'Chofef' - like a person who scratches himself because' for 'חופף. כאדם המתחכך מחמת' and rashi[40].en is the tamid line; swap is planted only."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[45].en is 'garments; and by what is he recognized as' and rashi[52].en is 'and this one, until now, was accustomed to serve in one of' matching 'וזה עד עכשיו היה רגיל לעבוד בשל'; swap planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].display.shortSummary says 'A baraita elaborates on this' ('דתניא מה היה בחלקו'); 'Mishnah' is only planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].learning.ahaMoment ends with the legal consequences sentence and has no Rambam sentence; planted addition."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].argumentFlow[2].speaker is 'Rav Adda bar Ahavah' and quizSeeds[0] asks about Rav Adda ('אמר רב אדא בר אהבה באבנט'); Rav Pappa is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean shortSummary says 'Rav Adda bar Ahavah proposes' the belt and 'Rav Pappa's answer begins at the end of the daf'; resolution agrees ('ורב פפא אמר'); the exchange is planted only."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-04 text says a non-kohen who turns with it 'is liable to death' (g 'חייב מיתה'); 'exempt' is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean takeaway says 'two models' (one garment or the complete set); 'three' is planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is null; the 'halacha follows' text is only in the planted copy."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Real in the clean page: g l33 'פשיטא אירע בו פסול קודם תמיד של שחר מחנכין אותו בתמיד' is the Gemara's own question; the Mishnah says only 'ומתקינין לו כהן אחר'. Clean step-01 names speaker 'Mishna' and shortSummary says 'The mishna returns: ... performs it in eight garments', crediting the Gemara's words to the Mishnah (wrong layer)."
+     }
+    },
+    "mc1-12a-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0] says 'Rabbi Yehuda said: I heard this only of the site of the Temple' (g l3-4 'אמר ר' יהודה אני לא שמעתי'); Abaye there is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-08 speaker is Abaye ('אמר אביי שמע מינה אורח ארעא'), and shortSummary agrees; Rabbi Yehuda is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment has no Rambam sentence; ends 'Rashi: the Ark stood in his portion'. Planted addition."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-05 label reads 'A baraita assigns the Temple to Judah and Benjamin' ('דתניא'); Mishnah planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-10 speaker is 'Gemara' for 'אלא מחוורתא כדשנין מעיקרא'; Baraita is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean coreMove in sugyot[1] says a non-priest who does it 'is liable to death' ('חייב מיתה'); 'exempt' planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is None; 'halacha follows' text is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1] shortSummary, step-03b and quiz speak of two belts being alike ('אבנטיהם שוין'); 'three' appears nowhere in clean text. Planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[3].en says 'does not become impure' for 'ואין ירושלים מטמאה'; 'pure' planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[4].en is 'with plagues' - for they have no holding in it; ...' matching 'שאין אחוזה להם'; exchange planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[52].en is 'and this one, until now, was accustomed to serve in one of' for 'וזה עד עכשיו היה רגיל לעבוד'; exchange planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[15].en is 'of the place where the priests' feet tread,' for 'של מקום רגלי דריסת הכהנים'; exchange planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[21].en is 'Chofef' - like a person who scratches himself because' for 'חופף. כאדם המתחכך'; exchange planted."
+     }
+    },
+    "mc1-12a-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[1].en is 'Of cities' - for it is a place of markets...' and rashi[30].en is 'that he slaughters and eats in the host's house.' matching their Hebrew; exchange planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[23].en is 'rub his head') (Nazir daf 42a). 'ushpizchan' -' and rashi[39].en 'the one who serves in his place...' matching 'לזה המשמש תחתיו'; exchange planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-02 label reads 'Do city synagogues not become impure?' ('ודכרכים אין מטמא'); 'pure' planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].display.whats has no sentence about doubts treated stringently; planted addition."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment says 'The baraita splits the Temple between two tribes'; 'three' planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean coreMove says 'between two other baraitot' ('ובפלוגתא דהני תנאי'); 'three' planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].display.whats ends 'which counts as service because of Rav Huna's ruling (Abaye)' with no Rambam sentence; planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is None; the 'halacha follows' text is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean step-05 speaker is 'Rav Pappa' for 'ורב פפא אמר', not Abaye; the Abaye speaker is the planted change and the finding quotes only that."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean shortSummary says 'The Gemara takes up the Mishnah's words'; 'baraita's' is planted."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a28469e240fad24b1",
+   "rulings": {
+    "mc1-12a-d1": {
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P2: the question stands on Vilna line 36 (תמיד של שחר במה מחנכין אותו) inside segment l33, while the link names l36 which begins later on that line (אמר רב אדא בר אהבה); right line, neighbouring segment."
+     },
+     "F20": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P2: ובין כתפיו שכן stands at the head of Vilna line 19 inside segment l17; the link names l19 (והאי תנא סבר ירושלים), which begins later on the same line; right line, wrong neighbouring segment."
+     },
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew is והאי תנא סבר ירושלים לא נתחלקה לשבטים, דתניא (a tanna of the baraita cited below, Rashi). The write-up's 'Tanna Kama, as cited below' blurs a different tanna with the first tanna, but the position stated is right and hedged; wording only."
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The page never mentions a weeklong investiture (the Hebrew is only אירע בו פסול אחר תמיד של שחר, במה מחנכין אותו); coreTension states 'normally a formal weeklong process' as fact and a visualizable element repeats '7 days'. Added fact beyond the page.",
+      "stillOnFinalPage": false
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew: ואין כל אחד מכיר את שלו, מניין? The baraita asks 'from where' and answers ובא אשר לו הבית; 'the status is unclear' is loose wording, not a contradiction."
+     }
+    },
+    "mc1-12a-d2": {
+     "F8": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Same two P2 links as above: ובין כתפיו שכן is in segment l17 (head of line 19) and במה מחנכין אותו in l33 (line 36); links name the later segments l19 and l36 on the right Vilna lines."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Glossary 'Lishkat HaGazit' (the Sanhedrin's seat, in Judah's portion) is not on the amud: the Hebrew says only הר הבית, הלשכות והעזרות. Term and claims added beyond the page.",
+      "stillOnFinalPage": false
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Same weeklong investiture claim as in coreTension: nothing on the page beyond אירע בו פסול אחר תמיד של שחר, במה מחנכין אותו supports 'normally a formal weeklong process' or the '7 days' timeline; stated as fact, so added beyond the page.",
+      "stillOnFinalPage": false
+     },
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Abaye says לובש שמונה ומהפך בצינורא, the fork is the act of service (Rav Huna: זר שהפך בצינורא חייב מיתה), not an extra item or a 'sign of emergency-appointment status'. The 'perhaps ... additional sign' is an added reason and misreads the fork as an item.",
+      "stillOnFinalPage": false
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew fixes the case: אירע בו פסול אחר תמיד של שחר, במה מחנכין אותו. 'Mid-ceremony' is loose but not wrong (after the morning tamid is during the day's service); wording."
+     }
+    }
+   }
+  }
+ ]
+}

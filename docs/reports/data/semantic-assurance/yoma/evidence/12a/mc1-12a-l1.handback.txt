@@ -1,0 +1,9 @@
+Ledger audit of 12a (review id mc1-12a-l1) is filled in at /tmp/rev/mc1-12a-l1/ledger.json. The only checker failure left is the one S3 defect I recorded.
+
+1. Entries filled: 184 in all, 118 in yoma-012a-s01 and 66 in yoma-012a-s02. The METADATA entries have specific notes. The two topics' dafEndState are COMPLETE (s01) and MID_SENTENCE (s02, which ends on the catchword עבודתו after "ורב פפא אמר"). Every staleContentSweep note names what I looked at.
+2. Claims quoted: 365, which is 247 in s01 and 118 in s02. They are Hebrew quotes from Gemara lines (g) and Rashi entries (r). The previous-amud quotes (p, 11b lines 36-41) are on the s01 background item prerequisiteKnowledge[0] only, marked previousAmudContext. I added a continuity declaration to s01 for them.
+3. Defects recorded: S1=0, S2=0, S3=1. The S3 is in s02 `learning.learningBlocker`. It says Abaye answers "only" for the second view of the belts. The page shows him answering the question just posed on that view, but never says his answer is limited to it. I wrote no leadRuling.
+4. Checker result: `ledger-check` still prints FAIL, and only for that one recorded S3. It reports it twice and needs a repair or a lead ruling of S3 or NONE. Every quote is verified on its cited line and inside the topic's range. No stock-answer complaint was raised.
+5. Everything else on the page held up against the Hebrew and Rashi. That covers the speakers, the Rashi helper English and the source links. The final line is only the catchword עבודתו. The write-up says Rav Pappa's statement is cut off and does not say what it continues with.
+
+mc1-12a-l1: defects S1=0 S2=0 S3=1
