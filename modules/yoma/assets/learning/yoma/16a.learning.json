@@ -1,7 +1,7 @@
 {
  "daf": "16a",
  "canonicalRef": "Yoma 16a",
- "summary": "The page resolves the Yoma/Middot contradiction about the Chamber of the Lambs by identifying Middot's author. Rav Huna attributes Middot to R. Eliezer ben Yaakov, supported by a mishna in which he admits that he forgot the function of the southwest chamber of the Women's Courtyard. The Gemara then tests the attribution through the measurements of the eastern approach: R. Eliezer ben Yaakov's extra step and platform explain why the Sanctuary entrance was hidden, but Rav Adda bar Ahava argues that Rabbi Yehuda's centered, thirty-two-cubit altar provides an alternative explanation.",
+ "summary": "Lines 1 to 5 finish the mishna in Middot, begun on the previous amud, on the chambers of the Hall of the Hearth: the southeast chamber where the shewbread was made, the northeast chamber where the Hasmoneans stored away the altar stones the gentile kings had defiled, and the northwest chamber from which one went down to the immersion room. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov, and a Middot mishna on the four corner chambers of the Women's Courtyard is cited, in which R. Eliezer ben Yaakov says he forgot what the southwest chamber was used for and Abba Shaul says wine and oil were kept there. The Gemara adds support from a mishna that the eastern wall was low so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance: counting the steps cited from other mishnayot, the entrance is hidden only with R. Eliezer ben Yaakov's extra step and platform, while on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava answers that the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the baraita breaks off at the foot of the amud.",
  "review": {
   "content": "ai_generated",
   "sourceRefs": "ai_generated"
@@ -34,66 +34,120 @@
     "Yoma.16a.3"
    ],
    "display": {
-    "title": "Identify the author, not the winner: resolving the Yoma/Middot contradiction",
-    "whats": "Rav Huna resolves a contradiction about chamber placement by identifying who authored Tractate Middot: R. Eliezer ben Yaakov. This is proved by a mishna where he admits he forgot the function of the southwest chamber of the Women's Courtyard; Abba Shaul identifies it as the House of Oils.",
-    "hint": "How does Rav Huna identify R. Eliezer ben Yaakov as Middot's author, and how does the forgotten function of the southwest chamber prove it?"
+    "title": "Rav Huna: the tanna of Middot is R. Eliezer ben Yaakov",
+    "whats": "The Middot list of the chambers of the Hall of the Hearth ends on lines 1 to 5. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov. A Middot mishna on the four corner chambers of the Women's Courtyard is cited in support: of the southwest chamber R. Eliezer ben Yaakov says he forgot what it was used for, and Abba Shaul says wine and oil were kept there.",
+    "hint": "Why would a mishna in which R. Eliezer ben Yaakov says he forgot one chamber's use point to him as the tanna of Middot?"
    },
    "learning": {
-    "learnerQuestion": "If a Mishnah's chamber placements conflict with another source, how can we know which tannaitic view it reflects?",
-    "coreTension": "A Mishnah's chamber list needs to be matched to a known tanna before its placements can be understood as that tanna's view.",
-    "coreMove": "Rav Huna does not pick a winner between the two texts. He identifies who wrote Middot - R. Eliezer ben Yaakov - using a second Middot mishna where he admits that he forgot the function of the southwest chamber of the Women's Courtyard, which Abba Shaul identifies as the House of Oils.",
-    "resolution": "Rav Huna identifies R. Eliezer ben Yaakov as the author of Middot, so its chamber placements reflect his tradition, while a conflicting source reflects another tannaitic view.",
+    "learnerQuestion": "What in the mishna on the Women's Courtyard chambers points to R. Eliezer ben Yaakov as the tanna of Middot?",
+    "coreTension": "Rav Huna names a single tanna for Middot, and the mishna cited in support has R. Eliezer ben Yaakov speak in the first person about one of the chambers.",
+    "coreMove": "Rav Huna says that Middot is taught by R. Eliezer ben Yaakov. The support is the Middot mishna on the Women's Courtyard: after the chambers of the nazirites, the wood and the lepers, R. Eliezer ben Yaakov says he forgot the use of the southwest chamber. Rashi explains that it follows that the earlier clauses are his statement too.",
+    "resolution": "Rav Huna's identification is not challenged on this amud: Middot is taught by R. Eliezer ben Yaakov, or as Rashi puts it, the unattributed mishna of Middot follows his view.",
     "takeaway": {
      "type": "logical_principle",
-     "text": "An apparent contradiction between authoritative texts can be resolved by identifying the tannaitic view represented by one of them rather than assuming that a source made an error."
+     "text": "In this mishna, R. Eliezer ben Yaakov's 'I forgot' about the fourth chamber is the sign that he is the one reciting the list (Rashi: the first clause is his statement too)."
     },
-    "ahaMoment": "The architectural contradiction is resolved by identifying Middot's author: its chamber placement reflects R. Eliezer ben Yaakov's tradition.",
-    "learningBlocker": "Learners may treat the disagreement between Yoma and Middot as a textual error rather than recognizing that Rav Huna resolves it by identifying the tannaitic view represented by Middot.",
-    "memoryAnchor": "R. Eliezer ben Yaakov authored Middot - proven by his admission that he forgot the function of the southwest chamber, which Abba Shaul identifies as the House of Oils."
+    "ahaMoment": "A sage's admission that he forgot one chamber is the evidence that he is the one reciting the other three.",
+    "learningBlocker": "Learners may take Abba Shaul, who supplies the missing use, as the tanna of the list; the mishna gives Abba Shaul's words as a separate, named view, and Rav Huna names R. Eliezer ben Yaakov.",
+    "memoryAnchor": "'I forgot' is a first-person signature: the one who forgot the fourth chamber recited the first three."
    },
    "argumentFlow": [
     {
      "id": "step-01",
-     "type": "resolution",
-     "label": "Rav Huna: Middot authored by R. Eliezer ben Yaakov",
-     "speaker": "Rav Huna",
-     "text": "Tractate Middot was authored by R. Eliezer ben Yaakov; therefore the chamber placements in Middot's own mishnah reflect his individual view.",
+     "type": "mishna",
+     "label": "Middot ends its list of the Hall of the Hearth chambers",
+     "speaker": "Mishnah (Middot)",
+     "text": "The southeast chamber was where the shewbread was made; in the northeast chamber the Hasmoneans stored away the altar stones that the gentile kings had defiled; from the northwest chamber one went down to the immersion room.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l01",
        "vilnaLine": 1,
-       "note": "Rav Huna's authorship claim"
+       "note": "Southeast chamber: the shewbread"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l01",
+       "vilnaLine": 4,
+       "note": "Northwest chamber: down to the immersion room"
       }
      ]
     },
     {
      "id": "step-02",
-     "type": "proof",
-     "label": "Proof: R. Eliezer ben Yaakov admits forgetting in Middot",
-     "speaker": "Gemara",
-     "text": "The mishna in Middot records R. Eliezer ben Yaakov admitting that he forgot what the southwest chamber of the Women's Courtyard was used for, while the other three chambers' purposes are stated without any such admission.",
+     "type": "identification",
+     "label": "Rav Huna: Middot is R. Eliezer ben Yaakov's",
+     "speaker": "Rav Huna",
+     "text": "Rav Huna asks who taught Middot and answers: R. Eliezer ben Yaakov.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-016a-l16",
-       "vilnaLine": 16,
-       "note": "R. Eliezer ben Yaakov's admission of forgetting"
+       "lineId": "yoma-016a-l01",
+       "vilnaLine": 5,
+       "note": "Rav Huna: who taught Middot"
       }
      ]
     },
     {
      "id": "step-03",
-     "type": "conclusion",
-     "label": "Therefore Middot's chamber placement is R. EbY's view",
-     "speaker": "Gemara",
-     "text": "Since R. Eliezer ben Yaakov authored Middot, the chamber placements in Middot's mishnah reflect his position, resolving the contradiction with the other source.",
+     "type": "support",
+     "label": "The Women's Courtyard and its corner chambers",
+     "speaker": "Mishnah (Middot), cited in support",
+     "text": "The Women's Courtyard measured 135 by 135 cubits, with a chamber in each of its four corners: in the southeast the chamber of the nazirites, where they cooked their peace offerings, shaved their hair and cast it under the pot; in the northeast the woodshed, where blemished priests checked the wood for worms, since wood with a worm is unfit for the altar; in the northwest the chamber of the lepers.",
      "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l06",
+       "vilnaLine": 7,
+       "note": "135 by 135 cubits"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l06",
+       "vilnaLine": 10,
+       "note": "Chamber of the nazirites"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l06",
+       "vilnaLine": 13,
+       "note": "Woodshed"
+      },
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l16",
        "vilnaLine": 16,
-       "note": "Middot's author is R. Eliezer ben Yaakov, confirmed by his own admission of forgetting"
+       "note": "Chamber of the lepers"
+      }
+     ]
+    },
+    {
+     "id": "step-04",
+     "type": "proof",
+     "label": "R. Eliezer ben Yaakov: 'I forgot'",
+     "speaker": "R. Eliezer ben Yaakov (in the mishna)",
+     "text": "Of the southwest chamber, R. Eliezer ben Yaakov says that he forgot what it was used for. Rashi explains that it follows that the first clause is his statement too.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l16",
+       "vilnaLine": 17,
+       "note": "R. Eliezer ben Yaakov: I forgot"
+      }
+     ]
+    },
+    {
+     "id": "step-05",
+     "type": "opinion",
+     "label": "Abba Shaul: the Chamber of the House of Oils",
+     "speaker": "Abba Shaul (in the mishna)",
+     "text": "Abba Shaul says that wine and oil were placed there, and it was called the Chamber of the House of Oils.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l16",
+       "vilnaLine": 18,
+       "note": "Abba Shaul: wine and oil"
       }
      ]
     }
@@ -104,7 +158,8 @@
     "womens-courtyard-chambers",
     "tractate-authorship",
     "rav-huna",
-    "beit-hamoked"
+    "beit-hamoked",
+    "abba-shaul"
    ],
    "conceptRefs": [
     "Yoma.16a.1",
@@ -113,8 +168,8 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "Rav Huna is merely naming a Mishnah's author rather than using that identification to validate its chamber placements.",
-     "correction": "Rav Huna resolves the contradiction by identifying R. Eliezer ben Yaakov as Middot's author, so Middot's placement reflects his tannaitic view."
+     "misconception": "Abba Shaul, who knows the use of the southwest chamber, is the tanna of the Middot list.",
+     "correction": "The mishna gives Abba Shaul's words as a separate view introduced by his name; Rav Huna names R. Eliezer ben Yaakov, the one who says he forgot, as the tanna of Middot."
     }
    ],
    "relatedSugyot": [
@@ -129,28 +184,28 @@
    ],
    "visualizableElements": [
     {
-     "item": "Floor plans of the Beit HaMoked chambers and the Women's Courtyard chambers as described in the Mishnah, used to trace which tannaitic view Middot follows",
+     "item": "Corner plans of the chambers of the Hall of the Hearth named on lines 1 to 5 and of the four corner chambers of the Women's Courtyard on lines 6 to 20",
      "type": "diagram"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does Rav Huna resolve the question of who authored Tractate Middot?",
-     "answer": "He identifies R. Eliezer ben Yaakov as the author of Middot, establishing that Middot's chamber placements reflect his tannaitic view."
+     "question": "According to Rav Huna, which tanna taught tractate Middot?",
+     "answer": "R. Eliezer ben Yaakov."
     },
     {
-     "question": "What specific piece of evidence proves that R. Eliezer ben Yaakov authored Tractate Middot?",
-     "answer": "A second Middot mishna in which R. Eliezer ben Yaakov admits that he forgot the function of the southwest chamber of the Women's Courtyard; Abba Shaul identifies it as the House of Oils."
+     "question": "In the mishna on the Women's Courtyard, what do R. Eliezer ben Yaakov and Abba Shaul each say about the southwest chamber?",
+     "answer": "R. Eliezer ben Yaakov says he forgot what it was used for; Abba Shaul says wine and oil were placed there and it was called the Chamber of the House of Oils."
     }
    ],
-   "finalRuling": "Rav Huna identifies R. Eliezer ben Yaakov as the author of Tractate Middot, so the chamber placements in Middot's mishnah reflect his tannaitic view, resolving the contradiction.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [
     {
      "he": "לשכת בית שמניא",
      "translit": "lishkat beit shemanya",
-     "en": "Chamber of the House of Oils - Abba Shaul's name for the southwest chamber whose function R. Eliezer ben Yaakov said he forgot."
+     "en": "Chamber of the House of Oils: Abba Shaul's name for the southwest chamber of the Women's Courtyard, whose use R. Eliezer ben Yaakov said he forgot."
     }
    ],
    "review": {
@@ -158,8 +213,7 @@
     "sourceRefs": "ai_generated"
    },
    "prerequisiteKnowledge": [
-    "The Mishnah in Middot lists several Temple chambers, each assigned to a different corner and function",
-    "The Women's Courtyard had four chambers, one in each corner"
+    "Background from the previous amud (15b): a mishna cited there places the Chamber of the Lambs in the northwest corner, while the Middot mishna on the chambers of the Hall of the Hearth puts the lambs in the southwest chamber; lines 1 to 5 here finish that Middot list."
    ]
   },
   {
@@ -167,7 +221,7 @@
    "id": "yoma-16a-s02",
    "lineRange": {
     "startVilnaLine": 20,
-    "endVilnaLine": 34
+    "endVilnaLine": 35
    },
    "lines": [
     {
@@ -214,126 +268,174 @@
     "Yoma.16a.11"
    ],
    "display": {
-    "title": "Testing Middot's authorship through the eastern approach",
-    "whats": "The Gemara totals the elevations from the eastern gate toward the Sanctuary: the soreg and cheil, the stairway rising from the Women's Courtyard into the Israelites' Courtyard, the stairway between the Entrance Hall and the altar, and R. Eliezer ben Yaakov's extra step and platform. This initially explains why the Sanctuary entrance was hidden from the priest on the Mount of Olives, but Rav Adda bar Ahava argues that Rabbi Yehuda's centered, thirty-two-cubit altar could provide an alternative explanation.",
-    "hint": "Which two explanations are offered for why the lower Sanctuary entrance was hidden: R. Eliezer ben Yaakov's added elevation or Rabbi Yehuda's centered altar?"
+    "title": "The low eastern wall: R. Eliezer ben Yaakov or Rabbi Yehuda?",
+    "whats": "The Gemara supports Rav Huna from a mishna: all the walls there were high except the eastern wall, so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance while sprinkling the blood. It cites the twenty-cubit entrances and the steps: twelve in the cheil, fifteen up to the Israelites' Courtyard, twelve between the Entrance Hall and the altar, and R. Eliezer ben Yaakov's extra one-cubit step with a platform of three half-cubit steps. On his view the entrance is hidden, which explains the low wall; on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava says the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the amud ends inside that baraita.",
+    "hint": "Why does the low eastern wall fit R. Eliezer ben Yaakov rather than the Rabbis, and whom does Rav Adda bar Ahava name instead?"
    },
    "learning": {
-    "learnerQuestion": "Do the Temple's eastern elevations independently prove that Middot follows R. Eliezer ben Yaakov?",
-    "coreTension": "The lower Sanctuary entrance was hidden from the priest on the Mount of Olives, and the Gemara tests which tannaitic Temple plan explains that obstruction.",
-    "coreMove": "The Gemara adds the soreg and cheil, the stairways, and R. Eliezer ben Yaakov's extra step and platform. His added elevation initially explains why the entrance was hidden, but Rav Adda bar Ahava challenges the attribution by invoking Rabbi Yehuda's centered, thirty-two-cubit altar as an alternative obstruction.",
-    "resolution": "The measurements first support R. Eliezer ben Yaakov's plan, because his extra step and platform hide the entrance. Rav Adda bar Ahava rejects this as decisive proof and argues that Rabbi Yehuda's centered, thirty-two-cubit altar also blocks the lower entrance.",
+    "learnerQuestion": "On whose measurements would the Sanctuary entrance be hidden from the priest on the Mount of Anointing, so that the eastern wall had to be low?",
+    "coreTension": "The mishna has the eastern wall low so the priest can see the Sanctuary entrance; the Gemara asks on whose count of steps the entrance would otherwise be hidden.",
+    "coreMove": "The Gemara cites mishnayot on the entrances (twenty cubits high), the soreg and the cheil, and the steps, then R. Eliezer ben Yaakov's extra step and platform. On his view the entrance is hidden, which is why the wall was low; on the Rabbis' view half a cubit of it can be seen. So the Gemara concludes that the mishna is R. Eliezer ben Yaakov's. Rav Adda bar Ahava assigns it instead to Rabbi Yehuda, who holds that the altar was centered in the middle of the courtyard; Rashi explains that the altar's height then blocks the lower entrance.",
+    "resolution": "The Gemara's conclusion that the mishna is R. Eliezer ben Yaakov's is answered by Rav Adda bar Ahava, who attributes it to Rabbi Yehuda. Rabbi Yehuda's baraita breaks off at the foot of the amud, so the exchange is not settled on this page.",
     "takeaway": {
-     "type": "argument_principle",
-     "text": "A measurement-based attribution is not decisive when another tannaitic plan can explain the same architectural observation."
+     "type": "open_question",
+     "text": "On this amud the low eastern wall is read two ways: as R. Eliezer ben Yaakov's, because his extra step hides the entrance, and, by Rav Adda bar Ahava, as Rabbi Yehuda's, with the altar in the middle of the courtyard; the page ends before the matter is closed."
     },
-    "ahaMoment": "The added elevation explains the hidden entrance, while Rav Adda bar Ahava introduces Rabbi Yehuda's centered, thirty-two-cubit altar as an alternative before this amud ends.",
-    "learningBlocker": "It is easy to stop at the initial measurement match and miss Rav Adda bar Ahava's alternative explanation from Rabbi Yehuda.",
-    "memoryAnchor": "Extra step and platform: R. Eliezer ben Yaakov; centered thirty-two-cubit altar: Rabbi Yehuda."
+    "ahaMoment": "The same lowered wall can be explained by a higher floor (R. Eliezer ben Yaakov's extra step and platform) or by an altar standing in the line of sight (Rabbi Yehuda, as Rashi explains).",
+    "learningBlocker": "It is easy to stop at the Gemara's 'learn from it' and miss that Rav Adda bar Ahava then attributes the same mishna to Rabbi Yehuda.",
+    "memoryAnchor": "Extra step and platform: R. Eliezer ben Yaakov; altar in the middle: Rabbi Yehuda."
    },
    "argumentFlow": [
     {
      "id": "step-01",
-     "type": "proof",
-     "label": "Test Middot through the eastern elevations",
+     "type": "support",
+     "label": "So too it stands to reason: the low eastern wall",
      "speaker": "Gemara",
-     "text": "The Gemara tests whether the measurements of the Temple's eastern approach fit R. Eliezer ben Yaakov's plan.",
+     "text": "The Gemara adds that it is reasonable that Middot is R. Eliezer ben Yaakov's, citing a mishna: all the walls there were high except the eastern wall, so that the priest who burns the red heifer, standing on the Mount of Anointing, could look toward the entrance of the Sanctuary while sprinkling the blood.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l20",
        "vilnaLine": 20,
-       "note": "Opening of the elevation test"
+       "note": "So too it stands to reason"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l20",
+       "vilnaLine": 22,
+       "note": "All walls high except the eastern wall"
       }
      ]
     },
     {
      "id": "step-02",
-     "type": "detail",
-     "label": "Soreg and cheil establish the first rise",
-     "speaker": "Gemara",
-     "text": "The calculation begins with the soreg and the ten-cubit cheil on the eastern approach.",
+     "type": "citation",
+     "label": "Entrances, soreg and cheil",
+     "speaker": "Gemara, citing mishnayot",
+     "text": "All the entrances there were twenty cubits high and ten cubits wide; inside was the soreg, and inside it the cheil, ten cubits, with twelve steps, each half a cubit high and half a cubit deep.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l23",
-       "vilnaLine": 23,
-       "note": "Soreg and cheil measurements"
+       "vilnaLine": 24,
+       "note": "Entrances twenty cubits high"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l23",
+       "vilnaLine": 25,
+       "note": "Soreg, cheil and twelve steps"
       }
      ]
     },
     {
      "id": "step-03",
-     "type": "detail",
-     "label": "Count the three stairway sets toward the Sanctuary",
-     "speaker": "Gemara",
-     "text": "The Gemara counts twelve steps rising through the rampart into the Women's Courtyard, fifteen steps rising from there into the Israelites' Courtyard, and twelve steps between the Entrance Hall and the altar.",
+     "type": "measurement",
+     "label": "Fifteen steps, then twelve more",
+     "speaker": "Gemara, citing mishnayot",
+     "text": "Fifteen steps rise from within the Women's Courtyard, the steps that descend from the Israelites' Courtyard to the Women's Courtyard; between the Entrance Hall and the altar, twenty-two cubits, there were twelve more steps. Each step was half a cubit high and half a cubit deep.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l26",
        "vilnaLine": 26,
-       "note": "Stairway measurements"
+       "note": "Fifteen steps"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l26",
+       "vilnaLine": 28,
+       "note": "Twelve steps between the Entrance Hall and the altar"
       }
      ]
     },
     {
      "id": "step-04",
-     "type": "detail",
-     "label": "R. Eliezer ben Yaakov adds a step and platform",
-     "speaker": "Gemara",
-     "text": "R. Eliezer ben Yaakov adds another step and a platform above the standard stairways, increasing the elevation of the approach.",
+     "type": "citation",
+     "label": "R. Eliezer ben Yaakov's extra step and platform",
+     "speaker": "Gemara, citing a mishna (R. Eliezer ben Yaakov)",
+     "text": "R. Eliezer ben Yaakov says there was another step there, one cubit high, with a platform placed on it that had three steps of half a cubit each.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l29",
        "vilnaLine": 29,
-       "note": "Additional step and platform"
+       "note": "Extra step and platform"
       }
      ]
     },
     {
      "id": "step-05",
-     "type": "elaboration",
-     "label": "The added elevation hides the entrance",
+     "type": "reasoning",
+     "label": "On R. Eliezer ben Yaakov's view the entrance is hidden",
      "speaker": "Gemara",
-     "text": "With R. Eliezer ben Yaakov's added elevation, the lower Sanctuary entrance is hidden from the priest standing on the Mount of Olives.",
+     "text": "Granted if it is R. Eliezer ben Yaakov's: that is why the entrance was hidden from the priest. Rashi explains that this is why the eastern wall had to be low.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l30",
        "vilnaLine": 30,
-       "note": "Why the entrance was hidden"
+       "note": "The entrance was hidden"
       }
      ]
     },
     {
      "id": "step-06",
-     "type": "elaboration",
-     "label": "Rav Adda bar Ahava challenges the proof",
-     "speaker": "Rav Adda bar Ahava",
-     "text": "Rav Adda bar Ahava rejects the claim that the hidden entrance decisively identifies R. Eliezer ben Yaakov's plan.",
+     "type": "challenge",
+     "label": "On the Rabbis' view half a cubit is visible",
+     "speaker": "Gemara",
+     "text": "But if it is the Rabbis', there is half a cubit through which the entrance can be seen.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
-       "lineId": "yoma-016a-l32",
-       "vilnaLine": 32,
-       "note": "Challenge to the attribution"
+       "lineId": "yoma-016a-l31",
+       "vilnaLine": 31,
+       "note": "Half a cubit in view"
       }
      ]
     },
     {
      "id": "step-07",
-     "type": "detail",
-     "label": "Rabbi Yehuda's centered altar offers an alternative",
-     "speaker": "Rav Adda bar Ahava",
-     "text": "Rabbi Yehuda holds that the altar stood centered in the courtyard and measured thirty-two cubits; the statement gives that measurement without explaining its consequence.",
+     "type": "conclusion",
+     "label": "Learn from it: R. Eliezer ben Yaakov",
+     "speaker": "Gemara",
+     "text": "Rather, learn from it that it is R. Eliezer ben Yaakov's.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016a-l32",
        "vilnaLine": 32,
-       "note": "Rabbi Yehuda's altar explanation"
+       "note": "Learn from it"
+      }
+     ]
+    },
+    {
+     "id": "step-08",
+     "type": "challenge",
+     "label": "Rav Adda bar Ahava: it is Rabbi Yehuda's",
+     "speaker": "Rav Adda bar Ahava",
+     "text": "Rav Adda bar Ahava says: whose is this? It is Rabbi Yehuda's.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l32",
+       "vilnaLine": 33,
+       "note": "Rav Adda bar Ahava"
+      }
+     ]
+    },
+    {
+     "id": "step-09",
+     "type": "citation",
+     "label": "Rabbi Yehuda: the altar in the middle of the courtyard",
+     "speaker": "Baraita (Rabbi Yehuda)",
+     "text": "Rabbi Yehuda says that the altar was centered and stood in the middle of the courtyard, and it had thirty-two cubits. The baraita breaks off at the foot of the amud. Rashi explains that the centered altar's height blocked the lower entrance.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016a-l32",
+       "vilnaLine": 34,
+       "note": "The altar centered in the courtyard"
       }
      ]
     }
@@ -344,7 +446,8 @@
     "temple-steps",
     "r-eliezer-ben-yaakov",
     "rabbi-yehuda",
-    "altar-placement"
+    "altar-placement",
+    "red-heifer"
    ],
    "conceptRefs": [
     "Yoma.16a.5",
@@ -354,8 +457,8 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The elevation calculation conclusively proves that Middot follows R. Eliezer ben Yaakov.",
-     "correction": "Rav Adda bar Ahava challenges that proof by showing how Rabbi Yehuda's centered, thirty-two-cubit altar can also hide the lower entrance."
+     "misconception": "The Gemara's 'learn from it' settles that the mishna of the low eastern wall is R. Eliezer ben Yaakov's.",
+     "correction": "Right after it, Rav Adda bar Ahava says the mishna is Rabbi Yehuda's and cites his baraita on the altar in the middle of the courtyard; that baraita breaks off at the foot of the amud."
     }
    ],
    "relatedSugyot": [
@@ -370,28 +473,38 @@
      "type": "diagram"
     },
     {
-     "item": "Two obstruction models: R. Eliezer ben Yaakov's added elevation and Rabbi Yehuda's centered altar",
+     "item": "Two ways the entrance is hidden: R. Eliezer ben Yaakov's extra step and platform, and Rabbi Yehuda's centered altar as Rashi explains it",
      "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
      "question": "Why do R. Eliezer ben Yaakov's extra step and platform matter to the eastern-wall argument?",
-     "answer": "They raise the approach enough that the lower Sanctuary entrance is hidden from the priest standing on the Mount of Olives."
+     "answer": "On his view the Sanctuary entrance was hidden from the priest on the Mount of Anointing (Rashi: the Sanctuary floor stood twenty and a half cubits above the lower floor), which explains the low eastern wall; on the Rabbis' count half a cubit of the entrance could be seen."
     },
     {
-     "question": "Whose view does Rav Adda bar Ahava offer as an alternative, and what feature explains the obstruction?",
-     "answer": "Rabbi Yehuda's view: the altar stands centered in the courtyard, directly aligned with the entrances, which is offered as an alternative explanation for why the lower entrance would be hidden; the altar is said to measure thirty-two cubits, with further detail about its shape not yet given."
+     "question": "Whose view does Rav Adda bar Ahava say the mishna of the low eastern wall follows, and what does that tanna say about the altar?",
+     "answer": "Rabbi Yehuda, who says in a baraita that the altar was centered and stood in the middle of the courtyard and had thirty-two cubits; Rashi explains that its height blocked the lower entrance. The baraita breaks off at the foot of the amud."
     }
    ],
-   "finalRuling": "The elevation calculation initially supports R. Eliezer ben Yaakov, but Rav Adda bar Ahava disputes its decisiveness by offering Rabbi Yehuda's centered altar as an alternative explanation for the hidden entrance.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "glossary": [
     {
      "he": "סוֹרֵג",
      "translit": "soreg",
-     "en": "The low barrier on the eastern approach to the Temple courtyards."
+     "en": "A lattice partition inside the eastern wall of the Temple Mount; Rashi describes it as full of holes, like the latticework of a rope bed."
+    },
+    {
+     "he": "חֵיל",
+     "translit": "cheil",
+     "en": "The ten-cubit space inside the soreg, holding twelve steps (Rashi: an open space called cheil)."
+    },
+    {
+     "he": "דּוּכָן",
+     "translit": "dukhan",
+     "en": "The platform that R. Eliezer ben Yaakov places on the extra step, with three half-cubit steps (Rashi: the platform of the Levites)."
     }
    ],
    "review": {
@@ -399,8 +512,8 @@
     "sourceRefs": "ai_generated"
    },
    "prerequisiteKnowledge": [
-    "Basic Temple layout from the eastern gate to the Sanctuary",
-    "The authorship question about Tractate Middot"
+    "Rav Huna's statement, earlier on this amud, that Middot is taught by R. Eliezer ben Yaakov.",
+    "The gates of the Temple Mount, the Women's Courtyard and the great Courtyard stood in a line with the Sanctuary entrance (Rashi on lines 20 to 23)."
    ]
   }
  ],
@@ -408,12 +521,22 @@
   {
    "he": "לשכת בית שמניא",
    "translit": "lishkat beit shemanya",
-   "en": "Chamber of the House of Oils - Abba Shaul's name for the southwest chamber whose function R. Eliezer ben Yaakov said he forgot."
+   "en": "Chamber of the House of Oils: Abba Shaul's name for the southwest chamber of the Women's Courtyard, whose use R. Eliezer ben Yaakov said he forgot."
   },
   {
    "he": "סוֹרֵג",
    "translit": "soreg",
-   "en": "The low barrier on the eastern approach to the Temple courtyards."
+   "en": "A lattice partition inside the eastern wall of the Temple Mount; Rashi describes it as full of holes, like the latticework of a rope bed."
+  },
+  {
+   "he": "חֵיל",
+   "translit": "cheil",
+   "en": "The ten-cubit space inside the soreg, holding twelve steps (Rashi: an open space called cheil)."
+  },
+  {
+   "he": "דּוּכָן",
+   "translit": "dukhan",
+   "en": "The platform that R. Eliezer ben Yaakov places on the extra step, with three half-cubit steps (Rashi: the platform of the Levites)."
   }
  ],
  "rashiTranslations": [
