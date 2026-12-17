@@ -1,0 +1,10 @@
+I reviewed Yoma 15a. I read all 47 Vilna lines and the 17 pointed segments first, then the 66 Rashi lines in Hebrew. After that I checked every Rashi helper English line and its links, every write-up field of all three topics, the summary, the glossary, the line ranges and the source links. The findings are in /tmp/rev/mc1-15a-c1/findings.json, and the form check passes.
+
+- **Rashi English:** two pairs of lines have each other's English (4 and 56, 30 and 57). Rashi 5 says "invalid" where the Hebrew כשירה means valid.
+- **Topic 1:** the morning-verse proof is credited to "the Mishnah", but it is a baraita. The aha moment adds a line about the Rambam. `finalRuling` is filled in although the topic is left undecided.
+- **Topic 2:** "three lamps" stands throughout where the Hebrew says two (שתי נרות). One step label says Rav Pappa "rejects" the split, but he answers אין. Step-03 names Abaye as the speaker of what is the Gemara's question.
+- **Topic 3:** "school of Rabba" should be "school of Rabbi Yannai", and "Rabbi Yannai bar Sheila" should be "Rabba bar Sheila".
+
+I did not check conceptRefs beyond the packet's own sefariaRef fields.
+
+mc1-15a-c1: S1=8 S2=3 S3=0

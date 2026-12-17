@@ -1,0 +1,20 @@
+Review mc1-15a-c4 of Yoma 15a is done. The findings are in /tmp/rev/mc1-15a-c4/findings.json, and `reviewer_selfcheck.py` printed "OK: form checks pass".
+
+Main problems, 20 findings in all:
+- **Sugya s03 numbers (F1-F8, S1):** the write-up says "three" where the Hebrew says שתים. This covers "one placement that is three", "three that are four", "one that is three below", "three that are three above", "three opposite corners", "covering three sides" and "three placements". The page-level glossary correctly says two corners.
+- **s03 bottom line (F9, S2):** `finalRuling` is filled in although the topic is left open at the foot of the amud (P3).
+- **s03 count (F10, S1):** `learning.coreMove` says three mishnayot are raised. Only two are.
+- **s02 `oneLine` (F11, S1):** it says Rav Pappa "rejects" that the order-of-the-day mishna is again the Rabbanan. He accepts it ("אין").
+- **s02 speakers (F12, S1; F13, S2 with doubt):**
+  - `argumentFlow[2].speaker` names Abaye for the Gemara's question "why does Rav Pappa not say as Abaye?".
+  - `argumentFlow[1].speaker` names Rav Pappa for "say the latter clause", which is the Gemara's objection.
+- **s02 `ahaMoment` (F14, S2):** "The Rambam rules in accordance with this view" appears nowhere on the page.
+- **Rashi helper English (F15-F19, S1):**
+  - Entry 23 renders הכשר שחיטה as "renders the slaughter invalid"; it should be valid.
+  - The English of entries 18 and 54 is swapped.
+  - The English of entries 47 and 58 is swapped.
+- **s01 `ahaMoment` (F20, S3, doubt):** "not the phrasing of the Mishnah" has no support on the page.
+
+Not checked: the Sefaria English layer was only skimmed against the Hebrew.
+
+mc1-15a-c4: S1=16 S2=3 S3=1

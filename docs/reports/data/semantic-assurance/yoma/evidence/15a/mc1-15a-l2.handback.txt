@@ -1,0 +1,12 @@
+Ledger for Yoma 15a written back to /tmp/rev/mc1-15a-l2/ledger.json. The checker reports PASS with no defects recorded.
+
+1. Entries filled: 208 across the three topics (s01 71, s02 59, s03 78).
+2. Claims quoted: 569. Hebrew quotes are from Gemara lines, Rashi entries, pointed segments, and previous-amud lines 26 to 30. The previous-amud quotes are marked `previousAmudContext` and appear only in s01 `prerequisiteKnowledge[0]`, with a continuity declaration on s01.
+3. Defects recorded: S1=0, S2=0, S3=0. `dafEndState` is MID_SENTENCE for all three topics. Every stale-content sweep category is `found: false`, with a note naming what was checked. `importsNextDafConclusion` is false everywhere.
+4. Observations not recorded as defects, for the lead:
+   - s01's 'oto' source-ref note quotes "דכתיב אותו", which spans lines 12-13, but s01's range ends at line 12. This is a P11 coordinate point, not a claim resting outside the range. I cited Rashi entry 8 for 'oto'.
+   - "His answer continues on the next amud" (Rabba bar Sheila) appears in several s03 fields. I read it as a P1 cut-off sentence, which is allowed. Line 47 (אגופיה) is the catchword, and the next amud's first line begins "אגופיה דמזבח", which fits.
+   - Nothing was found against the Sefaria English or the layout.
+5. Checker: PASS.
+
+mc1-15a-l2: 208 entries, 569 claims, defects S1=0 S2=0 S3=0, checker PASS

@@ -1,0 +1,474 @@
+{
+ "module": "yoma",
+ "daf": "15a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-15a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a88d6a9e91201dd1f",
+   "rulings": {
+    "mc1-15a-c2": {
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean page has the right speakers: display.oneLine says 'Rav Pappa assigns the first-chapter mishna to the Rabbanan and the lottery mishna to Abba Shaul', matching 'רב פפא אמר לא קשיא הא רבנן הא אבא שאול', and step-04 gives Abaye 'אורויי בעלמא הוא דקא מורי'. The quoted 'Abaye assigns the first-chapter mishna to the Rabbanan' is not in the clean text, so it only describes a planted swap."
+     }
+    },
+    "mc1-15a-l1": {
+     "yoma-15a-s02|display.oneLine": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara gives a reason only for Rav Pappa ('תנא ברישא הטבת שתי נרות והדר הטבת חמש נרות'); for Abaye it says only 'לא מוקים לה', so 'each side explains why it does not take the other's answer' goes slightly past the page. Loose wording, S3."
+     },
+     "yoma-15a-s02|learning.takeaway.text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'gives each one's reason for not taking the other's answer' overstates: only Rav Pappa's reason is stated ('תנא ברישא הטבת שתי נרות'), while Abaye's 'לא מוקים לה' is a refusal, not a reason. Loosely worded, not changing what the learner takes away, so S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a4523177fcee2c6e1",
+   "rulings": {
+    "mc1-15a-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 whats has no later-practice sentence; it ends 'limits this rule to the afternoon only', so the sentence was added in that copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 ahaMoment is 'A single word - oto - decides whether the afternoon lamp/incense verse is a universal principle', with no accepted-practice claim."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 learningBlocker says 'a single restrictive word in the verse', matching אוֹתוֹ in ״דִּכְתִיב: אוֹתוֹ״; 'Mishnah' was a plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 oneLine says 'Abaye rejects that three-way oscillation', matching בִּשְׁלָמָא אַבָּיֵי לָא אָמַר כְּרַב פָּפָּא."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 step-04 speaker is 'Abaye', matching וְאַבָּיֵי אָמַר לָךְ: אוֹרוֹיֵי בְּעָלְמָא; 'Rav Pappa' was a plant."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 argumentFlow[0] speaker is 'R. Shimon ish HaMitzpah'; R. Yochanan is only the speaker of step-02, matching אָמַר רַבִּי יוֹחָנָן from line 33."
+     },
+     "F27": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[15] en is 'and that which we learned puts the lamps first is Abba Shaul's view' and rashi[47] en is 'the daily burnt-offering - the act of a sin-offering is done upon'; each matches its own Hebrew."
+     },
+     "F28": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[43] en is 'becomes practiced and ready in it for Yom Kippur' (רגיל ומזומן) and rashi[57] en is 'It is merely a division of the blood-placements - since' (פיסוק מתנות בעלמא)."
+     },
+     "F29": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[23] en reads 'that renders the slaughter valid, through the majority of the two organs but not all of them', matching הכשר שחיטה ברוב שנים."
+     }
+    },
+    "mc1-15a-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[4] en reads 'You have no service that is valid', matching אין לך עבודה שכשירה."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[9] en is 'the lighting there must be a burning of incense, is what is meant' (הדלקה תהא מיקטרא קטורת) and rashi[38] en is 'that all seven days he tosses the blood, etc.'; correctly placed."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[42] en is 'occupied with the service all seven days, so that he' (עסוק בעבודה כל שבעה) and rashi[45] en is 'the cleaning of five in the second chapter...'; correctly placed."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 clean text already has Rav Pappa saying risha and seifa Rabbanan, metzi'ta Abba Shaul (רַב פָּפָּא אָמַר ... אִין, רֵישָׁא וְסֵיפָא רַבָּנַן) and Abaye answering אוֹרוֹיֵי בְּעָלְמָא; the swap exists only in the reviewer's copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 quizSeeds[0].question reads 'count as valid, despite having no prior precedent', not invalid."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 quizSeeds[0].answer reads 'when the verse itself demands it', matching הִקִּישָׁן הַכָּתוּב; 'Mishnah' was a plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 argumentFlow[3] speaker is 'Gemara' for the objection וְלִיתֵּן שְׁתַּיִם and reply הָתָם פִּיסּוּק מַתָּנוֹת בְּעָלְמָא הִיא."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 whats ends 'not the morning' and has no sentence about later practice."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean s01 hint says 'The word oto in the verse - and when Aaron lights it'; but אוֹתוֹ stands in Ex 27:21 (יערוך אותו, Rashi 1), not in the afternoon lighting verse ״וּבְהַעֲלוֹת אַהֲרֹן אֶת הַנֵּרֹת״ the hint quotes; a loose verse identification, meaning intact, other fields name the verse correctly, so S3. The 'Mishnah' part was a plant."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean s02 quizSeeds[1].sourceRefs[0].lineId is yoma-015a-l26, but the segments list has yoma-015a-l25 then l27 and no l26; אוֹרוֹיֵי בְּעָלְמָא stands in segment l25 (as step-04 links it), so the link names no segment (P2, S2)."
+     }
+    },
+    "mc1-15a-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[4] en is 'Tevet; and if oil is left over on a shorter night, let it remain. You have no service that is valid' and rashi[56] en is 'and then goes on to atone a second, separate atonement'."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[5] en reads 'daytime service that remains valid after their lighting', matching כשירה."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[30] en is 'The first and last clauses - of the order-of-the-day passage are the Rabbis' (רישא וסיפא) and rashi[57] en is 'It is merely a division of the blood-placements'."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 coreMove reads 'clashes with the baraita on from evening until morning', matching וְהָתַנְיָא."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 ahaMoment mentions no Rambam or ruling; it ends 'credits the word oto, not the phrasing of the verse'."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 finalRuling is the empty string, matching the open_question takeaway."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 clean fields say two lamps throughout (הֲטָבַת שְׁתֵּי נֵרוֹת; 'tended in two stages, five lamps and then two'); only the visual item says three mishnayot, which is correct."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 argumentFlow[1].label is 'The latter clause is again the Rabbanan, and Rav Pappa accepts it', matching אִין, רֵישָׁא וְסֵיפָא רַבָּנַן."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s02 argumentFlow[2] speaker is 'Gemara' for בִּשְׁלָמָא אַבָּיֵי ... אֶלָּא רַב פָּפָּא מַאי טַעְמָא."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 oneLine and whats say 'one of the school of Rabbi Yannai' (מִשּׁוּם חַד דְּבֵי רַבִּי יַנַּאי)."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 clean fields say 'Rabba bar Sheila' (אָמַר רַבָּה בַּר שֵׁילָא: לָא)."
+     }
+    },
+    "mc1-15a-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[15] en is 'and that which we learned puts the lamps first is Abba Shaul's view' and rashi[20] en is 'passage, taught in the third chapter (31b)'."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: rashi[46] en is 'the cleaning of two. As a sin-offering to the Lord, in addition to' (הטבת שתים) and rashi[59] en is 'an actual sin-offering procedure. So then let him place one' (וניתיב אחת)."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 coreTension reads 'the lamps are the only service valid from evening to morning', matching שֶׁכְּשֵׁרָה."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s01 finalRuling is the empty string, no halachic conclusion claimed."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 clean fields say 'one placement that is two ... two that are two', matching נוֹתֵן אַחַת שֶׁהִיא שְׁתַּיִם, and 'two that are four'; no 'three' appears in these fields."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 argumentFlow[5] speaker is 'Gemara'; the mishna and baraita speaker belongs to step-01 only, where it matches וְתָנֵי עֲלַהּ."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 coreMove reads 'of the two mishnayot raised against that', matching וְהָתְנַן twice (lines 42 and 44)."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 ahaMoment contains no doubt or stringency sentence; it ends 'not blood that is half sin-offering and half burnt-offering'."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet text is right and does not contain what the finding describes: s03 takeaway.text reads 'is explained from the verse', matching אָמַר קְרָא from line 33."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15a-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "afcfa729ca3b56a0e",
+   "rulings": {
+    "mc1-15a-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en reads 'daytime service that remains valid after their lighting', matching 'עבודת יום כשירה אחר הדלקתן'; the finding describes only the planted 'invalid'."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en is 'passage, taught in the third chapter (31b): They brought' for 'יומא קתני בפ' שלישי (דף לא:) הביאו', and rashi[54].en is 'on all four corners' for 'על ארבע קרנות'; no exchange in the clean page."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[38].en 'that all seven days he tosses [the blood], etc., does not' matches 'כל שבעת הימים הוא זורק כו' לאו', and rashi[46].en 'the cleaning of two' matches 'הטבת שתים'; exchange is planted only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean misconception correction says 'the lamps would not be the only service valid from evening to morning', matching 'אין לך עבודה שכשרה מערב עד בקר אלא זו בלבד'; 'invalid' is not in the clean text."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugya s02 says 'cleaning of two lamps' and 'five lamps and then two' throughout, matching 'הטבת שתי נרות והדר הטבת חמש נרות'; no 'three lamps' anywhere in the clean s02 fields."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 takeaway.text ends 'does not decide between them' and has no sentence about doubt or stringency; the quoted sentence is absent. 'אורויי בעלמא הוא דקא מורי' is not over-claimed."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 finalRuling is the empty string, correct for an open_question over 'אין רישא וסיפא רבנן'; the quoted 'The halacha follows this conclusion' is not in the clean page."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 step-03 speaker is 'Gemara', correct for the question 'בשלמא אביי לא אמר כרב פפא ... אלא רב פפא מאי טעמא'; 'Rav Pappa (as the Gemara answers for him)' is only on step-03b, the answer 'אמר לך'."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 oneLine/whats/step-02 say 'one of the school of Rabbi Yannai' ('משום חד דבי ר' ינאי') and whats says 'which Rav Yehuda showed' ('מחוי רב יהודה כמנגדנא'); names are correct."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 step-01 speaker is 'Mishna and a baraita (Rabbi Shimon Ish HaMitzpa)', matching 'ותני עלה ר\"ש איש המצפה'; 'a Mishnah' appears only in the planted copy."
+     }
+    },
+    "mc1-15a-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 whats and step-02 say 'one placement that is two', matching 'נותן אחת שהיא שתים כמעשה עולה'; 'three' is not in the clean text."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats and step-03 say 'two that are four ... four that are four', matching 'וליתן שתים שהן ארבע כמעשה עולה'; no 'three that are four' in the clean page."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats and step-05 say 'one that is two below ... two that are two above', matching 'וניתיב אחת שהיא שתים'; no 'one that is three below' in the clean page."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds[1].answer says 'two that are two above' and memoryAnchor 'Below plus above', matching 'שתים שהן שתים למעלה'; no 'three that are three' in the clean page."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean glossary and prerequisiteKnowledge[0] say 'two opposite corners ... each placement reaching two sides', matching 'מזרחית צפונית מערבית דרומית'; 'three' appears only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[0] says 'each covering two sides' for the corner placements of 'נותן מזרחית צפונית'; no 'three sides' in the clean page."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[1] says 'a burnt-offering's two placements (northeast, southwest)', matching 'נותן אחת שהיא שתים'; 'three placements' is not in the clean text."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[2] reads 'one-that-is-two plus two-that-are-two ... two-that-are-four plus four-that-are-four', matching 'וליתן שתים שהן ארבע'; 'three-that-are-four' is absent."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is the empty string, correct for the amud ending 'אמר רבה בר שילא לא' with the answer continuing; the quoted ruling text is not in the clean page."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean coreMove says 'of the two mishnayot raised against that', matching 'והתנן הזה ממנו אחת למעלה' and 'והתנן הזה ממנו על טהרו'; 'three mishnayot' is absent."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 oneLine says 'accepts that the order-of-the-day mishna is again the Rabbanan', matching 'אין רישא וסיפא רבנן ומציעתא אבא שאול'; 'rejects' is not in the clean text."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 step-03 speaker is 'Gemara' for 'אלא רב פפא מאי טעמא לא אמר כאביי'; 'Abaye (as the Gemara answers for him)' is only on step-04, the reply 'אורויי בעלמא'."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "reason": "Clean s02 step-02 speaker is already 'Gemara', the objection 'אימא סיפא ... אתאן לרבנן'; Rav Pappa's 'אין' is reported inside the step text as 'Rav Pappa can say: yes', and the text is not misattributed. The finding's own fix is the clean speaker."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 ahaMoment has no Rambam sentence; it ends 'which he explains as only teaching the High Priest the service', staying within 'אורויי בעלמא הוא דקא מורי'."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[23].en says 'that renders the slaughter valid, through the majority of the two organs', matching 'הכשר שחיטה ברוב שנים'; 'invalid' is not in the clean text."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[18].en is 'second chapter (25a), which teaches that the incense comes last', matching 'שני (דף כה.) דקתני קטרת לבסוף'; the swapped English is planted only."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[54].en is 'on all four corners. We do not find blood', matching 'על ארבע קרנות: לא מצינו דמים'; the swapped English is planted only."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[47].en is 'the daily burnt-offering - the act of a sin-offering is done upon', matching 'עולת התמיד. מעשה חטאת על'; the swapped English is planted only."
+     },
+     "F19": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[58].en is 'both placements are on a single corner, there is no proof here of', matching 'ושתיהן בקרן אחת אין כאן הוכחת'; the swapped English is planted only."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a15c1cd92918eab7e",
+   "rulings": {
+    "mc1-15a-d1": {
+     "F5": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The words 'התם דכתיב אותו' stand on line 13 but inside segment yoma-015a-l12 ('ואבא שאול אמר לך: שאני התם דכתיב אותו'), which begins on line 12 inside this topic's range 1-12, so the topic owns it; saying the word is 'just past this sugya's boundary' mislocates it. Coordinate imprecision only, P11 (the segment is owned, no claim rests outside the range).",
+      "precedent": "P11"
+     },
+     "F6": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The ids 'yoma-15a-l01' and 'yoma-15a-l12' do not exist (segments are yoma-015a-l01, yoma-015a-l12) but the vilnaLine values 1 and 12 are right: line 1 'בעידן הטבה תהא מקטר קטורת' and line 12 'ואבא שאול אמר לך שאני'. Vilna line right, malformed id: tooling-form S3 under P2.",
+      "precedent": "P2"
+     },
+     "F7": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "There is no segment yoma-015a-l26; the words 'אורויי בעלמא הוא דקא מורי וסדרא הא הדר' stand on Vilna line 26 inside segment yoma-015a-l25 (which begins line 25), and the link gives vilnaLine 26, so the line is right and only the id is malformed. S3 under P2.",
+      "precedent": "P2"
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew 'תנא ברישא הטבת שתי נרות והדר הטבת חמש נרות' and Rashi 34-36 ('מתניתין דפ\"ק בהטבת שתי נרות ודפרק שני בהטבת ה' נרות') put two lamps in the first chapter and five in the second; the page says the first chapter's mishna itself 'lists two lamps before five lamps'. The backward order is across two mishnayot, so this is a wording imprecision; the substance (two taught before five, against practice) is right. S3.",
+      "precedent": "P4"
+     },
+     "F25": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "stillOnFinalPage": false,
+      "reason": "The verse quoted on the page, 'ושעיר עזים אחד לחטאת לה' על עולת התמיד יעשה ונסכו', is Numbers 28:15 (the New Moon offering; Rashi on the next amud 15b entry 45 says 'דראש חודש'), not the Yom Kippur goat. The page adds 'Yom Kippur' as the occasion, which the Hebrew does not say and which is wrong, so this is an added false fact beyond the page (S2), not a mere S3 detail. Final page says only 'one goat as a sin-offering ... beside the daily burnt-offering', so it is repaired there."
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P3 requires finalRuling to be empty for an unresolved or analytical topic; topic 0 holds 'Disputed: Rabbanan hold ketoret precedes lamps...' and topic 1 a no-ruling note, yet 'ואבא שאול אמר לך שאני התם דכתיב אותו' is stated as a dispute, not a decided ruling. Both only restate that it is undecided, so a learner is not misled about any side: S3.",
+      "precedent": "P3"
+     }
+    },
+    "mc1-15a-d2": {
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'שאני התם דכתיב אותו' is in segment yoma-015a-l12, which begins on line 12 within the topic's range 1-12, so 'just past this sugya's boundary' is imprecise. Same coordinate point as F5, P11, S3.",
+      "precedent": "P11"
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling restates a dispute (topic 0) or says no ruling (topic 1) instead of staying empty (P3), but neither names one side as decided: 'אבא שאול אמר לך שאני התם דכתיב אותו' is presented as one reading in a dispute. Not misleading, S3.",
+      "precedent": "P3"
+     },
+     "F20": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "stillOnFinalPage": false,
+      "reason": "The item 'R. Shimon's attempted combination and why it fails' says R. Shimon's scheme fails, but on the page the proposals that are refused are the fuller ones ('וליתן שתים שהן ארבע ... לא מצינו דמים שמכפרין וחוזרין ומכפרין') and the height-based one ('לא מצינו דמים שחציין למעלה וחציין למטה'), while R. Shimon's stands (the page's own steps say so). Wrong subject of the failure, so S2 (the item is image-prompt text, which limits the harm). The final page's item no longer says it."
+     },
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The clause 'אתאן לרבנן. רישא וסיפא רבנן ומציעתא אבא שאול!' is raised as a difficulty (Rashi 31 'בתמיה') and Rav Pappa accepts it ('אמר לך רב פפא: אין'); the page types it 'support' and says 'confirming'. A step type that fits loosely while the end state (Rav Pappa's split holds) is right: S3 under P4.",
+      "precedent": "P4"
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Quiz links use 'yoma-15a-l01' and 'yoma-15a-l12' instead of yoma-015a-l01 and yoma-015a-l12, while vilnaLine 1 ('בעידן הטבה תהא מקטר קטורת') and 12 ('ואבא שאול אמר לך') are right. Same tooling-form defect as F6, S3 under P2.",
+      "precedent": "P2"
+     }
+    }
+   }
+  }
+ ]
+}

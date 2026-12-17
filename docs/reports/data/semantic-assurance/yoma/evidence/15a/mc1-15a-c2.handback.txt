@@ -1,0 +1,14 @@
+I read the Hebrew first, then Rashi and its helper English. After that I checked every write-up field of the three topics (summary, glossary, speakers, numbers, polarity, prerequisites, source links and line ranges). I also compared the write-up with the English shown beside each segment. The findings are in /tmp/rev/mc1-15a-c2/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+The findings are:
+- **Rashi English:** the lines for 15 and 20 are exchanged, and so are 46 and 59.
+- **Topic 2:** Abaye and Rav Pappa are swapped through the whole topic.
+- **Topic 1:** "invalid" where the baraita says "valid", and a filled-in `finalRuling`.
+- **Topic 3:**
+  - "two" turned into "three" throughout.
+  - A wrong speaker on step 6.
+  - "three mishnayot" where there are two.
+  - An added "doubt is treated stringently" sentence.
+  - A takeaway saying the split is "explained from the Mishnah".
+
+mc1-15a-c2: S1=6 S2=3 S3=0

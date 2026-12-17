@@ -1,0 +1,404 @@
+{
+ "reviewId": "mc1-15a-c4",
+ "daf": "15a",
+ "pageReading": "Lines 1-12: Rabbanan read hatavah verse as 'at the time of'; proof from afternoon verse (line 2-3) and baraita 'me'erev ad boker' (6-9); Abba Shaul answers 'oto' (12-13). 13-27: Rav Pappa splits mishnayot (Rabbanan / Abba Shaul), Gemara objects from the latter clause, Rav Pappa says yes (16-20); Gemara asks why Rav Pappa does not say as Abaye (21-25), Rav Pappa answers (two before five), Abaye answers (25-27). 27-47: R. Shimon Ish HaMitzpa's placement; R. Yochanan's drasha (33-37); fuller combination refused (38-39); counter-question and 'only division' (39-41); height split proposed (41-42), refused, two mishnayot raised (43-45), first answered 'k'matzlif', second 'tohoro' with Rabba bar Sheila 'no' (46) continuing at 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "placement that is three",
+   "problem": "The Hebrew says one that is two (שהיא שתים), not three.",
+   "fix": "one placement that is two, as a burnt-offering, and two that are two, as a sin-offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "נותן אחת שהיא שתים כמעשה עולה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three that are four",
+   "problem": "Hebrew: two that are four, not three that are four.",
+   "fix": "two that are four ... four that are four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "וליתן שתים שהן ארבע כמעשה עולה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one that is three below",
+   "problem": "Hebrew: one that is two below.",
+   "fix": "one that is two below, as a burnt-offering, and two that are two above",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "וניתיב אחת שהיא שתים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three that are three above",
+   "problem": "Hebrew: two that are two above (memoryAnchor repeats the wrong 'three that are three').",
+   "fix": "two that are two above",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "שתים שהן שתים למעלה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite corners",
+   "problem": "Burnt-offering blood goes on two opposite corners (northeast, southwest), as the page-level glossary itself says; 'three opposite corners' is false and contradicts the other glossary. 'each placement reaching three sides' is also unsupported.",
+   "fix": "two opposite corners, each placement reaching two sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מזרחית צפונית מערבית דרומית"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each covering three sides",
+   "problem": "A mishna placement on a corner covers two sides (the corner is divided between two sides per Sefaria shown), not three.",
+   "fix": "each covering two sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מזרחית צפונית מערבית דרומית"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three placements",
+   "problem": "A burnt-offering's placements on two corners are two, not three.",
+   "fix": "a burnt-offering's two placements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "נותן אחת שהיא שתים כמעשה עולה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three-that-are-four",
+   "problem": "Numbers wrong: Hebrew has two that are four; one-that-is-two plus two-that-are-two; two-that-are-four plus four-that-are-four.",
+   "fix": "use two-based numbers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "וליתן שתים שהן ארבע כמעשה עולה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is explicitly left open at the foot of the amud (its own takeaway says so) and no ruling is stated in the lines; finalRuling must be empty and must not copy the takeaway.",
+   "fix": "empty string",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רבה בר שילא לא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three mishnayot raised",
+   "problem": "Only two mishnayot are raised against the refusal (one upward seven downward; on tohoro), as the same topic's other fields say.",
+   "fix": "of the two mishnayot raised",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "והתנן הזה ממנו אחת למעלה ושבע"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "rejects that the order-of-the-day mishna is again the Rabbanan",
+   "problem": "Rav Pappa accepts it (אין, yes indeed); he does not reject it, as the rest of the topic and the page summary say.",
+   "fix": "and accepts that the order-of-the-day mishna is again the Rabbanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אין רישא וסיפא רבנן ומציעתא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (as the Gemara answers for him)",
+   "problem": "The question 'why does Rav Pappa not say as Abaye?' is asked by the Gemara, not spoken by Abaye (the answer 'אמר לך' is Rav Pappa's, step-03b).",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אלא רב פפא מאי טעמא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 layer credited",
+   "quote": "Rav Pappa",
+   "problem": "The objection 'say the latter clause' is the Gemara's; only the acceptance ('yes') is Rav Pappa's.",
+   "fix": "Gemara (objection), then Rav Pappa (answers yes)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אימא סיפא הביאו לו את התמיד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling of the Rambam appears on the page or in Rashi on it.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אורויי בעלמא הוא דקא מורי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reverses meaning",
+   "quote": "that renders the slaughter invalid",
+   "problem": "Rashi says הכשר שחיטה, a cut that makes the slaughter valid (through most of both organs), not invalid.",
+   "fix": "that makes the slaughter valid, through the majority of the two organs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הכשר שחיטה ברוב שנים"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to Hebrew",
+   "quote": "on all four corners. 'We do not find blood'",
+   "problem": "English of entry 18 is that of entry 54 (Hebrew is about the second chapter, 25a, incense last).",
+   "fix": "second chapter (25a), which teaches that the incense comes last,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שני דף כה. דקתני קטרת לבסוף"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to Hebrew",
+   "quote": "second chapter (25a), which teaches that the incense comes last,",
+   "problem": "English of entry 54 is that of entry 18; Hebrew is 'on four corners. We have not found blood'.",
+   "fix": "on all four corners. 'We do not find blood'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "על ארבע קרנות לא מצינו דמים"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to Hebrew",
+   "quote": "both placements are on a single corner, there is no proof here of",
+   "problem": "English belongs to entry 58; entry 47 is 'the daily burnt-offering. the act of a sin-offering upon'.",
+   "fix": "'the daily burnt-offering' - the act of a sin-offering is done upon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "עולת התמיד מעשה חטאת על"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to Hebrew",
+   "quote": "'the daily burnt-offering' - the act of a sin-offering is done upon",
+   "problem": "English belongs to entry 47; entry 58 says both on one corner, no proof here of.",
+   "fix": "both placements are on a single corner, there is no proof here of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "ושתיהן בקרן אחת אין כאן הוכחת"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "not the phrasing of the Mishnah",
+   "problem": "'phrasing of the Mishnah' is not on the page.",
+   "fix": "credits the word 'oto'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שאני התם דכתיב אותו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English layer only skimmed for differences from Hebrew"
+ ]
+}
