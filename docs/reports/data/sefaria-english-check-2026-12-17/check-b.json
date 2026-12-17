@@ -1,0 +1,155 @@
+{
+ "checker": "B",
+ "items": [
+  {
+   "item": 1,
+   "lineId": "yoma-011a-l26",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "R. Kahana recited before Rab Judah ... Rab Judah said to him: The reason for the exemption is that they bathe"
+    },
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.11a.7?version=german",
+     "says": "R. Kahana lehrte vor R. Jehuda (German does not distinguish Rav from Rabbi, but confirms Kahana teaches before this Yehuda who then objects)"
+    },
+    {
+     "name": "Hebrew text itself",
+     "url": "https://www.sefaria.org/Yoma.11a",
+     "says": "The Hebrew reads רב יהודה twice, with the title Rav, the same as the Rav Kahana who is teaching before him"
+    }
+   ],
+   "reason": "The Hebrew has Rav Yehuda, the Babylonian amora before whom Rav Kahana teaches. The current English says Rabbi Yehuda in the bold translation, which is the wrong title and implies the tanna. Proposed Rav Yehuda is correct."
+  },
+  {
+   "item": 2,
+   "lineId": "yoma-011b-l15",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "R. Samuel son of Rab Judah recited before Raba ... He [Raba] said to him: You started by saying six... He replied: There is Tannaitic division of opinion concerning the Median gate"
+    },
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.11b.4-5?version=german",
+     "says": "Jener erwiderte: Ueber das medische Tor streiten Tannaim (the reciter replies; Raba is the one who objected)"
+    },
+    {
+     "name": "Rashi on Yoma 11b",
+     "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.11b",
+     "says": "no comment reassigning the line to Raba; Raba's question is the preceding line"
+    }
+   ],
+   "reason": "The previous segment ends with Rava objecting (six then seven). This line is the answer, so the speaker is Rav Shmuel bar Yehuda, the reciter, not Rava. Proposed is correct."
+  },
+  {
+   "item": 3,
+   "lineId": "yoma-013a-l29a",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.13a.8-12?version=german",
+     "says": "footnote to Raba's rulings: when the divorce depends on her own person it is invalid; depends on the life of another (so-and-so) it is valid"
+    },
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "But if he said: All the days of the life of So-and-so, then it is valid? Rather say he said: if thy fellow wife does not die"
+    },
+    {
+     "name": "Rashi on Yoma 13a",
+     "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.13a",
+     "says": "on 'all the days of the life of so-and-so, it is severance': the connection is only to a third party's lifetime, so it is a divorce; on Rava's first case: she is bound to him all her life"
+    }
+   ],
+   "reason": "The failed proposals (13a lines 8 and 9) are conditions on the wife dying or one of them dying, so the divorce depends on the wives' own deaths. Current English says it takes effect only if neither woman dies, which matches neither proposal (the line 9 condition is that one dies; line 8 that she does not die). Proposed says it depends on the wives' own deaths, matching Goldschmidt's note and the logic of Rava's contrast. Accurate, if a little general."
+  },
+  {
+   "item": 4,
+   "lineId": "yoma-015b-l09",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "note 7: as he goes up to the ramp and turns right, he comes to the south-eastern corner first, but may not sprinkle there because that corner has no base; he goes on to the north-eastern corner"
+    },
+    {
+     "name": "Rashi on Yoma 15b, ברישא בההוא פגע",
+     "url": "https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.15b",
+     "says": "he first meets the southeast corner, cannot give there for lack of a base, goes round to the northeast and gives; he starts from the south which is the front of the altar, like a house entrance, then turns right"
+    },
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.15b.3-5?version=german",
+     "says": "Goldschmidt: he turns east to the right, so he comes first to this corner"
+    }
+   ],
+   "reason": "No source says the animal is slaughtered to the north explains the order. Rashi and Soncino explain it by starting at the south front, turning right, passing the baseless southeast corner. The current explanation is unsupported and the proposed one matches Rashi and Soncino."
+  },
+  {
+   "item": 5,
+   "lineId": "yoma-012b-l19",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "Why the repetition of 'he shall put on'? To include the mitre and the girdle for the removal of the ashes, this is the opinion of R. Judah"
+    },
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.12b.6-8?version=german",
+     "says": "Dies schliesst Kopftuch und Gurtel beim Abheben der Asche ein, so R. Jehuda (attribution only at the end)"
+    },
+    {
+     "name": "Leviticus 6:3 on Sefaria",
+     "url": "https://www.sefaria.org/api/texts/Leviticus.6.3",
+     "says": "verse 6:3 is the linen garment and breeches 'upon his flesh' verse, number correct"
+    }
+   ],
+   "reason": "The Hebrew names Rabbi Yehuda only at the end (דברי רבי יהודה). The current English also inserts a bold Rabbi Yehuda says before to include, which has no Hebrew behind it and duplicates the attribution. Proposed removes it. Verse number 6:3 is right in both."
+  },
+  {
+   "item": 6,
+   "lineId": "yoma-014b-l28",
+   "currentWrong": true,
+   "proposedRight": true,
+   "verdict": "CONFIRM",
+   "sources": [
+    {
+     "name": "Torah text Exodus 30:7-8",
+     "url": "https://www.sefaria.org/api/texts/Exodus.30.7-8?context=0",
+     "says": "30:7 reads: in the morning, when he tends the lamps, he shall burn it (יקטירנה); 30:8 is the evening burning. Both quoted phrases are in 30:7"
+    },
+    {
+     "name": "Goldschmidt German translation on Sefaria",
+     "url": "https://www.sefaria.org/api/v3/texts/Yoma.14b.9-10?version=german",
+     "says": "Goldschmidt footnote cites Ex. 30,7 for the whole quotation including the following soll er es raeuchern"
+    },
+    {
+     "name": "Soncino translation",
+     "url": "https://www.halakhah.com/pdf/moed/Yoma.pdf",
+     "says": "Every morning, when he dresseth the lamps, and afterwards it says, he shall burn it (same verse, no second reference)"
+    }
+   ],
+   "reason": "Both quoted phrases (בהיטיבו את הנרות and יקטירנה) are in Exodus 30:7, and the argument is the order within that one verse. 30:8 is wrong; proposed 30:7 is right."
+  }
+ ]
+}
