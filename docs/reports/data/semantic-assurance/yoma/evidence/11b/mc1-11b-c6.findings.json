@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-11b-c6",
+ "daf": "11b",
+ "pageReading": "Lines 1-9: end of baraita on mezuza, three exclusions from 'bayit' (not for dwelling, not for honor, sacred); line 9-10 teyuvta, Rashi: perforce unspecified is tannaitic dispute. Lines 10-15: Rav Shmuel bar Yehuda taught six gates before Rava, named seven; Rava objects; reply Median gate is tannaitic (dome: R. Meir obligates, Rabbis exempt; agree if ten at foot). Lines 15-24: Abaye limits dispute to ten high, three at foot, under four wide, carving; R. Meir carves, Rabbis do not. Lines 24-31: baraita synagogue, woman's, partners' obligated in mezuza; obvious? lest your house not hers; verse long life; why 'your house'? Rava right foot. Lines 31-36: parallel baraita for plague impurity; 'his'; land of your possession; lender exempt. Lines 36-42: synagogue plague challenge, answers R. Meir/Rabbis, both Rabbis with/without residence, third answer cut off at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not translating its line",
+   "quote": "from four, and it is not ten high in all, and it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "שיתחיל העיגול ותתמעט רחבה"
+   },
+   "problem": "English of entry 10 translates entry 21's Hebrew (swapped).",
+   "fix": "before the curve begins and its width diminishes"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not translating its line",
+   "quote": "the curve begins and its width diminishes,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואינה גבוהה יו\"ד"
+   },
+   "problem": "English of entry 21 translates entry 10's Hebrew (swapped).",
+   "fix": "from four, and it is not ten high in all, and it is nothing"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it rose ten high its width diminished from four; and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "סמיכתא היא ואין כאן"
+   },
+   "problem": "English of entry 17 translates entry 24's Hebrew (swapped).",
+   "fix": "is considered packed, and there is no aspect here of the name 'an opening'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is considered packed, and there is no aspect here of the name 'an opening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "נתמעט רחבה מד'"
+   },
+   "problem": "English of entry 24 translates entry 17's Hebrew (swapped).",
+   "fix": "for before it rose ten high its width diminished from four; and there is"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "that it is exempt; for even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שחייבת שאפי' שהכל"
+   },
+   "problem": "Hebrew says it is obligated (שחייבת); English says exempt.",
+   "fix": "that it is obligated; for even if all is closed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר אביי דכ\"ע"
+   },
+   "problem": "The step is Abaye's statement, not Rav Shmuel bar Yehuda's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi: even R. Meir disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואפי' ר\"מ מודה"
+   },
+   "problem": "Rashi says even R. Meir concedes (agrees); text says disagrees, contradicting learningBlocker.",
+   "fix": "Rashi: even R. Meir agrees"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "whoever desires life is implied to be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "כל החפץ בחיים"
+   },
+   "problem": "Rashi: whoever desires life is obligated (חייב); text says exempt.",
+   "fix": "implied to be obligated"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בית הכנסת ובית האשה ובית השותפין"
+   },
+   "problem": "Only three houses (synagogue, woman's, partners') are listed; 'four' is wrong.",
+   "fix": "three houses"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בית הכנסת ובית השותפין ובית האשה"
+   },
+   "problem": "finalRuling is filled with a self-derived takeaway presented as halacha; no ruling stated in the topic lines.",
+   "fix": "empty (null)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ר\"מ מחייב"
+   },
+   "problem": "Rambam ruling is not on the page and 'this view' is undefined.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara states: perforce the unspecified case is a tannaitic dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תיובתא תני רב"
+   },
+   "problem": "That sentence is Rashi's comment, not the Gemara's words; elsewhere the page says Rashi.",
+   "fix": "Rashi: perforce the unspecified case is a tannaitic dispute."
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[3].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "ובא אשר לו הבית לו ולא לה",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ובא אשר לו הבית"
+   },
+   "problem": "Link names segment l31 but the line 33 words begin segment l33 start line; shared line.",
+   "fix": "none needed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond comparison with write-up"
+ ]
+}

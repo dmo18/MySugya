@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-11b-c3",
+ "daf": "11b",
+ "pageReading": "Lines 1-9: end of the 11a baraita on mezuza: 'one might include' a gatehouse, portico, balcony (excluded: not designated for dwelling, lines 1-3), bathroom, tannery, bathhouse, mikveh (excluded: not made for honor, lines 3-6), Temple Mount, chambers, courtyards (excluded: sacred, lines 7-9). Line 10: Gemara: תיובתא (of Rav Yehuda, who held unspecified barns exempt by all; Rashi: perforce the unspecified case is a tannaitic dispute). Lines 10-15: Rav Shmuel bar Yehuda teaches before Rava six exempt gates and names seven; 'you opened with six and ended with seven'. Line 15: א\"ל (unnamed): the Median gate is a tannaitic dispute. Lines 16-18: baraita: a dome, R. Meir obligates, Sages exempt; all agree if ten at its foot it is obligated. Lines 18-24: Abaye: ten high with under three at the foot, or three at the foot and not ten high, is nothing by all; dispute only when ten high, three at the foot, under four wide, room to carve to four: R. Meir carves to complete, Rabbis do not. Lines 24-31: baraita: synagogue, woman's house, partners' house obligated in mezuza; 'your house' not hers/theirs rejected by 'that your days and your children's days be multiplied'; 'your house' used for Rava: the way of your entering, right foot first. Lines 31-36: another baraita: same three houses become impure with plagues; 'his' not hers/theirs rejected by 'in a house of the land of your possession'; 'his' = one who keeps his house to himself and will not lend vessels, God publicizes him when he empties his house; excludes one who lends. Lines 36-38: challenge: baraita excludes synagogues and study halls (designated for him). Lines 38-40: answer: R. Meir vs Rabbis (baraita: synagogue with residence for attendant obligated in mezuza; without, R. Meir obligates, Sages exempt). Lines 40-41: or both Rabbis: with residence vs without. Line 41: or both without residence, and line 42 והא catchword; continues on 12a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "obligated' - for there is no gate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים פוטרין"
+   },
+   "problem": "The lemma is וחכמים פוטרין, the Sages exempt; the English says they obligate, and the next words give the reason for exempting.",
+   "fix": "exempt' - for there is no gate (entry 6 ends 'and the Sages')"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its Hebrew line (exchanged)",
+   "quote": "to the measure of below; for the wall does not go on,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואינה גבוהה"
+   },
+   "problem": "Entry 21 says מד' ואינה גבוהה יו\"ד בין הכל ולאו (from four, and it is not ten high in all, and it is) but carries the English of entry 26; entry 26 (כמדה של מטה שאין החומה הולכת) carries the English of 21. The two lines' English is exchanged.",
+   "fix": "rashi[21].en: 'from four, and it is not ten high in all, and it is'; rashi[26].en: 'to the measure of below; for the wall does not go on,'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "is implied as exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חייב משמע"
+   },
+   "problem": "Rashi says whoever desires life is implied to be obligated (חייב); the English says exempt.",
+   "fix": "'is implied as obligated'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: perforce the unspecified case is a tannaitic dispute.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל כרחך סתמא תנאי היא"
+   },
+   "problem": "This sentence is Rashi on תיובתא, not the Gemara; the Gemara says only תיובתא.",
+   "fix": "Rashi: perforce the unspecified case is a tannaitic dispute."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תיובתא תני"
+   },
+   "problem": "The refutation (תיובתא) is the Gemara's conclusion after the baraita ends, not part of the baraita; the step's own text says 'The Gemara concludes'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of a view",
+   "quote": "against Rav Yehuda's view on 11a that unspecified ones are obligated according to everyone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תיובתא תני"
+   },
+   "problem": "Rav Yehuda held unspecified barns and storehouses exempt according to everyone (context 11a: ולרב יהודה סתמא דברי הכל פטור); a baraita that obligates them refutes that. 'obligated' reverses his view and makes the refutation incoherent; the topic's other fields say exempt.",
+   "fix": "against Rav Yehuda's view on 11a that unspecified ones are exempt according to everyone"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four at its foot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ברגלה ג'"
+   },
+   "problem": "Abaye's measure at the foot of the dome is three handbreadths (ואין ברגלה ג', יש ברגלה ג', ויש ברגלה ג'), not four. Throughout the topic the write-up says four (or less than four) at the foot, contradicting the Hebrew, the summary and the glossary, which say three.",
+   "fix": "Replace 'four at its foot / four at the foot / less than four at its foot / under four at the foot' with three (less than three) at the foot in every listed field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דתניא כיפה"
+   },
+   "problem": "The dome ruling is a baraita cited with דתניא (line 16); Abaye speaks only from line 18.",
+   "fix": "Baraita (cited by the reply to Rava)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הא והא דלית"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the third answer is cut off at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled where the topic is unresolved",
+   "quote": "The halacha follows this conclusion: On this amud the contradiction between the two baraitot on synagogues receives two complete answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ואי בעית אימא"
+   },
+   "problem": "The topic is analytical and its resolution says the discussion is cut off on this amud; no ruling is stated. finalRuling must be empty.",
+   "fix": "null"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Segment English on l15 credits the reply 'Rava said to him' while the Hebrew has only אמר ליה; who answers cannot be decided from the page alone, and the layer is owner-only, so not filed.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

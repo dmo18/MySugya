@@ -1,0 +1,616 @@
+{
+ "module": "yoma",
+ "daf": "11b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-11b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a1923572182d7662c",
+   "rulings": {
+    "mc1-11b-c1": {
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "ownerLayer": true,
+      "reason": "The Hebrew אֲמַר לֵיהּ: שַׁעַר הַמָּדִי תַּנָּאֵי הִיא names no speaker, and Rava is the one who just objected (פָּתְחַתְּ בְּשִׁשָּׁה, וְסָלְקַתְּ בְּשִׁבְעָה), so Sefaria's added 'Rava said to him:' on l15 has him answer himself. The write-up says the speaker is not named and the Rashi English does not repeat it, so the error is only in Sefaria's shown English (P10, speaker named that the page does not support)."
+     }
+    },
+    "mc1-11b-l2": {
+     "yoma-011b-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening frame (baraita from 11a, refutation of Rav Yehuda) rests on the previous amud; the Hebrew has only תְּיוּבְתָּא. It is true, the topic lists it as 11a background, and the English shown on the same screen states it, so a learner is not misled: S3, not S2."
+     },
+     "yoma-011b-s01|argumentFlow[step-04].text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew of 11b has only תְּיוּבְתָּא; Rav Yehuda and barns and storehouses are from 11a. The same claim is in the English shown on l07, and step-04 is true and flagged as 11a ('on 11a'), so it is a background coordinate: S3."
+     },
+     "yoma-011b-s01|learning.resolution": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rav Yehuda's exemption and the barns are on 11a, not in 11b's תְּיוּבְתָּא; the resolution says the Gemara rules the baraita a refutation, which the Hebrew supports. The detail matches the English shown on this screen and is correct, so S3."
+     },
+     "yoma-011b-s01|quizSeeds[1].answer": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The answer names Rav Yehuda's view from 11a, while the page shows only תְּיוּבְתָּא; the question asks whose view, and the English shown on l07 names Rav Yehuda, so the answer is supported on screen. S3."
+     },
+     "yoma-011b-s02|learning.coreMove": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Abaye states two cases: גְּבוֹהָה עֲשָׂרָה וְאֵין בְּרַגְלָהּ שְׁלֹשָׁה — וְלָאו כְּלוּם הִיא and יֵשׁ בְּרַגְלָהּ שְׁלֹשָׁה וְאֵינָהּ גְּבוֹהָה עֲשָׂרָה — וְלָאו כְּלוּם הִיא. The either-or rule is a logically entailed inference (a dome failing both is nothing a fortiori), worded as the write-up's summary (P5): S3."
+     },
+     "yoma-011b-s02|learning.learningBlocker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Generalizes Abaye's two cases (וְאֵין בְּרַגְלָהּ שְׁלֹשָׁה / וְאֵינָהּ גְּבוֹהָה עֲשָׂרָה) into one either-or; it adds no new case or claim and is entailed, in the write-up's own voice (P5): S3."
+     },
+     "yoma-011b-s02|learning.reasoningPattern.notes": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The parenthesis folds Abaye's two cases (וְלָאו כְּלוּם הִיא twice) into one either-or; it is an entailed inference in the write-up's own words, so P5 S3."
+     },
+     "yoma-011b-s03|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Line 35 has only כְּשֶׁמְּפַנֶּה אֶת בֵּיתוֹ; the priest's inspection is not on the page. It is a true, background-only item and the chapter is cited in the English shown (Leviticus 14:34-35), so it misleads no one: S3."
+     },
+     "yoma-011b-s04|learning.ahaMoment": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew says only הָא — רַבִּי מֵאִיר, הָא — רַבָּנַן without naming baraitot; the mapping (including baraita to R. Meir) is entailed by the order of the challenge and is stated in the English shown. Worded as the write-up's inference ('on that answer'), so P5 S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a9f9c6cf3771a09f0",
+   "rulings": {
+    "mc1-11b-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Three: 'three reasons for exemption', 'three categories', 'three conditions (dwelling, hon) and do not contain the quoted words 'four reasons for exemption'; the finding describes only the change in the reviewer's copy. Source line: מה בית מיוחד לדירה"
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (gate types exempt from mezuza) and do not contain the quoted words 'gate types obligated from mezuza'; the finding describes only the change in the reviewer's copy. Source line: פטורין מן המזוזה"
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Empty (null).) and do not contain the quoted words 'The halacha follows this conclusion'; the finding describes only the change in the reviewer's copy. Source line: ר\"מ סבר חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (A second, related baraita teaches) and do not contain the quoted words 'A second, related Mishnah teaches'; the finding describes only the change in the reviewer's copy. Source line: תניא אידך"
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Delete the sentence.) and do not contain the quoted words 'The Rambam rules in accordance with this view'; the finding describes only the change in the reviewer's copy. Source line: מטמאין בנגעים"
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara) and do not contain the quoted words 'Baraita'; the finding describes only the change in the reviewer's copy. Source line: לא קשיא הא ר\"מ הא רבנן"
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara) and do not contain the quoted words 'Baraita'; the finding describes only the change in the reviewer's copy. Source line: ואיבעית אימא הא והא רבנן"
+     },
+     "F19": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (18: \"of four'; and even Rabbi Meir concedes that there is no\"; 36: \"dedicates his house to) and do not contain the quoted words \"dedicates his house to himself' - that his utensils of use\"; the finding describes only the change in the reviewer's copy. Source line: ואפי' ר\"מ מודה"
+     },
+     "F20": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (26: 'to the measure of below; for the wall does not go on,'; 39: catchword note.) and do not contain the quoted words \"This ('of cities') is the catchword anticipating 12a's opening comment.\"; the finding describes only the change in the reviewer's copy. Source line: כמדה של מטה"
+     },
+     "F21": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (is implied as obligated.) and do not contain the quoted words 'is implied as exempt'; the finding describes only the change in the reviewer's copy. Source line: חייב משמע"
+     }
+    },
+    "mc1-11b-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (whoever desires life is implied as obligated) and do not contain the quoted words 'is implied as exempt'; the finding describes only the change in the reviewer's copy. Source line: חייב משמע"
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Entry 8: 'and every dome narrows at its head to less'; entry 31: ''opening' rests upon it,) and do not contain the quoted words \"'opening' rests upon it, and we view it as though it were carved\"; the finding describes only the change in the reviewer's copy. Source line: וכל כיפה מתקצרת בראשה"
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Swap the two English lines back) and do not contain the quoted words 'since it began with three in a width of four, the name'; the finding describes only the change in the reviewer's copy. Source line: כמדה של מטה שאין החומה הולכת"
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (three categories of structures exempt from mezuza: not-for-dwelling, not-for-honor, and sa) and do not contain the quoted words 'three categories of mezuza-liable structures'; the finding describes only the change in the reviewer's copy. Source line: יצאו אלו שאין מיוחדין"
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (next sugya's baraita) and do not contain the quoted words \"next sugya's Mishnah\"; the finding describes only the change in the reviewer's copy. Source line: ת\"ר בית"
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (null) and do not contain the quoted words 'The halacha follows this conclusion'; the finding describes only the change in the reviewer's copy. Source line: אמר קרא למען ירבו ימיכם"
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Delete the sentence.) and do not contain the quoted words 'This is the source of the general rule that a doubt is always treated stringentl'; the finding describes only the change in the reviewer's copy. Source line: פשיטא מהו דתימא ביתך"
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara (with Rava's answer)) and do not contain the quoted words 'Baraita'; the finding describes only the change in the reviewer's copy. Source line: אלא ביתך למה לי כדרבא"
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara) and do not contain the quoted words 'Baraita'; the finding describes only the change in the reviewer's copy. Source line: ואיבעית אימא הא והא רבנן"
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (two completed resolutions, then a third that is cut off; contradiction between two baraito) and do not contain the quoted words 'three completed resolutions'; the finding describes only the change in the reviewer's copy. Source line: ואיבעית אימא הא והא"
+     }
+    },
+    "mc1-11b-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rashi: perforce the unspecified case is a tannaitic dispute.) and do not contain the quoted words 'The Gemara states: perforce the unspecified case is a tannaitic dispute.'; the finding describes only the change in the reviewer's copy. Source line: ועל כרחך סתמא תנאי היא"
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Baraita) and do not contain the quoted words 'Gemara'; the finding describes only the change in the reviewer's copy. Source line: יכול שאני מרבה אף הר הבית והלשכות"
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rav Shmuel bar Yehuda taught before Rava that six gates are exempt and named seven; Rava o) and do not contain the quoted words 'Rava taught before Rav Shmuel bar Yehuda'; the finding describes only the change in the reviewer's copy. Source line: תני רב שמואל בר יהודה קמיה דרבא"
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rashi adds that even R. Meir agrees there) and do not contain the quoted words 'Rashi adds that even R. Meir disagrees there'; the finding describes only the change in the reviewer's copy. Source line: ואפי' ר\"מ מודה"
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Delete the sentence.) and do not contain the quoted words 'The Rambam rules in accordance with this view.'; the finding describes only the change in the reviewer's copy. Source line: פרט למשאיל כליו לאחרים"
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Two baraitot; two tannaim; 'Answer two: both are the Rabbis, with a residence or without';) and do not contain the quoted words 'Answer three: both are the Rabbis'; the finding describes only the change in the reviewer's copy. Source line: ואיבעית אימא הא והא רבנן"
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (null) and do not contain the quoted words 'The halacha follows this conclusion'; the finding describes only the change in the reviewer's copy. Source line: הא והא דלית בה בית דירה"
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (rashi[10].en: 'the curve begins and its width diminishes,'; rashi[17].en: 'is considered p) and do not contain the quoted words \"is considered packed, and there is no aspect here of the name 'an opening\"; the finding describes only the change in the reviewer's copy. Source line: שיתחיל העיגול ותתמעט רחבה"
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (rashi[16].en: 'nothing' - for anything less than three in height, the earth'; rashi[39].en) and do not contain the quoted words \"'of cities' [the catchword: the first word of the next amud's Rashi, printed at \"; the finding describes only the change in the reviewer's copy. Source line: דכל פחות מג' גובה ארעא"
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (that it is obligated; for even if all is closed from ten) and do not contain the quoted words 'that it is exempt'; the finding describes only the change in the reviewer's copy. Source line: שחייבת שאפי' שהכל סתום"
+     }
+    },
+    "mc1-11b-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (that unspecified ones are exempt according to everyone) and do not contain the quoted words \"against Rav Yehuda's view on 11a that unspecified ones are liable according to e\"; the finding describes only the change in the reviewer's copy. Source line: תיובתא תני רב"
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Delete the sentence.) and do not contain the quoted words 'This is the source of the general rule that a doubt is always treated stringentl'; the finding describes only the change in the reviewer's copy. Source line: ועל כרחך סתמא תנאי היא"
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (lists six exempt gates but names seven) and do not contain the quoted words 'Rav Shmuel bar Yehuda lists six liable gates but names seven'; the finding describes only the change in the reviewer's copy. Source line: ששה שערים פטורין מן המזוזה"
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (null) and do not contain the quoted words 'The halacha follows this conclusion'; the finding describes only the change in the reviewer's copy. Source line: חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara (speaker not named)) and do not contain the quoted words 'Rav Shmuel bar Yehuda'; the finding describes only the change in the reviewer's copy. Source line: א\"ל שער המדי תנאי היא"
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (and perforce, the unspecified case [of these storehouses] is a Tannaitic dispute. 'and the) and do not contain the quoted words \"of the hollow, in the proper manner, like this. 'Rabbi Meir holds' -\"; the finding describes only the change in the reviewer's copy. Source line: ועל כרחך סתמא תנאי היא"
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (of the hollow, in the proper manner, like this. 'Rabbi Meir holds' -) and do not contain the quoted words 'and perforce, the unspecified case [of these storehouses] is a Tannaitic dispute'; the finding describes only the change in the reviewer's copy. Source line: לחלל כמשפט כזה"
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (exempt. For there is no gate without a width of four) and do not contain the quoted words \"is considered packed, and there is no aspect here of the name 'an opening\"; the finding describes only the change in the reviewer's copy. Source line: פוטרין. שאין שער בלא"
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (is considered packed, and there is no aspect here of the name 'an opening') and do not contain the quoted words \"exempt' - for there is no gate without a width of four handbreadths,\"; the finding describes only the change in the reviewer's copy. Source line: סמיכתא היא ואין כאן צד שם פתח"
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (is implied as obligated) and do not contain the quoted words 'is implied as exempt'; the finding describes only the change in the reviewer's copy. Source line: חייב משמע"
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (with a baraita) and do not contain the quoted words 'with a Mishnah that excludes synagogues and study halls'; the finding describes only the change in the reviewer's copy. Source line: והתניא יכול יהיו"
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (receives two complete answers, and a third that breaks off) and do not contain the quoted words 'receives three complete answers, and a third that breaks off'; the finding describes only the change in the reviewer's copy. Source line: ואיבעית אימא הא והא"
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Answer two) and do not contain the quoted words 'Answer three: both are the Rabbis, with a residence or without'; the finding describes only the change in the reviewer's copy. Source line: הא והא רבנן"
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (to two tannaim) and do not contain the quoted words 'Answer one assigns the baraitot to three tannaim'; the finding describes only the change in the reviewer's copy. Source line: הא ר\"מ הא רבנן"
+     }
+    },
+    "mc1-11b-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (exempt' - for there is no gate (entry 6 ends 'and the Sages')) and do not contain the quoted words \"obligated' - for there is no gate\"; the finding describes only the change in the reviewer's copy. Source line: וחכמים פוטרין"
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (rashi[21].en: 'from four, and it is not ten high in all, and it is'; rashi[26].en: 'to the) and do not contain the quoted words 'to the measure of below; for the wall does not go on,'; the finding describes only the change in the reviewer's copy. Source line: ואינה גבוהה"
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix ('is implied as obligated') and do not contain the quoted words 'is implied as exempt'; the finding describes only the change in the reviewer's copy. Source line: חייב משמע"
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rashi: perforce the unspecified case is a tannaitic dispute.) and do not contain the quoted words 'The Gemara states: perforce the unspecified case is a tannaitic dispute.'; the finding describes only the change in the reviewer's copy. Source line: ועל כרחך סתמא תנאי היא"
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Gemara) and do not contain the quoted words 'Baraita'; the finding describes only the change in the reviewer's copy. Source line: תיובתא תני"
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (against Rav Yehuda's view on 11a that unspecified ones are exempt according to everyone) and do not contain the quoted words \"against Rav Yehuda's view on 11a that unspecified ones are obligated according t\"; the finding describes only the change in the reviewer's copy. Source line: תיובתא תני"
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Replace 'four at its foot / four at the foot / less than four at its foot / under four at ) and do not contain the quoted words 'four at its foot'; the finding describes only the change in the reviewer's copy. Source line: ברגלה ג'"
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Baraita (cited by the reply to Rava)) and do not contain the quoted words 'Abaye'; the finding describes only the change in the reviewer's copy. Source line: דתניא כיפה"
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Delete the sentence.) and do not contain the quoted words 'The Rambam rules in accordance with this view.'; the finding describes only the change in the reviewer's copy. Source line: הא והא דלית"
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (null) and do not contain the quoted words 'The halacha follows this conclusion: On this amud the contradiction between the '; the finding describes only the change in the reviewer's copy. Source line: ואי בעית אימא"
+     }
+    },
+    "mc1-11b-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1] says 'Rav Shmuel bar Yehuda taught before Rava' (תני רב שמואל בר יהודה קמיה דרבא) and R. Meir appears only in the dome dispute, correctly; the swap exists only in the reviewer's copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rav Shmuel bar Yehuda) and do not contain the quoted words 'R. Meir'; the finding describes only the change in the reviewer's copy. Source line: תני רב שמואל בר יהודה קמיה"
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean fields attribute the dome obligation to R. Meir (ר\"מ מחייב במזוזה) and the six-gates list to Rav Shmuel bar Yehuda; no exchange of the two sages is in the clean text."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Rav Shmuel bar Yehuda (unnamed in the Hebrew)) and do not contain the quoted words 'Abaye'; the finding describes only the change in the reviewer's copy. Source line: א\"ל שער המדי תנאי היא"
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (even R. Meir agrees) and do not contain the quoted words 'even Rav Shmuel bar Yehuda agrees'; the finding describes only the change in the reviewer's copy. Source line: ואפי' ר\"מ מודה"
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (exempt') and do not contain the quoted words \"obligated'\"; the finding describes only the change in the reviewer's copy. Source line: וחכמים פוטרין"
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Swap the two English lines back) and do not contain the quoted words 'to the measure of below; for the wall does not go on,'; the finding describes only the change in the reviewer's copy. Source line: שחייבת שאפי' שהכל סתום"
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (Swap the two English lines back) and do not contain the quoted words 'it rose ten high its width diminished from four; and there is'; the finding describes only the change in the reviewer's copy. Source line: קודם שנתמעט רחבה"
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (null) and do not contain the quoted words 'The halacha follows this conclusion'; the finding describes only the change in the reviewer's copy. Source line: פשיטא מהו דתימא"
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (the verse says house) and do not contain the quoted words 'the Mishnah says house'; the finding describes only the change in the reviewer's copy. Source line: ת\"ל בית מה"
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (delete the sentence) and do not contain the quoted words 'The Rambam rules in accordance with this view.'; the finding describes only the change in the reviewer's copy. Source line: מה בית שהוא חול"
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (a synagogue becomes impure with plagues) and do not contain the quoted words 'a synagogue becomes pure with plagues'; the finding describes only the change in the reviewer's copy. Source line: בית הכנסת ובית השותפין ובית האשה מטמאין בנגעים"
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean packet field(s) at the cited path(s) already read as the finding's own fix (three houses) and do not contain the quoted words 'four houses'; the finding describes only the change in the reviewer's copy. Source line: בית הכנסת ובית האשה ובית השותפין"
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a0d6447ee3cce4435",
+   "rulings": {
+    "mc1-11b-c5": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 step-01 speaker is Rav Shmuel bar Yehuda who taught before Rava and step-02 is Rava, matching 'תני רב שמואל בר יהודה קמיה דרבא'; the exchange of speakers exists only in the reviewer's planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 shortSummary, labels, ahaMoment and visualizableElements all say three houses, matching 'בית הכנסת ובית האשה ובית השותפין'; no 'four houses' in the clean page."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 takeaway ends 'this amud leaves it undecided' and has no doubt/stringency sentence; it matches 'ר\"מ סבר חוקקין להשלים ורבנן סברי אין חוקקין להשלים'. Added sentence is planted only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s04 finalRuling is null, correct for a cut-off topic ending 'הא והא דלית בה בית דירה'; the filled ruling is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 shortSummary says 'The Gemara then says: a refutation (teyuvta). Rashi explains: perforce...', crediting Rashi's 'ועל כרחך סתמא תנאי היא' correctly."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s01 prerequisiteKnowledge[0] says 'exempt from mezuza according to everyone', matching 'ולרב יהודה סתמא דברי הכל פטור'; 'liable' is planted only."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=7 English reads 'exempt' - for there is no gate...', matching 'פוטרין. שאין שער'; 'obligated' exists only in the planted copy."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=2 English is 'a passageway. marpeset - alrod...', matching 'קפנדריא: מרפסת. אלרו\"ד'; the swap with n=22 is planted only."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=22 English is 'nothing. and there is three at its foot - in a width', matching 'כלום היא: ויש ברגלה ג'. ברוחב'; swap is planted only."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=20 English is 'three at its foot - before its width diminished', matching 'ברגלה ג'. קודם שנתמעט רחבה'; swap is planted only."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=35 English is 'as one comes into the house, and not from the right of one going out', matching 'בבואו לבית ולא מימין לצאתו'; swap is planted only."
+     }
+    },
+    "mc1-11b-c6": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=10 English 'the curve begins and its width diminishes' matches 'שיתחיל העיגול ותתמעט רחבה'; swap with n=21 is planted only."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=21 English 'from four, and it is not ten high in all, and it is' matches 'ואינה גבוהה יו\"ד'; swap with n=10 is planted only."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=17 English 'is considered packed, and there is no aspect here of the name an opening' matches 'סמיכתא היא ואין כאן'; swap is planted only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=24 English 'it rose ten high its width diminished from four; and there is' matches 'נתמעט רחבה מד''; swap is planted only."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=11 English is 'that it is obligated; for even if all is closed from ten', matching 'שחייבת שאפי' שהכל'; 'exempt' is planted only."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 argumentFlow[4] speaker is Abaye, matching 'אמר אביי דכ\"ע'; Rav Shmuel bar Yehuda there is planted only."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 misconception correction says 'Rashi: even R. Meir agrees', matching 'ואפי' ר\"מ מודה'; 'disagrees' is planted only."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 quizSeeds[0].answer says 'whoever desires life is implied to be obligated', matching 'כל החפץ בחיים חייב משמע'; 'exempt' is planted only."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 fields all say three houses, matching 'בית הכנסת ובית האשה ובית השותפין'; 'four houses' does not occur in the clean page."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is null; the filled 'halacha follows' ruling over 'בית הכנסת ובית השותפין ובית האשה' is planted only."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s04 display.whats has no Rambam sentence (it ends 'הא והא דלית בה בית דירה', catchword והא); the sentence is planted only."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 shortSummary credits 'perforce the unspecified case is a tannaitic dispute' to Rashi ('ועל כרחך סתמא תנאי היא'), the Gemara saying only 'תיובתא'."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a1f49d01690e40005",
+   "rulings": {
+    "mc1-11b-d1": {
+     "F3": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The takeaway's last sentence about the Kohen Gadol's chamber needing a special decree rests on 11a ('לשכת פרהדרין', the Parhedrin chamber); 11b lines 1-10 only say 'יצאו אלו שהן קודש'. A claim resting on another amud outside a background-only prerequisite item, P9, so S2.",
+      "stillOnFinalPage": false
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The page shows R. Meir's 'חוקקין להשלים' only in the dome case (l21 'רבי מאיר סבר: חוקקין להשלים. ורבנן סברי: אין חוקקין להשלים'). The hint 'appears in multiple halakhic contexts', the notes 'consistent principle across multiple contexts' and prerequisite 'R. Meir's general approach' turn a single case into a general rule, S2.",
+      "stillOnFinalPage": false
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The reply is only 'שער המדי תנאי היא' (l15). 'All other exempt gate types are agreed upon' and 'only type that is a tannaitic dispute' are not on the page, and the same storehouses 'בית התבן ובית הבקר ובית העצים ובית האוצרות' are shown as disputed on 11a. An added claim stated as the answer, S2.",
+      "stillOnFinalPage": false
+     },
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Hebrew says only 'הא - דְּאִית בַּהּ בֵּית דִּירָה, הָא - דְּלֵית בַּהּ בֵּית דִּירָה' (l40) with no reason. The quiz answer and step-03 ('the caretaker = the specific personal owner') supply an invented reason as the answer, in the Gemara's voice, and the l38 baraita on the attendant is about mezuza, not tzaraat. Added reason, S2.",
+      "stillOnFinalPage": false
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Quoted words 'תיובתא' (line 10, ends segment l07), 'ורבנן סברי' (line 24, ends l21) and 'פרט למשאיל כליו' (line 36, ends l33) stand on lines that the next segment (l10, l24, l36) begins; Vilna lines are right but the segment named is the later one. P2, S3."
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Vilna line list gives line 42 as 'והא' alone (catchword) after 'ואי בעית אימא הא והא דלית בה בית דירה' on 41, yet l41b is placed at line 41 and the link cites 41. A layout placement flag for the owner, matching P1; the link follows the owner layout, so not S2."
+     }
+    },
+    "mc1-11b-d2": {
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The words 'תיובתא', 'ורבנן סברי אין חוקקין להשלים' and 'פרט למשאיל כליו לאחרים' end segments l07, l21, l33 on shared lines 10, 24, 36, while the links name l10, l24, l36 with the right Vilna line. P2, S3."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Step-02 says 'R. Meir's general tendency to include communal structures' as the Gemara's resolution, but the Hebrew has only 'לא קשיא: הא - רבי מאיר, הא - רבנן. דתניא: בית הכנסת שיש בה בית דירה לחזן הכנסת...' with no such tendency. An added reason put in the Gemara's mouth, P5, S2.",
+      "stillOnFinalPage": false
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rashi 39 is the catchword 'דכרכים' linked to l41b, so the app shows it. English 'anticipating 12a's opening comment' is true of any catchword and states no continuation, but it is an unbracketed clarification beyond the Hebrew, P7 S3."
+     }
+    },
+    "mc1-11b-c6": {
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Quoted 'ובא אשר לו הבית' is in segment l31 ('מַהוּ דְּתֵימָא: ״וּבָא אֲשֶׁר לוֹ הַבַּיִת״') whose last words stand on line 33, shared with the start of l33 ('ואימא הכי נמי'). The link names l31 with line 33; P2 (7b ruling), S3."
+     }
+    }
+   }
+  }
+ ]
+}

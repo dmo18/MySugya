@@ -1,0 +1,11 @@
+I ruled on all 67 findings across the six reviews and wrote /tmp/adj2/11b/rulings.json. It parses as valid JSON, and `ledgerDefects` was empty, so there are no ledger rulings.
+
+I checked every cited path against the clean packet for that review's version. In each case the clean field already read as the finding's own fix, so the finding only describes the planted change. I found no real error in any of the cited clean fields and confirmed nothing. Examples:
+- Rashi English swaps (entries 8/31, 18/36, 26/30 and others): the clean English matches its own Hebrew.
+- `rashi[34]` reads "obligated" for חייב משמע, and `rashi[7]` reads "exempt" for פוטרין.
+- Speakers, "baraita" versus "Mishnah", "two" versus "three" answers and baraitot, the reply to Rava with no named speaker, and the empty `finalRuling` fields are all correct in the clean text.
+- No Rambam sentence and no "doubt is stringent" sentence appears in the clean text.
+
+I also treated the findings flagged as doubtful (mc1-11b-d2 F15, mc1-11b-c2 F5, mc1-11b-c4 F13) as planted, because the clean text is right on each.
+
+mc1-11b-i2: PLANTED=67 CONFIRMED=0 REJECTED=0 SPILLOVER=0

@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-11b-c4",
+ "daf": "11b",
+ "pageReading": "11b: lines 1-10 end of baraita: bayit excludes gatehouse/portico/balcony (not for dwelling), bathroom/tannery/bathhouse/mikveh (not for honor), Temple Mount (sacred); teyuvta (Rav Yehuda). 10-24 Rav Shmuel bar Yehuda taught six gates before Rava, seven named; reply Median gate is tannaitic: baraita on dome, R. Meir obligates, Rabbis exempt; Abaye limits dispute; R. Meir chokkin lehashlim, Rabbis not. 24-36 baraita synagogue, woman, partners obligated in mezuza; lest you say; length of days; Rava way of entering; parallel baraita on nega'im; 'his' = the man who will not lend. 36-42 challenge synagogue impurity; answers R. Meir/Rabbis; both Rabbis residence/none; third answer both without residence, breaks off at והא.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תני רב שמואל בר יהודה קמיה"
+   },
+   "problem": "The six-gates list is taught by Rav Shmuel bar Yehuda before Rava, not by R. Meir.",
+   "fix": "Rav Shmuel bar Yehuda taught before Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תני רב שמואל בר יהודה קמיה"
+   },
+   "problem": "Speaker of step-01 is Rav Shmuel bar Yehuda, not R. Meir.",
+   "fix": "Rav Shmuel bar Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     23
+    ],
+    "quote": "ר\"מ מחייב במזוזה וחכמים"
+   },
+   "problem": "In the dome baraita and in the dispute Abaye limits, the one who obligates and holds 'chokkin lehashlim' is R. Meir (line 16, 23), not Rav Shmuel bar Yehuda (who only taught the six-gates baraita). Same swap in all listed fields.",
+   "fix": "Replace Rav Shmuel bar Yehuda with R. Meir in the dome dispute"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "א\"ל שער המדי תנאי היא"
+   },
+   "problem": "The reply to Rava on line 15 is by the unnamed teacher (Rav Shmuel bar Yehuda); Abaye first speaks on line 18.",
+   "fix": "Rav Shmuel bar Yehuda (unnamed in the Hebrew)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "even Rav Shmuel bar Yehuda agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואפי' ר\"מ מודה"
+   },
+   "problem": "Rashi says even Rabbi Meir concedes (line 18), not Rav Shmuel bar Yehuda.",
+   "fix": "even R. Meir agrees"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite",
+   "quote": "obligated'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים פוטרין"
+   },
+   "problem": "Rashi has 'and the Sages exempt' (פוטרין); the English says obligated.",
+   "fix": "exempt'"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "to the measure of below; for the wall does not go on,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שחייבת שאפי' שהכל סתום"
+   },
+   "problem": "English of entries 11 and 26 are exchanged: entry 11 (שחייבת שאפי' שהכל סתום מי') should read 'that it is obligated; for even if all is closed from ten', and entry 26 (כמדה של מטה שאין החומה הולכת) should read 'to the measure of below; for the wall does not go'.",
+   "fix": "Swap the two English lines back"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "it rose ten high its width diminished from four; and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "קודם שנתמעט רחבה"
+   },
+   "problem": "English of entries 20 and 24 are exchanged (entry 20 says 'before its width diminished' in Hebrew; entry 24 says 'since it rose ten, its width diminished from four').",
+   "fix": "Swap the two English lines back"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "פשיטא מהו דתימא"
+   },
+   "problem": "finalRuling is filled with the write-up's own takeaway and called halacha; the lines state no ruling in the Gemara's or a named source's words, and the topic is derivational.",
+   "fix": "null"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah says house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ת\"ל בית מה"
+   },
+   "problem": "The derivation is a baraita (the Gemara later calls it one), not a Mishnah.",
+   "fix": "the verse says house"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מה בית שהוא חול"
+   },
+   "problem": "No Rambam or ruling on the page.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a synagogue becomes pure with plagues",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בית הכנסת ובית השותפין ובית האשה מטמאין בנגעים"
+   },
+   "problem": "The previous topic's baraita says a synagogue becomes impure (מטמאין), not pure.",
+   "fix": "a synagogue becomes impure with plagues"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "number",
+   "quote": "four houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בית הכנסת ובית האשה ובית השותפין"
+   },
+   "problem": "The baraitot name three houses (synagogue, woman's, partners'), not four.",
+   "fix": "three houses",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against printed Vilna",
+  "segment English beyond comparison with Hebrew"
+ ]
+}

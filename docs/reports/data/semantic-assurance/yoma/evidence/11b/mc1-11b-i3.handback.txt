@@ -1,0 +1,18 @@
+I ruled all 23 findings in /tmp/adj3/11b/to-rule.json and wrote /tmp/adj3/11b/rulings.json. Each ruling has a reason of at least 20 characters that quotes the Hebrew.
+
+Every finding describes an error that exists only in the reviewer's planted copy. I checked each against the clean packet-final.json, reading the whole clean field and not only the quoted words. No clean field has the error or any other error the finding describes, so nothing is CONFIRMED.
+
+- **mc1-11b-c5 (11 findings):**
+  - **Write-up:** The clean sugyot[1] has Rav Shmuel bar Yehuda teaching before Rava, with Rava objecting. The clean text says "three houses" in sugyot[2]. The clean sugyot[1] takeaway has no general-rule sentence. The clean finalRuling for sugyot[3] is null. The clean sugyot[0] summary credits the unspecified-case line to Rashi. The clean prerequisiteKnowledge says "exempt".
+  - **Rashi helper English:** The clean Rashi English for n=7, 2, 22, 20 and 35 matches each printed line.
+- **mc1-11b-c6 (12 findings):**
+  - **Rashi helper English:** Clean n=10, 21, 17, 24 and 11 match their lines. n=11 says "obligated".
+  - **Write-up:** The clean argumentFlow[4] speaker is Abaye. The clean misconception says "even R. Meir agrees". The clean quizSeeds answer says "obligated". The clean text says three houses. The clean finalRuling for sugyot[2] is null. The clean sugyot[3] display.whats has no Rambam sentence. The clean sugyot[0] summary credits the line to Rashi.
+
+Rashi paths were checked by the entry number n shown in the packet (for example "rashi[7]" is the entry with n=7).
+
+I ruled PLANTED with the reviewer's severity on every finding, so none needs an ownerLayer flag.
+
+Verdicts: PLANTED=23, CONFIRMED=0, REJECTED=0, SPILLOVER=0.
+
+mc1-11b-i3: PLANTED=23 CONFIRMED=0 REJECTED=0 SPILLOVER=0
