@@ -424,6 +424,12 @@ or by `measured_cert.py history-check` on every pull request.
   against its stored packet. A waiver authorization counts only on a
   manifest the pull request itself wrote.
 
+- **Sixth red-team, same day.** Review ids must be `mc1-<daf>-<letters><digits>`
+  (no path characters), a reviewer with more than five S1/S2 findings
+  rejected (by the independent adjudicator) is not a clean review, and the
+  ledger's previous-amud flag is honoured only on background and
+  related-topic fields.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review
@@ -439,7 +445,12 @@ that forged version stays in the committed history, where an outside
 auditor can compare it with the final page. Planted errors land only in the write-up and
 the Rashi helper English; Rashi placement, source links and line ranges are
 covered by the claim ledger and the structure gates, not by the
-planted-error test.
+planted-error test. A lead who does not read can also fill a claim ledger
+by script (each quote is checked to be on its cited line, not to support the
+claim), and a real error in the same sentence as a plant can still be ruled
+PLANTED by the lead alone when the reviewer quotes only the planted words.
+These are the same class as "no check proves a review took place": they are
+answered by outside audits, not by the code.
 
 ## What this standard does not do
 

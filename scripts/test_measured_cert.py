@@ -875,6 +875,21 @@ def test_v12_redteam() -> None:
             mc._dump({"reviewId": "mc1-2a-c2", "Findings": fdoc["findings"]}, str(ev / "mc1-2a-c2.findings.json"))
             check(any("findings list" in x for x in mc.build_record("demo", "2a", meta)[1]), "a misspelled findings key is refused, not read as clean")
 
+            # sixth red-team, 2026-12-17
+            meta = evidence_v12(root)
+            m = copy.deepcopy(meta)
+            m["reviews"][0]["reviewId"] = "../../ledgers/mc1-2a-c1"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] != "MEASURED", "a review id with a path in it is refused")
+            spray = [{"id": f"N{i}", "severity": "S2", "paths": ["summary"], "quote": "s", "problem": "guessed"} for i in range(6)]
+            meta = evidence_v12(root, extra={"mc1-2a-c2": spray},
+                                rulings={"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}})
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}}}]}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK} spray", encoding="utf-8")
+            rec, probs = mc.build_record("demo", "2a", meta)
+            check(probs == [] and st(rec)[0] == "INCOMPLETE", "a reviewer with more than five rejected S1/S2 findings is not a clean review")
+
             for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
                 check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
             check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")

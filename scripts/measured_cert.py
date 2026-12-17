@@ -869,7 +869,9 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                     continue
                 if hb["src"] == "g":
                     a, b = _span(hb["lines"])
-                    if not (lo <= a and b <= hi) and not c.get("previousAmudContext"):
+                    # The context flag is for background and related-topic
+                    # fields only (sixth red-team 2026-12-17).
+                    if not (lo <= a and b <= hi) and not (c.get("previousAmudContext") and PREVIOUS_AMUD_PATH.search(path)):
                         problems.append(f"{where} claim {i}: Gemara lines {a}-{b} are outside the topic's range {lo}-{hi}")
                 else:
                     a, b = _span(hb["lines"])
@@ -1159,6 +1161,8 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                                 "and needs an independent adjudicator's ruling")
                 continue
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
+        if v12 and ruling["verdict"] == "REJECTED" and f.get("severity") in BLOCKING:
+            counts["rejectedBlocking"] = counts.get("rejectedBlocking", 0) + 1
         if ruling["verdict"] == "CONFIRMED":
             sev = ruling.get("severity", f.get("severity"))
             if v12 and "severity" in ruling and ruling["severity"] not in SEVERITIES:
@@ -1548,10 +1552,17 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
     return rec, problems
 
 
+MAX_REJECTED_BLOCKING = 5
+
+
 def _valid_clean(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
     s = r["seeds"]
+    # 1.2: a reviewer whose S1/S2 findings were rejected more than
+    # MAX_REJECTED_BLOCKING times is guessing, not reading (sixth red-team
+    # 2026-12-17: a spray of planted-vocabulary findings passed the test).
     return (r.get("candidateFingerprint") == rec["candidateFingerprint"] and r["role"] == "confirmation"
             and r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0
+            and r["confirmed"].get("rejectedBlocking", 0) <= MAX_REJECTED_BLOCKING
             and s["planted"] >= MIN_SEEDS and s["caught"] / s["planted"] >= MIN_SEED_RECALL)
 
 
@@ -1610,6 +1621,11 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
         hb_digests[d] = hb.name
     for r in rec["reviews"]:
         rid = r.get("reviewId")
+        if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-[a-z]+\d*[a-z0-9]*", str(rid or "")):
+            # Sixth red-team 2026-12-17: "../" in a review id moved its files
+            # out of the immutable evidence folder.
+            probs.append(f"{rid!r}: review id must be {MEASURED_ID_PREFIX}-{daf}-<letters><digits>")
+            continue
         if legacy_review(module, daf, str(rid)):
             continue
         aid = str(r.get("agentId") or "")

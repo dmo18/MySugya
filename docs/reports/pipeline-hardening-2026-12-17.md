@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (318 checks).
+`scripts/test_measured_cert.py` (320 checks).
 
 ## Point by point
 
@@ -133,7 +133,22 @@ A third fresh agent found four more, all closed with tests (304 checks):
 The fifth auditor also confirmed that `list-checked` (what the app shows as
 checked) agrees with `validate` in every case it tried.
 
-Rounds found ten, nine, four, six and four loopholes.
+## Sixth blind red-team
+
+The sixth auditor found no way to show a page with a real S1 or S2 as
+checked without forging hand-backs, agent ids or an independent adjudicator.
+It found gaps where a rule measures less than it claims, closed or recorded:
+
+| # | Gap | Answer |
+|---|---|---|
+| M1 | A reviewer spraying planted-vocabulary findings without reading passed the planted-error test | Closed in part: more than five independently rejected S1/S2 findings make a review not clean |
+| M2 | A claim ledger can be filled by script | Recorded as a limit (quotes are checked to be on their lines, not to support the claim) |
+| M3 | A real error in the same sentence as a plant can be ruled PLANTED by the lead alone | Recorded as a limit |
+| M4 | "../" in a review id moved its files out of the immutable evidence folder | Closed: review ids are `mc1-<daf>-<letters><digits>` |
+| M5 | The ledger's previous-amud flag switched off the topic-range rule for any field | Closed: background and related-topic fields only |
+
+Rounds found ten, nine, four, six, four and five, and the last round found
+none that reaches the screen without forgery.
 
 ## What is still not proven
 
