@@ -1,0 +1,140 @@
+{
+  "reviewId": "mc1-15b-c3",
+  "daf": "15b",
+  "pageReading": "Lines 1-2: end of Rabba bar Sheila's answer begun on 15a: tohoro is the body of the altar itself, verse 'like the very sky for latohar' (Exodus 24:10). Lines 2-5: the Gemara asks why the olah-style placing precedes the chatat-style one; answer: since it is an olah it comes first. Lines 5-9: why northeast and southwest, not southeast and northwest; answer (amri): an olah requires a base and the southeast corner had none. Lines 9-14: why northeast before southwest; answer: since the Master said all turns are only to the right, toward the east, he meets that one first (Rashi: up the ramp on the south, turn right, southeast has no base, go on to northeast). Lines 14-19: Gemara asks how we know the olah takes the chatat procedure and not the chatat (of Rosh Chodesh, Rashi) the olah procedure; answer from 'al olat hatamid yeaseh venisko': cast a chatat matter upon the olah. Lines 19-25: mishna there (Tamid, Rashi): the memuneh says bring a lamb from the Chamber of the Lambs; it was in the northwest corner; four chambers there: lambs, seals, beit hamoked, showbread. Lines 26-30: contradiction raised from a source: four chambers of the beit hamoked, small rooms opening onto a hall, two in sacred and two in non-sacred ground, tops of stakes dividing; southwest was the chamber of the sacrificial lambs. Line 31: catchword 'deromit'; the list and the contradiction are left open on this amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.title", "sugyot[1].display.whats", "sugyot[1].display.hint"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "four",
+      "hebrew": {"src": "g", "lines": [9, 10], "quote": "מאי שנא דיהיב ברישא מזרחית"},
+      "problem": "The Gemara asks three questions on lines 2, 5 and 9 (each opening with 'mai shna') and gives three answers; the title, whats and hint say four.",
+      "fix": "Three questions on the order of sprinkling, three answers; 'The Gemara asks three questions'; 'each of the three questions'."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [4], "quote": "כיון דעולה היא"},
+      "problem": "The topic is purely analytical (reasons for an order of sprinkling); no ruling is stated in the lines, and the write-up presents its own takeaway as halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment", "sugyot[3].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [18, 19], "quote": "מידי דחטאת שדי אעולה"},
+      "problem": "Nothing on the page speaks of doubts or stringency; the verse reading only puts a chatat matter on the olah, and the chambers contradiction says nothing of any rule about doubts.",
+      "fix": "Delete the sentence in both fields."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.learningBlocker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "As The Gemara states it, the word here names a spot on the altar's top that has been cleared and uncovered.",
+      "hebrew": {"src": "r", "lines": [1, 3], "quote": "על גגו"},
+      "problem": "The Gemara says only 'agufei demizbe'ach'; the top of the altar cleared and uncovered is Rashi's explanation (entries 1 to 3: 'al gago', 'mekom hagiluy').",
+      "fix": "On Rashi's reading, the word here names a spot on the altar's top that has been cleared and uncovered."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].glossary[0].en"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "the word in the Mishnah 'like the very sky for latohar'",
+      "hebrew": {"src": "g", "lines": [1], "quote": "דכתיב וכעצם השמים"},
+      "problem": "'Like the very sky for latohar' is a verse (dikhtiv, Exodus 24:10), not a Mishnah.",
+      "fix": "the word in the verse 'like the very sky for latohar'"
+    },
+    {
+      "id": "F6",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en", "rashi[44].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+      "quote": "below, he begins circling from the south, which is the face of the altar, like the entrance",
+      "hebrew": {"src": "r", "lines": [15, 44], "quote": "ואמרינן בזבחים"},
+      "problem": "The English of entries 15 and 44 is exchanged. Entry 15 reads 'and we say in Zevachim (53b): because ... not'; entry 44 reads 'below, he begins circling from the south, which is the face of the altar, like the entrance'.",
+      "fix": "rashi[15].en: 'and we say in Zevachim (53b): because ... not'; rashi[44].en: 'below, he begins circling from the south, which is the face of the altar, like the entrance'."
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+      "quote": "'by way of the right' and nothing more. 'In the first corner",
+      "hebrew": {"src": "r", "lines": [16, 33], "quote": "היתה אמה היסוד של כל המזרח"},
+      "problem": "The English of entries 16 and 33 is exchanged. Entry 16 says the cubit of the base along the whole east; entry 33 says 'only by way of the right and nothing more. In the first...'.",
+      "fix": "rashi[16].en: 'was the cubit of the base along the whole east'; rashi[33].en: ''by way of the right' and nothing more. 'In the first corner'."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[20].en", "rashi[55].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+      "quote": "in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner",
+      "hebrew": {"src": "r", "lines": [20, 55], "quote": "בלשכת הטלאים: והלא"},
+      "problem": "The English of entries 20 and 55 is exchanged. Entry 20 is 'base for it. Since the master said, etc.'; entry 55 is 'in the chamber of the lambs. But was it not - like saying but it is in such a place. At the corner'.",
+      "fix": "rashi[20].en: 'base for it. 'Since the master said, etc.' -'; rashi[55].en: 'in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner'."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreTension"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S2 misleading number",
+      "quote": "The link between the three offerings",
+      "hebrew": {"src": "g", "lines": [14, 15], "quote": "דבעולה הוא דקאמר"},
+      "problem": "The question concerns two offerings, the olah and the chatat; there is no third offering in this topic.",
+      "fix": "The link between the two offerings"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P3 bottom line (analytical topic)",
+      "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+      "problem": "This is an exegetical reading, not a halachic ruling; P3 says finalRuling should be empty when the topic is purely analytical.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[5].text"],
+      "severity": "S3",
+      "rule": "P5 entailed inference",
+      "quote": "that is, the first corner with a base",
+      "problem": "The Gemara says only 'berisha behahu paga'; 'with a base' is Rashi's explanation, given as a gloss right after the quotation.",
+      "fix": "that is, on Rashi's reading, the first corner with a base"
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[3].display.oneLine"],
+      "severity": "S3",
+      "rule": "layer attribution wording",
+      "quote": "the mishna in Tamid",
+      "problem": "The Gemara says only 'tenan hatam'; the identification as Tamid is Rashi's (entry 47), credited elsewhere in the topic but not here.",
+      "fix": "the mishna there (in Tamid, Rashi)"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 66, "segmentsChecked": 8},
+  "notChecked": ["Sefaria English in segments was read for agreement only; no edition comparison of the Hebrew letters."]
+}

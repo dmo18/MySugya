@@ -1,0 +1,23 @@
+mc1-15b-i5. Rulings are in /tmp/adj8/15b/rulings.json. They cover all 28 reviewer findings and all 8 ledger defects. I judged each against the clean packet-final.json.
+
+**Reviewer findings (28)**
+- 26 are REJECTED because they describe only a planted change. The clean page has the right text in each case:
+  - mc1-15b-c5 F1 to F7: the number "seven", empty `finalRuling` fields, "verse" instead of "Mishnah", and no added sentences.
+  - mc1-15b-c5 F9 to F14: the clean Rashi English matches its own Hebrew, so the swaps are not in the clean page.
+  - mc1-15b-c6 F1 to F13: "two", "Rashi explains", empty `finalRuling` fields, and the Rashi English entries 13, 66 (catchword), 17, 57, 34 and 55 all match their Hebrew.
+- 2 are CONFIRMED at S3 under P3: mc1-15b-c5 F8 and mc1-15b-c6 F14. The clean `sugyot[2].finalRuling` ("The Gemara's reading of the verse: cast a matter of the chatat upon the olah") fills an analytical derivation. P3 wants that field empty, but the text is named as the Gemara's own reading, so it stays S3.
+
+**Ledger defects (8)**
+- 5 are CONFIRMED at S3:
+  - The three "begun on 15a" claims (`yoma-15b-s01` `dafLevel.summary`, `display.oneLine`, `display.whats`) are an inference from the previous amud (P5).
+  - `yoma-15b-s02` `argumentFlow[step-06].text` carries the write-up's own gloss "the first corner with a base" inside a Gemara step (P5).
+  - `yoma-15b-s03` `finalRuling` has the same P3 problem as above.
+- 3 are REJECTED:
+  - `yoma-15b-s02` `display.whats` names R. Shimon IshHaMitzpa. The English shown for line 2 names him inside the topic's own range, and the write-up credits "the English shown".
+  - `yoma-15b-s04` `display.whats` and `glossary[0].en` name Middot. The English shown for line 26 says "tractate Middot", and the write-up attributes it to that English.
+
+No confirmed S1 or S2 stands on the clean page.
+
+Outside the items I was asked to rule on: `yoma-15b-s01` `argumentFlow[0].speaker` is "Rabba bar Sheila". The Hebrew of 15b does not name him. The name comes from the 15a context line "אמר רבה בר שילא לא ... אגופיה", which sits in `prerequisiteKnowledge`. I did not rule on it, but the lead may want to check it against P8 and P9.
+
+Counts: CONFIRMED 7, REJECTED 29, SPILLOVER 0.

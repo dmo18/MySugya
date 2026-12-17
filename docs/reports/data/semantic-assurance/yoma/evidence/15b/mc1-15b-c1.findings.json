@@ -1,0 +1,132 @@
+{
+  "reviewId": "mc1-15b-c1",
+  "daf": "15b",
+  "pageReading": "L1-2: end of Rabba bar Shila's answer begun on 15a: tohoro is on the body of the altar itself, as written 'like the very sky for latohar' (Rashi: its top, cleared of the morning incense). L2-5: Gemara asks why the olah-style placing comes before the chatat-style one in R. Shimon Ish HaMitzpah's order; answer: since it is an olah, it comes first. L5-9: why northeast and southwest, not southeast and northwest? Answer (amrei): an olah needs a yesod and the southeast corner had none (Rashi: Middot 3:1, Zevachim 53b, Binyamin's portion). L9-14: why northeast before southwest? Since the Master said all turns are only to the right toward the east, he meets that one first (Rashi: up the ramp on the south, turn right, southeast has no base, so on to the northeast). L14-19: how do we know the olah takes chatat procedure and not the New Moon chatat taking olah procedure? Verse 'al olat hatamid yeaseh venisko': cast a matter of the chatat upon the olah. L19-25: Mishnah in Tamid: the appointee said bring a lamb from the Chamber of the Lambs; the Chamber of the Lambs was in the northwest corner; four chambers there (lambs, seals, Beit HaMoked, showbread). L26-31: contradiction (Middot): four chambers of the Beit HaMoked like small rooms opening onto a hall, two in sacred and two in non-sacred ground, stakes dividing; the southwest was the chamber of sacrificial lambs; L31 'dromit' is the catchword, the list and the contradiction remain open at the foot of the amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "S1, Rashi English says something other than its Hebrew line (P7, wrong added content); English exchanged between two lines",
+      "quote": "'and he shall cast it' - since he places it below the [red] line -",
+      "hebrew": {"src": "r", "lines": [13], "quote": "אמה אחת כשהמערב כלה לדרום"},
+      "problem": "Rashi 13 says 'one cubit where the west ends toward the south', but its English is the gloss of entry 41 (vezarako, below the line); entry 41 (וזרקו דהא למטה מן החוט הוא נותן) carries entry 13's English 'one cubit at the point the west side ended toward the south'.",
+      "fix": "rashi[13].en: 'one cubit at the point the west side ended toward the south -'; rashi[41].en: ''and he shall cast it' - since he places it below the [red] line -'"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[24].en", "rashi[29].en"],
+      "severity": "S1",
+      "rule": "S1, Rashi English says something other than its Hebrew line; English exchanged between two lines",
+      "quote": "since all turns are by way of the right - for Rami",
+      "hebrew": {"src": "r", "lines": [24], "quote": "אבל בזבחים שייך למיתנייה דאיירי"},
+      "problem": "Rashi 24 says 'but in Zevachim it is fitting to teach it, since it deals', while its English is the content of entry 29 (דכל פינות דרך ימין הן דתני רמי); entry 29 carries entry 24's English 'but in Zevachim it applies, to teach it, since it deals'.",
+      "fix": "rashi[24].en: 'but in Zevachim it applies, to teach it, since it deals'; rashi[29].en: 'since all turns are by way of the right - for Rami'"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[34].en", "rashi[55].en"],
+      "severity": "S1",
+      "rule": "S1, Rashi English says something other than its Hebrew line; English exchanged between two lines",
+      "quote": "in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner",
+      "hebrew": {"src": "r", "lines": [34], "quote": "בההוא פגע. כשעלה בכבש ופונה"},
+      "problem": "Rashi 34 explains 'he encountered that one: when he goes up the ramp and turns', but its English is the gloss of entry 55 on the chamber of the lambs and 'vahalo'; entry 55 (בלשכת הטלאים: והלא) carries entry 34's English 'he encountered' - when he goes up the ramp and turns'.",
+      "fix": "rashi[34].en: ''he encountered' - when he goes up the ramp and turns'; rashi[55].en: 'in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner'"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "supports the word with the Mishnah 'like the very sky for latohar'",
+      "hebrew": {"src": "g", "lines": [1], "quote": "דכתיב וכעצם השמים"},
+      "problem": "'Like the very sky for latohar' is a verse (Exodus 24:10), introduced by dichtiv, not a Mishnah.",
+      "fix": "supports the word with the verse 'like the very sky for latohar'"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "אגופיה דמזבח"},
+      "problem": "Nothing on the page speaks of later practice; this is a definitional answer about the word tohoro.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [12, 13], "quote": "כל פינות שאתה"},
+      "problem": "The page explains the order of sprinkling; it says nothing about later generations' practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an analytical topic, ruling derived by the write-up",
+      "quote": "The halacha follows this conclusion: The Gemara locates the altar's tohoro on the body of the altar itself",
+      "hebrew": {"src": "g", "lines": [1], "quote": "אגופיה דמזבח"},
+      "problem": "The topic defines a word; the page states no halachic ruling, so finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an analytical topic, ruling derived by the write-up",
+      "quote": "The halacha follows this conclusion: Each part of this order of sprinkling has its own answer on the page",
+      "hebrew": {"src": "g", "lines": [2], "quote": "מאי שנא דיהיב"},
+      "problem": "The topic is a series of questions and explanations of an order; no ruling is stated as halacha on these lines.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited; P3 bottom line on an analytical topic",
+      "quote": "The Gemara's reading of the Mishnah: cast a matter of the chatat upon the olah.",
+      "hebrew": {"src": "g", "lines": [17], "quote": "דכתיב על עולת"},
+      "problem": "The Gemara reads a verse (Numbers 28:15, dichtiv), not a Mishnah; and the topic is an exegetical derivation with no stated ruling, so finalRuling should be empty.",
+      "fix": "Empty finalRuling (or, if kept, 'The Gemara's reading of the verse')."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreTension"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1 wrong number (proposed lower with doubt)",
+      "quote": "The link between the three offerings could run either way",
+      "hebrew": {"src": "g", "lines": [14, 16], "quote": "דבעולה הוא דקאמר"},
+      "problem": "The question concerns two offerings, the olah and the chatat; there is no third offering in this exchange.",
+      "fix": "The link between the two offerings could run either way"
+    },
+    {
+      "id": "F11",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-015b-l09].en"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P10 same-screen agreement, flagged for owner",
+      "quote": "Since the animal to be offered is slaughtered to the north of the altar, he <b>first</b> sprinkles blood at the corner that <b>he encounters</b> first.",
+      "hebrew": {"src": "r", "lines": [34, 35], "quote": "כשעלה בכבש ופונה"},
+      "problem": "The shown English explains the order from slaughter in the north, while Rashi (and the write-up) explain it from ascending the ramp on the south and turning right. Owner layer; flagged only.",
+      "fix": "Owner may consider aligning the bracketed explanation with Rashi's ramp account."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 66, "segmentsChecked": 8},
+  "notChecked": ["Hebrew letters against a printed Vilna scan (not in packet)", "Rashi's cited references (Zevachim 51a, 53b, Middot 3:1, Arachin 13a, Shekalim 7b) against those tractates, which are not in the packet", "conceptRefs value '1-2' on sugyot[0] looks malformed but its convention is not given in the packet"]
+}

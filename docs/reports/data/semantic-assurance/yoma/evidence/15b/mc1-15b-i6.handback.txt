@@ -1,0 +1,17 @@
+mc1-15b-i6. Rulings are in /tmp/adj9/15b/rulings.json.
+
+I ruled all 25 findings against the clean page in packet-final.json.
+
+**Confirmed (3, all S3):**
+- mc1-15b-c7 F14 and mc1-15b-c8 F10 (P3): sugyot[2].finalRuling is filled for a derivation topic in the clean page. The Gemara says "מאי קאמר רחמנא מידי דחטאת שדי אעולה" in so many words, so it is at most S3. The page doesn't clearly decide it, so I kept it at the reported severity.
+- mc1-15b-c7 F15 (P10): the shown Sefaria English of l09 says the animal "is slaughtered to the north of the altar". The Hebrew "ברישא בההוא פגע" doesn't say that, and Rashi reads it differently. I added ownerLayer: true, so this one is flag-only for the owner.
+
+**Rejected (22):** each describes a planted change that is not in the clean page. The reason in each ruling quotes the clean text and its Hebrew. The 22 are:
+- Rashi helper English swaps: the clean English matches its own Hebrew in every entry the reviewers named.
+  - mc1-15b-c7 F1 to F6: rashi 2, 33, 18, 23, 47, 50.
+  - mc1-15b-c8 F7 to F9: rashi 12/24, 19/35, 39/42.
+- Write-up changes that the clean page does not contain:
+  - mc1-15b-c7 F7 to F13.
+  - mc1-15b-c8 F1 to F6.
+
+Final count: CONFIRMED 3, REJECTED 22, SPILLOVER 0.

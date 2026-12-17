@@ -1,0 +1,777 @@
+{
+ "module": "yoma",
+ "daf": "15b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-15b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a7d025d1765bec807",
+   "rulings": {
+    "mc1-15b-c3": {
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean packet's learningBlocker reads 'As Rashi explains it, the word here names a spot on the altar's top', not 'As The Gemara states it'; the finding only describes a change not in the clean text. The Gemara's own words 'אגופיה דמזבח' are credited to Rashi's 'על גגו' correctly."
+     }
+    },
+    "mc1-15b-l2": {
+     "yoma-15b-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Line 1 'אגופיה דמזבח דכתיב וכעצם השמים לטהר' is only the tail of an answer; 'begun on 15a' is true background but only the previous amud shows it. The English shown opens 'Rather, tohoro means', which signals continuation, so it is framing, not a changed belief: S3."
+     },
+     "yoma-15b-s01|display.oneLine": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'The answer begun on 15a ends' states what only 15a shows; the amud itself shows only 'אגופיה דמזבח' as the answer's tail. Background is true and recorded in prerequisiteKnowledge, so a minor framing slip: S3."
+     },
+     "yoma-15b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'The end of an answer, begun on 15a' rests on the previous amud while the page shows only 'אגופיה דמזבח דכתיב וכעצם השמים לטהר'. It adds no wrong fact and the earlier question is not named in this field, so S3 and not S2."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "afcb750ecef093624",
+   "rulings": {
+    "mc1-15b-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean item says 'the incense ashes cleared away and the pure gold visible', matching 'וכעצם השמים לטהר'; 'impure' appears only in the plant."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].display.whats has no 'later generations' sentence; it only says the verse 'settles which offering receives the other's procedure' (על עולת התמיד יעשה)."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean hint says 'Which offering does the verse prove receives...', crediting the verse 'דכתיב על עולת התמיד'; no Mishnah appears."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment is 'The proof identifies not merely a procedure but its recipient: the chatat procedure is applied to the tamid-olah.' No Rambam sentence."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[3] says 'two floor plans', 'two different corners', 'two locations, two tractates', 'the two mishnayot' in every cited field; 'three' occurs nowhere, matching 'תנן התם' (northwest) versus 'ורמינהו' (southwest)."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean argumentFlow[2].speaker is 'Gemara', correct for 'ורמינהו ארבע לשכות'; 'Mishna' is only the plant."
+     },
+     "F9": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean v1 sugyot[1].finalRuling is the write-up's own summary 'The three specific follow-up questions ... are resolved within this passage', not a ruling the lines state (כיון דעולה היא היא קדמה is an answer inside an analytical sequence); P3 requires empty on a purely analytical topic."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[2].en is 'the ash of the incense that was burned on it in the morning...' translating 'הקטורת שנשרף עליו בבקר'; rashi[55].en translates 'בלשכת הטלאים: והלא'. Correctly placed in clean."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[3].en translates 'הגילוי כדכתיב וכעצם השמים לטוהר'; rashi[66] is the catchword note for 'ששיקצום'. Not exchanged in clean."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[39].en 'done via the ramp, since he stands on the floor' matches 'עולה בכבש דהא על הרצפה עומד'; rashi[45] matches 'כניסת הבית ... דילמא בחטאת. דראש חודש'."
+     }
+    },
+    "mc1-15b-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean glossary says 'where its pure gold is visible'; 'impure' is the plant, and the verse 'וכעצם השמים לטהר' is about purity."
+     },
+     "F2": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The word 'Mishnah' is not in the clean text (it says 'from the verse'), but the clean finalRuling 'Rabba bar Sheila establishes from the verse that tohoro means...' is a word definition (אגופיה דמזבח), not a ruling; P3 wants it empty on an analytical topic. Doubt resolved against the page."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].display.whats and ahaMoment contain no 'accepted practice in later generations' sentence; nothing beyond 'כיון דעולה היא היא קדמה'."
+     },
+     "F4": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean step-02 and quizSeeds[0] link yoma-015b-l05 line 5, but the answer 'כיון דעולה היא היא קדמה' stands on line 4 in segment l02 (lines 2-4); segment l05 begins 'ומאי שנא דיהיב מזרחית'. Wrong segment, P2 S2."
+     },
+     "F5": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean step-04 and quizSeeds[1] link yoma-015b-l09 line 9, but the yesod answer 'אמרי עולה טעונה יסוד וקרן דרומית מזרחית לא הוה ליה יסוד' is on lines 7-8 inside segment l05, outside l09 which begins 'מאי שנא דיהיב ברישא מזרחית'. P2 S2."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[5].en 'we say in Zevachim (51a)' matches 'אמרינן בזבחים (דף נא.) אל יסוד'; rashi[18].en matches 'כדמתרגמינן באחסנתיה יתבני'. Not exchanged."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[25].en 'placing the altar's ramp to the south' matches 'בנתינת כבש המזבח לדרום'; rashi[58].en matches 'עזרה שהיא של שיש'. Not exchanged."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[30].en 'bar Yechezkel ... twelve' matches 'בר יחזקאל עומד על שנים עשר'; rashi[47].en matches 'תנן התם. במסכת תמיד'. Not exchanged."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean coreTension says 'The two offerings and two blood procedures', takeaway 'two offerings', visual 'Two offerings and two possible procedure pairings'; 'three' is only the plant."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[3] fields all say 'two conflicting locations', 'two different corners', 'two mishnayot'; 'three' is the plant. The finalRuling emptiness issue is ruled under F11."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[3].finalRuling reads 'The contradiction between the two mishnayot is raised here but is not resolved within this amud.' while the topic is cut off at 'ורמינהו ארבע לשכות' and its resolution says unresolved; P3 requires finalRuling empty then."
+     }
+    },
+    "mc1-15b-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[13].en 'one cubit at the point the west side ended toward the south' matches 'אמה אחת כשהמערב כלה לדרום'; rashi[41] matches 'וזרקו דהא למטה מן החוט'."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[24].en 'but in Zevachim it applies' matches 'אבל בזבחים שייך למיתנייה'; rashi[29].en 'for Rami' matches 'דתני רמי'."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[34].en 'he encountered ... goes up the ramp and turns' matches 'בההוא פגע. כשעלה בכבש ופונה'; rashi[55] matches 'בלשכת הטלאים: והלא'."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean takeaway reads 'supports the word with the verse', not Mishnah; 'דכתיב וכעצם השמים' is a verse and the clean text says so."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment is 'On Rashi's reading the altar's purity is a cleared surface...'; no later-practice sentence."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].display.whats ends with Rashi's explanation about the ramp; no 'later generations' sentence."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].finalRuling is the empty string, as P3 requires for a word explanation; the 'halacha follows' text is only the plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is the empty string; the 'halacha follows this conclusion' sentence is only the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean finalRuling 'The Gemara's reading of the verse: cast a matter of the chatat upon the olah.' already says verse (not Mishnah) and is the Gemara's stated reading 'מאי קאמר רחמנא מידי דחטאת שדי אעולה', named as such, not a halachic ruling; P3 allows it."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean coreTension says 'The link between the two offerings could run either way'; 'three' is only the plant."
+     }
+    },
+    "mc1-15b-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[2].en 'the incense that was burned on it in the morning, and rakes it' matches 'הקטורת שנשרף עליו בבקר'; rashi[29] matches 'דתני רמי'. Not exchanged."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[15].en 'and we say in Zevachim (53b)' matches 'ואמרינן בזבחים (דף נג:)'; rashi[60] matches the Shekalim seals Hebrew. Not exchanged."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[43].en 'the ramp by way of the south and turn to the east' matches 'בכבש דרך הדרום ופונה למזרח'; rashi[61].en matches 'עגל גדי זכר חוטא'. Not exchanged."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean prerequisiteKnowledge says 'seven times', matching 15a 'ממנו על טהרו של מזבח שבע פעמים'; 'eight' is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].finalRuling is the empty string; the halacha sentence is only the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[3].finalRuling is the empty string, correct for the open 'ורמינהו' contradiction; the added halacha text is the plant."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].display.whats ends with 'Cast a matter of the chatat upon the olah.'; no later-practice sentence."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean glossary says 'the word in the verse', crediting 'דכתיב וכעצם השמים'; 'Mishnah' is the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment says 'the verse's upon the olat hatamid', crediting 'דכתיב על עולת התמיד יעשה'; 'Mishnah's' is the plant."
+     }
+    },
+    "mc1-15b-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean title 'Three questions...three answers', whats 'asks three questions' and hint 'each of the three questions' match the three 'מאי שנא' at lines 2, 5, 9; 'four' is the plant."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is the empty string; the 'halacha follows' sentence is only the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].ahaMoment and sugyot[3].display.whats contain no stringency-in-doubt rule; they stay on the verse and the 'ורמינהו' contradiction."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean glossary says 'the word in the verse', crediting 'דכתיב וכעצם השמים'; 'Mishnah' is the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[15].en matches 'ואמרינן בזבחים (דף נג:)'; rashi[44].en matches 'למטה מתחיל להקיף מדרך הדרום'. Not exchanged."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[16].en 'was the cubit of the base along the whole east' matches 'היתה אמה היסוד של כל המזרח'; rashi[33] matches 'אלא דרך ימין ותו לא'. Not exchanged."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[20].en 'base for it. Since the master said' matches 'יסוד לה: כיון דאמר מר כו'; rashi[55] matches 'בלשכת הטלאים: והלא'. Not exchanged."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean coreTension says 'The link between the two offerings'; 'three' is the plant."
+     }
+    },
+    "mc1-15b-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[16].en matches 'היתה אמה היסוד של כל המזרח'; rashi[38].en matches 'צפונית ונותן ואע\"ג דמתן דם אינו'. Not exchanged."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[23].en 'here toward the east does not apply' matches 'הכא לא שייך למזרח'; rashi[54].en matches 'מבוקרין כדתנן (ערכין דף יג.)'. Not exchanged."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[60].en matches the Shekalim seals Hebrew 'חותמות של לוקח סלתות'; rashi[65].en matches 'מקצתה בנויה בתוך עזרה מקודשת'. Not exchanged."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean prerequisiteKnowledge says 'seven times', matching 'על טהרו של מזבח שבע פעמים'; 'eight' is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean takeaway text ends 'with the verse like the very sky for latohar'; no later-practice sentence."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].finalRuling is the empty string; the halacha sentence is only the plant."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[3].finalRuling is the empty string, matching an unresolved 'ורמינהו'; the halacha sentence is only the plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].ahaMoment says only 'the verse's upon the olat hatamid puts the chatat matter upon the olah'; no stringency-in-doubt rule."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean quiz answer already says 'the Gemara says he meets that corner first; Rashi explains that he passes the southeast corner, which has no base', attributing the base point to Rashi."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15b-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a15c1cd92918eab7e",
+   "rulings": {
+    "mc1-15b-d1": {
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara does say it ('מידי דחטאת שדי אעולה', the matter of the chatat is cast upon the olah, so the olah receives the chatat procedure), so the sentence is true, but the topic is analytical and P3 wants finalRuling empty or named as the Gemara's reading. Not false, not misleading: S3.",
+      "precedent": "P3"
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The answer 'כיון דעולה היא היא קדמה' stands on Vilna line 4 and ends with 'ברישא' on line 5, in segment yoma-015b-l02, while the next segment l05 ('ומאי שנא דיהיב מזרחית צפונית') begins later on line 5. The link has the right Vilna line 5 but names the neighbouring segment: P2, S3.",
+      "precedent": "P2"
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The yesod answer 'אמרי עולה טעונה יסוד וקרן דרומית מזרחית לא הוה ליה יסוד' ends with 'יסוד' on line 9, in segment l05, and the link names l09 (vilnaLine 9) which begins later on that same line with 'מאי שנא דיהיב ברישא'. Right line, neighbouring segment: P2, S3.",
+      "precedent": "P2"
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "The lone catchword 'דרומית' stands on Vilna line 31, while line 30 is 'דרומית היא היתה לשכת טלי קרבן', the end of segment l26; the segment l30 is given startVilnaLine 30. A one-line misplacement of a catchword, owner layer, S3 (later versions place it at l31)."
+     }
+    },
+    "mc1-15b-d2": {
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling lists the answers 'כיון דעולה היא היא קדמה' (tamid is an olah), the missing yesod and the rightward turn; every item is true to the Hebrew, but a Q and A topic should have an empty finalRuling (P3). Wording only, S3.",
+      "precedent": "P3"
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The claim that the two mishnayot conflict rests on 'ורמינהו ארבע לשכות' (line 26) and 'מערבית דרומית היא היתה לשכת טלי קרבן' (lines 29-30); the link names the catchword segment l30 with vilnaLine 30, which is the line where the contradicting clause ends. The Vilna line is within the evidence but the segment is the neighbouring catchword one: S3 under P2.",
+      "precedent": "P2"
+     }
+    },
+    "mc1-15b-c1": {
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "The shown English adds 'the animal to be offered is slaughtered to the north of the altar' as the reason, which the Hebrew 'כיון דאמר מר כל פינות שאתה פונה לא יהו אלא דרך ימין למזרח, ברישא בההוא פגע' does not say, while Rashi 34-37 explains it by the ramp ('כשעלה בכבש ופונה לימין'). The two are different explanations, not contradictory facts, and the English is Sefaria's; S3 kept so the page is not cleared on a doubt."
+     }
+    },
+    "mc1-15b-c2": {
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling says 'The Gemara's reading of the verse: cast a matter of the chatat upon the olah', which is true to 'מידי דחטאת שדי אעולה' and is named as the Gemara's reading, but P3 asks for empty on an analytical topic. S3.",
+      "precedent": "P3"
+     }
+    },
+    "mc1-15b-c3": {
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Exegetical reading, true to 'מידי דחטאת שדי אעולה' and attributed to the Gemara, not a ruling; P3 prefers empty for an analytical topic. S3.",
+      "precedent": "P3"
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara says only 'ברישא בההוא פגע'; 'the first corner with a base' is the write-up's gloss of Rashi 34-37 ('פוגע בקרן מזרחית דרומית תחילה ושם אי אפשר ליתן משום דאין לה יסוד'). The next sentence names Rashi, so a learner is not misled about the layer; worded as the write-up's inference, P5, S3.",
+      "precedent": "P5"
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara says only 'תנן התם'; that it is the Tamid mishna comes from Rashi 47 ('במסכת תמיד'). The fact is right and is credited to Rashi elsewhere in the topic; the oneLine omits the credit. Wording of layer attribution, S3."
+     }
+    },
+    "mc1-15b-c4": {
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Tamid mishna says 'וארבע לשכות היו שם' in the northwest corner with the 'לשכת בית המוקד' as one of the four, while only the second source says 'ארבע לשכות היו לבית המוקד'; 'both describe four chambers of the Beit HaMoked' is loose, though Rashi 56-59 (the chambers at the corners of the great hearth hall) partly supports it. Wording only, S3.",
+      "precedent": "P4"
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The text is a derivation from 'מידי דחטאת שדי אעולה', named as the Gemara's reading, not a ruling; P3 wants it empty. Harmless wording, S3.",
+      "precedent": "P3"
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15b-i5",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a0713fc824c3e831c",
+   "rulings": {
+    "mc1-15b-c5": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean prerequisiteKnowledge reads 'seven times', matching 15a's 'שבע פעמים' (על טהרו של מזבח שבע פעמים); the 'eight' is planted, not in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].finalRuling is empty, right for the analytical topic on 'אגופיה דמזבח דכתיב וכעצם השמים'; the 'halacha follows' text is planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean glossary en says 'the word in the verse' for 'דכתיב וכעצם השמים לטהר'; the word 'Mishnah' is planted, not in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].ahaMoment has no rule about doubts and stays on 'ברישא בההוא פגע' (the corner order); the added sentence is planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].display.hint says 'the verse upon the olat hatamid', right for 'דכתיב על עולת התמיד'; 'Mishnah' is planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].takeaway.text ends with 'the discussion continues on the next amud' and has no later-practice sentence; the added sentence about 'לשכת טלי קרבן' is planted."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].finalRuling is empty, right for the unresolved 'ורמינהו ארבע לשכות'; the 'halacha follows' text is planted."
+     },
+     "F8": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P3",
+      "reason": "Clean sugyot[2].finalRuling holds 'The Gemara's reading of the verse: cast a matter of the chatat upon the olah' on an analytical derivation ('מאי קאמר רחמנא מידי דחטאת שדי אעולה'); P3 wants it empty, but it is named as the Gemara's own reading, so S3 as reported."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 1: Hebrew \"אגופיה דמזבח. על גגו\" and its English \"'On the body of the altar itself' - on its roof [its top]\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 35: Hebrew \"לימין פוגע בקרן מזרחית דרומית\" and its English \"to the right, he first encounters the southeastern corner\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 19: Hebrew \"מדבחא (בראשית מט) לפיכך לא היה\" and its English \"the altar' (Genesis 49) - therefore there was no\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 56: Hebrew \"צפונית מערבית. של בית המוקד שהיה טרקלין גדול\" and its English \"northwestern' - of the chamber of the hearth, which was a large hall\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 24: Hebrew \"אבל בזבחים שייך למיתנייה דאיירי\" and its English \"but in Zevachim it applies, to teach it, since it deals\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 47: Hebrew \"תנן התם. במסכת תמיד\" and its English \"in addition to a burnt-offering.' 'We learned there' - in tractate Tamid\" agree; the swap described is a planted change, not in the clean page."
+     }
+    },
+    "mc1-15b-c6": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].takeaway.text says 'supports the word with the verse' for 'דכתיב וכעצם השמים'; 'the Mishnah' is planted."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].ahaMoment and sugyot[2].display.whats have no later-practice sentence (lines 'אלא דרך ימין למזרח'); the added sentence is planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty in sugyot[0] and sugyot[1] (topics 'דכתיב וכעצם השמים' and 'כיון דאמר מר'); the 'halacha follows' text is planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean quizSeeds[0].answer says 'Rashi explains it as the altar's top' for 'אגופיה דמזבח'; 'The Gemara states it as the altar's top' is planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].display.whats and argumentFlow[1].text say 'two in sacred ground and two in non-sacred', matching 'שתים בקודש ושתים בחול'; 'three' is planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].display.hint and takeaway say 'two sources', matching the two sources of 'תנן התם' and 'ורמינהו ארבע לשכות'; 'three sources' is planted."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].learningBlocker says 'the two locations' (northwest, southwest, 'צפונית מערבית' and 'מערבית דרומית'); 'three' is planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 13: Hebrew \"אמה אחת כשהמערב כלה לדרום\" and its English \"one cubit at the point the west side ended toward the south -\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi entry 66 'ששיקצום' carries the catchword English ('Catchword: Which they had defiled ... not a comment of its own'), correct under P1; the exchange is planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 17: Hebrew \"ושל כל דרום בחלקו של בנימין\" and its English \"and along the whole south in Binyamin's portion,\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 57: Hebrew \"בו מדורות גדולות להתחמם\" and its English \"great bonfires, to warm the priests who walked barefoot on the pavement\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 34: Hebrew \"בההוא פגע. כשעלה בכבש ופונה\" and its English \"he encountered' - when he goes up the ramp and turns\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page, Rashi entry 55: Hebrew \"והלא. כמו והרי היא במקום פלוני\" and its English \"'But was it not' - like saying 'but it was in such-and-such a place.'\" agree; the swap described is a planted change, not in the clean page."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P3",
+      "reason": "Same as the other reviewer's F8: clean sugyot[2].finalRuling states the derivation 'מידי דחטאת שדי אעולה' on an analytical topic where P3 wants it empty; named as the Gemara's reading, so S3 as reported."
+     }
+    },
+    "mc1-15b-l3": {
+     "yoma-15b-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P5",
+      "reason": "The summary says the answer was 'begun on 15a'; page line 1 'אגופיה דמזבח דכתיב וכעצם השמים' only opens mid-answer, so 'begun on 15a' is an inference from the previous amud, stated as the write-up's own inference: S3."
+     },
+     "yoma-15b-s01|display.oneLine": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P5",
+      "reason": "'The answer begun on 15a' rests on the previous amud; line 1 'אגופיה דמזבח' only shows an answer that starts mid-way. Entailed inference, S3."
+     },
+     "yoma-15b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P5",
+      "reason": "'begun on 15a' rests on the previous amud; line 1 'אגופיה דמזבח דכתיב' shows only the end of an answer. Entailed inference in the write-up's voice, S3."
+     },
+     "yoma-15b-s02|argumentFlow[step-06].text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P5",
+      "reason": "The gloss 'that is, the first corner with a base' is the write-up's own inference, placed in the Gemara step on 'ברישא בההוא פגע'; the Hebrew does not say 'with a base'. Rashi 35,37 (southeast first, 'דאין לה יסוד') is consistent, so S3 not S2."
+     },
+     "yoma-15b-s02|display.whats": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The write-up says 'R. Shimon Ish HaMitzpah's, as the English shown notes', and the English shown for line 2 (מאי שנא דיהיב עולה ברישא) names 'Rabbi Shimon IshHaMitzpa' inside this topic's own range; it is attributed to that English, not claimed from the Hebrew, so no defect."
+     },
+     "yoma-15b-s03|finalRuling": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P3",
+      "reason": "finalRuling 'The Gemara's reading of the verse: cast a matter of the chatat upon the olah' fills an analytical derivation ('מאי קאמר רחמנא מידי דחטאת שדי אעולה'); P3 wants it empty, though it is named as the Gemara's reading: S3."
+     },
+     "yoma-15b-s04|display.whats": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The write-up says 'the mishna in Middot, as the English shown identifies it'; the English shown for line 26 (ורמינהו ארבע לשכות) says 'a mishna in tractate Middot' within this topic's range, and the write-up credits that English, so nothing beyond the page."
+     },
+     "yoma-15b-s04|glossary[0].en": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The glossary says 'Middot, as the English shown identifies it'; the English shown for line 26 (ורמינהו ארבע לשכות היו לבית המוקד) names tractate Middot in this topic's range, and the write-up attributes it to that English, so no defect."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-15b-i6",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a4cb44509dc49777d",
+   "rulings": {
+    "mc1-15b-c7": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 2 (הקטורת שנשרף עליו בבקר וחותיהו אילך ואילך) has English 'the incense that was burned on it in the morning, and rakes it this way and that'."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 33 (אלא דרך ימין ותו לא) has English 'by way of the right' and nothing more."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 18 (כדמתרגמינן באחסנתיה יתבני) has English 'as we translate: in his inheritance was built'."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 23 (ימין למזרח. הכא לא שייך למזרח) has English 'the right, toward the east ... does not apply'."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 47 (תנן התם. במסכת תמיד) has English 'We learned there - in tractate Tamid'."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 50 (אלא משום דשמעינן ליה דפליג אסדר תמיד) has English 'but rather because we heard that he disputes the order of the daily-offering'."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: the clean whats says 'Rashi explains: on the altar's top, called tohoro...', crediting Rashi correctly; the Gemara line says only אגופיה דמזבח."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted addition: the clean ahaMoment of sugya 0 has no doubt/stringency sentence, only 'On Rashi's reading the altar's purity is a cleared surface'; line אגופיה דמזבח דכתיב וכעצם השמים is accurately covered."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: the clean glossary[0].en says 'the word in the verse like the very sky for latohar', matching דכתיב וכעצם השמים; no Mishnah is named."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: clean sugyot[1].finalRuling is empty, as P3 requires for an analytical topic (עולה טעונה יסוד)."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: clean sugyot[3].finalRuling is empty, correct for the unresolved contradiction (ורמינהו ארבע לשכות)."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted addition: clean sugyot[3].learning.ahaMoment has no Rambam sentence; it only notes the second source puts the lambs in the southwest (מערבית דרומית - היא היתה לשכת טלי קרבן)."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: clean sugyot[2].learning.coreTension says 'The link between the two offerings could run either way', matching עולה and חטאת in דבעולה הוא דקאמר רחמנא."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P3",
+      "reason": "The clean sugyot[2].finalRuling is filled for a derivation topic; the Gemara does say מאי קאמר רחמנא מידי דחטאת שדי אעולה in so many words, so at most S3 under P3 (doubtful, so kept at the reported severity, not cleared)."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P10",
+      "ownerLayer": true,
+      "reason": "The clean shown Sefaria English of l09 does say 'Since the animal to be offered is slaughtered to the north of the altar, he first sprinkles...', which Hebrew ברישא בההוא פגע does not say and which differs from Rashi's ramp reading; Sefaria English is the owner layer, flag only."
+     }
+    },
+    "mc1-15b-c8": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: the clean page says 'two in sacred ground and two in non-sacred ground', matching שתים בקודש ושתים בחול."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: clean sugyot[3].finalRuling is empty, correct for the unresolved contradiction (ורמינהו ארבע לשכות)."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: the clean sugya 3 hint, learningBlocker and takeaway speak of two sources and two locations, matching ורמינהו (one source raised against the Tamid mishna); no 'three sources' text exists."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted addition: no 'accepted practice in later generations' sentence exists in the clean page; sugyot[1] whats and ahaMoment stay within כל פינות שאתה פונה."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: clean sugyot[2].visualizableElements[0].item reads 'Two possible pairings ... the verse upon the olat hatamid chooses', calling it a verse (דכתיב על עולת התמיד), not a Mishnah."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted change: the clean prerequisiteKnowledge[0] says 'on the tohoro of the altar seven times', matching 15a הזה ממנו על טהרו של מזבח שבע פעמים."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 12 (אחת כשהצפון כלה למזרח ובדרום) has 'at the point the north side ended toward the east' and rashi 24 (אבל בזבחים שייך) has 'but in Zevachim it applies'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 19 (מדבחא בראשית מט לפיכך לא היה) has 'the altar (Genesis 49) - therefore there was no' and rashi 35 (לימין פוגע בקרן מזרחית דרומית) has 'to the right, he first encounters the southeastern corner'."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rejected, planted swap not in the clean page: clean rashi 39 (עולה בכבש דהא על הרצפה עומד) has 'done via the ramp, since he stands on the floor' and rashi 42 (אפילו הכי כיון שבחטאת) has 'nevertheless, since for a sin-offering'."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "precedent": "P3",
+      "reason": "The clean sugyot[2].finalRuling is filled for a derivation topic; the Gemara does say מאי קאמר רחמנא מידי דחטאת שדי אעולה, so at most S3 under P3 (doubtful, so kept at the reported severity, not cleared)."
+     }
+    }
+   }
+  }
+ ]
+}

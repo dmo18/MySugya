@@ -1713,6 +1713,15 @@ def committed_packet_digests(module: str, daf: str) -> set:
     return out
 
 
+def ledger_count_problems(ledgers: Dict[str, int], final_fp: Any, waived: bool) -> List[str]:
+    """At most two ledger audits of one version. An owner's round-limit
+    waiver also covers extra ledger audits of an earlier, superseded version
+    (owner decision on 8a and 15b, 2026-12-17); the final version stays at
+    two, waiver or not."""
+    return [f"{n} ledger audits of one version (limit 2)" for fp, n in ledgers.items()
+            if n > 2 and not (waived and fp != final_fp)]
+
+
 def waiver_problems(w: Any) -> List[str]:
     """1.2: a waiver names the owner's decision (the message or decision card
     id where the owner said go ahead), its date and the reason. The repository
@@ -1985,9 +1994,7 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
                 per[r["candidateFingerprint"]] = per.get(r["candidateFingerprint"], 0) + 1
             else:
                 ledgers[r["candidateFingerprint"]] = ledgers.get(r["candidateFingerprint"], 0) + 1
-        for fp, n in ledgers.items():
-            if n > 2:
-                incomplete.append(f"{n} ledger audits of one version (limit 2)")
+        incomplete.extend(ledger_count_problems(ledgers, rec.get("candidateFingerprint"), waived))
         for fp, n in per.items():
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
                 incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "

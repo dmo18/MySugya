@@ -1,0 +1,12 @@
+The ledger for 15b is filled in place at /tmp/rev/mc1-15b-l4/ledger.json, and the checker's final output is `ledger check: PASS`.
+
+- **Fields:** 176 entries across the 4 topics (s01 to s04). The METADATA entries each carry a specific note. Every SEMANTIC entry has quoted claims.
+- **Claims:** 340 claims quoted from Gemara lines, Rashi entries, and previous-amud lines.
+- **Defects recorded:** none (S1 0, S2 0, S3 0). I found nothing the Hebrew contradicts or fails to support.
+- **End state and sweep:** `dafEndState` is COMPLETE for s01 to s03 and MID_ARGUMENT for s04. All 16 `staleContentSweep` categories are `found: false`, each with a note naming what I looked at.
+- **Previous-amud claims:** s01 now has a `continuity` block (continuesFromPreviousAmud true, previousAmud 15a, lines 45 to 47), because the checker requires one for previous-amud quotes. The speaker "Rabba bar Sheila" and the prerequisite are quoted from previous-amud lines 45 and 46 (src `p`).
+
+Points the lead may want to rule on, none recorded as defects:
+1. **15a mentions in s01:** The s01 write-up fields (`display.whats`, `display.oneLine`, summary) say the answer "begun on 15a". I supported them only with line 1 of this amud (`אגופיה דמזבח דכתיב וכעצם השמים`), since the brief allows previous-amud quotes only for the speaker and prerequisite. The "begun on 15a" part rests on the fragment opening of line 1 and on the previous amud.
+2. **s03 `finalRuling`:** It reads "The Gemara's reading of the verse: cast a matter of the chatat upon the olah." It is quoted to `מידי דחטאת שדי אעולה`, which the lines state in so many words. It is borderline under P3 because the topic is exegetical.
+3. **s02 R. Shimon attribution:** The s02 `display.whats` attributes the order to R. Shimon Ish HaMitzpah "as the English shown notes". The Hebrew of s02 does not name him. I quoted the question on line 2 for that claim.

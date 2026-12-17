@@ -1,0 +1,205 @@
+{
+ "reviewId": "mc1-15b-c2",
+ "daf": "15b",
+ "pageReading": "Lines 1-2 end of answer: tohoro = on the altar itself, verse latohar. 2-14 three questions on sprinkling order (olah first; NE/SW not SE/NW because SE had no base; NE first because turns go right) with answers. 14-19 'from where that the olah gets chatat procedure, perhaps the New Moon chatat gets olah's' answered by 'al olat hatamid'. 19-31 Tamid mishna: Chamber of the Lambs NW, four chambers; contradiction from Middot: four Beit HaMoked chambers, SW is the lambs' chamber; catchword on l31, open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew",
+   "quote": "since all turns are by way of the right - for Rami",
+   "problem": "Rashi 2 Hebrew is about the incense burned on the altar in the morning being raked aside; its English is the translation of entry 29 (Rami bar Yechezkel). Entries 2 and 29 have exchanged English.",
+   "fix": "Swap the English of entries 2 and 29.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הקטורת שנשרף עליו בבקר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew",
+   "quote": "the seals of one who purchases flour-offerings and libations from the Temple treasury for money",
+   "problem": "Rashi 15 Hebrew cites Zevachim 53b 'because the base was not'; its English is the Shekalim seals text of entry 60, and entry 60's English is the Zevachim fragment. Exchanged.",
+   "fix": "Swap the English of entries 15 and 60.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואמרינן בזבחים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew",
+   "quote": "calf, goat, male, sinner' - these being tokens for a sheep",
+   "problem": "Rashi 61 Hebrew lists the seal tokens calf, goat, male, sinner; its English is about the ramp and blood placements (entry 43), and entry 43's English is the seals text. Exchanged.",
+   "fix": "Swap the English of entries 43 and 61.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "עגל גדי זכר חוטא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "eight times",
+   "problem": "The previous amud's last lines (context) read 'הזה ממנו על טהרו של מזבח שבע פעמים': seven times, not eight.",
+   "fix": "Change 'eight times' to 'seven times'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion: The Gemara locates the altar's tohoro",
+   "problem": "The lines state no ruling, only an explanation of a word; a halacha ruling is added beyond the page.",
+   "fix": "Make finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח דכתיב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 must be empty when unresolved",
+   "quote": "The halacha follows this conclusion: The two sources give different corners",
+   "problem": "The topic is an open contradiction cut off on this amud; the text presents it as a halachic conclusion.",
+   "fix": "Make finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ורמינהו ארבע לשכות היו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P1 beyond the page / later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice; added claim.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מידי דחטאת שדי אעולה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "in the Mishnah 'like the very sky for latohar'",
+   "problem": "The words are a verse (Exodus 24:10), quoted by the Gemara, not a Mishnah.",
+   "fix": "Say 'in the verse'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וכעצם השמים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah's 'upon the olat hatamid'",
+   "problem": "The words are a verse (Numbers 28:15), not a Mishnah.",
+   "fix": "Say 'the verse's'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "על עולת התמיד יעשה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+   "problem": "A derivation, not a ruling; finalRuling should be empty for an analytical topic.",
+   "fix": "Make empty.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond comparison with the write-up"
+ ]
+}

@@ -1,0 +1,10 @@
+I read the Hebrew first, then checked Rashi entries 1 to 66 against their helper English and links. I then checked the whole write-up, every argumentFlow speaker and line link, the line ranges, the segment English against the write-up, and the prerequisite against the context lines. reviewer_selfcheck.py passes. Findings are in /tmp/rev/mc1-15b-c2/findings.json.
+
+- **Rashi English swapped (S1):** entries 2 and 29, 15 and 60, and 43 and 61 each carry the other's English.
+- **Wrong number (S1):** a prerequisite says "eight times" where the previous amud says seven.
+- **Bottom line filled in (S2):** finalRuling is wrongly filled on the first topic and on the fourth, which is an unresolved topic.
+- **Added claim (S2):** the third topic's "whats" has an invented line about later practice.
+- **Wrong layer (S2):** a verse is called a Mishnah, in the first topic's glossary and in the third topic's ahaMoment.
+- **Doubtful (S3):** finalRuling on the third topic, flagged as doubtful.
+
+mc1-15b-c2: S1=4 S2=5 S3=1

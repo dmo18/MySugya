@@ -1,0 +1,17 @@
+I reviewed Yoma 15b as a blind reviewer. I read the Hebrew page first (Vilna lines 1-31 and the pointed segments), then all 66 Rashi lines, their helper English and the segments each is shown under, every write-up field of the four topics, the summary and the glossary, the line ranges and the source links. The findings are in /tmp/rev/mc1-15b-c3/findings.json and the form check passes.
+
+S1 findings (4):
+- The title, whats and hint of topic 2 (sugyot[1]) say "four" where the page has three questions and three answers.
+- The helper English of three pairs of Rashi lines is swapped: 15 with 44, 16 with 33, and 20 with 55.
+
+S2 findings (4):
+- Topic 2's finalRuling presents a halacha that the page never states (P3).
+- A sentence calling this "the source of the general rule that a doubt is always treated stringently" is added in topic 3's ahaMoment and topic 4's whats. Nothing on the page supports it.
+- The wrong layer is credited twice in topic 1. Its learningBlocker gives Rashi's explanation as the Gemara's, and its glossary calls the verse a "Mishnah".
+- Topic 3's coreTension says "three offerings" where the page has only two (doubt flagged).
+
+S3 findings (3): topic 3's finalRuling is a reading of the verse, not a ruling (doubt flagged); topic 2 step 6 states Rashi's "with a base" as a plain gloss on the Gemara; and topic 4's oneLine names Tamid without crediting Rashi.
+
+Not checked: I read the Gemara English shown in the segments only to see whether it agrees with the write-up. I did not compare the Hebrew letters against another edition.
+
+mc1-15b-c3: S1=4 S2=4 S3=3

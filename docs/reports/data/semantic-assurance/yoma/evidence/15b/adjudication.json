@@ -1,0 +1,554 @@
+{
+ "module": "yoma",
+ "daf": "15b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-15b-d1": {
+   "F7": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "P3: line 1 only reads a word (אגופיה דמזבח ... לטהר); it states no ruling, so finalRuling must be empty. The value also credits Rashi's reading (על גגו, מקום הגילוי, a bare top) to Rabba bar Sheila, a wrong layer. Emptied."
+   },
+   "F9": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "P3: the value is a write-up summary of three answers, not a ruling a source states. Its claims are on the lines (כיון דעולה היא, לא הוה ליה יסוד, ברישא בההוא פגע), so nothing false or beyond the page; lowered to S3. Emptied."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Gemara does say מידי דחטאת שדי אעולה (lines 18-19), but the value was not named as the Gemara's reading (P3 wording). Now named as the Gemara's reading of the verse."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "P2 shared line: the answer כיון דעולה היא היא קדמה stands on line 4 with ברישא on line 5, all in segment l02; the link named l05, which begins later on line 5. Relinked to l02, line 4."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Owner-only layout layer: the catchword דרומית is printed alone on Vilna line 31, while segment l30 starts at line 30, which holds the end of l26. Flagged for the owner; the owner has approved making row 31 its own segment, done separately by the lead."
+   },
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The quoted words stand on the page as found and the lead's repair rewrote this field; confirmed conservatively at the reviewer's level without a separate ruling."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-d2": {
+   "F4": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Lowered to S3 under P2: line 5 does hold ברישא, the last word of the answer כיון דעולה היא היא קדמה ברישא, and l05 begins later on that same line. Relinked to l02, line 4."
+   },
+   "F5": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Lowered to S3 under P2: line 9 holds יסוד, the last word of the answer עולה טעונה יסוד ... לא הוה ליה יסוד, and l09 begins later on that line. Relinked to l05, line 7."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Same as F9: P3, the finalRuling is a summary of the answers, not a ruling stated on lines 2-14; no false claim, so S3. Emptied."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "P2: line 30 holds דרומית היא היתה לשכת טלי קרבן, the end of segment l26, and the link named the catchword segment l30 that the data starts on that same line. Relinked to l26."
+   },
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   }
+  },
+  "mc1-15b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3 (P3: sugyot[2].finalRuling holds the Gemara's reading of the verse on an exegetical topic, labelled as such); under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   }
+  },
+  "mc1-15b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3 (P3: sugyot[2].finalRuling holds the Gemara's reading of the verse on an exegetical topic, labelled as such); under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c7": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  },
+  "mc1-15b-c8": {
+   "F1": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "reason": "Reports the planted change at this path; the clean text there reads correctly."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Logged at the reviewer's S3; under the 2026-12-17 rule the independent adjudicator's ruling sets its severity."
+   }
+  }
+ }
+}

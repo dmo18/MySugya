@@ -1,0 +1,25 @@
+Review mc1-15b-c6. Findings are in /tmp/rev/mc1-15b-c6/findings.json: 10 at S1, 4 at S2, 1 at S3 (15 in all). The self-check passed ("OK: form checks pass").
+
+S1:
+- F5: sugyot[3].display.whats and argumentFlow[1].text say "three in sacred ground and three in non-sacred ground". The Hebrew (line 27) says two and two: שתים בקודש ושתים בחול.
+- F6: sugyot[3].display.hint and learning.takeaway.text say "three sources". Only two sources are set against each other, the Tamid mishna and the one raised against it.
+- F8: rashi[13].en holds a catchword note, but entry 13 is Rashi text about the base (אמה אחת כשהמערב כלה). Its English is swapped with entry 66.
+- F9: rashi[66].en, the catchword ששיקצום, carries the English of entry 13 ("one cubit at the point the west side ended toward the south").
+- F10: rashi[17].en, "great bonfires...", does not match the Hebrew (ושל כל דרום בחלקו של בנימין). It is swapped with entry 57.
+- F11: rashi[57].en, "and along the whole south in Binyamin's portion", does not match the Hebrew (בו מדורות גדולות להתחמם). It is swapped with entry 17.
+- F12: rashi[34].en holds the English of entry 55 (והלא). Entry 34 is בההוא פגע, about going up the ramp and turning.
+- F13: rashi[55].en holds the English of entry 34. Entry 55 is והלא ... במקצוע צפונית מערבית.
+
+S2:
+- F1: sugyot[0].learning.takeaway.text calls the verse דכתיב וכעצם השמים "the Mishnah". The layer is wrong.
+- F2: sugyot[1].learning.ahaMoment and sugyot[2].display.whats add "This became the accepted practice in later generations." Nothing on the page says this.
+- F3: sugyot[0].finalRuling and sugyot[1].finalRuling say "The halacha follows this conclusion...". These topics are analytical, so this is a bottom line the page does not give (P3).
+- F4: sugyot[0].quizSeeds[0].answer says "The Gemara states it as the altar's top". The top and the incense are Rashi's explanation, not the Gemara's.
+
+Flagged doubtful:
+- F7 is rated S2 with doubt. sugyot[3].learning.learningBlocker says "the three locations" when there are two. It is the same error as F6, but I rated it at the lower level.
+- F14 is the S3. sugyot[2].finalRuling holds a derivation as a bottom line (P3). It is also marked doubtful.
+
+Not checked: the Hebrew letters against a printed Vilna, and the Rashi link placement only roughly.
+
+Review id: mc1-15b-c6. Counts: 10 at S1, 4 at S2, 1 at S3.

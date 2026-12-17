@@ -1,0 +1,20 @@
+The ledger is filled in at /tmp/rev/mc1-15b-l3/ledger.json, but I could not run the checker. No checker command or path was named in the brief or the folder, and the brief forbids opening other files. As a substitute I verified every quote in a script.
+
+**Fields and claims**
+- All 176 entries across the 4 topics are filled (33 for s01, 66 for s02, 32 for s03, 45 for s04). 362 claims are quoted. METADATA entries carry a one-sentence note and no quote.
+- Every quote is a verbatim substring of the cited packet line or Rashi entry. Gemara lines sit inside the topic's range. Rashi entries are linked to a line in the topic's range. `dafLevel.*` entries may use any line.
+- Only two entries rest on the previous amud (`src` p, marked `previousAmudContext`): the s01 speaker Rabba bar Sheila and the s01 prerequisite.
+- `importsNextDafConclusion` is false everywhere.
+- `dafEndState` is MID_SENTENCE for all four topics. I read the brief as asking for how the amud's last line ends. That line is only the catchword דרומית, and the list of chambers continues on the next amud.
+- Every `staleContentSweep` category has `found` false and a specific note.
+
+**Defects recorded (8, all S3, none S1 or S2)**
+1. s01 `dafLevel.summary`, `display.oneLine` and `display.whats` all say the answer was "begun on 15a". That rests on the previous amud, and the page itself only opens mid-answer with אגופיה. The standard's wording could make this S2, so the lead may want to raise it.
+2. s02 `display.whats` names R. Shimon Ish HaMitzpah. Only the English shown names him, and Rashi 49 sits under line 19, outside the topic.
+3. s02 `argumentFlow[step-06].text` says "that is, the first corner with a base". That is the write-up's own gloss, set before "Rashi:". On Rashi's account (entries 35 and 37) the first corner met is the southeast, which has no base.
+4. s03 `finalRuling` carries the Gemara's reading of the verse. The topic is a verse derivation, so P3 says the field should be empty.
+5. s04 `display.whats` and `glossary[0].en` name Middot for the raised source. Only the English shown says so, and the Hebrew of lines 26-30 does not.
+
+I also noticed some source links that land on the right segment but a neighbouring line, such as s04 lines 21 and 29. Under P2 these are S3, so I did not log them.
+
+**Check result:** the official checker was not run. I wrote no `leadRuling` entries.
