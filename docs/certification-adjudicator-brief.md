@@ -17,6 +17,11 @@ paths, and rule from the page:
 - `REJECTED` when the write-up is right and the finding is wrong,
 - `SPILLOVER` when the error is real but belongs to another amud's page.
 
+Some findings touch a path where an error was planted in that reviewer's
+copy. You get the clean page, so judge only the clean text: if the clean text
+has the error the finding describes, rule CONFIRMED; if the finding only
+describes the planted change, rule REJECTED and say so.
+
 Every ruling needs a reason of at least 20 characters that quotes the
 Hebrew it rests on. Do not guess: if the page cannot decide, say so and rule
 CONFIRMED at the reviewer's severity, so the page is not cleared on a doubt.

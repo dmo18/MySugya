@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (287 checks).
+`scripts/test_measured_cert.py` (301 checks).
 
 ## Point by point
 
@@ -80,6 +80,24 @@ are closed in the same pull request, each with a test in
 | G8 | Escalation files and other evidence could be edited after commit | Every evidence file except the two append-only ruling files is immutable |
 | G9 | The waiver authorization sits on a manifest the same session writes | Not fixable in the repository; recorded as a limit, like every owner authorization |
 | G10 | All hand-backs could be one shared text | Each hand-back names its own review id and no two may be identical |
+
+## Second blind red-team
+
+A fresh agent (Sonnet, not shown the first red-team's report) attacked the
+fixed code and demonstrated nine more loopholes, all closed in the same pull
+request with tests (`test_v12_redteam`, `test_history_check`; 301 checks):
+
+| # | Loophole | Fix |
+|---|---|---|
+| H1 | A review could hide under an adjudicator id or an archive file name | Every evidence file must be exactly a file of a listed review, adjudicator or escalation |
+| H2 | A review with no seed key labelled as an older version never blocked | A keyless review is counted on the final page; discovery and confirmation reviews need keys |
+| H3 | Voiding planted errors was unlimited and needed no reason | At most 2 voids per key, each with a written reason; at most 12 plants per key |
+| H4 | Relabelling extra reviews as rechecks escaped the per-version limit | The limit counts every review but the ledger |
+| H5 | A key with no packet digest added no version | The digest is required |
+| H6 | A Cyrillic letter or an unknown model name made a second "model" | Model names must be ASCII and name exactly one known family |
+| H7 | A quote of the field's unchanged remainder let a real error pass as a plant | Every quoted piece must be planted text within 60 characters of the change (169 of the 180 real planted catches on 11a to 15b meet this; the other 11 go to the independent adjudicator) |
+| H8 | An escalation could rule on a made-up finding | It must rule on exactly the open S1/S2 findings of its version |
+| H9 | history-check let a committed review's role or version label be rewritten | Role, version label, agent id and model of a committed review are frozen |
 
 ## What is still not proven
 

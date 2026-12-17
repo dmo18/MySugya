@@ -124,14 +124,21 @@ def pinned_evidence(module: str, daf: str) -> set:
     return {Path(k).name for k in (_pins(module).get("evidence") or {}) if k.startswith(f"evidence/{daf}/")}
 
 
+MODEL_FAMILIES = ("opus", "sonnet", "haiku", "fable", "gpt", "gemini", "llama", "mistral", "grok", "deepseek")
+
+
 def model_family(name: Any) -> str:
     """Canonical model family, so "opus", "Claude-Opus-4-1" and "opus" with a
-    hidden character are one model (red-team 2026-12-17)."""
-    flat = re.sub(r"[^a-z0-9]", "", str(name or "").lower())
-    for fam in ("opus", "sonnet", "haiku", "fable", "gpt", "gemini", "llama", "mistral", "grok", "deepseek"):
-        if fam in flat:
-            return fam
-    return flat
+    hidden character are one model (red-team 2026-12-17). A name that is not
+    plain ASCII or names no known family returns "", which every 1.2 check
+    treats as missing (second red-team: a Cyrillic letter or an unknown name
+    made a second "family")."""
+    raw = str(name or "")
+    if not raw.isascii():
+        return ""
+    flat = re.sub(r"[^a-z0-9]", "", raw.lower())
+    found = [fam for fam in MODEL_FAMILIES if fam in flat]
+    return found[0] if len(found) == 1 else ""
 
 
 def assurance_dir(module: str) -> Path:
@@ -962,6 +969,10 @@ def _read_packet_value(packet: Dict[str, Any], path: str) -> Any:
     return _get(packet["writeup"]["sugyot"][int(m.group(1))]["authored"], m.group(2))
 
 
+# Measured on the 180 planted-error catches of the 11a to 15b discovery
+# reviews: 169 quote within 60 characters of the change (171 with no limit).
+PLANT_CONTEXT = 60
+_QUOTE_SPLIT = re.compile(r"\.\.\.|\u2026|[\"\u201c\u201d]")
 _PIECE_SPLIT = re.compile(r"\.\.\.|\u2026|[\"\u201c\u201d\u2018\u2019'()\n]|\s-\s")
 
 
@@ -982,12 +993,30 @@ def reports_plant(finding: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
     for fp in fpaths:
         if not any(_touches({_norm_path(p) for p in s.get("paths") or []}, {fp}) for s in touched):
             return False
-    pieces = [x.strip(" .,;:") for x in _PIECE_SPLIT.split(str(finding.get("quote") or ""))]
+    pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
     pieces = [x for x in pieces if len(x) >= 4]
     if not pieces:
         return False
     afters = [(str(e.get("after") or ""), str(e.get("before") or "")) for s in touched for e in s.get("edits") or []]
-    if not all(any(x in a for a, _ in afters) for x in pieces):
+    # Every quoted piece must stand in the planted text within PLANT_CONTEXT
+    # characters of what the plant changed, and one piece must not be on the
+    # clean page at all (second red-team 2026-12-17: a quote of the field's
+    # unchanged remainder let a real error elsewhere in the field pass as a
+    # plant). A real error right beside a plant can still hide this way; the
+    # brief tells reviewers to file it separately.
+    def near(x: str, a: str, b: str) -> bool:
+        i = a.find(x)
+        if i < 0:
+            return False
+        pre = 0
+        while pre < min(len(a), len(b)) and a[pre] == b[pre]:
+            pre += 1
+        suf = 0
+        while suf < min(len(a), len(b)) - pre and a[-1 - suf] == b[-1 - suf]:
+            suf += 1
+        lo, hi = pre - PLANT_CONTEXT, len(a) - suf + PLANT_CONTEXT
+        return i >= lo and i + len(x) <= hi
+    if not all(any(near(x, a, b) for a, b in afters) for x in pieces):
         return False
     return any(x in a and x not in b for x in pieces for a, b in afters)
 
@@ -1155,6 +1184,8 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         key = json.loads(kpath.read_text(encoding="utf-8"))
         if key.get("daf") != daf or key.get("module") != module:
             problems.append(f"{rid}: seed key belongs to another page")
+        if v12:
+            problems.extend(f"{rid}: {x}" for x in key_problems(key))
         score = score_seeds(key, findings)
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
         out["evidence"]["key"] = file_sha256(kpath)
@@ -1167,6 +1198,29 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
     out["confirmed"] = counts
     problems.extend(f"{rid}: {x}" for x in probs)
     return out, problems
+
+
+MAX_VOID_SEEDS = 2
+MAX_SEEDS_PER_KEY = 12
+
+
+def key_problems(key: Dict[str, Any]) -> List[str]:
+    """1.2 checks on a seed key (second red-team 2026-12-17: voids were
+    unlimited and needed no reason, and a key with no packet digest added no
+    version to the count)."""
+    probs: List[str] = []
+    if not re.fullmatch(r"[0-9a-f]{64}", str(key.get("cleanPacketDigest") or "")):
+        probs.append("seed key has no cleanPacketDigest")
+    seeds = key.get("seeds") or []
+    if len(seeds) > MAX_SEEDS_PER_KEY:
+        probs.append(f"{len(seeds)} planted errors in one packet (at most {MAX_SEEDS_PER_KEY})")
+    voids = [x for x in seeds if x.get("void")]
+    if len(voids) > MAX_VOID_SEEDS:
+        probs.append(f"{len(voids)} planted errors voided (at most {MAX_VOID_SEEDS})")
+    for x in voids:
+        if len(str(x.get("voidReason") or "").strip()) < 20:
+            probs.append(f"voided planted error {x.get('id')} needs voidReason of at least 20 characters")
+    return probs
 
 
 def _handback(ev: Path, rid: str, out: Dict[str, Any], problems: List[str]) -> None:
@@ -1272,6 +1326,32 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
             if not isinstance(r, dict) or r.get("verdict") not in VERDICTS or len(str(r.get("reason") or "").strip()) < 20 \
                     or not str(r.get("finding") or "").strip():
                 probs.append(f"escalation ruling {r.get('finding') if isinstance(r, dict) else r!r} needs finding, verdict and reason")
+    if is_v12(rec):
+        # The escalation must rule on every S1 or S2 finding that is not a
+        # planted catch on the version it escalates, and on nothing else
+        # (second red-team 2026-12-17: a ruling on a made-up finding passed).
+        if not model:
+            probs.append("adjudicatorModel must name one known model family")
+        ev = evidence_dir(module, daf)
+        need = set()
+        for r in rec.get("reviews") or []:
+            if r.get("candidateFingerprint") != doc.get("candidateFingerprint"):
+                continue
+            fp = ev / f"{r.get('reviewId')}.findings.json"
+            kp = ev / f"{r.get('reviewId')}.key.json"
+            if not fp.exists():
+                continue
+            fdoc = json.loads(fp.read_text(encoding="utf-8"))
+            planted = set(score_seeds(json.loads(kp.read_text(encoding="utf-8")), fdoc)["seedFindingIds"]) if kp.exists() else set()
+            need |= {f"{r.get('reviewId')}/{f.get('id')}" for f in fdoc.get("findings") or []
+                     if f.get("severity") in BLOCKING and f.get("id") not in planted}
+        got = {str(r.get("finding")) for r in rulings or [] if isinstance(r, dict)}
+        if not need:
+            probs.append("the escalated version has no open S1 or S2 finding to rule on")
+        if need - got:
+            probs.append(f"escalation leaves findings unruled: {', '.join(sorted(need - got))}")
+        if got - need:
+            probs.append(f"escalation rules on findings that are not open on that version: {', '.join(sorted(got - need))}")
     return probs
 
 
@@ -1395,25 +1475,31 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
             seen[aid] = rid
         if r.get("contextId") != aid:
             probs.append(f"{rid}: contextId must equal agentId")
-        if not str(r.get("reviewerModel") or "").strip():
-            probs.append(f"{rid}: reviewerModel missing")
-    if not str(adjudication.get("leadModel") or "").strip():
-        probs.append("adjudication.json must name leadModel")
+        if not model_family(r.get("reviewerModel")):
+            probs.append(f"{rid}: reviewerModel must name one known model family ({', '.join(MODEL_FAMILIES)})")
+    if not model_family(adjudication.get("leadModel")):
+        probs.append("adjudication.json must name leadModel as a known model family")
     if ipath.exists() and rec.get("independentRulingsSha256") != file_sha256(ipath):
         probs.append("independent rulings file changed since the record was assembled")
     # Every review whose evidence is committed must be in the record, so a
     # review that found something cannot be left out.
     listed = {r.get("reviewId") for r in rec["reviews"]}
     esc_id = esc.get("adjudicatorId")
+    esc_file = esc.get("file")
     pinned = pinned_evidence(module, daf)
+    ind_ids = {oid for oid, _ in others if oid != esc_id}
+    allowed = {"adjudication.json", "independent-rulings.json"}
+    for rid in listed:
+        allowed |= {f"{rid}.findings.json", f"{rid}.key.json", f"{rid}.handback.txt"}
+    for oid in ind_ids:
+        allowed.add(f"{oid}.handback.txt")
+    if esc_id:
+        allowed |= {f"{esc_id}.handback.txt", str(esc_file or "")}
     for f in sorted(ev.iterdir()) if ev.exists() else []:
-        if f.name in pinned or f.name in ("adjudication.json", "independent-rulings.json") \
-                or re.fullmatch(r"(adjudication|record)-withdrawn-[0-9a-z-]+\.json", f.name):
-            continue
-        rid = re.sub(r"\.(findings|key)\.json$|\.handback\.txt$|\.json$", "", f.name, flags=re.I)
-        if rid in listed or rid == esc_id or re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-i\d+", rid):
-            continue
-        probs.append(f"{f.name}: evidence file not tied to any review, adjudicator or escalation in the record")
+        # Exact names only (second red-team: a review hidden under an
+        # adjudicator id or an archive name was never read).
+        if f.name not in pinned and f.name not in allowed:
+            probs.append(f"{f.name}: evidence file not tied to any review, adjudicator or escalation in the record")
     # A review's version label is bound to the packet its key was built from:
     # one packet, one label, and one label, one packet (red-team 2026-12-17:
     # relabelling reviews of the final page as other versions hid them).
@@ -1421,7 +1507,16 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     by_fp: Dict[str, set] = {}
     for r in rec["reviews"]:
         kp = ev / f"{r.get('reviewId')}.key.json"
-        if not kp.exists() or kp.name in pinned:
+        if kp.name in pinned:
+            continue
+        if not kp.exists():
+            # A review with no seed key cannot be bound to a packet, so it is
+            # counted on the final page (second red-team: a keyless S1 review
+            # labelled as an older version never blocked).
+            if r.get("candidateFingerprint") != rec.get("candidateFingerprint"):
+                probs.append(f"{r.get('reviewId')}: a review with no seed key must be labelled with the final version")
+            if r.get("role") in ("discovery", "confirmation"):
+                probs.append(f"{r.get('reviewId')}: a {r.get('role')} review needs its seed key")
             continue
         dg = json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest")
         by_digest.setdefault(str(dg), set()).add(r.get("candidateFingerprint"))
@@ -1526,11 +1621,13 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             incomplete.extend(waiver_problems(rec.get("roundLimitWaiver")))
         per: Dict[str, int] = {}
         for r in reviews:
-            if r["role"] == "confirmation":
+            # Every review but the ledger counts, whatever its role label
+            # (second red-team: extra reviewers relabelled as rechecks).
+            if r["role"] != "ledger":
                 per[r["candidateFingerprint"]] = per.get(r["candidateFingerprint"], 0) + 1
         for fp, n in per.items():
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
-                incomplete.append(f"{n} confirmation reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
+                incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
                                   "reviewers are not replaced until two come back clean, the page is held for the owner")
         models = {model_family(r.get("reviewerModel")) for r in clean}
         if len(clean) >= REQUIRED_CLEAN_REVIEWS and len(models) < 2:
@@ -1712,9 +1809,16 @@ def history_problems(module: str, base: str) -> List[str]:
                 continue
             new_rids = {r.get("reviewId") for r in new.get("reviews") or []}
             new_fps = {r.get("candidateFingerprint") for r in new.get("reviews") or []}
+            new_rows = {r.get("reviewId"): r for r in new.get("reviews") or []}
             for r in old.get("reviews") or []:
                 if r.get("reviewId") not in new_rids:
                     probs.append(f"{bf}: review {r.get('reviewId')} dropped from the record")
+                    continue
+                for k in ("role", "candidateFingerprint", "agentId", "reviewerModel", "contextId"):
+                    if k in r and new_rows[r.get("reviewId")].get(k) != r.get(k):
+                        # Second red-team 2026-12-17: roles and version labels
+                        # of listed reviews could be rewritten.
+                        probs.append(f"{bf}: {k} of review {r.get('reviewId')} changed after it was committed")
                 if r.get("candidateFingerprint") not in new_fps:
                     probs.append(f"{bf}: reviewed version {str(r.get('candidateFingerprint'))[:12]} dropped from the record")
     for hp in sorted(assurance_dir(module).glob("*.json")):

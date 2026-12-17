@@ -460,6 +460,19 @@ def test_selfcheck_paths() -> None:
 HANDBACK = "I reviewed the page from the Hebrew, line by line, and wrote my findings file. " * 4
 
 
+def _changed(seed: dict) -> str:
+    """What a reviewer quotes: the planted words with a little context."""
+    e = seed["edits"][0]
+    a, b = str(e["after"]), str(e["before"] or "")
+    pre = 0
+    while pre < min(len(a), len(b)) and a[pre] == b[pre]:
+        pre += 1
+    suf = 0
+    while suf < min(len(a), len(b)) - pre and a[-1 - suf] == b[-1 - suf]:
+        suf += 1
+    return a[max(0, pre - 10): len(a) - suf + 10]
+
+
 def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus", "sonnet"), extra: dict | None = None) -> dict:
     """Standard 1.2 evidence: harness agent ids, models, verbatim hand-backs,
     a ruling on every S1 or S2 finding, the lead's model named."""
@@ -475,7 +488,7 @@ def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus
     for rid, rng in (("mc1-2a-c1", 2), ("mc1-2a-c2", 3)):
         _, key = mc.seed_packet(packet(), rng)
         fs = [{"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted",
-               "quote": str(seed["edits"][0]["after"])} for i, seed in enumerate(key["seeds"])]
+               "quote": _changed(seed)} for i, seed in enumerate(key["seeds"])]
         fs += (extra or {}).get(rid, [])
         mc._dump(key, str(ev / f"{rid}.key.json"))
         mc._dump({"reviewId": rid, "pageReading": "x", "findings": fs}, str(ev / f"{rid}.findings.json"))
@@ -617,7 +630,7 @@ def test_v12_redteam() -> None:
     """Loopholes a blind red-team on another model found in the first 1.2 code (2026-12-17)."""
     import tempfile
 
-    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES)
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE)
     try:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -695,22 +708,83 @@ def test_v12_redteam() -> None:
             check(mc.build_record("demo", "2a", meta)[1] != [] or st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID",
                   "a hand-back copied from another review is refused")
 
-            # G3: escalation under 1.2 needs a real session and takes models from the reviews
+            # G3: escalation under 1.2 needs a real session, takes models from
+            # the reviews, and rules on exactly the open findings of its version
             meta = evidence_v12(root)
-            rec, _ = mc.build_record("demo", "2a", meta)
-            mc.MAX_CANDIDATES = 0
-            mc._dump({"candidateFingerprint": rec["candidateFingerprint"], "rulings": [
-                {"finding": "c1/R9", "verdict": "REJECTED", "reason": "The Hebrew on line 2 says what the write-up says."}]}, str(ev / "mc1-2a-x1.json"))
-            esc = {"adjudicatorId": "mc1-2a-x1", "adjudicatorModel": "haiku", "reviewerModels": ["none"], "file": "mc1-2a-x1.json"}
+            _, k_old = mc.seed_packet(packet(), 5)
+            k_old["cleanPacketDigest"] = "f" * 64
+            mc._dump(k_old, str(ev / "mc1-2a-d1.key.json"))
+            mc._dump({"reviewId": "mc1-2a-d1", "pageReading": "x", "findings": [
+                {"id": "R2", "severity": "S2", "paths": ["sugyot[0].display.title"], "problem": "Title wrong", "quote": "Rav Nachman"}]},
+                str(ev / "mc1-2a-d1.findings.json"))
+            (ev / "mc1-2a-d1.handback.txt").write_text(f"mc1-2a-d1: {HANDBACK} old version", encoding="utf-8")
+            adj = mc._load(str(ev / "adjudication.json"))
+            adj["reviews"]["mc1-2a-d1"] = {"R2": {"verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says the layer is wrong."}}
+            mc._dump(adj, str(ev / "adjudication.json"))
+            meta["reviews"].insert(0, {"reviewId": "mc1-2a-d1", "agentId": "a" + "7" * 16, "reviewerModel": "haiku",
+                                       "role": "discovery", "candidateFingerprint": "v-old"})
+            rec, probs = mc.build_record("demo", "2a", meta)
+            check(probs == [] and st(rec)[0] == "MEASURED", f"escalation sanity {probs} {st(rec)}")
+            mc.MAX_CANDIDATES = 1
+            esc_doc = {"candidateFingerprint": "v-old", "rulings": [
+                {"finding": "mc1-2a-d1/R2", "verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says the layer is wrong."}]}
+            mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
+            esc = {"adjudicatorId": "mc1-2a-x1", "adjudicatorModel": "fable", "reviewerModels": ["none"], "file": "mc1-2a-x1.json"}
             r5, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc))
             check(st(r5)[0] != "MEASURED", "an escalation with no agent id or hand-back does not count")
-            (ev / "mc1-2a-x1.handback.txt").write_text(f"mc1-2a-x1: {HANDBACK}", encoding="utf-8")
+            (ev / "mc1-2a-x1.handback.txt").write_text(f"mc1-2a-x1: {HANDBACK} escalation", encoding="utf-8")
             r6, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
-            check(st(r6)[0] == "MEASURED", "a real escalation on a model no reviewer used lets the page past the limit")
+            check(st(r6)[0] == "MEASURED", f"a real escalation on a model no reviewer used lets the page past the limit {st(r6)}")
             r7, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16, adjudicatorModel="Sonnet-4")))
             check(st(r7)[0] != "MEASURED", "the reviewers' models come from the reviews, not from a typed list")
+            mc._dump(dict(esc_doc, rulings=[dict(esc_doc["rulings"][0], finding="mc1-2a-d1/R99")]), str(ev / "mc1-2a-x1.json"))
+            r8, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
+            check(st(r8)[0] != "MEASURED", "an escalation that rules on a made-up finding and skips the open one does not count")
+            mc.MAX_CANDIDATES = saved[3]
+            mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
+
+            # second red-team, 2026-12-17
+            meta = evidence_v12(root)
+            (ev / "mc1-2a-i5.findings.json").write_text('{"reviewId": "mc1-2a-i5", "findings": []}', encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "a review hidden under an adjudicator id is refused")
+            (ev / "mc1-2a-i5.findings.json").unlink()
+            (ev / "record-withdrawn-2026-12-17.json").write_text("{}", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "a new file under an archive name is refused")
+            (ev / "record-withdrawn-2026-12-17.json").unlink()
+            m = copy.deepcopy(meta)
+            m["reviews"].append({"reviewId": "mc1-2a-b1", "agentId": "a" + "8" * 16, "reviewerModel": "haiku",
+                                 "role": "blind-recheck", "candidateFingerprint": "older-version"})
+            mc._dump({"reviewId": "mc1-2a-b1", "findings": []}, str(ev / "mc1-2a-b1.findings.json"))
+            (ev / "mc1-2a-b1.handback.txt").write_text(f"mc1-2a-b1: {HANDBACK} recheck", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a review with no key cannot be labelled as an older version")
+            (ev / "mc1-2a-b1.findings.json").unlink()
+            (ev / "mc1-2a-b1.handback.txt").unlink()
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            for sd in key["seeds"][:3]:
+                sd["void"] = True
+                sd["voidReason"] = "The plant did not produce a real error here."
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("voided" in x for x in mc.build_record("demo", "2a", meta)[1]), "more than two voided plants are refused")
+            key["seeds"][0].pop("void")
+            key["seeds"][1].pop("voidReason")
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("voidReason" in x for x in mc.build_record("demo", "2a", meta)[1]), "a voided plant needs a reason")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key.pop("cleanPacketDigest", None)
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("cleanPacketDigest" in x for x in mc.build_record("demo", "2a", meta)[1]), "a key without its packet digest is refused")
+            meta = evidence_v12(root)
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 1
+            m = copy.deepcopy(meta)
+            m["reviews"][1]["role"] = "blind-recheck"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] != "MEASURED", "relabelling a review's role does not escape the per-version cap")
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 4
+            for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
+                check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
+            check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")
     finally:
-        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES) = saved
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
 
 
 def test_history_check() -> None:
@@ -745,6 +819,12 @@ def test_history_check() -> None:
             (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec2))
             probs = mc.history_problems("demo", "HEAD")
             check(any("dropped" in x for x in probs), "a review or version dropped from a record is refused")
+            relabel = copy.deepcopy(rec)
+            relabel["reviews"][0]["candidateFingerprint"] = "older"
+            relabel["reviews"].append({"reviewId": "mc1-2a-c9", "candidateFingerprint": "v1"})
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(relabel))
+            check(any("changed after it was committed" in x for x in mc.history_problems("demo", "HEAD")),
+                  "the version label of a committed review cannot be rewritten")
             (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
             (ev / "mc1-2a-c1.findings.json").write_text('{"findings": [1]}')
             check(any("evidence changed" in x for x in mc.history_problems("demo", "HEAD")), "changed review evidence is refused")

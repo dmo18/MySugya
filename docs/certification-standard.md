@@ -384,6 +384,18 @@ or by `measured_cert.py history-check` on every pull request.
   file except `adjudication.json` and `independent-rulings.json` (both
   append-only) is immutable.
 
+- **Second red-team, same day.** Every evidence file must be exactly the
+  findings, key or hand-back of a listed review, the hand-back of a listed
+  adjudicator, or the escalation file; a review with no seed key is counted
+  on the final page; the per-version limit counts every review but the
+  ledger, whatever its role label; a seed key must carry its packet digest,
+  hold at most 12 planted errors and void at most 2, each with a written
+  reason; model names must be plain ASCII and name exactly one known family;
+  the lead may rule PLANTED alone only when every quoted piece is planted
+  text within 60 characters of the change; an escalation rules on exactly
+  the open S1/S2 findings of the version it escalates; and the role, version
+  label, agent id and model of a committed review never change.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review
