@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-17b-d2",
+ "daf": "17b",
+ "pageReading": "Lines 1-5 Gemara concludes (Rav Huna's resolution of the two showbread mishnayot): if Chamber of Lambs is SW it resolves, if NW it does not, so it was SW. Lines 6-8 objection: all turns to the right; answer: only in service, here mere reckoning. Lines 9-10 mishna: HP sacrifices first, takes first; baraita lines 10-17: sacrifices burnt/meal, eats sin/guilt, takes a loaf of two loaves, four or five of the showbread; Rabbi always five (Aaron half, sons half). Lines 17-22 Gemara: baraita itself difficult, first clause Rabbi, middle Rabbanan, last Rabbi, odd. Lines 23-24 Abaye: first and middle are Rabbanan, who concede on a piece not proper for HP. Line 25 catchword ומאי, continues 18a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "disagrees that it was more toward the southwest",
+   "problem": "Rashi says the tanna of Tamid agrees (מודי) that it was more to the southwest; English says disagrees.",
+   "fix": "agrees that it was more toward the southwest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מודי הוא דלצד מערבית דרומית"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "and further on it explains when four and when",
+   "problem": "English of Rashi 11 and 20 are exchanged: 11 (about the showbread chamber's corner) carries the text of 20 (further on it explains when four and when five), and 20 (ולקמיה מפרש מתי ארבע ומתי) carries the chamber-corner text.",
+   "fix": "Swap the English of 11 and 20",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לשכת לחם הפנים במזרחית"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "to break it and give a broken piece to the High Priest",
+   "problem": "English of Rashi 29 and 32 are exchanged: 29 (פלגא אלא בציר מפלגא ודקשיא לך) shows the text of 32 and 32 (למיפרסיה ולמיתב פרוסה לכ\"ג) shows the text of 29.",
+   "fix": "Swap the English of 29 and 32",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בציר מפלגא ודקשיא לך"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "he would take less than five, which he does not take",
+   "problem": "Hebrew: if he took half (five) he would not take less than five; English says taking half means taking less than five, garbling the argument against four.",
+   "fix": "for if he took a half, he would not take less than five",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "בציר מחמש לא שקיל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "number",
+   "quote": "three different things",
+   "problem": "The Gemara distinguishes two things (Temple service versus a mere reckoning), and the field itself lists only two; 'three' is wrong.",
+   "fix": "two different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page says this about doubt; invented claim.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ארבע או חמש ממעשה לחם הפנים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page contains no ruling of the Rambam; the dispute is left open.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי אומר לעולם חמש"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "within the Mishnah's own wording",
+   "problem": "The inconsistency is within the baraita, not the Mishnah (the next answer says baraita).",
+   "fix": "within the baraita's own wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הא גופה קשיא אמרת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Baraita",
+   "problem": "Step 4 reports the Gemara's question on the baraita's clauses (אימא מציעתא, אימא סיפא), not the baraita speaking.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אימא סיפא רבי אומר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs[0].lineId"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong line",
+   "quote": "yoma-017b-l23",
+   "problem": "Step 4 text is the baraita's clauses and the Gemara's question, which stand in segment l17 (lines 17-22); l23 (line 23) is Abaye's answer, which the step does not mention.",
+   "fix": "yoma-017b-l17",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אימא סיפא רבי אומר לעולם חמש"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Chamber of the Lambs = SW corner.",
+   "problem": "Topic is analytical/architectural and the bottom line is not named as a ruling of a source.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "layer",
+   "quote": "which burnt-offering or meal-offering to sacrifice",
+   "problem": "The offering details come from the baraita explanation, not the Mishnah sentence the step credits.",
+   "fix": "Credit the baraita for the detail"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Sefaria English accuracy (owner layer)"
+ ]
+}

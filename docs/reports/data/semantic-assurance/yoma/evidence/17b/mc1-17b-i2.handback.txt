@@ -1,0 +1,15 @@
+I wrote /tmp/adj2/17b/rulings.json with rulings on all 21 findings (10 from c1, 11 from c2). The ledger list was empty, so there are no ledger rulings.
+
+I rejected every finding. Each one describes text that the clean packet-v2.json does not contain, so each is a planted change and not a real error. The clean page already has the correct reading in every case:
+- "two sources" and "two things" in sugyot[0].argumentFlow[0].text and sugyot[0].learning.ahaMoment.
+- An empty finalRuling.
+- A takeaway with no doubt or stringency sentence.
+- The Mishnah speaker on step 1 of the second topic, Gemara on step 3, and Abaye on step 4.
+- Rabbi Yehuda HaNasi as the tanna who says always five.
+- "Rashi explains" in the glossary and "communal" in prerequisiteKnowledge[2].
+- "agrees" in rashi[2].en.
+- No Rambam sentence in display.whats.
+- "from the verse" in quizSeeds[0].answer.
+- Rashi English correctly placed at entries 3, 10, 15, 21, 23, 27, 30 and 32.
+
+mc1-17b-i2: CONFIRMED=0 REJECTED=21 SPILLOVER=0
