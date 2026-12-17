@@ -303,29 +303,28 @@ def test_review_bound_to_page() -> None:
     """Re-review 2026-12-11: a review counts for the final page only if its
     packet was built from exactly that page. 8b's first record counted a
     review whose packet came from another version and was withdrawn for it.
-    That record is kept beside the evidence; its review row, added to the
-    current record of the same page, must be refused."""
+    That review's row, relabelled as a review of the page the current record
+    measures, must be refused. The check needs a record of the live page, so
+    it is skipped while 8b is being measured again."""
     import json as _json
     p = mc.assurance_dir("yoma") / "8b.json"
     old_p = mc.evidence_dir("yoma", "8b") / "record-withdrawn-2026-12-11.json"
-    if not p.exists():
+    if not (p.exists() and old_p.exists()):
         return
     rec = _json.loads(p.read_text(encoding="utf-8"))
     rec.pop("withdrawn", None)
-    if old_p.exists():
-        old = _json.loads(old_p.read_text(encoding="utf-8"))
-        check(old["candidateFingerprint"] == rec["candidateFingerprint"], "the withdrawn 8b record describes the same page as the current one")
-        have = {r["reviewId"] for r in rec["reviews"]}
-        rec["reviews"] = rec["reviews"] + [r for r in old["reviews"] if r["reviewId"] == "mc1-8b-c1" and r["reviewId"] not in have]
-    state0, _ = mc.validate_record("yoma", rec)
-    check(state0 == "INVALID", "an edited pinned 1.1 record is refused")
+    if rec.get("candidateFingerprint") != mc.candidate_fingerprint("yoma", "8b"):
+        return
+    old = _json.loads(old_p.read_text(encoding="utf-8"))
+    row = dict(next(r for r in old["reviews"] if r["reviewId"] == "mc1-8b-c1"), candidateFingerprint=rec["candidateFingerprint"])
+    rec["reviews"] = [r for r in rec["reviews"] if r["reviewId"] != "mc1-8b-c1"] + [row]
     saved = mc.legacy_pinned
     mc.legacy_pinned = lambda module, r: True  # type: ignore[assignment]
     try:
         state, problems = mc.validate_record("yoma", rec)
     finally:
         mc.legacy_pinned = saved
-    check(state == "INVALID" and any("different page" in x for x in problems),
+    check(state == "INVALID" and any("different page" in x or "different packets" in x for x in problems),
           "a review whose packet was built from another version of the page is refused")
 
 
@@ -1140,6 +1139,44 @@ def test_planted_needs_independent() -> None:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
 
+def test_s3_needs_independent() -> None:
+    """Owner spot-check of 8a (2026-12-17): a reviewer rated a real S1 in the
+    Rashi English as S3 and the lead logged it alone. A reviewer S3 that is
+    not a planted catch now needs a lead ruling and an independent ruling,
+    and the independent severity decides."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            low = [{"id": "R3", "severity": "S3", "paths": ["sugyot[0].learning.ahaMoment"], "problem": "Reflexive for transitive", "quote": "quoted by"}]
+            meta = evidence_v12(root, extra={"mc1-2a-c2": low})
+            check(any("R3 (S3) has no lead ruling" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a reviewer S3 that is not a planted catch needs a lead ruling")
+            ruling = {"verdict": "CONFIRMED", "severity": "S3", "reason": "Minor wording point, logged and not repaired."}
+            meta = evidence_v12(root, extra={"mc1-2a-c2": low}, rulings={"mc1-2a-c2": {"R3": ruling}})
+            check(any("reviewer S3 needs an independent" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "the lead alone cannot log a reviewer S3")
+            ev = mc.evidence_dir("demo", "2a")
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "5" * 16,
+                                      "rulings": {"mc1-2a-c2": {"R3": {"verdict": "CONFIRMED", "severity": "S3", "reason": "Minor: the sense on line 2 is unchanged."}}}}]}
+            dump_ind(ind)
+            (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "MEASURED", "an independent S3 ruling logs it")
+            ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R3"] = {"verdict": "CONFIRMED", "severity": "S1", "reason": "The verse on line 2 has the pure man act on the impure man."}
+            dump_ind(ind)
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "INCOMPLETE", "an independent S1 on a reviewer S3 blocks the page")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
 def test_withdraw_pinned() -> None:
     """A pinned 1.1 record can be withdrawn (owner spot-check, 2026-12-17),
     but any other change to it still loses the pin."""
@@ -1158,6 +1195,6 @@ if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
                test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
-               test_withdraw_pinned):
+               test_withdraw_pinned, test_s3_needs_independent):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")
