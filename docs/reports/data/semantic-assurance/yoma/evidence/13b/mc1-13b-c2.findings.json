@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-13b-c2",
+ "daf": "13b",
+ "pageReading": "Lines 1-19: finishing the 13a objection, the Gemara tries (a) 'on condition your counterpart dies' (left without a house), (b) two gets, 'counterpart does not die' and 'you do not enter the synagogue' (both valid, no wife), (c) 'counterpart does not die' / 'I enter the synagogue': if one dies the other stands; objection that the counterpart dies mid-service (two houses); answer: he sees her about to die and enters the synagogue first, making her get valid retroactively. Lines 20-21: Rav Asi/Rav Avira objects: two yevamot of one house would not do yibum; answered by yevimto yevimto. Lines 22-23: Ravina/Rav Sherevya: an arusa; answered by hachutza. Lines 24-29: baraita, High Priest offers as onen, does not eat; R. Yehuda 'all day'; Rava: needed only to bring him from his house; Abaye objects from the baraita that R. Yehuda has a priest leave mid-service (R. Yosei: completes); Rava: 'what is all day - to say', catchword cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye says 'the whole day' is needed only to bring him from his house",
+   "problem": "The first explanation (needed only to bring him from his house) is Rava's, not Abaye's.",
+   "fix": "Speaker Rava; Rava says 'the whole day' is needed only to bring him from his house.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר רבא לא נצרכה אלא להביאו מתוך ביתו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava objects: according to Rabbi Yehuda we remove him",
+   "problem": "The objection from the baraita is Abaye's, not Rava's; and the new explanation that breaks off is Rava's, not Abaye's.",
+   "fix": "Speaker Abaye objects; Rava then begins another explanation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר ליה אביי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye's first explanation is refuted by Rava, and Abaye begins another explanation that is cut off",
+   "problem": "Throughout these fields the roles of Rava and Abaye are exchanged: Rava gives the first explanation, Abaye objects, Rava begins the new one.",
+   "fix": "Swap the two names in each field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אלא אמר רבא מאי כל היום"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What challenge does Rava raise against Abaye's interpretation of 'kol hayom'?",
+   "problem": "Abaye raises the challenge against Rava's interpretation, not the reverse; the cut-off explanation is Rava's.",
+   "fix": "Abaye challenges Rava's interpretation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר ליה אביי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "finalRuling is filled on a topic the page leaves open and cut off; no ruling stated.",
+   "fix": "Empty string.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא אמר רבא מאי כל היום"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "A bottom line is given as a ruling, but the page states no halachic ruling; it only shows the formula that works as a Gemara answer.",
+   "fix": "Empty string.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא קיימא הא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "rule beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Rambam's ruling appears nowhere on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אי חזי לה דקא בעיא למימת"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "makes her get invalid retroactively",
+   "problem": "The Gemara says he makes her get valid retroactively (so the other wife is not a second house), not invalid; this also contradicts the same topic's misconception text.",
+   "fix": "makes her get valid retroactively.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ומשוי לגיטא דהא גיטא למפרע"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi (or, some say, Rav Avira)",
+   "problem": "Step 2 is Ravina (or Rav Sherevya); the speaker is given as Rav Asi, who spoke on step 1.",
+   "fix": "Ravina (or, some say, Rav Sherevya)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "מתקיף לה רבינא ואיתימא רב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then three yevamot of one man",
+   "problem": "The Hebrew has two yevamot (and Rashi 'two wives'), not three; also 'three separate amplifications', 'three objections' (there are two objections).",
+   "fix": "Two yevamot; two objections.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "שתי יבמות הבאות מבית"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "'To bring him from his home' - it is a mitzva",
+   "problem": "The English of entries 9 and 19 is exchanged: entry 9 is the verse quoted from Leviticus, entry 19 is 'to bring him from his house, it is a mitzva'.",
+   "fix": "Swap the English of 9 and 19.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ומן המקדש לא יצא ולא יחלל"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "but regarding the High Priest they reversed their positions. 'he was",
+   "problem": "English of entries 11 and 26 is exchanged: 11 is 'Zevachim 16a: when his father or mother died he does not need to', 26 is 'regarding the High Priest they reversed positions'.",
+   "fix": "Swap the English of 11 and 26.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וגבי כהן גדול החליפו שיטתן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite",
+   "quote": "from the more stringent tithe",
+   "problem": "Hebrew says the lenient tithe (ha-kal), not the more stringent one.",
+   "fix": "from the lenient tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "וחומר ממעשר הקל"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 28,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Segment English and layout are owner layers; read only for agreement with the write-up.",
+  "Transliteration style 'yevamato' in sugyot[1].learning.memoryAnchor (S3 variant) not filed."
+ ]
+}

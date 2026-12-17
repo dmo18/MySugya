@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-13b-c1",
+  "daf": "13b",
+  "pageReading": "Lines 1-5: end of the 13a objection (the 'counterpart does not die' get may turn out retroactively not a get, so he served with two houses, lines 1-2); next formula 'on condition your counterpart dies' (lines 2-3), refuted: she may die and he is left without a house (lines 3-5). Lines 5-11: he divorces both, one 'on condition your counterpart does not die', the other 'on condition you do not enter the synagogue'; refuted: both conditions may hold, both gets valid, no house. Lines 11-20: final formula, one 'counterpart does not die', other 'on condition that I enter the synagogue'; if one dies the other remains; objection that the counterpart may die mid-service (retroactively two houses), answered: if he sees she is about to die he enters the synagogue first, making her get valid retroactively. Lines 20-22: Rav Asi (or Rav Avira) objects: then two yevamot from one house should not undergo yibum; answer 'yevimto yevimto' includes. Lines 22-23: Ravina (or Rav Sherevya): then an arusah should not undergo yibum; answer 'hachutza' includes her. Lines 24-29: baraita (tanu rabbanan): High Priest offers as an onen but does not eat; Rabbi Yehuda: the whole day. Rava: needed only to bring him from his house (Rashi: mitzva, to ease his distress). Abaye objects: for Rabbi Yehuda we remove him, citing a baraita (priest at the altar who hears of a death leaves, Rabbi Yehuda; Rabbi Yosei: completes). Rashi: that baraita is about a common priest; R. Yehuda strict, Rabbis lenient, and for the High Priest they reverse. Line 28-29: Rava begins a new explanation, cut off ('lomar', catchword).",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.oneLine", "sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.coreTension", "sugyot[1].learning.coreMove", "sugyot[1].learning.memoryAnchor", "sugyot[1].learning.learningBlocker", "sugyot[1].learning.takeaway.text", "sugyot[1].argumentFlow[0].label", "sugyot[1].argumentFlow[0].text", "sugyot[1].misconceptions[0].correction", "sugyot[1].visualizableElements[0].item", "sugyot[1].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three yevamot",
+      "hebrew": {"src": "g", "lines": [21], "quote": "שתי יבמות הבאות מבית"},
+      "problem": "The Gemara speaks of two yevamot from one house, and Rashi says 'his house' does not include two (אין כאן שתים); there are two objections. The topic says three yevamot, three wives, 'does not include three', 'three objections', 'three separate amplifications'.",
+      "fix": "Replace 'three' with 'two' throughout the topic (two yevamot, two wives, does not include two, two objections, two separate amplifications)."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [23], "quote": "החוצה לרבות את הארוסה"},
+      "problem": "The topic is an analytical exchange of objections and answers; no ruling is stated in the topic's lines. The finalRuling invents a halachic ruling.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 added claim beyond the page (later authority)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [22], "quote": "יבמתו יבמתו ריבה"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S1",
+      "rule": "S1 reversed term (Rashi)",
+      "quote": "the Rabbis stringent",
+      "hebrew": {"src": "r", "lines": [25], "quote": "לחומרא ורבנן לקולא"},
+      "problem": "Rashi says Rabbi Yehuda is stringent and the Rabbis lenient (ורבנן לקולא). The write-up makes the Rabbis stringent too, which also makes 'they reverse their positions' meaningless.",
+      "fix": "Rabbi Yehuda is strict there and the Rabbis lenient"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[0].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "The Mishnah: a High Priest offers sacrifices while an onen",
+      "hebrew": {"src": "g", "lines": [24], "quote": "תנו רבנן כהן גדול מקריב אונן"},
+      "problem": "The source is a baraita (tanu rabbanan), not a Mishnah; the step's own speaker and label say baraita.",
+      "fix": "The baraita: a High Priest offers sacrifices while an onen, but does not eat."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[3].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Baraita",
+      "hebrew": {"src": "g", "lines": [25], "quote": "אמר ליה אביי"},
+      "problem": "The challenge is spoken by Abaye, who cites a baraita; the speaker is given as the baraita itself.",
+      "fix": "Abaye"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 added sentence about later practice",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [26], "quote": "השתא לרבי יהודה אפוקי מפקינן ליה"},
+      "problem": "The page says nothing about later practice; the question is left open on this amud.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en", "rashi[16].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines",
+      "quote": "service, but sacred foods are forbidden to an onen, an a fortiori inference",
+      "hebrew": {"src": "r", "lines": [3], "quote": "שתי יבמות הבאות מאדם אחד"},
+      "problem": "Rashi 3 is about two yevamot from one man (במשמע: שתי יבמות הבאות מאדם אחד. שהיה לו שתי נשים לא) but carries the English of Rashi 16 (עבודה וקדשים אסורין לאונן קל), and Rashi 16 carries Rashi 3's English.",
+      "fix": "rashi[3].en: 'implied. Two yevamot coming from one man - if he had two wives, not even one of them should'; rashi[16].en: 'service, but sacred foods are forbidden to an onen, an a fortiori inference'."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en", "rashi[18].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between lines",
+      "quote": "(Deuteronomy 26): 'I have not eaten of it in my mourning.'",
+      "hebrew": {"src": "r", "lines": [4], "quote": "דהא בית אחד כתיב"},
+      "problem": "Rashi 4 (תתייבם אפילו אחת מהן דהא בית אחד כתיב: ארוסה לא תתייבם) carries the English of Rashi 18 (לא אכלתי באוני ממנו), and Rashi 18 carries Rashi 4's English about levirate marriage.",
+      "fix": "rashi[4].en: 'undergo levirate marriage, since one house is written. A betrothed woman does not undergo levirate marriage -'; rashi[18].en: '(Deuteronomy 26): I have not eaten of it in my mourning.'"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[17].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite",
+      "quote": "from the more stringent tithe",
+      "hebrew": {"src": "r", "lines": [17], "quote": "ממעשר הקל שאמרה"},
+      "problem": "Rashi argues a fortiori from the lenient tithe (מעשר הקל); the English says 'more stringent', reversing the inference.",
+      "fix": "from the lenient tithe, about which the Torah says"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.coreTension"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P9 background from the previous amud",
+      "quote": "The reasoning on 13a",
+      "problem": "The topic starts at line 20, not line 1, yet the field cites 13a. Rashi on this page (lines 2 and 5: כיון דאמרן לעיל; ואת אמרת לעיל) supports the content, so only the label points off the page.",
+      "fix": "The reasoning cited above (Rashi) that 'his house' means one wife..."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 28, "segmentsChecked": 9},
+  "notChecked": ["Segment English (Sefaria) checked for agreement only; segments[yoma-013b-l05].en renders בלא בית as 'without a wife', owner layer, not filed.", "conceptRefs were not judged as learner-facing claims."]
+}

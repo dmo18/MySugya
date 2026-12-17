@@ -1,0 +1,9 @@
+Rulings are in /tmp/adj2/13b/rulings.json and the file parses as JSON. I ruled 44 findings. 42 describe only text that is not in the clean packet, and the clean field is right. Two findings carry a real defect that is in the clean text too.
+
+CONFIRMED (both S2, P3 bottom line, both in packet-v1):
+- mc1-13b-d1 F11: clean sugyot[1].finalRuling says "The two-pronged conditional divorce formula remains valid." Lines 20-23 state no such ruling, so the write-up derived it itself.
+- mc1-13b-d2 F8: this is the same clean field. The quoted "invalid" is planted, but the clean "remains valid" has the same P3 defect.
+
+There are no ledger defects, so ledgerRulings is empty.
+
+mc1-13b-i2: PLANTED=42 CONFIRMED=2 REJECTED=0 SPILLOVER=0
