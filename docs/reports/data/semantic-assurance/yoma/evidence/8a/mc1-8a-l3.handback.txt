@@ -1,0 +1,21 @@
+Filled /tmp/rev/mc1-8a-l3/ledger.json in place from the Hebrew first (Vilna lines, pointed segments, Rashi), then the write-up. The checker fails only on the two defects I recorded.
+
+Summary
+1. Entries filled: 178 (88 for yoma-008a-s01, 90 for yoma-008a-s02). Every SEMANTIC entry has quoted claims. Every METADATA entry has a specific note. Both topics have a dafEndState and a full stale-content sweep. The s01 topic carries a continuity declaration for 7b, with previous-amud lines 3 to 18.
+2. Claims quoted: about 430. Previous-amud quotes (`"src": "p"`, `previousAmudContext: true`) appear only on the s01 step-01 speaker, prerequisiteKnowledge[0] and [2], and relatedSugyot[0]. s01 relatedSugyot[1] quotes lines 14 to 16 of this amud, outside its range, as a context claim.
+3. Defects recorded: S1 none, S2 none, S3 two, both of the P2 kind, where the words stand on a shared Vilna line but the link names the segment that begins later on that line.
+   - yoma-008a-s01 argumentFlow[step-06].sourceRefs[1].note: the words "לאפוקי נשבר הציץ דלא מרצה" end segment l08 on Vilna line 11, but the link names l11.
+   - yoma-008a-s02 argumentFlow[step-08].sourceRefs[1].note: the words "מעלה בעלמא" end segment l38 on Vilna line 39, but the link names l39.
+   I wrote no leadRuling.
+4. Stale sweep: found is false in every category for both topics. The two S3 link points are recorded as defects and noted under source_refs. The s02 relatedSugyot[1] reason (6a, the High Priest's separation) is supported only by Rashi 1 ("לפרישתו"). The 6a page was not in my packet, so I could not check that sugya itself.
+5. I found no problem in the owner layers (Sefaria English, layout). The Rashi helper English I read against the Hebrew looked fine, including Rashi 11 ("and he shall purify him").
+
+Checker last result, from `cd /tmp/rw8 && python3 scripts/measured_cert.py ledger-check --daf 8a --ledger /tmp/rev/mc1-8a-l3/ledger.json`:
+ledger check: FAIL
+PROBLEM: yoma-008a-s01 argumentFlow[step-06].sourceRefs[1].note: ledger records a defect (S3: right Vilna line, link names the segment that begins later on the shared line (P2)); it needs a repair, or a lead ruling of S3 or NONE with its reason
+PROBLEM: yoma-008a-s02 argumentFlow[step-08].sourceRefs[1].note: ledger records a defect (S3: right Vilna line, link names the segment that begins later on the shared line (P2)); it needs a repair, or a lead ruling of S3 or NONE with its reason
+(each of the two lines appears twice in the output)
+
+Remaining problems are only the two recorded S3 defects above.
+
+review id mc1-8a-l3

@@ -1,0 +1,22 @@
+Review mc1-8a-c5 for Yoma 8a is done. The findings file is /tmp/rev/mc1-8a-c5/findings.json, and `reviewer_selfcheck.py` printed "OK: form checks pass".
+
+Findings, by id:
+- F1, S1: step-01 speaker and `prerequisiteKnowledge[2]` say "Rabbah bar R. Yehuda". The 7b context lines on the page read "דאמר רבה בר רב הונא", so it is Rabbah bar Rav Huna. The Hebrew quote I filed sits on 8a lines 1-2, because the statement's start is on 7b.
+- F2, S1: "Rav Huna" stands in place of R. Yehuda throughout the topic s01, in 15 paths. The Hebrew line 6 names R. Yehuda ("ורבי יהודה לקבוע לו מקום").
+- F3, S1: `sugyot[0].learning.learningBlocker` says "three tanaim", but only two argue (R. Yehuda and R. Shimon).
+- F4, S1: `sugyot[1].display.whats` says the Gemara "accepts each" explanation. It rejects both.
+- F5, S1: `sugyot[1].argumentFlow[6].speaker` is "Baraita", but the Gemara asks the dilemma on R. Chanina Segan.
+- F6, S2: `sugyot[1].finalRuling` ("The halacha follows this conclusion...") fills in a bottom line the Gemara never states. This breaks P3.
+- F7, S2: `ahaMoment` adds "This became the accepted practice in later generations", which is beyond the page.
+- F8, S2: `reasoningPattern.notes` says "the Mishnah about the Name written on the flesh". The source is a baraita (והתניא).
+- F9, S1: the English of Rashi 4 and Rashi 14 is exchanged between the two lines.
+- F10, S1: the English of Rashi 7 and Rashi 19 is exchanged between the two lines.
+- F11, S1: Rashi 8 English says "lenient about it only as a mere elevated standard". The Hebrew "מחמרי" means strict.
+- F12, S3 (doubt): `sugyot[1].argumentFlow[0].speaker` is "Baraita", though the step opens with the Gemara's suggestion.
+- F13, S3: `sugyot[1].argumentFlow[7].sourceRefs[1]` names segment l39 for the words "מעלה בעלמא". Those words belong to l38 and stand on shared line 39 (P2).
+
+The segment English beside the Gemara matches the Hebrew in all 15 segments. I checked every topic field and all 35 Rashi lines, including verse actors. Rashi 11, "and he shall purify him", is correct.
+
+Not checked: Sefaria English accuracy beyond a broad comparison to the Hebrew, and the `relatedSugyot` claim about 6a, because it points to another amud.
+
+Review id: mc1-8a-c5. S1: 8, S2: 3, S3: 2.

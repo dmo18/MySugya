@@ -1,0 +1,22 @@
+Review mc1-8a-c4 of Yoma 8a is done. Findings are in /tmp/rev/mc1-8a-c4/findings.json and reviewer_selfcheck.py reports "OK: form checks pass".
+
+I read the Hebrew first, then Rashi, then the write-up. For every Rashi line that quotes a verse I worked out who acts on whom. Rashi 11 and 18 (Numbers 19:19, "and he shall purify him") are correct. Rashi 21 and 22 (the verse about destroying the names of the idols, Deut. 12) are also correct.
+
+Findings:
+- F1-F4, S1, rashiEn: the helper English is swapped between two pairs of Rashi lines, so the English does not translate the Hebrew above it.
+  - rashi[3].en and rashi[20].en are exchanged. Rashi 3 carries the "He shall not wash" English, and Rashi 20 carries the English about proper purity and sprinkling at its time.
+  - rashi[4].en and rashi[26].en are exchanged. Rashi 4 carries the "And we maintain... Shabbat 120b" English, and Rashi 26 carries the English about suspecting that today is the third day of impurity.
+- F5, S1: `sugyot[1].prerequisiteKnowledge[0]` says "tumah hutra (forbidden)". Hutra means permitted, as in Rabbi Yosei's view at l21-23 ("טומאה היתר היא בציבור").
+- F6, S2: the `sugyot[0].learning.takeaway.text` of the first topic adds "This is the source of the general rule that a doubt is always treated stringently." Nothing on the page says this.
+- F7 and F8, S2 (P3), `sugyot[0].finalRuling` and `sugyot[1].finalRuling`: both say "The halacha follows this conclusion" on analytical topics. The second topic's own `learning.resolution` says no ruling is stated, so the same screen contradicts itself.
+- F9, S2 (doubt): in `sugyot[1].argumentFlow[4].speaker`, the speaker "Baraita" should be the Gemara, citing a baraita. The step is the Gemara's challenge ("והתניא") and its "וקיימא לן" conclusion.
+- F10, S3 (doubt): `sugyot[1].display.whats` says the Gemara tries three explanations "and rejects each". The third explanation is accepted.
+
+I found no problems in:
+- the other argumentFlow speakers, the line ranges and the source line numbers;
+- the Rashi placements;
+- the Sefaria English shown beside the segments.
+
+Not checked: the cross-references to Shabbat 120b and Kiddushin 62a beyond what Rashi says, and the `relatedSugyot` ids.
+
+Review id: mc1-8a-c4. Findings: S1 = 5, S2 = 4, S3 = 1.

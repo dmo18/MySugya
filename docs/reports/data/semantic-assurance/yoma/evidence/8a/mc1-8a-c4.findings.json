@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-8a-c4",
+ "daf": "8a",
+ "pageReading": "Lines 1-3: completion of Rabba bar Rav Huna's kal v'chomer, tzitz (one mention) to tefillin (many). Lines 4-13: Gemara asks R. Shimon (tamid atones) about 'al mitzcho v'nasa'; answer: it fixes the place; R. Yehuda learns place from 'al mitzcho'; R. Shimon too, yes; then 'al mitzcho v'nasa' = fit for the forehead atones, excluding a broken tzitz; R. Yehuda learns the broken tzitz from mitzach/mitzcho, R. Shimon does not. Lines 14-20: baraita, R. Meir all seven days, R. Yosei third and seventh, R. Chanina Segan: parah priest all seven, Yom Kippur priest third and seventh. 21-26: dechuya (Meir) vs hetter (Yosei), rejected (why sprinkle at all), all hold dechuya. 26-35: tevila bizmana mitzva proposed for Meir/Yosei; challenged by baraita of the Name on flesh (Yosei: immerse normally); established first tanna not mitzva, Yosei mitzva; so all hold it, and they dispute hekesh of hazaah to tevila (35-36). 36-39: R. Chanina Segan dilemma; answer: does not compare, parah priest is ma'ala b'alma. 39-41: whose view is the baraita 'no difference between parah priest and High Priest except that this one' - cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew (P7)",
+   "quote": "'He shall not wash' - so that he not erase it; and the warning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובעינן טהרה מעלייתא והזאה בזמנה"
+   },
+   "problem": "The helper English on this line belongs to Rashi 20 (the two English lines are exchanged), so it does not translate this Hebrew line.",
+   "fix": "Use the English that translates this Hebrew line: for the community' - and proper purity is required, and sprinkling at its time; and every day there is"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew (P7)",
+   "quote": "for the community' - and proper purity is required, and sprinkling at its time; and every day there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לא ירחץ. שלא ימחקנו ואזהרה"
+   },
+   "problem": "The helper English on this line belongs to Rashi 3 (the two English lines are exchanged), so it does not translate this Hebrew line.",
+   "fix": "Use the English that translates this Hebrew line: 'He shall not wash' - so that he not erase it; and the warning"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew (P7)",
+   "quote": "'And we maintain' - in tractate Shabbat (120b),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לספוקי שמא היום יום שלישי הוא"
+   },
+   "problem": "The helper English on this line belongs to Rashi 26 (the two English lines are exchanged), so it does not translate this Hebrew line.",
+   "fix": "Use the English that translates this Hebrew line: reason to suspect that perhaps today is the third day of his impurity: during the first three and during the three"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew (P7)",
+   "quote": "reason to suspect that perhaps today is the third day of his impurity: during the first three and during the three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "במסכת שבת (דף קכ:)"
+   },
+   "problem": "The helper English on this line belongs to Rashi 4 (the two English lines are exchanged), so it does not translate this Hebrew line.",
+   "fix": "Use the English that translates this Hebrew line: 'And we maintain' - in tractate Shabbat (120b),"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted / forbidden)",
+   "quote": "tumah hutra (forbidden)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "טומאה היתר היא בציבור"
+   },
+   "problem": "Tumah hutra means impurity is permitted in the public setting (Rabbi Yosei's view), not forbidden; dechuya is overridden.",
+   "fix": "tumah hutra (permitted)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מצח מצחו לא משמע ליה"
+   },
+   "problem": "Nothing on the page says the broken-tzitz derivations are a source of a general rule about doubt being treated stringently.",
+   "fix": "Delete that sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "נפקא ליה מ״מצח״"
+   },
+   "problem": "The topic is a derivation exercise (resolution gives no halachic ruling); the finalRuling presents the tanaim's derivations as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line, contradicts learning.resolution",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מעלה בעלמא"
+   },
+   "problem": "learning.resolution of the same topic says no halachic ruling is stated and the amud ends mid-sentence; finalRuling says the halacha follows the conclusion. Same screen contradicts itself and a Gemara analysis is shown as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker (P4/S1 test), layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתניא הרי שהיה שם כתוב"
+   },
+   "problem": "The step is the Gemara's challenge (והתניא) and its conclusion (וקיימא לן); the baraita is only quoted inside it. The speaker should be the Gemara, citing a baraita.",
+   "fix": "Gemara, citing a baraita",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; same-screen disagreement",
+   "quote": "tries three explanations of the baraita's dispute and rejects each",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והכא בהא קמיפלגי"
+   },
+   "problem": "The third explanation (sprinkling compared to immersion) is accepted, not rejected; the sentence contradicts itself and learningQuestion's 'first three'.",
+   "fix": "tries three explanations and rejects the first two",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Truth of cross references to other tractates (Shabbat 120b, Kiddushin 62a) beyond what Rashi says",
+  "relatedSugyot ids"
+ ]
+}

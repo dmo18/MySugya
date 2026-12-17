@@ -1,0 +1,20 @@
+Ledger for Yoma 8a is filled in at /tmp/rev/mc1-8a-l4/ledger.json. The checker fails only on the one S3 defect I recorded, which needs a repair or a lead ruling.
+
+- **Entries and claims:** I filled 178 entries (88 in yoma-008a-s01, 90 in yoma-008a-s02) with 337 quoted claims. The METADATA entries carry specific one-sentence notes instead of quotes.
+- **dafEndState:** s01 is COMPLETE. s02 is MID_SENTENCE (line 40 ends "...אלא", line 41 is the catchword "שזה").
+- **Continuity:** I set a continuity declaration on s01 (previous amud 7b, lines 3-18). The previous-amud quotes are used only for the prerequisiteKnowledge items, the argumentFlow[step-01] speaker, and relatedSugyot[0].reason on s01. Where I could not tell the pages apart I treated the text as the previous amud's.
+- **previousAmudContext:** I also marked relatedSugyot[1].reason on s01 `previousAmudContext`, because it quotes lines 14-15 of this amud outside the topic's range. Those lines show the new tannaitic dispute on sprinkling.
+- **Stale-content sweep:** Both topics have all 16 categories filled with notes naming what I read. I set every `found` to false.
+- **Defect (S3), yoma-008a-s01 argumentFlow[step-01].sourceRefs[0].note:** The note says the kal v'chomer was "begun at the end of 7b". That is true, and 8a line 1 opens mid-sentence with ומה. But only 7b shows where it began, and this is not a background field, so the checker does not allow a previous-amud quote there. I quoted line 1 and recorded the defect. I judged it S3 because a learner is not misled. Under the standard's wording that a claim resting on another amud is S2, the lead may rule differently. I wrote no `leadRuling`.
+- **Page content:** I found no S1 or S2 in the write-up, the Rashi helper English or the Rashi placement (including Rashi 11 and 18, "him"). That was a close read of the Hebrew and the English, not a mechanical check.
+- **Owner layers:** Nothing to report on Sefaria English or layout.
+
+Checker last result, with the problem line repeated twice in its output:
+```
+PROBLEM: yoma-008a-s01 argumentFlow[step-01].sourceRefs[0].note: ledger records a defect (S3: ...); it needs a repair, or a lead ruling of S3 or NONE with its reason
+ledger check: FAIL
+```
+
+Defects recorded: S1 0, S2 0, S3 1 (the one above).
+
+Review id: mc1-8a-l4

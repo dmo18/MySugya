@@ -1,0 +1,30 @@
+Review mc1-8a-c7 of Yoma 8a is finished. The findings file is /tmp/rev/mc1-8a-c7/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+Main result: the second topic (sugyot[1], lines 14-41) has R. Meir and R. Yosei exchanged through most of its fields. The Hebrew says:
+- The baraita (lines 16-17) has R. Meir saying all seven days and R. Yosei saying only the third and seventh.
+- R. Meir holds tumah is dechuya (overridden) and R. Yosei holds it is hutra (permitted) (lines 21-22).
+- R. Meir holds we say immersion at its time is a mitzva, and R. Yosei holds we do not (lines 27-28).
+- R. Yosei is the one who says "he descends and immerses in his usual way" in the baraita about the Name written on the flesh (line 31).
+- R. Meir equates sprinkling with immersion and R. Yosei does not (line 35).
+
+The write-up reverses these in many fields. Those fields are: display.shortSummary, whats, hint, coreTension, coreMove, ahaMoment, memoryAnchor, reasoningPattern notes, argumentFlow steps 1 to 6, quizSeeds[0] and [1], both misconceptions, and both visualizableElements. They are filed as separate findings by quote, because the exchanged text differs from field to field.
+
+Other findings:
+- Speaker: sugyot[0].argumentFlow[2].speaker names Rabbah bar Rav Huna for the Gemara's answer "that verse comes to fix the place". His statement ended at line 4 (S1).
+- Polarity: sugyot[1].prerequisiteKnowledge[0] glosses hutra as "forbidden"; it means permitted (S1).
+- Misattributed Rashi: argumentFlow[1] of the second topic says "Rashi explains R. Yosei" for the dechuya reasoning. Rashi 2-6 explains R. Meir (S1).
+- Beyond the page: the second topic's takeaway adds "This became the accepted practice in later generations", and its finalRuling is filled in against precedent P3 (both S2).
+- Wrong layer and wrong number in the first topic (S2): display.whats says "the words of the Mishnah" where the text analysed is the Torah's verses. learningBlocker says "the three tanaim" where only two are discussed (marked doubtful).
+- Rashi English exchanged between lines, all S1 under P7: the English of Rashi 1 and 16 is swapped, and so is the English of Rashi 4 and 12.
+- Rashi 8 says "lenient" where מחמרי means stringent (S1).
+
+Checked and clean:
+- Rashi 11 and 18 render וחטאו correctly as "and he shall purify him".
+- The other Rashi lines and their links look right.
+- The Gemara English shown looks consistent with the Hebrew.
+- Line ranges and the vilnaLine values in source links look right.
+- The glossary and the page summary look right.
+
+Not checked: the relatedSugyot id 6a-s02, because it cannot be checked from the packet. I only skimmed the Sefaria English against the Hebrew.
+
+Review id: mc1-8a-c7. Findings: 30 at S1, 4 at S2, 0 at S3.

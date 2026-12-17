@@ -1,0 +1,27 @@
+Ledger audit of Yoma 8a, review id mc1-8a-l1. The ledger is filled in place at /tmp/rev/mc1-8a-l1/ledger.json. The checker (`ledger-check --daf 8a`) ends FAIL, and the only problems it reports are the four S3 defects I recorded. It reports no quote or range errors.
+
+**Counts**
+- Entries filled: 178, across topics yoma-008a-s01 and yoma-008a-s02. The dafLevel glossary and summary entries sit under s01.
+- Claims quoted: 407. METADATA entries carry a specific one-sentence note instead of a quote.
+- Both topics have all 16 stale-content sweep categories filled. All are `found: false`, each with a note naming what I looked at.
+- dafEndState: s01 is COMPLETE. s02 is MID_SENTENCE: line 40 ends "...ביום הכפורים אלא" and line 41 is only "שזה", so the amud stops mid-sentence.
+- `importsNextDafConclusion` is false everywhere. The write-up only says the baraita continues and never says what the continuation is (P1).
+
+**Defects recorded, by level**
+- S1 and S2: none.
+- S3, four, all in s01. They fail the checker until the lead repairs them or rules S3 or NONE.
+  1. `argumentFlow[step-01].speaker`: Rabbah bar Rav Huna is named only on 7b line 16, and the topic has no continuity declaration.
+  2. `prerequisiteKnowledge[2]`: the 7b background item. P9 allows it, but there is no continuity declaration.
+  3. `relatedSugyot[0].reason`: points to the end of 7b, same continuity gap.
+  4. `relatedSugyot[1].reason`: describes the next topic starting at line 14, outside this topic's range 1-13.
+- The 7b-based entries (1 to 3) are supported by quotes from the previous amud with `previousAmudContext` set. The checker rejected those quotes outright without the defect flag.
+- I wrote no `leadRuling`.
+
+**Content notes**
+- Rashi helper English: I found no defect. Rashi 11 renders וחטאו correctly as "and he shall purify him", and the Rashi 1 to 35 English matches its Hebrew.
+- Sefaria English and layout: nothing to report for the owner. The packet's Sefaria English field for the segments was empty (`en` null), so I could not check it.
+
+**Process note**
+Another auditor writing to the shared /tmp/lw directory overwrote my first fill script. I did not use or alter anyone else's ledger. I applied the final fixes with a script in a private directory, /tmp/lw_8a_l1_private. The shared /tmp/lw is now unreliable.
+
+The ledger contains no em or en dashes.

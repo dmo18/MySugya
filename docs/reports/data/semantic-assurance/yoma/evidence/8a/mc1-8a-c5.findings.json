@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-8a-c5",
+ "daf": "8a",
+ "pageReading": "Lines 1-3: kal v'chomer tzitz to tefillin completed (Rabbah bar Rav Huna, begun 7b). 4-6: R. Shimon challenged from 'al mitzcho v'nasa'; answered it fixes the place. 6-8: R. Yehuda's source for place is 'al mitzcho'; R. Shimon too, yes. 8-11: R. Shimon uses 'al mitzcho v'nasa' for fit-for-forehead, excluding a broken tzitz. 11-13: R. Yehuda derives broken tzitz from metzach/mitzcho; R. Shimon does not. 14-20: baraita, R. Meir all seven days, R. Yosei third and seventh, R. Chanina Segan priest of the heifer seven, High Priest third and seventh. 21-26: dechuya vs heter proposal, rejected, all hold dechuya. 26-34: tevila bizmana mitzva proposal; baraita of the Name on his flesh; established all hold it is a mitzva. 35-38: hekesh hazaah to tevila: R. Meir yes, R. Yosei no; R. Chanina does not compare, parah priest ma'ala. 39-41: baraita 'ein bein kohen hasoref' begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbah bar R. Yehuda",
+   "problem": "The kal v'chomer from tefillin is stated by Rabbah bar Rav Huna (printed on 7b context lines and 8a l.1 continuing), not Rabbah bar R. Yehuda.",
+   "fix": "Rabbah bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומה ציץ שאין בו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name / P8",
+   "quote": "Rav Huna",
+   "problem": "The Hebrew names R. Yehuda as the one who derives the place from 'al mitzcho' and the broken-tzitz exclusion from 'metzach'/'mitzcho'. No Rav Huna speaks on these lines; the page summary itself says R. Yehuda. The name Rav Huna is used throughout the topic in his place.",
+   "fix": "Replace Rav Huna with R. Yehuda in every field of this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורבי יהודה לקבוע לו מקום"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three tanaim",
+   "problem": "Only two tanna'im, R. Yehuda and R. Shimon, argue on these lines.",
+   "fix": "Students may think the two tanaim disagree here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "נשבר הציץ מנא ליה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity word",
+   "quote": "accepts each",
+   "problem": "The Gemara rejects both the dechuya/hutra and the immersion-at-its-time explanations, as the same sentence goes on to say; it does not accept each.",
+   "fix": "The Gemara tries two explanations of the baraita's dispute and rejects each",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הני תנאי סברי טומאה דחויה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "The dilemma on R. Chanina Segan (if he compares... if not...) is the Gemara's question; the baraita only reports his view.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ורבי חנינא סגן הכהנים אי מקיש"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The Gemara states no ruling; the page's own resolution says no halachic ruling is stated, and the field only repeats the takeaway. The page ends mid-sentence.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "אלא דכולי עלמא להני תנאי אמרינן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on this page speaks of later practice; added sentence beyond the text.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "וקיימא לן דבטבילה בזמנה מצוה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "rejected from the Mishnah about the Name written on the flesh",
+   "problem": "The source is a baraita (והתניא), not a Mishnah.",
+   "fix": "rejected from the baraita about the Name written on the flesh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתניא הרי שהיה שם כתוב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "on the seventh day; and sprinkling too, we compare it",
+   "problem": "Rashi 4 Hebrew says 'to suspect lest today is the third day of his impurity, in the first three and the last three'; its English renders Rashi 14 ('on the seventh day, and sprinkling too we compare it'). Rashi 14's English renders Rashi 4. The two English lines are exchanged.",
+   "fix": "Exchange the English of rashi[4] and rashi[14].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     14
+    ],
+    "quote": "בשלשה ראשונים ובשלשה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "in tractate Kiddushin, in chapter three (62a).",
+   "problem": "Rashi 7 Hebrew is 'Rabbi Yosei holds it is permitted for the community, for', but its English renders Rashi 19 (the Kiddushin reference); rashi 19's English renders Rashi 7.",
+   "fix": "Exchange the English of rashi[7] and rashi[19].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     19
+    ],
+    "quote": "במסכת קדושין בפ\"ג"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 polarity",
+   "quote": "lenient about it only",
+   "problem": "מחמרי means 'strict'; the line says one is strict about it only as a mere higher standard, not lenient.",
+   "fix": "strict about it only as a mere elevated standard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מחמרי בה אלא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Baraita",
+   "problem": "The step opens with the Gemara's suggestion before citing the baraita.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "נימא הני תנאי כהני תנאי דתניא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[7].sourceRefs[1]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-008a-l39",
+   "problem": "The words 'מעלה בעלמא' stand on line 39 but belong to segment l38; the ref names l39.",
+   "fix": "lineId yoma-008a-l38 with vilnaLine 39",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מעלה בעלמא כמאן אזלא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond comparison to Hebrew in broad terms",
+  "relatedSugyot 6a claim about another amud"
+ ]
+}
