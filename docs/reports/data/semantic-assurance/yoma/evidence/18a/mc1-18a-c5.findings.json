@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-18a-c5",
+ "daf": "18a",
+ "pageReading": "L1-7 (continuing Abaye from 17b): what is 'four or five'. Rabbis: incoming takes six, outgoing six, no payment for closing doors, so divide from twelve, one less than half, five. Rabbi Yehuda: incoming takes seven, two for closing doors, outgoing five, divide from ten, one less than half, four. L7-11: Rava: the whole baraita is Rabbi, who holds like Rabbi Yehuda (Rashi: takes half). Then why four? With a detained watch divide from eight, take four; without, from ten, take five. L11-12: if so, what is 'Rabbi says always five'? Kashya, left unresolved. L12-17 Mishnah: elders of the court read the order of the day before the High Priest, 'read with your mouth, perhaps you forgot or never learned'; erev YK morning at the eastern gate bulls, rams, sheep pass before him; seven days food and drink not withheld; erev YK at nightfall not much food, since food brings sleep. L17-23 Gemara: 'never learned', would we appoint such? Baraita: greater than his brethren in strength, beauty, wisdom, wealth; Acherim: if he has none his brethren make him great. Rav Yosef: First Temple vs Second Temple; Rav Asi: Marta bat Baitos brought a tarkava of dinars to King Yannai to appoint Yehoshua ben Gamla. L23-29: a tanna adds goats; our tanna omits them since they come for sin and he would be distressed; bull also for sin, but it is for him and his brethren the priests whose sins he knows and can return in repentance, not all Israel. Ravina: folk saying about your sister's son the officer. L29-35: seven days not withheld: baraita, Rabbi Yehuda ben Nekosa: feed him fine flour and eggs to loosen him; they said: all the more you bring him to heat (Rashi: keri). Sumakhos in the name of Rabbi Meir: not ABY / ABBY, some add white wine since it brings to impurity. L35-41: tanu rabbanan: a zav, we attribute to food and all kinds of food. Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira: not ChGBY nor GBM nor anything bringing to impurity (Rashi: the zav in his days of examination). What does that add? A baraita: five things bring a man to impurity: garlic, and (L41 catchword) cress; continues on 18b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Meir ben Nekosa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי יהודה בן נקוסא"
+   },
+   "problem": "The baraita names Rabbi Yehuda ben Nekosa, not Rabbi Meir ben Nekosa (the summary and segment English have it right).",
+   "fix": "Rabbi Yehuda ben Nekosa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Sumakhos in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "סומכוס אמר משום ר' מאיר"
+   },
+   "problem": "Sumakhos speaks in the name of Rabbi Meir, not Rabbi Yehuda (the step's own source note says Rabbi Meir).",
+   "fix": "Sumakhos in the name of Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Elazar ben Pinchas in the name of Rabbi Meir ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "משום רבי יהודה בן בתירא"
+   },
+   "problem": "Elazar ben Pinchas speaks in the name of Rabbi Yehuda ben Beteira, not Rabbi Meir ben Beteira.",
+   "fix": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sumakhos in the name of Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "תנו רבנן זב תולין"
+   },
+   "problem": "The rule that a zav's discharge is attributed to food is an anonymous baraita (tanu rabbanan), not Sumakhos in the name of Rabbi Meir, whose teaching ended on line 35 before it.",
+   "fix": "Baraita (the Sages taught)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "A zav is a man made pure by a genital discharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "ואינו זב לטומאת שבעה"
+   },
+   "problem": "A zav is made impure by his discharge (Rashi: a zav for the seven-day impurity); the item says pure, and contradicts the topic glossary.",
+   "fix": "A zav is a man made impure by a genital discharge"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number in the write-up's own count; same-screen disagreement with finalRuling",
+   "quote": "food is tied to impurity in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "The sentence names only two ways (lists of foods not fed, and the rule that a zav's discharge may be attributed to food), so 'three ways' is wrong.",
+   "fix": "food is tied to impurity in two ways",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לאתויי מאי לאתויי הא"
+   },
+   "problem": "The topic is a set of baraitot listing foods with differing versions and ends cut off mid-list; no ruling is stated in so many words, and 'the halacha follows' is the write-up's own claim. finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מסרו לו זקנים מזקני בית דין"
+   },
+   "problem": "Nothing on the page says anything about later generations' practice; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the qualities in the Mishnah belong to the First Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והתניא והכהן הגדול מאחיו"
+   },
+   "problem": "The qualities (strength, beauty, wisdom, wealth) are in the baraita, not the Mishnah; it is the Mishnah's unlearned High Priest that belongs to the Second Temple. As written the sentence also contradicts its own second half.",
+   "fix": "the qualities in the baraita belong to the First Temple"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not of this line (exchanged)",
+   "quote": "kav. 'Dinarei' - gold coins. 'Dayla' - an officer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "עשר בעי מיפלג ומחצה שלם אינו נוטל"
+   },
+   "problem": "Rashi 3 speaks of dividing from twelve, taking one less than half (five), and Rabbi Yehuda's two loaves; the English shown belongs to Rashi 49 (tarkava, dinarei, dayla).",
+   "fix": "he must divide; and since he cannot take a whole half, he takes one less than half - five. 'According to Rabbi Yehuda, who says the incoming watch takes two' - without dispute, as payment for the fact that he is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not of this line (exchanged)",
+   "quote": "he must divide; and since he cannot take a whole half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "קב: דינרי. זהובים: דיילא. שוטר"
+   },
+   "problem": "Rashi 49 glosses kav, dinarei (gold coins) and dayla (officer); the English shown is the translation of Rashi 3 about dividing the loaves.",
+   "fix": "kav. 'Dinarei' - gold coins. 'Dayla' - an officer"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not of this line (exchanged)",
+   "quote": "to their homes on the eve of Shabbat, and there is a watch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שכרם הם: בציר חדא מפלגא"
+   },
+   "problem": "Rashi 5 says 'they are its wages' and opens the lemma 'one less than half'; the English shown belongs to Rashi 17.",
+   "fix": "they are its wages. 'One less than half' -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not of this line (exchanged)",
+   "quote": "they are its wages. 'One less than half'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "למקומם בערב שבת ויש משמר"
+   },
+   "problem": "Rashi 17 says the watches go to their places on the eve of Shabbat and there is a watch (that lingers); the English shown belongs to Rashi 5.",
+   "fix": "to their homes on the eve of Shabbat, and there is a watch"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure), P7",
+   "quote": "is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "אבל בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says one with a seminal emission is impure even when it was involuntary (in contrast to the zav); the English says pure.",
+   "fix": "but one with a seminal emission is impure even involuntarily"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Sefaria segment English was read for agreement with the write-up only; no owner-layer findings filed (a typo 'shewbread in divided' in segment yoma-018a-l09 is Sefaria's text, cosmetic).",
+  "Rashi link placement beyond whether each line's words stand in its linked segments; the dinar/Monday/Thursday calendar logic in Rashi 12-35 was checked for translation only."
+ ]
+}

@@ -1,0 +1,7535 @@
+{
+ "module": "yoma",
+ "daf": "18a",
+ "candidateFingerprint": "75e61e65cd056c044fb27cc989a8984f64d53780675ea6de446bb129b50105ad",
+ "topics": [
+  {
+   "sugyaId": "yoma-18a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 12
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1-12 of the Hebrew; no leftover wrong count, loaf number or speaker from an earlier text."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbis, Rabbi Yehuda, Rava, Rabbi and the anonymous Gemara against lines 1-12; each is named as the Hebrew names them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with display.whats and quiz answers; Rava, Rabbi and Rabbi Yehuda are the same everywhere."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Looked at ahaMoment, resolution-type fields, takeaway and quiz answers; all end on the kashya at line 12 and none states a settled answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic ends at 'kashya' and every field keeps it a difficulty (takeaway type open_question); nothing claims it is resolved."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing here says what the next amud shows; the prerequisite about 17b is background taken from the previous amud, not the next."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each count (twelve, ten, eight, two for the doors) was matched to a printed line in the claims; none rests on something not on the page."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Two quiz seeds read against lines 1-12 and Rava's answer; both match the text as it stands."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "This topic has no finalRuling field, which agrees with an unresolved topic (P3)."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the first third of dafLevel.summary with lines 1-12; it says the same numbers and the same difficulty."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read coreMove, coreTension, learningBlocker and memoryAnchor against the Hebrew; the numbers agree with the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The learningBlocker mixes up the two calculations, a real confusion on these lines, with the right numbers for each."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot names 17b-s02 and 18a-s02 by id only; there is no description prose to be stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read both visualizable items against the counts on lines 2-11; the numbers match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Opened each sourceRef line (1, 4, 7, 8, 9, 10, 11) and each carries the words its note names."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All source lines (1-11) and all Hebrew quotes stand inside the declared range 1-12."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The seven days before Yom Kippur during which the High Priest is prepared; the Mishnah says they did not withhold food or drink from him then.",
+     "claims": [
+      {
+       "claim": "the seven days are the days of the High Priest's preparation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כל שבעת הימים"
+       }
+      },
+      {
+       "claim": "the aim is that he be familiar and practiced in the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "שיהא מכיר ורגיל בעבודה"
+       }
+      },
+      {
+       "claim": "food and drink were not withheld from him in those days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "these days stand beside Yom Kippur eve in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the Hebrew says only 'all the seven days' after Yom Kippur eve; that they are the seven days before Yom Kippur is not stated on this page."
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שִׁבְעַת הַיָּמִים",
+     "claims": [
+      {
+       "claim": "the term shivat ha-yamim as the Mishnah says it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כל שבעת הימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "shivat ha-yamim",
+     "claims": [
+      {
+       "claim": "transliteration of shivat ha-yamim, the Mishnah's all seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "שבעת הימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Ritual impurity caused by a seminal emission.",
+     "claims": [
+      {
+       "claim": "Rashi's comment is about keri, a seminal emission",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      },
+      {
+       "claim": "the foods are said to increase seed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "מרבים את הזרע"
+       }
+      },
+      {
+       "claim": "the baal keri is impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "בעל קרי טמא"
+       }
+      },
+      {
+       "claim": "white wine brings a man to impurity (the impurity at issue)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מביא את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "טֻמְאַת קֶרִי",
+     "claims": [
+      {
+       "claim": "the term for impurity of a keri, as Rashi words it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "בעל קרי טמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "tum'at keri",
+     "claims": [
+      {
+       "claim": "transliteration of the keri impurity Rashi names",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Half a se'ah (Rashi); Rav Asi reports that Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla High Priest.",
+     "claims": [
+      {
+       "claim": "Rashi: tarkava is half a se'ah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "חצי סאה"
+       }
+      },
+      {
+       "claim": "Rav Asi reports a tarkava of dinars brought by Marta bat Baitos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "it was brought to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla among the high priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "על דאוקמיה ליהושע בן גמלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תַּרְקַבָּא",
+     "claims": [
+      {
+       "claim": "the word tarkava is the one Rav Asi uses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "tarkava",
+     "claims": [
+      {
+       "claim": "transliteration of tarkava from Rav Asi's report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Three topics. First, the page explains when the High Priest takes four shewbread loaves and when five: under the Rabbis twelve loaves are divided and he takes one less than half, five; under Rabbi Yehuda two loaves go to the incoming watch for closing the doors, ten are divided and he takes four. Rava reads the whole baraita as Rabbi, who holds like Rabbi Yehuda: four when a watch is detained and eight are divided, five when ten are divided; Rabbi's words 'always five' leave his reading with a difficulty. Second, the Mishnah: elders of the court read the order of the day before the High Priest and ask him to read it himself, perhaps he forgot or never learned; on the morning of Yom Kippur eve they pass bulls, rams and sheep before him; all seven days they do not withhold food and drink, and at nightfall on Yom Kippur eve they do not let him eat much, because food brings sleep. The Gemara asks how a High Priest who never learned could be appointed, given a baraita that he must be greater than his brethren in wisdom; Rav Yosef answers that the baraita speaks of the First Temple and the Mishnah of the Second, citing Rav Asi's report that Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla. A tanna adds goats to the animals; the Gemara explains that our Mishnah leaves them out because they come for sin and he would be distressed, and that the bull differs because it comes for him and his fellow priests, whose sins he would know; Ravina cites a folk saying. Third, foods: the Sages reject Rabbi Yehuda ben Nekosa's fine flour and eggs because they bring the High Priest to heat; Sumakhos in the name of Rabbi Meir lists foods he is not fed; a baraita says a zav's discharge may be attributed to food, and Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira lists foods the zav is not fed; the Gemara then begins a baraita of five things that bring a man to impurity, garlic first, and the list continues on the next amud.",
+     "claims": [
+      {
+       "claim": "when the High Priest takes four loaves and when five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "under the Rabbis the incoming and outgoing watches take six each, twelve are divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוטל שש ויוצא נוטל שש"
+       }
+      },
+      {
+       "claim": "nothing is paid for closing the doors under the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ושכר הגפת דלתות"
+       }
+      },
+      {
+       "claim": "he takes one less than half, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בציר חדא"
+       }
+      },
+      {
+       "claim": "under Rabbi Yehuda the incoming watch takes seven, two for closing the doors",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "נוטל שבע שתים בשכר הגפת דלתות"
+       }
+      },
+      {
+       "claim": "the outgoing takes five, ten are divided and he takes four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נוטל חמש מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: the whole baraita is Rabbi, who holds like Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "four when a watch is detained, from eight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "five when none is detained, from ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "Rabbi's words always five are a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      },
+      {
+       "claim": "elders of the court read the order of the day before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מסרו לו זקנים מזקני בית דין וקורין לפניו"
+       }
+      },
+      {
+       "claim": "they tell him to read himself, perhaps he forgot or never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קרא אתה בפיך שמא שכחת"
+       }
+      },
+      {
+       "claim": "perhaps he never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא למדת"
+       }
+      },
+      {
+       "claim": "on the morning of Yom Kippur eve they pass bulls, rams and sheep before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "all seven days food and drink not withheld",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "at nightfall on the eve they do not let him eat much, food brings sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מפני שהמאכל מביא את השינה"
+       }
+      },
+      {
+       "claim": "the Gemara asks how a High Priest who never learned could be appointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד מי מוקמינן כי האי גוונא"
+       }
+      },
+      {
+       "claim": "a baraita: greater than his brethren in wisdom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "Rav Yosef: First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא כאן במקדש"
+       }
+      },
+      {
+       "claim": "Rav Asi: Marta bat Baitos brought a tarkava of dinars to King Yannai for Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "a tanna adds goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים"
+       }
+      },
+      {
+       "claim": "our Mishnah leaves them out because they come for sin and he would be distressed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "על חטא קא אתו חלשא דעתיה"
+       }
+      },
+      {
+       "claim": "the bull comes for him and his fellow priests, whose sins he would know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כיון דעליו ועל אחיו הכהנים הוא דאתי"
+       }
+      },
+      {
+       "claim": "Ravina cites a folk saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אמר רבינא היינו דאמרי אינשי"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda ben Nekosa: fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים"
+       }
+      },
+      {
+       "claim": "the Sages: all the more it brings him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כל שכן"
+       }
+      },
+      {
+       "claim": "Sumakhos in the name of Rabbi Meir lists foods not fed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר אין מאכילין"
+       }
+      },
+      {
+       "claim": "a zav's discharge may be attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira lists foods for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      },
+      {
+       "claim": "the Gemara begins a baraita of five things, garlic first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים מביאים את האדם לידי טומאה ואלו הן השום"
+       }
+      },
+      {
+       "claim": "the list continues on the next amud (it breaks off after garlic)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Four or five: the Rabbis and Rabbi Yehuda",
+     "claims": [
+      {
+       "claim": "the page asks four or five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "the Rabbis count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לרבנן דאמרי"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לר' יהודה דאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis' calculation",
+     "claims": [
+      {
+       "claim": "the Rabbis' calculation stands on line 1-3",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוטל שש ויוצא נוטל שש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda's calculation",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's calculation stands on lines 4-6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "נוטל שבע שתים בשכר הגפת דלתות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the voice explaining the Rabbis and Rabbi Yehuda is anonymous Gemara, no named speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Continuing the explanation from the previous amud: under the Rabbis, the incoming and outgoing watches take six loaves each and nothing is paid for closing the doors, so the High Priest divides from twelve and takes one less than half, five. Under Rabbi Yehuda, the incoming watch takes seven, two of them as payment for closing the doors, and the outgoing watch five, so he divides from ten and takes one less than half, four.",
+     "claims": [
+      {
+       "claim": "this continues the explanation of four or five (it opens with the connective and what is)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "the Rabbis: incoming takes six, outgoing takes six",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוטל שש ויוצא נוטל שש"
+       }
+      },
+      {
+       "claim": "nothing for closing the doors, so from twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "he takes one less than half, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מפלגא חמש שקיל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: incoming takes seven, two as payment for closing the doors",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "נוטל שבע שתים בשכר הגפת דלתות"
+       }
+      },
+      {
+       "claim": "the outgoing takes five and he divides from ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נוטל חמש מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "one less than half, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מפלגא ושקיל ארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation: the lines work out how many loaves are divided and what the High Priest takes under each view, without a question or a decision."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rava: the whole baraita is Rabbi's",
+     "claims": [
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר"
+       }
+      },
+      {
+       "claim": "the whole baraita is Rabbi's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כולה רבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava's statement",
+     "claims": [
+      {
+       "claim": "Rava's statement is on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the speaker is Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rava says the entire baraita is Rabbi's view, and Rabbi holds like Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "Rava: the entire baraita is Rabbi's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "and Rabbi holds like Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "וסבר לה כר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Claim: Rava puts forward a thesis about whose view the baraita is, and nothing is yet asked or answered in these lines."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Four with a detained watch, five without",
+     "claims": [
+      {
+       "claim": "four where a watch is detained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאיכא משמר המתעכב"
+       }
+      },
+      {
+       "claim": "five where none is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דליכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The question: what then is four",
+     "claims": [
+      {
+       "claim": "the question what then is four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואלא מאי ארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Detained watch or not",
+     "claims": [
+      {
+       "claim": "the answer splits on a detained watch or not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לא קשיא הא דאיכא משמר המתעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "From eight or from ten",
+     "claims": [
+      {
+       "claim": "eight when a watch is detained, ten otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara asks and answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואלא מאי ארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: what then is 'four'? He should take five. It answers: four is where a watch is detained, so the High Priest divides from eight; five is where no watch is detained, so he divides from ten.",
+     "claims": [
+      {
+       "claim": "the Gemara asks what then is four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ואלא מאי ארבע"
+       }
+      },
+      {
+       "claim": "he should take five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא חמש בעי למשקל"
+       }
+      },
+      {
+       "claim": "four is where a watch is detained, divided from eight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אי איכא משמר המתעכב משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "five is where none is detained, from ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer: after the objection the lines resolve it by splitting two cases, a detained watch and none."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi's 'always five' remains a difficulty",
+     "claims": [
+      {
+       "claim": "Rabbi says always five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי רבי אומר"
+       }
+      },
+      {
+       "claim": "it remains a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If so, what is Rabbi says always five; a difficulty",
+     "claims": [
+      {
+       "claim": "if so, what is Rabbi says always five, a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי הכי מאי רבי אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara raises it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי הכי מאי רבי אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: if so, what does 'Rabbi says: always five' mean? It concludes that this is a difficulty (kashya).",
+     "claims": [
+      {
+       "claim": "if so, what does Rabbi says always five mean",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי הכי מאי רבי אומר"
+       }
+      },
+      {
+       "claim": "the Gemara concludes kashya, a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "unresolved",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Unresolved: the lines end the discussion with kashya and give no answer."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.18a.4",
+     "claims": [
+      {
+       "claim": "Yoma.18a.4 is the segment with the detained watch or not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לא קשיא הא דאיכא משמר המתעכב"
+       }
+      },
+      {
+       "claim": "it names the case of a detained watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאיכא משמר המתעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.18a.5",
+     "claims": [
+      {
+       "claim": "Yoma.18a.5 is the segment with eight or ten divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "ten divided and five taken when none is detained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate: the lines need tracking several loaf counts across three views, which fits a middle level, not a beginner or advanced one."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When does the High Priest take four loaves, and when does he take five?",
+     "claims": [
+      {
+       "claim": "when four or five loaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "the High Priest takes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "חמש שקיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Four or five shewbread loaves, and a difficulty for Rava's reading",
+     "claims": [
+      {
+       "claim": "four or five loaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "a difficulty for Rava's reading (kashya after Rava's thesis)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "the difficulty is stated at the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The page explains when the High Priest takes four loaves and when five. Under the Rabbis, the incoming and outgoing watches take six each and nothing is paid for closing the doors, so twelve loaves are divided and the High Priest takes one less than half, five. Under Rabbi Yehuda, the incoming watch takes seven, two of them as payment for closing the doors, and the outgoing watch five, so ten are divided and he takes one less than half, four. Rava says the whole baraita is Rabbi's, and Rabbi holds like Rabbi Yehuda. Asked why the High Priest would then take four and not five, the Gemara answers: where a watch is detained, eight are divided and he takes four; where none is, ten are divided and he takes five. The Gemara then asks what Rabbi's words 'always five' mean on this reading, and leaves it as a difficulty (kashya).",
+     "claims": [
+      {
+       "claim": "when four loaves and when five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "Rabbis: six each, nothing for the doors, twelve divided, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוטל שש ויוצא נוטל שש"
+       }
+      },
+      {
+       "claim": "one less than half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בציר חדא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: seven with two for the doors, outgoing five, ten divided, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "נוטל שבע שתים בשכר הגפת דלתות"
+       }
+      },
+      {
+       "claim": "the outgoing takes five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נוטל חמש מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: the whole baraita is Rabbi's, who holds like Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "the Gemara asks why four and not five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא חמש בעי למשקל"
+       }
+      },
+      {
+       "claim": "a detained watch: eight divided, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "none detained: ten divided, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "what Rabbi's always five means is left as a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Detained watch - a priestly watch that stays on around a festival; Rashi explains that it takes two of the shewbread loaves.",
+     "claims": [
+      {
+       "claim": "a detained watch is a watch that stays (mishmar hamitakev)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משמר המתעכב"
+       }
+      },
+      {
+       "claim": "Rashi: it takes two of the loaves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "נוטל שתי חלות"
+       }
+      },
+      {
+       "claim": "Rashi: a watch stays around the festival",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומתעכב עד הרגל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מִשְׁמָר הַמִּתְעַכֵּב",
+     "claims": [
+      {
+       "claim": "the term as the Gemara has it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאיכא משמר המתעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "mishmar ha-mitakev",
+     "claims": [
+      {
+       "claim": "transliteration of the printed mishmar hamitakev",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "משמר המתעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rava keeps Rabbi's view that the High Priest takes half (so Rashi explains) and reaches four by changing how many loaves are divided: eight when a watch is detained, ten otherwise. Yet Rabbi's words 'always five' still leave his reading difficult.",
+     "claims": [
+      {
+       "claim": "Rabbi's view that the High Priest takes half (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאמר פלגא שקיל"
+       }
+      },
+      {
+       "claim": "Rava reaches four by dividing eight with a detained watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "ten otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "Rabbi's always five still leaves difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The page counts how many loaves are divided. The Rabbis: twelve, so the High Priest takes one less than half, five. Rabbi Yehuda: two loaves are the incoming watch's payment for closing the doors, so ten are divided and he takes four. Rava: the baraita is Rabbi's, who holds like Rabbi Yehuda; eight are divided when a watch is detained and ten when none is, giving four or five. Rabbi's 'always five' remains a difficulty.",
+     "claims": [
+      {
+       "claim": "the Rabbis divide twelve and he takes five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: two for closing the doors, ten divided, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: baraita is Rabbi's, who holds like Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "eight divided with a detained watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג"
+       }
+      },
+      {
+       "claim": "ten when none is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "always five remains a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The baraita says the High Priest takes four or five loaves, and that Rabbi says he always takes five. Rava reads the whole baraita as Rabbi and explains four as the case of a detained watch, but then Rabbi's 'always five' no longer fits, and the Gemara calls it a difficulty.",
+     "claims": [
+      {
+       "claim": "the baraita says four or five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "Rabbi says always five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי רבי אומר"
+       }
+      },
+      {
+       "claim": "Rava reads the whole baraita as Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "four explained as a detained watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאיכא משמר המתעכב"
+       }
+      },
+      {
+       "claim": "the Gemara calls the fit a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does Rava explain the baraita's four or five loaves, and what difficulty remains for his reading?",
+     "claims": [
+      {
+       "claim": "how Rava explains four or five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לא קשיא הא דאיכא משמר המתעכב"
+       }
+      },
+      {
+       "claim": "the remaining difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may mix up the calculations: in the first explanation the High Priest takes one less than half, five of twelve under the Rabbis and four of ten under Rabbi Yehuda; in Rava's reading he takes half, four of eight with a detained watch or five of ten without one.",
+     "claims": [
+      {
+       "claim": "Rabbis: one less than half, five of twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: four of ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נוטל חמש מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: four of eight with a detained watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "five of ten without one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "Rava's reading has Rabbi take half (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאמר פלגא שקיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Twelve, one less than half: five (the Rabbis). Ten, one less than half: four (Rabbi Yehuda). Rava: half of eight or half of ten, but 'always five' is a kashya.",
+     "claims": [
+      {
+       "claim": "twelve, one less than half: five (Rabbis)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "ten, one less than half: four (Rabbi Yehuda)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: eight or ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג"
+       }
+      },
+      {
+       "claim": "always five is a kashya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava explains the baraita's four and five by whether a watch is detained, eight loaves divided or ten, but Rabbi's statement that the High Priest always takes five does not fit his reading, and the Gemara leaves it as a difficulty.",
+     "claims": [
+      {
+       "claim": "Rava explains four and five by detained watch or not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "לא קשיא הא דאיכא משמר המתעכב"
+       }
+      },
+      {
+       "claim": "eight divided or ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "Rabbi's always five does not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי הכי מאי רבי אומר"
+       }
+      },
+      {
+       "claim": "the Gemara leaves it as a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "open_question: the topic ends on the words kashya, so the label for an unresolved question fits."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On 17b a baraita says the High Priest takes one of the two loaves and four or five of the shewbread, and Rabbi says always five; Abaye explains that the first and middle clauses follow the Rabbis, who agree that a broken loaf is not given to the High Priest. The explanation of 'four or five' at the top of this amud continues his statement.",
+     "claims": [
+      {
+       "claim": "17b: baraita takes one of two loaves and four or five of the shewbread",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ונוטל חלה משתי חלות ארבע או חמש"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi says always five",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "רבי אומר לעולם"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Abaye: first and middle clauses follow the Rabbis",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אמר אביי רישא ומציעתא רבנן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Rabbis agree a broken loaf is not given to the High Priest",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בפרוסה דלאו אורח ארעא למיתבה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the explanation of four or five on this amud continues his statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: this prerequisite rests on the previous amud (17b) but the topic carries no continuity declaration, so the page does not authorize background from another amud."
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "On a Shabbat when the priestly watches change, the incoming and outgoing watches share the twelve shewbread loaves.",
+     "claims": [
+      {
+       "claim": "incoming and outgoing watches each take six of twelve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "נוטל שש ויוצא נוטל שש"
+       }
+      },
+      {
+       "claim": "Rashi: the outgoing and incoming watch divide the loaves for that Shabbat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "למשמר היוצא ונכנס שזמנו קבוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "In the first explanation, the Rabbis divide twelve loaves and the High Priest takes five, one less than half; Rabbi Yehuda divides ten and he takes four. Rava reads the whole baraita as Rabbi, who holds like Rabbi Yehuda: four when a watch is detained and eight are divided, five when ten are divided. Rabbi's words 'always five' remain a difficulty for Rava.",
+     "claims": [
+      {
+       "claim": "the Rabbis divide twelve, he takes five, one less than half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda divides ten and takes four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: whole baraita is Rabbi, who holds like Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "רבא אמר כולה רבי"
+       }
+      },
+      {
+       "claim": "four when a watch is detained, eight divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "five when ten are divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "always five remains a difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How are the four or five loaves explained, and what remains difficult under Rava's reading?",
+     "claims": [
+      {
+       "claim": "the question of how four or five is explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומאי ארבע או חמש"
+       }
+      },
+      {
+       "claim": "what remains difficult in Rava's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לעולם חמש קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "With no detained watch, ten loaves are divided and the High Priest takes five. With a detained watch, eight are divided and he takes four.",
+     "claims": [
+      {
+       "claim": "no detained watch: ten divided and five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי ליכא משמר המתעכב מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "detained watch: eight divided and four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אי איכא משמר המתעכב משמנה בעי למפלג ושקיל ארבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Under Rava's explanation, how does a detained priestly watch change the High Priest's share?",
+     "claims": [
+      {
+       "claim": "how a detained watch changes the share under Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאיכא משמר המתעכב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Loaf-allocation diagram: twelve shewbread loaves, with two loaves for closing the doors and, in Rava's case, two for a detained watch, leaving ten or eight to divide",
+     "claims": [
+      {
+       "claim": "twelve loaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "two loaves for closing the doors",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שתים בשכר הגפת דלתות"
+       }
+      },
+      {
+       "claim": "a detained watch leaves eight to divide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג"
+       }
+      },
+      {
+       "claim": "ten to divide otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      },
+      {
+       "claim": "the detained watch's two loaves (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "נוטל שתי חלות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Diagram: the item is a picture of how twelve loaves split into the doors' two, a detained watch's share and the divided remainder."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Comparison table: the Rabbis, twelve divided, five; Rabbi Yehuda, ten divided, four; Rava's reading of Rabbi, eight divided with a detained watch, four, or ten without one, five",
+     "claims": [
+      {
+       "claim": "Rabbis: twelve divided, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לא משתים עשרה בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: ten divided, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מעשר בעי מיפלג"
+       }
+      },
+      {
+       "claim": "Rava: eight divided with detained watch, four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "משמנה בעי למפלג ושקיל ארבע"
+       }
+      },
+      {
+       "claim": "ten without, five",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מעשר בעי למפלג ושקיל חמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "table",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Table: the item compares three readings by loaves divided and loaves taken, which is a table's rows and columns."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-18a-s02",
+   "lineRange": {
+    "startVilnaLine": 12,
+    "endVilnaLine": 29
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read the steps and learning fields against lines 12-28; none repeats a wrong speaker or a wrong period from before."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked the Mishnah, the Gemara, Rav Yosef, Rav Asi, Ravina and Acherim against the Hebrew; the Mishnah is credited only with lines 12-17."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with display.whats and the quiz answers; Rav Yosef and Rav Asi are the same in each."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read ahaMoment, resolution, takeaway and quiz answers for the First and Second Temple answer; all give it as Rav Yosef's, as lines 21-23 do."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic does resolve the contradiction (Rav Yosef) and the goats and bull, and the fields say so only where the lines do."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing in this topic rests on the next amud; the goats and bull explanation ends on the page at line 27."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim is matched to a printed line or Rashi entry in the claims above; the First Temple remark rests on Rashi 43-44."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz seeds read against lines 21-27; both answers match the Hebrew and Rashi on tarkava."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling holds only the Mishnah's own rules on lines 12-17, named as the Mishnah's, which fits P3."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the second third of dafLevel.summary with lines 12-28; it agrees."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read coreMove, coreTension, learningBlocker, memoryAnchor and resolution against lines 12-28; they agree."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The learningBlocker (assuming every High Priest met the baraita) is a real mistake the page corrects with Rav Yosef."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot gives ids of 18a-s01 and 18a-s03 only; no description prose."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The sequence item follows the Mishnah's order on lines 12-17; only the loose KG wording is logged as S3."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Opened each sourceRef line (12, 14, 16, 17, 19, 21, 22, 24, 25, 28) and each carries what its note names."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All source lines (12-28) and quotes stand inside the declared range 12-29."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Elders read the order of the day before him",
+     "claims": [
+      {
+       "claim": "the elders read the order of the day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וקורין לפניו"
+       }
+      },
+      {
+       "claim": "the order of the day is read before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בסדר היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Elders read the order of the day",
+     "claims": [
+      {
+       "claim": "elders read the order of the day, line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מסרו לו זקנים מזקני בית דין וקורין לפניו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "this is the Mishnah, which opens with matni",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מתני' מסרו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Elders from the elders of the court read the order of the day before the High Priest and tell him to read it with his own mouth, perhaps he forgot or perhaps he never learned.",
+     "claims": [
+      {
+       "claim": "elders of the court read the order of the day before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מסרו לו זקנים מזקני בית דין וקורין לפניו"
+       }
+      },
+      {
+       "claim": "they tell him to read it with his own mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קרא אתה בפיך"
+       }
+      },
+      {
+       "claim": "perhaps he forgot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שמא שכחת"
+       }
+      },
+      {
+       "claim": "or perhaps he never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא למדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling: the Mishnah states what the elders do as the procedure, with no question or dispute in these words."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Animals passed before him on Yom Kippur eve",
+     "claims": [
+      {
+       "claim": "Yom Kippur eve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית"
+       }
+      },
+      {
+       "claim": "animals passed before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומעבירין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Eastern gate; bulls, rams and sheep",
+     "claims": [
+      {
+       "claim": "eastern gate, line 14",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעמידין אותו בשער מזרח"
+       }
+      },
+      {
+       "claim": "bulls, rams and sheep, line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "still the Mishnah, before the Gemara begins at line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "On the morning of Yom Kippur eve they stand him at the eastern gate and pass bulls, rams and sheep before him, so that he will be familiar and practiced in the service.",
+     "claims": [
+      {
+       "claim": "on the morning of Yom Kippur eve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית"
+       }
+      },
+      {
+       "claim": "they stand him at the eastern gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מעמידין אותו בשער מזרח"
+       }
+      },
+      {
+       "claim": "they pass bulls, rams and sheep before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "so that he will be familiar and practiced in the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כדי שיהא מכיר ורגיל בעבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling: the Mishnah prescribes what is done on the morning of the eve, a rule of procedure."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Food: not withheld, but limited at nightfall",
+     "claims": [
+      {
+       "claim": "food and drink are not withheld",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "limited at nightfall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "עם חשיכה לא היו מניחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "At nightfall they do not let him eat much",
+     "claims": [
+      {
+       "claim": "at nightfall they do not let him eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "עם חשיכה לא היו מניחין"
+       }
+      },
+      {
+       "claim": "eating much, line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכול הרבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "the Mishnah speaks, up to line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מפני שהמאכל מביא את השינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "All seven days they do not withhold food and drink from him. On Yom Kippur eve at nightfall they do not let him eat much, because food brings sleep.",
+     "claims": [
+      {
+       "claim": "all seven days they do not withhold food and drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כל שבעת הימים"
+       }
+      },
+      {
+       "claim": "not withholding food or drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "on Yom Kippur eve at nightfall they do not let him eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ערב יוה\"כ עם חשיכה לא היו מניחין"
+       }
+      },
+      {
+       "claim": "because food brings sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מפני שהמאכל מביא את השינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Ruling: the Mishnah gives a rule on diet, one allowance and one limit, as a plain ruling."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Would one appoint a High Priest who never learned?",
+     "claims": [
+      {
+       "claim": "would one appoint one who never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד מי מוקמינן כי האי גוונא"
+       }
+      },
+      {
+       "claim": "the question is posed as a challenge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מי מוקמינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Perhaps he never learned",
+     "claims": [
+      {
+       "claim": "perhaps he never learned, line 17-18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Greater than his brethren in wisdom",
+     "claims": [
+      {
+       "claim": "greater than his brethren in wisdom, line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara asks, opening with gemara after the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "גמ' בשלמא שמא"
+       }
+      },
+      {
+       "claim": "it cites a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "והתניא והכהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "'Perhaps he forgot' is understandable, but 'perhaps he never learned': would such a man be appointed? A baraita teaches from 'the priest who is greater than his brethren' that he must be greater than them in strength, beauty, wisdom and wealth; Acherim say that if he has nothing, his fellow priests make him great from what is theirs.",
+     "claims": [
+      {
+       "claim": "perhaps he forgot is understandable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשלמא שמא"
+       }
+      },
+      {
+       "claim": "but perhaps he never learned: would such a man be appointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד מי מוקמינן כי האי גוונא"
+       }
+      },
+      {
+       "claim": "a baraita on the priest greater than his brethren",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "והתניא והכהן"
+       }
+      },
+      {
+       "claim": "he must be greater in strength, beauty, wisdom and wealth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בכח בנוי בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "Acherim say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים אומרים"
+       }
+      },
+      {
+       "claim": "if he has nothing, his fellow priests make him great from what is theirs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "גדלהו משל אחיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question: the Gemara raises a challenge from a baraita against the Mishnah's phrase, and an answer follows in the next step."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef: First Temple and Second Temple",
+     "claims": [
+      {
+       "claim": "Rav Yosef answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא"
+       }
+      },
+      {
+       "claim": "First Temple and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Here the First Temple, here the Second",
+     "claims": [
+      {
+       "claim": "here the First Temple, here the Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef",
+     "claims": [
+      {
+       "claim": "Rav Yosef",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef answers that there is no difficulty: one source speaks of the First Temple and the other of the Second Temple.",
+     "claims": [
+      {
+       "claim": "Rav Yosef answers there is no difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא"
+       }
+      },
+      {
+       "claim": "one is the First Temple, one the Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer: Rav Yosef resolves the question the previous step raised by assigning each source to one period."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Marta bat Baitos and King Yannai",
+     "claims": [
+      {
+       "claim": "Marta bat Baitos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לינאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A tarkava of dinars to King Yannai",
+     "claims": [
+      {
+       "claim": "a tarkava of dinars to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס לינאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Asi",
+     "claims": [
+      {
+       "claim": "Rav Asi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ר' אסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "As Rav Asi said: Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla High Priest.",
+     "claims": [
+      {
+       "claim": "as Rav Asi said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דאמר ר' אסי"
+       }
+      },
+      {
+       "claim": "Marta bat Baitos brought a tarkava of dinars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "על דאוקמיה ליהושע בן גמלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Proof: introduced by 'as Rav Asi said' to support Rav Yosef's answer with a reported event."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Why our Mishnah leaves out goats",
+     "claims": [
+      {
+       "claim": "our Mishnah leaves out goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ותנא דידן מאי טעמא לא תנא שעירים"
+       }
+      },
+      {
+       "claim": "a tanna adds goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even the goats; why our tanna omits them",
+     "claims": [
+      {
+       "claim": "even the goats; why our tanna omits them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים ותנא דידן מאי טעמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara quotes the Mishnah and a tanna, then asks the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ותנא דידן מאי טעמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "A tanna teaches that goats were passed before him too. Our Mishnah does not list goats because they come for sin, and he would become distressed.",
+     "claims": [
+      {
+       "claim": "a tanna teaches also the goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים"
+       }
+      },
+      {
+       "claim": "why our Mishnah does not list goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לא תנא שעירים"
+       }
+      },
+      {
+       "claim": "because they come for sin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "על חטא קא אתו"
+       }
+      },
+      {
+       "claim": "he would become distressed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חלשא דעתיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Explanation: the Gemara gives the reason our Mishnah omits goats, after asking for it."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "The bull is different",
+     "claims": [
+      {
+       "claim": "the bull is different from the goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פר נמי על חטא הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The bull comes for him and his brethren the priests",
+     "claims": [
+      {
+       "claim": "the bull comes for him and his brethren the priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כיון דעליו ועל אחיו הכהנים הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous Gemara objects and answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אי הכי פר נמי על חטא הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara objects that the bull also comes for sin. It answers that the bull comes for him and his fellow priests: among his fellow priests, if anyone has a sin, he would know of it and bring him back in repentance, but among all Israel he does not know.",
+     "claims": [
+      {
+       "claim": "the bull also comes for sin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פר נמי על חטא הוא דאתי"
+       }
+      },
+      {
+       "claim": "it comes for him and his fellow priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כיון דעליו ועל אחיו הכהנים הוא דאתי"
+       }
+      },
+      {
+       "claim": "among his fellow priests, if anyone has a matter, he knows of it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אי איכא איניש"
+       }
+      },
+      {
+       "claim": "and brings him back in repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ומהדר ליה בתשובה"
+       }
+      },
+      {
+       "claim": "among all Israel he does not know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בכולהו ישראל לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Distinction: the objection that the bull also comes for sin is met by separating it from goats on who it atones for."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "Your sister's son the policeman",
+     "claims": [
+      {
+       "claim": "your sister's son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בר אחתיך"
+       }
+      },
+      {
+       "claim": "the policeman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "דיילא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Ravina's folk saying",
+     "claims": [
+      {
+       "claim": "Ravina's saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אמר רבינא היינו דאמרי אינשי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Ravina",
+     "claims": [
+      {
+       "claim": "Ravina",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אמר רבינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "Ravina says this is what people say: if your sister's son becomes a policeman, do not pass before him in the market. Rashi explains that since he knew you from before, he knows your wealth and your dealings and can find a pretext to take money from you.",
+     "claims": [
+      {
+       "claim": "Ravina says this is what people say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אמר רבינא היינו דאמרי אינשי"
+       }
+      },
+      {
+       "claim": "if your sister's son is a policeman, do not pass before him in the market",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אי בר אחתיך דיילא הוי חזי בשוקא"
+       }
+      },
+      {
+       "claim": "in the market",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בשוקא"
+       }
+      },
+      {
+       "claim": "Rashi: dayala is the king's officer",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "דיילא. שוטר"
+       }
+      },
+      {
+       "claim": "Rashi: since he knew you from before, he knows your wealth and dealings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         51
+        ],
+        "quote": "מתוך שהיה מכירך מתחילה"
+       }
+      },
+      {
+       "claim": "to find a pretext to take money",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         52,
+         52
+        ],
+        "quote": "למצוא עלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "analogy",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Analogy: a folk saying is brought as a parallel to why a close relative knows too much, not as a ruling."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Aḥerim dissent: wealth is not an actual prerequisite for the High Priest; rather, if he lacks property, his brethren the priests are to elevate him by making him wealthy from their own property, derived from \"the priest who is greater than his brethren\" (gaddelehu mishel eḥav).",
+     "claims": [
+      {
+       "claim": "Acherim say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אחרים אומרים"
+       }
+      },
+      {
+       "claim": "if he lacks property, his brethren the priests enlarge him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מנין שאם אין לו שאחיו הכהנים מגדלין אותו"
+       }
+      },
+      {
+       "claim": "derived from the priest who is greater than his brethren",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "והכהן הגדול מאחיו"
+       }
+      },
+      {
+       "claim": "gaddelehu mishel echav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "גדלהו משל אחיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.18a.10",
+     "claims": [
+      {
+       "claim": "Yoma.18a.10 is the segment with Rav Yosef and Rav Asi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא"
+       }
+      },
+      {
+       "claim": "Rav Asi's report about Marta bat Baitos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate: the page mixes Mishnah procedure, a challenge from a baraita and a reported event, a middle level of difficulty."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How could the Mishnah suppose that the High Priest might never have learned, if he must be greater than his brethren in wisdom?",
+     "claims": [
+      {
+       "claim": "perhaps he never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד"
+       }
+      },
+      {
+       "claim": "he must be greater than his brethren in wisdom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Preparing the High Priest, and how an unlearned High Priest could be appointed",
+     "claims": [
+      {
+       "claim": "preparing the High Priest, read the order of the day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מסרו לו זקנים מזקני בית דין וקורין לפניו"
+       }
+      },
+      {
+       "claim": "an unlearned High Priest could be appointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מי מוקמינן כי האי גוונא"
+       }
+      },
+      {
+       "claim": "First Temple and Second Temple answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: elders from the elders of the court read the order of the day before the High Priest and say to him: My master, High Priest, read with your own mouth, perhaps you forgot or perhaps you never learned. On the morning of Yom Kippur eve they stand him at the eastern gate and pass bulls, rams and sheep before him, so that he will be familiar and practiced in the service. All seven days they do not withhold food and drink from him, but on Yom Kippur eve at nightfall they do not let him eat much, because food brings sleep. The Gemara asks: 'perhaps he forgot' is understandable, but would one appoint a High Priest who never learned? A baraita teaches that he must be greater than his brethren in strength, beauty, wisdom and wealth. Rav Yosef answers: one source speaks of the First Temple and the other of the Second, as Rav Asi reports that Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla High Priest. A tanna teaches that goats were passed before him too; our Mishnah leaves them out because they come for sin and he would become distressed. The bull also comes for sin, but it comes for him and his fellow priests, and among them he would know anyone with a sin and bring him back in repentance, while among all Israel he does not know. Ravina cites the saying: if your sister's son becomes a policeman, do not pass before him in the market.",
+     "claims": [
+      {
+       "claim": "elders of the court read the order of the day before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מסרו לו זקנים מזקני בית דין וקורין לפניו"
+       }
+      },
+      {
+       "claim": "my master High Priest, read with your own mouth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אישי כהן גדול קרא אתה בפיך"
+       }
+      },
+      {
+       "claim": "perhaps you forgot or never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "שמא שכחת"
+       }
+      },
+      {
+       "claim": "never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא למדת"
+       }
+      },
+      {
+       "claim": "on Yom Kippur eve morning at the eastern gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית מעמידין אותו בשער מזרח"
+       }
+      },
+      {
+       "claim": "bulls, rams and sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "familiar and practiced in the service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מכיר ורגיל בעבודה"
+       }
+      },
+      {
+       "claim": "seven days food and drink not withheld",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "at nightfall not eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מניחין"
+       }
+      },
+      {
+       "claim": "food brings sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "המאכל מביא את השינה"
+       }
+      },
+      {
+       "claim": "perhaps he forgot is understandable, but never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד"
+       }
+      },
+      {
+       "claim": "a baraita: strength, beauty, wisdom and wealth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בכח בנוי בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "Rav Yosef: First Temple and Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      },
+      {
+       "claim": "Rav Asi: Marta bat Baitos, a tarkava of dinars, King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ליהושע בן גמלא"
+       }
+      },
+      {
+       "claim": "a tanna teaches goats too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים"
+       }
+      },
+      {
+       "claim": "goats come for sin and he would be distressed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חלשא דעתיה"
+       }
+      },
+      {
+       "claim": "the bull also comes for sin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פר נמי על חטא"
+       }
+      },
+      {
+       "claim": "it comes for him and his fellow priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עליו ועל אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "he would know and bring him back in repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מידע ידע ליה ומהדר ליה בתשובה"
+       }
+      },
+      {
+       "claim": "among all Israel he does not know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בכולהו ישראל לא"
+       }
+      },
+      {
+       "claim": "Ravina's saying about the sister's son who is a policeman",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אי בר אחתיך דיילא"
+       }
+      },
+      {
+       "claim": "do not pass before him in the market",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "בשוקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: elders read the order of the day before the High Priest; on the morning of Yom Kippur eve they pass bulls, rams and sheep before him; all seven days they do not withhold food and drink from him, and at nightfall on Yom Kippur eve they do not let him eat much, because food brings sleep.",
+     "claims": [
+      {
+       "claim": "the elders read the order of the day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וקורין לפניו"
+       }
+      },
+      {
+       "claim": "on the morning of Yom Kippur eve they pass bulls, rams and sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומעבירין"
+       }
+      },
+      {
+       "claim": "passing the animals before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "all seven days they do not withhold food and drink",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מונעין ממנו מאכל ומשתה"
+       }
+      },
+      {
+       "claim": "at nightfall they do not let him eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "עם חשיכה לא היו מניחין"
+       }
+      },
+      {
+       "claim": "because food brings sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מפני שהמאכל מביא את השינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Sleep; the Mishnah says food brings it on, so at nightfall on Yom Kippur eve the High Priest is not allowed to eat much.",
+     "claims": [
+      {
+       "claim": "food brings sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מפני שהמאכל מביא את השינה"
+       }
+      },
+      {
+       "claim": "at nightfall on Yom Kippur eve he is not allowed to eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "עם חשיכה לא היו מניחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שינה",
+     "claims": [
+      {
+       "claim": "the word sheina as the Mishnah has it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "המאכל מביא את השינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "sheina",
+     "claims": [
+      {
+       "claim": "transliteration of sheina, sleep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "המאכל מביא את השינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Half a se'ah (Rashi). Rav Asi reports that Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla High Priest.",
+     "claims": [
+      {
+       "claim": "Rashi: half a se'ah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "חצי סאה"
+       }
+      },
+      {
+       "claim": "Rav Asi: Marta bat Baitos brought a tarkava of dinars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "על דאוקמיה ליהושע בן גמלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "תַּרְקַבָּא",
+     "claims": [
+      {
+       "claim": "the word tarkava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "tarkava",
+     "claims": [
+      {
+       "claim": "transliteration of tarkava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's 'perhaps you never learned' is placed by Rav Yosef in the Second Temple, and Rav Asi reports that Marta bat Baitos brought a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla. Rashi adds that in the First Temple only priests fit by the Torah were appointed.",
+     "claims": [
+      {
+       "claim": "the Mishnah says perhaps you never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא למדת"
+       }
+      },
+      {
+       "claim": "Rav Yosef places it by Temple period",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא כאן במקדש"
+       }
+      },
+      {
+       "claim": "Rav Asi: Marta bat Baitos brought a tarkava of dinars to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ליהושע בן גמלא"
+       }
+      },
+      {
+       "claim": "Rashi: in the First Temple only fit priests were appointed, by the Torah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "על פי התורה כהנים מהוגנין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara sets the baraita on the High Priest's qualities against the Mishnah's 'perhaps you never learned', and Rav Yosef answers by period: First Temple and Second Temple, supported by Rav Asi's report that Marta bat Baitos brought dinars to King Yannai for appointing Yehoshua ben Gamla. On the animals, the Gemara explains that goats, which come for sin, would distress the High Priest, while the bull comes for him and his fellow priests, whose sins he would know and could bring to repentance.",
+     "claims": [
+      {
+       "claim": "the baraita on qualities against the Mishnah's never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "והתניא והכהן"
+       }
+      },
+      {
+       "claim": "Rav Yosef answers by period, First and Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      },
+      {
+       "claim": "supported by Rav Asi's report of dinars to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס לינאי"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ליהושע בן גמלא"
+       }
+      },
+      {
+       "claim": "goats come for sin and would distress him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "על חטא קא אתו חלשא דעתיה"
+       }
+      },
+      {
+       "claim": "the bull comes for him and his fellow priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עליו ועל אחיו הכהנים"
+       }
+      },
+      {
+       "claim": "he would know their sins and bring them to repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מידע ידע ליה ומהדר ליה בתשובה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah tells the High Priest to read the order himself in case he never learned it, yet a baraita requires the High Priest to be greater than his brethren in wisdom. Separately, the Mishnah lists bulls, rams and sheep but not goats, though a tanna includes goats, and the bull too comes for sin.",
+     "claims": [
+      {
+       "claim": "the Mishnah: read in case he never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא למדת"
+       }
+      },
+      {
+       "claim": "a baraita: greater than his brethren in wisdom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "the Mishnah lists bulls, rams and sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "a tanna includes goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תנא אף השעירים"
+       }
+      },
+      {
+       "claim": "and the bull too comes for sin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פר נמי על חטא הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How could the Mishnah consider a High Priest who never learned, if a baraita requires him to be greater than his brethren in wisdom, and why are goats not passed before him?",
+     "claims": [
+      {
+       "claim": "how the Mishnah could consider a High Priest who never learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד מי מוקמינן כי האי גוונא"
+       }
+      },
+      {
+       "claim": "a baraita requires wisdom",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "why goats are not passed before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מאי טעמא לא תנא שעירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may assume that every High Priest met the baraita's qualities. Rav Yosef distinguishes the First Temple, to which the baraita refers, from the Second Temple, when a High Priest who never learned could be appointed.",
+     "claims": [
+      {
+       "claim": "the baraita's qualities",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בכח בנוי בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "Rav Yosef distinguishes First Temple from Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כאן במקדש"
+       }
+      },
+      {
+       "claim": "First Temple: only fit priests appointed by the Torah (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "על פי התורה כהנים מהוגנין"
+       }
+      },
+      {
+       "claim": "Second Temple: a payment of dinars for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Elders read the order; bulls, rams and sheep pass by, but no goats; little food at nightfall. Wisdom in the First Temple; a tarkava of dinars in the Second.",
+     "claims": [
+      {
+       "claim": "elders read the order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וקורין לפניו"
+       }
+      },
+      {
+       "claim": "bulls, rams and sheep pass by",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "no goats in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לא תנא שעירים"
+       }
+      },
+      {
+       "claim": "little food at nightfall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא היו מניחין"
+       }
+      },
+      {
+       "claim": "wisdom in the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      },
+      {
+       "claim": "a tarkava of dinars in the Second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef: the qualities in the baraita belong to the First Temple; the Mishnah's High Priest who may never have learned belongs to the Second Temple, as Rav Asi's report about Marta bat Baitos and King Yannai shows. Goats are left out of the Mishnah because they would distress the High Priest; the bull differs because it comes for him and his fellow priests.",
+     "claims": [
+      {
+       "claim": "Rav Yosef: the baraita's qualities belong to the First Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא כאן במקדש"
+       }
+      },
+      {
+       "claim": "Rashi: in the First Temple only fit priests",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "על פי התורה כהנים מהוגנין"
+       }
+      },
+      {
+       "claim": "the Mishnah's High Priest who may never have learned: Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אלא שמא לא למד"
+       }
+      },
+      {
+       "claim": "Rav Asi's report on Marta bat Baitos and King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "goats left out because they would distress him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חלשא דעתיה"
+       }
+      },
+      {
+       "claim": "the bull differs, it comes for him and his fellow priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כיון דעליו ועל אחיו הכהנים הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Yosef reconciles the Mishnah with the baraita by period: the qualities required of the High Priest describe the First Temple, while in the Second Temple a High Priest who never learned could be appointed, as Rav Asi's report shows.",
+     "claims": [
+      {
+       "claim": "Rav Yosef reconciles Mishnah and baraita by period",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא כאן במקדש"
+       }
+      },
+      {
+       "claim": "the qualities describe the First Temple (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "על פי התורה כהנים מהוגנין"
+       }
+      },
+      {
+       "claim": "in the Second Temple a High Priest was appointed by a payment of dinars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "Rav Asi's report as the support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "דאמר ר' אסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual: the takeaway is the idea of resolving a contradiction by period, not a rule of practice or an open question."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The High Priest is prepared for seven days before Yom Kippur; the Mishnah here refers to them as 'all the seven days'.",
+     "claims": [
+      {
+       "claim": "the seven days of the High Priest's preparation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כל שבעת הימים"
+       }
+      },
+      {
+       "claim": "the Mishnah calls them all the seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "כל שבעת הימים"
+       }
+      },
+      {
+       "claim": "tied to Yom Kippur eve",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ערב יום כפורים שחרית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'before Yom Kippur' is not stated on this page; the Mishnah only says 'all the seven days' next to Yom Kippur eve, and the topic does not start at line 1."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "She brought a tarkava (Rashi: half a se'ah) of dinars to King Yannai for appointing Yehoshua ben Gamla High Priest. It supports Rav Yosef's answer that the Mishnah's High Priest who may never have learned belongs to the Second Temple, while the baraita's qualities describe the First.",
+     "claims": [
+      {
+       "claim": "she brought a tarkava of dinars to King Yannai",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס לינאי"
+       }
+      },
+      {
+       "claim": "Rashi: half a se'ah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "חצי סאה"
+       }
+      },
+      {
+       "claim": "for appointing Yehoshua ben Gamla",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "על דאוקמיה ליהושע בן גמלא"
+       }
+      },
+      {
+       "claim": "supports Rav Yosef's answer: Second Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא"
+       }
+      },
+      {
+       "claim": "the baraita's qualities describe the First",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "בחכמה ובעושר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What did Marta bat Baitos do, according to Rav Asi, and what does the Gemara use the report to show?",
+     "claims": [
+      {
+       "claim": "what Marta bat Baitos did according to Rav Asi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תרקבא דדינרי עיילא ליה מרתא בת בייתוס"
+       }
+      },
+      {
+       "claim": "the Gemara uses the report after Rav Yosef's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב יוסף לא קשיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Goats come for sin, so seeing them would distress him. The bull also comes for sin, but for him and his fellow priests; among them he would know anyone with a sin and bring him back in repentance, whereas among all Israel he does not know.",
+     "claims": [
+      {
+       "claim": "goats come for sin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "על חטא קא אתו"
+       }
+      },
+      {
+       "claim": "seeing them would distress him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חלשא דעתיה"
+       }
+      },
+      {
+       "claim": "the bull also comes for sin, but for him and his fellow priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כיון דעליו ועל אחיו הכהנים הוא דאתי"
+       }
+      },
+      {
+       "claim": "among them he knows anyone with a matter and brings him back in repentance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מידע ידע ליה ומהדר ליה בתשובה"
+       }
+      },
+      {
+       "claim": "among all Israel he does not know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בכולהו ישראל לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does our Mishnah not list goats among the animals passed before the High Priest, and why is the bull different?",
+     "claims": [
+      {
+       "claim": "why our Mishnah does not list goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מאי טעמא לא תנא שעירים"
+       }
+      },
+      {
+       "claim": "why the bull is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אי הכי פר נמי על חטא הוא דאתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Elders' preparation routine: read the service to the KG; on Yom Kippur eve morning, pass bulls, rams, and sheep before him; near nightfall, restrict how much he eats",
+     "claims": [
+      {
+       "claim": "the elders read the order of the day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "וקורין לפניו"
+       }
+      },
+      {
+       "claim": "on the morning of Yom Kippur eve pass bulls, rams and sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "פרים ואילים וכבשים"
+       }
+      },
+      {
+       "claim": "near nightfall they restrict how much he eats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "עם חשיכה לא היו מניחין"
+       }
+      },
+      {
+       "claim": "eat much",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכול הרבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the item uses the abbreviation 'KG' for the High Priest and 'the service' for the order of the day; loose wording only."
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Sequence: the Mishnah gives the preparations in time order, reading, the morning of the eve, then nightfall, which a sequence shows."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-18a-s03",
+   "lineRange": {
+    "startVilnaLine": 29,
+    "endVilnaLine": 40
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read the steps and fields against lines 29-40; the lists of foods and the speakers match the Hebrew, except the glossary gloss logged as S2."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Yehuda ben Nekosa, the Sages, Sumakhos for Rabbi Meir and Elazar ben Pinchas for Rabbi Yehuda ben Beteira against lines 29-37."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with display.whats and learning.resolution; each list is credited to the same tanna in all."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read ahaMoment, takeaway and quiz answers; none states what the cut-off baraita goes on to list."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The five things are shown as cut off after garlic everywhere (step-06, resolution, quiz 0); none presents the list as complete."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The write-up says the list continues on the next amud but names nothing past garlic (P1)."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each food and mnemonic is matched to lines 31-39; the one unsupported item is the muryas gloss (S2, logged in the entry)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read all three quiz seeds against lines 30-40 and Rashi 54-57; the answers match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "This topic has no finalRuling field, which fits a topic that lists teachings without deciding."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the last third of dafLevel.summary with lines 29-40; it agrees, including the cut-off at garlic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read coreMove, coreTension, learningBlocker and memoryAnchor against lines 29-40; they agree with the Hebrew."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The learningBlocker (mixing the lists) is a real risk on these lines; the lists named are the ones printed."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot names 18a-s02 and 18b-s01 by id only; no description prose to be stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "This topic has no visualizableElements, so there is no prose of that kind."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Opened each sourceRef line (30, 31, 35, 36, 39, 40) and each carries the words its note names."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All source lines (30-40) and quotes stand inside the declared range 29-40, with the Mishnah's words on line 29."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Fine flour and eggs to loosen him",
+     "claims": [
+      {
+       "claim": "fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "סלתות וביצים"
+       }
+      },
+      {
+       "claim": "to loosen him (lemasmeso)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כדי למסמסו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Fine flour and eggs",
+     "claims": [
+      {
+       "claim": "fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda ben Nekosa",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda ben Nekosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "רבי יהודה"
+       }
+      },
+      {
+       "claim": "ben Nekosa says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "בן נקוסא אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda ben Nekosa says they feed the High Priest fine flour and eggs to loosen his bowels.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda ben Nekosa says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "בן נקוסא אומר"
+       }
+      },
+      {
+       "claim": "they feed him fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים"
+       }
+      },
+      {
+       "claim": "to loosen him; Rashi: to loosen the food in his bowels so he need not relieve himself the next day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "למסמס אכילה שבמעיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "opinion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Opinion: a named tanna gives his own view on feeding the High Priest, set against the Sages in the next step."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "All the more you bring him to heat",
+     "claims": [
+      {
+       "claim": "they said to him: all the more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "you bring him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מביאו לידי חימום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They said to him: all the more so",
+     "claims": [
+      {
+       "claim": "they said to him all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "The Sages",
+     "claims": [
+      {
+       "claim": "they said to him, the Sages (unnamed plural)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "They said to him: all the more so you bring him to heat. Rashi explains: to a seminal emission, since fine flour and eggs increase seed.",
+     "claims": [
+      {
+       "claim": "they said to him all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "you bring him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שאתה מביאו לידי חימום"
+       }
+      },
+      {
+       "claim": "Rashi: to a seminal emission (keri)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      },
+      {
+       "claim": "fine flour and eggs increase seed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "מרבים את הזרע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Objection: the reply answers Rabbi Yehuda ben Nekosa by turning his reason against him, which is an objection to his view."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Foods withheld from the High Priest",
+     "claims": [
+      {
+       "claim": "foods not fed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sumakhos in the name of Rabbi Meir",
+     "claims": [
+      {
+       "claim": "Sumakhos in the name of Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Sumakhos in the name of Rabbi Meir",
+     "claims": [
+      {
+       "claim": "Sumakhos in the name of Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "The High Priest is not fed etrog, eggs or old wine (אב\"י); in another version also fatty meat (אבב\"י); and some add white wine, because white wine brings a man to impurity.",
+     "claims": [
+      {
+       "claim": "they do not feed him the foods of the mnemonic abi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אותו לא אב\"י"
+       }
+      },
+      {
+       "claim": "not etrog, eggs, old wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא אתרוג ולא ביצים ולא יין ישן"
+       }
+      },
+      {
+       "claim": "another version: not abbi, also not fatty meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ולא בשר שמן"
+       }
+      },
+      {
+       "claim": "some add white wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ויש אומרים אף לא יין לבן"
+       }
+      },
+      {
+       "claim": "because white wine brings a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מפני שהיין"
+       }
+      },
+      {
+       "claim": "it brings a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מביא את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching: Sumakhos reports a list in the name of Rabbi Meir, a statement of what is not fed with no dispute shown on these lines."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "A zav's discharge attributed to food",
+     "claims": [
+      {
+       "claim": "a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A zav: we attribute it to food",
+     "claims": [
+      {
+       "claim": "a zav: we attribute it to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita (the Sages taught)",
+     "claims": [
+      {
+       "claim": "the Sages taught (tanu rabbanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "תנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "A zav's discharge may be attributed to food and to all kinds of food. Rashi explains: if he ate a great deal, the discharge is attributed to the excess food and he is not a zav.",
+     "claims": [
+      {
+       "claim": "a zav, they attribute it to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "and to all kinds of food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מיני מאכל"
+       }
+      },
+      {
+       "claim": "Rashi: if he ate a great deal, it is attributed to the excess food",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "תולין לומר שמחמת רוב מאכל"
+       }
+      },
+      {
+       "claim": "and he is not a zav",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "ואינו זב לטומאת שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Statement: the baraita states a rule about a zav and food, with no objection, answer or example built into these words."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Foods withheld from the zav",
+     "claims": [
+      {
+       "claim": "foods not fed to the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+     "claims": [
+      {
+       "claim": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+     "claims": [
+      {
+       "claim": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "He is not fed milk, cheese, egg or wine (חגב\"י), nor bean water, fatty meat or muryas (גב\"ם), nor anything that brings to impurity. Rashi: this is during his days of examination.",
+     "claims": [
+      {
+       "claim": "he is not fed chagbi: milk",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "לא חלב"
+       }
+      },
+      {
+       "claim": "cheese",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ולא גבינה"
+       }
+      },
+      {
+       "claim": "egg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ולא ביצה"
+       }
+      },
+      {
+       "claim": "wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ולא יין"
+       }
+      },
+      {
+       "claim": "gabam: bean water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מי גריסין של פול"
+       }
+      },
+      {
+       "claim": "fatty meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ובשר"
+       }
+      },
+      {
+       "claim": "muryas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ומרייס"
+       }
+      },
+      {
+       "claim": "nor anything that brings to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ולא כל דברים המביאין לידי טומאה"
+       }
+      },
+      {
+       "claim": "Rashi: during his days of examination",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "בימי בדיקתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Teaching: a named tanna reports a list for the zav, a plain statement of what is not fed."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Five things that bring a man to impurity",
+     "claims": [
+      {
+       "claim": "five things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים"
+       }
+      },
+      {
+       "claim": "bring a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מביאים את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "What does it add",
+     "claims": [
+      {
+       "claim": "what does it add (leatoyei mai)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לאתויי מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Five things; garlic",
+     "claims": [
+      {
+       "claim": "five things; garlic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara asks, then cites a baraita (dataru rabbanan)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לאתויי מאי"
+       }
+      },
+      {
+       "claim": "the baraita rabbanan taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דת\"ר חמשה דברים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks what 'nor anything that brings to impurity' adds, and answers with a baraita: five things bring a man to impurity, and these are garlic; the list is cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "the Gemara asks what nor anything that brings to impurity adds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ולא כל דברים המביאין לידי טומאה לאתויי מאי"
+       }
+      },
+      {
+       "claim": "it answers with a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "דת\"ר חמשה דברים"
+       }
+      },
+      {
+       "claim": "five things bring a man to impurity, these are garlic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים מביאים את האדם לידי טומאה ואלו הן השום"
+       }
+      },
+      {
+       "claim": "the list is cut off at the end of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question: the step opens with the Gemara's question what the phrase adds, with the baraita begun only as its answer, and it breaks off."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.18a.14",
+     "claims": [
+      {
+       "claim": "Yoma.18a.14 is the segment that quotes the Mishnah and Rabbi Yehuda ben Nekosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "כל שבעת הימים לא היו מונעין וכו'"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda ben Nekosa: fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "בן נקוסא אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.18a.15",
+     "claims": [
+      {
+       "claim": "Yoma.18a.15 is the segment of Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר"
+       }
+      },
+      {
+       "claim": "foods not fed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate: the lines list several foods and mnemonics across four tannaim, which needs some background but no deep reasoning."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which foods are withheld from the High Priest, and from a zav, because they may bring a man to impurity?",
+     "claims": [
+      {
+       "claim": "which foods are not fed to the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "and to a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "because they bring a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מביא את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Foods that may bring a man to seminal impurity",
+     "claims": [
+      {
+       "claim": "foods that bring a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מביא את האדם לידי טומאה"
+       }
+      },
+      {
+       "claim": "seminal (keri) heat, per Rashi on bringing him to heat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'seminal impurity' in the title is Rashi's reading of heat for the High Priest; the zav lists on lines 36-39 speak only of impurity, not seminal impurity."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda ben Nekosa says they feed the High Priest fine flour and eggs to loosen his bowels; the Sages answer that this all the more brings him to heat. Sumakhos in the name of Rabbi Meir: he is not fed the foods of the mnemonic אב\"י (etrog, eggs, old wine), or in another version אבב\"י (adding fatty meat), and some add white wine, because white wine brings a man to impurity. A baraita teaches that a zav's discharge may be attributed to food and to all kinds of food. Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira says the zav is not fed the foods of חגב\"י (milk, cheese, egg, wine) or גב\"ם (bean water, fatty meat, muryas), nor anything that brings to impurity. The Gemara asks what that last phrase adds, and begins a baraita: five things bring a man to impurity, garlic first; the list continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda ben Nekosa: fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים"
+       }
+      },
+      {
+       "claim": "to loosen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כדי למסמסו"
+       }
+      },
+      {
+       "claim": "the Sages: all the more brings him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "מביאו לידי חימום"
+       }
+      },
+      {
+       "claim": "Sumakhos in the name of Rabbi Meir: not abi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר"
+       }
+      },
+      {
+       "claim": "etrog, eggs, old wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא אתרוג ולא ביצים ולא יין ישן"
+       }
+      },
+      {
+       "claim": "another version abbi adds fatty meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ולא בשר שמן"
+       }
+      },
+      {
+       "claim": "some add white wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ויש אומרים אף לא יין לבן"
+       }
+      },
+      {
+       "claim": "white wine brings a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "מפני שהיין"
+       }
+      },
+      {
+       "claim": "a baraita: a zav's discharge attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "and to all kinds of food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מיני מאכל"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      },
+      {
+       "claim": "chagbi: milk, cheese, egg, wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "לא חלב ולא גבינה ולא ביצה ולא יין"
+       }
+      },
+      {
+       "claim": "gabam: bean water, fatty meat, muryas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מי גריסין של פול"
+       }
+      },
+      {
+       "claim": "nor anything that brings to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ולא כל דברים המביאין לידי טומאה"
+       }
+      },
+      {
+       "claim": "the Gemara asks what that adds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לאתויי מאי"
+       }
+      },
+      {
+       "claim": "begins a baraita: five things bring a man to impurity, garlic first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים מביאים את האדם לידי טומאה ואלו הן השום"
+       }
+      },
+      {
+       "claim": "the list continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A man made impure by a genital discharge; the baraita here says his discharge may be attributed to food.",
+     "claims": [
+      {
+       "claim": "a zav: a baraita says his discharge is attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "Rashi: if he ate a great deal he is not a zav; the zav is made impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "ואינו זב לטומאת שבעה ולקרבן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "זָב",
+     "claims": [
+      {
+       "claim": "the word zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "zav",
+     "claims": [
+      {
+       "claim": "transliteration of zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Small fish pickled in brine, one of the foods not fed to a zav (Rashi: during his days of examination).",
+     "claims": [
+      {
+       "claim": "muryas is among the foods not fed to the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ומרייס"
+       }
+      },
+      {
+       "claim": "Rashi: this is during his days of examination",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "בימי בדיקתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: 'small fish pickled in brine' is a definition the Hebrew on the page does not give (the line only lists muryas after fatty meat) and Rashi does not explain the word, so the page does not support what the gloss says it is."
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "וּמֻרְיָיס",
+     "claims": [
+      {
+       "claim": "the word muryas as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ומרייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "muryas",
+     "claims": [
+      {
+       "claim": "transliteration of muryas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ומרייס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda ben Nekosa's fine flour and eggs, meant to loosen the High Priest's bowels, are what the Sages say brings him to heat; eggs appear again in Sumakhos's list of foods he is not fed.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda ben Nekosa: fine flour and eggs to loosen the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים כדי למסמסו"
+       }
+      },
+      {
+       "claim": "the Sages: it brings him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שאתה מביאו לידי חימום"
+       }
+      },
+      {
+       "claim": "eggs appear again in Sumakhos's list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא אתרוג ולא ביצים ולא יין ישן"
+       }
+      },
+      {
+       "claim": "Sumakhos's list of foods not fed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara brings baraitot on food and impurity: the Sages' reply to Rabbi Yehuda ben Nekosa, Sumakhos's list for the High Priest in its versions, a baraita that a zav's discharge may be attributed to food, Elazar ben Pinchas's list for the zav, and the start of a baraita of five things that bring a man to impurity.",
+     "claims": [
+      {
+       "claim": "the Sages' reply to Rabbi Yehuda ben Nekosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "Sumakhos's list for the High Priest in its versions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואמרי לה לא אבב\"י"
+       }
+      },
+      {
+       "claim": "a baraita that a zav's discharge may be attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas's list for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      },
+      {
+       "claim": "the start of a baraita of five things that bring a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים מביאים את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says nothing is withheld from the High Priest during the seven days, yet baraitot list foods he is not fed, and the Sages reject Rabbi Yehuda ben Nekosa's fine flour and eggs because they bring him to heat.",
+     "claims": [
+      {
+       "claim": "the Mishnah: all seven days they do not withhold",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "כל שבעת הימים לא היו מונעין"
+       }
+      },
+      {
+       "claim": "the baraitot list foods he is not fed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "the Sages reject fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "because they bring him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שאתה מביאו לידי חימום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Which foods do the baraitot say are not fed to the High Priest or to a zav, and why do the Sages reject Rabbi Yehuda ben Nekosa's fine flour and eggs?",
+     "claims": [
+      {
+       "claim": "which foods are not fed to the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "or to a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אין מאכילין"
+       }
+      },
+      {
+       "claim": "why the Sages reject fine flour and eggs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may conflate several lists: Sumakhos's list for the High Priest with its versions, Elazar ben Pinchas's list for the zav, and the five things that begin at the end of the amud.",
+     "claims": [
+      {
+       "claim": "Sumakhos's list for the High Priest with its versions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואמרי לה לא אבב\"י"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas's list for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      },
+      {
+       "claim": "the five things begin at the end of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Remember the food acronyms: אבי means etrog, eggs, and old wine; אבבי adds fatty meat; חגבי means milk, cheese, egg, and wine; גבם means bean water, fatty meat, and muryas.",
+     "claims": [
+      {
+       "claim": "abi: etrog, eggs and old wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא אתרוג ולא ביצים ולא יין ישן"
+       }
+      },
+      {
+       "claim": "abbi adds fatty meat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ולא בשר שמן"
+       }
+      },
+      {
+       "claim": "chagbi: milk, cheese, egg, wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "לא חלב ולא גבינה ולא ביצה ולא יין"
+       }
+      },
+      {
+       "claim": "gabam: bean water, fatty meat, muryas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מי גריסין של פול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Each source gives its own list: Sumakhos in the name of Rabbi Meir for the High Priest (אב\"י or אבב\"י, some adding white wine), and Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira for the zav (חגב\"י and גב\"ם). The baraita of five things is cut off at the end of the amud after garlic.",
+     "claims": [
+      {
+       "claim": "Sumakhos in the name of Rabbi Meir for the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "סומכוס אמר משום ר' מאיר"
+       }
+      },
+      {
+       "claim": "abi or abbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואמרי לה לא אבב\"י"
+       }
+      },
+      {
+       "claim": "some add white wine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ויש אומרים אף לא יין לבן"
+       }
+      },
+      {
+       "claim": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira for the zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלעזר בן פנחס אומר משום רבי יהודה בן בתירא"
+       }
+      },
+      {
+       "claim": "chagbi and gabam",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ולא גב\"ם"
+       }
+      },
+      {
+       "claim": "the baraita of five things breaks off after garlic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this page food is tied to impurity in two ways: some foods are withheld from the High Priest and from a zav because they may bring on an emission, and a zav's discharge may be attributed to food.",
+     "claims": [
+      {
+       "claim": "foods withheld from the High Priest because they bring him to heat, a seminal emission (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      },
+      {
+       "claim": "foods withheld from the zav because they bring to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ולא כל דברים המביאין לידי טומאה"
+       }
+      },
+      {
+       "claim": "white wine brings a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מביא את האדם לידי טומאה"
+       }
+      },
+      {
+       "claim": "a zav's discharge may be attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the takeaway says foods are withheld from the zav 'because they may bring on an emission'; the Hebrew says only 'things that bring to impurity' for the zav, and Rashi separates the zav's discharge from a seminal emission."
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual: the takeaway names a theme linking food and impurity, not a rule of practice or an open question."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Tum'at keri: the impurity caused by a seminal emission.",
+     "claims": [
+      {
+       "claim": "tum'at keri is the impurity of a seminal emission",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      },
+      {
+       "claim": "the baal keri is impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "בעל קרי טמא באונס"
+       }
+      },
+      {
+       "claim": "the foods increase seed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "מרבים את הזרע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "A zav is a man made impure by a genital discharge; Rashi here distinguishes a zav's discharge from a seminal emission.",
+     "claims": [
+      {
+       "claim": "a zav is impure by a discharge; Rashi: he saw a discharge and is not a zav if from excess food",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "ראה ואינו זב לטומאת שבעה"
+       }
+      },
+      {
+       "claim": "Rashi: keri and zov do not come from one place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "אין קרי וזוב באים ממקום אחד"
+       }
+      },
+      {
+       "claim": "they do not look alike",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "ואין מראיהם שוה"
+       }
+      },
+      {
+       "claim": "a zav's discharge is attributed to food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Garlic. The list is cut off at the end of the amud after garlic.",
+     "claims": [
+      {
+       "claim": "garlic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "ואלו הן השום"
+       }
+      },
+      {
+       "claim": "the list is cut off at the end of the amud after garlic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים מביאים את האדם לידי טומאה ואלו הן השום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What is the first of the five things that the baraita says bring a man to impurity?",
+     "claims": [
+      {
+       "claim": "the first of five things",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חמשה דברים"
+       }
+      },
+      {
+       "claim": "that bring a man to impurity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מביאים את האדם לידי טומאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The baraita says the discharge may be attributed to food, to any kind of food. Rashi explains that if he ate a great deal, it is attributed to the excess food and he is not a zav.",
+     "claims": [
+      {
+       "claim": "the discharge may be attributed to food, to any kind of food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      },
+      {
+       "claim": "any kind of food",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מיני מאכל"
+       }
+      },
+      {
+       "claim": "Rashi: if he ate a great deal, it is attributed to the excess food",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "שמחמת רוב מאכל"
+       }
+      },
+      {
+       "claim": "and he is not a zav",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "ואינו זב לטומאת שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How may food affect the assessment of a discharge that could make a man a zav?",
+     "claims": [
+      {
+       "claim": "how food affects a discharge that could make a man a zav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "זב תולין לו במאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "They say it all the more brings him to heat; Rashi explains, to a seminal emission, since fine flour and eggs increase seed.",
+     "claims": [
+      {
+       "claim": "they say it all the more brings him to heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "heat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "שאתה מביאו לידי חימום"
+       }
+      },
+      {
+       "claim": "Rashi: to a seminal emission",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "של קרי"
+       }
+      },
+      {
+       "claim": "fine flour and eggs increase seed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "מרבים את הזרע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Why do the Sages reject Rabbi Yehuda ben Nekosa's proposal to feed the High Priest fine flour and eggs?",
+     "claims": [
+      {
+       "claim": "the Sages reject Rabbi Yehuda ben Nekosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרו לו כל שכן"
+       }
+      },
+      {
+       "claim": "fine flour and eggs for the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מאכילין אותו סלתות וביצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

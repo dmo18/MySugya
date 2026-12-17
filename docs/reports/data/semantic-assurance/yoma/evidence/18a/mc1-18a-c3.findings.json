@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-18a-c3",
+ "daf": "18a",
+ "pageReading": "L1-7: continuation of Abaye's statement from 17b explaining 'four or five': for the Rabbis (incoming six, outgoing six, no door-closing pay) twelve are divided, half less one, he takes five (L1-4); for Rabbi Yehuda (incoming seven, two of them door-closing pay, outgoing five) ten are divided, half less one, he takes four (L4-7). L7-8: Rava: the whole baraita is Rabbi, who holds like Rabbi Yehuda. L8-9: question: then why four, he should take five? L9-11: answer: with a detained watch eight are divided and he takes four; without, ten and he takes five. L11-12: if so, what is 'Rabbi says always five'? kashya. L12-17: Mishnah: elders of the court read the order of the day before him, ask him to read himself, perhaps he forgot or never learned; Yom Kippur eve morning they stand him at the eastern gate and pass bulls, rams and sheep; all seven days food and drink not withheld; at nightfall of Yom Kippur eve not let eat much, food brings sleep. L17-21: Gemara: perhaps forgot is fine, but would one appoint one who never learned? baraita 'greater than his brethren' in strength, beauty, wisdom, wealth; Acherim: if he has nothing his brethren make him great. L21-23: Rav Yosef: First vs Second Temple; Rav Asi: Marta bat Baitos brought a tarkava of dinars to King Yannai to appoint Yehoshua ben Gamla. L23-28: tanna adds goats; our tanna omits them since they come for sin and he would be distressed; bull comes for him and his brother priests whose sins he knows and brings to repentance, not all Israel. L28-29: Ravina's saying about sister's son as dayyala. L29-31: Rabbi Yehuda ben Nekosa: feed him fine flour and eggs to loosen; they said: all the more you bring him to heat. L31-35: Sumakhos in the name of Rabbi Meir: not fed אב\"י / אבב\"י, some say also white wine, which brings to impurity. L35-39: Tanu Rabbanan: a zav, we attribute to food; Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira: not fed חגב\"י, גב\"ם, nor anything bringing to impurity. L39-40: what does that include? baraita: five things bring a man to impurity: garlic... cut off; L41 catchword והשחלים. Rashi: 1-36 loaf calculations and detained watch (Sukkah 55b); 38-42 Mishnah terms; 43-49 First Temple, Marta bat Baitos, tarkava, dinarei, dayla; 50-53 policeman saying; 53-57 feeding, heat of keri, mnemonics, zav attributed to food vs keri impure even involuntarily, days of examination; 58 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "ומאי ארבע או חמש לרבנן דאמרי נכנס"
+   },
+   "problem": "Lines 1-7 continue Abaye's explanation from 17b (the topic's own prerequisite says so); Rava first speaks on line 7 with a different reading. Crediting the Rabbis / Rabbi Yehuda calculation to Rava makes him speak against his own view.",
+   "fix": "Abaye (continuing from 17b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אי הכי מאי רבי אומר"
+   },
+   "problem": "Nothing on the page states or derives a rule about doubts; the topic ends in an unresolved kashya about loaves.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לעולם חמש קשיא"
+   },
+   "problem": "The topic ends in a kashya (resolution: unresolved); P3 requires finalRuling to be empty, and no halacha is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "All eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כל שבעת הימים"
+   },
+   "problem": "The Mishnah says all the seven days, not eight (the summary and glossary correctly say seven).",
+   "fix": "All seven days"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 / S1 wrong name",
+   "quote": "Rabbi Meir ben Nekosa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי יהודה בן נקוסא"
+   },
+   "problem": "The baraita names Rabbi Yehuda ben Nekosa, not Rabbi Meir ben Nekosa.",
+   "fix": "Rabbi Yehuda ben Nekosa"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 / S1 wrong name",
+   "quote": "Sumakhos in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "סומכוס אמר משום ר' מאיר"
+   },
+   "problem": "Sumakhos speaks in the name of Rabbi Meir (the step's own source note says so), not Rabbi Yehuda.",
+   "fix": "Sumakhos in the name of Rabbi Meir"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 / S1 wrong name",
+   "quote": "Rabbi Meir ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "רבי יהודה בן בתירא"
+   },
+   "problem": "Elazar ben Pinchas cites Rabbi Yehuda ben Beteira (the step's own source note says so), not Rabbi Meir ben Beteira.",
+   "fix": "Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: to a seminal emission, since fine flour and eggs increase seed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "של קרי שהסלתות וביצים מרבים את הזרע"
+   },
+   "problem": "The explanation that the heat is of a seminal emission because flour and eggs increase seed is Rashi's comment, not the Gemara's words.",
+   "fix": "Rashi explains: to a seminal emission, since fine flour and eggs increase seed."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A man made pure by a genital discharge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "A zav is made impure by a genital discharge (the topic's own prerequisite says impure); 'pure' reverses it.",
+   "fix": "A man made impure by a genital discharge"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (exchanged)",
+   "quote": "is Rabbi's, what does always-five mean?' Mishna:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "למקומן בין מלאחריה שעל כרחן הן"
+   },
+   "problem": "The English of entries 23 and 37 is exchanged. Entry 23 says 'to their place, or after it, when they must'; entry 37 says 'is Rabbi's, what does always-five mean? Mishna:'.",
+   "fix": "rashi[23].en: 'to their place, or after it, when they must'; rashi[37].en: 'is Rabbi's, what does always-five mean?' Mishna:'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (exchanged)",
+   "quote": "of the king. 'Do not cross paths with him in the market' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "המלך: בשוקא קמיה לא תחליף"
+   },
+   "problem": "The English of entries 50 and 54 is exchanged. Entry 50 is 'of the king. Do not cross paths with him in the market'; entry 54 is 'to relieve himself the next day. To the point of heating... A zav, we attribute'.",
+   "fix": "Swap the two English texts back to their own lines."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 Rashi English says the opposite",
+   "quote": "but one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "אבל בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says one with a seminal emission is impure even when it was involuntary (contrast with zav, which requires non-coerced discharge).",
+   "fix": "but one with a seminal emission is impure even involuntarily"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Sefaria segment English was read for agreement only; minor typos (e.g. 'shewbread in divided' in segment l09) are owner-layer and not reported.",
+  "conceptRefs in sugyot[1] holds prose rather than refs; not judged as content."
+ ]
+}

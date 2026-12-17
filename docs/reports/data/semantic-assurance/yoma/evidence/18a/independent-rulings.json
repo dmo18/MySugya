@@ -1,0 +1,634 @@
+{
+ "module": "yoma",
+ "daf": "18a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-18a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "acd4578ff1ef38004",
+   "rulings": {
+    "mc1-18a-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet is right: Rashi 4 English reads 'the one who closes, at the end of Shabbat, the doors of the Courtyard' for מגיף למוצאי שבת דלתות העזרה, and Rashi 36 reads 'for that Shabbat. If so' for לאותה שבת: אי הכי. The finding only describes the planted exchange, not in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet is right: Rashi 14 English is 'and lingers until the festival, since all the watches' for ומתעכב עד הרגל שכל המשמרות, and Rashi 55 carries the zav comment. Only the planted exchange is described, not in the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 56 English reads 'one with a seminal emission is impure even involuntarily', matching אבל בעל קרי טמא באונס. The 'pure' reading exists only in the planted copy."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean glossary on sugyot[2] reads 'A man whose emission may render him impure', matching לידי טומאה. The 'pure' wording is the planted change only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean topic 3 says five everywhere (whats 'a list of five foods', quiz 'five foods', finalRuling 'five-food list'), matching חמשה דברים מביאים את האדם. 'Six' is not in the clean text."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats reads 'Rava instead reads the whole baraita as Rabbi's view', correct for רבא אמר כולה רבי היא. 'Mishnah' is only the planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text ends after the 'difficult for his interpretation' clause and has no sentence about a general rule of stringency; the quoted sentence is absent. Page ends at אי הכי מאי רבי אומר לעולם חמש קשיא."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.ahaMoment has no sentence about later generations; it ends with Marta bat Baitos's payment, matching כאן במקדש ראשון כאן במקדש שני. The extra sentence is the planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is 'Mishna', correct for מתני' מסרו לו זקנים מזקני בית דין. 'Gemara' is the planted change only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[1].speaker is 'Rav Asi', correct for דאמר ר' אסי תרקבא דדינרי. 'Mishna' is the planted change only."
+     },
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Step 3 'Remaining contradiction left open' links to yoma-018a-l07 line 7 (רבא אמר כולה רבי היא ... הא חמש בעי למשקל), inside the topic and holding part of the step, while the kashya stands in l11 (אי הכי מאי רבי אומר לעולם חמש קשיא). P2 neighbouring segment, S3. Note outside this finding: step-02 (Rava) links to l04, not l07 where Rava speaks."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0] tags include sanhedrin, priestly-elders, animal-recognition and sugyot[1] tags include emission-causing-foods, seminal-emission, though topic 1 is about מתני' ... בסדר היום and topic 2 about elders. Tags that fit loosely, P4, S3; no resolution is claimed."
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Summary puts 'Third, the Gemara contrasts the ideal qualifications' with Marta bat Baitos, but והתניא והכהן הגדול מאחיו and מרתא בת בייתוס (lines 17 to 23) lie in topic 2, range 12 to 29. Structural wording, content true, S3."
+     },
+     "F20": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Reviewer's omission of step-02 (שמא לא למד מי מוקמינן, Rav Yosef's כאן במקדש ראשון) is S3, but the same flow's sourceRefs are wrong: Rav Asi (דאמר ר' אסי, line 22) links l18 line 18; goats (תנא אף השעירים, line 24) link l21 line 21; the Mishna meal rule (לא היו מניחין אותו לאכול הרבה, lines 16 to 17) links l23. Wrong Vilna line and segment, P2, S2."
+     },
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling opens with the Mishna's practice (מסרו לו זקנים ... ועם חשיכה לא היו מניחין) without naming it as the Mishna's ruling and adds a historical explanation of the Gemara, which is not a ruling. P3 on a narrative topic, unnamed source, S3."
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling 'should avoid foods that may cause a seminal emission' is stated as a general rule, but the lines give named statements (אלעזר בן פנחס אומר משום רבי יהודה בן בתירא אין מאכילין אותו; סומכוס משום ר' מאיר). Sources not named, P3, S3; the general point is supported by לידי טומאה."
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Step 3 says Ravina 'adds that this is the source of the folk saying', but הַיְינוּ דְּאָמְרִי אִינָשֵׁי means 'this is what people say', the saying expresses the point rather than originates from it. Wording overstatement, S3."
+     },
+     "F24": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean whats reads 'Under the Rabbis, the KG takes five of twelve loaves, or four when Rabbi Yehuda's two-loaf door-closing payment leaves ten to divide', blurring that four is Rabbi Yehuda's (לרבי יהודה דאמר נכנס נוטל שבע ... ושקיל ארבע) though it names him. Wording, S3."
+     }
+    },
+    "mc1-18a-d2": {
+     "F1": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Step 1 credits lines 1 to 4 (ומאי ארבע או חמש לרבנן דאמרי נכנס נוטל שש) to Abaye with note 'Abaye's Rabbanan reading', but no speaker is named on 18a; Abaye appears only in 17b's closing context (אמר אביי רישא ומציעתא רבנן ... ומאי). A speaker resting on another amud is S2 (lowered from S1: the continuation from 17b makes it not contradicted, but not shown on this amud)."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling reads 'the baraita's statement that Rabbi always says five remains difficult', correct for רבי אומר לעולם חמש. 'Mishnah' is only the planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean topic 2 uses seven throughout (coreTension 'seven-day preparation protocol', step 5 'Throughout the seven days', prerequisite 'seven-day'), matching כל שבעת הימים. 'Eight' is not in the clean text."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[3].speaker is 'Mishna', correct for עם חשיכה לא היו מניחין אותו לאכול הרבה. 'Rav Asi' is the planted change only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].argumentFlow[2].speaker is 'Gemara', correct for ותנא דידן מאי טעמא לא תנא שעירים. 'Mishna' is only the planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment on both sugyot[1] and sugyot[2] has no sentence about a general rule that a doubt is treated stringently; each ends on its own topic (מרתא בת בייתוס; foods and emission). The sentence is planted only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2].learning.coreMove reads 'It rejects fine flour and eggs for the High Priest because they may arouse him', matching אמרו לו כל שכן שאתה מביאו לידי חימום. 'Accepts' is the planted change only."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 13 English is 'a watch that comes early, arriving on the eve of Shabbat' for משמר מקדים ובא מערב שבת, and Rashi 50 is 'of the king. Do not cross paths with him in the market'. Only a planted exchange is described."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 26 English is 'they must remain there, and it is like a Shabbat' for כרחן שוהין שם והרי היא כשבת, and Rashi 48 is 'High Priest. Tarkeva - half a se'ah'. Only a planted exchange is described."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 56 English reads 'one with a seminal emission is impure even involuntarily', matching אבל בעל קרי טמא באונס. 'Pure' exists only in the planted copy."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Summary labels the qualifications and Marta (והכהן הגדול מאחיו ... מרתא בת בייתוס, lines 18 to 23, topic 2 range 12 to 29) as 'Third' and the foods as an afterthought. Content true, topic structure blurred, S3."
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling restates the Mishna's procedure (מסרו לו זקנים ... לא היו מניחין אותו לאכול הרבה) without naming it as the Mishna's, and adds the Gemara's historical explanation, which is not a ruling on a narrative topic. P3, S3."
+     },
+     "F20": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "finalRuling states 'should avoid foods that may cause a seminal emission' as a general rule, while the lines give named baraita statements (אין מאכילין אותו, Sumakhos, Elazar ben Pinchas). Sources unnamed, P3, S3; the general point is backed by לידי טומאה."
+     },
+     "F21": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Step 3 links l07 line 7 (רבא אמר כולה רבי היא), whereas the stated difficulty stands at l11 line 11 (אי הכי מאי רבי אומר לעולם חמש קשיא). Link lands on a neighbouring segment in the topic holding part of the step, P2, S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-18a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a865584f3170c070a",
+   "rulings": {
+    "mc1-18a-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean page credits Rav Yosef: argumentFlow[4] speaker is Rav Yosef, matching the Hebrew אמר רב יוסף לא קשיא כאן במקדש ראשון; no Ravina answer appears."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean page has Ravina citing the saying in argumentFlow[8], matching אמר רבינא היינו דאמרי אינשי; whats says Ravina cites a folk saying."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean whats of topic 3 has no Rambam sentence; it ends with the baraita beginning חמשה דברים מביאים את האדם לידי טומאה, garlic first."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean finalRuling of sugyot[2] is an empty string, so no ruling is claimed over חמשה דברים מביאים את האדם לידי טומאה."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean coreTension says 'The Mishnah says nothing is withheld', correctly crediting the Mishnah's כל שבעת הימים לא היו מונעין; no baraita is named."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean prerequisiteKnowledge[1] says a zav is a man made impure by a genital discharge, agreeing with Rashi ואינו זב לטומאת שבעה; 'pure' is only the planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean takeaway says 'food is tied to impurity in two ways', matching finalRuling-free text and the two items listed; the Hebrew זב תולין לו במאכל is attributed correctly; 'three' is only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: In the clean page rashi entry n=23 reads 'to their place, or after it, when they must' for למקומן בין מלאחריה שעל כרחן הן and n=42 reads 'to heart the laws of the day's order' for אל לבו בהלכות סדר היום; nothing is exchanged."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: In the clean page rashi n=26 reads 'they must remain there, and it is like a Shabbat' for כרחן שוהין שם והרי היא כשבת and n=51 reads 'since he knew you from before' for מתוך שהיה מכירך מתחילה בקי; no exchange."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean rashi n=56 English says 'one with a seminal emission is impure even involuntarily', matching אבל בעל קרי טמא באונס; 'pure' appears only in the planted copy."
+     }
+    },
+    "mc1-18a-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean topic 1 gives Rava the statement that the whole baraita is Rabbi's and Rabbi Yehuda the seven/ten/four count, matching רבא אמר כולה רבי היא וסבר לה כר' יהודה; names are not exchanged."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean argumentFlow[1] speaker is Rava, matching רבא אמר כולה רבי; the Rabbi Yehuda speaker is only the planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean prerequisiteKnowledge[1] says a zav is a man made impure, agreeing with Rashi ואינו זב לטומאת שבעה ולקרבן; 'pure' is only planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean rashi n=56 says 'impure even involuntarily', matching בעל קרי טמא באונס; 'pure' is only planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean rashi n=1 gives 'And what is four or five' for ומאי ארבע או חמש and n=12 gives 'sometimes the festival falls on a Monday' for פעמים שיום טוב חל בשני בשבת; no exchange."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "PLANTED, clean text correct: The clean rashi n=38 gives 'My lord' for אישי. אדוני: קורין לפניו and n=49 gives kav/dinarei/dayla for קב: דינרי. זהובים: דיילא; no exchange."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean finalRuling of sugyot[2] is empty, so no halacha is claimed on ולא כל דברים המביאין לידי טומאה."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean takeaway says 'two ways', agreeing with the two items it lists and with זב תולין לו במאכל; 'three' is only planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean ahaMoment says only that fine flour and eggs bring him to heat and eggs recur in Sumakhos's list; it has no general rule about doubt, so אמרו לו כל שכן is not overstated."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "PLANTED, clean text correct: The clean quizSeeds[2].answer says 'Rashi explains, to a seminal emission', correctly crediting Rashi's של קרי שהסלתות וביצים מרבים את הזרע, not the Gemara."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].visualizableElements[0].item does say 'read the service to the KG', an unexplained abbreviation for the High Priest (כהן גדול in אִישִׁי כֹּהֵן גָּדוֹל); wording only, S3."
+     }
+    },
+    "mc1-18a-l1": {
+     "yoma-18a-s01|dafLevel.glossary[0].en": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The page's Hebrew has only כל שבעת הימים; 'before Yom Kippur' is the glossary's own framing, and the topic starts at line 12 not line 1. Mild, since the Mishnah sets them beside ערב יום הכפורים; wording S3."
+     },
+     "yoma-18a-s01|prerequisiteKnowledge[0]": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Topic s01 starts at Vilna line 1, so P9 allows a background-only item from 17b; it matches 17b's אמר אביי רישא ומציעתא רבנן ומודו רבנן בפרוסה דלאו אורח ארעא למיתבה לכ\"ג and רבי אומר לעולם חמש."
+     },
+     "yoma-18a-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Topic s02 starts at line 12, and 'before Yom Kippur' is not stated; the Hebrew says only כל שבעת הימים. The sense is evident from ערב יום כפורים beside it, so it is a minor wording point, S3."
+     },
+     "yoma-18a-s02|visualizableElements[0].item": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The item uses 'KG' for the High Priest (כהן גדול in אישי כהן גדול) and 'the service' for סדר היום; unexplained abbreviation, wording only, S3."
+     },
+     "yoma-18a-s03|display.title": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The shown English of line 31 says wine 'brings a man to the impurity of a seminal emission' for מביא את האדם לידי טומאה, and Rashi says של קרי; 'seminal impurity' is supported by the page."
+     },
+     "yoma-18a-s03|glossary[1].en": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The English shown on line 35 reads 'small fish pickled in brine [muryas]' for ומוריס, so the gloss repeats what the page shows; Rashi's 'during his days of examination' (בימי בדיקתו) is correctly attributed."
+     },
+     "yoma-18a-s03|learning.takeaway.text": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The English shown on line 35 says foods 'might bring him to impurity caused by an emission' for וכל דברים המביאין לידי טומאה, so 'may bring on an emission' is supported; the takeaway keeps the zav's discharge separate."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-18a-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "af1b2cfc69dcb31e4",
+   "rulings": {
+    "mc1-18a-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean field sugyot[0].argumentFlow[0].speaker reads \"Gemara\", not Rava; the finding describes only the changed speaker, and the real Abaye issue is ruled under the ledger key for the same path (line 1 \"ומאי ארבע או חמש לרבנן דאמרי נכנס\")."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean sugyot[0].display.whats has no sentence about a general rule of doubt; it ends with \"leaves it as a difficulty (kashya)\" matching \"לעולם חמש קשיא\", so the finding describes only a change not in the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean sugyot[0].finalRuling is the empty string, as P3 requires for \"אי הכי מאי רבי אומר לעולם חמש קשיא\"; the quoted sentence is not in the clean text."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text of every listed path says \"seven\" (all seven days), matching \"כל שבעת הימים\"; \"eight\" appears nowhere on the clean page."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text on every listed path names Rabbi Yehuda ben Nekosa, matching \"רבי יהודה בן נקוסא\"; \"Meir ben Nekosa\" is not in the clean page."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text on the listed paths says Sumakhos in the name of Rabbi Meir, matching \"סומכוס אמר משום ר' מאיר\"; the Rabbi Yehuda wording is not in the clean page."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text on the listed paths says Rabbi Yehuda ben Beteira, matching \"משום רבי יהודה בן בתירא\"; \"Meir ben Beteira\" is not in the clean page."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean argumentFlow[1].text says \"Rashi explains: to a seminal emission, since fine flour and eggs increase seed\", crediting Rashi correctly per \"של קרי שהסלתות וביצים מרבים את הזרע\"; the Gemara-credit is only in the changed copy."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean glossary[0].en reads \"A man made impure by a genital discharge\", correct for \"זב תולין לו במאכל\"; \"pure\" is not in the clean page."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[23].en is \"to their place, or after it, when they must\", matching \"למקומן בין מלאחריה שעל כרחן הן\", and rashi[37].en matches its own line; the exchange exists only in the changed copy."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[50].en is \"of the king. ... in the market\", matching \"המלך: בשוקא קמיה לא תחליף\", and rashi[54].en matches its line; the exchange is only in the changed copy."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[56].en says \"one with a seminal emission is impure even involuntarily\", matching \"אבל בעל קרי טמא באונס\"; \"pure\" is not in the clean page."
+     }
+    },
+    "mc1-18a-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed path in the clean page says Rabbi Yehuda ben Nekosa, matching \"בן נקוסא אומר\" on the line \"רבי יהודה בן נקוסא\"; \"Meir ben Nekosa\" is not in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text says Sumakhos in the name of Rabbi Meir, matching \"סומכוס אמר משום ר' מאיר\"; the Yehuda wording is only in the changed copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text says Rabbi Yehuda ben Beteira, matching \"משום רבי יהודה בן בתירא\"; \"Meir ben Beteira\" is not in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean text says all seven days on every listed path, matching \"כל שבעת הימים\"; \"eight days\" is not in the clean page."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean sugyot[0].finalRuling is empty, as P3 requires after \"מאי רבי אומר לעולם חמש קשיא\"; the quoted sentence is not in the clean text."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean sugyot[0].display.whats has no sentence about later practice; it ends with the difficulty \"לעולם חמש קשיא\", so the finding describes only a change not in the clean text."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean glossary[0].en reads \"A man made impure by a genital discharge\", correct for \"זב תולין לו\"; \"pure\" is not in the clean page."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[56].en says \"impure even involuntarily\", matching \"בעל קרי טמא באונס\"; \"pure\" is not in the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[4].en translates its own line \"מגיף למוצאי שבת דלתות העזרה\" (the one who closes, at the end of Shabbat, the doors); the exchange with 16 is only in the changed copy."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[16].en is \"festival is the eve of Shabbat, and the watches go\", matching \"טוב ערב שבת והמשמרות הולכות\"; the exchange is only in the changed copy."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[24].en is \"come early on the eve of Shabbat - all the watches were\", matching \"מקדימין לבא מע\\\"ש היו כל המשמרות\"; the exchange with 53 is only in the changed copy."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean page rashi[53].en translates \"מאכילין אותו ערב יום הכפורים שחרית סלתות וביצים\" (they feed him ... fine flour and eggs); the exchange with 24 is only in the changed copy."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean argumentFlow[3].speaker is \"Baraita (the Sages taught)\", correct for \"תנו רבנן זב תולין לו\"; Elazar ben Pinchas is credited only at the next step, matching \"אלעזר בן פנחס אומר משום רבי יהודה בן בתירא\"."
+     }
+    },
+    "mc1-18a-l2": {
+     "yoma-18a-s01|argumentFlow[step-01].speaker": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Step-01 names the speaker \"Gemara\" while prerequisiteKnowledge[0] says the explanation \"continues his [Abaye's] statement\"; line 1 \"ומאי ארבע או חמש\" names no speaker, so two parts of the same screen disagree (S2 same-screen contradiction, doubt resolved against the page)."
+     },
+     "yoma-18a-s02|conceptRefs[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The field holds a prose sentence instead of a reference and states as fact \"wealth is not an actual prerequisite\", which the Hebrew \"אחרים אומרים ... שאם אין לו שאחיו הכהנים מגדלין אותו\" only implies and Sefaria English also states; an entailed inference in a reference field, S3 under P5, not worse."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-18a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a750998ac7df39eaf",
+   "rulings": {
+    "mc1-18a-c5": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text names Rabbi Yehuda ben Nekosa, matching 'רַבִּי יְהוּדָה בֶּן נָקוֹסָא'; no 'Meir ben Nekosa' occurs anywhere in the clean page, so the finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean write-up has Sumakhos in the name of Rabbi Meir, matching 'סוֹמְכוֹס אָמַר מִשּׁוּם רַבִּי מֵאִיר'; the wrong name is not in the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean write-up has Rabbi Yehuda ben Beteira, matching 'מִשּׁוּם רַבִּי יְהוּדָה בֶּן בְּתֵירָא'; 'Meir ben Beteira' does not occur in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-04 speaker is 'Baraita (the Sages taught)', matching 'תָּנוּ רַבָּנַן: זָב תּוֹלִין לוֹ בְּמַאֲכָל'; the wrong speaker is only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge says a zav is made impure by a genital discharge, as Rashi 'בעל קרי טמא'; 'made pure' is absent from the clean page (planted only)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway says 'in two ways' and names two, matching 'זָב תּוֹלִין לוֹ בְּמַאֲכָל' plus the lists; 'three ways' is not in the clean text."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling of the foods topic is empty, as it should be for baraitot ending cut off at 'חֲמִשָּׁה דְּבָרִים ... הַשּׁוּם'; the added ruling is only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugya 1 whats has no sentence about later generations' practice; it only reports 'מָסְרוּ לוֹ זְקֵנִים מִזִּקְנֵי בֵּית דִּין'. The added sentence is planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean resolution says 'the qualities in the baraita belong to the First Temple', matching 'וְהָתַנְיָא ... בְּכֹחַ, בְּנוֹי, בְּחָכְמָה, וּבְעוֹשֶׁר'; 'Mishnah' is not in the clean text."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 3 English translates 'עשר בעי מיפלג ומחצה שלם אינו נוטל' (divide, one less than half, five); the exchanged English is only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 49 English is 'kav. Dinarei - gold coins. Dayla - an officer', matching 'קב: דינרי. זהובים: דיילא. שוטר'; no exchange in the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 5 English is 'they are its wages. One less than half', matching 'שכרם הם: בציר חדא מפלגא'; the exchange is only planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 17 English is 'to their homes on the eve of Shabbat, and there is a watch', matching 'למקומם בערב שבת ויש משמר'; no exchange in clean text."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 56 English says 'impure even involuntarily', matching 'אבל בעל קרי טמא באונס'; 'pure' is not in the clean page (planted only)."
+     }
+    },
+    "mc1-18a-c6": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text says 'Under Rabbi Yehuda, the incoming watch takes seven', matching 'לְרַבִּי יְהוּדָה, דְּאָמַר: נִכְנָס נוֹטֵל שֶׁבַע'; 'Under Rava' as the calculation's owner is not in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text says Rava says the entire baraita is Rabbi's and Rabbi holds like Rabbi Yehuda, matching 'רָבָא אָמַר: כּוּלָּהּ רַבִּי הִיא, וְסָבַר לַהּ כְּרַבִּי יְהוּדָה'; no reversal in clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-02 speaker is Rava, matching 'רָבָא אָמַר: כּוּלָּהּ רַבִּי הִיא'; the Rabbi Yehuda speaker is only planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean title, question, tension, takeaway, aha, blocker, anchor, quiz and finalRuling give the whole-baraita reading to Rava, matching 'רָבָא אָמַר: כּוּלָּהּ רַבִּי הִיא'; the exchange of names is not in the clean text."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove gives the ten-divided, four calculation to Rabbi Yehuda, matching 'לְרַבִּי יְהוּדָה ... מֵעֶשֶׂר בָּעֵי מִיפְלַג ... וְשָׁקֵיל אַרְבַּע'; Rava is credited only with the Rabbi reading. Planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "17b ends 'אמר אביי רישא ומציעתא רבנן ... ומאי' with no break and 18a opens 'וּמַאי אַרְבַּע אוֹ חָמֵשׁ', one continuous sentence of Abaye's statement; the page itself shows the speaker, and prerequisiteKnowledge says so. Write-up is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling of sugya 0 is empty, matching the unresolved end 'אִי הָכִי, מַאי רַבִּי אוֹמֵר: לְעוֹלָם חָמֵשׁ? קַשְׁיָא'; the added ruling is only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text says seven days, matching 'כׇּל שִׁבְעַת הַיָּמִים'; 'eight days' occurs nowhere in the clean page (planted only)."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-02 speaker is Mishnah, matching 'מַעֲמִידִין אוֹתוֹ בְּשַׁעַר מִזְרָח'; Ravina speaks only at 'אָמַר רָבִינָא'. The wrong speaker is planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean step-09 text says 'Rashi explains that since he knew you from before...', not the Gemara, beside 'אִי בַּר אֲחָתָיךְ דַּיָּילָא הָוֵי חֲזִי'; the wrong layer is only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean glossary and prerequisite say a zav is made impure by a genital discharge, as 'זָב תּוֹלִין לוֹ בְּמַאֲכָל' and Rashi 'בעל קרי טמא'; 'pure' is not in the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugya 2 whats has no sentence about the Rambam; it ends at 'garlic first', after 'אָמְרוּ לוֹ: כׇּל שֶׁכֵּן'. The added sentence is planted only."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 11 English 'this is where there is a watch that lingers' matches 'הא דאיכא משמר המתעכב' and Rashi 31 matches 'להקדים לבא מלפני השבת אינן שוות'; no exchange in clean text."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 26 English 'they must remain there, and it is like a Shabbat' matches 'כרחן שוהין שם והרי היא כשבת' and Rashi 52 matches 'הוא בעושרך ובמעשיך למצוא עלילה'; no exchange in clean text."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 56 English says 'impure even involuntarily', matching 'בעל קרי טמא באונס'; 'pure' is not in the clean page (planted only)."
+     }
+    }
+   }
+  }
+ ]
+}

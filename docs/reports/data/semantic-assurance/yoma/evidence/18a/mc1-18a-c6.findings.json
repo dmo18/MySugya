@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-18a-c6",
+ "daf": "18a",
+ "pageReading": "L1-6: Gemara explains 'four or five': per the Rabbis incoming and outgoing watches take six each, no door payment, twelve divided, High Priest takes one less than half, five. L4-7: per Rabbi Yehuda incoming takes seven (two for closing doors), outgoing five, ten divided, he takes four. L7-8: Rava says the whole baraita is Rabbi's, who holds like Rabbi Yehuda; Gemara asks then why four, he must take five. L9-11: answer, four when a watch is detained (eight divided), five when none (ten divided); Gemara asks what Rabbi's 'always five' means, difficult. L12-17: Mishnah: elders read the order of the day, tell him to read himself, Yom Kippur eve morning at the east gate bulls, rams, sheep pass; all seven days food and drink not withheld; at nightfall not much, food brings sleep. L17-21 Gemara: forgot is fine but did not learn? baraita: greater than brethren in strength, beauty, wisdom, wealth; Acherim: brethren enrich him; Rav Yosef: First Temple vs Second, Rav Asi: Marta bat Baitos gave a tarkava of dinars to King Yannai for appointing Yehoshua ben Gamla. L23-28: a tanna adds goats; our tanna omits because sin distresses him; bull differs (for him and his brethren, he knows their sins); Ravina's folk saying on the policeman nephew. L29-31: baraita: R. Yehuda ben Nekosa fine flour and eggs to loosen; they said all the more heat. L31-35: Sumakhos for R. Meir, acrostic אב\"י / אבב\"י, some add white wine. L35-39: zav discharge attributed to food; Elazar ben Pinchas for R. Yehuda ben Beteira: חגב\"י, גב\"ם, nor anything bringing to impurity. L39-41: what does that add? baraita of five things, garlic, then catchword והשחלים continuing on 18b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Under Rava, the incoming watch takes seven",
+   "problem": "The calculation with seven to the incoming watch, two for the doors, ten divided, four, is Rabbi Yehuda's (line 4), not Rava's.",
+   "fix": "Under Rabbi Yehuda, the incoming watch takes seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לר' יהודה דאמר נכנס"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Rabbi holds like Rava",
+   "problem": "Rava says the whole baraita is Rabbi's, and Rabbi holds like Rabbi Yehuda. The write-up reverses the two names.",
+   "fix": "Rava says the entire baraita is Rabbi's view, and Rabbi holds like Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וסבר לה כר' יהודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "problem": "The speaker of the statement that the whole baraita is Rabbi's is Rava (line 7).",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבא אמר כולה רבי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Rabbi Yehuda",
+   "problem": "Throughout the topic the reading of the baraita as entirely Rabbi's, with four for a detained watch, is given to Rabbi Yehuda; the page gives it to Rava (line 7). Rabbi Yehuda is the one whose calculation (seven/five, ten divided, four) appears on lines 4-6. The two sages are exchanged in the title, question, tension, takeaway, aha, blocker, anchor, quiz and bottom line.",
+   "fix": "Name Rava for the reading of the baraita as Rabbi's and Rabbi Yehuda for the seven/five calculation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבא אמר כולה רבי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "Rava",
+   "problem": "The calculation 'two loaves for closing the doors, ten divided, he takes four' is credited to Rava; lines 4-6 give it to Rabbi Yehuda.",
+   "fix": "Replace Rava with Rabbi Yehuda for that calculation.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לר' יהודה דאמר נכנס"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Abaye (continued from 17b)",
+   "problem": "Nothing on the page names Abaye. 'And what is four or five' is the anonymous Gemara's question, so the step is the Gemara's, and the claim that it continues Abaye's statement is not shown by the page.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ומאי ארבע או חמש"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic ends with the Gemara's 'difficult' and the write-up itself says it is unresolved. finalRuling must be empty (P3); no halachic ruling is stated on these lines.",
+   "fix": "Empty finalRuling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לעולם חמש קשיא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "eight days",
+   "problem": "The Mishnah says all seven days (line 15), not eight. The summary and glossary say seven, so the screen contradicts itself.",
+   "fix": "all seven days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "כל שבעת הימים"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "problem": "The bulls, rams and sheep passed before the High Priest are in the Mishnah (lines 14-15). Ravina speaks only at line 28.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מעמידין אותו בשער מזרח"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that since he knew you from before, he knows your wealth and your dealings and can find a pretext to take money from you.",
+   "problem": "That explanation is Rashi's (his comment on the saying), not the Gemara's. The Gemara only gives the saying.",
+   "fix": "Rashi explains that since he knew you from before, he knows your wealth and dealings and can find a pretext to take money from you.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אי בר אחתיך דיילא הוי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "made pure by a genital discharge",
+   "problem": "A zav is made impure by a discharge, not pure.",
+   "fix": "A zav is a man made impure by a genital discharge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "זב תולין לו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and it is unclear which view is meant.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמרו לו כל שכן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "to come early before Shabbat - they are not equal;",
+   "problem": "The English of entries 11 and 31 is exchanged. Entry 11 (Hebrew: this is where there is a watch that lingers) shows the translation of entry 31 (to come early before Shabbat, they are not equal), and 31 shows the translation of 11.",
+   "fix": "Entry 11: 'This is where there is a watch that lingers, etc.' Entry 31: 'to come early before Shabbat - they are not equal;'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הא דאיכא משמר המתעכב"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "in your wealth and your dealings, so as to find a pretext",
+   "problem": "The English of entries 26 and 52 is exchanged. Entry 26 (they must remain there, and it is like a Shabbat) carries the English of 52, and 52 carries 26's.",
+   "fix": "Entry 26: 'they must remain there, and it is like a Shabbat'; entry 52: 'in your wealth and your dealings, so as to find a pretext'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כרחן שוהין שם והרי היא כשבת"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "problem": "Rashi says the keri-man is impure even involuntarily (טמא); the English says pure.",
+   "fix": "one with a seminal emission is impure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בעל קרי טמא באונס"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English shown beside segments was read but not judged against external sources",
+  "Rashi verse citations not looked up beyond the printed references",
+  "Whether the Rashi/Gemara terms such as the Tosefta attribution are right beyond the page"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-18a-c1",
+ "daf": "18a",
+ "pageReading": "Lines 1-12 (s01): continuing 17b, 'what is four or five': for the Rabbis (incoming six, outgoing six, nothing for closing doors) twelve are divided and the High Priest takes half less one, five (1-4); for Rabbi Yehuda (incoming seven, two for closing doors, outgoing five) ten are divided, half less one, four (4-7). Rava (7-8): the whole baraita is Rabbi, holding like Rabbi Yehuda; Gemara asks why four, he should take five (8-9); answer: with a detained watch eight are divided, four; without, ten, five (9-11); 'if so, what is Rabbi says always five?' kashya (11-12). Lines 12-17 Mishnah: elders of the court read the order of the day before him, ask him to read himself, perhaps he forgot or never learned; Yom Kippur eve morning at the eastern gate bulls, rams and sheep pass before him; all seven days food and drink are not withheld; at nightfall on the eve he may not eat much because food brings sleep. Lines 17-29 Gemara: 'perhaps he forgot' fine, but do we appoint one who never learned? Baraita: greater than his brethren in strength, beauty, wisdom, wealth; Acherim: his brethren make him great from theirs (18-21). Rav Yosef: First Temple vs Second Temple (21-22), as Rav Asi said: Marta bat Baitos brought a tarkava of dinars to Yannai for appointing Yehoshua ben Gamla (22-23). Taught: also goats; our tanna omits them because they come for sin and he would be distressed; bull also for sin, but it is for him and his fellow priests whose sins he knows and brings to repentance, not all Israel (23-28). Ravina: folk saying, sister's son a policeman, do not pass before him in the market (28-29). Lines 29-40 (s03): Rabbi Yehuda ben Nekosa: feed him fine flour and eggs to loosen him; they said: all the more you bring him to heat (29-31). Sumakhos in the name of Rabbi Meir: not אב\"י / אבב\"י / some add white wine, which brings to impurity (31-35). Baraita: a zav, one attributes to food and all kinds of food; Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira: not fed חגב\"י, גב\"ם, nor anything bringing impurity (35-39); what does that include? baraita: five things bring a man to impurity: garlic... (39-40), cut off; line 41 is the catchword. Rashi: 1-37 the loaf calculations and detained watch (Sukkah 55b), 38-42 Mishnah, 43-52 First Temple, Marta, tarkava, dayla, 53-57 the foods and zav (Lev 15, keri impure even involuntarily), 58 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ravina answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב יוסף לא קשיא כאן במקדש ראשון"
+   },
+   "problem": "The First Temple / Second Temple answer is Rav Yosef's (line 21), not Ravina's. The topic credits it to Ravina throughout, contradicting the page and the summary.",
+   "fix": "Rav Yosef answers: one source speaks of the First Temple and the other of the Second (in every listed field, and argumentFlow[4].speaker 'Rav Yosef')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yosef cites the saying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אמר רבינא היינו דאמרי אינשי"
+   },
+   "problem": "The folk saying about the sister's son who becomes a policeman is cited by Ravina (line 28), not Rav Yosef. The step's own source note says 'Ravina's folk saying'.",
+   "fix": "Ravina cites the saying (argumentFlow[8].speaker 'Ravina'; text 'Ravina says this is what people say')."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חמשה דברים מביאים את האדם לידי טומאה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling; the topic ends with the baraita of five things cut off after garlic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חמשה דברים מביאים את האדם לידי טומאה"
+   },
+   "problem": "The topic is a set of baraitot and lists ending in a baraita cut off at the foot of the amud; no line states a halacha, and the field holds the write-up's own summary dressed as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says nothing is withheld from the High Priest during the seven days",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-018a-l12",
+    "quote": "לא היו מונעין ממנו מאכל ומשתה"
+   },
+   "problem": "That nothing is withheld during the seven days is the Mishnah's statement (lines 15 to 16, quoted again on line 29), not a baraita.",
+   "fix": "The Mishnah says nothing is withheld from the High Priest during the seven days, ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "A zav is a man made pure by a genital discharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואינו זב לטומאת שבעה"
+   },
+   "problem": "A zav is made impure by his discharge (Rashi: a zav for the seven-day impurity); 'pure' reverses it and contradicts the topic's own glossary.",
+   "fix": "A zav is a man made impure by a genital discharge; ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 wrong number / same-screen contradiction",
+   "quote": "food is tied to impurity in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "The sentence lists two ways (foods withheld because they bring on an emission; a zav's discharge attributed to food), and finalRuling on the same topic says 'two ways'. 'Three' is wrong.",
+   "fix": "On this page food is tied to impurity in two ways: ..."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says something else than the Hebrew line",
+   "quote": "to heart the laws of the day's order. Gemara:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     42
+    ],
+    "quote": "למקומן בין מלאחריה"
+   },
+   "problem": "The English of Rashi 23 and 42 is exchanged. Rashi 23 (למקומן בין מלאחריה שעל כרחן הן) means 'to their place, or after it, when they must'; Rashi 42 (אל לבו בהלכות סדר היום: גמ') means 'to heart the laws of the day's order. Gemara:'.",
+   "fix": "rashi[23].en: 'to their place, or after it, when they must'; rashi[42].en: 'to heart the laws of the day's order. Gemara:'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says something else than the Hebrew line",
+   "quote": "since he knew you from before, he is expert",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     51
+    ],
+    "quote": "כרחן שוהין שם והרי היא כשבת"
+   },
+   "problem": "The English of Rashi 26 and 51 is exchanged. Rashi 26 (כרחן שוהין שם והרי היא כשבת) means 'they must remain there, and it is like a Shabbat'; Rashi 51 (מתוך שהיה מכירך מתחילה בקי) means 'since he knew you from before, he is expert'.",
+   "fix": "rashi[26].en: 'they must remain there, and it is like a Shabbat'; rashi[51].en: 'since he knew you from before, he is expert'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite of the Hebrew",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אבל בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says a baal keri is impure even when the emission is involuntary (טמא באונס); the English says pure.",
+   "fix": "but one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-018a-l10].en"
+   ],
+   "severity": "S1",
+   "doubt": true,
+   "rule": "S1 mistranslation that changes the meaning (owner layer, P10)",
+   "quote": "the outgoing watch takes two loaves as payment for closing the doors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "שתים בשכר הגפת דלתות"
+   },
+   "problem": "Per the page (lines 4 to 5, Rabbi Yehuda) and Rashi 3 to 4, the incoming watch takes two loaves for closing the doors that the outgoing watch opened. The shown English gives them to the outgoing watch. Flagged for the owner.",
+   "fix": "and the incoming watch takes two loaves as payment for closing the doors"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 speaker fits loosely",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דאמר ר' אסי תרקבא דדינרי"
+   },
+   "problem": "The report about Marta bat Baitos is Rav Asi's, brought (by Rav Yosef or the Gemara) as support. Naming only Rav Yosef as the step's speaker is loose; the text itself says 'As Rav Asi said'.",
+   "fix": "Rav Yosef, citing Rav Asi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan (not in packet).",
+  "Whether the segment English for l10 is Sefaria's own wording or a transcription slip (no outside source allowed)."
+ ]
+}
