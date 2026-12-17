@@ -861,6 +861,33 @@ def test_v12_redteam() -> None:
             rec, _ = mc.build_record("demo", "2a", meta)
             mc._dump({"topics": []}, str(mc.ledger_path("demo", "2a")))
             check(st(rec)[0] == "INVALID", "the page's ledger must be the final audit's committed copy")
+            # A second ledger audit of the same final page: the page's ledger
+            # is the last one, and the earlier one's defects all need rulings.
+            meta = evidence_v12(root)
+            led1 = mc._load(str(ev / "mc1-2a-l1.ledger.json"))
+            led1["topics"][0]["entries"][0]["defect"] = "S3: a remark the Hebrew does not state."
+            mc._dump(led1, str(ev / "mc1-2a-l1.ledger.json"))
+            (ev / "mc1-2a-l2.ledger.json").write_bytes(mc.ledger_path("demo", "2a").read_bytes())
+            (ev / "mc1-2a-l2.handback.txt").write_text(f"mc1-2a-l2: {HANDBACK} second", encoding="utf-8")
+            m2 = copy.deepcopy(meta)
+            m2["reviews"].append({"reviewId": "mc1-2a-l2", "agentId": "a" + "4" * 16, "reviewerModel": "sonnet", "role": "ledger"})
+            rec, _ = mc.build_record("demo", "2a", m2)
+            check(st(rec)[0] == "INVALID" and any("no lead ruling" in x for x in st(rec)[1]),
+                  "an earlier ledger audit of the final page cannot leave a defect unruled")
+            led1["topics"][0]["entries"][0]["leadRuling"] = {"severity": "S3", "ruling": "Logged as S3: a true orienting remark."}
+            mc._dump(led1, str(ev / "mc1-2a-l1.ledger.json"))
+            rec, probs = mc.build_record("demo", "2a", m2)
+            check(any("ledger defect" in x for x in probs), "its lead ruling still needs an independent ruling")
+            ind = mc._load(str(mc.independent_rulings_path("demo", "2a")))
+            ind["adjudications"][0]["rulings"]["mc1-2a-l1"] = {"t1|display.title": {"verdict": "CONFIRMED", "severity": "S3", "reason": "A true orienting remark the Hebrew does not state."}}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec, probs = mc.build_record("demo", "2a", m2)
+            check(probs == [] and st(rec)[0] == "MEASURED", f"two ledger audits of the final page measure once both are ruled {probs} {st(rec)}")
+            (ev / "mc1-2a-l2.ledger.json").write_text("{}", encoding="utf-8")
+            rec, _ = mc.build_record("demo", "2a", m2)
+            check(st(rec)[0] == "INVALID", "the page's ledger must be the last final ledger audit's copy")
+            (ev / "mc1-2a-l2.ledger.json").unlink()
+            (ev / "mc1-2a-l2.handback.txt").unlink()
             meta = evidence_v12(root)
             key = mc._load(str(ev / "mc1-2a-c1.key.json"))
             junk = {"findings": [{"id": f"J{i}", "severity": "S2", "paths": [sd["paths"][0]], "quote": "something is off here"}
