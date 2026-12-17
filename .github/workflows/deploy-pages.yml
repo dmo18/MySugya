@@ -73,6 +73,12 @@ jobs:
           python3 scripts/content_lints.py --module yoma
           python3 scripts/measured_cert.py validate --module yoma
 
+      - name: Measured history only grows
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --no-tags origin ${{ github.base_ref }}
+          python3 scripts/measured_cert.py history-check --module yoma --base origin/${{ github.base_ref }}
+
       - name: Semantic certification status
         run: python3 scripts/validate_semantic_certification.py --module yoma --report
 

@@ -158,7 +158,8 @@ def evidence(root: Path, catch: dict | None = None, rulings: dict | None = None)
 def test_record() -> None:
     import tempfile
 
-    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.STANDARD_VERSION)
+    mc.STANDARD_VERSION = "1.1"  # the 1.1 rules, which records assembled before 2026-12-17 keep
     try:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -173,7 +174,7 @@ def test_record() -> None:
             check(rec["reviews"][1]["seeds"] == {"planted": 10, "caught": 9}, "seed counts come from the key and the findings")
             nums = mc.measured_numbers(rec)
             check(nums["seedsPlanted"] == 30 and nums["cleanReviewsOfFinalCandidate"] == 2, "published numbers count plants and valid clean reviews")
-            check(0 < nums["chancePlantedStyleErrorSurvivesAllCleanReviews"] < 0.2, "published survival bound is computed")
+            check("chancePlantedStyleErrorSurvivesAllCleanReviews" not in nums, "no survival probability is published (outside audit 2026-12-16)")
 
             r = copy.deepcopy(rec)
             r["reviews"][1]["seeds"]["caught"] = 10
@@ -247,7 +248,7 @@ def test_record() -> None:
             r["withdrawn"] = {"date": "2026-12-11", "reason": "short"}
             check(state(r) == "INVALID", "a withdrawal needs a real reason")
     finally:
-        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.STANDARD_VERSION = saved
 
 
 def test_stock_ledger() -> None:
@@ -355,7 +356,8 @@ def test_escalation() -> None:
     and past ESCALATION_MAX_CANDIDATES it is held for the owner."""
     import tempfile
 
-    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES)
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES, mc.STANDARD_VERSION)
+    mc.STANDARD_VERSION = "1.1"
     try:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -398,7 +400,7 @@ def test_escalation() -> None:
                                       roundLimitWaiver="The owner approved another round on the decision card of 2026-12-16."))
             check(state(rec8)[0] == "MEASURED", "the owner's written go-ahead still lifts the hard cap")
     finally:
-        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES) = saved
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES, mc.STANDARD_VERSION) = saved
 
 
 def test_plant_rules() -> None:
@@ -446,9 +448,214 @@ def test_selfcheck_paths() -> None:
     check(mc.score_seeds(key, found)["caught"] == 1, "a catch written with the packet's own nesting is scored")
 
 
+HANDBACK = "I reviewed the page from the Hebrew, line by line, and wrote my findings file. " * 4
+
+
+def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus", "sonnet"), extra: dict | None = None) -> dict:
+    """Standard 1.2 evidence: harness agent ids, models, verbatim hand-backs,
+    a ruling on every S1 or S2 finding, the lead's model named."""
+    mc.assurance_dir = lambda module: root / module  # type: ignore[assignment]
+    mc.layer_fingerprints = lambda module, daf: {"writeup": "a", "rashiEn": "b"}  # type: ignore[assignment]
+    mc.ledger_check = lambda module, daf, ledger: []  # type: ignore[assignment]
+    ev = mc.evidence_dir("demo", "2a")
+    if ev.exists():
+        import shutil
+        shutil.rmtree(ev)
+    ev.mkdir(parents=True)
+    adj: dict = {"leadModel": "opus", "reviews": {}}
+    for rid, rng in (("mc1-2a-c1", 2), ("mc1-2a-c2", 3)):
+        _, key = mc.seed_packet(packet(), rng)
+        fs = [{"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted",
+               "quote": str(seed["edits"][0]["after"])} for i, seed in enumerate(key["seeds"])]
+        fs += (extra or {}).get(rid, [])
+        mc._dump(key, str(ev / f"{rid}.key.json"))
+        mc._dump({"reviewId": rid, "pageReading": "x", "findings": fs}, str(ev / f"{rid}.findings.json"))
+        planted = set(mc.score_seeds(key, {"findings": fs})["seedFindingIds"])
+        adj["reviews"][rid] = {f["id"]: {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}
+                               for f in fs if f["id"] in planted and f["id"].startswith("F")}
+    for rid, rows in (rulings or {}).items():
+        adj["reviews"].setdefault(rid, {}).update(rows)
+    mc._dump(adj, str(ev / "adjudication.json"))
+    mc._dump({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "claims": [{"claim": "c"}]}]}]}, str(mc.ledger_path("demo", "2a")))
+    for rid in ("mc1-2a-c1", "mc1-2a-c2", "mc1-2a-l1"):
+        (ev / f"{rid}.handback.txt").write_text(HANDBACK, encoding="utf-8")
+    return {"reviews": [
+        {"reviewId": "mc1-2a-c1", "agentId": "a" + "1" * 16, "reviewerModel": models[0], "role": "confirmation"},
+        {"reviewId": "mc1-2a-c2", "agentId": "a" + "2" * 16, "reviewerModel": models[1], "role": "confirmation"},
+        {"reviewId": "mc1-2a-l1", "agentId": "a" + "3" * 16, "reviewerModel": "sonnet", "role": "ledger"},
+    ], "limitations": []}
+
+
+def test_v12() -> None:
+    """Standard 1.2 (outside audit 2026-12-16 and the 11a to 15b real-error benchmark)."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            meta = evidence_v12(root)
+            ev = mc.evidence_dir("demo", "2a")
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "MEASURED", f"1.2 sanity: a complete record measures {problems} {st(rec)}")
+            check(rec["standardVersion"] == "1.2" and rec["reviews"][0]["contextId"] == "a" + "1" * 16, "1.2 records bind the context to the agent id")
+
+            # provenance
+            (ev / "mc1-2a-c1.handback.txt").unlink()
+            check(mc.build_record("demo", "2a", meta)[1], "a review without its verbatim hand-back is refused")
+            (ev / "mc1-2a-c1.handback.txt").write_text(HANDBACK, encoding="utf-8")
+            m = copy.deepcopy(meta)
+            m["reviews"][1]["agentId"] = m["reviews"][0]["agentId"]
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "two reviews from one session are refused")
+            m = copy.deepcopy(meta)
+            m["reviews"][0]["agentId"] = "isolated-folder-c1"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a made-up context label is not an agent id")
+            r = copy.deepcopy(rec)
+            del r["reviews"][0]["reviewerModel"]
+            check(st(r)[0] == "INVALID", "every review names its model")
+            rec2, _ = mc.build_record("demo", "2a", evidence_v12(root, models=("opus", "opus")))
+            st2 = st(rec2)
+            check(st2[0] == "INCOMPLETE" and any("two different models" in x for x in st2[1]), "two clean reviews on one model are not enough")
+
+            # every committed review is in the record
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc._dump({"reviewId": "mc1-2a-c9", "findings": []}, str(ev / "mc1-2a-c9.findings.json"))
+            check(st(rec)[0] == "INVALID", "a committed review left out of the record is refused")
+            (ev / "mc1-2a-c9.findings.json").unlink()
+
+            # a version cannot drop out of the count
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            mc._dump(dict(key, cleanPacketDigest="an-earlier-version"), str(ev / "mc1-2a-c1.key.json"))
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc.MAX_CANDIDATES = 1
+            check(st(rec)[0] == "INCOMPLETE", "versions are counted from every committed key, not only the record's candidates")
+            mc.MAX_CANDIDATES = saved[3]
+
+            # reviewers are not replaced without limit
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 1
+            check(st(rec)[0] == "INCOMPLETE", "more confirmation reviews of one version than the limit hold the page")
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = saved[4]
+
+            # waiver
+            r = copy.deepcopy(rec)
+            r["roundLimitWaiver"] = "The owner approved another round on the decision card of 2026-12-16."
+            check(st(r)[0] == "INCOMPLETE", "a 1.2 waiver must name the owner's decision")
+            r["roundLimitWaiver"] = {"ownerDecision": "cmsg_01ABCDEFGHIJKLMN", "date": "2026-12-17", "reason": "Owner chose one more round on the decision card."}
+            check(st(r)[0] == "MEASURED", "a waiver naming the owner's decision is accepted")
+
+            # every S1 or S2 finding gets a ruling, planted match or not
+            meta = evidence_v12(root)
+            adj = mc._load(str(ev / "adjudication.json"))
+            adj["reviews"]["mc1-2a-c1"].pop("F0")
+            mc._dump(adj, str(ev / "adjudication.json"))
+            check(any("matches a planted error and has no lead ruling" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a planted-match S1 finding needs a ruling")
+            # a finding about clean text cannot be dismissed as PLANTED alone
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            path0 = key["seeds"][0]["paths"][0]
+            real = [{"id": "R1", "severity": "S1", "paths": [path0], "problem": "The speaker is wrong",
+                     "quote": str(key["seeds"][0]["edits"][0]["before"])}]
+            meta = evidence_v12(root, extra={"mc1-2a-c1": real},
+                                rulings={"mc1-2a-c1": {"R1": {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}}})
+            check(any("independent adjudicator" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a finding quoting only clean text needs an independent ruling to be called PLANTED")
+            meta = evidence_v12(root, extra={"mc1-2a-c1": real},
+                                rulings={"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED", "severity": "S1", "reason": "The clean page has this error too."}}})
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "INCOMPLETE", "a real error reported through a planted path blocks the page")
+
+            # the lead cannot take an S1 or S2 off the page alone
+            real = [{"id": "R2", "severity": "S2", "paths": ["sugyot[0].learning.ahaMoment"], "problem": "Layer wrong", "quote": "quoted by"}]
+            for verdict, sev in (("REJECTED", None), ("SPILLOVER", None), ("CONFIRMED", "S3")):
+                ruling = {"verdict": verdict, "reason": "The Hebrew on line 2 supports the write-up here."}
+                if sev:
+                    ruling["severity"] = sev
+                meta = evidence_v12(root, extra={"mc1-2a-c2": real}, rulings={"mc1-2a-c2": {"R2": ruling}})
+                check(any("independent adjudicator" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                      f"the lead's {verdict} {sev or ''} of a reviewer S2 needs an independent ruling")
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "Line 2 does say the Mishnah is quoted."}}}}]}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i1.handback.txt").write_text(HANDBACK, encoding="utf-8")
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "MEASURED", "an independent rejection on another model clears the finding")
+            ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"] = {"verdict": "CONFIRMED", "severity": "S2", "reason": "The layer is wrong, Rashi says this."}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "INCOMPLETE", "the independent ruling, not the lead's, decides")
+            ind["adjudications"][0]["adjudicatorModel"] = "opus"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            check(any("differ from the lead" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "an independent adjudicator on the lead's model is refused")
+            ind["adjudications"][0]["adjudicatorModel"] = "sonnet"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec, _ = mc.build_record("demo", "2a", meta)
+            ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"]["verdict"] = "REJECTED"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            check(st(rec)[0] == "INVALID", "independent rulings changed after the record was assembled are refused")
+    finally:
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
+
+
+def test_history_check() -> None:
+    """The measured history only grows against the base branch."""
+    import json
+    import subprocess
+    import tempfile
+
+    saved = (mc.REPO, mc.assurance_dir)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mc.REPO = root  # type: ignore[assignment]
+            mc.assurance_dir = lambda module: root / "a" / module  # type: ignore[assignment]
+
+            def git(*a):
+                subprocess.run(["git", *a], cwd=root, check=True, capture_output=True)
+
+            git("init", "-q")
+            git("config", "user.email", "t@example.com")
+            git("config", "user.name", "t")
+            ev = mc.evidence_dir("demo", "2a")
+            ev.mkdir(parents=True)
+            rec = {"daf": "2a", "reviews": [{"reviewId": "mc1-2a-c1", "candidateFingerprint": "v1"}]}
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": []}')
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED"}}}}))
+            git("add", "-A")
+            git("commit", "-qm", "base")
+            check(mc.history_problems("demo", "HEAD") == [], "unchanged history passes")
+            rec2 = {"daf": "2a", "reviews": [{"reviewId": "mc1-2a-c2", "candidateFingerprint": "v2"}]}
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec2))
+            probs = mc.history_problems("demo", "HEAD")
+            check(any("dropped" in x for x in probs), "a review or version dropped from a record is refused")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": [1]}')
+            check(any("evidence changed" in x for x in mc.history_problems("demo", "HEAD")), "changed review evidence is refused")
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": []}')
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "REJECTED"}}}}))
+            check(any("ruling" in x for x in mc.history_problems("demo", "HEAD")), "a committed lead ruling cannot be changed")
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED"}}}}))
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_x"})))
+            check(any("authorization" in x for x in mc.history_problems("demo", "HEAD")), "a new waiver needs the owner's authorization")
+            (root / ".worker-manifest.json").write_text(json.dumps({"authorizations": [mc.WAIVER_AUTH]}))
+            check(mc.history_problems("demo", "HEAD") == [], "with the authorization the waiver passes")
+            (root / "a" / "demo" / "2a.json").unlink()
+            check(any("deleted" in x for x in mc.history_problems("demo", "HEAD")), "a record cannot be deleted")
+    finally:
+        mc.REPO, mc.assurance_dir = saved
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths):
+               test_selfcheck_paths, test_v12, test_history_check):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

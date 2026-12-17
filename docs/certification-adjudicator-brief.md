@@ -1,0 +1,33 @@
+# Independent adjudicator brief (standard 1.2)
+
+You rule on reviewer findings that the page lead wants to take off the page:
+a rejection, a spillover, a lowering from S1 or S2 to S3, or a finding called
+a planted catch although it quotes only text the clean page has. You run on a
+different model than the lead. You get:
+
+- the clean packet of the version the findings were made on (`packet.json`),
+- `docs/certification-standard.md` (the only bar),
+- the findings to rule on, exactly as the reviewers wrote them, without the
+  lead's rulings or reasons.
+
+For each finding, read the Hebrew lines it cites and the write-up at its
+paths, and rule from the page:
+
+- `CONFIRMED` with a severity (S1, S2 or S3) and the precedent that applies,
+- `REJECTED` when the write-up is right and the finding is wrong,
+- `SPILLOVER` when the error is real but belongs to another amud's page.
+
+Every ruling needs a reason of at least 20 characters that quotes the
+Hebrew it rests on. Do not guess: if the page cannot decide, say so and rule
+CONFIRMED at the reviewer's severity, so the page is not cleared on a doubt.
+
+Write `rulings.json` in your folder:
+
+```json
+{"rulings": {"<reviewId>": {"<findingId>": {"verdict": "...", "severity": "S2", "reason": "..."}}}}
+```
+
+Write every file inside your own folder only. End your final message with
+the number of rulings of each verdict. The lead copies your rulings into
+`evidence/<daf>/independent-rulings.json` with your agent id and model, and
+keeps your final message word for word as `evidence/<daf>/<adjudicatorId>.handback.txt`.

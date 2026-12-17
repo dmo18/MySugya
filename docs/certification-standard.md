@@ -1,7 +1,8 @@
 # Certification standard (measured certification)
 
-Standard version: 1.1 (1.0 plus the stop rule, the S3 rule and evidence-backed
-records). Owner request, 2026-12-10: "Every time you certify and
+Standard version: 1.2 (1.1 plus provenance, independent rulings, an
+append-only history and real-error recall; section "Standard 1.2" below).
+Records assembled under 1.1 keep the meaning they were validated with. Owner request, 2026-12-10: "Every time you certify and
 then I ask you to check again, you find more errors. Find the cause and fix it
 permanently."
 
@@ -256,7 +257,8 @@ added here in the same pull request, and applies to all later pages.
   quoted in the record (`roundLimitWaiver`). This is the only round limit;
   older ones in plans and status notes no longer apply. A reviewer who fails the planted-error test
   is replaced by a fresh reviewer on the same candidate and does not use up a
-  version.
+  version, but under 1.2 one version takes at most four confirmation reviews
+  in all, and every one of them stays in the record.
 - **S3 findings wait for the next real change.** Fixing an S3 changes the page,
   and a changed page needs the full measurement again. So a logged S3 on a
   measured page is not fixed alone. It is fixed when the page is opened for
@@ -312,22 +314,76 @@ updated as pages are measured.
 Each record publishes, and every status message to the owner quotes:
 
 - planted errors caught and planted, for this page and pooled for the module,
-- the number of clean valid reviews of the final page,
-- the chance that an error of the planted kinds survived all of them
-  (`(1 - r)^k`, with `r` the one-sided 95% lower bound of the pooled catch
-  rate and `k` the clean reviews), with the caveat that real errors can be
-  subtler,
+- the number of clean valid reviews of the final page, and their models,
+- real-error recall, separately: how many of the real errors on pages as
+  first written one blind reviewer reports, and how many either of two
+  reports (`docs/reports/data/real-error-benchmark/summary.json`). Planted
+  recall is a ceiling and is never quoted alone,
 - confirmed S3 findings left open, and findings flagged for the owner in the
   protected layers,
 - what was not checked.
+
+No probability that a page is error free, or that an error survived, is
+published (amended 2026-12-17). Planted errors are cruder than real ones and
+reviewers' misses are not independent, so the old `(1 - r)^k` figure
+overstated what the reviews show.
+
+## Standard 1.2 (2026-12-17)
+
+An outside audit of the pipeline by another vendor's model (2026-12-16) and a
+real-error benchmark on Yoma 11a to 15b found these gaps. Each rule below is
+checked by `measured_cert.py validate` for records that declare standard 1.2,
+or by `measured_cert.py history-check` on every pull request.
+
+- **Who reviewed.** Every review names the harness agent id of the session
+  that did it (`agentId`, also its `contextId`) and its model
+  (`reviewerModel`). No two reviews share a session. The reviewer's final
+  report, exactly as the harness delivered it, is kept beside its findings
+  (`evidence/<daf>/<reviewId>.handback.txt`). The two clean reviews of the
+  final page come from two different models.
+- **Every S1 or S2 finding gets a ruling.** That includes findings matched to
+  a planted error: the lead rules PLANTED (it reports only the planted
+  error) or CONFIRMED (it also reports a real error in the clean text). In
+  the benchmark, 28 real errors had been reported only by a finding the
+  scorer filed as a planted catch, so the lead never saw them. The
+  adjudication template now lists them.
+- **The lead cannot take a reviewer's S1 or S2 off the page alone.** A
+  REJECTED or SPILLOVER ruling, a lowering to S3, or a PLANTED ruling on a
+  finding that quotes no planted text needs a ruling by an independent blind
+  adjudicator on a different model than the lead (`leadModel` in
+  `adjudication.json`), kept in `evidence/<daf>/independent-rulings.json`
+  with its own agent id and hand-back. Its ruling, not the lead's, counts.
+  This covers subjective downgrades under any precedent (P5, P11 and the
+  rest).
+- **The history only grows.** Every review whose evidence is committed must
+  be in the record, and every committed seed key counts as a version, so a
+  version cannot fall out of the count. On every pull request, against the
+  base branch: no record is deleted, no review or version a record listed is
+  dropped, no committed findings, key or hand-back file changes, and no
+  committed lead or independent ruling changes.
+- **Reviewers are not replaced without limit.** One version takes at most four
+  confirmation reviews; past that the page is held.
+- **Waivers name the owner's decision.** `roundLimitWaiver` is
+  `{ownerDecision: <the owner's message or decision card id>, date, reason}`,
+  and a new or changed waiver fails the pull request unless its manifest
+  carries `ownerApprovedRoundLimitWaiver`.
+
+What 1.2 still cannot do: every evidence file is written by the lead's own
+session, so no check in this repository can prove that a review took place or
+that a hand-back is genuine. These rules make a missing or invented review
+something that must be forged consistently in several places, and they let an
+outside auditor test it. Proof of independence comes only from outside: a
+blind recheck or audit by a party the lead does not control, such as the
+owner's own check with another vendor's model.
 
 ## What this standard does not do
 
 - It does not check the Hebrew letters against a printed Vilna. That is the
   job of `scripts/external_source_check.py` and the owner-approved source
   correction types.
-- It does not prove reviewer independence. All reviewers are the same model
-  family and can share a blind spot. Planted errors and the pointed text
-  reduce that risk and do not remove it.
+- It does not prove reviewer independence or that a review took place (see
+  "Standard 1.2"). Reviewers on two models of one family can still share a
+  blind spot. Planted errors, the pointed text, two models and outside
+  audits reduce that risk and do not remove it.
 - It does not certify the pages measured before it. A page is `MEASURED`
   only when it has its own assurance record.

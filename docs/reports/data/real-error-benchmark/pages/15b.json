@@ -1,0 +1,56 @@
+{
+ "daf": "15b",
+ "errors": [
+  {
+   "id": "15b-E1",
+   "description": "s01 finalRuling holds a word explanation as a ruling and credits Rashi's reading (bare top) to Rabba bar Sheila (P3)",
+   "severity": "S2",
+   "hebrew": "l.1-2 אגופיה דמזבח דכתיב וכעצם השמים לטהר; Rashi 1-3",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": true,
+   "note": "d1 F7; d2 F2 (filed as planted: d2's copy also had a planted 'Mishnah' in this field, but F2 adds that the finalRuling states no ruling)",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": true
+   }
+  },
+  {
+   "id": "15b-E2",
+   "description": "Rashi 5-6 helper English: 'do not place blood upon the base'; Rashi quotes the verse אל יסוד מזבח העולה, 'to the base of the altar of the burnt-offering'",
+   "severity": "S1",
+   "hebrew": "Rashi 5-6 אמרינן בזבחים (דף נא.) אל יסוד מזבח העולה",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "note": "Rashi 5 was a planted path (swap) in d2's copy; d1 saw it clean",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "15b-E3",
+   "description": "Rashi 15-17 helper English: the east and south base 'fell within Binyamin's portion'; Rashi says it was NOT in his portion (לפי שלא היתה)",
+   "severity": "S1",
+   "hebrew": "Rashi 15-17 לפי שלא היתה אמה היסוד של כל המזרח ושל כל דרום בחלקו של בנימין",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "note": "clean in both copies",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  }
+ ],
+ "doubtful": [
+  {
+   "id": "15b-D1",
+   "description": "Lead removed 'pure gold is visible' as not in the Hebrew or Rashi. It comes from the English shown, and Rashi 1-3 (the cleared, uncovered spot on the top) does not contradict it; at most S3 under P10. Not counted."
+  }
+ ],
+ "notCountedS3OrOwnerLayer": [
+  "Not counted (S3): s02 and s03 finalRuling summaries F9/F12/F10, s04 finalRuling 'not resolved' sentence, 'launches the 16a debate' (P13-type), P2 links F14/F15/F4/F5/F13, layout F16, 'tamid' in first answer, s04 speaker Mishna, 'New Moon' and 'Middot' uncredited, Rashi 1/2/27/41/48/53/66 wording"
+ ]
+}
