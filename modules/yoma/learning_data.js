@@ -26197,7 +26197,7 @@ const DAF_CONTENT = {
   "12a": {
     canonicalRef: "Yoma 12a",
     daf: "12a",
-    summary: "12a opens by completing the synagogue/tzaraat discussion from 11b: the underlying dispute (R. Yehuda vs. Tanna Kama) about whether Jerusalem was divided among the tribes determines tzaraat law for city synagogues. A baraita then details which parts of the Temple precinct were in Judah's portion (the Temple Mount, chambers, and courtyards) and which in Benjamin's portion (the Ulam, Heikhal, and Holy of Holies) - noting that the Altar stood on a strip extending from Judah's portion into Benjamin's territory and so remained Judah's even though it sat inside Benjamin's land. On the Tanna Kama side, because Jerusalem was not divided, houses there cannot be rented out (and R. Elazar b. Tzadok adds that beds likewise may not be rented), so hosts instead take the hides of their guests' offerings in place of payment - from which Abaye derives the guest-etiquette of leaving the host the jug and the hide. The Gemara then asks separately whether village synagogues become impure with tzaraat, and a baraita derives from 'la'achuza' (for a possession) that house-tzaraat requires the land to have been conquered, divided among the tribes, divided further to the patrilineal families, and individually recognized by each owner - concluding from 'u-va asher lo ha-bayit' that only a house with clearly designated individual ownership is included, so there is in the end no difference between city and village synagogues. The daf then returns to the mishna: how is a replacement High Priest initiated if the original Cohen Gadol is disqualified? If before the tamid offering, he performs it in eight garments; proposals for initiating him mid-ceremony lead to a debate between Rav Adda and Abaye about whether a belt or the full set of eight garments (plus the tzinnora, a fork-like instrument) is required.",
+    summary: "Line 1 completes an answer carried over from the previous amud: the baraita that says a synagogue does not become impure with tzaraat speaks of synagogues in cities, and the one that says it does speaks of synagogues in villages. The Gemara challenges the first half: a baraita reads 'your possession' to exclude Jerusalem from tzaraat, and Rabbi Yehuda says he heard this only of the site of the Temple, which implies that synagogues and study halls there do become impure though they are in a city. The Gemara emends his words to 'only a sanctified site'. It explains the dispute as whether Jerusalem was divided among the tribes (the first tanna: it was not; Rabbi Yehuda: it was) and matches it to two baraitot. One assigns the Temple Mount, the chambers and the courtyards to Judah and the Ulam, the Heikhal and the Holy of Holies to Benjamin, with the altar built on a strip that went out from Judah's portion into Benjamin's; Benjamin was pained over that strip every day and therefore merited being host to the Almighty. The other holds Jerusalem was not divided: houses there are not rented out because they are not the residents' own, Rabbi Elazar bar Tzadok adds that beds are not either, and therefore the hosts take the hides of the consecrated offerings by force; Abaye learns that it is proper conduct to leave one's jug and the hide for one's host. The Gemara then challenges the second half: a baraita on 'for a possession' and 'the one whose house it is' excludes land not designated to its owner, so the city/village answer is dropped: 'rather, it is clear as we answered at the outset'. The second topic takes up the Mishnah's replacement priest. If the High Priest is disqualified before the morning tamid, the replacement is obviously initiated with it; if after it, Rav Adda bar Ahava says he is initiated by the belt. The Gemara objects that this works only for the one who says the High Priest's belt is the same as the common priest's, and Abaye answers that he dons the eight garments and turns a limb with a fork, which is service, as Rav Huna says. Rav Pappa's statement begins at the foot of the amud and continues on the next amud.",
     sugyot: [
       {
         id: "yoma-012a-s01",
@@ -26211,29 +26211,29 @@ const DAF_CONTENT = {
           endVilnaLine: 32
         },
         display: {
-          title: "Cities vs. villages: was Jerusalem divided among the tribes?",
-          oneLine: "The underlying dispute about whether Jerusalem was divided among the tribes determines tzaraat law for city synagogues, and a baraita details which Temple areas fell in Judah's vs. Benjamin's portion.",
-          shortSummary: "The Gemara completes the synagogue-tzaraat discussion by identifying the underlying dispute: R. Yehuda holds Jerusalem was divided among the tribes (enabling private ownership and thus tzaraat); Tanna Kama holds it was not divided (no private ownership, so city synagogues may not receive tzaraat). A baraita elaborates on this by mapping specific Temple structures to either Judah's or Benjamin's portion: the Temple Mount, the chambers, and the courtyards were in Judah's portion, while the Ulam, Heikhal, and Holy of Holies were in Benjamin's portion. A strip of land extended out of Judah's portion into Benjamin's territory, and the Altar was built on that strip - so the Altar itself remained Judah's, even though it sat inside Benjamin's land. Benjamin longed daily to 'swallow' that strip, and for that longing he merited hosting the Shechina (the Holy of Holies, in his own portion). On the Tanna Kama side, because Jerusalem was not divided among the tribes, its residents do not own their houses privately, so houses in Jerusalem may not be rented out; R. Elazar b. Tzadok extends this to say that beds likewise may not be rented there. Hosts therefore take the hides of their guests' sacrificial offerings as their due in place of rent, and from this Abaye derives the ordinary etiquette that a guest should leave his host the jug and the hide. The Gemara then asks separately whether village synagogues become impure with tzaraat: a baraita derives from 'la'achuza' that house-tzaraat requires conquest, tribal division, division to the patrilineal families, and individual recognition of ownership, and from 'u-va asher lo ha-bayit' that only a house with clearly designated individual ownership is included - concluding there is, after all, no difference between city and village synagogues.",
-          whats: "The tribal-geography discussion is not just historical curiosity - it has direct halakhic stakes for tzaraat of city buildings and carries theological weight about which tribe merited which sacred function. The Altar stood on a strip that remained Judah's even inside Benjamin's land; Benjamin's daily longing for that strip (not ownership of it) is what the Gemara says earned him the privilege of hosting the Shechina in his own portion. The same undivided-ownership premise also explains an everyday practice: because no one privately owns Jerusalem real estate, hosts cannot charge rent for lodging or beds, so they take their guests' sacrificial hides instead - and Abaye turns that arrangement into a general rule of polite guest conduct. The parallel village question shows that the real variable throughout is individual ownership, not city-versus-village geography.",
-          hint: "The Temple straddled two tribal portions. Ask yourself: why does the Gemara need to know exactly which structures fell in which tribe's land? The answer is usually halakhic (tzaraat, ownership) or theological (merit and reward)."
+          title: "Cities and villages: was Jerusalem divided among the tribes?",
+          oneLine: "The Gemara tests the answer that synagogues in cities do not become impure with tzaraat while those in villages do, traces a dispute over whether Jerusalem was divided among the tribes, and in the end drops the city/village answer.",
+          shortSummary: "Line 1 completes an answer from the previous amud: the baraita that says a synagogue does not become impure with tzaraat speaks of synagogues in cities, the one that says it does speaks of synagogues in villages. Rashi: a city synagogue serves people gathered from many places and has no designated owners, while a village synagogue's owners are known, like a partners' house. The Gemara challenges: do city synagogues not become impure? A baraita reads 'your possession' to say that Jerusalem does not become impure with tzaraat, and Rabbi Yehuda says he heard this only of the site of the Temple, which implies that synagogues and study halls there do become impure although they are in a city. The Gemara emends his words to 'only a sanctified site'. It then explains the dispute: the first tanna holds that Jerusalem was not divided among the tribes, Rabbi Yehuda that it was, and this matches a dispute of tannaim. One baraita says the Temple Mount, the chambers and the courtyards were in Judah's portion and the Ulam, the Heikhal and the Holy of Holies in Benjamin's; a strip went out from Judah's portion into Benjamin's and the altar was built on it; Benjamin the righteous was pained over it every day, wanting to swallow it, and therefore merited being host to the Almighty. Another tanna holds that Jerusalem was not divided: houses in Jerusalem are not rented out because they are not the residents' own, Rabbi Elazar bar Tzadok says not even beds, and therefore the hosts take the hides of the consecrated offerings by force. Abaye learns from this that it is proper conduct for a person to leave his jug and the hide for his host. The Gemara then challenges the other half: do village synagogues become impure? A baraita reads 'for a possession' as 'until they conquer it', and derives from 'and the one whose house it is shall come' that land conquered but not divided among the tribes, divided among the tribes but not among the families, or divided among the families where no one recognizes his own, is excluded: only what is designated to him. The Gemara drops the city/village answer: 'rather, it is clear as we answered at the outset' (Rashi: that the synagogue has a dwelling in it).",
+          whats: "The verses of tzaraat of houses speak of 'your possession' and 'the one whose house it is', so the page keeps asking whose a building is. That is why the Gemara needs to know whether Jerusalem was divided among the tribes, and why the baraita on land not designated to its owner undoes the answer that village synagogues become impure. Along the way one baraita maps the Temple between Judah and Benjamin, and another tanna's view that Jerusalem was not divided yields the rule that its houses were not rented out.",
+          hint: "Why should it matter for tzaraat of houses whether Jerusalem was divided among the tribes?"
         },
         learning: {
-          learnerQuestion: "Was Jerusalem divided among the tribes, and why does the answer matter for halakha?",
-          coreTension: "If Jerusalem was not divided (Tanna Kama), then land in Jerusalem is communally owned - and structures there cannot receive tzaraat, which requires private ownership. If it was divided (R. Yehuda), private owners exist and tzaraat applies. The dispute is not about history but about property law.",
-          coreMove: "The Gemara identifies the two positions as a tannaitic dispute and then illustrates R. Yehuda's position with a baraita that specifically maps Temple structures to their tribal portions. The baraita presupposes division - it could not list which structure was 'in Judah's portion' if there were no division.",
-          resolution: "The dispute remains unresolved in the Gemara, with both positions preserved. The baraita supports R. Yehuda's view implicitly. Practically, city synagogues' tzaraat status depends on which position is accepted.",
+          learnerQuestion: "Do synagogues in cities, in Jerusalem and in villages become impure with tzaraat, and why does the Gemara ask whether Jerusalem was divided among the tribes?",
+          coreTension: "The answer that city synagogues do not become impure while village synagogues do meets two baraitot: Rabbi Yehuda's statement seems to let synagogues in Jerusalem, a city, become impure, and the baraita on land not designated to its owner is brought against the claim that village synagogues become impure.",
+          coreMove: "The Gemara meets the first challenge by emending Rabbi Yehuda's words to 'only a sanctified site', and explains his dispute with the first tanna as whether Jerusalem was divided among the tribes, a dispute it finds between two other baraitot. The second challenge it does not answer: it drops the city/village answer and returns to the answers given at the outset.",
+          resolution: "Whether Jerusalem was divided stays a dispute of tannaim: the baraita on Judah's and Benjamin's portions holds that it was, the baraita on renting holds that it was not, and the page does not decide. The city/village answer is dropped: 'rather, it is clear as we answered at the outset' (Rashi: that the synagogue has a dwelling in it).",
           takeaway: {
-            type: "legal_principle",
-            text: "The status of Jerusalem as divided or undivided tribal territory is not a theological abstraction - it determines which buildings in the city are subject to property-based laws like tzaraat. Historical geography shapes contemporary halakha."
+            type: "conceptual",
+            text: "On this page, whether a building becomes impure with tzaraat turns on whose possession it is: Jerusalem's status depends on whether it was divided among the tribes, and land not designated to its owner is excluded by 'the one whose house it is'."
           },
           reasoningPattern: {
             id: "property-law-from-historical-geography",
             category: "halakhic-history",
-            notes: "Tannaitic dispute about historical fact (tribal division) generates different halakhic outcomes for property law"
+            notes: "A disputed fact, whether Jerusalem was divided among the tribes, is given as the ground of a dispute over whether Jerusalem becomes impure with tzaraat."
           },
-          ahaMoment: "The Temple was simultaneously in two tribal territories. The Altar sat inside Benjamin's land but on a strip that stayed Judah's; the Ulam, Heikhal, and Holy of Holies were Benjamin's own portion. That means two tribes both 'owned' parts of the central Jewish sacred site - and this division has legal consequences that the Rabbis tracked carefully.",
-          learningBlocker: "Students may think tribal land division is irrelevant history. The connection to tzaraat and property law shows it is a live halakhic issue in Rabbinic literature.",
-          memoryAnchor: "Altar on Judah's strip inside Benjamin's land; Ulam/Heikhal/Holy of Holies in Benjamin's own portion; Temple Mount/chambers/courtyards in Judah's. The Temple was split between two tribes - and that split has legal consequences."
+          ahaMoment: "The baraita splits the Temple between two tribes and puts the altar on a strip of Judah's portion that ran into Benjamin's. Benjamin's daily pain over that strip is why, the baraita says, he merited being host to the Almighty (Rashi: the Ark stood in his portion).",
+          learningBlocker: "A learner may read the last line as deciding the Jerusalem dispute. It does not: 'rather, it is clear as we answered at the outset' drops only the city/village answer and returns to the earlier answers.",
+          memoryAnchor: "Judah: Temple Mount, chambers, courtyards. Benjamin: Ulam, Heikhal, Holy of Holies. The altar: on Judah's strip running into Benjamin's."
         },
         lines: [
           { id: "yoma-012a-l01a", kind: "gemara", he: "וְהָא — דִּכְרַכִּים, וְהָא — דִּכְפָרִים.",
@@ -26264,94 +26264,247 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "dispute",
-            label: "Was Jerusalem divided among the tribes?",
-            speaker: "R. Yehuda / Tanna Kama",
-            text: "Tanna Kama: Jerusalem was not divided - collective ownership. R. Yehuda: it was divided - private owners exist. This determines tzaraat law for city synagogues.",
+            type: "answer",
+            label: "This baraita speaks of cities, that one of villages",
+            speaker: "Gemara",
+            text: "Completing an answer from the previous amud: the baraita that says a synagogue does not become impure with tzaraat speaks of synagogues in cities, the one that says it does speaks of synagogues in villages. Rashi: a city synagogue serves people gathered from many places and has no designated owners; a village synagogue's owners are known, so it is like a partners' house.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l08",
-                vilnaLine: 8,
-                note: "The tribal division dispute"
+                lineId: "yoma-012a-l01a",
+                vilnaLine: 1,
+                note: "והא דכרכים והא דכפרים"
               }
             ]
           },
           {
             id: "step-02",
-            type: "proof",
-            label: "Baraita: Temple structures mapped to tribal portions",
-            speaker: "Baraita",
-            text: "A baraita details which Temple areas were in Judah's portion (the Temple Mount, the chambers, the courtyards) and which in Benjamin's portion (the Ulam, Heikhal, and Holy of Holies). A strip extended from Judah's portion into Benjamin's territory, and the Altar was built on that strip - so the Altar remained Judah's even though it sat inside Benjamin's land. This presupposes R. Yehuda's position of division.",
+            type: "challenge",
+            label: "Do city synagogues not become impure? Rabbi Yehuda on Jerusalem",
+            speaker: "Gemara, citing a baraita",
+            text: "Do synagogues in cities not become impure? A baraita reads 'your possession': your possession becomes impure with tzaraat, and Jerusalem does not. Rabbi Yehuda said: I heard this only of the site of the Temple. That implies that synagogues and study halls [in Jerusalem] do become impure, although they are in a city.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l08",
-                vilnaLine: 8,
-                note: "Baraita on tribal portions"
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 2,
+                note: "אחוזתכם אחוזתכם מטמאה"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l10",
-                vilnaLine: 10,
-                note: "Specific structures listed"
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 3,
+                note: "ואין ירושלים מטמאה בנגעים"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 4,
+                note: "אני לא שמעתי אלא מקום מקדש"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 5,
+                note: "הא בתי כנסיות ובתי מדרשות מטמאין"
               }
             ]
           },
           {
             id: "step-03",
-            type: "elaboration",
-            label: "Why Benjamin merited hosting the Shechina",
+            type: "answer",
+            label: "Emend: 'only a sanctified site'",
             speaker: "Gemara",
-            text: "Benjamin the righteous was distressed daily, longing to 'swallow' (absorb into his own portion) the strip of Judah's land on which the Altar stood (proof-text: 'chofef alav kol hayom'). Because of that longing, Benjamin merited becoming host (ushpizchan) of the Divine Presence - the Holy of Holies, in his own portion (proof-text: 'u'vein ketefav shachen').",
+            text: "Say instead that Rabbi Yehuda said: I heard this only of a sanctified site (mekudash), rather than the site of the Temple (mikdash). With this wording the inference about synagogues and study halls falls away.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l17",
-                vilnaLine: 17,
-                note: "Merit-based reasoning"
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 6,
+                note: "אימא אמר רבי"
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l19",
-                vilnaLine: 19,
-                note: "Benjamin's merit"
-              }
-            ]
-          },
-          {
-            id: "step-03b",
-            type: "elaboration",
-            label: "Tanna Kama's side: houses and beds in Jerusalem cannot be rented; hosts take the hides",
-            speaker: "Gemara",
-            text: "This Tanna (Tanna Kama, as cited below) holds Jerusalem was not divided among the tribes. Consequently, houses in Jerusalem may not be rented out, since they are not privately owned by their occupants; R. Elazar b. Tzadok extends this, saying that beds too may not be rented there for the same reason. Because the lodging itself cannot be charged as rent, hosts instead take the hides of their guests' consecrated offerings (such as the chagiga and simcha peace-offerings slaughtered and eaten there) by right, in place of payment. From this practice Abaye infers an everyday rule of etiquette: a guest should leave his host the jug (gulfa) and the hide (umashka) of the animal he ate in the host's house.",
-            sourceRefs: [
-              {
-                sourceType: "gemara",
-                lineId: "yoma-012a-l19",
-                vilnaLine: 19,
-                note: "Houses/beds not rentable in Jerusalem; hosts take the hides; Abaye's guest-etiquette inference"
+                lineId: "yoma-012a-l01b",
+                vilnaLine: 7,
+                note: "אני לא שמעתי אלא מקום מקודש"
               }
             ]
           },
           {
             id: "step-04",
+            type: "dispute",
+            label: "Was Jerusalem divided among the tribes?",
+            speaker: "Gemara",
+            text: "In what do they differ? The first tanna holds that Jerusalem was not divided among the tribes; Rabbi Yehuda holds that it was. Rashi: for the first tanna all the tribes share it equally, so it is no one's possession; on Rabbi Yehuda's view the Temple site is excluded because David bought it with money collected from every tribe.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l08",
+                vilnaLine: 8,
+                note: "במאי קא מיפלגי"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l08",
+                vilnaLine: 9,
+                note: "ירושלים לא נתחלקה לשבטים"
+              }
+            ]
+          },
+          {
+            id: "step-05",
             type: "proof",
-            label: "Villages: a separate achuza derasha for house-tzaraat",
+            label: "A baraita assigns the Temple to Judah and Benjamin",
             speaker: "Baraita",
-            text: "The Gemara asks separately whether synagogues in villages become impure with tzaraat. A baraita derives from 'la'achuza' (for a possession, Leviticus 14:34) that house-tzaraat requires the land to have been fully conquered; if it was conquered but not divided among the tribes, or divided among the tribes but not distributed to the patrilineal families, or distributed to the families but no individual recognizes his own portion, the status is unclear. The baraita then infers from 'u-va asher lo ha-bayit' (the one whose house it is will come, Leviticus 14:35) that only a house with clearly designated individual ownership is included, excluding houses not so designated. The Gemara concludes there is, after all, no difference between city and village synagogues on this score; the matter is resolved as already answered.",
+            text: "The Gemara says this matches a dispute of tannaim. A baraita: in Judah's portion were the Temple Mount, the chambers and the courtyards; in Benjamin's were the Ulam, the Heikhal and the Holy of Holies; a strip went out from Judah's portion and entered Benjamin's, and the altar was built on it. This baraita holds that Jerusalem was divided.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l10",
+                vilnaLine: 11,
+                note: "דהני תנאי דתניא מה היה בחלקו של"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l10",
+                vilnaLine: 12,
+                note: "הר הבית הלשכות והעזרות"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l10",
+                vilnaLine: 14,
+                note: "ורצועה היתה יוצאה מחלקו של"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l10",
+                vilnaLine: 16,
+                note: "מזבח בנוי"
+              }
+            ]
+          },
+          {
+            id: "step-06",
+            type: "elaboration",
+            label: "Benjamin's pain over the strip, and his merit",
+            speaker: "Baraita",
+            text: "Benjamin the righteous was pained over the strip every day, wanting to swallow it, as it says 'he rubs against him all the day'. Therefore Benjamin merited being host (ushpizkhan) to the Almighty, as it says 'and he dwells between his shoulders'. Rashi: 'chofef' is like a person who rubs himself because he does not get what he wants; host, because the Ark was placed in his portion.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l10",
+                vilnaLine: 16,
+                note: "ובנימין הצדיק היה מצטער עליה"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l17",
+                vilnaLine: 17,
+                note: "חופף עליו כל היום"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l17",
+                vilnaLine: 18,
+                note: "לפיכך זכה בנימין הצדיק ונעשה אושפיזכן"
+              }
+            ]
+          },
+          {
+            id: "step-07",
+            type: "proof",
+            label: "Another tanna: Jerusalem was not divided, so its houses are not rented out",
+            speaker: "Gemara, citing a baraita",
+            text: "And this tanna holds that Jerusalem was not divided among the tribes, as a baraita teaches: houses in Jerusalem are not rented out, because they are not theirs. Rabbi Elazar bar Tzadok says: not even beds. Therefore the hosts take the hides of the consecrated offerings by force. Rashi: 'this tanna' is the one cited next; the hides are of the festival peace-offerings that pilgrims slaughter and eat there.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l19",
+                vilnaLine: 20,
+                note: "סבר ירושלים לא נתחלקה לשבטים"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l19",
+                vilnaLine: 21,
+                note: "אין משכירין בתים בירושלים"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l19",
+                vilnaLine: 23,
+                note: "עורות קדשים בעלי אושפזיכנין"
+              }
+            ]
+          },
+          {
+            id: "step-08",
+            type: "inference",
+            label: "Abaye: leave the jug and the hide for your host",
+            speaker: "Abaye",
+            text: "Abaye said: learn from this that it is proper conduct for a person to leave his jug and the hide for his host. Rashi: the jug is an earthenware jug; the hide is of the animal he slaughters and eats in the host's house.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l19",
+                vilnaLine: 24,
+                note: "אמר אביי שמע מינה"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l19",
+                vilnaLine: 25,
+                note: "אורח ארעא למישבק איניש גולפא ומשכא"
+              }
+            ]
+          },
+          {
+            id: "step-09",
+            type: "challenge",
+            label: "Do village synagogues become impure? 'For a possession'",
+            speaker: "Gemara, citing a baraita",
+            text: "Do synagogues in villages become impure? A baraita reads 'for a possession' as 'until they conquer it'. Land conquered but not divided among the tribes, divided among the tribes but not among the families, or divided among the families where no one recognizes his own: from where [is it excluded]? The verse says 'and the one whose house it is shall come': one to whom it is designated, excluding those to whom it is not designated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l26",
                 vilnaLine: 26,
-                note: "Achuza derivation: conquest, tribal division, family division, individual recognition"
+                note: "ודכפרים מי מטמא בנגעים"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l26",
+                vilnaLine: 27,
+                note: "לאחוזה עד שיכבשו אותה"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l30",
                 vilnaLine: 30,
-                note: "Verse derivation and conclusion: no difference between cities and villages"
+                note: "ת\"ל ובא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l30",
+                vilnaLine: 31,
+                note: "אשר לו הבית מי שמיוחד לו יצא אלו שאין"
+              }
+            ]
+          },
+          {
+            id: "step-10",
+            type: "rejection",
+            label: "The city/village answer is dropped",
+            speaker: "Gemara",
+            text: "Rather, it is clear as we answered at the outset. The Gemara does not keep the city/village answer. Rashi: the answer meant is that the synagogue has a dwelling in it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l30",
+                vilnaLine: 32,
+                note: "אלא מחוורתא כדשנין מעיקרא"
               }
             ]
           }
@@ -26359,62 +26512,73 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The tribal allocation of Eretz Yisrael",
-          "The tzaraat of buildings law requiring private ownership",
-          "The layout of the Temple complex"
+          "Background from the previous amud: two baraitot disagree on whether a synagogue becomes impure with tzaraat of houses, and the Gemara answered there with Rabbi Meir and the Rabbis and with whether the synagogue has a dwelling in it; line 1 completes a further answer (cities and villages).",
+          "The verses on tzaraat of houses speak of 'the land of your possession' and 'the one whose house it is' (Leviticus 14:34-35, as cited in the English shown)."
         ],
         misconceptions: [
           {
-            misconception: "The tribal geography of Jerusalem is purely historical and not relevant to halakha.",
-            correction: "It directly affects property law in Jerusalem, including which structures are subject to tzaraat and other ownership-based obligations."
+            misconception: "The Gemara's last line decides whether Jerusalem was divided among the tribes.",
+            correction: "It decides nothing about Jerusalem. 'Rather, it is clear as we answered at the outset' drops only the city/village answer; the Jerusalem question stays a dispute of tannaim."
+          },
+          {
+            misconception: "According to the baraita, the altar stood in Benjamin's portion.",
+            correction: "The baraita says a strip went out from Judah's portion and entered Benjamin's, and the altar was built on that strip. The Ulam, the Heikhal and the Holy of Holies were in Benjamin's portion."
+          },
+          {
+            misconception: "The hosts in Jerusalem received the hides as a fee that was due to them.",
+            correction: "The baraita says they took the hides by force (בזרוע), and gives this as following from the rule that houses in Jerusalem are not rented out because they are not the residents' own."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Temple map with tribal boundary line showing Judah/Benjamin division"
+            item: "Temple map with a tribal boundary line showing the Judah/Benjamin division"
           },
           {
-            item: "List: Temple Mount/chambers/courtyards (Judah) vs. Ulam/Heikhal/Holy of Holies (Benjamin); the Altar sat on a strip that extended from Judah's portion into Benjamin's territory and remained Judah's"
+            item: "List: Temple Mount, chambers, courtyards (Judah) vs. Ulam, Heikhal, Holy of Holies (Benjamin); the altar on a strip that went out from Judah's portion into Benjamin's"
           }
         ],
         quizSeeds: [
           {
-            question: "According to the baraita, was the Altar in Benjamin's tribal portion?",
-            answer: "No. The Altar stood on a strip of land that extended from Judah's portion into Benjamin's territory, so the Altar remained Judah's even though it sat inside Benjamin's land. The Ulam, Heikhal, and Holy of Holies were Benjamin's own portion."
+            question: "According to the baraita, where was the altar built?",
+            answer: "On a strip that went out from Judah's portion and entered Benjamin's portion. The Ulam, the Heikhal and the Holy of Holies were in Benjamin's portion; the Temple Mount, the chambers and the courtyards in Judah's."
           },
           {
-            question: "How does the tribal division question connect to the synagogue tzaraat dispute?",
-            answer: "Tzaraat requires private ownership. If Jerusalem was divided (R. Yehuda), owners exist and tzaraat can apply to city synagogues. If not divided (Tanna Kama), collective ownership means no tzaraat for city synagogues."
+            question: "How does the Gemara explain the dispute between the first tanna and Rabbi Yehuda?",
+            answer: "The first tanna holds that Jerusalem was not divided among the tribes, so it does not become impure with tzaraat; Rabbi Yehuda holds that it was divided, and in the emended wording he excludes only a sanctified site."
           },
           {
-            question: "What four cumulative stages does the baraita derive from 'la'achuza' as necessary for a house to be susceptible to tzaraat, and what is the ultimate conclusion about city vs. village synagogues?",
-            answer: "The land must have been conquered, divided among the tribes, divided further among the patrilineal families, and individually recognized by its specific owner. The baraita also derives from 'u-va asher lo ha-bayit' that only a house with clearly designated individual ownership is included. The Gemara concludes there is, after all, no difference between city and village synagogues - both avoid tzaraat where individual ownership is not established."
+            question: "In the baraita on 'for a possession', which cases are excluded, and from which words?",
+            answer: "'For a possession' means until they conquer it. Land conquered but not divided among the tribes, divided among the tribes but not among the families, or divided among the families where no one recognizes his own, is excluded by 'and the one whose house it is shall come': only what is designated to him."
           },
           {
-            question: "Why can't houses (or beds, per R. Elazar b. Tzadok) in Jerusalem be rented out, and what do hosts take instead?",
-            answer: "Because Jerusalem was not divided among the tribes, residents have no private ownership of the lodging, so it cannot be charged as rent. Hosts instead take the hides of their guests' consecrated offerings (such as the chagiga and simcha peace-offerings) by right, in place of payment."
+            question: "What does the baraita say about renting in Jerusalem, and what follows for the hides of consecrated offerings?",
+            answer: "Houses in Jerusalem are not rented out, because they are not theirs; Rabbi Elazar bar Tzadok says not even beds. Therefore the hosts take the hides of the consecrated offerings by force."
           },
           {
-            question: "What everyday guest-etiquette rule does Abaye derive from the practice of hosts taking their guests' sacrificial hides in Jerusalem?",
-            answer: "That a guest should leave his host the jug (gulfa) and the hide (umashka) of the animal he ate in the host's house."
+            question: "What does Abaye learn from that baraita?",
+            answer: "That it is proper conduct for a person to leave his jug and the hide for his host."
+          },
+          {
+            question: "What becomes of the answer that city synagogues do not become impure and village synagogues do?",
+            answer: "The Gemara drops it: 'rather, it is clear as we answered at the outset' (Rashi: that the synagogue has a dwelling in it)."
           }
         ],
         finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Jerusalem",
-          "tribal division",
-          "tzaraat",
-          "Benjamin",
-          "Judah",
-          "Temple geography",
+          "jerusalem",
+          "tribal-division",
+          "house-tzaraat",
+          "synagogues",
+          "judah",
+          "benjamin",
+          "temple-geography",
           "renting-houses",
           "guest-etiquette",
           "villages",
-          "achuza",
-          "house-tzaraat"
+          "achuza"
         ],
         review: "ai_generated"
       },
@@ -26430,29 +26594,29 @@ const DAF_CONTENT = {
           endVilnaLine: 45
         },
         display: {
-          title: "Initiating the replacement High Priest: belt and fork",
-          oneLine: "If the original High Priest is disqualified, how is his replacement initiated? Rav Adda proposes a belt; Abaye proposes eight garments plus a ritual fork (tzinnora).",
-          shortSummary: "The mishna returns: if the original Cohen Gadol is disqualified before performing the tamid, his replacement performs it in eight garments (the High Priest's vestments). The Gemara now asks: what initiates the replacement as a Cohen Gadol if the disqualification happens mid-ceremony? Rav Adda bar Ahavah proposes: just invest him with the priestly belt, and that single act is sufficient to initiate him as the replacement Cohen Gadol for purposes of the Yom Kippur service. Abaye counters: he needs to wear all eight High Priestly garments, and specifically also the tzinnora (a fork-like ritual instrument) as part of the investiture. Rav Pappa's answer begins at the end of the daf and continues into the next.",
-          whats: "This sugya addresses a Yom Kippur emergency scenario: what is the minimum required to transform a regular kohen into a functioning Cohen Gadol mid-ceremony? The dispute between Rav Adda (one garment suffices) and Abaye (needs eight plus instrument) reflects a deep question about whether investiture is a formal ceremony or can be reduced to its essential symbolic act.",
-          hint: "The belt is common to both the regular kohen and the Cohen Gadol. Maybe it is the specific High Priest belt that marks the difference. Or maybe investiture is all or nothing - you cannot be partially a Cohen Gadol."
+          title: "Initiating the replacement High Priest: the belt, or eight garments and a fork",
+          oneLine: "If the High Priest is disqualified after the morning tamid, how is his replacement initiated? Rav Adda bar Ahava says by the belt; for the view on which that fails, Abaye says he dons the eight garments and turns a limb with a fork.",
+          shortSummary: "The Gemara takes up the Mishnah's words 'and they prepare another priest for him'. If the disqualification happened before the morning tamid, it is obvious that the replacement is initiated with the morning tamid (Rashi: he performs it in the eight garments and so is initiated into the High Priesthood before the Yom Kippur service). The question is a disqualification after the morning tamid: with what is he initiated? Rashi: the day's service is then in four garments, so what marks him as High Priest? Rav Adda bar Ahava says: by the belt (Rashi: the High Priest's Yom Kippur belt is of linen, while this priest served until now in a belt of mixed kinds). The Gemara objects: that works for the one who says the High Priest's belt is the same as the common priest's belt, but what can be said for the one who says it is not? (Rashi: then the common priest's belt is linen, and on Yom Kippur the two belts are alike.) Abaye says: he dons the eight garments and turns [a limb on the altar] with a fork, in line with Rav Huna, who said that a non-priest who turns with a fork is liable to death. Rav Pappa's statement begins at the foot of the amud and continues on the next amud.",
+          whats: "The Mishnah prepares a second priest in case the High Priest is disqualified. The Gemara asks what makes that priest High Priest once the morning tamid has passed. Each answer names an act that marks him: a belt different from the one he wore before (Rav Adda bar Ahava), or a service done in the eight garments, which counts as service because of Rav Huna's ruling (Abaye).",
+          hint: "Once the morning tamid has passed, what act can show that the replacement priest has become High Priest?"
         },
         learning: {
-          learnerQuestion: "If the Cohen Gadol becomes disqualified on Yom Kippur, what does his replacement need to do to become the new Cohen Gadol?",
-          coreTension: "The investiture of a Cohen Gadol is normally a formal weeklong process. In an emergency, the Gemara asks: what is the minimum that transforms a kohen into a Cohen Gadol? Can one garment do it? Does the full set of eight garments plus a ritual instrument need to be worn?",
-          coreMove: "Rav Adda proposes that investing the replacement with the belt alone suffices - but the Gemara raises a difficulty: this only works on the view that the High Priest's everyday belt is identical to a common priest's belt (so the special Yom Kippur all-linen belt marks the distinction); on the view that they differ, both kohen and Cohen Gadol wear the same all-linen belt on Yom Kippur anyway, so the belt proves nothing. Abaye answers the difficulty: the replacement needs all eight garments plus the tzinnora, since turning the limb with the tzinnora is unambiguously valid service (a non-kohen who does so is liable to death per Rav Huna) regardless of which view of the belt is correct.",
-          resolution: "Abaye's eight-garments-plus-tzinnora answer resolves the stated difficulty against Rav Adda's belt-alone position by proposing an act of investiture that is provably valid service under either view of the belt. Rav Pappa's answer, which continues the discussion, begins at the daf's end and continues on 12b.",
+          learnerQuestion: "If the High Priest is disqualified on Yom Kippur after the morning tamid, with what is his replacement initiated?",
+          coreTension: "Before the morning tamid the answer is obvious: the replacement is initiated with it. After it, the day's service is done in four garments (Rashi), so it is not clear what marks him as High Priest.",
+          coreMove: "Rav Adda bar Ahava answers: by the belt. The Gemara shows that this works only for the view that the High Priest's belt is the same as the common priest's (Rashi: then his belt changes to linen on Yom Kippur and differs from the mixed-kinds belt the replacement wore until now). For the other view Abaye answers: he dons the eight garments and turns a limb on the altar with a fork, which is service, as Rav Huna says that a non-priest who does it is liable to death.",
+          resolution: "Abaye gives an answer for the view on which the belt does not mark the replacement. Rav Pappa's statement begins at the foot of the amud and continues on the next amud; the page does not show it.",
           takeaway: {
-            type: "legal_principle",
-            text: "Investiture is both symbolic and functional. The dispute between Rav Adda and Abaye reflects two models: either one garment can represent the full status change (symbolic sufficiency), or the complete set of garments is required because each one contributes to the Cohen Gadol's halakhic standing (functional totality)."
+            type: "conceptual",
+            text: "On this page a replacement High Priest initiated after the morning tamid is initiated by an act that marks the change: the Yom Kippur linen belt (Rav Adda bar Ahava, on one view of the belts), or turning a limb with a fork while wearing the eight garments (Abaye)."
           },
           reasoningPattern: {
             id: "minimum-investiture",
             category: "halakhic-status",
-            notes: "Dispute about whether investiture can be reduced to its essential element or requires the full formal ceremony even in emergencies"
+            notes: "An answer is tested against both views of a disputed fact (whether the High Priest's belt is the common priest's), and a second answer is supplied for the view on which the first fails."
           },
-          ahaMoment: "The tzinnora (fork) is not one of the regular eight garments - it is an extra item Abaye adds. This suggests Abaye thinks even more than the standard eight is required, perhaps as an additional sign of emergency-appointment status.",
-          learningBlocker: "Students may not understand why there is a question at all - can't they just put on the garments? The question is about what specifically is required and whether an abbreviated ceremony is valid when time is short.",
-          memoryAnchor: "Rav Adda: one belt. Abaye: eight garments plus the fork (tzinnora). One man or everything all at once."
+          ahaMoment: "Abaye's fork is not an extra garment: it is the tool for turning a limb on the altar. Turning counts as service, as Rav Huna shows from the death penalty for a non-priest who does it, so performing it in the eight garments initiates the replacement (Rashi).",
+          learningBlocker: "A learner may think Abaye adds a requirement to Rav Adda bar Ahava's answer. Abaye answers only for the view on which the belts of the High Priest and the common priest are alike on Yom Kippur (Rashi), so the belt cannot mark anything.",
+          memoryAnchor: "Before the tamid: the tamid itself. After it: the belt (Rav Adda bar Ahava), or eight garments and a turn with the fork (Abaye)."
         },
         lines: [
           { id: "yoma-012a-l33", kind: "gemara", he: "וּמַתְקִינִין לוֹ כֹּהֵן אַחֵר. פְּשִׁיטָא אֵירַע בּוֹ\nפְּסוּל קוֹדֶם תָּמִיד שֶׁל שַׁחַר — מְחַנְּכִין אוֹתוֹ\nבְּתָמִיד שֶׁל שַׁחַר. אֶלָּא אֵירַע בּוֹ פְּסוּל אַחַר\nתָּמִיד שֶׁל שַׁחַר, בַּמֶּה מְחַנְּכִין אוֹתוֹ?",
@@ -26472,75 +26636,120 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "case",
-            label: "Cohen Gadol disqualified before tamid - replacement performs in eight garments",
-            speaker: "Mishna",
-            text: "If the original Cohen Gadol is disqualified before performing the morning tamid, his replacement performs it in eight garments.",
+            label: "Disqualified before the morning tamid: initiated with the tamid",
+            speaker: "Gemara",
+            text: "On the Mishnah's 'and they prepare another priest for him': it is obvious that if the disqualification happened before the morning tamid, the replacement is initiated with the morning tamid. Rashi: he performs it in the eight garments and so is initiated into the High Priesthood before the Yom Kippur service.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l33",
                 vilnaLine: 33,
-                note: "Mishna ruling about pre-tamid disqualification"
+                note: "ומתקינין לו כהן אחר: the Mishnah's words, then the Gemara's 'obvious' case"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l33",
+                vilnaLine: 34,
+                note: "פסול קודם תמיד של שחר מחנכין אותו"
               }
             ]
           },
           {
             id: "step-02",
             type: "question",
-            label: "What initiates the replacement mid-ceremony?",
+            label: "Disqualified after the morning tamid: with what is he initiated?",
             speaker: "Gemara",
-            text: "If disqualification happens mid-ceremony, how is the replacement formally invested as Cohen Gadol? What is the minimum required to confer the status?",
+            text: "But if the disqualification happened after the morning tamid, with what is he initiated? Rashi: the Yom Kippur service after the tamid is in four garments, so by what is he marked as High Priest?",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-012a-l36",
-                vilnaLine: 36,
-                note: "The investiture question"
+                lineId: "yoma-012a-l33",
+                vilnaLine: 35,
+                note: "אלא אירע בו פסול אחר"
               }
             ]
           },
           {
             id: "step-03",
-            type: "opinion",
-            label: "Rav Adda: belt alone suffices",
-            speaker: "Rav Adda bar Ahavah",
-            text: "Investing the replacement with the priestly belt is sufficient to confer Cohen Gadol status for the emergency replacement.",
+            type: "answer",
+            label: "Rav Adda bar Ahava: by the belt",
+            speaker: "Rav Adda bar Ahava",
+            text: "By the belt. Rashi: within the four garments themselves there is a mark of High Priesthood, because the High Priest's belt in the Yom Kippur service is of linen, while this priest served until now in a belt of mixed kinds.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l36",
-                vilnaLine: 36,
-                note: "Rav Adda's proposal"
+                vilnaLine: 37,
+                note: "רב אדא בר אהבה באבנט"
               }
             ]
           },
           {
             id: "step-03b",
             type: "challenge",
-            label: "Difficulty: the belt-answer works only on one view of the Cohen Gadol's everyday belt",
+            label: "That works on only one view of the belts",
             speaker: "Gemara",
-            text: "This works out according to the view that the High Priest's everyday belt is the same as a common priest's belt (so the special all-linen Yom Kippur belt is what marks the distinction). But according to the view that the High Priest's everyday belt is not the same as a common priest's belt, what is there to say? On Yom Kippur both the regular kohen and the Cohen Gadol wear the identical all-linen belt anyway, so investing him with 'the belt' proves nothing.",
+            text: "This works for the one who says the High Priest's belt is the same as the common priest's belt. But for the one who says the High Priest's belt is not the same as the common priest's, what can be said? Rashi: on the first view the High Priest's belt all year is of mixed kinds like the common priest's and changes to linen on Yom Kippur; on the second, the common priest's belt is linen, so on Yom Kippur the two are alike and the belt marks nothing.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l36",
-                vilnaLine: 36,
-                note: "Difficulty on Rav Adda's position (continues the same Sefaria segment, vilnaLine 37-41)"
+                vilnaLine: 37,
+                note: "הניחא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l36",
+                vilnaLine: 38,
+                note: "למאן דאמר אבנטו של כהן גדול זה"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l36",
+                vilnaLine: 40,
+                note: "דאמר אבנטו של כהן גדול לא זהו"
               }
             ]
           },
           {
             id: "step-04",
-            type: "opinion",
-            label: "Abaye: eight garments plus tzinnora resolve the difficulty",
+            type: "answer",
+            label: "Abaye: he dons the eight garments and turns a limb with a fork",
             speaker: "Abaye",
-            text: "The replacement needs all eight High Priestly garments and additionally the tzinnora (a fork-like instrument) to be properly invested as the emergency Cohen Gadol. This answers the difficulty against Rav Adda: turning the sacrificial limb with the tzinnora is unambiguously valid 'service' (per Rav Huna, a non-kohen who performs it is liable to death), so the act of investiture is provable regardless of which view of the belt is correct.",
+            text: "Abaye said: he dons the eight garments and turns [a limb on the altar] with a fork, in line with Rav Huna, who said: a non-priest who turns [it] with a fork is liable to death. Rashi: before the day's service he turns one of the limbs of the tamid on the outer altar; turning makes it burn faster, so it is service, and he is thereby initiated into the High Priesthood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-012a-l42",
                 vilnaLine: 42,
-                note: "Abaye's answer to the difficulty"
+                note: "לובש שמונה ומהפך בצינורא"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l42",
+                vilnaLine: 43,
+                note: "דאמר רב הונא זר שהפך"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l42",
+                vilnaLine: 44,
+                note: "בצינורא חייב מיתה"
+              }
+            ]
+          },
+          {
+            id: "step-05",
+            type: "opinion",
+            label: "Rav Pappa's statement begins",
+            speaker: "Rav Pappa",
+            text: "'And Rav Pappa said:' His statement begins at the foot of the amud (the catchword is 'his service') and continues on the next amud; the page does not show it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-012a-l42",
+                vilnaLine: 44,
+                note: "ורב פפא אמר"
               }
             ]
           }
@@ -26548,69 +26757,77 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The investiture process for a Cohen Gadol normally (including the seven-day process)",
-          "The eight garments of the Cohen Gadol and what they symbolize",
-          "The Yom Kippur service structure and why replacing the Cohen Gadol mid-ceremony is a genuine emergency"
+          "The Mishnah's rule that another priest is prepared to replace the High Priest in case he is disqualified (quoted on line 33).",
+          "On Yom Kippur the High Priest serves both in his eight garments and in four garments (Rashi on lines 33 to 36 and 42)."
         ],
         misconceptions: [
           {
-            misconception: "Any kohen can substitute for the Cohen Gadol by just showing up.",
-            correction: "The replacement Cohen Gadol requires formal investiture - the dispute is about what the minimum investiture requires, but it is not optional."
+            misconception: "Abaye requires the fork as an extra item of investiture beside the eight garments.",
+            correction: "The fork is the tool for turning a limb on the altar. Abaye says the replacement dons the eight garments and performs that turning, which counts as service (Rav Huna; Rashi)."
+          },
+          {
+            misconception: "Rav Adda bar Ahava's answer works on every view.",
+            correction: "The Gemara says it works for the one who says the High Priest's belt is the same as the common priest's, and asks what can be said for the one who says it is not."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Diagram of eight Cohen Gadol garments with each labeled"
+            item: "The replacement priest in the eight garments turning a limb of the tamid on the outer altar with a fork (Rashi)"
           },
           {
-            item: "Timeline: normal investiture (7 days) vs. emergency investiture (belt? / all eight garments?)"
+            item: "Sequence: disqualified before the morning tamid (initiated with the tamid) vs. after it (by the belt, or eight garments and turning a limb with a fork)"
           }
         ],
         quizSeeds: [
           {
-            question: "What does Rav Adda bar Ahavah say is sufficient to invest a replacement Cohen Gadol?",
-            answer: "Investing him with the priestly belt (avnet) alone is sufficient."
+            question: "What does Rav Adda bar Ahava say initiates the replacement High Priest after the morning tamid?",
+            answer: "The belt. Rashi: the High Priest's Yom Kippur belt is of linen, while the replacement served until now in a belt of mixed kinds."
           },
           {
-            question: "What does Abaye require for the emergency investiture of a replacement Cohen Gadol?",
-            answer: "All eight High Priestly garments plus the tzinnora (a fork-like ritual instrument)."
+            question: "According to Abaye, how is the replacement initiated, and why is Rav Huna's statement relevant?",
+            answer: "He dons the eight garments and turns [a limb on the altar] with a fork. Rav Huna said that a non-priest who turns with a fork is liable to death, so the turning counts as service (Rashi)."
+          },
+          {
+            question: "For which view of the belts does Rav Adda bar Ahava's answer work?",
+            answer: "For the view that the High Priest's belt is the same as the common priest's. For the view that it is not, the Gemara asks what can be said (Rashi: then the common priest's belt is linen, so the two are alike on Yom Kippur)."
           }
         ],
         finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Cohen Gadol",
-          "investiture",
-          "Yom Kippur",
-          "eight garments",
-          "tzinnora",
-          "emergency"
+          "high-priest",
+          "replacement-high-priest",
+          "yom-kippur",
+          "priestly-belt",
+          "eight-garments",
+          "tamid",
+          "temple-service"
         ],
         review: "ai_generated"
       }
     ],
     glossary: [
       {
-        he: "לִשְׁכַּת הַגָּזִית",
-        translit: "Lishkat HaGazit",
-        en: "The Chamber of Hewn Stone; the Sanhedrin's seat in the Temple complex, located in Judah's tribal portion."
+        he: "אוּשְׁפִּיזְכָן",
+        translit: "Ushpizkhan",
+        en: "Host. The baraita says Benjamin merited being host to the Almighty (Rashi: the Ark stood in his portion); the same word names the hosts in Jerusalem who took the hides of the offerings."
       },
       {
         he: "אַבְנֵט",
         translit: "Avnet",
-        en: "The priestly belt; worn by both regular kohanim and the Cohen Gadol. Rav Adda holds it alone can invest a replacement Cohen Gadol."
+        en: "The priestly belt. Rav Adda bar Ahava says the replacement High Priest is initiated by it (Rashi: the High Priest's Yom Kippur belt is of linen, while the replacement wore a belt of mixed kinds until then)."
       },
       {
         he: "צִינּוֹרָא",
         translit: "Tzinnora",
-        en: "A fork-like ritual instrument; Abaye holds this is part of the emergency investiture for a replacement Cohen Gadol."
+        en: "A fork (Rashi). Abaye: the replacement dons the eight garments and turns a limb of the tamid on the altar with it; Rav Huna: a non-priest who does so is liable to death."
       },
       {
         he: "שְׁמוֹנָה בְּגָדִים",
         translit: "Shmonah Begadim",
-        en: "The eight garments of the High Priest; the full investiture set required for regular Temple service."
+        en: "The eight garments of the High Priest. Rashi: a replacement initiated before the morning tamid performs it in them; Abaye: one initiated after it dons them and turns a limb with the fork."
       }
     ],
     rashiLines: [
