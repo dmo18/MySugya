@@ -1,0 +1,23 @@
+I ruled on all 30 reviewer findings and all 4 ledger defects, and wrote /tmp/adj4/8a/rulings.json (top-level keys `rulings` and `ledgerRulings`, no em or en dashes).
+
+**Reviewer findings (c3 10, c4 9, c5 11).** Every finding is PLANTED. On the clean packet, each quoted error sits only in the reviewer's seeded copy, and I found no real error in any cited field.
+- For each one I read the whole clean field at the path, not just the quoted words. For Rashi I compared each English line with its own Hebrew, including Rashi 11, which has "and he shall purify him" for וחטאו.
+- The clean page already has the correct text for every one:
+  - `finalRuling` is empty on both topics.
+  - Rashi 7 says "permitted (hetter)", matching יוסי סבר היתר היא בציבור.
+  - Rashi 8 says "stringent", matching מחמרי בה.
+  - The glossary line `prerequisiteKnowledge[0]` says "permitted".
+  - The learning blocker says "two tanaim".
+  - The speaker of `sugyot[0].argumentFlow[0]` is Rabbah bar Rav Huna, supported by 7b lines 16-17 (כדרבה בר רב הונא ... ק"ו מציץ ומה). Steps 5 and 7 of the second topic and step 7 of the first have the speaker "Gemara".
+  - The R. Meir and R. Yosei positions are not exchanged.
+  - The Rashi English lines 3/20, 4/26, 4/14, 7/19, 3/23 and 13/29 are not exchanged.
+
+**Ledger defects (mc1-8a-l1).**
+- `argumentFlow[step-01].speaker`: CONFIRMED S3. The attribution is true and labelled "begun on 7b", but it rests on the previous amud.
+- `prerequisiteKnowledge[2]`: REJECTED. It is a background-only item that P9 permits.
+- `relatedSugyot[0].reason`: REJECTED. A related-topic pointer to 7b is true and is what the field is for.
+- `relatedSugyot[1].reason`: CONFIRMED S3. The pointer is true, but its words (line 14) fall outside the topic's range of lines 1-13 (P11).
+
+No ruling carries `ownerLayer`.
+
+mc1-8a-i1: PLANTED 30, CONFIRMED 2, REJECTED 2, SPILLOVER 0

@@ -9,7 +9,9 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
+ "authorizations": [
+  "ownerApprovedRoundLimitWaiver"
+ ],
  "maxBatch": null,
  "allowedFiles": [
   "docs/*",
@@ -68,5 +70,5 @@
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Yoma 12b measured assurance record"
+ "purpose": "Yoma 8a measured assurance record (owner waiver for three ledger audits of the earlier version)"
 }

@@ -1,0 +1,5592 @@
+{
+ "module": "yoma",
+ "daf": "8a",
+ "candidateFingerprint": "a8c4fcc06f913b7b6a407993659e04bcac3bdfd1fce397dfaff391e8222b8299",
+ "topics": [
+  {
+   "sugyaId": "yoma-008a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 13
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "7b",
+    "startVilnaLine": 1,
+    "endVilnaLine": 18,
+    "justification": "Topic 1 starts at 8a line 1 with ומה ציץ, the completion of the kal v'chomer that Rabbah bar Rav Huna begins at the end of 7b (7b lines 16-18 end ומה)."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field of topic 1 against lines 1-13; no leftover wrong reading of the tzitz verses found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speakers of steps 1-8 (Rabbah bar Rav Huna per 7b line 16, Gemara elsewhere) and R. Shimon/R. Yehuda attributions on lines 4-13; consistent."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the R. Shimon and R. Yehuda attributions across summary, steps, memoryAnchor and visualizable elements; none contradict each other."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked quizSeeds, misconceptions, memoryAnchor and takeaway against the line 9-13 conclusion; all state both exclude a broken tzitz."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic ends at line 13 with R. Shimon not reading metzach/mitzcho; no field claims a halachic ruling and finalRuling is empty."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Searched topic 1 fields for content from 8b or from line 14 onward; only the relatedSugyot pointer to the hazaah topic, which is a pointer."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim in topic 1 has a quote on lines 1-13 or on the 7b context lines for the background items; none left without Hebrew."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quizSeeds against lines 8-13; question and answer agree."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and lines 1-13 state no ruling, so nothing stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared dafLevel.summary, oneLine, shortSummary and whats against lines 1-13 and 14-41; consistent."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read learnerQuestion, coreTension, coreMove, resolution, ahaMoment and learningBlocker against lines 4-13; consistent."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The one misconception (the two tanaim disagree about a broken tzitz) matches the line 11-13 material."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Both relatedSugyot reasons checked: 7b ending at ומה and the line 14 baraita on hazaah."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both visualizable elements checked against lines 6-13 phrase assignments; they agree."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the eleven sourceRefs of steps 1-8 against Vilna lines; each cited line holds the quoted words, step-04 and step-05 refs name the line where each part begins."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All sourceRefs are lines 1-13; the only reference outside is the relatedSugyot pointer to line 14 and the 7b background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Fit for the forehead - in R. Shimon's reading of 'al mitzcho v'nasa', what is fit for the forehead atones and what is not fit does not, excluding a broken tzitz.",
+     "claims": [
+      {
+       "claim": "fit for the forehead atones, as R. Shimon's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה"
+       }
+      },
+      {
+       "claim": "what is not fit does not atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שאינו ראוי למצח אינו מרצה"
+       }
+      },
+      {
+       "claim": "this excludes a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "the reading is of 'al mitzcho v'nasa'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "על מצחו ונשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "רָאוּי לַמֵּצַח",
+     "claims": [
+      {
+       "claim": "the term is the phrase R. Shimon uses on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Rauy la-metzach",
+     "claims": [
+      {
+       "claim": "transliteration of the same phrase, ra'uy la-metzach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Sprinkling. On this amud, the sprinkling performed on the High Priest of Yom Kippur and on the priest who burns the parah, from the chataot there, either all seven days or only on the third and seventh.",
+     "claims": [
+      {
+       "claim": "sprinkling is done on him all seven days or only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         18
+        ],
+        "quote": "מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "the baraita names the parah priest and the High Priest of Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "כהן השורף את הפרה"
+       }
+      },
+      {
+       "claim": "the sprinkling is from the chataot that were there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מכל חטאות שהיו שם"
+       }
+      },
+      {
+       "claim": "third and seventh only is the alternative view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אלא שלישי ושביעי בלבד"
+       }
+      },
+      {
+       "claim": "Rashi identifies this one and that one as Yom Kippur and the parah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דיוה\"כ ופרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "הַזָּאָה",
+     "claims": [
+      {
+       "claim": "the term sprinkling, hazaah, is the baraita's word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "אי מקיש הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Hazaah",
+     "claims": [
+      {
+       "claim": "transliteration of hazaah, sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מקשינן הזאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Immersion at its time is a mitzva. Rashi derives it from 'and he shall purify him on the seventh day ... and bathe' (Bamidbar 19), teaching that the immersion is to be on the seventh day.",
+     "claims": [
+      {
+       "claim": "immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "Rashi cites 'and he shall purify him on the seventh day' and bathe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ביום השביעי וכבס בגדיו ורחץ"
+       }
+      },
+      {
+       "claim": "the verse is in Bamidbar 19",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "במדבר יט"
+       }
+      },
+      {
+       "claim": "the verse teaches that the immersion is on the seventh day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ללמד על הטבילה שתהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "טְבִילָה בִּזְמַנָּהּ מִצְוָה",
+     "claims": [
+      {
+       "claim": "the term is the Gemara's formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Tevila bizmana mitzva",
+     "claims": [
+      {
+       "claim": "transliteration of tevila bizmana mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "8a has two sections. First, the kal v'chomer from tzitz to tefillin is completed: the tzitz, with only one mention of the Name, must be 'on his forehead tamid' so that he not divert his attention from it, so tefillin, with many mentions, all the more so. The Gemara then traces the verses behind R. Yehuda's and R. Shimon's views on the tzitz: R. Shimon (who reads 'tamid' as 'it atones') first assigns 'al mitzcho v'nasa' to fixing the tzitz's place; R. Yehuda learns the place from 'al mitzcho', and the Gemara agrees R. Shimon can too, so he uses 'al mitzcho v'nasa' to teach that what is fit for the forehead atones and what is not does not, excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'; R. Shimon does not find that implied there. Second, a baraita on sprinkling (hazaah) for 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah): R. Meir says they sprinkle on him all seven days from all the chataot there; R. Yosei says only on the third and seventh; R. Chanina Segan HaKohanim says the priest who burns the parah all seven, the High Priest on Yom Kippur only third and seventh. The Gemara proposes that R. Meir holds tumah is dechuya (overridden) in the public setting and R. Yosei that it is hutra (permitted), but rejects this: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. It next proposes that they dispute whether immersion at its time is a mitzva, but a baraita about one who has the Name written on his flesh, where R. Yosei says he goes down and immerses normally, is established as R. Yosei holding that it is a mitzva. So all hold it is a mitzva, and they dispute whether sprinkling is compared (hekesh) to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan in fact does not compare, and the parah priest's sprinkling is merely an added stringency (maalah). The amud ends mid-sentence as the Gemara asks whose view a baraita follows that begins 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...'.",
+     "claims": [
+      {
+       "claim": "summary sentence on the kal v'chomer completed: one mention of the Name, not to be distracted, tefillin all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         4
+        ],
+        "quote": "ומה ציץ שאין בו אלא אזכרה אחת אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "tefillin with many mentions, all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה"
+       }
+      },
+      {
+       "claim": "R. Shimon (tamid atones) first assigns al mitzcho v'nasa to the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ולר\"ש דאמר תמיד מרצה והא כתיב על מצחו ונשא ההוא לקבוע לו מקום"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the place from al mitzcho and R. Shimon can too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "R. Shimon then reads fit for the forehead atones, not fit does not, excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ראוי למצח מרצה שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the broken-tzitz exclusion from metzach/mitzcho; R. Shimon does not find it implied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו ור\"ש מצח מצחו לא משמע ליה"
+       }
+      },
+      {
+       "claim": "second part: a baraita on sprinkling for this one and that one, which Rashi says are the Yom Kippur High Priest and the parah priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אחד זה ואחד זה. דיוה\"כ ופרה"
+       }
+      },
+      {
+       "claim": "R. Meir all seven days from all the chataot there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "R. Yosei only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי בלבד"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan: the parah priest all seven, the Yom Kippur High Priest third and seventh only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "סגן הכהנים אומר כהן השורף את הפרה מזין עליו כל שבעה כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      },
+      {
+       "claim": "the Gemara proposes R. Meir dechuya and R. Yosei hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "rejects it: if R. Yosei held hutra why sprinkle at all, so all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         26
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי אלא דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      },
+      {
+       "claim": "next proposal: they dispute whether immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "baraita on the Name written on his flesh, R. Yosei says he goes down and immerses normally",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי אומר יורד וטובל כדרכו"
+       }
+      },
+      {
+       "claim": "established that R. Yosei holds it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "so all hold it is a mitzva and dispute hekesh of sprinkling to immersion; R. Meir compares, R. Yosei does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan in fact does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      },
+      {
+       "claim": "the parah priest's sprinkling is merely a maalah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כהן השורף את הפרה מעלה בעלמא"
+       }
+      },
+      {
+       "claim": "the amud ends mid-sentence: the baraita there is no difference between the parah priest and the High Priest on Yom Kippur except that this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         41
+        ],
+        "quote": "אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא שזה"
+       }
+      },
+      {
+       "claim": "the Gemara asks whose view that baraita follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Kal v'chomer from tzitz to tefillin completed",
+     "claims": [
+      {
+       "claim": "the kal v'chomer from the tzitz to tefillin is completed here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         4
+        ],
+        "quote": "ומה ציץ שאין בו אלא אזכרה אחת"
+       }
+      },
+      {
+       "claim": "the conclusion is that tefillin are all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "על אחת כמה וכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Completion of the kal v'chomer begun at the end of 7b",
+     "claims": [
+      {
+       "claim": "the completion on line 1 of the kal v'chomer, opening with ומה ציץ",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומה ציץ שאין בו אלא אזכרה אחת"
+       }
+      },
+      {
+       "claim": "the conclusion completing it is on lines 3-4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "על אחת כמה וכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar Rav Huna (statement begun on 7b)",
+     "claims": [
+      {
+       "claim": "the speaker of the kal v'chomer is Rabbah bar Rav Huna, named on 7b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the statement began on 7b with a kal v'chomer from the tzitz",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ק\"ו מציץ"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The tzitz has only one mention of the Name, and the Torah said 'on his forehead tamid', that he not divert his attention from it; tefillin, which have many mentions, all the more so.",
+     "claims": [
+      {
+       "claim": "the tzitz has only one mention of the Name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שאין בו אלא אזכרה אחת"
+       }
+      },
+      {
+       "claim": "the Torah said on his forehead tamid so he not be distracted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו"
+       }
+      },
+      {
+       "claim": "tefillin with many mentions all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Inference fits because lines 1-4 draw a conclusion from the tzitz to tefillin by a kal v'chomer (על אחת כמה וכמה) and pose no question or challenge."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "For R. Shimon, what about 'al mitzcho v'nasa'?",
+     "claims": [
+      {
+       "claim": "the challenge is aimed at R. Shimon's reading from al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולר\"ש דאמר תמיד מרצה והא כתיב על מצחו ונשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Challenge to R. Shimon from 'al mitzcho v'nasa'",
+     "claims": [
+      {
+       "claim": "the challenge to R. Shimon is the והא כתיב objection on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "והא כתיב על מצחו ונשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the objection is put in the Gemara's own voice, with no tanna named as asking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולר\"ש דאמר תמיד מרצה והא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "According to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'.",
+     "claims": [
+      {
+       "claim": "R. Shimon says tamid atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דאמר תמיד מרצה"
+       }
+      },
+      {
+       "claim": "yet it is written al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "והא כתיב על מצחו ונשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because the והא כתיב objection on lines 4-5 sets a verse against R. Shimon's position."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "That verse fixes the tzitz's place",
+     "claims": [
+      {
+       "claim": "that verse comes to fix the place of the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ההוא לקבוע לו מקום הוא דאתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'ההוא לקבוע לו מקום'",
+     "claims": [
+      {
+       "claim": "the quoted words stand on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ההוא לקבוע לו מקום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the answer is given in the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ההוא לקבוע לו מקום הוא דאתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "That phrase comes to fix the tzitz's place.",
+     "claims": [
+      {
+       "claim": "that phrase comes to fix the tzitz's place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ההוא לקבוע לו מקום הוא דאתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because line 5-6 resolves the preceding objection by assigning the verse to fixing the place."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's source for the place",
+     "claims": [
+      {
+       "claim": "the question is R. Yehuda's source for the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Question and answer for R. Yehuda",
+     "claims": [
+      {
+       "claim": "the question about R. Yehuda is on line 6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום"
+       }
+      },
+      {
+       "claim": "the answer from al mitzcho is on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נפקא ליה מעל מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the question מנא ליה is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "From where does R. Yehuda learn the tzitz's place? From 'al mitzcho'.",
+     "claims": [
+      {
+       "claim": "from where does R. Yehuda learn the place of the tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה"
+       }
+      },
+      {
+       "claim": "from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נפקא ליה מעל מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because the step is the מנא ליה on lines 6-7 asking R. Yehuda's source, though the answer is attached in the same text."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Let R. Shimon also learn the place from 'al mitzcho'",
+     "claims": [
+      {
+       "claim": "the challenge is that R. Shimon too can learn the place from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Challenge",
+     "claims": [
+      {
+       "claim": "the challenge ור\"ש נמי תיפוק ליה begins on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Concession and follow-up question",
+     "claims": [
+      {
+       "claim": "the concession אין ה\"נ is on line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אין ה\"נ"
+       }
+      },
+      {
+       "claim": "the follow-up question about al mitzcho v'nasa runs from line 8 into line 9",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "both the challenge and concession are in the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Let R. Shimon too learn it from 'al mitzcho'. Indeed so. Then what does he do with 'al mitzcho v'nasa'?",
+     "claims": [
+      {
+       "claim": "let R. Shimon too learn from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו"
+       }
+      },
+      {
+       "claim": "indeed so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אין ה\"נ"
+       }
+      },
+      {
+       "claim": "then what does he do with al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because the step opens with תיפוק ליה on lines 7-8, a challenge that the Gemara itself concedes."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "R. Shimon: fit for the forehead atones",
+     "claims": [
+      {
+       "claim": "R. Shimon's answer is that what is fit for the forehead atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר לך ראוי למצח מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'ראוי למצח מרצה'",
+     "claims": [
+      {
+       "claim": "the phrase ראוי למצח מרצה begins on line 9 and runs to line 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Excluding a broken tzitz",
+     "claims": [
+      {
+       "claim": "the broken-tzitz exclusion is on line 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (on behalf of R. Shimon)",
+     "claims": [
+      {
+       "claim": "the answer is the Gemara speaking for R. Shimon, אמר לך",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "מאי עביד ליה אמר לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "He would say: what is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone.",
+     "claims": [
+      {
+       "claim": "what is fit for the forehead atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה"
+       }
+      },
+      {
+       "claim": "what is not fit does not atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שאינו ראוי למצח אינו מרצה"
+       }
+      },
+      {
+       "claim": "this excludes a broken tzitz, which does not atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 9-11 give R. Shimon's reply to the question what he does with al mitzcho v'nasa."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's source for the broken-tzitz rule",
+     "claims": [
+      {
+       "claim": "the question is R. Yehuda's source for the broken-tzitz rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Question for R. Yehuda",
+     "claims": [
+      {
+       "claim": "the question for R. Yehuda opens at the end of line 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the question is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "And R. Yehuda, from where does he learn that a broken tzitz does not atone?",
+     "claims": [
+      {
+       "claim": "from where does R. Yehuda learn that a broken tzitz does not atone",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because lines 11-12 are a מנא ליה question about R. Yehuda's source."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "From 'metzach'/'mitzcho'; R. Shimon does not read it so",
+     "claims": [
+      {
+       "claim": "R. Yehuda derives it from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon does not read it so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's source",
+     "claims": [
+      {
+       "claim": "R. Yehuda's source is on line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "נפקא ליה ממצח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "R. Shimon does not read it so",
+     "claims": [
+      {
+       "claim": "R. Shimon's non-reading is on line 13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "both the answer and R. Shimon's response are in the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "He learns it from 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "he learns it from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon does not find that implied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because lines 12-13 answer the question of step 7 with R. Yehuda's source."
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "kal-v'chomer",
+     "claims": [
+      {
+       "claim": "kal v'chomer is the form of line 3-4's על אחת כמה וכמה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "על אחת כמה וכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits because the lines turn on three verse phrases (al mitzcho, al mitzcho v'nasa, metzach/mitzcho) and two tanaim's shifting readings in lines 4-13."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If R. Shimon also learns the tzitz's place from 'al mitzcho', what does he learn from 'al mitzcho v'nasa'?",
+     "claims": [
+      {
+       "claim": "R. Shimon learns the place from al mitzcho also",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "and then must find another use for al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The tefillin kal v'chomer is completed; then the Gemara traces which words of the tzitz verses R. Shimon and R. Yehuda use for the forehead location and for excluding a broken tzitz.",
+     "claims": [
+      {
+       "claim": "the kal v'chomer to tefillin is completed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה"
+       }
+      },
+      {
+       "claim": "the Gemara traces words of the verses for the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו"
+       }
+      },
+      {
+       "claim": "and for excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The kal v'chomer: the tzitz has only one mention of the Name, and the Torah says it is 'on his forehead tamid', that he not divert his attention from it; tefillin, with many mentions, all the more so. Then: according to R. Shimon, who says 'tamid' means it atones, it is written 'al mitzcho v'nasa'? That comes to fix its place. And R. Yehuda, from where does he learn its place? From 'al mitzcho'. Let R. Shimon also learn it from 'al mitzcho'! Indeed so. Then what does he do with 'al mitzcho v'nasa'? What is fit for the forehead atones; what is not fit for the forehead does not atone, excluding a broken tzitz, which does not atone. And R. Yehuda, from where does he learn the broken-tzitz rule? From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "the tzitz has one mention, on his forehead tamid so he not be distracted; tefillin all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         4
+        ],
+        "quote": "שאין בו אלא אזכרה אחת אמרה תורה על מצחו תמיד שלא יסיח דעתו ממנו תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה"
+       }
+      },
+      {
+       "claim": "according to R. Shimon, who says tamid atones, it is written al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולר\"ש דאמר תמיד מרצה והא כתיב על מצחו ונשא"
+       }
+      },
+      {
+       "claim": "that comes to fix its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ההוא לקבוע לו מקום הוא דאתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the place from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו"
+       }
+      },
+      {
+       "claim": "let R. Shimon also learn it from al mitzcho, indeed so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "then what does he do with al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      },
+      {
+       "claim": "fit for the forehead atones, not fit does not, excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ראוי למצח מרצה שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the broken-tzitz rule from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon does not find that implied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Kal v'chomer to tefillin; source derivations for R. Yehuda and R. Shimon",
+     "claims": [
+      {
+       "claim": "kal v'chomer to tefillin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "תפילין שיש בהן אזכרות הרבה על אחת כמה וכמה"
+       }
+      },
+      {
+       "claim": "source derivations for R. Yehuda and R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         13
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו ור\"ש נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "After the kal v'chomer to tefillin is completed, the Gemara asks how each tanna uses the words of the verse. R. Shimon's use of 'al mitzcho v'nasa' moves from fixing the tzitz's place to teaching 'ראוי למצח מרצה' (what is fit for the forehead atones), which excludes a broken tzitz. R. Yehuda reaches the broken-tzitz exclusion from 'metzach'/'mitzcho' instead.",
+     "claims": [
+      {
+       "claim": "after the kal v'chomer the Gemara asks how each tanna uses the verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ולר\"ש דאמר תמיד מרצה והא כתיב על מצחו ונשא ההוא לקבוע לו מקום"
+       }
+      },
+      {
+       "claim": "R. Shimon moves al mitzcho v'nasa from fixing the place to what is fit for the forehead atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         10
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה אמר לך ראוי למצח מרצה"
+       }
+      },
+      {
+       "claim": "which excludes a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda reaches the broken-tzitz exclusion from metzach/mitzcho instead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Once R. Shimon concedes that the place comes from 'al mitzcho', the phrase 'al mitzcho v'nasa' is free, and he reads it as 'fit for the forehead atones, not fit does not', which is what excludes a broken tzitz.",
+     "claims": [
+      {
+       "claim": "R. Shimon concedes the place comes from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "so al mitzcho v'nasa is free for another use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      },
+      {
+       "claim": "he reads it as fit for the forehead atones, not fit does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "אמר לך ראוי למצח מרצה שאינו ראוי למצח אינו מרצה"
+       }
+      },
+      {
+       "claim": "which is what excludes a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Shimon uses 'al mitzcho v'nasa' for 'ראוי למצח מרצה, שאינו ראוי למצח אינו מרצה' - what is fit for the forehead atones and what is not fit does not - excluding a broken tzitz. R. Yehuda learns the broken-tzitz exclusion from 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "R. Shimon uses al mitzcho v'nasa for ראוי למצח מרצה, שאינו ראוי למצח אינו מרצה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה שאינו ראוי למצח אינו מרצה"
+       }
+      },
+      {
+       "claim": "excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the broken-tzitz exclusion from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Shimon first assigns 'al mitzcho v'nasa' to fixing the tzitz's place. But R. Yehuda learns the place from 'al mitzcho', and the Gemara says R. Shimon can learn it from there too. That leaves 'al mitzcho v'nasa' needing another use in R. Shimon's reading.",
+     "claims": [
+      {
+       "claim": "R. Shimon first assigns al mitzcho v'nasa to fixing the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "והא כתיב על מצחו ונשא ההוא לקבוע לו מקום הוא דאתא"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the place from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו"
+       }
+      },
+      {
+       "claim": "the Gemara says R. Shimon can learn it from there too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "that leaves al mitzcho v'nasa needing another use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא על מצחו ונשא מאי עביד ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Which words does each tanna use for the tzitz's place and for excluding a broken tzitz?",
+     "claims": [
+      {
+       "claim": "which words each tanna uses for the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה מעל מצחו"
+       }
+      },
+      {
+       "claim": "and for excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Students may think the two tanaim disagree here about whether a broken tzitz atones. On this amud both exclude it; the difference is only which words each learns it from.",
+     "claims": [
+      {
+       "claim": "a student may think the tanaim disagree about whether a broken tzitz atones; both exclude it, R. Shimon from the fit-for-forehead reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda derives the same exclusion from other words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Place: 'al mitzcho' (both). Broken tzitz: R. Shimon - 'al mitzcho v'nasa' = fit for the forehead; R. Yehuda - 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "the place is from al mitzcho for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "R. Shimon's broken-tzitz source is al mitzcho v'nasa read as fit for the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         10
+        ],
+        "quote": "על מצחו ונשא מאי עביד ליה אמר לך ראוי למצח מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda's broken-tzitz source is metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "analytical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Analytical fits because lines 4-13 work from each tanna's stated view back to the verse words he uses, by question and answer rather than by dispute or hypothesis rejection."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The Gemara starts from each tanna's stated view and asks for the words each one uses: first for the tzitz's place, then for the broken-tzitz exclusion.",
+     "claims": [
+      {
+       "claim": "the Gemara asks for the words of each tanna for the place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה"
+       }
+      },
+      {
+       "claim": "then for the broken-tzitz exclusion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both tanaim exclude a broken tzitz from atoning, each from different words: R. Shimon from 'al mitzcho v'nasa' (fit for the forehead), R. Yehuda from 'metzach'/'mitzcho'. R. Shimon does not find the exclusion implied by 'metzach'/'mitzcho'. Both learn the tzitz's place from 'al mitzcho'.",
+     "claims": [
+      {
+       "claim": "R. Shimon excludes a broken tzitz from al mitzcho v'nasa read as fit for the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "אמר לך ראוי למצח מרצה שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon does not find the exclusion implied by metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      },
+      {
+       "claim": "both learn the place from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this sugya R. Shimon and R. Yehuda agree that a broken tzitz does not atone but derive it from different words: R. Shimon from 'al mitzcho v'nasa' (only what is fit for the forehead atones), R. Yehuda from 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "a broken tzitz does not atone, derived by R. Shimon from al mitzcho v'nasa, only what is fit for the forehead atones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ראוי למצח מרצה שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Derivation_principle fits because the lines assign specific verse words to specific halachot (lines 9-13) rather than stating a dispute or a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Both exclude a broken tzitz; they differ only in the source: R. Shimon from 'al mitzcho v'nasa' (fit for the forehead), R. Yehuda from 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "both exclude a broken tzitz; R. Shimon from fit for the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שאינו ראוי למצח אינו מרצה לאפוקי נשבר הציץ דלא מרצה"
+       }
+      },
+      {
+       "claim": "R. Yehuda from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Shimon and R. Yehuda disagree on this amud about whether a broken tzitz atones.",
+     "claims": [
+      {
+       "claim": "the tanaim are named as R. Shimon and R. Yehuda over the broken tzitz question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה נפקא ליה ממצח מצחו ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The tzitz verse and both tanaim's positions from 7b",
+     "claims": [
+      {
+       "claim": "the tzitz verse and R. Shimon's position are on 7b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שאינו על מצחו מרצה דברי רבי שמעון"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "R. Yehuda's position that only while on his forehead it atones is on 7b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ר' יהודה אומר עודהו על מצחו מרצה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "How kal v'chomer works as a logical form",
+     "claims": [
+      {
+       "claim": "kal v'chomer as a logical form is used on line 3-4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "על אחת כמה וכמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "Background only (previous amud, 7b): at the end of 7b Rabbah bar Rav Huna begins a kal v'chomer from the tzitz to tefillin; 8a lines 1-4 complete his statement.",
+     "claims": [
+      {
+       "claim": "at the end of 7b Rabbah bar Rav Huna begins the kal v'chomer from the tzitz to tefillin",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כדרבה בר רב הונא דאמר רבה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the 7b statement ends mid-sentence at ומה",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ק\"ו מציץ ומה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "8a lines 1-4 complete his statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         4
+        ],
+        "quote": "ומה ציץ שאין בו אלא אזכרה אחת אמרה תורה על מצחו תמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "What is fit for the forehead atones and what is not fit does not, excluding a broken tzitz.",
+     "claims": [
+      {
+       "claim": "what is fit for the forehead atones, not fit does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "ראוי למצח מרצה שאינו ראוי למצח אינו מרצה"
+       }
+      },
+      {
+       "claim": "excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "לאפוקי נשבר הציץ דלא מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does R. Shimon learn from 'al mitzcho v'nasa' once he concedes the place comes from 'al mitzcho'?",
+     "claims": [
+      {
+       "claim": "R. Shimon concedes the place comes from al mitzcho, then asks about al mitzcho v'nasa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ אלא על מצחו ונשא מאי עביד ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "From 'metzach'/'mitzcho'. R. Shimon does not find that implied by 'metzach'/'mitzcho'.",
+     "claims": [
+      {
+       "claim": "from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon does not find that implied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "From where does R. Yehuda learn that a broken tzitz does not atone, and how does R. Shimon respond?",
+     "claims": [
+      {
+       "claim": "R. Yehuda's source for the broken-tzitz rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ולר' יהודה נשבר הציץ מנא ליה"
+       }
+      },
+      {
+       "claim": "and R. Shimon's response",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The kal v'chomer completed at the start of 8a begins at the end of 7b",
+     "claims": [
+      {
+       "claim": "the kal v'chomer completed at the start of 8a begins at the end of 7b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "חייב אדם למשמש בתפיליו בכל שעה ושעה ק\"ו מציץ"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "8a completes it at line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ומה ציץ שאין בו אלא אזכרה אחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "The same daf continues with a new tannaitic dispute about hazaah",
+     "claims": [
+      {
+       "claim": "the same daf continues with a new tannaitic dispute about hazaah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דתניא אחד זה ואחד זה מזין עליו כל שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the reason describes the hazaah topic on lines 14 and following, which stand outside this topic's range 1-13, so no line of this topic supports it (cross-reference only).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged as S3, not repaired on this page: the reason describes the hazaah topic on lines 14 and following, which stand outside this topic's range 1-13, so no line of this topic supports it (cross-reference only). The reason is true; its words stand on the next topic's lines (P11). Fixed when the page is next opened. Sent to the independent adjudicator."
+     }
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The tzitz phrases on this amud and who uses each: 'al mitzcho' - place (R. Yehuda; R. Shimon after the concession); 'al mitzcho v'nasa' - R. Shimon: at first place, then fit-for-the-forehead, excluding a broken tzitz; 'metzach'/'mitzcho' - R. Yehuda: broken tzitz.",
+     "claims": [
+      {
+       "claim": "al mitzcho is the place for R. Yehuda and, after the concession, R. Shimon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "ורבי יהודה לקבוע לו מקום מנא ליה נפקא ליה מעל מצחו ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "al mitzcho v'nasa for R. Shimon: first place, then fit for the forehead, excluding a broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         11
+        ],
+        "quote": "והא כתיב על מצחו ונשא ההוא לקבוע לו מקום"
+       }
+      },
+      {
+       "claim": "metzach/mitzcho is R. Yehuda's source for the broken tzitz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Phrase-to-teaching map",
+     "claims": [
+      {
+       "claim": "the map pairs al mitzcho v'nasa with its two uses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         10
+        ],
+        "quote": "על מצחו ונשא מאי עביד ליה אמר לך ראוי למצח מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Text fits because the element is a list of phrases and who uses each, drawn from lines 4-13, not a process or comparison."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two-column table: R. Yehuda vs. R. Shimon. Place: both from 'al mitzcho'. Broken tzitz does not atone: R. Yehuda from 'metzach'/'mitzcho'; R. Shimon from 'al mitzcho v'nasa'.",
+     "claims": [
+      {
+       "claim": "both learn the place from al mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ור\"ש נמי תיפוק ליה מעל מצחו אין ה\"נ"
+       }
+      },
+      {
+       "claim": "R. Yehuda learns the broken tzitz from metzach/mitzcho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "נפקא ליה ממצח מצחו"
+       }
+      },
+      {
+       "claim": "R. Shimon from al mitzcho v'nasa as fit for the forehead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         11
+        ],
+        "quote": "על מצחו ונשא מאי עביד ליה אמר לך ראוי למצח מרצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda vs. R. Shimon derivation table",
+     "claims": [
+      {
+       "claim": "the table contrasts R. Yehuda and R. Shimon whose names appear on lines 6-13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "ור\"ש מצח מצחו לא משמע ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Contrast fits because the table sets the two tanaim's derivations side by side (lines 6-13)."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008a-s02",
+   "lineRange": {
+    "startVilnaLine": 14,
+    "endVilnaLine": 41
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read topic 2 fields against lines 14-41; no leftover misreading of the baraita or the hekesh."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked R. Meir, R. Yosei, R. Chanina Segan and the first tanna against lines 15-21 and 32-36; matches."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared who holds dechuya/hutra, immersion at its time and the hekesh across summary, steps and quiz; consistent."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked misconceptions, memoryAnchor and visualizable elements against the line 34-39 conclusion; none keep the rejected proposals."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The page ends mid-sentence at line 40-41 and the write-up says so; finalRuling is empty and resolution says no ruling is stated."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Searched topic 2 for what follows שזה; the fields only say the baraita is cut off and that discussion continues, no continuation content named."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim in topic 2 has quoted Hebrew on lines 14-41 or Rashi 1-35; the Rashi cites of Shabbat 120b and Kiddushin are from Rashi 19 and 26."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read all three quizSeeds against lines 21-39; each question and answer agree with the Gemara."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the Gemara on these lines states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "summary, oneLine, shortSummary and whats of topic 2 match the line 14-41 sequence of proposals."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read the learning block fields against lines 21-39; the three attempts and the hekesh resolution agree."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions match the first and second rejected proposals of lines 21-34."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot reasons checked: the cut-off baraita of lines 39-41 and Rashi 1's לפרישתו; the content of 6a is not on the packet."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Seven-day strip and three-column table checked against lines 15-21 and 35-39; agree."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the sixteen sourceRefs of steps 1-9; each cited line holds its quoted words, the step-08 ref on line 38 starts a phrase that ends on line 39."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All sourceRefs are lines 14-41; no reference falls outside the range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: three views on sprinkling days",
+     "claims": [
+      {
+       "claim": "the baraita gives three views on the sprinkling days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         17
+        ],
+        "quote": "דתניא אחד זה ואחד זה מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר רבי יוסי אומר"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan is the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ר' חנינא סגן הכהנים אומר כהן השורף את הפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Baraita introduced",
+     "claims": [
+      {
+       "claim": "the baraita is introduced by דתניא on line 14",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נימא הני תנאי כהני תנאי דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara cites a baraita, דתניא",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "הני תנאי כהני תנאי דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks whether these tanaim parallel other tanaim, and cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether these tanaim parallel other tanaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נימא הני תנאי כהני תנאי"
+       }
+      },
+      {
+       "claim": "this one and that one are sprinkled all seven days from all the chataot there, R. Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אחד זה ואחד זה מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "Rashi says this one and that one are Yom Kippur and the parah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אחד זה ואחד זה. דיוה\"כ ופרה"
+       }
+      },
+      {
+       "claim": "R. Yosei says only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי בלבד"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan: the parah priest all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ר' חנינא סגן הכהנים אומר כהן השורף את הפרה מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "the High Priest on Yom Kippur only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Dispute fits because lines 14-21 cite a baraita in which R. Meir, R. Yosei and R. Chanina Segan give three different rules."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "First proposal: dechuya vs. hutra",
+     "claims": [
+      {
+       "claim": "the first proposal is dechuya versus hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "First proposal",
+     "claims": [
+      {
+       "claim": "the first proposal מאי לאו בהא קא מיפלגי is on line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מאי לאו בהא קא מיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the proposal is the Gemara's מאי לאו",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ושביעי מאי לאו בהא קא מיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Perhaps R. Meir holds tumah is dechuya in the public setting and R. Yosei holds it is hutra. Rashi explains R. Meir: since it is only overridden, full purity is needed, and each day might be his third or seventh, so he is sprinkled every day.",
+     "claims": [
+      {
+       "claim": "perhaps R. Meir holds dechuya and R. Yosei hutra in the public setting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "בהא קא מיפלגי ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "Rashi: since only overridden, full purity is needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "בציבור. ובעינן טהרה מעלייתא"
+       }
+      },
+      {
+       "claim": "each day might be his third or seventh, so sprinkled every day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שמא היום יום שלישי הוא לטומאתו"
+       }
+      },
+      {
+       "claim": "every day there is doubt that it is the seventh",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "לספוקי מספיקא שהוא שביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "hypothesis",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Hypothesis fits because lines 21-23 open with מאי לאו, a suggested explanation that the Gemara then tests."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "If R. Yosei held hutra, why sprinkle at all?",
+     "claims": [
+      {
+       "claim": "if R. Yosei held hutra why sprinkle at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rejection",
+     "claims": [
+      {
+       "claim": "the rejection ותסברא is on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ותסברא אי סבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "'אלא דכולי עלמא ... דחויה'",
+     "claims": [
+      {
+       "claim": "the words אלא דכולי עלמא on line 25 and דחויה on line 26",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the rejection ותסברא is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ותסברא אי סבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "If R. Yosei held tumah is hutra in the public setting, why is sprinkling needed at all? Rather, all these tanaim hold it is dechuya.",
+     "claims": [
+      {
+       "claim": "if R. Yosei held hutra in the public setting why is sprinkling needed at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "rather all these tanaim hold it is dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rejection fits because line 23 begins ותסברא, which refutes the proposal of line 21 and concludes with אלא on lines 25-26."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Second proposal: immersion at its time a mitzva",
+     "claims": [
+      {
+       "claim": "the second proposal is whether immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Second proposal",
+     "claims": [
+      {
+       "claim": "the second proposal והכא בהא קמיפלגי is on line 26",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "והכא בהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "R. Meir and R. Yosei",
+     "claims": [
+      {
+       "claim": "R. Meir and R. Yosei are named on line 27",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the proposal is introduced by the Gemara with והכא בהא קמיפלגי",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Here they dispute whether immersion at its time is a mitzva: R. Meir says it is, R. Yosei says it is not. Rashi derives the principle from 'and he shall purify him on the seventh day ... and bathe' and explains that sprinkling is compared to immersion, so he is sprinkled each day lest it be the proper day.",
+     "claims": [
+      {
+       "claim": "R. Meir says immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "R. Yosei says it is not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ורבי יוסי סבר לא אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "Rashi derives the principle from and he shall purify him on the seventh day and bathe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ביום השביעי וכבס בגדיו ורחץ"
+       }
+      },
+      {
+       "claim": "sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "והזאה נמי מקשינן"
+       }
+      },
+      {
+       "claim": "so he is sprinkled each day lest it be the proper day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כל יומא מזינן עליה שמא היום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "hypothesis",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Hypothesis fits because lines 26-28 offer a new explanation (בהא קמיפלגי) of the baraita that is tested in the next lines."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "R. Yosei holds immersion at its time is a mitzva",
+     "claims": [
+      {
+       "claim": "R. Yosei is challenged: does he hold it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "וסבר רבי יוסי לא אמרינן טבילה בזמנה מצוה והתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Baraita of the Name written on the flesh",
+     "claims": [
+      {
+       "claim": "the baraita of the Name written on the flesh begins on line 29",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "והתניא הרי שהיה שם כתוב על"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "'וקיימא לן' - R. Yosei holds it is a mitzva",
+     "claims": [
+      {
+       "claim": "וקיימא לן on line 32 says R. Yosei holds it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "R. Yosei's side appears on lines 33-34",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the challenge והתניא is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "סבר רבי יוסי לא אמרינן טבילה בזמנה מצוה והתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Does R. Yosei hold that? A baraita: one who had the Name written on his flesh may not bathe, anoint, or stand in a filthy place; if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that they dispute whether immersion at its time is a mitzva: the first tanna holds it is not, R. Yosei holds it is.",
+     "claims": [
+      {
+       "claim": "does R. Yosei hold that immersion at its time is not a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "וסבר רבי יוסי לא אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "one with the Name written on his flesh may not bathe, anoint or stand in a filthy place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "שם כתוב על בשרו הרי זה לא ירחץ ולא יסוך ולא יעמוד במקום הטנופת"
+       }
+      },
+      {
+       "claim": "if a mitzva immersion comes he wraps a reed and immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "נזדמנה לו טבילה של מצוה כורך עליו גמי וטובל"
+       }
+      },
+      {
+       "claim": "R. Yosei says he goes down and immerses normally provided he does not rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי אומר יורד וטובל כדרכו ובלבד שלא ישפשף"
+       }
+      },
+      {
+       "claim": "it is established that they dispute immersion at its time, first tanna not a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי דתנא קמא סבר לא אמרינן"
+       }
+      },
+      {
+       "claim": "R. Yosei holds it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because line 28-29 raises והתניא against the second proposal that R. Yosei does not hold immersion at its time is a mitzva."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "They dispute whether sprinkling is compared to immersion",
+     "claims": [
+      {
+       "claim": "the dispute is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'אלא דכולי עלמא'",
+     "claims": [
+      {
+       "claim": "the words אלא דכולי עלמא are on line 34",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "R. Meir compares, R. Yosei does not",
+     "claims": [
+      {
+       "claim": "R. Meir compares, R. Yosei does not, on line 35-36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the resolution אלא is in the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה והכא בהא קמיפלגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "Rather, all these tanaim hold immersion at its time is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares it, R. Yosei does not.",
+     "claims": [
+      {
+       "claim": "all these tanaim hold immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "they dispute whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Meir compares and R. Yosei does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ור' יוסי סבר לא מקשינן הזאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Resolution fits because lines 34-36 end the search for the tanaim's dispute with אלא and name the hekesh of sprinkling to immersion."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "R. Chanina Segan's split",
+     "claims": [
+      {
+       "claim": "R. Chanina Segan's split is put as a dilemma",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         38
+        ],
+        "quote": "ורבי חנינא סגן הכהנים אי מקיש הזאה לטבילה אפילו כהן ביוה\"כ נמי אי לא מקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Challenge",
+     "claims": [
+      {
+       "claim": "the challenge to R. Chanina Segan begins on line 36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ורבי חנינא סגן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Both sides of the dilemma",
+     "claims": [
+      {
+       "claim": "both sides of the dilemma are on lines 37-38",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אי מקיש הזאה לטבילה אפילו כהן ביוה\"כ נמי אי לא מקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the dilemma is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "ורבי חנינא סגן הכהנים אי מקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "And R. Chanina Segan HaKohanim: if he compares sprinkling to immersion, then even the High Priest on Yom Kippur should be sprinkled all seven; if he does not, then not even the priest who burns the parah.",
+     "claims": [
+      {
+       "claim": "if he compares sprinkling to immersion, even the Yom Kippur High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "אי מקיש הזאה לטבילה אפילו כהן ביוה\"כ נמי"
+       }
+      },
+      {
+       "claim": "if he does not, not even the priest who burns the parah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אי לא מקיש הזאה לטבילה אפי' כהן השורף את הפרה נמי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Challenge fits because lines 36-38 set R. Chanina Segan's split against both possible answers on the hekesh, a two-sided objection."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "He does not compare; the parah priest is an added stringency",
+     "claims": [
+      {
+       "claim": "he does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      },
+      {
+       "claim": "the parah priest is a maalah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כהן השורף את הפרה מעלה בעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "'לעולם לא מקיש'",
+     "claims": [
+      {
+       "claim": "לעולם לא begins on line 38, מקיש is on line 39",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "'מעלה בעלמא'",
+     "claims": [
+      {
+       "claim": "מעלה בעלמא on line 39",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "מעלה בעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the answer לעולם לא מקיש is in the Gemara's voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "In fact he does not compare, and the priest who burns the parah is merely an added stringency (maalah).",
+     "claims": [
+      {
+       "claim": "in fact he does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      },
+      {
+       "claim": "the priest who burns the parah is merely an added stringency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכהן השורף את הפרה מעלה בעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Answer fits because line 38-39 begins לעולם and settles the dilemma of step 7."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "Whose view does the parah-priest/High Priest baraita follow?",
+     "claims": [
+      {
+       "claim": "the question is whose view the baraita follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Question opened",
+     "claims": [
+      {
+       "claim": "the question כמאן אזלא opens on line 39",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Amud ends mid-sentence",
+     "claims": [
+      {
+       "claim": "the amud ends with the catchword שזה on line 41",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אלא שזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the question כמאן is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks whose view a baraita follows: 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...' The amud ends mid-sentence; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Gemara asks whose view a baraita follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "the baraita says there is no difference between the parah priest and the High Priest on Yom Kippur except that this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא שזה"
+       }
+      },
+      {
+       "claim": "the amud ends mid-sentence and the discussion continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ביום הכפורים אלא שזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Question fits because lines 39-41 open כמאן אזלא, asking whose opinion a baraita follows, and the answer is not on the page."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits because lines 14-41 chain three tannaitic rules with two rejected proposals and a hekesh on a baraita about the Name on the flesh."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If R. Yosei is shown elsewhere to hold that immersion at its proper time is a mitzva, what can the tannaitic dispute over sprinkling days actually be about?",
+     "claims": [
+      {
+       "claim": "R. Yosei is shown to hold that immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "so the dispute is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The sprinkling dispute is first linked to dechuya vs. hutra, then to whether immersion at its time is a mitzva; both are rejected, and the Gemara concludes that the tanaim dispute whether sprinkling is compared to immersion.",
+     "claims": [
+      {
+       "claim": "the dispute is first linked to dechuya vs hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "then to whether immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "both are rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      },
+      {
+       "claim": "the Gemara concludes the tanaim dispute whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "A baraita: 'this one and that one' (Rashi: the High Priest of Yom Kippur and the priest who burns the parah) are sprinkled all seven days from all the chataot there - R. Meir. R. Yosei: only on the third and seventh. R. Chanina Segan HaKohanim: the priest who burns the parah all seven; the High Priest on Yom Kippur only third and seventh. Proposal: R. Meir holds tumah is dechuya in the public setting, R. Yosei that it is hutra. Rejected: if R. Yosei held hutra, why sprinkle at all? So all hold dechuya. Second proposal: R. Meir holds immersion at its time is a mitzva, R. Yosei does not. Challenged from a baraita: one with the Name written on his flesh may not bathe, anoint, or stand in a filthy place; if a mitzva immersion comes his way, he wraps a reed over it and immerses; R. Yosei says he goes down and immerses normally, provided he does not rub. And it is established that this dispute is about immersion at its time being a mitzva, with R. Yosei holding that it is. So all hold it is a mitzva, and they dispute whether sprinkling is compared to immersion: R. Meir compares, R. Yosei does not. R. Chanina Segan: if he compares, even the Yom Kippur priest; if not, not even the parah priest. Answer: he does not compare, and the parah priest is an added stringency (maalah). The Gemara then asks whose view a baraita follows: 'there is no difference between the priest who burns the parah and the High Priest on Yom Kippur except that this one...', and the amud ends mid-sentence.",
+     "claims": [
+      {
+       "claim": "a baraita, this one and that one are sprinkled all seven days from all the chataot there, R. Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אחד זה ואחד זה מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "Rashi says this one and that one are the Yom Kippur High Priest and the parah priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דיוה\"כ ופרה"
+       }
+      },
+      {
+       "claim": "R. Yosei only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי בלבד"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan, parah priest all seven, High Priest on Yom Kippur third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "סגן הכהנים אומר כהן השורף את הפרה מזין עליו כל שבעה כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      },
+      {
+       "claim": "proposal: R. Meir dechuya, R. Yosei hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "rejected: if R. Yosei held hutra why sprinkle at all, so all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         26
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי אלא דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      },
+      {
+       "claim": "second proposal: R. Meir holds immersion at its time is a mitzva, R. Yosei not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "ר\"מ סבר אמרינן טבילה בזמנה מצוה ורבי יוסי סבר לא אמרינן"
+       }
+      },
+      {
+       "claim": "challenged from the baraita of the Name written on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "והתניא הרי שהיה שם כתוב על בשרו"
+       }
+      },
+      {
+       "claim": "he may not bathe, anoint, or stand in a filthy place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "לא ירחץ ולא יסוך ולא יעמוד במקום הטנופת"
+       }
+      },
+      {
+       "claim": "if a mitzva immersion comes he wraps a reed and immerses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "נזדמנה לו טבילה של מצוה כורך עליו גמי וטובל"
+       }
+      },
+      {
+       "claim": "R. Yosei says he goes down and immerses normally provided he does not rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי אומר יורד וטובל כדרכו ובלבד שלא ישפשף"
+       }
+      },
+      {
+       "claim": "established that the dispute is immersion at its time with R. Yosei holding it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי דתנא קמא סבר לא אמרינן טבילה בזמנה מצוה ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "so all hold it is a mitzva and they dispute hekesh of sprinkling to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         36
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Yosei does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan: if he compares even the Yom Kippur priest; if not, not even the parah priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אי מקיש הזאה לטבילה אפילו כהן ביוה\"כ נמי אי לא מקיש הזאה לטבילה אפי' כהן השורף את הפרה נמי לא"
+       }
+      },
+      {
+       "claim": "answer: he does not compare and the parah priest is a maalah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש וכהן השורף את הפרה מעלה בעלמא"
+       }
+      },
+      {
+       "claim": "then the Gemara asks whose view a baraita follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "there is no difference between the parah priest and the High Priest on Yom Kippur except that this one, and the amud ends mid-sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא שזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "R. Meir, R. Yosei and R. Chanina Segan on sprinkling all seven days or only third and seventh",
+     "claims": [
+      {
+       "claim": "R. Meir, R. Yosei and R. Chanina Segan are the three tanaim of the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         19
+        ],
+        "quote": "דברי רבי מאיר רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי בלבד ר' חנינא סגן הכהנים"
+       }
+      },
+      {
+       "claim": "sprinkling all seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "זה מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "or only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אין מזין עליו אלא שלישי ושביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara tries two explanations of the baraita's dispute and rejects each: dechuya vs. hutra fails because R. Yosei still requires sprinkling, and 'immersion at its time is a mitzva' fails because another baraita shows R. Yosei holds it. The remaining explanation is whether sprinkling is compared (hekesh) to immersion.",
+     "claims": [
+      {
+       "claim": "the Gemara tries dechuya vs hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "בהא קא מיפלגי ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר"
+       }
+      },
+      {
+       "claim": "rejected because R. Yosei still requires sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "and immersion at its time is a mitzva is rejected because another baraita shows R. Yosei holds it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דתנא קמא סבר לא אמרינן טבילה בזמנה מצוה ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "the remaining explanation is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The rejection of the second proposal comes from a baraita about a person with the Name written on his flesh: the first opinion has him wrap a reed over it before a mitzva immersion, while R. Yosei lets him go down and immerse normally provided he does not rub. The Gemara says it is established that this dispute is about immersion at its time being a mitzva, with R. Yosei holding that it is. Rashi locates this in Shabbat 120b and explains that R. Yosei fears he may not find a reed and delay his immersion to another day.",
+     "claims": [
+      {
+       "claim": "the baraita about a person with the Name written on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הרי שהיה שם כתוב על בשרו הרי זה לא ירחץ"
+       }
+      },
+      {
+       "claim": "the first opinion has him wrap a reed before a mitzva immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "נזדמנה לו טבילה של מצוה כורך עליו גמי וטובל"
+       }
+      },
+      {
+       "claim": "R. Yosei lets him go down and immerse normally provided he does not rub",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "רבי יוסי אומר יורד וטובל כדרכו ובלבד שלא ישפשף"
+       }
+      },
+      {
+       "claim": "it is established the dispute is immersion at its time with R. Yosei holding it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי דתנא קמא סבר לא אמרינן טבילה בזמנה מצוה ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "Rashi locates this in Shabbat 120b",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וקיימא לן. במסכת שבת (דף קכ:)"
+       }
+      },
+      {
+       "claim": "R. Yosei fears he may not find a reed and delay his immersion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "משכח גמי וישהה טבילתו ליום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara separates two questions: (1) Is immersion at its time a mitzva? All these tanaim say yes. (2) Is sprinkling compared (hekesh) to immersion? R. Meir: yes. R. Yosei: no. R. Yosei can say yes to (1) and no to (2). Rashi explains that without the comparison, sprinkling at its time is not a mitzva, and 'third and seventh' means only that he may not sprinkle with less than four days between.",
+     "claims": [
+      {
+       "claim": "the first question is whether immersion at its time is a mitzva, all say yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "the second is whether sprinkling is compared to immersion, R. Meir yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Yosei no",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "Rashi: without the comparison sprinkling at its time is not a mitzva",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "הזאה בזמנה לאו מצוה"
+       }
+      },
+      {
+       "claim": "third and seventh means only a wait of four days between sprinklings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ארבעה ימים אבל אם השהה"
+       }
+      },
+      {
+       "claim": "Rashi says third and seventh is written so he not advance the sprinkling",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "יקדים וישהה בין הזאה להזאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The first proposal (dechuya vs. hutra) fails because if R. Yosei held hutra he would need no sprinkling at all. The second proposal (immersion at its time a mitzva) fails because the baraita about the Name written on the flesh is established as R. Yosei holding that it is a mitzva. The explanation must fit what R. Yosei holds elsewhere.",
+     "claims": [
+      {
+       "claim": "the first proposal is dechuya vs hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      },
+      {
+       "claim": "it fails because if R. Yosei held hutra he would need no sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "the second proposal is immersion at its time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "it fails from the baraita about the Name written on the flesh with R. Yosei holding it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי דתנא קמא סבר לא אמרינן טבילה בזמנה מצוה ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara need three attempts to explain the tannaitic dispute? What went wrong with the first two?",
+     "claims": [
+      {
+       "claim": "three attempts: dechuya vs hutra, then immersion, then hekesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "בהא קא מיפלגי ר\"מ סבר טומאה דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "the second attempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "the third attempt is the hekesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Students often think 'immersion at its time is a mitzva' is the dispute. That is the rejected second proposal; the dispute the Gemara settles on is whether sprinkling is compared to immersion.",
+     "claims": [
+      {
+       "claim": "immersion at its time as the dispute is the second proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה ורבי יוסי סבר לא אמרינן"
+       }
+      },
+      {
+       "claim": "the dispute the Gemara settles on is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Three tanaim: R. Meir (all seven, both), R. Yosei (third and seventh, both), R. Chanina Segan (parah priest all seven, Yom Kippur priest third and seventh). Explanation: all hold dechuya and immersion-at-its-time; R. Meir compares sprinkling to immersion, R. Yosei does not.",
+     "claims": [
+      {
+       "claim": "R. Meir all seven for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "R. Yosei third and seventh for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan parah priest all seven, Yom Kippur priest third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "כהן השורף את הפרה מזין עליו כל שבעה כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      },
+      {
+       "claim": "all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      },
+      {
+       "claim": "all hold immersion at its time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "R. Meir compares sprinkling to immersion, R. Yosei does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "dialectical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Dialectical fits because lines 21-36 move by proposal, rejection and a new proposal between the Gemara's questions rather than by a single analytic derivation."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Two proposals are rejected before the third stands: (1) dechuya vs. hutra, rejected because R. Yosei still requires sprinkling; (2) immersion at its time a mitzva, rejected from the baraita about the Name written on the flesh; (3) whether sprinkling is compared to immersion.",
+     "claims": [
+      {
+       "claim": "proposal one dechuya vs hutra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "בהא קא מיפלגי ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר"
+       }
+      },
+      {
+       "claim": "rejected because R. Yosei still requires sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "proposal two immersion at its time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "והכא בהא קמיפלגי ר\"מ סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "rejected from the baraita on the Name written on the flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         32
+        ],
+        "quote": "וסבר רבי יוסי לא אמרינן טבילה בזמנה מצוה והתניא הרי שהיה שם כתוב על בשרו"
+       }
+      },
+      {
+       "claim": "the third whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "All the tanaim of the baraita hold tumah is dechuya in the public setting and that immersion at its time is a mitzva; R. Meir and R. Yosei dispute whether sprinkling is compared to immersion. R. Chanina Segan does not compare, and the parah priest's sprinkling all seven days is merely an added stringency. No halachic ruling is stated. The Gemara then asks whose view a baraita comparing the parah priest and the Yom Kippur High Priest follows, and the amud ends mid-sentence.",
+     "claims": [
+      {
+       "claim": "all the tanaim hold tumah is dechuya in the public setting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "and that immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "אלא דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "R. Meir and R. Yosei dispute whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      },
+      {
+       "claim": "the parah priest all seven is merely an added stringency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכהן השורף את הפרה מעלה בעלמא"
+       }
+      },
+      {
+       "claim": "no halachic ruling is stated in these lines",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "the Gemara then asks whose view a baraita follows and the amud ends mid-sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         41
+        ],
+        "quote": "כמאן אזלא הא דתנו רבנן אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא שזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this sugya the sprinkling dispute is not about dechuya vs. hutra or about whether immersion at its time is a mitzva, since all the tanaim agree on those; it is about whether sprinkling is compared to immersion.",
+     "claims": [
+      {
+       "claim": "the dispute is not dechuya vs hutra since all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דכולי עלמא הני תנאי סברי טומאה דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "nor immersion at its time, since all hold it is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "it is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits because lines 25-36 state which conceptual question the tanaim dispute, not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Both hold dechuya - the Gemara rejects the dechuya/hutra explanation because if R. Yosei held hutra no sprinkling would be needed. Their dispute is whether sprinkling is compared to immersion.",
+     "claims": [
+      {
+       "claim": "both hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "the explanation is rejected because if R. Yosei held hutra no sprinkling would be needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "their dispute is whether sprinkling is compared to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Meir holds dchuya and R. Yosei holds hutrah in this dispute.",
+     "claims": [
+      {
+       "claim": "R. Meir dechuya and R. Yosei hutra is the first proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara cites a baraita about one with the Name written on his flesh, where it is established that R. Yosei holds immersion at its time is a mitzva. The dispute is about comparing sprinkling to immersion, not about immersion itself.",
+     "claims": [
+      {
+       "claim": "the baraita of one with the Name written on his flesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הרי שהיה שם כתוב על בשרו הרי זה לא ירחץ"
+       }
+      },
+      {
+       "claim": "it is established R. Yosei holds immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי דתנא קמא סבר לא אמרינן טבילה בזמנה מצוה ורבי יוסי סבר אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "the dispute is about comparing sprinkling to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yosei holds that 'tevila bizmana' is not a mitzva.",
+     "claims": [
+      {
+       "claim": "the claim that R. Yosei holds immersion at its time is not a mitzva is the second proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         28
+        ],
+        "quote": "ורבי יוסי סבר לא אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The terms tumah dechuya (overridden) and tumah hutra (permitted) in the public setting (בציבור)",
+     "claims": [
+      {
+       "claim": "tumah dechuya is overridden in the public setting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "טומאה דחויה היא בציבור"
+       }
+      },
+      {
+       "claim": "tumah hutra is permitted in the public setting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "טומאה היתר היא בציבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "What hazaah (sprinkling) is",
+     "claims": [
+      {
+       "claim": "hazaah is the sprinkling spoken of in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "the term הזאה appears on line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הזאה כלל למה לי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "What tevila bizmana mitzva (immersion at its time is a mitzva) means",
+     "claims": [
+      {
+       "claim": "the formula tevila bizmana mitzva is used on lines 27-28",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "and denied by R. Yosei in the second proposal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לא אמרינן טבילה בזמנה מצוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "If R. Yosei held tumah is hutra in the public setting, sprinkling would not be needed at all; so the Gemara says all hold it is dechuya.",
+     "claims": [
+      {
+       "claim": "if R. Yosei held hutra sprinkling would not be needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "אי סבר רבי יוסי היתר היא בציבור הזאה כלל למה לי"
+       }
+      },
+      {
+       "claim": "so the Gemara says all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אלא דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why is the first proposal (dechuya vs. hutra) rejected for the R. Meir/R. Yosei dispute?",
+     "claims": [
+      {
+       "claim": "the first proposal is dechuya vs hutra for R. Meir and R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "ר\"מ סבר טומאה דחויה היא בציבור ור' יוסי סבר טומאה היתר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "All hold dechuya and that immersion at its time is a mitzva; they dispute whether sprinkling is compared to immersion: R. Meir compares (all seven days), R. Yosei does not (third and seventh).",
+     "claims": [
+      {
+       "claim": "all hold dechuya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דכולי עלמא הני תנאי סברי טומאה דחויה"
+       }
+      },
+      {
+       "claim": "all hold immersion at its time is a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דכולי עלמא להני תנאי אמרינן טבילה בזמנה מצוה"
+       }
+      },
+      {
+       "claim": "R. Meir compares, R. Yosei does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה לטבילה ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Meir all seven days",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "R. Yosei third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara conclude R. Meir and R. Yosei dispute?",
+     "claims": [
+      {
+       "claim": "the Gemara's conclusion on the Meir/Yosei dispute is the hekesh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "והכא בהא קמיפלגי רבי מאיר סבר מקשינן הזאה לטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "He does not compare sprinkling to immersion; the parah priest's sprinkling all seven days is merely an added stringency, while the Yom Kippur High Priest is sprinkled only third and seventh.",
+     "claims": [
+      {
+       "claim": "he does not compare sprinkling to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש"
+       }
+      },
+      {
+       "claim": "the parah priest all seven is merely an added stringency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "וכהן השורף את הפרה מעלה בעלמא"
+       }
+      },
+      {
+       "claim": "the Yom Kippur High Priest only third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How is R. Chanina Segan's split explained?",
+     "claims": [
+      {
+       "claim": "R. Chanina Segan's split is the dilemma on lines 36-38",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         38
+        ],
+        "quote": "ורבי חנינא סגן הכהנים אי מקיש הזאה לטבילה אפילו כהן ביוה\"כ נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The baraita cut off at the end of 8a continues on 8b",
+     "claims": [
+      {
+       "claim": "the baraita is cut off at the end of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים אלא שזה"
+       }
+      },
+      {
+       "claim": "the sentence stops at the catchword שזה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אלא שזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "Another sugya about the High Priest's separation before Yom Kippur, which Rashi on 8a mentions (לפרישתו)",
+     "claims": [
+      {
+       "claim": "Rashi on 8a mentions the High Priest's separation, לפרישתו",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לפרישתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Seven-day strip. R. Meir: sprinkle every day (both priests). R. Yosei: third and seventh only (both priests). R. Chanina Segan: parah priest every day, Yom Kippur High Priest third and seventh.",
+     "claims": [
+      {
+       "claim": "R. Meir sprinkle every day for both priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מזין עליו כל שבעה מכל חטאות שהיו שם דברי רבי מאיר"
+       }
+      },
+      {
+       "claim": "R. Yosei third and seventh only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "רבי יוסי אומר אין מזין עליו אלא שלישי ושביעי בלבד"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan parah priest every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "סגן הכהנים אומר כהן השורף את הפרה מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "Yom Kippur High Priest third and seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כה\"ג ביוה\"כ אין מזין עליו אלא שלישי ושביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Sprinkling days in the three views",
+     "claims": [
+      {
+       "claim": "the strip shows the days of sprinkling in the three views",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דתניא אחד זה ואחד זה מזין עליו כל שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Timeline fits because the element lays out sprinkling by days (all seven versus third and seventh) from lines 15-21."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Three-column table: R. Meir (all seven, both; compares sprinkling to immersion), R. Yosei (third and seventh, both; does not compare), R. Chanina Segan (split; does not compare, parah priest an added stringency).",
+     "claims": [
+      {
+       "claim": "R. Meir all seven for both and compares sprinkling to immersion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "רבי מאיר סבר מקשינן הזאה"
+       }
+      },
+      {
+       "claim": "R. Yosei third and seventh and does not compare",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ור' יוסי סבר לא מקשינן הזאה לטבילה"
+       }
+      },
+      {
+       "claim": "R. Chanina Segan split, does not compare, the parah priest a maalah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "לעולם לא מקיש וכהן השורף את הפרה מעלה בעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Three-way tannaitic dispute table",
+     "claims": [
+      {
+       "claim": "the table names R. Meir and R. Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "דברי רבי מאיר רבי יוסי אומר אין מזין"
+       }
+      },
+      {
+       "claim": "and R. Chanina Segan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "ר' חנינא סגן הכהנים אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Comparison fits because the element sets three tanaim's views side by side, derived from lines 15-21 and 35-39."
+    }
+   ]
+  }
+ ]
+}

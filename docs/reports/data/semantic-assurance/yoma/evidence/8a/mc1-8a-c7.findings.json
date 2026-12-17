@@ -1,0 +1,695 @@
+{
+ "reviewId": "mc1-8a-c7",
+ "daf": "8a",
+ "pageReading": "Lines 1-4: Rabbah bar Rav Huna's kal vachomer from tzitz to tefillin completes. 4-6: R. Shimon challenged from 'al mitzcho v'nasa'; answer: it fixes the place. 6-8: R. Yehuda's place from 'al mitzcho'; R. Shimon too, yes. 8-11: R. Shimon: fit for the forehead atones, excluding a broken tzitz. 11-13: R. Yehuda derives broken tzitz from metzach/mitzcho; R. Shimon does not. 14-20: baraita: R. Meir all seven days, R. Yosei third and seventh only, R. Chanina Segan: parah priest all seven, High Priest third and seventh. 21-25: R. Meir dechuya, R. Yosei hutra; rejected (if R. Yosei hutra why sprinkle), all hold dechuya. 26-34: R. Meir: tevila bizmana mitzva, R. Yosei not; baraita of the Name on his flesh (R. Yosei: descends normally); established R. Yosei holds it is a mitzva; all hold it. 35-37: R. Meir equates sprinkling with immersion, R. Yosei not; R. Chanina dilemma. 38: he does not equate, parah priest is maala. 39-41: whose view is the baraita 'no difference between parah priest and High Priest except that this...' cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Rav Huna (statement begun on 7b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ההוא לקבוע לו מקום"
+   },
+   "problem": "The answer 'that verse comes to fix the place' is the Gemara's answer to the challenge; Rabbah bar Rav Huna's statement ended at line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P10 wrong layer",
+   "quote": "the words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "כתיב על מצחו ונשא"
+   },
+   "problem": "The words analysed are verses of the Torah (על מצחו ונשא), not a Mishnah.",
+   "fix": "how each tanna uses the words of the verses"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "the three tanaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורבי יהודה לקבוע"
+   },
+   "problem": "Only two tanaim, R. Shimon and R. Yehuda, are discussed in this topic.",
+   "fix": "the two tanaim",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מעלה בעלמא כמאן אזלא"
+   },
+   "problem": "Nothing on the page says this became accepted practice; the Gemara cites a baraita and the amud ends mid sentence.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מעלה בעלמא כמאן אזלא"
+   },
+   "problem": "finalRuling is filled with the Gemara's analytical conclusion presented as halacha, but the topic's own resolution says no halachic ruling is stated and the sugya is analytical and cut off.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity",
+   "quote": "tumah hutra (forbidden)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "טומאה היתר היא בציבור"
+   },
+   "problem": "hutra means permitted (היתר), the opposite of forbidden.",
+   "fix": "tumah hutra (permitted)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "- R. Yosei. R. Meir: only third and seventh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דברי רבי מאיר"
+   },
+   "problem": "The baraita says R. Meir: all seven days; R. Yosei: only third and seventh. The names are exchanged.",
+   "fix": "all seven days - R. Meir. R. Yosei: only third and seventh"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei: sprinkle every day (both priests). R. Meir: third and seventh only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דברי רבי מאיר"
+   },
+   "problem": "R. Meir sprinkles all seven days, R. Yosei only third and seventh.",
+   "fix": "swap the names"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei (all seven, both; compares sprinkling to immersion), R. Meir (third and seventh, both; does not compare)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רבי מאיר סבר מקשינן הזאה"
+   },
+   "problem": "Both the days and the comparison are attributed to the wrong sage: R. Meir all seven and compares; R. Yosei third and seventh and does not compare.",
+   "fix": "swap the names"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei (all seven, both), R. Meir (third and seventh, both)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דברי רבי מאיר"
+   },
+   "problem": "Names exchanged: R. Meir is all seven, R. Yosei third and seventh.",
+   "fix": "swap the names"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei compares",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רבי מאיר סבר מקשינן הזאה"
+   },
+   "problem": "R. Meir equates sprinkling with immersion (מקשינן) and R. Yosei does not.",
+   "fix": "R. Meir compares, R. Yosei does not"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei: yes. R. Meir: no. R. Meir can say yes to (1) and no to (2).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רבי מאיר סבר מקשינן הזאה"
+   },
+   "problem": "Reversed: R. Meir compares (yes), R. Yosei does not; it is R. Yosei who says yes to (1) and no to (2).",
+   "fix": "R. Meir: yes. R. Yosei: no. R. Yosei can say yes to (1) and no to (2)."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "Perhaps R. Yosei holds tumah is dechuya in the public setting and R. Meir holds it is hutra.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "טומאה דחויה היא"
+   },
+   "problem": "R. Meir holds dechuya, R. Yosei hutra.",
+   "fix": "Perhaps R. Meir holds dechuya and R. Yosei hutra"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi attribution",
+   "quote": "Rashi explains R. Yosei: since it is only overridden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "והזאה בזמנה וכל יומא"
+   },
+   "problem": "Rashi 2-6 explains R. Meir's reason (דרבי מאיר סבר דחויה היא), not R. Yosei's.",
+   "fix": "Rashi explains R. Meir"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "Proposal: R. Yosei holds tumah is dechuya in the public setting, R. Meir that it is hutra.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רבי יוסי היתר היא בציבור"
+   },
+   "problem": "R. Meir holds dechuya, R. Yosei hutra.",
+   "fix": "swap the names"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei holds dchuya and R. Meir holds hutrah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "טומאה דחויה היא"
+   },
+   "problem": "Names exchanged: Gemara proposed R. Meir dechuya, R. Yosei hutra.",
+   "fix": "R. Meir holds dechuya and R. Yosei holds hutra"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "if R. Meir held hutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אי סבר רבי יוסי היתר"
+   },
+   "problem": "The Gemara's objection is: if R. Yosei held hutra, why sprinkle at all. It is R. Yosei, not R. Meir.",
+   "fix": "if R. Yosei held hutra"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Meir held tumah is hutra in the public setting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אי סבר רבי יוסי היתר"
+   },
+   "problem": "It is R. Yosei who is said to hold hutra.",
+   "fix": "If R. Yosei held tumah is hutra"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "because R. Meir still requires sprinkling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אי סבר רבי יוסי היתר"
+   },
+   "problem": "It is R. Yosei's sprinkling that shows he cannot hold hutra.",
+   "fix": "because R. Yosei still requires sprinkling"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Yosei says it is, R. Meir says it is not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר\"מ סבר אמרינן טבילה בזמנה"
+   },
+   "problem": "R. Meir holds we say immersion at its time is a mitzva, R. Yosei holds we do not (in this proposal).",
+   "fix": "R. Meir says it is, R. Yosei says it is not"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "Second proposal: R. Yosei holds immersion at its time is a mitzva, R. Meir does not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר\"מ סבר אמרינן טבילה בזמנה"
+   },
+   "problem": "Names exchanged.",
+   "fix": "R. Meir holds it is a mitzva, R. Yosei does not"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir says he goes down and immerses normally",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יוסי אומר יורד"
+   },
+   "problem": "In the baraita it is R. Yosei who says he goes down and immerses in his usual way.",
+   "fix": "R. Yosei says he goes down and immerses normally"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "the first tanna holds it is not, R. Meir holds it is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סבר אמרינן טבילה בזמנה מצוה"
+   },
+   "problem": "The Gemara says the first tanna holds it is not and R. Yosei holds it is.",
+   "fix": "R. Yosei holds it is"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir holds immersion at its time is a mitzva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סבר אמרינן טבילה בזמנה מצוה"
+   },
+   "problem": "The baraita and the Gemara's conclusion establish R. Yosei, not R. Meir (the step's own source note says R. Yosei).",
+   "fix": "R. Yosei holds immersion at its time is a mitzva"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Meir holding that it is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סבר אמרינן טבילה בזמנה מצוה"
+   },
+   "problem": "It is R. Yosei who is established as holding it is a mitzva.",
+   "fix": "R. Yosei holding that it is"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Meir holds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סבר אמרינן טבילה בזמנה מצוה"
+   },
+   "problem": "The baraita shows R. Yosei holds immersion at its time is a mitzva, not R. Meir.",
+   "fix": "R. Yosei"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Meir lets him go down and immerse normally",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יוסי אומר יורד"
+   },
+   "problem": "It is R. Yosei who says this in the baraita.",
+   "fix": "R. Yosei lets him"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, Rashi misattributed",
+   "quote": "R. Meir fears he may not find a reed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "סבר מצוה הלכך דלמא"
+   },
+   "problem": "Rashi 28 says R. Yosei holds it is a mitzva and therefore he may not find a reed.",
+   "fix": "R. Yosei fears"
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 sages exchanged",
+   "quote": "R. Meir holds that 'tevila bizmana' is not a mitzva.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "סבר אמרינן טבילה בזמנה מצוה"
+   },
+   "problem": "The misconception and correction name R. Meir where the Gemara's step concerns R. Yosei (proposal: R. Yosei does not hold; baraita shows he does).",
+   "fix": "R. Yosei holds that ... is not a mitzva; correction: R. Yosei holds it is a mitzva"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "every day we sprinkle upon him, for perhaps today",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דיוה\"כ ופרה"
+   },
+   "problem": "English does not translate Rashi 1 (it belongs to the comment 'כל יומא מזינן עליה שמא היום', Rashi 16).",
+   "fix": "'One and the other alike' - of Yom Kippur and of the para. 'Third and seventh' - of his separation. 'The priest"
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "'One and the other alike' - of Yom Kippur and of the para.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "כל יומא מזינן עליה"
+   },
+   "problem": "English belongs to Rashi 1; Rashi 16 says every day we sprinkle upon him, perhaps today.",
+   "fix": "every day we sprinkle upon him lest today"
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "on the seventh day, and wash his garments and bathe' - this comes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לספוקי שמא היום יום שלישי"
+   },
+   "problem": "English belongs to Rashi 12; Rashi 4 speaks of doubt whether today is the third day of his impurity.",
+   "fix": "reason to suspect that perhaps today is the third day of his impurity: during the first three and during the three"
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "reason to suspect that perhaps today is the third day of his impurity: during the first three and during the three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ביום השביעי וכבס בגדיו"
+   },
+   "problem": "English belongs to Rashi 4; Rashi 12 quotes 'on the seventh day, and wash his garments and bathe'.",
+   "fix": "on the seventh day, and wash his garments and bathe' - this comes"
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 polarity reversed",
+   "quote": "lenient about it only as a mere elevated standard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מחמרי בה אלא למעלה"
+   },
+   "problem": "מחמרי means stringent: 'we are stringent only as a mere elevated standard'.",
+   "fix": "stringent about it only as a mere elevated standard"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English segments only skimmed against Hebrew; no discrepancy found",
+  "relatedSugyot id 6a-s02 content not checkable from packet"
+ ]
+}

@@ -1,0 +1,38 @@
+mc1-8a-l5
+
+Checker output (final run):
+PROBLEM: yoma-008a-s01 relatedSugyot[1].reason: ledger records a defect (S3: the reason describes the hazaah topic on lines 14 and following, which stand outside this topic's range 1-13, so no line of this topic supports it (cross-reference only).); it needs a repair, or a lead ruling of S3 or NONE with its reason
+(the same line is printed a second time)
+ledger check: FAIL
+
+The only remaining problem is the one defect I recorded. Every quote, Rashi placement, source link and line range passed the program check.
+
+Summary:
+1. Entries filled: 178 (172 SEMANTIC with claims, the METADATA ones with specific notes), covering both topics, plus the glossary and summary entries under `dafLevel.`.
+2. Claims quoted: 346. Each has copied Hebrew checked by the program.
+3. Defects recorded: S1 0, S2 0, S3 1.
+4. The S3 is `yoma-008a-s01 relatedSugyot[1].reason` ("The same daf continues with a new tannaitic dispute about hazaah"). It can only rest on lines 14 and following, outside topic 1's range of 1-13. I quoted line 14 as the Hebrew that shows it. The checker still wants a lead ruling of S3 or NONE with a reason, and I wrote no ruling.
+5. Checker result: FAIL, because of that one S3 only.
+
+Other things I set:
+- Topic 1 `continuity` is now filled: continues from 7b, with a justification that 7b lines 16-18 end at ומה. Previous-amud quotes (`src` "p") are used only in `argumentFlow[step-01].speaker`, `prerequisiteKnowledge[0]` and `prerequisiteKnowledge[2]`, and each is marked `previousAmudContext`. `relatedSugyot[0].reason` is marked the same way.
+- `dafEndState`: topic 1 is COMPLETE. Topic 2 is MID_SENTENCE (line 40 ends אלא, line 41 is the catchword שזה).
+- `staleContentSweep`: every category is `found: false`, each with a note that names what I looked at.
+- `importsNextDafConclusion` is false everywhere. Topic 2 only says the baraita is cut off, which P1 allows.
+
+Rashi, source links and line ranges:
+- Rashi 1-35 each sit under the Gemara line that carries their opening words. Rashi 35 (שזה) is the catchword under line 41.
+- Rashi 11 and 18 read "and he shall purify him", which is correct.
+- All 25 `sourceRefs` lines hold the quoted words. Two refs name the line where a phrase begins and the phrase ends on the next line: step-06 of topic 1 (ראוי למצח, lines 9-10) and step-08 of topic 2 (לעולם לא מקיש, lines 38-39). I count both as S3 or below (P2) and logged neither.
+- Both line ranges (1-13 and 14-41) fit their segments.
+
+What I did not check:
+- The Hebrew letters against a printed Vilna or Sefaria.
+- The Sefaria English shown and the layout. I read the English only for same-screen agreement and saw no disagreement.
+- The content of 6a and 8b, so `relatedSugyot` for topic 2 is checked only against Rashi 1 (לפרישתו) and lines 39-41.
+- Rashi's own scholarship, and halachic correctness beyond what the page states.
+- Whether any other reviewer or ledger agrees.
+
+File: /tmp/rev/mc1-8a-l5/ledger.json
+
+mc1-8a-l5: FAIL

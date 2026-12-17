@@ -1,0 +1,29 @@
+I reviewed Yoma 8a and found 12 problems: 6 at S1, 4 at S2 and 2 at S3. The findings are in /tmp/rev/mc1-8a-c3/findings.json, and the selfcheck prints "OK: form checks pass".
+
+**S1 (6)**
+- **F1, topic 2:** R. Meir and R. Yosei are swapped all through the topic: the summaries, the learning fields, steps 1 to 6, the visuals, two quiz answers and two misconception corrections. The Hebrew (lines 15-18, 21-23, 27-28, 31-36) has R. Meir for all seven days, dechuya, and comparing sprinkling to immersion. It has R. Yosei for third and seventh only, hutra, and immersing as usual in the baraita about the Name. The page summary and the source-link notes have the names right.
+- **F3, topic 2 `prerequisiteKnowledge[0]`:** it glosses "tumah hutra" as "forbidden". It means permitted (היתר).
+- **F4, topic 1 `argumentFlow[6].speaker`:** it names Rabbah bar Rav Huna. The question on line 11 is the Gemara's own.
+- **F8, Rashi 7:** the English says "forbidden (hetter)" for היתר, which means permitted.
+- **F9, Rashi 3 and 23:** their English is swapped.
+- **F10, Rashi 13 and 29:** their English is swapped.
+
+**S2 (4)**
+- **F2, topic 2 `finalRuling`:** it is filled with "The halacha follows this conclusion". The page gives no ruling, and the topic's own resolution says none is stated (P3).
+- **F5, topic 1 takeaway:** it adds "This became the accepted practice in later generations."
+- **F6, topic 1 `whats`:** it calls the expounded words "the words of the Mishnah". They are Torah verses (כתיב).
+- **F7, topic 1 `learningBlocker`:** it says "three tanaim" where only two are discussed. I filed this lower in doubt.
+
+**S3 (2)**
+- **F11 and F12:** two source links on shared lines name the segment that starts later on the line, for "excluding a broken tzitz" (line 11) and "מעלה בעלמא" (line 39). This falls under P2.
+
+**Brief step 4 (verse grammar):** the Rashi lines that quote verses translate them correctly.
+- Rashi 11 and 18 render וחטאו (Numbers 19:19) as "and he shall purify him". The pure man purifies the impure man, which is right.
+- Rashi 12 renders the impure man washing his garments and bathing correctly.
+- Rashi 21 and 22 render ואבדתם את שמם and לא תעשון כן (Deuteronomy 12) with the right subject and object.
+
+Every Rashi line is shown under the Gemara segment it explains. Rashi 35 is the catchword, and its English follows P1.
+
+**Not checked:** the content of the 6a, 7b and 8b topics behind the related-topic reasons, beyond the context lines. I also did not check the Hebrew letters against a printed Vilna. The Sefaria segment English was read for meaning only, and I found no error in it.
+
+Review id: mc1-8a-c3. Findings: S1 6, S2 4, S3 2.

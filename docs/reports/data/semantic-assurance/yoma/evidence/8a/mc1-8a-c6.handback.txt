@@ -1,0 +1,22 @@
+I reviewed Yoma 8a and wrote 12 findings to /tmp/rev/mc1-8a-c6/findings.json. The self-check passes with no form problems.
+
+**Rashi helper English (5 findings, all S1)**
+- **F8, Rashi 8:** the Hebrew דלא מחמרי בה means "we are not stringent about it". The English says "lenient", which reverses it.
+- **F9, F10 (Rashi 1 and 22):** these two lines carry each other's English.
+- **F11, F12 (Rashi 6 and 21):** these two lines also carry each other's English.
+- Rashi 11 correctly gives וחטאו as "and he shall purify him". No other line has a wrong-actor problem.
+
+**Topic 1 write-up (5 findings)**
+- **F1, S1, wrong speaker:** argumentFlow step 7 names Rabbah bar Rav Huna. The question on lines 11-12 belongs to the Gemara; his statement ended on line 4.
+- **F2, S2:** the takeaway adds a general rule ("a doubt is always treated stringently"). Nothing on the page says this.
+- **F3, S2:** the ahaMoment adds a claim about later practice that the page does not make.
+- **F4, S2 under P3:** finalRuling presents a derived conclusion as the halacha. The topic is purely analytical, so the field should be empty.
+- **F5, S2 (marked doubt):** the learningBlocker speaks of "three tanaim". This topic has only two, R. Yehuda and R. Shimon.
+
+**Topic 2 write-up (2 findings)**
+- **F6, S1, reversed meaning:** misconceptions[0].correction says the Gemara "accepts" the dechuya/hutra explanation. The Gemara rejects it on lines 23-26.
+- **F7, S2, wrong layer:** coreMove says the Gemara states the four-day-gap explanation. That explanation comes from Rashi 30-34, not the Gemara.
+
+Line ranges, source links and the Gemara English segments raised no findings. Two things were not checked: what the linked 6a, 7b and 8b topics contain, and the conceptRefs slugs. The packet holds neither.
+
+Review id mc1-8a-c6. Findings: S1 7, S2 5, S3 0.

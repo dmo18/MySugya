@@ -1,0 +1,24 @@
+Ledger audit of Yoma 8a (clean packet) is done. Review id: mc1-8a-l2.
+
+**Summary**
+- Entries filled: 178 in /tmp/rev/mc1-8a-l2/ledger.json. That is 88 in topic yoma-008a-s01 and 90 in yoma-008a-s02. 27 of them are METADATA entries, each with a specific one-sentence note.
+- Claims quoted: every SEMANTIC entry carries one or more claims, each with Hebrew copied from the page. The sources are Gemara lines, Rashi entries, and previous-amud 7b lines for the speaker, background and related-topic items. The 7b quotes are marked `previousAmudContext`. The checker accepted all of them.
+- Continuity: I added a declaration to s01 (continues from 7b, lines 1 to 18, with a justification). It covers the Rabbah bar Rav Huna speaker, the background item and the related-topic reason.
+- End states: s01 is COMPLETE and s02 is MID_SENTENCE. The amud ends at line 41 on the catchword "שזה".
+- Stale-content sweep: all 16 categories are filled for both topics with notes naming what I checked. None were found.
+- Defects recorded: one, S3, none S1 or S2. It is on s01 `relatedSugyot[1].reason`: "The same daf continues with a new tannaitic dispute about hazaah". The statement is accurate. The Hebrew that shows it is line 14, which is outside s01's range of 1 to 13. The quote is on line 14, and the checker's own error for it was "Gemara lines 14-14 are outside the topic's range 1-13". No leadRuling was written.
+- Checker result: FAIL, with the defect above as the only open item.
+
+**Last checker output** (`ledger-check --daf 8a`):
+```
+PROBLEM: yoma-008a-s01 relatedSugyot[1].reason: ledger records a defect (S3: the reason is about the next topic (line 14 opens a baraita on sprinkling); the Hebrew that shows it stands on line 14, outside this topic range 1-13, so the claim cannot be quoted inside the topic rules (the statement itself is accurate)); it needs a repair, or a lead ruling of S3 or NONE with its reason
+ledger check: FAIL
+```
+The same problem line was printed twice.
+
+**Observations for the lead (not defects)**
+- s02 `relatedSugyot[1].reason` says another sugya (6a) is about the High Priest's separation. I could only quote Rashi entry 1 ("שלישי ושביעי לפרישתו"), which is on this page. The content of 6a is outside the packet and I did not verify it. The sweep note says so.
+- s01 step-01 `sourceRefs[0].note` says "begun at the end of 7b". I quoted line 1 ("ומה ציץ שאין בו אלא אזכרה אחת", "על אחת כמה וכמה") for it. The step-01 speaker (Rabbah bar Rav Huna) rests on 7b lines 16 to 17, as the brief allows.
+- I read all 35 Rashi English lines against the Hebrew. I found nothing wrong, including entry 11, "and he shall purify him". Rashi entry 35 is the catchword; the English says only that it is the first word of Rashi on the next amud.
+- I found no problems in the Sefaria English or the Hebrew layout.
+- I did not check the claim text and note lengths against the checker's stock-answer rule beyond the checker's own pass.
