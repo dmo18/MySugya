@@ -2,30 +2,17 @@
   "schemaVersion": "1.0",
   "type": "semantic-daf-repair",
   "module": "yoma",
-  "daf": "11b",
+  "daf": "12a",
   "sugyaIds": [
-    "yoma-011b-s01",
-    "yoma-011b-s02",
-    "yoma-011b-s03",
-    "yoma-011b-s04"
+    "yoma-012a-s01",
+    "yoma-012a-s02"
   ],
-  "firstReviewId": "mc1-11b-d1",
+  "firstReviewId": "mc1-12a-d1",
   "policy": {
     "sourceFirst": true,
     "independentSecondPassRequired": true,
-    "rawSourceImmutable": "Hebrew and English letter for letter; segment placement only (segmentPlacement)",
-    "rashiTranslationsImmutable": "except linkedGemaraLineIds that follow a declared line id rename",
+    "rawSourceImmutable": true,
+    "rashiTranslationsImmutable": true,
     "certificationRegistryRequired": true
-  },
-  "segmentPlacement": {
-    "authorization": "ownerApprovedSegmentPlacement",
-    "approval": "Owner approved on a decision card on 2026-12-16 23:42 UTC (Approve all three): the catchword row at 11b printed line 42, the catchword row at 15b printed line 31, and relabelling 11b segment l41b to printed line 42. The printed lines agree with the stored printed line list.",
-    "changes": [
-      "The page-end catchword segment (vehaa) is renumbered from printed line 41 to line 42, where the print sets it under the last line; the segment before it keeps line 41"
-    ],
-    "lineIdRenames": {
-      "yoma-011b-l41a": "yoma-011b-l41",
-      "yoma-011b-l41b": "yoma-011b-l42"
-    }
   }
 }
