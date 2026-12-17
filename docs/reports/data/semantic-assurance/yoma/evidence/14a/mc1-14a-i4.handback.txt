@@ -1,0 +1,26 @@
+Adjudicator ids mc1-14a-i4 and mc1-14b-i4. I read each finding against the whole field in its version's packet and in packet-final.json. I also read the Hebrew segments and Rashi, and the standard. The rulings are in /tmp/adj7/14a/rulings.json and /tmp/adj7/14b/rulings.json.
+
+14a (19 findings, all CONFIRMED)
+- I raised five of the d1 findings from S3 to S2.
+  - F10: the Parhedrin sequestration is credited to a mishna that does not say it.
+  - F21: the added reason "to guard against future impurity".
+  - F23: the added reason "public duty overrides".
+  - F24: the added purity purpose in the hint.
+  - F25: the summary names the backup wife as the onen, but the Hebrew "מי חיילא עליה אנינות" is about the Kohen Gadol.
+- I raised three of the d2 findings from S3 to S2.
+  - F24: the link note says "other six days", but the mishna says "ושאר כל הימים".
+  - F25: "throughout rabbinic literature", a claim beyond the page.
+  - F26: one side of the Rabbanan/R. Akiva dispute shown as settled, with an added "kohen".
+- The other 11 findings are S3. They cover the shared-line and non-segment link ids (P2), wording, a missing source link and the unnamed finalRuling (P3).
+- None of the eight S2 errors is on the final page, so each ruling has stillOnFinalPage false.
+
+14b (12 findings, all CONFIRMED)
+- d1 F6 is raised to S2. Rashi 37 English says a tanna "authored the order of Tamid", but the Hebrew asks who is the tanna of this tractate, which disagrees with Tamid.
+- d1 F17 is raised to S2. The glossary credits the Tosefta with positions that match Yoma's order, and the page does not show that.
+- d2 F25 is raised to S2. The glossary says "authorship of tractate Yoma", while sugyot[1] says man tana is not about composing a tractate.
+- The other nine are S3: the line range under P11, an omitted step, a link note on a catchword, summary wording, "re-lighting", the hint not being a question, and a loose takeaway type.
+- None of the three S2 errors is on the final page, so each has stillOnFinalPage false.
+- The final page's sugyot[1] still says man tana is not about composing a tractate, which I think conflicts with Rashi 37. Nothing is filed for that wording. Someone should check it.
+
+mc1-14a-i4: CONFIRMED S2 x8, CONFIRMED S3 x11, REJECTED x0
+mc1-14b-i4: CONFIRMED S2 x3, CONFIRMED S3 x9, REJECTED x0

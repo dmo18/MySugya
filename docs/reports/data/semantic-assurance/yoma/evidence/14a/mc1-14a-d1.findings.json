@@ -1,0 +1,307 @@
+{
+  "reviewId": "mc1-14a-d1",
+  "daf": "14a",
+  "pageReading": "Lines 1-12 (Gemara, continuing 13b): Rava finishes his reading of R. Yehuda's 'kol hayom': the onen High Priest does not serve the whole day, a decree lest he eat (l.1). Rav Adda bar Ahava challenges Rava (l.2-6) from the Mishnah where R. Yehuda prepares another wife lest his wife die, and if she dies he serves with no decree lest he eat. Rava answers (l.6-10): on Yom Kippur nobody eats so he will not come to eat; here everyone eats. The Gemara asks (l.10-11) whether aninut even falls on HIM in such a case, since she is divorced (provisional get), and answers (l.11-12): even if aninut does not apply, is he not troubled? Rashi 1-13: kol hayom = until night; decree lest he eat; R. Yehuda per Zevachim 99b; mi la mitrid = kodshim require joy (Num 18, Chullin 132b). Lines 12-17 Mishnah: all seven days he throws the blood, burns incense, tends the lamps, offers head and leg; other days, if he wishes to offer he offers, since the KG offers a portion first and takes a portion first. Rashi 14-29: to grow accustomed; meitiv = clearing ash; the mishmar cannot stop him; choice portion. Lines 17-47 Gemara: who is the tanna? Rav Chisda: not R. Akiva, who says a pure person on whom sprinkling fell becomes impure; how then could the KG serve (Rashi 30-31: they sprinkle on him all seven days). Baraita (l.20-24): 'vehiza hatahor al hatamei' - on the impure pure, on the pure impure, words of R. Akiva; Sages: said only of things susceptible to impurity. Mishnah cited (l.24-27): intended animal, sprinkled on person - if water remains on the hyssop he repeats; intended person, sprinkled on animal - he does not repeat. R. Akiva's reason (l.28-30): Torah could have written 'alav', so 'al hatamei' teaches pure becomes impure. Rabbis (l.30-33): that phrase is for things susceptible; here it is a kal vachomer (if it purifies the impure, all the more the pure). R. Akiva (l.33-34): that is what Shlomo said 'amarti echkama'. Rabbis (l.35-36): that verse refers to sprinkler and sprinkled-upon pure, toucher impure. Challenge (l.36-39): 'mazeh' must wash clothes; mazeh = noge'a? no - both are written, and mazeh requires washing clothes while noge'a does not. Rather mazeh = nosei (l.39-41); written mazeh to teach a shiur hazaa is needed. That fits the view that sprinkling needs a shiur; even for the view that it does not, that is on the man's back, but in the vessel a shiur is needed, as the mishna: how much must be in it - enough to dip the tops (l.41-47, cut off at the page end, catchword 'rashei'). Rashi 50-57: R. Akiva's verse still calls the sprinkler pure after sprinkling; dispute in Zevachim 80a; any amount purifies on the body; in a vessel enough to dip the hyssop stem tops.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.oneLine", "sugyot[0].display.whats", "sugyot[0].learning.coreTension", "sugyot[0].learning.coreMove", "sugyot[0].misconceptions[0].correction", "sugyot[0].quizSeeds[0].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "Rav Adda bar Ahava",
+      "hebrew": {"src": "g", "lines": [2], "quote": "רב אדא בר אהבה לרבא"},
+      "problem": "Rava is the one who reads 'kol hayom' as a decree lest he eat and who answers with the Yom Kippur distinction; Rav Adda bar Ahava is the challenger who cites the backup-wife mishna. The topic has the two exchanged throughout (oneLine, whats, coreTension, coreMove, misconception correction, quiz question).",
+      "fix": "Rava resolves the challenge: 'kol hayom' bars the onen KG ... Rav Adda bar Ahava then challenges from R. Yehuda's backup-wife ruling; Rava distinguishes the contexts. Quiz: 'According to Rava, ...'. Correction: 'Rava's revised reading ...'."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker", "sugyot[0].argumentFlow[0].label", "sugyot[0].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Adda bar Ahava",
+      "hebrew": {"src": "g", "lines": [6], "quote": "אמר ליה הכי"},
+      "problem": "Step-01 (line 1, the end of Rava's statement from 13b) and step-03 (the answer 'hakhi hashta', lines 6-10, said to Rav Adda) are Rava's, not Rav Adda bar Ahava's. The step's own source note says 'Rava's revised reading'.",
+      "fix": "speaker: Rava (both steps); label: 'Rava: kol hayom = decree lest he eat'"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rava",
+      "hebrew": {"src": "g", "lines": [2], "quote": "רב אדא בר אהבה לרבא"},
+      "problem": "The objection from the backup-wife mishna is raised by Rav Adda bar Ahava to Rava; the step's own label says 'Rav Adda'.",
+      "fix": "Rav Adda bar Ahava"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].text"],
+      "severity": "S1",
+      "rule": "S1 wrong direction",
+      "quote": "is she even considered an onen if her 'husband' dies?",
+      "hebrew": {"src": "g", "lines": [10, 11], "quote": "מי חיילא עליה אנינות והא מיגרשא"},
+      "problem": "The Gemara asks whether aninut falls on HIM (the High Priest) when the divorced wife dies ('alei'), not whether she is an onen when her husband dies.",
+      "fix": "The backup wife was conditionally divorced - does aninut even fall on the KG if she dies? And even if not, he is still troubled (itroda), which disqualifies him."
+    },
+    {
+      "id": "F5",
+      "layer": "sourceRef",
+      "paths": ["sugyot[0].argumentFlow[3].sourceRefs[0]"],
+      "severity": "S3",
+      "rule": "P2 source link on a shared line",
+      "quote": "yoma-014a-l12",
+      "problem": "The step's words (the aninut question and 'itrodei mi la mitrid') are in segment yoma-014a-l10 (lines 10-12); the link names the Mishnah segment that begins later on line 12.",
+      "fix": "lineId yoma-014a-l10, vilnaLine 10 (or 12 with lineId yoma-014a-l10)"
+    },
+    {
+      "id": "F6",
+      "layer": "sourceRef",
+      "paths": ["sugyot[0].quizSeeds[1].sourceRefs[0]", "sugyot[1].quizSeeds[1].sourceRefs[0]", "sugyot[2].quizSeeds[0].sourceRefs[0]"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P2 (tooling)",
+      "quote": "yoma-014a-l07",
+      "problem": "These links name segment ids that do not exist in the packet (yoma-014a-l07, yoma-014a-l15, yoma-014a-l21); the Vilna lines are right, but the segments are yoma-014a-l01, yoma-014a-l12 and yoma-014a-l20.",
+      "fix": "yoma-014a-l01 (line 7), yoma-014a-l12 (line 15), yoma-014a-l20 (line 21)"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "On regular days: the onen KG does not serve as a rabbinic decree (lest he eat)",
+      "hebrew": {"src": "g", "lines": [1], "quote": "לומר שאינו עובד כל היום"},
+      "problem": "The topic only explains R. Yehuda's view (one side of the 13b baraita dispute) through Rava's reading and analyzes it; no ruling is stated in so many words as the halakha. Presented as a bottom line it turns one side of a dispute and Rava's interpretation into a ruling.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [13], "quote": "שבעת הימים הוא זורק את הדם"},
+      "problem": "Nothing on the page speaks of later generations or accepted practice; the Mishnah simply states what the KG does during the seven days.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [18], "quote": "אמר רב חסדא דלא כרבי עקיבא"},
+      "problem": "The page records a dispute between R. Akiva and the Sages and Rav Chisda's identification of the mishna's author; it says nothing about later accepted practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].display.oneLine", "sugyot[1].argumentFlow[0].text", "sugyot[1].visualizableElements[1].item"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S2/S3 claim resting on another amud, credited to this mishna",
+      "quote": "Parhedrin",
+      "problem": "This mishna does not mention sequestration or the Parhedrin chamber; it only says 'all seven days he throws the blood...'. The Parhedrin is from the tractate's opening mishna on another amud, but the write-up says 'The mishna: seven days before Yom Kippur the KG is sequestered in the Parhedrin chamber'.",
+      "fix": "During the seven days of his sequestration (stated earlier in the tractate), the mishna says he performs..."
+    },
+    {
+      "id": "F11",
+      "layer": "sourceRef",
+      "paths": ["sugyot[1].quizSeeds[1].sourceRefs[0].note"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "The mishna's ruling on the other six days",
+      "hebrew": {"src": "g", "lines": [15], "quote": "ושאר כל הימים אם"},
+      "problem": "The mishna's 'she'ar kol hayamim' means all the other days of the year (as the quiz answer itself says), not 'six days'.",
+      "fix": "The mishna's ruling on all the other days of the year"
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.coreTension", "sugyot[2].quizSeeds[0].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong content of a sage's statement",
+      "quote": "handle",
+      "hebrew": {"src": "g", "lines": [19, 20], "quote": "טהור שנפלה עליו הזאה טמאתו"},
+      "problem": "R. Akiva says a pure person upon whom the sprinkling FELL becomes impure (on the pure, impure), not a pure person who handles the water. Handling/touching making one impure is the Sages' reading (lines 35-36). The write-up credits R. Akiva with the Sages' rule and misstates his problem for the mishna.",
+      "fix": "renders a pure person on whom it is sprinkled impure"
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "R. Akiva",
+      "hebrew": {"src": "g", "lines": [22, 23], "quote": "וחכמים אומרים אין הדברים"},
+      "problem": "This step states the Sages' limitation (things susceptible to impurity); its own label says 'Chakhamim'. R. Akiva holds the opposite.",
+      "fix": "Chakhamim (the Sages)"
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term",
+      "quote": "it doesn't imply the reverse effect on the impure",
+      "hebrew": {"src": "g", "lines": [22], "quote": "ועל הטהור טמא"},
+      "problem": "The reverse effect that the Sages deny is the impurifying of the PURE person ('al hatahor tamei'); on the impure the water purifies according to all.",
+      "fix": "it doesn't imply the reverse effect on the pure"
+    },
+    {
+      "id": "F15",
+      "layer": "writeup",
+      "paths": ["sugyot[2].visualizableElements[2].item"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "the Mishnah driving R. Akiva's paradoxical ruling",
+      "hebrew": {"src": "g", "lines": [21], "quote": "והזה הטהור על הטמא"},
+      "problem": "Numbers 19:19 is a Torah verse, quoted in a baraita; it is not a Mishnah.",
+      "fix": "the verse driving R. Akiva's paradoxical ruling"
+    },
+    {
+      "id": "F16",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The seven-day sequestration mishna follows the view of the Chakhamim (not R. Akiva).",
+      "hebrew": {"src": "g", "lines": [18], "quote": "דלא כרבי עקיבא"},
+      "problem": "The topic is an analytical authorship and derivation discussion; Rav Chisda says only that the mishna is not R. Akiva. No halakhic ruling is stated, and 'follows the Chakhamim' and 'irresolvable conflict' are the write-up's own derivation.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F17",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "upon the impure, it becomes pure; and if he sprinkled upon",
+      "hebrew": {"src": "r", "lines": [2, 33], "quote": "גזירה שמא יאכל"},
+      "problem": "The helper English of entries 2 and 33 is swapped. Entry 2 says 'chalavim ve-eimurim yaktir: gezeira shema yokhal. kol hayom asur ba-akhilat'; entry 33 says 'al hatamei naaseh tahor ve-im hiza al'.",
+      "fix": "rashi[2].en: 'fats and limbs, he may burn them. 'a decree lest he eat' - all day it is forbidden to eat'; rashi[33].en: 'upon the impure, it becomes pure; and if he sprinkled upon'"
+    },
+    {
+      "id": "F18",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "from the extra 'upon the pure,'",
+      "hebrew": {"src": "r", "lines": [35], "quote": "מעל הטמא יתירא"},
+      "problem": "Rashi says R. Akiva derives it from the extra 'upon the IMPURE' (al hatamei), as line 28-29 of the Gemara shows.",
+      "fix": "from the extra 'upon the impure,' as explained further on."
+    },
+    {
+      "id": "F19",
+      "layer": "rashiEn",
+      "paths": ["rashi[52].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "the verse calls him impure",
+      "hebrew": {"src": "r", "lines": [52], "quote": "שהזה קראו טהור"},
+      "problem": "Rashi: even after he sprinkled, the verse calls him PURE ('karo tahor'), which is why the sprinkler is pure.",
+      "fix": "he sprinkled, the verse calls him pure."
+    },
+    {
+      "id": "F20",
+      "layer": "sourceRef",
+      "paths": ["sugyot[2].argumentFlow[5].sourceRefs[1]"],
+      "severity": "S3",
+      "rule": "P2 source link on a shared line",
+      "quote": "Deriving the shiur requirement from 'mazeh'",
+      "problem": "The derivation 'ha ka mashma lan de-baeinan shiur haza'a' stands on line 41 in segment yoma-014a-l39; the link names yoma-014a-l41, which begins later on that line.",
+      "fix": "lineId yoma-014a-l39, vilnaLine 41"
+    },
+    {
+      "id": "F21",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreTension", "sugyot[2].argumentFlow[0].text"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S2/S3 added reason",
+      "quote": "to guard against future impurity",
+      "problem": "Sprinkling cannot guard against future impurity; Rashi 31 says only that they sprinkle on him all seven days, and the English shown explains it as covering a possible past corpse impurity. The write-up's reason is unsupported and inaccurate.",
+      "fix": "in case he had contracted corpse impurity"
+    },
+    {
+      "id": "F22",
+      "layer": "writeup",
+      "paths": ["sugyot[2].misconceptions[1].correction", "summary"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S2 disputed view presented as settled",
+      "quote": "It is a consistent rule: the water activates the appropriate transformation for whoever it contacts, impure becomes pure, pure becomes impure, accepted as a chok.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "ורבנן האי לדברים המקבלין טומאה"},
+      "problem": "That the water makes a pure person impure is R. Akiva's view only; the Sages reject it by kal vachomer, and the mishna (per Rav Chisda) is not R. Akiva. The correction and the summary ('it purifies the impure but simultaneously renders the pure impure') present R. Akiva's view as the rule.",
+      "fix": "According to R. Akiva it is a rule beyond understanding ...; the Sages hold a pure person sprinkled upon stays pure."
+    },
+    {
+      "id": "F23",
+      "layer": "writeup",
+      "paths": ["glossary[0].en"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S2/S3 added reason",
+      "quote": "public duty overrides",
+      "problem": "The page gives no 'public duty' reason; it says only that if his wife dies he serves and that the decree lest he eat does not apply on Yom Kippur because everyone fasts.",
+      "fix": "Drop '(public duty overrides)'."
+    },
+    {
+      "id": "F24",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.hint"],
+      "severity": "S3",
+      "rule": "S3 secondary purpose not on the page",
+      "quote": "a seven-day impurity requires a clean seven days to pass",
+      "problem": "This mishna and Rashi give only the purpose of getting him accustomed to the service (Rashi 15); the impurity purpose is not stated on the page.",
+      "fix": "State only the practice purpose given by Rashi, or mark the other as background."
+    },
+    {
+      "id": "F25",
+      "layer": "writeup",
+      "paths": ["summary"],
+      "severity": "S3",
+      "rule": "S3 wording",
+      "quote": "whether the provisionally-divorced backup wife is even an onen",
+      "problem": "The question is whether the KG becomes an onen over the divorced wife's death, not whether she is an onen.",
+      "fix": "whether the KG is even an onen over a provisionally-divorced wife"
+    },
+    {
+      "id": "F26",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[5].text"],
+      "severity": "S3",
+      "rule": "S3 wording",
+      "quote": "the Torah elsewhere already uses 'noge'a' explicitly",
+      "problem": "'Noge'a' is written in the same verse as 'mazeh' (vehakhtiv mazeh veha ketiv noge'a), not elsewhere.",
+      "fix": "the same verse also writes 'noge'a' explicitly"
+    },
+    {
+      "id": "F27",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[4].text"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "S3 attribution wording",
+      "quote": "The Gemara then raises a kal-vachomer AGAINST R. Akiva's own position",
+      "problem": "The kal vachomer is the Rabbis' reasoning (ורבנן ... אבל הכא קל וחומר הוא, lines 30-32), as the step's own source note says.",
+      "fix": "The Rabbanan answer with a kal-vachomer"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 58, "segmentsChecked": 12},
+  "notChecked": [
+    "Hebrew letters of segments and Rashi against a printed Vilna (outside the standard).",
+    "Sefaria English shown (segmentEn) only read for agreement with the write-up; no owner-layer finding filed.",
+    "display.hint fields are statements rather than questions in all three topics (a field-contract matter, not a semantic one); topicTags are not slugs; not reported."
+  ]
+}

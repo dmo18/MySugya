@@ -1,0 +1,539 @@
+{
+ "reviewId": "mc1-14a-d2",
+ "daf": "14a",
+ "pageReading": "Lines 1-12: continuation from 13b. Rava explains kol hayom as a rabbinic decree lest he eat; Rav Adda bar Ahava objects from R. Yehuda's own mishna (another wife is prepared lest his wife die, and if she dies he serves); Rava answers: Yom Kippur everyone fasts, a regular day everyone eats. Lines 10-12: does aninut apply when she was divorced? Not aninut, but distraction. Lines 12-17: Mishna, all seven days he sprinkles blood, burns incense, tends lamps, offers head and leg; other days if he wishes, since he offers and takes a portion first. Lines 17-47: Rav Chisda says the mishna is not like R. Akiva, who holds a pure person sprinkled upon becomes impure; baraita (R. Akiva vs Sages, only things that receive impurity); mishna on intent animal/person; R. Akiva's reason (extra al hatamei), Rabbis' kal vachomer, Solomon quote; Rabbis: sprinkler and sprinkled upon pure, toucher impure; mazeh means carrier, teaching a shiur; shiur even if not required on the body, in a vessel required; cut off at the foot (catchword raishei).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda resolves Rav Adda bar Ahava's challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "אמר ליה הכי"
+   },
+   "problem": "The answer to Rav Adda bar Ahava is given by Rava (אמר ליה), not R. Yehuda.",
+   "fix": "Rava resolves Rav Adda bar Ahava's challenge"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "אמר ליה הכי"
+   },
+   "problem": "Step 1 (kol hayom = decree lest he eat) and step 3 (YK vs regular day) are Rava's words; R. Yehuda is the Mishna's sage whom Rava explains.",
+   "fix": "speaker: Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda distinguishes the contexts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "כיון דיום הכפורים הוא"
+   },
+   "problem": "It is Rava who distinguishes Yom Kippur from a regular day.",
+   "fix": "Rava distinguishes the contexts"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda's revised reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "לומר שאינו עובד כל היום"
+   },
+   "problem": "The revised reading of kol hayom is Rava's, not R. Yehuda's.",
+   "fix": "Rava's revised reading",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says prepare a backup wife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אף אשה אחרת מתקינין לו"
+   },
+   "problem": "The backup wife is R. Yehuda's statement in the mishna (ר' יהודה אומר אף אשה אחרת מתקינין לו), not Rava's; Rava is the one challenged and he answers.",
+   "fix": "R. Yehuda says in the mishna that another wife is prepared"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava himself rules a backup wife should be prepared",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אף אשה אחרת מתקינין לו"
+   },
+   "problem": "Same misattribution: the backup wife is R. Yehuda's mishna, and it is Rava who answers Rav Adda.",
+   "fix": "R. Yehuda's mishna says a backup wife is prepared"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava's backup-wife ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' יהודה אומר אף אשה אחרת"
+   },
+   "problem": "The backup-wife rule is R. Yehuda's (mishna).",
+   "fix": "R. Yehuda's backup-wife mishna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "P9",
+   "quote": "Rava's backup-wife position",
+   "problem": "Misattribution of the backup-wife rule (R. Yehuda's mishna) in a background item.",
+   "fix": "R. Yehuda's backup-wife mishna and its connection to Yom Kippur"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact / wrong object",
+   "quote": "backup wife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "והא מיגרשא נהי דאנינות"
+   },
+   "problem": "The Gemara (lines 10-11, והא מיגרשא) asks about the wife who died after the conditional divorce, i.e. the original wife. The write-up makes the divorced one the backup wife, so a learner would think the backup wife is the one divorced and dead.",
+   "fix": "Speak of the wife who died after being conditionally divorced, not the backup wife",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "דכולי עלמא אכלי"
+   },
+   "problem": "Nothing on the page says what later generations did; the sentence is added to a topic that ends on this amud's lines.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason; two parts of screen disagree",
+   "quote": "public duty overrides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "כיון דיום הכפורים הוא"
+   },
+   "problem": "The page gives a different reason for Yom Kippur (everyone fasts, so he will not come to eat); 'public duty overrides' is an added reason that appears nowhere on the page.",
+   "fix": "Delete the parenthesis; say on Yom Kippur the decree does not apply because everyone fasts"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "from 13b",
+   "problem": "The challenge of Rav Adda bar Ahava is on 14a lines 2-6; only Rava's kol hayom explanation comes from 13b.",
+   "fix": "Rava's explanation from 13b is challenged"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[3].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-014a-l12",
+   "problem": "Lines 10-12 (the objection and answer) are in segment yoma-014a-l10; the link names the mishna segment that begins later on line 12.",
+   "fix": "lineId yoma-014a-l10"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[1].sourceRefs[0].lineId",
+    "sugyot[1].quizSeeds[1].sourceRefs[0].lineId",
+    "sugyot[2].quizSeeds[0].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-014a-l07",
+   "problem": "These lineIds (l07, l15, l21) are not segment ids; the right segments are l01, l12, l20.",
+   "fix": "Name the containing segments"
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[4].sourceRefs[1].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-014a-l41",
+   "problem": "The shiur derivation from mazeh ends on line 41 inside segment l39.",
+   "fix": "Name yoma-014a-l39 for that note"
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].quizSeeds[1]"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "sourceRefs",
+   "problem": "The chok quiz seed has no source link.",
+   "fix": "Add a link to l33 (Solomon's quote)"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "On regular days: the onen KG does not serve",
+   "problem": "Rava's explanation is not named as his; written as a bare ruling.",
+   "fix": "Name it as Rava's explanation of the decree"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ועל הטהור טמא דברי"
+   },
+   "problem": "The paradox is stated in the baraita (דתניא ... דברי ר' עקיבא) cited by the Gemara, in R. Akiva's name; Rav Chisda only says the mishna is not like R. Akiva.",
+   "fix": "speaker: Baraita (R. Akiva)",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong object of the rule",
+   "quote": "makes pure people who handle it impure ... renders a pure person who handles it impure ... impurifies the pure handler ... making pure handlers impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "טהור שנפלה עליו"
+   },
+   "problem": "R. Akiva says a pure person ON WHOM the sprinkling falls becomes impure (טהור שנפלה עליו הזאה טמאתו). The write-up says the pure person who HANDLES the water; handling/touching (נוגע) is the Rabbis' separate rule, and the KG case is about being sprinkled upon.",
+   "fix": "a pure person upon whom it is sprinkled"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling on an unresolved topic",
+   "quote": "follows the view of the Chakhamim (not R. Akiva)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "דלא כרבי עקיבא"
+   },
+   "problem": "Rav Chisda says only that the mishna is not like R. Akiva; 'follows the Sages' and 'irresolvable conflict' are the write-up's own additions, and the topic is cut off mid sentence (Abaye's answer is on the next amud).",
+   "fix": "Empty, or: Rav Chisda says the mishna is not in accordance with R. Akiva"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah driving R. Akiva's paradoxical ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "והזה הטהור על הטמא"
+   },
+   "problem": "The source is a baraita (דתניא), not a mishna, and the quoted words are not the verse.",
+   "fix": "a baraita on Numbers 19:19 driving R. Akiva's ruling"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "sequestered in the Parhedrin chamber",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שבעת הימים הוא זורק את הדם"
+   },
+   "problem": "The page names no chamber; the Parhedrin chamber is from another amud.",
+   "fix": "Leave out the chamber",
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "to protect against impurity ... time needed to clear any contracted impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שבעת הימים הוא זורק את הדם ומקטיר"
+   },
+   "problem": "The mishna lines give no purity purpose for the seven days (Rashi 15-16 says only that he becomes accustomed); the hint also says three purposes and names two.",
+   "fix": "Give only the purpose Rashi 15-16 names: becoming accustomed",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs[0].note",
+    "sugyot[1].quizSeeds[1].sourceRefs[0].note"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "other six days",
+   "problem": "The mishna says all other days of the year, not six.",
+   "fix": "the other days of the year"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "throughout rabbinic literature",
+   "problem": "Claim beyond the page (chok framing).",
+   "fix": "Trim"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "not the sprinkling kohen himself",
+   "problem": "That the toucher is impure is the Rabbis' view; a kohen holding hyssop is not on the page.",
+   "fix": "Attribute to the Rabbis"
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "and the practical difference is that the residue that is on the hyssop",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ושאר כל הימים אם רצה"
+   },
+   "problem": "The English of Rashi 22 and Rashi 41 is swapped: 22 (הערבים: ושאר כל הימים אם רצה) is shown with the English of 41 and vice versa.",
+   "fix": "22: afternoon. 'and on all the other days, if he wishes' -; 41: and the practical difference is that the residue that is on the hyssop"
+  },
+  {
+   "id": "F28",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "'As we learned: he intended,' etc. - if there is water on the hyssop",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ואין המשמר יכול לעכב"
+   },
+   "problem": "Rashi 24 (מקריב ואין המשמר יכול לעכב) carries the English of 43 (כדתנן נתכוון וכו') and vice versa.",
+   "fix": "Swap the two English lines back"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reversed",
+   "quote": "'to the sprinkler, impure'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "למזה טהור"
+   },
+   "problem": "Hebrew says למזה טהור, the sprinkler is pure.",
+   "fix": "'to the sprinkler, pure'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters against print",
+  "segment English (owner layer) not judged beyond comparison with the write-up",
+  "relatedSugyot and conceptRefs targets on other amudim"
+ ]
+}
