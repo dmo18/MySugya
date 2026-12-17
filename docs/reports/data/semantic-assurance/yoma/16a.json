@@ -1,0 +1,151 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "16a",
+ "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+ "layerFingerprints": {
+  "writeup": "40e360dbdeadf3b90772e5a6b8a2c3b8b357043075791cb77649f06fb89cfcdb",
+  "rashiEn": "6d64b97fef18cc35697f58b3ebd7896d9404161e7152fee1db2ca8ae467ce373",
+  "rashiLink": "74efc6c13f95207e4c247572a15b6be212f6438c0d5d11f15bed15da889ceccd",
+  "segmentEn": "2a4a0fb2eeb31563dada5eeae4e7c6653742b8870c001a04e333fa010338fc3c",
+  "layout": "fd2da9df3063159e86747836866369fccb9ca8d171b0cec82f3dec7ada818099",
+  "rashiHe": "3b51d30d2a4529449ad718d86c2e4407b1086337d7ca5d9fa55949b6bbbad333"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-16a-d1",
+   "contextId": "af36f5151ad98f787",
+   "role": "discovery",
+   "candidateFingerprint": "3074d61e05b09fd852a157f8985464423d2348462085ae89441e9719fd9070c3",
+   "reviewerModel": "opus",
+   "agentId": "af36f5151ad98f787",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 3,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "29dab82e32e7563bba6dd9969940fc256ac0301cf1e7e24a1b9e3543b61b9b9f",
+    "handback": "52465a7aca5f399233324f0d7a3a5b2bf6516e73ceb53995182f4c1ef871eed2",
+    "key": "6b513e7075bfcd47af584ce62da18b1cb0e6e5d3444bc649b18cb806a4104202"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-d2",
+   "contextId": "adae4253c3c80bef4",
+   "role": "discovery",
+   "candidateFingerprint": "3074d61e05b09fd852a157f8985464423d2348462085ae89441e9719fd9070c3",
+   "reviewerModel": "sonnet",
+   "agentId": "adae4253c3c80bef4",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 2,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "2a294f087972a3e0a90c74d17489641e1e5e98b9c35783c1ecc90aef9769d528",
+    "handback": "988bae0293144f6943c065111993d3415f940de317a4a74ffadab94dd34e62f7",
+    "key": "352e3ff9f72227d22f3803d4f7562b6165af31008aa8c376f548a198a02359d2"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c1",
+   "contextId": "a1b7c3ec11787c8dc",
+   "role": "confirmation",
+   "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+   "reviewerModel": "opus",
+   "agentId": "a1b7c3ec11787c8dc",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dfb2db93c74694ae9c4c05c7328ff19692182882566f16d2f5007f86e0d5b73a",
+    "handback": "15e31b3ec36407de768c96c2f39afab3cec9fc9deb5b3796ad31095147a30e30",
+    "key": "75e7db07bc2f2bbdd255e6723769157461cc3965991f21d0f44f9567192ffb4d"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c2",
+   "contextId": "abae82ee9bf0a0842",
+   "role": "confirmation",
+   "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+   "reviewerModel": "sonnet",
+   "agentId": "abae82ee9bf0a0842",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "474f5f7dbf5b437e11e4da6b363b2b5cee60df8ac3cc59c16a5f43384be88387",
+    "handback": "0a43b96322364000d97f0a9493c919c1bb0e1aae31e2f783a09f028f35136fa2",
+    "key": "c1d9a6d417e4c3c982561f647995de6143b5033aa57f67e778536104e32868e3"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l1",
+   "contextId": "ad191d916101e16ed",
+   "role": "ledger",
+   "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+   "reviewerModel": "sonnet",
+   "agentId": "ad191d916101e16ed",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+   },
+   "evidence": {
+    "ledger": "e40c562f3ce9d3cbc8293e5b1d7929fb7a6f3d5bf20feaef56d249b42386d9b1",
+    "handback": "62ce5b27d0dc1680a5e7636a98bc65836fd2f7a317ab49a5a5dd06503cc5b5ee"
+   },
+   "ledgerEntries": 154,
+   "ledgerClaims": 336,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "28ca312034f112636deab6f5adee596fa29229f230815df2335249625cb87e12",
+ "independentRulingsSha256": "f596a19d883a5d0a9b38478f60979764b587e89db896794449349fe6c570ea2b",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 7
+ },
+ "ownerLayerFlags": [
+  "yoma-016a-l29 English shown: \"for a total of twenty-two cubits\", and l31 English \"the two and a half cubits of the stair and the platform\", while Rashi 56 to 57 on the same lines gives the Sanctuary floor at twenty and a half cubits (כ' אמה וחצי) on R. Eliezer ben Yaakov's view. The two parts of the screen give different totals.",
+  "yoma-016a-l01 English shown: \"descended through tunnels\" adds tunnels; the Hebrew (בה יורדין לבית הטבילה, line 4) says only that one went down to the immersion room.",
+  "yoma-016a-l32 English shown: duplicated word \"that that\"."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English."
+ ]
+}

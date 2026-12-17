@@ -1,0 +1,12 @@
+I wrote the rulings to /tmp/adj2/16a/rulings.json.
+
+Every reviewer finding but one describes planted text that is not on the clean packet-v2. Those include the swapped Rashi English at rashi 12/49, 16/23, 41/48, 4/56, 7/18 and 26/53, the changed speakers, the finalRuling sentences, and the doubt and Rambam sentences. In each case the clean field is correct, so I ruled them REJECTED. The one exception is mc1-16a-c2 F10, which I ruled CONFIRMED S3: the clean resolution says Rav Huna's identification is "not challenged on this amud", which sits loosely against Rav Adda bar Ahava's "הא מני רבי יהודה היא". I decided it that way because the brief says to confirm on a doubt.
+
+The six ledger defects are all CONFIRMED at S3:
+- The four "Hall of the Hearth" ones (summary, step-01 label, display.whats, visualizableElements[0].item) name a hall that line 1 does not name. The hall is named only on 15b.
+- The step-05 sourceRefs[0].note link names line 30 for words that stand on line 31 (P2).
+- The s02 prerequisiteKnowledge[0] credits Rav Huna's words from line 5, outside the topic's range. It is labeled background, so S3 and not S2.
+
+No finding needed ownerLayer.
+
+mc1-16a-i2: CONFIRMED=7 REJECTED=18 SPILLOVER=0

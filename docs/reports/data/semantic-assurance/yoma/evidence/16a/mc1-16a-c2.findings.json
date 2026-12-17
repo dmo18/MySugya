@@ -1,0 +1,120 @@
+{
+ "reviewId": "mc1-16a-c2",
+ "daf": "16a",
+ "pageReading": "Lines 1-5: end of the Middot list of Hall of the Hearth chambers (SE shewbread, NE Hasmoneans hid defiled altar stones, NW descent to the immersion room); line 5-6: Rav Huna says the tanna of Middot is R. Eliezer ben Yaakov. Lines 6-20: a Middot mishna on the Women's Courtyard: 135 by 135, four chambers (SE nazirites, NE woodshed, NW lepers, SW R. Eliezer ben Yaakov says he forgot, Abba Shaul says wine and oil, House of Oils). Line 20: 'so too it is reasonable' that it is R. Eliezer ben Yaakov, for we learned all walls were high except the eastern wall (lines 20-23). Lines 23-29: entrances 20 high and 10 wide, soreg, cheil 10 cubits with 12 steps, 15 steps, 12 steps between Hall and altar, R. Eliezer ben Yaakov adds a step of a cubit and a platform with three half-cubit steps. Lines 30-32: Granted on R. Eliezer ben Yaakov the entrance is hidden; but on the Rabbis half a cubit is visible; so learn that it is R. Eliezer ben Yaakov (Gemara). Lines 32-35: Rav Adda bar Ahava: whose is this? Rabbi Yehuda's, as a baraita: the altar is centered in the middle of the courtyard, 32 cubits (catchword: ten). Left open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": ["rashi[4].en", "rashi[56].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than its Hebrew line (P7); the English of two lines is exchanged",
+   "quote": "that the eastern wall was low, so as to see over it through the gates",
+   "hebrew": {"src": "r", "lines": [4], "quote": "דסתמיה דמתניתין דמדות קיימי כוותיה"},
+   "problem": "Rashi 4 Hebrew says the unattributed mishna of Middot stands according to him and continues 'was in length'. Its English instead carries the text of Rashi 56 (the eastern wall was low, extra step). Rashi 56's English in turn is the text of Rashi 4 ('since the unattributed mishna of Middot follows his opinion. It was in length').",
+   "fix": "Rashi 4 en: 'that it is his; for the unattributed mishna of Middot follows his view. 'Was in length' - from'. Rashi 56 en: the text about the low eastern wall and the extra step, as now at Rashi 4."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[7].en", "rashi[18].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than its Hebrew line (P7); English of two lines exchanged",
+   "quote": "that were there' - throughout all the structures of the Temple Mount, they were",
+   "hebrew": {"src": "r", "lines": [7], "quote": "ונתן על האש אשר"},
+   "problem": "Rashi 7 Hebrew quotes Numbers 6 ('and he shall put it on the fire which is under the peace-offering'), but its English is the comment on 'all the walls that were there'. Rashi 18 Hebrew is the comment on 'that were there... all the buildings of the Temple Mount were', but its English is the Numbers 6 quotation.",
+   "fix": "Exchange the English of Rashi 7 and Rashi 18."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": ["rashi[26].en", "rashi[53].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than its Hebrew line (P7); English of two lines exchanged",
+   "quote": "steps' - so the floor of the Sanctuary was higher than the floor of the lower Temple Mount by nineteen and a half cubits",
+   "hebrew": {"src": "r", "lines": [26], "quote": "שכהן השורף את הפרה"},
+   "problem": "Rashi 26 Hebrew is 'the great courtyard: that the priest who burns the heifer'; its English is the comment on the twelve steps and the nineteen and a half cubits, which is the Hebrew of Rashi 53. Rashi 53 Hebrew (twelve steps, nineteen and a half cubits) carries the English of Rashi 26.",
+   "fix": "Exchange the English of Rashi 26 and Rashi 53."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[6].speaker"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {"src": "g", "lines": [32], "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב היא"},
+   "problem": "'Rather, learn from it that it is R. Eliezer ben Yaakov's' is the Gemara's own conclusion. Rav Adda bar Ahava begins only after it, with 'ha mani Rabbi Yehuda hi', and disagrees with it. The step credits him with the view he opposes (the summary and step 8 say so).",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[8].speaker"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (baraita as mishnayot)",
+   "quote": "Gemara, citing mishnayot",
+   "hebrew": {"src": "g", "lines": [33], "quote": "דתניא רבי יהודה אומר"},
+   "problem": "Rabbi Yehuda's statement on the altar is introduced as a baraita (דתניא), and the same step's text says 'The baraita breaks off', but the speaker names mishnayot.",
+   "fix": "speaker: Rav Adda bar Ahava, citing a baraita (Rabbi Yehuda)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreMove"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's inference put in the Gemara's mouth, P5)",
+   "quote": "The Gemara states that it follows that the earlier clauses are his statement too.",
+   "hebrew": {"src": "r", "lines": [13], "quote": "מכלל דרישא ר\"א בן יעקב"},
+   "problem": "The inference that the first clauses are R. Eliezer ben Yaakov's own statement is Rashi's (entry 13). The Gemara's Hebrew on lines 16-20 does not state it (the step-04 text correctly says Rashi explains it).",
+   "fix": "Rashi explains that it follows that the earlier clauses are his statement too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.takeaway.text"],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later authority, P3)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {"src": "g", "lines": [17], "quote": "אמר ר\"א בן יעקב שכחתי"},
+   "problem": "Nothing on the page, Gemara or Rashi, mentions the Rambam or a halachic ruling; this is an added sentence about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.takeaway.text"],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page; also contradicts the open question just stated (P3)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {"src": "g", "lines": [32, 33], "quote": "רב אדא בר אהבה אמר"},
+   "problem": "The takeaway states the matter is not closed on this amud (two readings), then says the Rambam rules according to 'this view'. No Rambam or ruling is on the page and there is no single view to follow.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": ["sugyot[0].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line: a derived ruling that no line states",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [17], "quote": "אמר ר\"א בן יעקב שכחתי"},
+   "problem": "finalRuling presents the takeaway as a halachic ruling. The topic is an identification of the tanna of Middot, no line states a ruling, and the same page (topic 2) goes on to a different attribution. It must be empty.",
+   "fix": ""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.resolution"],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rav Huna's identification is not challenged on this amud",
+   "hebrew": {"src": "g", "lines": [32, 33], "quote": "הא מני רבי יהודה היא"},
+   "problem": "Topic 2 says Rav Adda bar Ahava answers the Gemara's support for Rav Huna by assigning the eastern-wall mishna to Rabbi Yehuda, so the support is contested later on this amud; 'not challenged' sits loosely with that.",
+   "fix": "The support is first accepted by the Gemara; the next topic shows it contested by Rav Adda bar Ahava.",
+   "doubt": true
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 61, "segmentsChecked": 10},
+ "notChecked": ["relatedSugyot ids (daf 15b s04) cannot be seen in the packet", "Sefaria English beside segments read only against the Hebrew, not as owner-layer rulings"]
+}

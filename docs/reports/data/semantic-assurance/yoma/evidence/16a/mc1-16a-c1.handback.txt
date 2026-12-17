@@ -1,0 +1,6 @@
+Reviewed Yoma 16a blind, reading the Hebrew first, then Rashi, then every write-up field, every Rashi line, every line range and every source link; findings are in /tmp/rev/mc1-16a-c1/findings.json and the self-check passes.
+S1: two wrong speakers (sugyot[0].argumentFlow[3] says Rav Huna for R. Eliezer ben Yaakov's "I forgot"; sugyot[1].argumentFlow[7] says Baraita for Rav Adda bar Ahava).
+S1: three pairs of Rashi lines have their English swapped (rashi 12 and 49, 16 and 23, 41 and 48).
+S2: an invented rule about doubts in sugyot[0].display.whats and sugyot[1].learning.takeaway.text, a filled-in finalRuling on sugyot[0] (P3), and the Middot mishna called a baraita in sugyot[0].argumentFlow[0].speaker.
+Line ranges and source links were clean; one Sefaria segment total (l29) is noted under notChecked, not filed.
+mc1-16a-c1: S1=5 S2=4 S3=0

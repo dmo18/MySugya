@@ -1,0 +1,108 @@
+{
+  "reviewId": "mc1-16a-c1",
+  "daf": "16a",
+  "pageReading": "Lines 1-5 (to מדות): end of the Middot mishna on the chambers of the Beit HaMoked, begun on 15b: southeast for the shewbread, northeast where the Hasmoneans hid the altar stones the gentile kings defiled, northwest leading down to the immersion house. Line 5-6: Rav Huna asks who taught Middot and answers R. Eliezer ben Yaakov. Lines 6-20: cited Middot mishna (דתנן): Women's Courtyard 135 by 135, four corner chambers: southeast nazirites (cook peace offerings, shave, cast hair under the pot), northeast woodshed where blemished priests check wood for worms (wormy wood unfit for the altar), northwest lepers; southwest: R. Eliezer ben Yaakov says I forgot its use, Abba Shaul says wine and oil, called לשכת בית שמניא. Lines 20-32: Gemara (ה\"נ מסתברא) supports R. Eliezer ben Yaakov from the mishna that all walls were high except the eastern wall so the priest burning the heifer on Har HaMishcha could see the Heichal entrance while sprinkling; cites entrances 20 by 10 cubits, soreg, cheil 10 cubits with 12 half-cubit steps, 15 steps from Israelite to Women's Courtyard, 12 steps between Ulam and altar (22 cubits), and R. Eliezer ben Yaakov's extra one-cubit step with a dukhan of three half-cubit steps; on his view the entrance is hidden, on the Rabbis' half a cubit is visible; so it is R. Eliezer ben Yaakov. Lines 33-35: Rav Adda bar Ahava says it is R. Yehuda, citing a baraita that the altar is centered in the courtyard and has 32 cubits; it continues with the catchword עשר onto 16b. Rashi: explains the defiled stones, that the Middot stam follows R. Eliezer ben Yaakov (from 'I forgot', the first clause is his), the heifer priest's line of sight through aligned gates, the step count (6, 13.5, 19.5, 20.5 on R. Eliezer ben Yaakov) and R. Yehuda's centered altar of height 9 blocking the lower entrance (22.5).",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [17, 18], "quote": "שכחתי מה היתה משמשת"},
+      "problem": "Nothing on the page derives any rule about doubts; the topic is only the identification of the tanna of Middot and a forgotten chamber use.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [33, 33], "quote": "הא מני רבי יהודה היא"},
+      "problem": "The topic is an unresolved attribution dispute about the low eastern wall; the page states no rule about doubts.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "מאן תנא מדות ר\"א בן יעקב היא"},
+      "problem": "The topic is an identification of a tanna, not a halachic ruling; the bottom line is the write-up's own and copies the takeaway.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "baraita (Middot)",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "דרומית מזרחית היא לשכה שהיו עושין בה לחם הפנים"},
+      "problem": "The list is the Middot mishna (step type mishna, summary 'the mishna in Middot'), not a baraita.",
+      "fix": "Mishnah (Middot)"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Huna",
+      "hebrew": {"src": "g", "lines": [17, 18], "quote": "אמר ר\"א בן יעקב שכחתי מה היתה משמשת"},
+      "problem": "The 'I forgot' statement is R. Eliezer ben Yaakov's, inside the cited Middot mishna, not Rav Huna's.",
+      "fix": "Mishnah (Middot), R. Eliezer ben Yaakov"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[7].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Baraita (Rabbi Yehuda)",
+      "hebrew": {"src": "g", "lines": [33, 33], "quote": "רב אדא בר אהבה אמר הא מני"},
+      "problem": "Step 8 is Rav Adda bar Ahava's attribution, an amora, not the baraita of Rabbi Yehuda (which is step 9).",
+      "fix": "Rav Adda bar Ahava"
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en", "rashi[49].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (English of two lines exchanged)",
+      "quote": "it of long and short wooden boards called 'latz,' mounted one over another diagonally",
+      "hebrew": {"src": "r", "lines": [12, 12], "quote": "מבערב: אמר ר\"א בן יעקב שכחתי"},
+      "problem": "Rashi 12 says 'the evening before. R. Eliezer ben Yaakov said I forgot', but its English describes the soreg boards; Rashi 49 (about the soreg boards, לט\"ש, פרודנ\"י) carries line 12's English 'the evening before. Rabbi Eliezer ben Yaakov said, I have forgotten'.",
+      "fix": "Exchange the two English lines back: rashi[12].en = \"the evening before. 'Rabbi Eliezer ben Yaakov said, I have forgotten\"; rashi[49].en = \"it of long and short wooden boards called 'latz,' mounted one over another diagonally, called in the vernacular 'prodne.' 'Within' - from that lattice-fence\"."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en", "rashi[23].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (English of two lines exchanged)",
+      "quote": "at the foot of the Temple Mount, through which one enters the rampart (cheil)",
+      "hebrew": {"src": "r", "lines": [16, 16], "quote": "הכתלים וכו' ולא מצית מוקמת"},
+      "problem": "Rashi 16 says 'the walls etc. and you cannot establish it', but its English is line 23's ('at the foot of the Temple Mount, through which one enters the cheil'); Rashi 23 (לרגלי הר הבית שבו נכנסין לחיל) carries line 16's English.",
+      "fix": "rashi[16].en = \"the walls, etc.' - and you cannot establish it\"; rashi[23].en = \"at the foot of the Temple Mount, through which one enters the rampart (cheil)\"."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[41].en", "rashi[48].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (English of two lines exchanged)",
+      "quote": "higher, until the floor level of the Sanctuary's entrance",
+      "hebrew": {"src": "r", "lines": [41, 41], "quote": "ועולה עד שקרקע פתח ההיכל"},
+      "problem": "Rashi 41 says 'and rises until the floor of the Sanctuary entrance', but its English is line 48's (Rabbis, the soreg as rope-bed lattice); Rashi 48 (ההר לרבנן: לפנים ממנו סורג...) carries line 41's English.",
+      "fix": "rashi[41].en = \"higher, until the floor level of the Sanctuary's entrance\"; rashi[48].en = \"of the mount, according to the Rabbis. 'Within it, a lattice-fence (soreg)' - it stood there within the eastern wall, and it was a partition made with many holes, like the latticework of a rope bed, and they made\"."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 80, "rashiLinesChecked": 61, "segmentsChecked": 11},
+  "notChecked": ["Segment English (Sefaria, owner layer) on yoma-016a-l29 gives 'for a total of twenty-two cubits' while Rashi on line 56 gives the Sanctuary floor as twenty and a half cubits above the lower floor on R. Eliezer ben Yaakov's view; the segment total may count the platform, so it is not filed. Font, layout and the next amud beyond the context lines were not checked."]
+}
