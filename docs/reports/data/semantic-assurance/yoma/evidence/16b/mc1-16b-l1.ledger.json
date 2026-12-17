@@ -1,0 +1,2586 @@
+{
+ "module": "yoma",
+ "daf": "16b",
+ "candidateFingerprint": "9135fbcba956a397b96f2c1996fe54f09aa6e6f7de4dd23062f24dd142dd843f",
+ "topics": [
+  {
+   "sugyaId": "yoma-16b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 21
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every field with lines 1 to 21 and Rashi 1 to 62; no leftover wrong figure or term found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked step speakers: baraita as R. Yehuda rests on previous amud lines 33 to 34, Gemara for the challenge and quotation; consistent."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speaker fields, whats, coreTension and quiz answers: R. Yehuda always the altar-in-the-middle view, Middot the count; no conflict."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read takeaway, resolution, ahaMoment and misconceptions: all say the challenge stands, none states the next amud's answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution and takeaway say the challenge stands and the amud ends on Rather; no closure claimed."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for the continuation after 'Rather' in whats, resolution and step-04: only says it continues on the next amud, names no content."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Quoted every measurement and claim in the ledger against lines 1 to 21 and Rashi; all found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz questions and answers against lines 13 to 20; numbers and the south result match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic is an unresolved challenge, as precedent P3 requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary matches the five segments and the catchword, with no later conclusion."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read all learning fields against lines 1 to 21 and Rashi 36 to 47; none outdated."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions describe a possible reading (refutation of R. Yehuda; Middot stating the result) and correct it from lines 3 to 20."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot lists only 16a and 17a ids with no description text to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both visualizable items match the south-to-north figures on lines 12 to 18 and the positions on lines 4 and 20."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the vilna lines of all sourceRefs (1,2,3,5,7,12,13,17,18,20) against their notes; each supports its note."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All refs and quotes are on lines 1 to 21 except the labelled previous-amud background; range is 1 to 21."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The ramp of the altar. In Middot's south-to-north count of the courtyard, the ramp and the altar together take sixty-two cubits.",
+     "claims": [
+      {
+       "claim": "the kevesh/ramp appears in the south-to-north count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "ramp and altar together sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ששים ושתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כֶּבֶשׁ",
+     "claims": [
+      {
+       "claim": "the term kevesh as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kevesh",
+     "claims": [
+      {
+       "claim": "kevesh transliterates the printed הכבש",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בין הכבש ולכותל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The Temple courtyard. Middot gives it 187 cubits from east to west (its length) and 135 cubits from south to north (its width), and its east-west count includes the areas where the Israelites and the priests walked.",
+     "claims": [
+      {
+       "claim": "the courtyard 187 by 135, east-west and south-north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "east to west 187 and south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "the east-west count includes the Israelites' and priests' areas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקום דריסת רגלי הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "עֲזָרָה",
+     "claims": [
+      {
+       "claim": "the courtyard term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כל העזרה היתה אורך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Azara",
+     "claims": [
+      {
+       "claim": "Azara transliterates the printed העזרה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The page opens with the end of Rabbi Yehuda's baraita: of the altar's cubits, ten stood opposite the Sanctuary entrance, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls. The Gemara then asks how tractate Middot could be Rabbi Yehuda's, since Rabbi Yehuda puts the altar in the middle of the courtyard. It cites Middot's courtyard measurements, 187 cubits east to west and 135 south to north, item by item, and states that by this count most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "baraita ends: ten opposite the entrance, eleven north, eleven south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "courtyard 187 long by 135 wide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "east to west 187",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מן המזרח למערב מאה ושמונים ושבע"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "the amud ends with the word Rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בדרום קאי אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: names the opening lines as R. Yehuda's baraita, which only the previous amud (lines 33 to 34) shows; the page's own lines 1 to 3 do not name him."
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "End of R. Yehuda's baraita: the altar aligned with the Sanctuary",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      },
+      {
+       "claim": "ten cubits opposite the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: names the opening lines as R. Yehuda's baraita, which only the previous amud (lines 33 to 34) shows; the page's own lines 1 to 3 do not name him."
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Ten cubits opposite the Sanctuary entrance, eleven north, eleven south",
+     "claims": [
+      {
+       "claim": "ten cubits opposite the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "eleven to the north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The altar aligned opposite the Sanctuary and its walls",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda (baraita)",
+     "claims": [
+      {
+       "claim": "R. Yehuda's baraita (previous amud): altar in the middle of the courtyard",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "the baraita is quoted by Rav Adda, as R. Yehuda's",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי יהודה אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: quotes the previous amud (lines 33 to 35) as background or speaker support, but the topic carries no declared continuity from 16a, so the declaration the checker requires is missing; the content itself matches those lines."
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Ten of the altar's cubits stood opposite the entrance of the Sanctuary, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls.",
+     "claims": [
+      {
+       "claim": "ten cubits opposite the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "eleven cubits to the north and eleven to the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אמה לדרום נמצא מזבח"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Step 1 reports a baraita's measurements (ten, eleven, eleven) as a case on lines 1 to 3, with no challenge or proof in it."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "If Middot is R. Yehuda's, is the altar in the middle?",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "And if it enters your mind that Middot is R. Yehuda's",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Middot: the courtyard 187 by 135",
+     "claims": [
+      {
+       "claim": "courtyard 187 long by 135 wide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The east-to-west count",
+     "claims": [
+      {
+       "claim": "east to west 187",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מן המזרח למערב מאה ושמונים ושבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the challenge and the quotation of Middot are the Gemara's (והתנן)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מי משכחת ליה והתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "If Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? The Gemara quotes Middot: the courtyard was 187 cubits long by 135 wide, and from east to west the count was eleven for the Israelites, eleven for the priests, the altar thirty-two, twenty-two between the Entrance Hall and the altar, the Sanctuary one hundred, and eleven behind the House of the Ark Cover.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "courtyard 187 long by 135 wide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "Israelites' area eleven cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מקום דריסת רגלי ישראל"
+       }
+      },
+      {
+       "claim": "priests' area eleven cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקום דריסת רגלי הכהנים"
+       }
+      },
+      {
+       "claim": "altar thirty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מזבח שלשים ושתים"
+       }
+      },
+      {
+       "claim": "twenty-two between the Entrance Hall and the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בין האולם ולמזבח עשרים ושתים"
+       }
+      },
+      {
+       "claim": "the Sanctuary one hundred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וההיכל"
+       }
+      },
+      {
+       "claim": "eleven behind the House of the Ark Cover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אחורי בית הכפורת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 4 open with 'and if it enters your mind that Middot is R. Yehuda's, do you find the altar in the middle?', a challenge against that assumption."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Middot's south-to-north count",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "From south to north, 135",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The ramp and the altar sixty-two",
+     "claims": [
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The remainder between the ramp and the wall",
+     "claims": [
+      {
+       "claim": "note of argumentFlow[step-03]: remainder between the ramp and the wall and the place of the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "והמותר בין הכבש ולכותל ומקום הננסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the south-to-north count continues the Gemara's quotation of the mishna (והתנן)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מי משכחת ליה והתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "From south to north, 135 cubits: the ramp and the altar sixty-two, eight from the altar to the rings, the rings twenty-four, four from the rings to the tables, four from the tables to the pillars (nanasin), eight from the pillars to the courtyard wall, and the remainder between the ramp and the wall and the place of the pillars.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "eight from the altar to the rings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מן המזבח ולטבעות"
+       }
+      },
+      {
+       "claim": "rings twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מקום הטבעות עשרים וארבע"
+       }
+      },
+      {
+       "claim": "four from the rings to the tables",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מן הטבעות לשלחנות ארבע"
+       }
+      },
+      {
+       "claim": "four from the tables to the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מן השלחנות לננסין ארבע"
+       }
+      },
+      {
+       "claim": "eight from the pillars to the courtyard wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מן הננסין לכותל עזרה"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: remainder between the ramp and the wall and the place of the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "והמותר בין הכבש ולכותל ומקום הננסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 12 to 18 lay out Middot's south-to-north count that the Gemara uses as the evidence for its challenge, so the step proves rather than asks."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Most of the altar stands in the south",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "And if it enters your mind that Middot is R. Yehuda's",
+     "claims": [
+      {
+       "claim": "the challenge is repeated: altar in the middle, do you find it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מזבח באמצע עזרה מי משכחת ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Most of the altar stands in the south",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara repeats the question: if Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? Most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the challenge is repeated: altar in the middle, do you find it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מזבח באמצע עזרה מי משכחת ליה"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "the amud ends with the word Rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בדרום קאי אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18 to 20 restate the objection and give the result 'most of the altar stands in the south', which is a challenge, not a resolution."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16b.1",
+     "claims": [
+      {
+       "claim": "segment l01: ten cubits opposite the entrance, aligned altar",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-016b-l01",
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16b.2",
+     "claims": [
+      {
+       "claim": "segment l03: the challenge and Middot's east-west count",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-016b-l03",
+        "quote": "מזבח בְּאֶמְצַע עֲזָרָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16b.4",
+     "claims": [
+      {
+       "claim": "segment l18: the repeated challenge, most of the altar in the south",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-016b-l18",
+        "quote": "הָא רוּבָּא דְמִזְבֵּחַ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 to 18 cite two long mishna measurement lists whose arithmetic is left to Rashi, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If Middot's south-to-north count is laid out, where does the altar stand relative to the middle of the courtyard?",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מזבח באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Can Middot be R. Yehuda's? Its count puts most of the altar in the south",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's baraita ends: of the altar's cubits, ten stood opposite the Sanctuary entrance, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls. The Gemara challenges the claim that Middot follows R. Yehuda, who places the altar in the middle of the courtyard. It cites Middot's measurements of the courtyard, east to west and south to north, and states that by Middot's count most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
+     "claims": [
+      {
+       "claim": "ten cubits opposite the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עשר אמות כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "eleven to the north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "לצפון"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "Middot's measurements east to west",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מן המזרח למערב מאה ושמונים ושבע"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "the amud ends with the word Rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בדרום קאי אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: names the opening lines as R. Yehuda's baraita, which only the previous amud (lines 33 to 34) shows; the page's own lines 1 to 3 do not name him."
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The ramp of the altar. In Middot's south-to-north count of the courtyard, the ramp and the altar together take sixty-two cubits.",
+     "claims": [
+      {
+       "claim": "the kevesh/ramp appears in the south-to-north count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "ramp and altar together sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ששים ושתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כֶּבֶשׁ",
+     "claims": [
+      {
+       "claim": "the term kevesh as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kevesh",
+     "claims": [
+      {
+       "claim": "kevesh transliterates the printed הכבש",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בין הכבש ולכותל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The Temple courtyard. Middot gives it 187 cubits from east to west (its length) and 135 cubits from south to north (its width), and its east-west count includes the areas where the Israelites and the priests walked.",
+     "claims": [
+      {
+       "claim": "the courtyard 187 by 135, east-west and south-north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "east to west 187 and south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "the east-west count includes the Israelites' and priests' areas",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקום דריסת רגלי הכהנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "עֲזָרָה",
+     "claims": [
+      {
+       "claim": "the courtyard term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כל העזרה היתה אורך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Azara",
+     "claims": [
+      {
+       "claim": "Azara transliterates the printed העזרה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara does not argue with R. Yehuda's baraita itself. It tests the claim that Middot is R. Yehuda's by reading Middot's own numbers, and those numbers put most of the altar in the south.",
+     "claims": [
+      {
+       "claim": "Rashi: the Gemara's challenge is raised against Rav Adda, who established Middot as R. Yehuda's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לרב אדא דאוקמי כרבי יהודה"
+       }
+      },
+      {
+       "claim": "Middot's own numbers put most of the altar in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara quotes Middot's count. East to west, 187 cubits: eleven for the Israelites' area, eleven for the priests' area, the altar thirty-two, twenty-two between the Entrance Hall and the altar, the Sanctuary one hundred, and eleven behind the House of the Ark Cover. South to north, 135 cubits: the ramp and the altar sixty-two, eight from the altar to the rings, the rings twenty-four, four to the tables, four to the pillars (nanasin), eight to the courtyard wall, and the remainder between the ramp and the wall and the place of the pillars. From this it states that most of the altar stands in the south.",
+     "claims": [
+      {
+       "claim": "the Gemara quotes Middot's count east to west",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מן המזרח למערב מאה ושמונים ושבע"
+       }
+      },
+      {
+       "claim": "Israelites' area eleven cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מקום דריסת רגלי ישראל"
+       }
+      },
+      {
+       "claim": "priests' area eleven cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקום דריסת רגלי הכהנים"
+       }
+      },
+      {
+       "claim": "altar thirty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מזבח שלשים ושתים"
+       }
+      },
+      {
+       "claim": "twenty-two between the Entrance Hall and the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בין האולם ולמזבח עשרים ושתים"
+       }
+      },
+      {
+       "claim": "the Sanctuary one hundred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "וההיכל"
+       }
+      },
+      {
+       "claim": "eleven behind the House of the Ark Cover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אחורי בית הכפורת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "eight from the altar to the rings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מן המזבח ולטבעות"
+       }
+      },
+      {
+       "claim": "rings twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מקום הטבעות עשרים וארבע"
+       }
+      },
+      {
+       "claim": "four from the rings to the tables",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מן הטבעות לשלחנות ארבע"
+       }
+      },
+      {
+       "claim": "four from the tables to the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מן השלחנות לננסין ארבע"
+       }
+      },
+      {
+       "claim": "eight from the pillars to the courtyard wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מן הננסין לכותל עזרה"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: remainder between the ramp and the wall and the place of the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "והמותר בין הכבש ולכותל ומקום הננסין"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's baraita places the altar in the middle of the courtyard, aligned with the Sanctuary and its walls. If Middot is R. Yehuda's, Middot's own measurements of the courtyard should leave the altar in the middle.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: names the opening lines as R. Yehuda's baraita, which only the previous amud (lines 33 to 34) shows; the page's own lines 1 to 3 do not name him."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Can the Middot mishna be R. Yehuda's, when R. Yehuda places the altar in the middle of the courtyard?",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara lists Middot's numbers and states the result without doing the arithmetic. Rashi works it out: half the courtyard's width is sixty-seven and a half cubits, and by his count twenty-seven of the altar's cubits fall in the southern half.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "Rashi: by this count most of the altar is in the south; half the courtyard width is sixty-seven and a half",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "לפי מנין זה שהרי חצי רוחב העזרה ששים ושבעה וחצי"
+       }
+      },
+      {
+       "claim": "Rashi: twenty-seven cubits of the altar end within the southern half",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "כלין בחצי דרומי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda: altar in the middle. Middot's count: most of the altar in the south. So how can Middot be R. Yehuda's?",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "On this amud the challenge stands: by Middot's count most of the altar stands in the south, so the altar is not in the middle of the courtyard as R. Yehuda holds. The amud ends with the word 'Rather', and the Gemara's next step is on the next amud.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "the amud ends with the word Rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בדרום קאי אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Middot's south-to-north count puts most of the altar in the south, so the Gemara asks how Middot could follow R. Yehuda, who puts the altar in the middle of the courtyard.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The page ends with the challenge standing and the word 'Rather' cut off, so open_question fits what lines 18 to 21 do."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara does not argue with R. Yehuda's baraita. It asks whether Middot can be R. Yehuda's, since by Middot's own count most of the altar stands in the south.",
+     "claims": [
+      {
+       "claim": "Rashi: the Gemara's challenge is raised against Rav Adda, who established Middot as R. Yehuda's",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לרב אדא דאוקמי כרבי יהודה"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "On this page the Gemara refutes R. Yehuda's view that the altar stood in the middle of the courtyard.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Middot only lists the measurements. The Gemara draws the conclusion from them: most of the altar stands in the south.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Mishnah in Middot states in so many words that most of the altar stands in the south.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 16a: Rav Adda bar Ahava says the Middot teaching discussed there (the low eastern wall, through which the priest on the Mount of Anointing sees the Sanctuary entrance) follows R. Yehuda, citing R. Yehuda's baraita that the altar stood in the middle of the courtyard and had thirty-two cubits.",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava says it is R. Yehuda's",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "R. Yehuda's baraita (previous amud): altar in the middle of the courtyard",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "thirty-two cubits in the baraita",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "the eastern wall low, the priest standing on the Mount of Anointing sees the Sanctuary entrance",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי שהכהן השורף את הפרה עומד בהר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: quotes the previous amud (lines 33 to 35) as background or speaker support, but the topic carries no declared continuity from 16a, so the declaration the checker requires is missing; the content itself matches those lines."
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Tractate Middot gives the measurements of the Temple and its courtyard.",
+     "claims": [
+      {
+       "claim": "courtyard 187 long by 135 wide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אורך מאה ושמונים ושבע על רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "east to west 187",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מן המזרח למערב מאה ושמונים ושבע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda places the altar in the middle of the courtyard. Middot's south-to-north count (the ramp and the altar sixty-two cubits, then eight, twenty-four, four, four and eight cubits to the north wall, and the remainder at the ramp and the pillars) leaves most of the altar in the south.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "eight from the altar to the rings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מן המזבח ולטבעות"
+       }
+      },
+      {
+       "claim": "rings twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מקום הטבעות עשרים וארבע"
+       }
+      },
+      {
+       "claim": "four from the rings to the tables",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מן הטבעות לשלחנות ארבע"
+       }
+      },
+      {
+       "claim": "four from the tables to the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מן השלחנות לננסין ארבע"
+       }
+      },
+      {
+       "claim": "eight from the pillars to the courtyard wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מן הננסין לכותל עזרה"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: remainder between the ramp and the wall and the place of the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "והמותר בין הכבש ולכותל ומקום הננסין"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara bring against the claim that Middot follows R. Yehuda?",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: do you find the altar in the middle of the courtyard if Middot is R. Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ואי סלקא דעתך מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "It is the first item of the south-to-north count of the 135-cubit width: the ramp and the altar together, sixty-two cubits.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Where does the ramp (kevesh) appear in Middot's courtyard count, and with what number?",
+     "claims": [
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Courtyard plan across its 135-cubit south-to-north width, as Middot counts it: the ramp and the altar sixty-two cubits; north of the altar eight to the rings, the rings twenty-four, four to the tables, four to the pillars, eight to the wall; the remainder between the ramp and the wall and at the pillars. Most of the altar falls south of the midline.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: south to north 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "מן הדרום לצפון מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: ramp and altar sixty-two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הכבש והמזבח ששים ושתים"
+       }
+      },
+      {
+       "claim": "eight from the altar to the rings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "מן המזבח ולטבעות"
+       }
+      },
+      {
+       "claim": "rings twenty-four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מקום הטבעות עשרים וארבע"
+       }
+      },
+      {
+       "claim": "four from the rings to the tables",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מן הטבעות לשלחנות ארבע"
+       }
+      },
+      {
+       "claim": "four from the tables to the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "מן השלחנות לננסין ארבע"
+       }
+      },
+      {
+       "claim": "eight from the pillars to the courtyard wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "מן הננסין לכותל עזרה"
+       }
+      },
+      {
+       "claim": "note of argumentFlow[step-03]: remainder between the ramp and the wall and the place of the pillars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "והמותר בין הכבש ולכותל ומקום הננסין"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element is a plan of the courtyard width with places along it (lines 12 to 18), so place fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's altar in the middle of the courtyard, aligned with the Sanctuary, beside Middot's count in which most of the altar stands in the south.",
+     "claims": [
+      {
+       "claim": "summary of dafLevel: altar in the middle of the courtyard on R. Yehuda's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "יהודה היא מזבח באמצע עזרה מי משכחת"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: altar aligned opposite the Sanctuary and its walls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נמצא מזבח מכוון כנגד היכל וכותליו"
+       }
+      },
+      {
+       "claim": "summary of dafLevel: most of the altar stands in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "הא רובא דמזבח בדרום קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element sets R. Yehuda's central altar (line 4) against Middot's southern altar (line 20), so contrast fits."
+    }
+   ]
+  }
+ ]
+}

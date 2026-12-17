@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-16b-d2",
+ "daf": "16b",
+ "pageReading": "Lines 1-2: continuing the baraita of R. Yehuda from 16a, the altar's 32 cubits are 10 opposite the Sanctuary entrance, 11 north, 11 south, so it is aligned with the Sanctuary and its walls. Lines 3-17: the Gemara challenges Rav Adda (Middot follows R. Yehuda): in Middot the altar is not in the middle of the courtyard; it cites the mishna of Middot (187 by 135; east to west: 11 + 11 + 32 + 22 + 100 + 11; south to north 135: ramp and altar 62, 8 to rings, rings 24, 4 to tables, 4 to nanasin, 8 to wall = 110, remainder between ramp and wall and the place of the nanasin). Lines 18-20: the Gemara repeats that, on this count, most of the altar stands in the south. Line 21: catchword אלא (the answer, R. Eliezer ben Yaakov, is on 17a). Rashi explains the cubit count and Middot.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מזבח באמצע עזרה מי משכחת"
+   },
+   "problem": "Step 2 is the Gemara's challenge to Rav Adda ('do you find the altar in the middle of the courtyard?'). R. Yehuda is not the speaker; he holds the altar is centered.",
+   "fix": "Gemara",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P (wrong layer)",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "והתנן כל העזרה היתה אורך"
+   },
+   "problem": "Step 3 reports the cubit breakdown of the mishna in Middot (והתנן), cited by the Gemara. R. Yehuda does not say it.",
+   "fix": "Mishnah (Middot), cited by the Gemara",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "The mishna says the ramp and altar together are sixty-two cubits, as the write-up says elsewhere (62), not sixty-three.",
+   "fix": "totaling sixty-two cubits in length",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מדות ר'"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later halakhic ruling; a learner would think the page says so.",
+   "fix": "Delete the sentence in all three fields.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Established: Tractate Middot's measurements rule out R. Yehuda's view that the altar stood in the center of the courtyard; it was positioned mostly to the south.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מזבח באמצע עזרה מי משכחת"
+   },
+   "problem": "No ruling is stated in so many words. The Gemara only asks rhetorically whether Middot can be R. Yehuda's (most of the altar is in the south) and the page ends with the catchword אלא; the page does not say 'established', and what it questions is that Middot follows R. Yehuda, not R. Yehuda's view itself.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F5"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "between the ramp and the southern wall of the Courtyard,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואי סלקא דעתך מדות רבי יהודה"
+   },
+   "problem": "The English of Rashi 5 and Rashi 24 is swapped: line 5 (ואי סלקא דעתך מדות רבי יהודה) shows 'between the ramp and the southern wall', while line 24 (שבין כבש לכותל דרומי של עזרה) shows 'And if it should enter your mind that Middot follows Rabbi Yehuda's'.",
+   "fix": "Exchange the two English lines.",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "to the tables four - that makes twelve; and the space of four tables set side by side is no less",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "היקף העזרה"
+   },
+   "problem": "The English of Rashi 11 (היקף העזרה, the circuit of the Courtyard, 187) and Rashi 38 (לשולחנות ד' הרי י\"ב ומקום ד' שולחנות) is swapped.",
+   "fix": "Exchange the two English lines.",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "and a half, and the entrance's open space would not be exposed a full thread's width, since the middle of the entrance is at the middle of the Courtyard's width, which comes to sixty-seven and a half; add to them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "בבית המטבחים שבצפון המזבח"
+   },
+   "problem": "Rashi 28 (בבית המטבחים שבצפון המזבח) shows English belonging to Rashi 55, and Rashi 55 shows 'in the slaughterhouse area, which is north of the altar,' which translates Rashi 28.",
+   "fix": "Exchange the two English lines.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S2 undecided presented as decided, lowered, doubt",
+   "quote": "Middot's own measurements rule out R. Yehuda's centered-altar view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מדות רבי"
+   },
+   "problem": "The Gemara questions whether Middot follows R. Yehuda; it does not rule out R. Yehuda's own view. The title and resolution say the view itself is ruled out, and step 4 conclusion is not reached before the catchword אלא.",
+   "fix": "Say the count shows Middot is not R. Yehuda's tractate.",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 speaker qualifier",
+   "quote": "Gemara",
+   "problem": "Step 1 is R. Yehuda's baraita as cited; speaker should say it is a cited baraita.",
+   "fix": "R. Yehuda (baraita)",
+   "id": "F10"
+  },
+  {
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11",
+   "quote": "20",
+   "problem": "The topic's last segment (the catchword אלא) begins on Vilna line 21 but endVilnaLine is 20.",
+   "fix": "endVilnaLine 21",
+   "id": "F11"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Sefaria English shown on segments (owner layer), including added explanation about the floor height, not checked against Hebrew",
+  "Middot content not on the page"
+ ]
+}

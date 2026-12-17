@@ -1,0 +1,343 @@
+{
+ "reviewId": "mc1-16b-c1",
+ "daf": "16b",
+ "pageReading": "Lines 1-3a: end of R. Yehuda's baraita (begun on 16a with דתניא, cited by Rav Adda bar Ahava): of the altar's 32 cubits, ten opposite the Sanctuary entrance, eleven north, eleven south, so the altar is aligned with the Sanctuary and its walls. Lines 3-5: the anonymous Gemara objects: if Middot is R. Yehuda's, where do you find the altar in the middle of the courtyard? והתנן (Mishnah Middot): courtyard 187 by 135. Lines 7-12: east to west 187: Israelites 11, priests 11, altar 32, Ulam to altar 22, Heichal 100, 11 behind the Kapporet. Lines 12-18: south to north 135: ramp and altar 62, altar to rings 8, rings 24, rings to tables 4, tables to nanasin 4, nanasin to wall 8, the remainder between ramp and wall and the place of the nanasin. Lines 18-20: Gemara repeats: if Middot is R. Yehuda's, how is the altar in the middle? Most of the altar stands in the south. Line 21: catchword אלא; the conclusion (17a) is not on this page. Rashi 1-4 explains 10/11/11 against the Sanctuary's 20-cubit hollow and 6-cubit walls; 5-22 the challenge and east-west count (Heichal 100 including walls, 52b reference); 23-35 the south-north items; 36-61 Rashi's arithmetic (half width 67.5, 27 cubits of the altar in the south half, two cubits of the entrance exposed), his doubt, and his teacher R. Yitzchak bar Yehuda's 12/13 split.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the altar thirty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים ושתים"
+   },
+   "problem": "Middot gives the altar thirty-two cubits east to west, not thirty-three.",
+   "fix": "the altar thirty-two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three between the Entrance Hall and the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "בין האולם ולמזבח עשרים ושתים"
+   },
+   "problem": "The space between the Entrance Hall and the altar is twenty-two cubits.",
+   "fix": "twenty-two between the Entrance Hall and the altar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "The ramp and the altar together take sixty-two cubits (as the page glossary and the step-03 source note correctly say), not sixty-three.",
+   "fix": "sixty-two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; P9",
+   "quote": "had thirty-three cubits",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ושלשים ושתים אמות היו לו"
+   },
+   "problem": "R. Yehuda's baraita on the previous amud gives the altar thirty-two cubits; the next page lines 1-2 (10+11+11) also total thirty-two.",
+   "fix": "had thirty-two cubits"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "R. Yehuda (Mishnah)",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "רבי יהודה היא דתניא רבי יהודה אומר"
+   },
+   "problem": "R. Yehuda's statement is introduced with דתניא: it is a baraita, not a Mishnah.",
+   "fix": "R. Yehuda (baraita)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ואי סלקא דעתך מדות ר' יהודה היא מזבח באמצע עזרה מי משכחת ליה והתנן"
+   },
+   "problem": "The challenge on lines 3-11 is the anonymous Gemara questioning Rav Adda's attribution, citing a Mishnah (Middot); R. Yehuda does not speak here (Rashi 6-7: פרכא היא דקא פריך הש\"ס לרב אדא).",
+   "fix": "Gemara (citing Mishnah Middot)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "והתנן כל העזרה"
+   },
+   "problem": "The south-to-north count on lines 12-18 is the Gemara quoting the anonymous Mishnah in Middot (introduced by והתנן), not a baraita of R. Yehuda.",
+   "fix": "Gemara, citing Mishnah Middot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "Nothing on the page concerns doubts or stringency; the page only measures the courtyard and asks whether Middot can be R. Yehuda's.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "The page says nothing about later practice; it is an attribution challenge left open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בדרום קאי אלא"
+   },
+   "problem": "The topic is analytical (who authored Middot) and its resolution says it continues on the next amud with אלא; no halacha is stated. finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "And if you should say the six-cubit height by which the altar rises",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "נמצא רוחבו של מזבח מצומצם כנגד היכל וכותליו"
+   },
+   "problem": "Line 4 says 'of the Sanctuary, and so to the south; it turns out the altar's width is exactly aligned with the Sanctuary and its walls'. The English shown is the text of Rashi line 50 (exchanged).",
+   "fix": "the Sanctuary; and so too to the south - it turns out that the altar's width is precisely matched against the Sanctuary and its walls."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "it turns out that the altar's width is precisely matched against the Sanctuary and its walls",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ואם תאמר גובה שש אמות"
+   },
+   "problem": "Line 50 says 'through the lower entrance. And if you say the six-cubit height of the altar up to the ledge blocks the lower entrance, it is not so, for the floor of the Courtyard'. The English shown belongs to Rashi line 4.",
+   "fix": "through the lower entrance. And if you should say the six-cubit height by which the altar rises to the ledge's intrusion blocks the lower entrance - that is not so, for the floor of the Courtyard"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "perhaps it is included, together with the place of the nanasin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מערבי והחצר והמזבח במזרחו"
+   },
+   "problem": "Line 13 says 'western side, and the courtyard and the altar to its east; the Sanctuary'. The English shown is the text of Rashi line 53 (exchanged), and it appears among the east-west explanations.",
+   "fix": "western side, with the courtyard and the altar to its east; the Sanctuary was"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "western side, with the courtyard and the altar to its east",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "שמא עם מקום הננסין הוא כלול"
+   },
+   "problem": "Line 53 says 'perhaps it is included with the place of the nanasin in the portion of the 25 surplus cubits beyond the 110 specified; it turns out from'. The English shown belongs to Rashi line 13.",
+   "fix": "perhaps it is included, together with the place of the nanasin, within that portion which you divide, the twenty-five extra cubits in the Courtyard's width beyond the hundred and ten specified; it turns out from"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "the five northern cubits of the altar to them, that makes half the Courtyard's width",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "וכשתתן מהם מכותל צפונית לננסין שמונה"
+   },
+   "problem": "Line 37 says 'and seven and a half; and when you take from them, from the north wall to the nanasin eight, and from the nanasin'. The English shown is the text of Rashi line 47 (exchanged), which breaks Rashi's arithmetic order.",
+   "fix": "-seven and a half; and when you subtract from them, from the north wall to the nanasin, eight, and from the nanasin"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line",
+   "quote": "and when you subtract from them, from the north wall to the nanasin, eight",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "נמצא כ\"ז אמות מן דרומית של מזבח כלין בחצי דרומי"
+   },
+   "problem": "Line 47 says 'five northern cubits of the altar onto them, that is half the courtyard's width, 67.5; it turns out 27 cubits of the altar's south end in the southern half'. The English shown belongs to Rashi line 37.",
+   "fix": "the five northern cubits of the altar to them, that makes half the Courtyard's width, which is sixty-seven and a half; it turns out that twenty-seven cubits from the southern side of the altar end within the southern half"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 38,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Rashi 39 cites Shekalim (9b) for the eight tables; the page cannot confirm that reference.",
+  "Segment English editorial notes (Steinsaltz additions) on l01 and l12 were read but are owner-layer and not judged beyond the Hebrew."
+ ]
+}
