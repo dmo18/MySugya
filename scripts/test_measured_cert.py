@@ -500,6 +500,7 @@ def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus
         adj["reviews"].setdefault(rid, {}).update(rows)
     mc._dump(adj, str(ev / "adjudication.json"))
     mc._dump({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "claims": [{"claim": "c"}]}]}]}, str(mc.ledger_path("demo", "2a")))
+    (ev / "mc1-2a-l1.ledger.json").write_bytes(mc.ledger_path("demo", "2a").read_bytes())
     for rid in ("mc1-2a-c1", "mc1-2a-c2", "mc1-2a-l1"):
         (ev / f"{rid}.handback.txt").write_text(f"{rid}: {HANDBACK}", encoding="utf-8")
     return {"reviews": [
@@ -587,8 +588,8 @@ def test_v12() -> None:
                      "quote": str(key["seeds"][0]["edits"][0]["before"])}]
             meta = evidence_v12(root, extra={"mc1-2a-c1": real},
                                 rulings={"mc1-2a-c1": {"R1": {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}}})
-            check(any("independent adjudicator" in x for x in mc.build_record("demo", "2a", meta)[1]),
-                  "a finding quoting only clean text needs an independent ruling to be called PLANTED")
+            check(any("independent adjudicator" in x or "only for a finding" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a finding quoting only clean text cannot be called PLANTED by the lead")
             meta = evidence_v12(root, extra={"mc1-2a-c1": real},
                                 rulings={"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED", "severity": "S1", "reason": "The clean page has this error too."}}})
             rec, problems = mc.build_record("demo", "2a", meta)
@@ -802,6 +803,42 @@ def test_v12_redteam() -> None:
             mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
             check(any("not stored" in x for x in mc.build_record("demo", "2a", meta)[1]), "a key whose packet is not stored is refused")
 
+            # fourth red-team, 2026-12-17
+            meta = evidence_v12(root)
+            mc._dump({"reviewId": "mc1-2a-c9", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-c9.findings.json"))
+            (ev / "mc1-2a-c9.handback.txt").write_text(f"mc1-2a-c9: {HANDBACK} hidden", encoding="utf-8")
+            bogus = {"adjudicatorId": "mc1-2a-c9", "agentId": "a" + "9" * 16, "adjudicatorModel": "haiku", "file": "mc1-2a-c9.findings.json"}
+            check(st(mc.build_record("demo", "2a", dict(meta, escalation=bogus))[0])[0] != "MEASURED",
+                  "an escalation block cannot be used to hide a review's files")
+            (ev / "mc1-2a-c9.findings.json").unlink()
+            (ev / "mc1-2a-c9.handback.txt").unlink()
+            meta = evidence_v12(root)
+            led = mc._load(str(ev / "mc1-2a-l1.ledger.json"))
+            led["topics"][0]["entries"][0]["defect"] = "The write-up states the opposite of the Hebrew."
+            led["topics"][0]["entries"][0]["leadRuling"] = {"severity": "NONE", "ruling": "The lead thinks this is fine as written."}
+            mc._dump(led, str(ev / "mc1-2a-l1.ledger.json"))
+            mc._dump(led, str(mc.ledger_path("demo", "2a")))
+            check(any("ledger defect" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a ledger defect the lead leaves on the page needs an independent ruling")
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc._dump({"topics": []}, str(mc.ledger_path("demo", "2a")))
+            check(st(rec)[0] == "INVALID", "the page's ledger must be the final audit's committed copy")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            junk = {"findings": [{"id": f"J{i}", "severity": "S2", "paths": [sd["paths"][0]], "quote": "something is off here"}
+                                 for i, sd in enumerate(key["seeds"])]}
+            check(mc.score_seeds(key, junk, quote_required=True)["caught"] == 0 and mc.score_seeds(key, junk)["caught"] > 0,
+                  "under 1.2 a finding at a planted path catches it only if it quotes the planted text")
+            saved_pins = mc.pinned_evidence
+            mc.pinned_evidence = lambda module, daf: {"mc1-2a-o9.findings.json", "mc1-2a-o9.key.json"}  # type: ignore[assignment]
+            try:
+                mc._dump({"reviewId": "mc1-2a-o9", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-o9.findings.json"))
+                check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "an old 1.1 review must still be listed in a 1.2 record")
+                (ev / "mc1-2a-o9.findings.json").unlink()
+            finally:
+                mc.pinned_evidence = saved_pins
+
             for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
                 check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
             check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")
@@ -865,8 +902,10 @@ def test_history_check() -> None:
             (root / "a" / "demo" / "2b.json").unlink()
             (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
             (ev / "mc1-2a-x1.json").write_text("{}")
+            (ev / "packet-0123456789abcdef.json.gz").write_bytes(__import__("gzip").compress(b"{}", mtime=0))
             git("add", "-A")
             git("commit", "-qm", "escalation")
+            check(mc.history_problems("demo", "HEAD") == [], "a stored gzip packet does not break history-check")
             (ev / "mc1-2a-x1.json").write_text('{"rulings": []}')
             check(any("evidence changed" in x for x in mc.history_problems("demo", "HEAD")), "an escalation file cannot be edited after commit")
             (ev / "mc1-2a-x1.json").write_text("{}")

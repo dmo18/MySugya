@@ -128,6 +128,16 @@ def pinned_evidence(module: str, daf: str) -> set:
 MODEL_FAMILIES = ("opus", "sonnet", "haiku", "fable", "gpt", "gemini", "llama", "mistral", "grok", "deepseek")
 
 
+def legacy_review(module: str, daf: str, rid: str) -> bool:
+    """A review whose evidence was frozen with the 1.1 records. Under 1.2 it
+    must still be listed and still counts (versions, findings, limits), but
+    it is judged by the 1.1 rules it was made under and never counts as one
+    of the clean final reviews (fourth red-team 2026-12-17: pinned names were
+    exempt from listing and counting)."""
+    pinned = pinned_evidence(module, daf)
+    return f"{rid}.findings.json" in pinned or f"{rid}.key.json" in pinned
+
+
 def model_family(name: Any) -> str:
     """Canonical model family, so "opus", "Claude-Opus-4-1" and "opus" with a
     hidden character are one model (red-team 2026-12-17). A name that is not
@@ -604,7 +614,21 @@ def _touches(seed_paths: set, fpaths: set) -> bool:
         fp.startswith(sp) or sp.startswith(fp) for sp in seed_paths for fp in fpaths if len(fp) > 12)
 
 
-def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, Any]:
+def quotes_plant(finding: Dict[str, Any], seed: Dict[str, Any]) -> bool:
+    """The finding's quote holds text the plant put in and the clean page
+    does not have."""
+    pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
+    for x in (x for x in pieces if len(x) >= 3):
+        for e in seed.get("edits") or []:
+            if x in str(e.get("after") or "") and x not in str(e.get("before") or ""):
+                return True
+    return False
+
+
+def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any], quote_required: bool = False) -> Dict[str, Any]:
+    """Under standard 1.2 (quote_required) a finding catches a planted error
+    only if it also quotes the planted text: one finding per path with junk
+    text no longer passes the test (fourth red-team 2026-12-17)."""
     live = [seed for seed in key["seeds"] if not seed.get("void")]
     # The lead may void a plant (with a written reason) that did not produce a
     # real error. It counts for nobody.
@@ -614,6 +638,9 @@ def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, 
     for f in findings_doc.get("findings") or []:
         fpaths = {_norm_path(p) for p in f.get("paths") or []}
         touched = [sid for sid, sp in seed_paths.items() if _touches(sp, fpaths)]
+        if quote_required:
+            by_id = {seed["id"]: seed for seed in live}
+            touched = [sid for sid in touched if quotes_plant(f, by_id[sid])]
         if len(touched) > MAX_SEEDS_PER_FINDING:
             # One finding spread over many planted errors found none of them in particular.
             catch_all.append(f.get("id"))
@@ -1155,10 +1182,18 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
     """Recompute everything a review entry states from its evidence files."""
     problems: List[str] = []
     ev = evidence_dir(module, daf)
+    if v12 and legacy_review(module, daf, rid):
+        v12 = False
     out: Dict[str, Any] = {"seeds": {"planted": 0, "caught": 0}, "confirmed": {sev: 0 for sev in SEVERITIES}, "evidence": {}}
     rulings = (adjudication.get("reviews") or {}).get(rid)
     if role == "ledger":
         lp = ledger_path(module, daf)
+        if v12:
+            # 1.2: each ledger audit keeps its own immutable copy, and a
+            # defect the lead leaves on the page needs an independent ruling
+            # (fourth red-team 2026-12-17: the shared ledger file could be
+            # rewritten and defects dismissed by the lead alone).
+            lp = ev / f"{rid}.ledger.json"
         if not lp.exists():
             return out, [f"{rid}: ledger file {_rel(lp)} is missing"]
         ledger = json.loads(lp.read_text(encoding="utf-8"))
@@ -1168,6 +1203,26 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         out["confirmed"]["S3"] = sum(1 for r in ledger_rulings(ledger) if (r.get("leadRuling") or {}).get("severity") == "S3")
         if v12:
             _handback(ev, rid, out, problems)
+            merged, iprobs = load_independent(module, daf, adjudication)
+            problems.extend(iprobs)
+            ind = merged.get(rid) or {}
+            counts = {sev: 0 for sev in SEVERITIES}
+            for d in ledger_rulings(ledger):
+                lead_sev = (d.get("leadRuling") or {}).get("severity")
+                if lead_sev not in ("S3", "NONE"):
+                    continue  # repaired, so the ledger check of the live page decides
+                fid = f"{d.get('sugyaId')}|{d.get('path')}"
+                r = ind.get(fid)
+                if not (isinstance(r, dict) and r.get("verdict") in VERDICTS and len(str(r.get("reason") or "").strip()) >= 20):
+                    problems.append(f"{rid}: ledger defect {fid} left on the page needs an independent adjudicator's ruling")
+                    continue
+                if r["verdict"] == "CONFIRMED":
+                    sev = r.get("severity")
+                    if sev not in SEVERITIES:
+                        problems.append(f"{rid}: independent ruling on {fid} needs a severity")
+                        continue
+                    counts[sev] += 1
+            out["confirmed"] = counts
         return out, problems
     fpath = ev / f"{rid}.findings.json"
     kpath = ev / f"{rid}.key.json"
@@ -1188,7 +1243,7 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         if v12:
             problems.extend(f"{rid}: {x}" for x in key_problems(key))
             problems.extend(f"{rid}: {x}" for x in recompute_key_problems(module, daf, key))
-        score = score_seeds(key, findings)
+        score = score_seeds(key, findings, quote_required=v12)
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
         out["evidence"]["key"] = file_sha256(kpath)
     independent = {}
@@ -1297,7 +1352,8 @@ def adjudication_template(module: str, daf: str, review_ids: List[str]) -> Dict[
         if not fpath.exists():
             continue
         findings = json.loads(fpath.read_text(encoding="utf-8"))
-        score = score_seeds(json.loads(kpath.read_text(encoding="utf-8")), findings) if kpath.exists() else None
+        score = score_seeds(json.loads(kpath.read_text(encoding="utf-8")), findings,
+                            quote_required=STANDARD_VERSION == "1.2") if kpath.exists() else None
         planted = set((score or {}).get("seedFindingIds") or [])
         have = (adjudication.get("reviews") or {}).get(rid) or {}
         rows = {}
@@ -1386,7 +1442,7 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
             if not fp.exists():
                 continue
             fdoc = json.loads(fp.read_text(encoding="utf-8"))
-            planted = set(score_seeds(json.loads(kp.read_text(encoding="utf-8")), fdoc)["seedFindingIds"]) if kp.exists() else set()
+            planted = set(score_seeds(json.loads(kp.read_text(encoding="utf-8")), fdoc, quote_required=True)["seedFindingIds"]) if kp.exists() else set()
             need |= {f"{r.get('reviewId')}/{f.get('id')}" for f in fdoc.get("findings") or []
                      if f.get("severity") in BLOCKING and f.get("id") not in planted}
         got = {str(r.get("finding")) for r in rulings or [] if isinstance(r, dict)}
@@ -1454,10 +1510,7 @@ def _valid_clean(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
 
 def committed_packet_digests(module: str, daf: str) -> set:
     out = set()
-    pinned = pinned_evidence(module, daf)
     for kp in sorted(evidence_dir(module, daf).glob("*.key.json")):
-        if kp.name in pinned:
-            continue
         try:
             out.add(json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest"))
         except ValueError:
@@ -1510,6 +1563,8 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
         hb_digests[d] = hb.name
     for r in rec["reviews"]:
         rid = r.get("reviewId")
+        if legacy_review(module, daf, str(rid)):
+            continue
         aid = str(r.get("agentId") or "")
         if not AGENT_ID.fullmatch(aid):
             probs.append(f"{rid}: agentId must be the id the harness gave the reviewer's own session")
@@ -1538,7 +1593,12 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
         if r.get("role") == "ledger":
             # A ledger entry's findings would never be read (third red-team
             # 2026-12-17: a reviewer listed as "ledger" hid a confirmed S1).
-            allowed.add(f"{rid}.handback.txt")
+            allowed |= {f"{rid}.handback.txt", f"{rid}.ledger.json"}
+            copy_p = ev / f"{rid}.ledger.json"
+            lp = ledger_path(module, daf)
+            if r.get("candidateFingerprint") == rec.get("candidateFingerprint") and copy_p.exists() and lp.exists() \
+                    and copy_p.read_bytes() != lp.read_bytes():
+                probs.append(f"{rid}: the page's ledger is not this audit's committed copy")
             continue
         allowed |= {f"{rid}.findings.json", f"{rid}.key.json", f"{rid}.handback.txt"}
         kp = ev / f"{rid}.key.json"
@@ -1549,11 +1609,16 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     for oid in ind_ids:
         allowed.add(f"{oid}.handback.txt")
     if esc_id:
-        allowed |= {f"{esc_id}.handback.txt", str(esc_file or "")}
+        # The escalation file is always <adjudicatorId>.json and the block is
+        # validated whenever present (fourth red-team 2026-12-17: an
+        # unvalidated block named a hidden review's files).
+        if esc_file != f"{esc_id}.json":
+            probs.append(f"escalation file must be named {esc_id}.json")
+        allowed |= {f"{esc_id}.handback.txt", f"{esc_id}.json"}
     for f in sorted(ev.iterdir()) if ev.exists() else []:
         # Exact names only (second red-team: a review hidden under an
         # adjudicator id or an archive name was never read).
-        if f.name not in pinned and f.name not in allowed:
+        if f.name not in allowed and not (f.name in pinned and re.fullmatch(r"(adjudication|record)-withdrawn-[0-9a-z-]+\.json", f.name)):
             probs.append(f"{f.name}: evidence file not tied to any review, adjudicator or escalation in the record")
     # A review's version label is bound to the packet its key was built from:
     # one packet, one label, and one label, one packet (red-team 2026-12-17:
@@ -1562,7 +1627,7 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     by_fp: Dict[str, set] = {}
     for r in rec["reviews"]:
         kp = ev / f"{r.get('reviewId')}.key.json"
-        if kp.name in pinned:
+        if not kp.exists() and legacy_review(module, daf, str(r.get("reviewId"))):
             continue
         if not kp.exists():
             # A review with no seed key cannot be bound to a packet, so it is
@@ -1690,7 +1755,15 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
                 incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
                                   "reviewers are not replaced until two come back clean, the page is held for the owner")
+        clean = [r for r in clean if not legacy_review(module, daf, str(r.get("reviewId")))]
         models = {model_family(r.get("reviewerModel")) for r in clean}
+        if len(clean) < REQUIRED_CLEAN_REVIEWS:
+            incomplete.append("the clean reviews of the final page must be reviews made under standard 1.2")
+        if "escalation" in rec:
+            if versions <= MAX_CANDIDATES:
+                incomplete.append("an escalation block on a page within the version limit is not allowed")
+            else:
+                incomplete.extend("escalation: " + x for x in escalation_problems(module, daf, rec, candidates))
         if len(clean) >= REQUIRED_CLEAN_REVIEWS and len(models) < 2:
             incomplete.append("the clean reviews of the final page must come from at least two different models")
     if versions > MAX_CANDIDATES and not waived:
@@ -1838,13 +1911,14 @@ def history_problems(module: str, base: str) -> List[str]:
         if not hp.exists():
             probs.append(f"{bf}: deleted (measured history only grows; withdraw a record instead)")
             continue
-        old_text = _git("show", f"{base}:{bf}")
         name = Path(bf).name
+        old_text = "" if bf.endswith(".gz") else _git("show", f"{base}:{bf}")
         if "/evidence/" in bf and name not in ("adjudication.json", "independent-rulings.json"):
             # Every evidence file except the two append-only ruling files is
             # immutable once committed (red-team 2026-12-17: an escalation
             # file could be edited after commit).
-            if hp.read_text(encoding="utf-8") != old_text:
+            old_bytes = subprocess.run(["git", "show", f"{base}:{bf}"], cwd=REPO, check=True, capture_output=True).stdout
+            if hp.read_bytes() != old_bytes:
                 probs.append(f"{bf}: committed evidence changed")
             continue
         if not bf.endswith(".json"):
@@ -2016,7 +2090,7 @@ def main() -> int:
             print("PROBLEM:", x)
         return 1 if problems else 0
     elif args.cmd == "score":
-        _dump(score_seeds(_load(args.key), _load(args.findings)), None)
+        _dump(score_seeds(_load(args.key), _load(args.findings), quote_required=STANDARD_VERSION == "1.2"), None)
     elif args.cmd == "fingerprint":
         _dump({"candidateFingerprint": candidate_fingerprint(args.module, args.daf), "layers": layer_fingerprints(args.module, args.daf)}, None)
     elif args.cmd == "ledger-template":

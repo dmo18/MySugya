@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (304 checks).
+`scripts/test_measured_cert.py` (310 checks).
 
 ## Point by point
 
@@ -110,7 +110,18 @@ A third fresh agent found four more, all closed with tests (304 checks):
 | J3 | Reviews of the final page could be labelled with an invented earlier version | On the live page a key built from the final page cannot carry another label; a forged earlier version would now have to be stored as a full packet in the permanent history (recorded as a limit) |
 | J4 | Voiding two missed plants after the review lowered the bar | No voids under 1.2; a bad plant is re-rolled before the packet goes out |
 
-Each round found fewer and narrower loopholes: ten, nine, four.
+## Fourth blind red-team
+
+| # | Loophole | Fix |
+|---|---|---|
+| K1 | An unvalidated escalation block could name a hidden review's files | Escalation only past the version limit, always validated, file named `<adjudicatorId>.json` |
+| K2 | Ledger defects could be dismissed by the lead alone, and the ledger file rewritten after commit | Each audit keeps an immutable copy; the page's ledger must equal the final copy; a defect left on the page needs an independent ruling |
+| K3 | Pinned 1.1 evidence was exempt from listing and counting, so a re-measured legacy page restarted its version count | Old reviews must be listed and count; they never count as clean final reviews |
+| K4 | One junk finding per path passed the planted-error test | A catch must quote the planted text (182 of 185 real catches on 11a to 15b qualify; all 20 reviews stay valid) |
+| K5 | history-check crashed on a stored gzip packet | Compared as bytes |
+| K6 | Plants never land in Rashi placement, source links or line ranges | Recorded as a limit; those layers are covered by the ledger and the structure gates |
+
+Rounds found ten, nine, four and six loopholes, the later ones narrower.
 
 ## What is still not proven
 

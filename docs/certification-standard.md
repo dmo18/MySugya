@@ -405,6 +405,16 @@ or by `measured_cert.py history-check` on every pull request.
   ledger audits per version count, and on the live page a review whose
   packet is the final page cannot carry another version's label.
 
+- **Fourth red-team, same day.** A finding catches a planted error only if
+  it also quotes the planted text (on 11a to 15b this kept 182 of 185
+  catches and every review valid). Each ledger audit keeps its own immutable
+  copy (`<reviewId>.ledger.json`), the page's ledger must equal the final
+  audit's copy, and a ledger defect the lead leaves on the page needs an
+  independent ruling. An escalation block is allowed only past the version
+  limit, is always validated, and its file is `<adjudicatorId>.json`. Reviews
+  frozen with the 1.1 records must still be listed and still count in a 1.2
+  record of their page; they never count as clean final reviews.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review
@@ -417,7 +427,10 @@ written by the session that opens the pull request, so they record the
 owner's decision rather than prove it. Likewise a lead could store a forged
 "earlier version" of a page and label reviews of the final page with it;
 that forged version stays in the committed history, where an outside
-auditor can compare it with the final page.
+auditor can compare it with the final page. Planted errors land only in the write-up and
+the Rashi helper English; Rashi placement, source links and line ranges are
+covered by the claim ledger and the structure gates, not by the
+planted-error test.
 
 ## What this standard does not do
 
