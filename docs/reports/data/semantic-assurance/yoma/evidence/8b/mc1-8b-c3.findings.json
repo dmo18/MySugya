@@ -1,0 +1,123 @@
+{
+  "reviewId": "mc1-8b-c3",
+  "daf": "8b",
+  "pageReading": "Lines 1-3: end of the baraita begun on 8a (context line 40-41): this one's (the Yom Kippur high priest's) separation is for holiness and his brother priests touch him; that one's (the parah priest's) separation is for purity and his brother priests do not touch him. Lines 3-4: Gemara: whose view? Either R. Meir or R. Yosei, since for R. Chanina Segan HaKohanim there is a further difference (Rashi 5-7: one is sprinkled all seven, the other is not). Lines 4-10: R. Yosei b'R. Chanina objects: days 1, 2, 3 perhaps the third; days 5, 6, 7 perhaps the seventh; but why sprinkle on the fourth at all, with no doubt of a third or a seventh? (Rashi 14-21: since separating he contracted no corpse impurity; if the fourth were his seventh, his third fell before separation unsprinkled, and a seventh without a third is nothing.) Lines 10-14: Gemara: by your reasoning is there sprinkling all seven? Sprinkling is a shvut and does not override Shabbat; so seven apart from Shabbat, here too seven apart from the fourth. Lines 14-21: Rava: therefore the Yom Kippur high priest, whose timing depends on the fixing of the month, is separated on 3 Tishrei whenever it falls; the parah priest, whose timing depends on us, is separated on Wednesday so his fourth day falls on Shabbat (Rashi 22-26: the high priest may lose two days of sprinkling, the parah priest only one). Lines 21-28: Mishnah heading 'to the Chamber of Parhedrin'; baraita, R. Yehuda: was it not the Chamber of Balvati? At first it was called Balvati; since money was given for the priesthood and it was changed every twelve months like the parhedrin, it was called the Chamber of Parhedrin (Rashi 27-42: parhedrin are king's officials; Shimon HaTzaddik; Hasmonean kings sold the office; wicked priests did not finish their year; each rebuilt the chamber). Lines 29-32: 'We learned there': the Sages obligated bakers to separate only terumat maaser and challah (two items). Gemara: granted terumah gedolah is not required, as it was taught: lefi (cut off; continues on 9a). Rashi 43-49: bakers buy grain from an am haaretz; the leniency concerns second tithe of demai; a chaver baker who sells constantly was treated leniently (הקילו). No verse is quoted or explained in any Rashi line on this amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.oneLine", "sugyot[0].display.shortSummary", "sugyot[0].argumentFlow[1].label", "sugyot[0].argumentFlow[1].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8 names)",
+      "quote": "Rava or R. Yosei",
+      "hebrew": {"src": "g", "lines": [3], "quote": "או ר\"מ או רבי יוסי"},
+      "problem": "The Gemara assigns the teaching to R. Meir or R. Yosei (או ר\"מ או רבי יוסי), not to Rava. The page summary and the step's own source note correctly say R. Meir.",
+      "fix": "Either R. Meir or R. Yosei"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.title", "sugyot[0].display.oneLine", "sugyot[0].display.shortSummary", "sugyot[0].display.whats", "sugyot[0].display.hint", "sugyot[0].learning.resolution", "sugyot[0].learning.takeaway.text", "sugyot[0].learning.reasoningPattern.notes", "sugyot[0].argumentFlow[4].label", "sugyot[0].argumentFlow[4].speaker", "sugyot[0].quizSeeds[3].question", "sugyot[0].misconceptions[1].misconception", "sugyot[0].finalRuling"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8 names)",
+      "quote": "R. Meir",
+      "hebrew": {"src": "g", "lines": [14], "quote": "אמר רבא הלכך"},
+      "problem": "The ruling on when each priest is separated (3 Tishrei vs. the fourth day of the week) is said by Rava (אמר רבא הלכך), not R. Meir. The summary, the step's source note and the topic tag correctly say Rava.",
+      "fix": "Replace R. Meir with Rava in each of these fields (e.g. 'Rava: therefore the Yom Kippur kohen gadol...'; speaker 'Rava')."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.reasoningPattern.notes"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "explains a name used in the baraita",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "ללשכת פרהדרין וכו"},
+      "problem": "The name Chamber of Parhedrin is the Mishnah's wording (quoted as ללשכת פרהדרין וכו׳ and so described everywhere else in the topic); the baraita is R. Yehuda's explanation of it, not the source of the name.",
+      "fix": "The baraita explains a name used in the Mishnah through its history..."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.shortSummary"],
+      "severity": "S1",
+      "rule": "S1 reversed term (lenient / stringent)",
+      "quote": "they were stringent that he need not separate the second tithe of demai",
+      "hebrew": {"src": "r", "lines": [48], "quote": "הקילו עליו שאינו צריך"},
+      "problem": "Rashi says they were lenient with him (הקילו עליו); the text says stringent, which also contradicts 'need not separate' and argumentFlow step 3.",
+      "fix": "they were lenient that he need not separate the second tithe of demai"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [29, 30], "quote": "לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"},
+      "problem": "Nothing on the page states such a general rule; the Mishnah cited here is in fact a leniency for bakers with doubtful produce. The sentence is an invented general rule.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.hint", "sugyot[2].quizSeeds[0].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "Which three items did the Sages obligate bakers to separate",
+      "hebrew": {"src": "g", "lines": [30], "quote": "אלא תרומת מעשר וחלה"},
+      "problem": "The Mishnah names two items, terumat maaser and challah; the quiz answer itself gives two.",
+      "fix": "Which two items did the Sages obligate bakers to separate"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "בשלמא תרומה גדולה לא דתניא"},
+      "problem": "The topic's resolution says the discussion is unresolved and cut off on this amud, so finalRuling must be empty; it also presents Rashi's explanation as 'the halacha'.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "therefore they were lenient in his purity",
+      "hebrew": {"src": "r", "lines": [4], "quote": "לכך החמירו בטהרתו"},
+      "problem": "החמירו means they were stringent; the English reverses it.",
+      "fix": "therefore they were stringent in his purity,"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "his separation he became pure",
+      "hebrew": {"src": "r", "lines": [11], "quote": "פרישתו נטמא"},
+      "problem": "נטמא means he became impure (the doubt is whether he contracted impurity an hour before separation); the English says pure.",
+      "fix": "his separation he became impure."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en", "rashi[46].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines (P7)",
+      "quote": "upon every other person they imposed the duty to bring up the second tithe of demai to Jerusalem;",
+      "hebrew": {"src": "r", "lines": [16, 46], "quote": "משפירש לא נטמא במת ולא בשביעי"},
+      "problem": "The English of Rashi 16 (משפירש לא נטמא במת ולא בשביעי, 'from the time he separated he did not become impure through a corpse; nor of a seventh') and Rashi 46 (שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים) are exchanged; each line shows the other's translation.",
+      "fix": "rashi[16].en: 'from the time he separated he did not become impure through a corpse; nor of a seventh'; rashi[46].en: 'upon every other person they imposed the duty to bring up the second tithe of demai to Jerusalem;'"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 118, "rashiLinesChecked": 50, "segmentsChecked": 10},
+  "notChecked": [
+    "No Rashi line on this amud quotes or explains a verse, so the brief's verse-grammar check (step 4) had nothing to apply to.",
+    "The tractate Demai source of the bakers' Mishnah and the continuation on 9a were not checked beyond the context lines given.",
+    "conceptRefs ids were checked only for plausibility, not against any registry."
+  ]
+}

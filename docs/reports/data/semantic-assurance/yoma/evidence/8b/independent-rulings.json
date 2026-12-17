@@ -1,0 +1,119 @@
+{
+ "module": "yoma",
+ "daf": "8b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-8b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a8137d713e566745f",
+   "rulings": {
+    "mc1-8b-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean oneLine, shortSummary and step-02 label/text all say R. Meir or R. Yosei, matching 'כמאן — או רבי מאיר או רבי יוסי' (line 3); 'Rava or R. Yosei' exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean page names Rava in every listed field (title, resolution, takeaway, step-05 speaker, quiz, finalRuling), matching 'אמר רבא: הלכך כהן גדול ביום הכפורים' (line 14); 'R. Meir' there is the planted change only."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].reasoningPattern.notes says 'explains a name used in the Mishnah', correct for 'ללשכת פרהדרין. תניא רבי יהודה' (lines 21-22); the baraita credit is planted only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 shortSummary says 'they were lenient that he need not separate', matching Rashi 'הקילו עליו שאינו צריך' (line 48); 'stringent' is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 display.whats has no general-rule-about-doubt sentence; it speaks only of 'לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה' (lines 29-30) and the cut-off citation. The sentence is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean hint and quizSeeds[0] say 'two items', matching 'אלא תרומת מעשר וחלה' (line 30); 'three' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is empty, as P3 requires for a topic whose resolution is cut off at 'בשלמא תרומה גדולה לא דתניא' (line 31); the filled ruling is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[4].en says 'therefore they were stringent in his purity', matching 'לכך החמירו בטהרתו'; 'lenient' is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en says 'he became impure', matching 'פרישתו נטמא'; 'pure' is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[16].en translates 'משפירש לא נטמא במת ולא בשביעי' and rashi[46].en translates 'שאר כל אדם הטילו עליו להעלות מעשר שני'; each is correct on the clean page, the exchange is planted."
+     }
+    },
+    "mc1-8b-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean step-05 speaker is 'Rava', matching 'אמר רבא הלכך כהן גדול'; 'Cited teaching' is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean step-05 text, resolution and learningBlocker all say two days, matching Rashi 'ונמצאת הזאתו בטלה שני ימים' (line 23); 'three days' is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 finalRuling is empty (narrative baraita 'אלא בתחלה היו קורין אותה לשכת בלווטי', line 24), so P3 is met; the filled ruling is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 whats says 'The baraita ties the name Parhedrin to two things', correct for 'תניא רבי יהודה וכי לשכת' (lines 22-23); crediting the Mishnah is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 ahaMoment ends with Rashi's rebuilding point ('סותר אותה ובונה', Rashi 38) and has no general-rule-about-doubt sentence; it is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 shortSummary says 'they were lenient', matching Rashi 'הקילו עליו'; 'stringent' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 oneLine, whats and reasoningPattern.notes say 'two separated priests' / 'the two priests', matching the two priests of 'וזה פרישתו לטהרה' and the kohen gadol versus the parah priest in 'אמר רבא הלכך' (line 14); 'three' is planted. The reviewer's doubt flag does not change this."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[4].en is the Sadducees text ('להוציא מלבן של צדוקים') and rashi[32].en is 'they give money for the priesthood' ('מתוך שנותנין ממון לכהונה'); both correct, the swap is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en is 'on the third; and a seventh-day sprinkling without a third' for 'בשלישי והזאת שביעי בלא שלישי', and rashi[25].en 'its time is not fixed...' for 'זמנה קבוע'; the swap is planted."
+     }
+    },
+    "mc1-8b-l1": {
+     "yoma-008b-s02|learning.learnerQuestion": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Not a defect: the shown English of l21 states 'The High Priest is removed from his house to the Chamber of Parhedrin' for 'ללשכת פרהדרין', and the Hebrew context 'כהן גדול' stands on this page, so 'the high priest's chamber' is supported on this screen and is true."
+     }
+    }
+   }
+  }
+ ]
+}

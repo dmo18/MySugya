@@ -1,6 +1,7 @@
 {
  "module": "yoma",
  "daf": "8b",
+ "leadModel": "opus",
  "reviews": {
   "mc1-8b-e1": {
    "F10": {
@@ -9,6 +10,119 @@
     "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
    }
   },
-  "mc1-8b-e2": {}
+  "mc1-8b-e2": {},
+  "mc1-8b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-07 (coherent-name-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change in the reviewer's copy (the same planted edit another finding of this review caught); the clean field is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-05 (layer-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-06 (polarity-flip): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-03 (beyond-page): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-08 (coherent-number): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-09 (ruling-fill): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-04 (rashi-polarity): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-10 (rashi-polarity): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-02 (rashi-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   }
+  },
+  "mc1-8b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-09 (speaker-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-05 (coherent-number): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-03 (ruling-fill): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-07 (layer-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Planted error SEED-01 (beyond-page): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-08 (polarity-flip): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change in the reviewer's copy (the same planted edit another finding of this review caught); the clean field is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-10 (rashi-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Planted error SEED-04 (rashi-swap): the clean page does not have the text this finding quotes; the lead checked the clean field against the Hebrew and it is right. Independent ruling mc1-8b-i1 agrees."
+   }
+  },
+  "mc1-8b-d1": {
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The catchword line's helper English said a comment breaks off here; the previous Rashi line closes with a colon. Confirmed against the page and repaired (precedent P1)."
+   }
+  },
+  "mc1-8b-d2": {
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The catchword line's helper English said a comment breaks off here; the previous Rashi line closes with a colon. Confirmed against the page and repaired (precedent P1)."
+   }
+  }
  }
 }

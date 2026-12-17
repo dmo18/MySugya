@@ -1,0 +1,18 @@
+Review mc1-8b-c4 of Yoma 8b is finished. Findings are in /tmp/rev/mc1-8b-c4/findings.json, and `reviewer_selfcheck.py` printed "OK: form checks pass".
+
+The packet has real errors. I checked all 50 Rashi lines and all 9 segments. There are no verse quotations in Rashi on this amud, so brief step 4 found nothing to check. I read the write-up field by field, with extra attention to speakers, reversing words and prerequisite items.
+
+Findings:
+- F1, S1: sugyot[0].argumentFlow[4].speaker is "Cited teaching", but step 5 is Rava (אמר רבא הלכך כהן גדול).
+- F2, S1: sugyot[0] says Rashi's sprinkling is "void for three days" in argumentFlow[4].text, learning.resolution and learning.learningBlocker. Rashi 23 says בטלה שני ימים, which is two days.
+- F3, S2: sugyot[1].finalRuling holds "The halacha follows this conclusion..." about a narrative name explanation. It should be empty (P3).
+- F4, S2: sugyot[1].display.whats says "The Mishnah ties the name Parhedrin to two things". It is R. Yehuda's baraita that gives the two reasons, so the wrong layer is credited.
+- F5, S2: sugyot[1].learning.ahaMoment adds "the general rule that a doubt is always treated stringently". Nothing on the page says this.
+- F6, S1: sugyot[2].display.shortSummary says "they were stringent that he need not separate". Rashi 48 has הקילו, which is lenient. Step 2 of the same topic says lenient.
+- F7, S2, doubt: sugyot[0] oneLine, whats and reasoningPattern.notes say "three" separated priests, but the page contrasts only two.
+- F8, S1: the helper English of Rashi 4 and Rashi 32 is exchanged. Rashi 4 shows the "money for the priesthood" English, and Rashi 32 shows the Sadducees and immersion English.
+- F9, S1: the helper English of Rashi 20 and Rashi 25 is exchanged. Rashi 20 shows "its time is not fixed...", and Rashi 25 shows "on the third; and a seventh-day sprinkling without a third".
+
+I found no problems in the segment English, the Rashi links or the topic line ranges. The `notChecked` list in the file says I only read the Sefaria English through once and did not check layout.
+
+Review id: mc1-8b-c4. Findings: S1 = 5, S2 = 4, S3 = 0.
