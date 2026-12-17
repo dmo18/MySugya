@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-15a-c3",
+ "daf": "15a",
+ "pageReading": "L1-12 (s01): Gemara explains the Rabbanan: 'at the time of hatavah burn the incense' (L1). Otherwise the afternoon verse (L2-3) would put lighting before afternoon incense (L4-5); but a baraita on 'from evening to morning' (L6-9): give it its measure; alternatively no service is valid evening to morning except this (the lamps). So the afternoon verse means at the time of lighting (L10-11), likewise morning at the time of hatavah (L11-12). Abba Shaul: different there because of 'oto' (L12-13); Rashi: 'it' alone and no other service, in the morning the verse's order (tend then burn). L13-27 (s02): Rav Pappa: no difficulty, one mishna Rabbanan, the other Abba Shaul; mishna here (ch.1, Rashi 14a) Rabbanan, lottery (Rashi ch.2, 25a) Abba Shaul (L13-15). Gemara: say the latter clause (Rashi ch.3, 31b): he entered to burn incense and tend the lamps, Rabbanan again; first and last Rabbanan, middle Abba Shaul? (L16-19). Rav Pappa: yes (L19-21). Gemara: granted Abaye does not say as Rav Pappa; why does Rav Pappa not say as Abaye? Would the tanna teach two lamps first and then five? (L21-25). Abaye: the first is general instruction, the order is taught later (L25-27); Rashi: five in ch.2, two in ch.3. L27-47 (s03): Mishnah cited: NE corner gives NE, SW gives SW; baraita: R. Shimon Ish HaMitzpa for the tamid gives west then south (L27-32). Reason: R. Yochanan in the name of one of the school of R. Yannai: verse 'goat as sin-offering beside the daily burnt-offering': do a chatat procedure on it; one that is two as olah, two that are two as chatat (L33-38). Why not two-that-are-four plus four-that-are-four? Not found blood atoning twice; counter: found blood half chatat half olah? The verse joined them perforce; answer: there only dividing placements (L38-41). Why not one-that-is-two below and two-that-are-two above? Not found half above half below; challenge from one upward seven downward: like a matzlif, Rav Yehuda demonstrated like one who whips (L41-44); challenge from 'tohoro' of the altar = middle (L44-46); Rabba bar Sheila: no, (answer continues on 15b, catchword agufei L47).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "daytime service that remains invalid after their lighting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "עבודת יום כשירה אחר הדלקתן"
+   },
+   "problem": "Rashi says no daytime service is VALID after the lamps are lit (continuing 'ein lecha'); the English reverses it to 'remains invalid'.",
+   "fix": "daytime service that is valid after their lighting,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two lines exchanged)",
+   "quote": "on all four corners. 'We do not find blood'...passage, taught in the third chapter (31b): 'They brought",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     54
+    ],
+    "quote": "יומא קתני בפ' שלישי"
+   },
+   "problem": "Entry 20 (Hebrew: 'yoma katani bi-perek shlishi (31b) heviu') carries the English of entry 54 ('al arba keranot: lo matzinu damim'), and entry 54 carries the English of entry 20.",
+   "fix": "rashi[20].en: \"passage, taught in the third chapter (31b): 'They brought\"; rashi[54].en: \"on all four corners. 'We do not find blood'\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (English of two lines exchanged)",
+   "quote": "the cleaning of two. 'As a sin-offering to the Lord, in addition to'...that all seven days he tosses [the blood], etc., does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     46
+    ],
+    "quote": "כל שבעת הימים הוא זורק"
+   },
+   "problem": "Entry 38 (Hebrew: 'kol shivat hayamim hu zorek ko lav') carries the English of entry 46 ('hatavat shtayim: lechatat lashem al'), and entry 46 carries the English of entry 38.",
+   "fix": "rashi[38].en: \"that all seven days he tosses [the blood], etc., does not\"; rashi[46].en: \"the cleaning of two. 'As a sin-offering to the Lord, in addition to'\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid / invalid)",
+   "quote": "the lamps would not be the only service invalid from evening to morning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אין לך עבודה שכשרה מערב עד בקר אלא זו בלבד"
+   },
+   "problem": "The baraita says the lamps are the only service VALID from evening to morning; the correction says 'invalid', reversing the proof and contradicting the topic's other fields.",
+   "fix": "the lamps would not be the only service valid from evening to morning, as the baraita teaches."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the cleaning of three lamps...five lamps, then three...three in the third...five lamps and then three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ברישא הטבת שתי נרות והדר הטבת חמש נרות"
+   },
+   "problem": "The Gemara and Rashi (entries 13, 35, 45-46) speak of the cleaning of TWO lamps after five; the topic says 'three lamps' throughout (and 'three stages' in the background item).",
+   "fix": "Replace 'three lamps' / 'three' with 'two lamps' / 'two' throughout the topic; 'tended in two stages, five lamps and then two'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אורויי בעלמא הוא דקא מורי"
+   },
+   "problem": "Nothing on the page discusses doubts or stringency; the sentence adds a general halachic rule the amud does not state.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled for an undecided discussion",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אין רישא וסיפא רבנן"
+   },
+   "problem": "The topic is an undecided analysis of how to read the mishnayot (takeaway open_question, 'does not decide between them'); no ruling is stated, so finalRuling must be empty.",
+   "fix": "\"\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa (as the Gemara answers for him)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "בשלמא אביי לא אמר כרב פפא"
+   },
+   "problem": "Step 3 is the Gemara's own question ('Granted Abaye... but Rav Pappa, why does he not say as Abaye?'), asked about Rav Pappa, not spoken by him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names (two sages exchanged)",
+   "quote": "one of the school of Rav Yehuda...Rabbi Yannai showed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     44
+    ],
+    "quote": "משום חד דבי ר' ינאי"
+   },
+   "problem": "Rabbi Yochanan cites one of the school of Rabbi Yannai (line 33), and it is Rav Yehuda who demonstrated 'like one who whips' (line 44: machvei Rav Yehuda kimnagdana). The topic exchanges the two names.",
+   "fix": "'one of the school of Rabbi Yannai' in oneLine, whats and step-02 speaker; 'Rav Yehuda showed it' in whats and step-05 text."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Mishna and a Mishnah (Rabbi Shimon Ish HaMitzpa)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ותני עלה ר\"ש איש המצפה"
+   },
+   "problem": "Rabbi Shimon Ish HaMitzpa's change is taught in a baraita ('v'tani alah'), as the step's own text says, not in a Mishnah.",
+   "fix": "Mishna and a baraita (Rabbi Shimon Ish HaMitzpa)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "conceptRefs, relatedSugyot ids and topicTags were checked only for fit, not against an outside registry",
+  "Sefaria English (segmentEn) read for consistency only; no defects found"
+ ]
+}

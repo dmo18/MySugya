@@ -1,0 +1,119 @@
+{
+ "reviewId": "mc1-15a-c2",
+ "daf": "15a",
+ "pageReading": "Lines 1-12: Gemara explains the Rabbanan read 'at the time of tending the lamps burn the incense', proved from the afternoon verse and the baraita 'from evening to morning' (only the lamps are valid all night); Abba Shaul answers 'it is different there, since it is written oto'. Lines 13-27: Rav Pappa says the two mishnayot follow different tannaim (here the Rabbanan, lottery Abba Shaul); the Gemara objects from the later clause (again Rabbanan, so first and last Rabbanan, middle Abba Shaul) and Rav Pappa says yes; Abaye does not say like Rav Pappa; Rav Pappa asks why he did not say like Abaye (two lamps before five); Abaye says the first mishna is only instruction and the order is taught later. Lines 27-47: Rabbi Shimon Ish HaMitzpa's baraita (west then south); Rabbi Yochanan for one of the school of Rabbi Yannai derives a sin-offering procedure from the verse; one that is two / two that are two; the proposal two that are four / four that are four refused (blood does not atone twice); Rabbi Shimon's scheme is only a division of placements; the split above and below refused, mishna one above seven below answered 'like a matzlif'; mishna 'tohoro' challenged; Rabba bar Sheila says no; catchword at line 47.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": ["rashi[15].en", "rashi[20].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line (exchanged English)",
+   "quote": "passage, taught in the third chapter (31b): 'They brought",
+   "hebrew": {"src": "r", "lines": [15], "quote": "והא דתנן נרות ברישא אבא שאול"},
+   "problem": "The English of Rashi 15 belongs to Rashi 20 and the English of Rashi 20 ('and that which we learned puts the lamps first is Abba Shaul's view') belongs to Rashi 15. Each helper line translates the other line.",
+   "fix": "Rashi 15: 'and that which we learned puts the lamps first is Abba Shaul's view:'. Rashi 20: 'passage, taught in the third chapter (31b): They brought'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[46].en", "rashi[59].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew line (exchanged English)",
+   "quote": "an actual sin-offering procedure. 'So then let him place one, etc.' -",
+   "hebrew": {"src": "r", "lines": [46], "quote": "הטבת שתים"},
+   "problem": "Rashi 46 ends the Abaye comment (the cleaning of two, then 'a sin-offering to the Lord, upon') but its English is that of Rashi 59, and Rashi 59 ('a sin-offering procedure; and let him place one') carries the English of 46 ('the cleaning of two. As a sin-offering to the Lord, in addition to').",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.title", "sugyot[1].display.oneLine", "sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.learnerQuestion", "sugyot[1].learning.coreTension", "sugyot[1].learning.coreMove", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.ahaMoment", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[0].speaker", "sugyot[1].argumentFlow[0].text", "sugyot[1].argumentFlow[1].text", "sugyot[1].argumentFlow[2].text", "sugyot[1].argumentFlow[3].speaker", "sugyot[1].argumentFlow[3].text", "sugyot[1].argumentFlow[4].speaker", "sugyot[1].argumentFlow[4].text", "sugyot[1].misconceptions[1].misconception", "sugyot[1].quizSeeds[0].answer", "sugyot[1].quizSeeds[1].question"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Abaye and Rav Pappa exchanged through the whole topic)",
+   "quote": "Abaye assigns the first-chapter mishna to the Rabbanan and the lottery mishna to Abba Shaul",
+   "hebrew": {"src": "g", "lines": [13], "quote": "רב פפא אמר לא קשיא"},
+   "problem": "In the Hebrew Rav Pappa splits the mishnayot (Rabbanan/Abba Shaul) and accepts first and last Rabbanan, middle Abba Shaul; Abaye is the one who does not say so, and Abaye is the one who answers 'it is only instruction (orovei)'. The topic assigns each to the other, and also reverses 'Granted, Rav Pappa does not say as Abaye ... But Abaye, why not as Rav Pappa'. The page summary has it right and contradicts the topic.",
+   "fix": "Exchange Abaye and Rav Pappa in every one of these fields (Rav Pappa splits and says yes; Abaye answers general instruction; Rav Pappa will not say as Abaye because of two before five)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreTension"],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid / invalid)",
+   "quote": "the lamps are the only service invalid from evening to morning",
+   "hebrew": {"src": "g", "lines": [8, 9], "quote": "אין לך עבודה שכשרה מערב עד בקר"},
+   "problem": "The baraita says the lamps are the only service that is valid (kesheira) from evening to morning, not invalid. The same topic's other fields say valid.",
+   "fix": "the lamps are the only service valid from evening to morning"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[0].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an undecided dispute",
+   "quote": "The halacha follows this conclusion: On this amud the Rabbanan read both verses as",
+   "hebrew": {"src": "g", "lines": [12], "quote": "ואבא שאול אמר לך שאני"},
+   "problem": "finalRuling claims a halachic conclusion, but the topic's own takeaway says the Gemara does not decide between the Rabbanan and Abba Shaul; no ruling is stated in the lines.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[2].display.whats", "sugyot[2].learning.memoryAnchor", "sugyot[2].argumentFlow[1].text", "sugyot[2].argumentFlow[2].text", "sugyot[2].argumentFlow[4].text", "sugyot[2].visualizableElements[0].item", "sugyot[2].visualizableElements[1].item", "sugyot[2].visualizableElements[2].item", "sugyot[2].quizSeeds[1].answer", "sugyot[2].glossary[0].en", "sugyot[2].prerequisiteKnowledge[0]"],
+   "severity": "S1",
+   "rule": "S1 wrong number (two changed to three through the whole topic)",
+   "quote": "One placement that is three, as a burnt-offering, and three that are three, as a sin-offering.",
+   "hebrew": {"src": "g", "lines": [37], "quote": "נותן אחת שהיא שתים"},
+   "problem": "The Hebrew says one that is two (burnt-offering) and two that are two (sin-offering); two that are four and four that are four; placements on two corners, each reaching two sides. The topic says three throughout ('three that are four', 'three opposite corners', 'each placement reaching three sides', 'burnt-offering's three placements'). The page glossary and memoryAnchor ('Two-that-are-four') say two.",
+   "fix": "Change three to two in every one of these places."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[2].argumentFlow[5].speaker"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishna and a baraita (Rabbi Shimon Ish HaMitzpa)",
+   "hebrew": {"src": "g", "lines": [45, 46], "quote": "אמר רבה בר שילא לא"},
+   "problem": "Step 6 is the Gemara's challenge from a mishna followed by Rabba bar Sheila's answer; Rabbi Shimon Ish HaMitzpa and a baraita do not speak on lines 44-46.",
+   "fix": "Gemara (challenge from a mishna), then Rabba bar Sheila"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[2].learning.coreMove"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "of the three mishnayot raised against that",
+   "hebrew": {"src": "g", "lines": [43, 44], "quote": "ולא והתנן הזה"},
+   "problem": "Two mishnayot are raised against the refusal (one upward seven downward; tohoro of the altar), not three, as the summary and step 5 and 6 say.",
+   "fix": "of the two mishnayot raised against that"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": ["sugyot[2].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {"src": "g", "lines": [45], "quote": "מאי לאו אפלגיה דמזבח"},
+   "problem": "Nothing on the page speaks of doubt or a stringency rule; this sentence is added and not drawn from the lines.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[2].learning.takeaway.text"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "is explained from the Mishnah",
+   "hebrew": {"src": "g", "lines": [33], "quote": "אמר ר' יוחנן משום חד דבי ר' ינאי"},
+   "problem": "Rabbi Shimon Ish HaMitzpa's split is explained by Rabbi Yochanan citing a verse (amoraic derivation), not from the Mishnah; the Mishnah only gives the standard placement.",
+   "fix": "is explained from a verse (Rabbi Yochanan for one of the school of Rabbi Yannai)"
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 110, "rashiLinesChecked": 66, "segmentsChecked": 17},
+ "notChecked": ["Sefaria English and layout owner layers were read but not judged line by line"]
+}

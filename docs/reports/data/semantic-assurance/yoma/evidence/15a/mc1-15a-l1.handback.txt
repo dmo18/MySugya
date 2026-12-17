@@ -1,0 +1,14 @@
+Ledger for Yoma 15a (review id mc1-15a-l1) is filled at /tmp/rev/mc1-15a-l1/ledger.json.
+
+1. Entries filled: 208 of 208 across the three topics (s01 lines 1-12, s02 lines 13-27, s03 lines 27-47). dafEndState is COMPLETE, COMPLETE and MID_SENTENCE (line 47 is the catchword after "אמר רבה בר שילא לא"). All 16 stale-content sweep categories have a specific note per topic.
+2. Claims quoted: 472 Hebrew quotes. METADATA entries carry a one-sentence note instead of a quote. Topic s01 has a continuity declaration (14b lines 25-31), used for the Rabbanan speaker on step-01 and for the previous-amud background items.
+3. Defects recorded: S1=0, S2=0, S3=2. Both are in s02 and overstate Abaye's side:
+   - `display.oneLine` says "each side explains why it does not take the other's answer".
+   - `learning.takeaway.text` says "gives each one's reason for not taking the other's answer".
+   The Gemara gives only Rav Pappa's reason (lines 24-25). For Abaye it says only that he will not establish the split (lines 21-23). Only Rashi's bracketed gloss (entries 31-32) hints at a reason.
+4. Checker result: FAIL, with only those two recorded S3 defects reported. Each needs a repair or a lead ruling. No quote problems remain.
+5. Two things I did not record as defects:
+   - In s01, the identification of the Rabbanan as the holders of the line-1 reading rests on 14b. The checker allows previous-amud quotes only on background fields and the speaker. For label, display and learning fields I quoted line 12, where Abba Shaul answers them, and said so in the claim text.
+   - The s02 `display.whats` says Rashi has "both" mishnayot speak of two lamps. Rashi entry 13 says only "regarding the cleaning of two lamps", and I read "both" as a faithful paraphrase.
+
+mc1-15a-l1: defects S1=0 S2=0 S3=2

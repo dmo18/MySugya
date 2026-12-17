@@ -1,0 +1,477 @@
+{
+ "reviewId": "mc1-15a-d2",
+ "daf": "15a",
+ "pageReading": "Lines 1-12: continuing 14b, the Rabbanan read 'at the time of cleaning you burn incense' because otherwise the afternoon would also be lamps then incense; the baraita on 'from evening to morning' (6-9) shows lighting is the last service; Abba Shaul (12-13): different there, because 'oto' is written. 13-27: Rav Pappa says the mishnayot differ by tanna (Rabbanan vs Abba Shaul); the seifa (16-20) is Rabbanan, so first and last Rabbanan and middle Abba Shaul, which Rav Pappa accepts; Gemara asks why Rav Pappa does not say like Abaye (21-24): does the tanna teach two lamps then five; Abaye: orvei be'alma, the order is taught later (25-27). 27-47: the gufa: NE then SW corner; R. Shimon Ish HaMitzpa gives west then south; why? R. Yochanan: Num. 28:15 treats the tamid as an olah done with a chatat procedure (33-37); proposal of two-that-are-four and four-that-are-four rejected (38-40), perforce hekesh; 'there it is only division of the gifts' (41); proposal below/above rejected (41-43); mishna one above seven below, answered 'like a lasher' (43-44); mishna 'tohoro' as half the altar (44-46); Rabba bar Sheila says no, 'on its body' (46-47, catchword), continuing on 15b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English opposite of Hebrew",
+   "quote": "no service that is invalid",
+   "problem": "Rashi says the service is valid (שכשירה); the English says invalid, the opposite.",
+   "fix": "'You have no service that is valid' - meaning there is no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אין לך עבודה שכשירה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "that all seven days he tosses the blood, etc., does not",
+   "problem": "The English of entries 9 and 38 is exchanged: entry 9 (about the time of lighting and incense) carries the translation of entry 38 (all seven days he tosses the blood) and the reverse.",
+   "fix": "Entry 9: 'the lighting there must be a burning of incense, is what is meant'; entry 38: 'that all seven days he tosses the blood, etc., does not'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "הדלקה תהא מיקטרא קטורת"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "the cleaning of five in the second chapter, and taught in the third chapter",
+   "problem": "English of entries 42 and 45 is exchanged: 42 (High Priest occupied in the service all seven days) shows the text of 45 (cleaning five in chapter two, taught in chapter three) and the reverse.",
+   "fix": "Entry 42: 'occupied with the service all seven days, so that he'; entry 45: 'the cleaning of five in the second chapter, and taught in the third chapter'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "עסוק בעבודה כל שבעה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged through the whole topic",
+   "quote": "Abaye resolves this by attributing the first chapter's mishna (risha) and the seder-hayom mishna (seifa) to Rabbanan",
+   "problem": "Abaye and Rav Pappa are exchanged throughout topic 2. On the page Rav Pappa (l13, l16-20) says the mishnayot follow different tannaim (risha and seifa Rabbanan, metzi'ta Abba Shaul), Abaye does not say this; Abaye (l25) is the one who says 'orvei be'alma' (general instruction); Rav Pappa is the one who asks 'does the tanna teach two lamps first and then five' (l24). Step speakers step-01 (should be Rav Pappa), step-03b (should be Rav Pappa) and step-04 (should be Abaye), and the sentence 'why doesn't Abaye follow Rav Pappa' (should be: why doesn't Rav Pappa follow Abaye) are all reversed. The step source notes (Rav Pappa's resolution, Abaye's answer) already say the right names.",
+   "fix": "Swap Abaye and Rav Pappa everywhere in the topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "בשלמא אביי לא אמר כרב פפא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "(cleaning the two lamps before the incense)",
+   "problem": "Says the Rabbanan clean the two lamps before the incense. The page and Rashi (14, 15) say the Rabbanan put the incense first and the lamps after; Abba Shaul puts the lamps first. The same sentence also says Abba Shaul has 'incense before the five lamps', which is also wrong (Rashi 29: no one holds incense precedes the five lamps).",
+   "fix": "Rabbanan: incense, then the (last two) lamps. Abba Shaul: lamps before incense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "הקטורת ולהיטיב את הנרות אתאן לרבנן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "count as invalid",
+   "problem": "The question asks why the scheme counts as invalid; the Gemara defends the scheme as acceptable because the hekesh forces it. Reversed polarity.",
+   "fix": "Why is R. Shimon ish HaMitzpah's scheme acceptable despite having no prior precedent?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הכא נמי בעל כרחן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "when the Mishnah itself demands it",
+   "problem": "The forcing source is the verse (hekesh of Scripture, 'הקישן הכתוב'), not the Mishnah.",
+   "fix": "...when Scripture itself demands it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "הכא נמי בעל כרחן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong fact contradicted by Rashi",
+   "quote": "on the curtain",
+   "problem": "The 'one above, seven below' sprinkling of the bull's blood is toward the thickness of the Ark cover (Rashi 61, Gemara English 'Ark cover'), not on the curtain.",
+   "fix": "...sprinkled one-above-seven-below at the Ark cover...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "כנגד עובי של כפורת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan (in the name of the house of R. Yannai)",
+   "problem": "Step-04 (the objection 'let us give two that are four' answered by 'perforce Scripture juxtaposed them', and the 'there it is merely a division of the gifts' reply) is anonymous Gemara; R. Yochanan's statement ends after 'how so' (l36).",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "התם פיסוק מתנות בעלמא היא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[2].learning.takeaway.type",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "P1, P3, P4 cut-off sugya presented as resolved",
+   "quote": "Resolved: R. Shimon ish HaMitzpah's corner-based scheme",
+   "problem": "The amud ends mid-answer (Rabba bar Sheila 'no, ...' and the catchword 'on its body'). The write-up states that both Yom Kippur precedents are 'explained away', says what the 'pure part' answer is, calls the topic Resolved, gives a finalRuling and a resolved_ruling takeaway that the lines do not state; the Gemara never says R. Shimon's scheme 'stands'.",
+   "fix": "finalRuling empty; takeaway open or say the answer to the second precedent begins and continues on 15b.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אמר רבה בר שילא לא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "Yom Kippur goat-chatat",
+   "problem": "The verse is cited on the page as 'a goat for a sin-offering' with no mention of Yom Kippur (Sefaria English cites Numbers 28:15). Naming it the Yom Kippur goat is added and not on the page.",
+   "fix": "'the verse that juxtaposes the goat sin-offering with the daily burnt-offering'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ושעיר עזים אחד לחטאת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 argument direction",
+   "quote": "and we have no precedent for blood that is half chatat and half olah",
+   "problem": "On the page 'וכי מצינו דמים שחציין חטאת וחציין עולה' is the Gemara's counter-question that undercuts the rejection and leads to 'perforce the verse juxtaposes them'; the write-up presents it as a second reason the fuller proposal is rejected.",
+   "fix": "Rejected: no blood atones twice. Counter: and did we find half chatat and half olah? Rather, perforce the verse juxtaposed them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "דמים שחציין חטאת וחציין עולה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence about later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says what became accepted practice; added claim beyond the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "ואבא שאול אמר לך"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah",
+   "problem": "'oto' is in the verse (Ex. 27:21), not the Mishnah, and the quoted words 'and when Aaron lights it' are not that verse; also the Rabbanan do not read 'oto' as an analogy (only Abba Shaul uses it).",
+   "fix": "In the verse 'oto'... Abba Shaul reads it as a restriction.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "התם דכתיב אותו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ketoret goes with (before) the remaining five lamps",
+   "problem": "Rashi (29) says nobody holds the incense precedes all five lamps; the Rabbanan put it before the last two lamps. 'Five' is wrong.",
+   "fix": "...before the remaining two lamps.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "קטורת קודמת לחמש הנרות"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P11 boundary claim",
+   "quote": "just past this sugya's boundary",
+   "problem": "The word 'oto' is in segment l12, which belongs to this topic (line 12-13), so saying it is just past the boundary is imprecise.",
+   "fix": "Say 'oto' is quoted in the last line of this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "התם דכתיב אותו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong source",
+   "quote": "three separate Tamid mishnayot",
+   "problem": "The mishnayot (14a, 25a, 31b chapters one, two, three) are mishnayot of Yoma (Rashi 16-20, Gemara English: tractate Yoma), not of Tamid.",
+   "fix": "Say mishnayot of Yoma (first, second and third chapter).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דפירקא קמא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[1].sourceRefs[0].lineId"
+   ],
+   "severity": "S2",
+   "rule": "P2 link names no segment",
+   "quote": "yoma-015a-l26",
+   "problem": "There is no segment yoma-015a-l26; the words 'אורויי בעלמא' stand on line 26 inside segment yoma-015a-l25 (as step-04 links).",
+   "fix": "lineId yoma-015a-l25 with vilnaLine 26.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "אורויי בעלמא הוא דקא מורי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 bottom line not a ruling",
+   "quote": "No definitive ruling given",
+   "problem": "finalRuling holds a restatement of a dispute (topic 0) or a no-ruling sentence (topic 1) rather than staying empty for an unresolved topic.",
+   "fix": "Leave empty.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose",
+   "quote": "why it fails",
+   "problem": "'R. Shimon's attempted combination and why it fails' reads as if R. Shimon's scheme fails; the proposals that fail are the fuller and height-based ones.",
+   "fix": "Say the fuller combination and why it fails.",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].type",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose type",
+   "quote": "confirming that only the middle mishna",
+   "problem": "On the page the Gemara raises the seifa as a difficulty for Rav Pappa ('first and last Rabbanan, middle Abba Shaul!'), which Rav Pappa then accepts; 'support/confirms' fits loosely.",
+   "fix": "type challenge.",
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0].lineId",
+    "sugyot[0].quizSeeds[1].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 tooling form",
+   "quote": "yoma-15a-l01",
+   "problem": "lineId uses 'yoma-15a-l01' form rather than the segment id 'yoma-015a-l01' used elsewhere.",
+   "fix": "yoma-015a-l01, yoma-015a-l12.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against print, Sefaria English (owner-only layers), layout"
+ ]
+}

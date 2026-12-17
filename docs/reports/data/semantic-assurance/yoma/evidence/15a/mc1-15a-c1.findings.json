@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-15a-c1",
+  "daf": "15a",
+  "pageReading": "Lines 1-12: the Gemara completes the Rabbanan's reading of the morning verse (begun at the foot of 14b): 'at the time of tending, burn the incense'. Proof (lines 1-5): otherwise the afternoon verse 'ובהעלות אהרן את הנרות בין הערבים יקטירנה' would mean lamps first, then afternoon incense; and a baraita (line 6 'והתניא', lines 6-9) on 'מערב עד בקר' teaches that the lamp is given oil to burn all night, and alternatively that no service is valid from evening to morning except this alone. So (lines 9-12) the afternoon means 'בעידן הדלקה' and the morning 'בעידן הטבה'. Lines 12-13: Abba Shaul answers 'שאני התם דכתיב אותו' (Rashi: 'it' alone and no other, while the morning keeps the verse's order). Lines 13-27: Rav Pappa resolves the contradiction between the mishnayot (Rashi: both about the tending of two lamps): this mishna (first chapter, 14a) is the Rabbanan, the lottery mishna (Rashi: 25a) is Abba Shaul. The Gemara objects from the latter clause (Rashi: 31b), 'נכנס להקטיר את הקטורת ולהיטיב את הנרות' is again the Rabbanan, so first and last Rabbanan and middle Abba Shaul; Rav Pappa says 'אין' (lines 19-21). The Gemara asks (lines 21-25): granted Abaye does not say as Rav Pappa, but why does Rav Pappa not say as Abaye? Because the tanna would teach the tending of two lamps first and then of five. Abaye answers (lines 25-27) 'אורויי בעלמא', the order is taught later. Lines 27-47: 'גופא': the mishna on the northeast and southwest placements, and the baraita that R. Shimon Ish HaMitzpa changes the tamid (west then south). Reason (lines 33-36): R. Yochanan in the name of one of the school of R. Yannai, the verse of the goat sin-offering 'על עולת התמיד': it is a burnt-offering, do with it a sin-offering procedure; so one-that-is-two as a burnt-offering and two-that-are-two as a sin-offering (36-38). Proposal two-that-are-four and four-that-are-four (38-39), refused: blood does not atone and atone again (39). Counter: have we found blood half sin-offering half burnt-offering? Perforce the verse joined them (40-41). Answer: there it is only a division of placements (41). Proposal one below, two above (41-42), refused: no blood half above half below (42-43). Challenge from 'one upward and seven downward' (43-44), answered 'כמצליף', Rav Yehuda: 'כמנגדנא' (44). Second challenge 'על טהרו של מזבח' = middle (44-46). Rabba bar Sheila: 'לא' (46); line 47 is the catchword 'אגופיה'; his answer continues on 15b.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en", "rashi[56].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English that does not translate its line (English exchanged between two lines)",
+      "quote": "and then goes on to atone a second, separate atonement",
+      "hebrew": {"src": "r", "lines": [4], "quote": "טבת ואם יותיר בקצרה יותיר"},
+      "problem": "Rashi 4 speaks of the night of Tevet and leftover oil, and opens 'אין לך עבודה שכשירה'; its English belongs to Rashi 56 ('וחוזרין ומכפרין כפרה אחרת'). Rashi 56 in turn carries the English of Rashi 4 ('Tevet; and if oil is left over...'). The two English lines are exchanged.",
+      "fix": "rashi[4].en: \"Tevet; and if oil is left over on a shorter night, let it remain. 'You have no service that is valid' - meaning there is no\"; rashi[56].en: \"and then goes on to atone a second, separate atonement\""
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (valid / invalid)",
+      "quote": "daytime service that remains invalid after their lighting",
+      "hebrew": {"src": "r", "lines": [5], "quote": "לך עבודת יום כשירה אחר הדלקתן"},
+      "problem": "Rashi says there is no daytime service that is valid (כשירה) after the lighting. The English says 'invalid', reversing the statement.",
+      "fix": "daytime service that is valid after their lighting,"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[30].en", "rashi[57].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English that does not translate its line (English exchanged between two lines)",
+      "quote": "'It is merely a division of the blood-placements' - since",
+      "hebrew": {"src": "r", "lines": [30], "quote": "רישא וסיפא. דסדר יומא רבנן"},
+      "problem": "Rashi 30 is the lemma 'רישא וסיפא' (the first and last clauses are the Rabbanan), but its English is that of Rashi 57 ('פיסוק מתנות בעלמא הוא. הואיל'); Rashi 57 carries Rashi 30's English. Exchanged.",
+      "fix": "rashi[30].en: \"'The first and last clauses' - of the order-of-the-day passage are the Rabbis'\"; rashi[57].en: \"'It is merely a division of the blood-placements' - since\""
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "clashes with the Mishnah on 'from evening until morning'",
+      "hebrew": {"src": "g", "lines": [6], "quote": "והתניא מערב עד בקר"},
+      "problem": "The teaching on 'from evening until morning' is introduced with 'והתניא', a baraita, not a Mishnah; the same topic elsewhere calls it a baraita.",
+      "fix": "clashes with the baraita on 'from evening until morning'"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later codification added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [12, 13], "quote": "ואבא שאול אמר לך שאני התם דכתיב אותו"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling; the amud leaves the Rabbanan and Abba Shaul undecided.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for an unresolved topic",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [12, 13], "quote": "ואבא שאול אמר לך שאני התם דכתיב אותו"},
+      "problem": "The topic ends with Abba Shaul's answer and its takeaway says the Gemara does not decide; finalRuling must be empty, and presenting the open dispute as 'the halacha' is wrong.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.coreTension", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[3].label", "sugyot[1].argumentFlow[3].text", "sugyot[1].argumentFlow[4].text", "sugyot[1].visualizableElements[1].item", "sugyot[1].quizSeeds[1].question", "sugyot[1].quizSeeds[1].answer", "sugyot[1].prerequisiteKnowledge[1]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three lamps",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "הטבת שתי נרות והדר הטבת חמש נרות"},
+      "problem": "The Gemara and Rashi (13, 35, 46) speak of the tending of two lamps (שתי נרות / שתים), not three. The topic says 'three' throughout, including 'tended in three stages, five lamps and then three'. The page summary correctly says two.",
+      "fix": "Replace 'three lamps' / 'three' with 'two lamps' / 'two' in every listed field; prerequisiteKnowledge[1]: 'The lamps are tended in two stages, five lamps and then two'."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[1].label"],
+      "severity": "S1",
+      "rule": "S1 wrong direction (accepts / rejects)",
+      "quote": "and Rav Pappa rejects it",
+      "hebrew": {"src": "g", "lines": [20], "quote": "לך רב פפא אין רישא וסיפא רבנן ומציעתא"},
+      "problem": "Rav Pappa answers 'אין' (yes) and accepts the split; he does not reject the objection's conclusion. The step's own text says 'yes'.",
+      "fix": "The latter clause is again the Rabbanan, and Rav Pappa accepts it"
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Abaye (as the Gemara answers for him)",
+      "hebrew": {"src": "g", "lines": [21, 23], "quote": "אלא רב פפא מאי טעמא לא אמר"},
+      "problem": "Step-03 is the Gemara's own question ('בשלמא אביי... אלא רב פפא מאי טעמא'), not an answer by Abaye.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.oneLine", "sugyot[2].display.whats", "sugyot[2].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8 names",
+      "quote": "in the name of one of the school of Rabba",
+      "hebrew": {"src": "g", "lines": [33], "quote": "משום חד דבי ר' ינאי"},
+      "problem": "Rabbi Yochanan cites one of the school of Rabbi Yannai, not of Rabba. The page summary has it right.",
+      "fix": "in the name of one of the school of Rabbi Yannai"
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.takeaway.text", "sugyot[2].learning.memoryAnchor", "sugyot[2].argumentFlow[5].text", "sugyot[2].misconceptions[1].correction", "sugyot[2].quizSeeds[1].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8 names",
+      "quote": "Rabbi Yannai bar Sheila",
+      "hebrew": {"src": "g", "lines": [46], "quote": "אמר רבה בר שילא לא"},
+      "problem": "The answer at line 46 is by Rabba bar Sheila, not 'Rabbi Yannai bar Sheila'. The summary and the step's own source note have Rabba bar Sheila.",
+      "fix": "Rabba bar Sheila"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 66, "segmentsChecked": 17},
+  "notChecked": ["conceptRefs values against Sefaria segment numbering beyond the packet's sefariaRef fields", "Hebrew letters against a printed Vilna (outside the packet)"]
+}

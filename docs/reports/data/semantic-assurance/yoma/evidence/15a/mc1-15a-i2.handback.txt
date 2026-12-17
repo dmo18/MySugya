@@ -1,0 +1,13 @@
+All 39 findings are ruled in /tmp/adj2/15a/rulings.json, and the file parses as JSON. The ledger had no defects, so ledgerRulings is empty.
+
+CONFIRMED rulings (real errors in the clean text):
+- mc1-15a-d2 F14, S3: the clean s01 display.hint puts 'oto' in the verse "and when Aaron lights it". The word אוֹתוֹ is in Ex 27:21 (יערוך אותו), not in the lighting verse the hint quotes. The meaning is intact and other fields name the verse correctly. The 'Mishnah' part of the finding was planted.
+- mc1-15a-d2 F18, S2: the clean s02 quizSeeds[1].sourceRefs[0] names lineId yoma-015a-l26. No such segment exists; the words אוֹרוֹיֵי בְּעָלְמָא are in segment l25 (P2).
+
+All other findings are PLANTED. In each, the clean field is right, for example "valid" for כשירה, "two" for שתים, "Rabba bar Sheila", "from the verse", and an empty finalRuling.
+
+Other things I noticed:
+- Not a ruled finding: clean s01 quizSeeds[0] uses lineId "yoma-15a-l01", which is not in the segment-id format.
+- The F4 swap of Abaye and Rav Pappa in d2 is not a real error. The clean packet already matches the Hebrew: Rav Pappa gives the risha/seifa Rabbanan, metzi'ta Abba Shaul split, and Abaye answers אורויי בעלמא.
+
+mc1-15a-i2: PLANTED=37 CONFIRMED=2 REJECTED=0 SPILLOVER=0

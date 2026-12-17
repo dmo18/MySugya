@@ -1,0 +1,25 @@
+I reviewed Yoma 15a blind and wrote the findings to /tmp/rev/mc1-15a-c3/findings.json. The self-check (reviewer_selfcheck.py) passes on form.
+
+I found 10 problems: 7 at S1 and 3 at S2. None are in the Sefaria English, line ranges or source links.
+
+**Rashi helper English (3, all S1)**
+- **F1, entry 5:** the English says "remains invalid", but the Hebrew says "כשירה" (valid).
+- **F2, entries 20 and 54:** these two entries have each other's English.
+- **F3, entries 38 and 46:** these two entries also have each other's English.
+
+**Topic 1 (lines 1 to 12)**
+- **F4 (S1):** the misconception correction says "the only service invalid from evening to morning". The baraita says the lamps are the only *valid* service.
+
+**Topic 2 (lines 13 to 27)**
+- **F5 (S1):** "three lamps" appears throughout the topic. The Gemara and Rashi say "הטבת שתי נרות" (two lamps). This affects 9 fields.
+- **F6 (S2):** the takeaway adds a general rule that a doubt is always treated stringently. Nothing on the page says this.
+- **F7 (S2):** `finalRuling` is filled in ("The halacha follows..."). The discussion is undecided, so under P3 it must be empty.
+- **F8 (S1):** the speaker of step-03 is given as Rav Pappa. It is the Gemara's own question about him.
+
+**Topic 3 (lines 27 to 47)**
+- **F9 (S1):** two names are swapped across 4 fields. Line 33 is "school of Rabbi Yannai" (the topic says Rav Yehuda). Line 44 has Rav Yehuda demonstrating "like one who whips" (the topic says Rabbi Yannai).
+- **F10 (S2):** step-01 credits Rabbi Shimon Ish HaMitzpa's change to a Mishnah. Line 29 has "ותני עלה", so it is a baraita.
+
+**Not checked:** conceptRefs, relatedSugyot ids and topicTags were checked only for fit, not against any outside registry.
+
+mc1-15a-c3: S1=7 S2=3 S3=0
