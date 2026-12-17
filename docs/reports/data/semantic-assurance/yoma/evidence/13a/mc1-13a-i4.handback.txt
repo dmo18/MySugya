@@ -1,0 +1,23 @@
+I ruled on every finding in both to-rule.json files and wrote rulings.json in each folder (/tmp/adj7/13a/rulings.json and /tmp/adj7/13b/rulings.json).
+
+**13a (3 findings, all S3).** d1 F18 is P2: the Vilna line is right, but the link names a segment that begins later on that line. d1 F19 and d2 F16 name segment ids in the wrong form ('yoma-13a-l02' and 'yoma-13a-l01') with the right Vilna lines, a tooling-form S3. None was raised.
+
+**13b, v1 (13 findings).**
+- **Raised to S1:** d2 F11. Step-03 says "If Wife 2 dies, Wife 1's get stands". The Hebrew 'דאי מייתא הא קיימא הא' and Rashi 1 ('קיימא הך דאין גיטה גט') say her condition fails, her get is not a get, and she remains his wife. The write-up reverses that. Not on the final page.
+- **Raised to S2, none still on the final page:**
+  - d1 F23 says what the cut-off continuation is (P1).
+  - d1 F25 is a claim resting on lines 20-23, outside topic s01's range.
+  - d1 F26 is a learningBlocker that contradicts the same topic's coreMove.
+  - d2 F15 credits "the mishna of Yoma" for a baraita (wrong layer).
+  - d2 F16 puts "resolved on 14a" and a non-ruling into finalRuling (P1, P3).
+  - d2 F17 says "seven failed formulas", but 13a shows four ('שתמותי', 'שלא תמותי', 'שתמות אחת מכם', 'שלא תמות חברתיך'). I could not decide that number cleanly from the page, so I did not clear it, and rated it S2 instead of the reviewer's S3.
+  - d2 F18 misstates the objection at line 20 as "the formula creates an impossible levirate situation". The objection is to the one-house derivation: 'לא יתייבמו'.
+- **Stayed S3:** d1 F21 (P2), F24, F27 and F28. F24 follows Rashi 21 ('יהא עסוק בהקרבה').
+- **Rejected:** d1 F22. Rashi 19-21 ('מצוה... כדי לפכח צערו') gives that reason, and the English on l24 says the same.
+
+**13b, v2 (1 finding).** c1 F11 stays S3. The "13a" label in the topic s02 coreTension points off the page, but Rashi 2 and 5-6 ('כיון דאמרן לעיל', 'ואת אמרת לעיל') and the Hebrew's 'אלא מעתה' support the content.
+
+I checked every S1 and S2 against packet-final.json. In each case `stillOnFinalPage` is false, and I recorded it in the ruling. I did not set `ownerLayer` on any ruling.
+
+mc1-13a-i4: CONFIRMED S3 x3; no S1, S2 or REJECTED rulings.
+mc1-13b-i4: CONFIRMED S1 x1, CONFIRMED S2 x7, CONFIRMED S3 x5, REJECTED NONE x1.

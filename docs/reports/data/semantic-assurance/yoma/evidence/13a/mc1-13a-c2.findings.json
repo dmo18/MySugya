@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-13a-c2",
+ "daf": "13a",
+ "pageReading": "Lines 1-5: halacha like R. Yosei (begun at 12b by Rabba bar bar Chana for R. Yochanan); R. Yosei concedes the second's service is valid if he served, and per Rav Yehuda citing Rav that if the first dies the second returns; Gemara: obvious? answer: lest you say he is a rival during lifetime. 5-8: R. Yehuda: another wife too; Rabbanan: impurity common, death not. 8-12: Sages tell R. Yehuda no end; Gemara: well said; R. Yehuda: one death yes, two no; Rabbanan: if concern, even two. 12-15: let Rabbanan say it for themselves; priest is diligent; since a rival is made he is more diligent. 15-32: is a wife 'his house'; betroth, marry, two houses, divorce, conditional get: that you die, that you not die, that one of you die, Rava on severance, that your counterpart not die; cut off at the foot, continues 13b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for the death of three we are not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למיתה דתרתי לא חיישינן"
+   },
+   "problem": "The Hebrew says two (דתרתי, דתרין, Rashi דתרי), not three. The write-up says three throughout this topic (death of three, impurity of three).",
+   "fix": "for the death of two we are not concerned; even for the death of two; impurity of two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba says in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב יהודה אמר"
+   },
+   "problem": "The Hebrew says Rav Yehuda said Rav said, not Rabba. The speaker field also swaps names (Rav Yehuda bar bar Chana for Rabba bar bar Chana, who cites R. Yochanan at the foot of 12b).",
+   "fix": "Rav Yehuda says in Rav's name; speaker: Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (real error beside the plant)",
+   "quote": "Rav Yehuda bar bar Chana citing R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The name of the one citing R. Yochanan is Rabba bar bar Chana (12b context), not Rav Yehuda bar bar Chana.",
+   "fix": "Rabba bar bar Chana citing R. Yochanan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; contradicts context lines of 12b",
+   "quote": "Rav Yehuda bar bar Chana in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב יהודה אמר"
+   },
+   "problem": "The 12b foot reads אמר רבה בר בר חנה א\"ר יוחנן הלכה, so it is Rabba bar bar Chana; Rav Yehuda is the one who cites Rav on this page.",
+   "fix": "by Rabba bar bar Chana in the name of R. Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker beyond the page",
+   "quote": "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "פשיטא מהו דתימא"
+   },
+   "problem": "The question 'that is obvious' (פשיטא) is the Gemara's, not the two reporting sages.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הויא ליה צרה מחיים"
+   },
+   "problem": "Nothing on these lines states a general rule about doubt being treated stringently.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled for a topic with no ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שפיר קא אמרי ליה"
+   },
+   "problem": "The page states no ruling between R. Yehuda and the Rabbanan (the field itself says so), yet finalRuling asserts the halacha follows a conclusion.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says 'his house', not two houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ביתו אמר רחמנא"
+   },
+   "problem": "It is the Torah (אמר רחמנא, the verse) that says 'his house', not the Mishnah; the same step's own whats field says the Torah.",
+   "fix": "the Torah says 'his house', not two houses"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "this is a severance. And she may remarry after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לתרץ בענין אחר עד שהעמידה"
+   },
+   "problem": "The English of Rashi 14 renders the Hebrew of Rashi 22 and the English of Rashi 22 renders the Hebrew of Rashi 14; the two are exchanged.",
+   "fix": "14: by answering in another way, until it set it up; 22: this is a severance. And she may remarry after"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "retroactively, and there is only one house here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "למפרע ואין כאן אלא בית אחד"
+   },
+   "problem": "The English of Rashi 24 renders the Hebrew of Rashi 28 and the English of Rashi 28 renders that of Rashi 24 (שאם קלקלה אין כאן חיוב אשת); exchanged.",
+   "fix": "24: so that if she acted corruptly there is no liability [as] a married; 28: retroactively, and there is only one house here."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "the get is found to be invalid retroactively",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נמצא גט למפרע"
+   },
+   "problem": "Rashi says the get is found to be a get retroactively (so only one house remains); 'invalid' reverses it.",
+   "fix": "the get is found to be a get retroactively"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "a invalid get",
+   "problem": "Wording slip: 'a invalid get' for a valid get (keritut requirement).",
+   "fix": "the keritut requirement for a valid get"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Segment English layer read only for agreement with Hebrew; no Sefaria comparison."
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "reviewId": "mc1-13a-d2",
+ "daf": "13a",
+ "pageReading": "L1-3: halacha like R. Yosei; Yosei concedes a service done in violation is valid (Rav Yehuda in Rav's name: if the first dies the second returns). L4-5: pashita; lest you think he is like a rival wife in her lifetime. L5-15: R. Yehuda: also prepare another wife; Rabbis: impurity common, death not; Rabbis to Yehuda: no end to the matter; Gemara: one death vs two deaths; Rabbis' own backup priest challenged (zariz); answer: rival makes him more diligent. L15-32: is designation enough (bayto, not two houses); betroth, marry, divorce; conditional get formulas: shetamuti, shelo tamuti, achat mikem (Rava: chayai vechayayich not keritut), shelo tamut chavertich; cut off at L31-32 (ואיגלי מלתא למפרע) continuing on 13b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "R. Yosei disagrees that if the replacement violated this and served anyway",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ומודה ר' יוסי שאם עבר"
+   },
+   "problem": "The Hebrew says Rabbi Yosei concedes (modeh) that a service done in violation is valid; the write-up says he disagrees, contradicting its own misconception and quiz fields.",
+   "fix": "R. Yosei concedes that if the replacement violated this and served anyway, his service is valid."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says opposite of Hebrew",
+   "quote": "the get is found to be invalid retroactively",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נמצא גט למפרע"
+   },
+   "problem": "Rashi says the get is found to be a get retroactively (so only one house remains); English says invalid, which contradicts 'only one house' in the next line.",
+   "fix": "the get is found to be valid retroactively, and there is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "so that if she became unfaithful there is no obligation of a married",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "להשיב כי באחת הוא מסלקו"
+   },
+   "problem": "The English of entries 13 and 24 is exchanged: entry 13 (about answers to give, removing the difficulty with one) carries the English of 24 (unfaithful, no obligation of a married woman) and the reverse.",
+   "fix": "Swap the English: 13 = 'answer that could be given, for with one answer it removes'; 24 = 'so that if she became unfaithful there is no obligation of a married'."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "and if her counterpart does not die, she has a get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ואי לא מתה חבירתה הוה לה גט"
+   },
+   "problem": "The English of entries 21 and 27 is exchanged: 21 (כריתות בעינן: כל ימי חיי פלוני) shows the translation of 27 (if her counterpart does not die, she has a get) and the reverse.",
+   "fix": "Swap the English between 21 and 27."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[2].answer",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not a run of three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למיתה דתרתי לא חיישינן"
+   },
+   "problem": "The Hebrew sets one death against two deaths (דחדא / דתרתי / דתרין). The topic says three throughout (not a run of three, even for three, one-death-versus-three-deaths, 'not three'), against its own sourceRef note 'one death, not two'.",
+   "fix": "Replace three with two in every listed place."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name",
+   "quote": "(per R. Yehuda) a condition tied to both spouses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "והאמר רבא הרי זה גיטיך"
+   },
+   "problem": "The wine ruling ('your life and my life is not severance') is Rava's, as the Hebrew and the step's own source note say; the write-up attributes it to R. Yehuda.",
+   "fix": "Say Rava instead of R. Yehuda in these three places."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling",
+    "sugyot[2].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name P8",
+   "quote": "Rava's backup wife position",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ר' יהודה אומר"
+   },
+   "problem": "The backup wife is R. Yehuda's position on this page. Rava appears only for the wine ruling. 'Rava's two-wife problem' and 'Rava's backup wife position' name the wrong sage.",
+   "fix": "R. Yehuda's backup-wife position / problem."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal",
+   "quote": "which 'his house' (singular) permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ולא בעד שני בתים"
+   },
+   "problem": "The verse says atonement for his house and not for two houses, so the singular does not permit two houses; the text says it permits.",
+   "fix": "but then he has two houses at once, which 'his house' (singular) does not permit."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 P3 undecided dispute presented as decided",
+   "quote": "Halacha: Rabbanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שפיר קא אמרי ליה לרבי יהודה"
+   },
+   "problem": "The page records a dispute of R. Yehuda and the Rabbanan, tested both ways, and states no ruling; finalRuling decides it for the Rabbanan. It should be empty.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].finalRuling",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 P1/P3 cut-off sentence stated as concluded; finalRuling on an unresolved topic",
+   "quote": "Four failed conditional divorces",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואיגלי מלתא"
+   },
+   "problem": "Formula 4 breaks off at the foot of the amud, yet the title, takeaway and memory anchor call all four failed (the page does not say so for the fourth), and finalRuling is filled for a topic the write-up itself says is unresolved.",
+   "fix": "Say three formulas are rejected and the fourth is cut off; empty finalRuling."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicts Hebrew / beyond page",
+   "quote": "it becomes unclear whether the second wife's divorce retroactively takes effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ואיגלי מלתא"
+   },
+   "problem": "The Hebrew says ואיגלי מלתא (and the matter became clear); the write-up says it becomes unclear and states what the cut-off sentence concludes.",
+   "fix": "and it becomes clear [the sentence breaks off at the page's end].",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הלכה כר' יוסי"
+   },
+   "problem": "Rambam's ruling and 'became the accepted practice in later generations' are not on this page.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / contradicts shown English",
+   "quote": "technical, not emotional",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הויא ליה צרה מחיים"
+   },
+   "problem": "The Hebrew only says the replacement would be like a rival wife in her lifetime, and the English shown says the worry is hatred between them. The write-up inserts tzarat ervah (status persisting after death) and says the concern is not emotional; neither is on the page.",
+   "fix": "Present it as the worry of rivalry/hatred carried over from the original's lifetime.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמרו לו"
+   },
+   "problem": "The step's challenge ('no end to the matter') is said by the Rabbis and the Gemara, and the step also holds the Rabbanan's reply; labelling the whole step as R. Yehuda is wrong.",
+   "fix": "Gemara / the Rabbis, then R. Yehuda.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[1].sourceRefs[0].lineId",
+    "sugyot[1].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 source link on wrong line",
+   "quote": "bayto",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ביתו אמר רחמנא"
+   },
+   "problem": "The quiz asks for the verse word bayto, which stands on Vilna line 16 (segment l15, topic 3); the link points to line 5. The topic's range ends at line 15.",
+   "fix": "Link yoma-013a-l15 line 16.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 malformed id",
+   "quote": "yoma-13a-l02",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "הויא ליה צרה מחיים"
+   },
+   "problem": "lineId yoma-13a-l02 is not a segment id of this page (format and number); Vilna line 4 is right.",
+   "fix": "yoma-013a-l04",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose wording",
+   "quote": "three reciprocal challenges",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     12
+    ],
+    "quote": "אין לדבר סוף"
+   },
+   "problem": "Title counts three challenges; the topic's own text describes two.",
+   "fix": "two reciprocal challenges",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against printed Vilna",
+  "Sefaria English fidelity (owner-only layer), only compared for same-screen agreement"
+ ]
+}

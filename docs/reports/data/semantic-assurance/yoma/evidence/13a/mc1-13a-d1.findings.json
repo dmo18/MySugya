@@ -1,0 +1,432 @@
+{
+ "reviewId": "mc1-13a-d1",
+ "daf": "13a",
+ "pageReading": "L1-2: end of Rabba bar bar Chana citing R. Yochanan (begun on 12b): halacha like R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. L2-4: Rav Yehuda citing Rav: halacha like R. Yosei, and R. Yosei concedes that if the first dies, the second returns to his service. L4-5: Gemara: obvious! Lest you say he is a rival (tzarah) during lifetime (enmity), it teaches us. L5-6: Mishnah quote: R. Yehuda says they also prepare another wife for him. L6-8: Gemara: do the Rabbanan not also worry about 'lest'? Rabbanan: impurity is common, death is not. L8-9: Mishnah: the Sages said to him, if so there is no end. Gemara: they spoke well! L9-12: R. Yehuda: we worry about one death, not two; Rabbanan: if there is cause to worry, even two. L12-13: Gemara: let the Rabbanan say so of themselves (a second replacement priest)? Rabbanan: the KG is diligent. L14-15: if diligent why prepare another priest? Once we make him a rival he is all the more diligent. L15-20: is preparation enough? 'his house' - she is not his house; he betroths her; not his house until married; he marries her; then two houses, and the verse says his house, not two houses; he then divorces her; then the difficulty returns. L21-23: conditional get 'on condition that you die' - perhaps she does not die, two houses. L23-25: 'on condition that you do not die' - perhaps she does not die, the get is valid, and her counterpart dies, leaving him without a house. L25-27: 'on condition one of you dies' - perhaps neither dies, two houses. L27-29: furthermore, is such a get valid? Rava: 'not drink wine all the days of my life and your life' is not keritut; 'all the days of so-and-so's life' is keritut. L29-32: 'on condition that your counterpart does not die' - perhaps the counterpart dies mid-service and it is revealed retroactively... (cut off; continues 13b). Rashi: diligence vs death not in our hands; formula 1 explained; Rashi remarks the answers in this sugya cannot stand and serve to teach; keritut explained via condition bound to her life vs a third party's life; formula 4 explained; catchword אם.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (accepts/rejects)",
+   "quote": "Rav accepts the analogy",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מהו דתימא הויא ליה צרה מחיים קמ\"ל"
+   },
+   "problem": "The 'lest you say... teaches us' structure means Rav rejects the tzarah analogy; every other field says so too. 'accepts' reverses it.",
+   "fix": "Rav rejects the analogy."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "R. Yosei explicitly concedes the service is invalid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שאם עבר ועבד עבודתו כשרה"
+   },
+   "problem": "The Hebrew says his service is valid (kesheira); the correction says invalid, contradicting the page and its own misconception framing.",
+   "fix": "R. Yosei explicitly concedes the service is valid even though the replacement violated the suspension."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הלכה כר' יוסי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later codification; this is a claim about later practice from outside the page. In sugya 1 it is also attached to an undecided dispute.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ורבנן נימרו אינהו לנפשייהו אמרי לך רבנן"
+   },
+   "problem": "The challenge on line 12 is put by the anonymous Gemara to the Rabbanan, and the answer is the Rabbanan's ('amri lach Rabbanan'). R. Yehuda does not speak in this step.",
+   "fix": "Gemara / Rabbanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (one side of an undecided dispute; ruling not stated on the page)",
+   "quote": "Halacha: Rabbanan - no backup wife is prepared",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "ר' יהודה אומר אף אשה אחרת מתקינין לו"
+   },
+   "problem": "The page records the dispute between R. Yehuda and the Rabbanan and defends each side, but no line rules the halacha like the Rabbanan. The bottom line is the write-up's own derivation.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הוה ליה שני בתים"
+   },
+   "problem": "The page speaks throughout of two houses (shnei batim) and two women ('achat mikem', 'chavertich'). The write-up changes this to three houses / three wives through the whole topic (and calls formula 3 rejected on 'three grounds' where the page gives two: neither dies, and the keritut question).",
+   "fix": "two houses / two wives; 'one of you two'; 'rejected on two grounds'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong party (who is divorced), lowered for doubt",
+   "quote": "Every formula that makes the first wife's divorce take effect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "דאמר לה הרי זה גיטיך על מנת"
+   },
+   "problem": "Every formula on the page is a get given to the second, backup wife (in formula 4 the condition is that her counterpart, the first wife, does not die). The first wife is never divorced.",
+   "fix": "Every formula that makes the backup wife's divorce take effect at the right moment...",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "P1 (states what the cut-off continuation is) / reversed term",
+   "quote": "it becomes unclear whether the second wife's divorce retroactively takes effect mid-service",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ואיגלי מלתא למפרע"
+   },
+   "problem": "The Hebrew says 'and the matter is revealed retroactively' (it becomes clear), and the sentence is cut off at the foot of the page. The write-up says it becomes unclear and supplies what is in doubt, which only 13b shows.",
+   "fix": "Problem: perhaps the first wife dies in the middle of the Yom Kippur service, and it becomes clear retroactively... (the sentence breaks off and continues on 13b).",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (finalRuling must be empty when the discussion is unresolved or cut off)",
+   "quote": "No conditional divorce formula successfully solves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ודילמא מייתא חברתה בפלגא דעבודה"
+   },
+   "problem": "The topic's own takeaway is open_question and the discussion is cut off at the foot of the amud; P3 requires finalRuling to be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].quizSeeds[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong Vilna line (P2)",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "ביתו אמר רחמנא"
+   },
+   "problem": "The answer rests on 'beito' (his house), which stands on lines 16 and 19-20 in segment yoma-013a-l15, in the next topic. The link points to line 5 (R. Yehuda's Mishnah quote), where the word is not. The quiz also rests on lines outside topic 1's range.",
+   "fix": "Point to yoma-013a-l15, Vilna line 16, or move the quiz to sugya 2."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / wrong number",
+   "quote": "The six days of separation before Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "טומאה שכיחא מיתה לא שכיחא"
+   },
+   "problem": "The page says only that impurity is common; it says nothing about a separation period. The figure 'six days' is not on the page (and the Mishnah's separation is seven days).",
+   "fix": "Impurity before Yom Kippur is a common risk vs. a wife's death, which is rare.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara then presses R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמרו לו א\"כ אין לדבר סוף"
+   },
+   "problem": "'If so, there is no end to the matter' is the Mishnah's Sages answering R. Yehuda ('amru lo'); the Gemara only comments that they spoke well. The write-up credits the challenge to the Gemara (step-03's speaker 'Rabbanan' is right, its text is not).",
+   "fix": "The Rabbanan (in the Mishnah) press R. Yehuda...",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker, lowered for doubt (rests on the context line)",
+   "quote": "Anonymous Gemara / Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הלכה כר' יוסי ומודה ר' יוסי"
+   },
+   "problem": "Line 1 is the end of Rabba bar bar Chana's report in the name of R. Yochanan (the context's last line of 12b opens it), and line 2-3 is Rav Yehuda in the name of Rav. Neither ruling is the anonymous Gemara.",
+   "fix": "Rabba bar bar Chana citing R. Yochanan / Rav Yehuda citing Rav",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page; P10 disagreement with shown English",
+   "quote": "tzarat ervah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הויא ליה צרה מחיים"
+   },
+   "problem": "The page says only 'lest you say he is a rival (tzarah) during lifetime'. Nothing here concerns the law of tzarat ervah or a status that persists past death; the shown English and the context (12b: 'kohen gadol mishum eivah', enmity) point to rivalry/enmity. The write-up builds a technical tzarat-ervah persistence theory and its misconception correction even denies the enmity reading.",
+   "fix": "Lest you say the replacement is like a rival during the original's lifetime (so enmity would bar him even after the original's death); Rav teaches that he returns.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "the get is found to be invalid retroactively",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נמצא גט למפרע"
+   },
+   "problem": "Rashi says the get is found to be a (valid) get retroactively, so only one house remains. 'invalid' reverses it.",
+   "fix": "she dies on that day, the get is found to be a get retroactively, and there is"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "so-and-so's death, and also from today it is a get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שאין הגט גט וכל סוגיא זאת אין"
+   },
+   "problem": "Entry 8's English belongs to entry 23 (מיתת פלוני וגם מהיום הוא גט) and entry 23's English ('so that the get is not a get. And this entire sugya has no') belongs to entry 8.",
+   "fix": "rashi[8].en: so that the get is not a get. And this entire sugya has no; rashi[23].en: so-and-so's death, and also from today it is a get,"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines (P7)",
+   "quote": "since all the days of her life she is bound to him, and we",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הגט גט: ע\"מ שלא תמות"
+   },
+   "problem": "Entry 16's English belongs to entry 20 (שהרי כל ימי חייה קשורה בו ואנן), and entry 20's English ('the get is not a get. on condition that you do not die - and if') belongs to entry 16.",
+   "fix": "rashi[16].en: the get is not a get. 'on condition that you do not die' - and if; rashi[20].en: since all the days of her life she is bound to him, and we"
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[3].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "צרה מחיים"
+   },
+   "problem": "Several links give the right Vilna line but name the segment that begins later on that line (s0 step-03 line 5 -> l05 for 'kama lan' in l04; s1 step-03 line 12 -> l12; s1 step-04 line 15 -> l15 for words in l12).",
+   "fix": "Name the segment the words stand in."
+  },
+  {
+   "id": "F19",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].quizSeeds[0].sourceRefs",
+    "sugyot[0].quizSeeds[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "tooling form",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "פשיטא מהו דתימא"
+   },
+   "problem": "lineIds 'yoma-13a-l02' and 'yoma-13a-l01' are not in the packet's segment id form (yoma-013a-l04, yoma-013a-l01); the Vilna lines given are right.",
+   "fix": "yoma-013a-l04 / yoma-013a-l01"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "relatedSugyot targets on 12b and 13b (not in packet)",
+  "conceptRefs completeness against Sefaria refs",
+  "segment layout against printed rows beyond line starts",
+  "prerequisiteKnowledge[0] of sugya 0 checked only against the 12b context lines given"
+ ]
+}
