@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-18a-c2",
+ "daf": "18a",
+ "pageReading": "Lines 1-11: continuation of the shewbread dispute. Line 1-3 the Rabbis: incoming and outgoing each take six, no door payment, from twelve he divides, takes one less than half, five. Lines 4-7 Rabbi Yehuda: incoming takes seven (two for closing doors), outgoing five, from ten, four. Lines 7-9 Rava: the whole baraita is Rabbi, who holds like Rabbi Yehuda; but then what is four, he should take five; answer: four with a detained watch, five without (lines 9-11, eight or ten); line 11 if so what is Rabbi says always five, a difficulty. Lines 12-17 Mishnah: elders read the order of the day, perhaps he forgot or never learned; Yom Kippur eve morning the eastern gate, bulls, rams, sheep; seven days food not withheld; at nightfall not much food. Lines 17-22 Gemara: forgot fine, never learned how appointed; baraita greater than his brethren in strength, beauty, wisdom, wealth, Acherim on wealth; Rav Yosef first vs second Temple, Rav Asi Marta bat Baitos bribed Yannai for Yehoshua ben Gamla. Lines 23-28: goats omitted since they come for sin; bull comes for him and his brethren; Ravina folk saying of the policeman. Lines 29-41: Rabbi Yehuda ben Nekosa fine flour and eggs; the Sages say it brings heat; Sumakhos for Rabbi Meir the acrostics, white wine; Sages: zav attributed to food; Elazar ben Pinchas for Rabbi Yehuda ben Beteira the acrostics; nor anything that brings impurity, to include five things, garlic, catchword the cress.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / two sages exchanged",
+   "quote": "Rabbi Yehuda says the entire baraita is Rabbi's view, and Rabbi holds like Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבא אמר כולה רבי היא וסבר לה כר' יהודה"
+   },
+   "problem": "Throughout topic 1 the names Rava and Rabbi Yehuda are exchanged. In the Hebrew Rava says the whole baraita is Rabbi's and Rabbi holds like Rabbi Yehuda (seven to the incoming watch, two for the doors, ten divided, four); the write-up gives Rava the seven/ten/four calculation and Rabbi Yehuda the statement about Rabbi. The page summary has it right, so the screen contradicts itself.",
+   "fix": "Swap the names Rava and Rabbi Yehuda in every listed path: Rabbi Yehuda's calculation is seven, ten divided, four; Rava says the baraita is Rabbi's and Rabbi holds like Rabbi Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבא אמר כולה רבי"
+   },
+   "problem": "The speaker of step 2 is Rava (רבא אמר), not Rabbi Yehuda.",
+   "fix": "speaker: Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A zav is a man made pure by a genital discharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואינו זב לטומאת שבעה ולקרבן"
+   },
+   "problem": "A zav is made impure by a discharge; Rashi speaks of the zav's seven-day impurity and the page's own glossary says impure.",
+   "fix": "A zav is a man made impure by a genital discharge"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says a baal keri is impure even when the emission was involuntary (טמא); the English says pure.",
+   "fix": "but one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "sometimes the festival falls on a Monday, and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     12
+    ],
+    "quote": "פעמים שיום טוב חל בשני בשבת"
+   },
+   "problem": "The helper English of Rashi 1 and Rashi 12 is exchanged: entry 1 (ומאי ארבע או חמש, לרבנן) carries the English of entry 12 (a festival falling on Monday, a watch that comes early) and vice versa.",
+   "fix": "Entry 1: 'And what is four or five' - when four and when five. 'According to the Rabbis' - ...; entry 12: sometimes the festival falls on a Monday, and there is"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "kav. 'Dinarei' - gold coins. 'Dayla' - an officer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     49
+    ],
+    "quote": "אישי אדוני"
+   },
+   "problem": "The helper English of Rashi 38 (אישי. אדוני: קורין לפניו) and Rashi 49 (קב: דינרי. זהובים: דיילא. שוטר) is exchanged.",
+   "fix": "Entry 38: 'My lord' - my master. 'They read before him'; entry 49: kav. 'Dinarei' - gold coins. 'Dayla' - an officer"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ולא כל דברים המביאין לידי טומאה"
+   },
+   "problem": "The topic states no ruling and the baraita is cut off, so finalRuling must be empty. It also copies the topic takeaway and adds that the halacha follows it, which no line says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "same-screen agreement",
+   "quote": "On this page food is tied to impurity in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "The takeaway says three ways but lists two (foods withheld because they may bring an emission; a zav's discharge attributed to food), and the bottom line field on the same topic says two.",
+   "fix": "in two ways",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמרו לו כל שכן"
+   },
+   "problem": "No line states or derives a general rule about doubt being treated stringently; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states, to a seminal emission, since fine flour and eggs increase seed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "של קרי שהסלתות וביצים מרבים את הזרע"
+   },
+   "problem": "The gloss 'to a seminal emission, since fine flour and eggs increase seed' is Rashi's, not the Gemara's; the topic's own argument flow says Rashi explains it.",
+   "fix": "Rashi explains: to a seminal emission, since fine flour and eggs increase seed."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "read the service to the KG",
+   "problem": "Unexplained abbreviation KG for the High Priest.",
+   "fix": "read the service to the High Priest"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Sefaria English of the segments was read but not judged as an owner layer",
+  "Rashi on lines 23-28 (goats and bull) is absent from the printed Rashi list; not a finding"
+ ]
+}

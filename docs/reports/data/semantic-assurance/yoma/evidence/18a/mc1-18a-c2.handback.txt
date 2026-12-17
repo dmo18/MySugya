@@ -1,0 +1,7 @@
+Blind review of Yoma 18a is done. The findings file is /tmp/rev/mc1-18a-c2/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+1. Topic 1 (sugyot[0]) has the names Rava and Rabbi Yehuda exchanged through all of its fields (F1, F2). The step 2 speaker is also wrong, since Hebrew has Rava saying the whole baraita is Rabbi's.
+2. Rashi helper English has three S1 errors. In entry 56 the English says "pure" for טמא (F4). The English of entries 1 and 12 is exchanged (F5), and so is the English of entries 38 and 49 (F6).
+3. Topic 3 has two more S1 and S2 errors. prerequisiteKnowledge[1] calls a zav "made pure" (F3, S1). finalRuling is filled in with "The halacha follows this conclusion" (F7, S2). The takeaway says "three ways" but lists two (F8, S2, doubtful), and the ahaMoment adds a general rule about doubt that no line states (F9, S2). The quiz answer credits Rashi's gloss to the Gemara (F10, S2).
+4. One S3 only: an unexplained "KG" abbreviation in the topic 2 visualizableElements (F11). I checked all 58 Rashi lines and their links, the 17 segments, all line ranges and all source links, and found no other errors.
+5. Not checked: the Gemara English shown is Sefaria's and was not judged as an owner layer. The printed Rashi has no entry for the goats and bull passage on lines 23 to 28, which I did not count as a finding.
+mc1-18a-c2: S1=6 S2=4 S3=1

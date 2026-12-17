@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-18a-c4",
+ "daf": "18a",
+ "pageReading": "Lines 1-12: continuation of 17b, Gemara explains 'four or five': Rabbis (12 divided, takes 5), R. Yehuda (10 divided, takes 4); Rava (21? l7-8): whole baraita is Rabbi who holds like R. Yehuda; asked why four not five; answered detained watch (8 divided, 4) or none (10, 5); l11 'if so, what is Rabbi says always five' kashya. Lines 12-29: Mishnah elders read the order, animals on Yom Kippur eve morning, all seven days food not withheld, nightfall not much. Gemara l17-21: forgot ok, never learned? baraita greater in wisdom; Rav Yosef: First vs Second Temple; Rav Asi: Marta bat Baitos/Yannai/Yehoshua ben Gamla. l23-28: tanna adds goats; why omitted; bull differs; Ravina folk saying. Lines 29-40: R. Yehuda ben Nekosa fine flour and eggs, Sages object; Sumakhos for R. Meir acrostic lists; Sages: zav attributed to food; Elazar ben Pinchas for R. Yehuda ben Beteira lists; 'nor anything' includes five things, garlic; line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Meir ben Nekosa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בן נקוסא אומר"
+   },
+   "problem": "The sage is Rabbi Yehuda ben Nekosa, not Rabbi Meir ben Nekosa (the summary has it right).",
+   "fix": "Rabbi Yehuda ben Nekosa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Sumakhos in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "סומכוס אמר משום ר' מאיר"
+   },
+   "problem": "Sumakhos speaks in the name of Rabbi Meir (the step note and summary say Meir).",
+   "fix": "Sumakhos in the name of Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Meir ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "משום רבי יהודה בן בתירא"
+   },
+   "problem": "The sage is Rabbi Yehuda ben Beteira (step 4 and the summary have it right).",
+   "fix": "Rabbi Yehuda ben Beteira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "כל שבעת הימים"
+   },
+   "problem": "The Mishnah says all seven days, not eight (the summary and glossary say seven).",
+   "fix": "all seven days"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מאי רבי אומר"
+   },
+   "problem": "The topic ends in kashya, an unresolved difficulty, and the final ruling presents it as a halachic ruling; no line states one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "לעולם חמש קשיא"
+   },
+   "problem": "Sentence about later practice appears nowhere on the page, and the topic ends in an unresolved difficulty.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "pure/impure reversal",
+   "quote": "A man made pure by a genital discharge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "זב תולין לו"
+   },
+   "problem": "A zav is made impure by his discharge (the topic prerequisite item says impure).",
+   "fix": "A man made impure by a genital discharge"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says a baal keri is impure even when the emission is involuntary; English says pure.",
+   "fix": "one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "festival is the eve of Shabbat, and the watches go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מגיף למוצאי שבת דלתות העזרה"
+   },
+   "problem": "English does not translate this line; it belongs to Rashi 16 (English of 4 and 16 exchanged).",
+   "fix": "the one who closes, at the end of Shabbat, the doors of the Courtyard, the rampart and the Sanctuary, and the chambers that the outgoing watch opened in the morning; for him [the High Priest], it is from ten that he must divide, since the two loaves do not come into the division, for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "the one who closes, at the end of Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "טוב ערב שבת והמשמרות הולכות"
+   },
+   "problem": "English does not translate this line; it belongs to Rashi 4.",
+   "fix": "festival is the eve of Shabbat, and the watches go"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "to collect money from you. 'They feed him'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מקדימין לבא מע\"ש היו כל המשמרות"
+   },
+   "problem": "English does not translate this line; it belongs to Rashi 53.",
+   "fix": "come early on the eve of Shabbat - all the watches were"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line English",
+   "quote": "come early on the eve of Shabbat - all the watches were",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מאכילין אותו ערב יום הכפורים שחרית סלתות וביצים"
+   },
+   "problem": "English does not translate this line; it belongs to Rashi 24.",
+   "fix": "to collect money from you. 'They feed him' - on the morning of the eve of Yom Kippur, fine flour and eggs, so as to soften the food in his intestines and loosen his bowels, so that he will not need"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "תנו רבנן זב תולין לו"
+   },
+   "problem": "The zav-and-food rule is the Sages' baraita (תנו רבנן); Elazar ben Pinchas speaks only afterwards.",
+   "fix": "The Sages (a baraita)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond a read-through; conceptRefs content; Rashi grammar of verses (none quoted)"
+ ]
+}

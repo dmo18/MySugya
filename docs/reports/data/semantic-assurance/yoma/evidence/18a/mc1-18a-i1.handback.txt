@@ -1,0 +1,13 @@
+I wrote the 32 rulings to /tmp/adj/18a/rulings.json. The ledger list was empty, so there are no ledger rulings.
+
+- **Rejected (19):** every reviewer S1 and S2 text finding on `rashiEn` and on the write-up fields. In each, the clean packet is right, so the finding describes only the planted change, which is not in the clean text.
+- **Confirmed S2 (2):**
+  - `mc1-18a-d2` F1 (speaker Abaye): lowered from S1 to S2. No speaker is named on 18a, and Abaye appears only in 17b's closing context.
+  - `mc1-18a-d1` F20 (`sugyot[1].argumentFlow`): raised to S2. The reviewer's point, the omitted step-02, is only S3. But the same flow's source links are wrong. Rav Asi is at line 22 and links to `yoma-018a-l18`. The goats are at line 24 and link to `yoma-018a-l21`. The Mishna meal rule is at lines 16 to 17 and links to `yoma-018a-l23`.
+- **Confirmed S3 (11):** the rest are wording, tags, summary structure, `finalRuling` attribution (P3) and the P2 source link on `sugyot[0].argumentFlow[2]`.
+- **Not in any finding, for the lead to check:**
+  - `sugyot[0]` step-02 (Rava) links to `yoma-018a-l04`, but Rava speaks at l07.
+  - `sugyot[2]` step-01 (the five foods) links to `yoma-018a-l29`, but the list is at l39.
+- **Rulings file format:** no ruling uses `ownerLayer`. I used REJECTED rather than PLANTED for planted-only findings, as the task prompt directs.
+
+mc1-18a-i1: CONFIRMED=13 REJECTED=19 SPILLOVER=0

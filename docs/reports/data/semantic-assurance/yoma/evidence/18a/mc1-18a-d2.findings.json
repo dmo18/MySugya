@@ -1,0 +1,448 @@
+{
+ "reviewId": "mc1-18a-d2",
+ "daf": "18a",
+ "pageReading": "Lines 1-11: Gemara on the baraita of the shewbread (four or five loaves). The Rabbis: incoming takes six, outgoing six, no extra for door closing, divide from twelve, HP takes five (less than half, no piece of a loaf). Rabbi Yehuda: incoming seven (two for closing), outgoing five, divide from ten, HP takes four. Line 7: Rava says the whole baraita is Rabbi (Yehuda HaNasi), who follows Rabbi Yehuda; but then why four, he needs five. Line 9-10: not difficult, with a detained watch (from eight, four) and without (from ten, five). Line 11: if so what is 'Rabbi says always five', left difficult (kashya). Lines 12-17: Mishna: elders read the order of the day to the HP, he reads himself; morning of the eve they pass bulls, rams, sheep before him; for seven days no food or drink withheld; at nightfall no big meal because food brings sleep. Lines 17-29: Gemara asks about 'perhaps you did not learn'; baraita (line 18-21) HP greater than brethren in strength, beauty, wisdom, wealth; Aherim: brethren raise him if poor; Rav Yosef: First Temple vs Second; Rav Asi: Marta bat Baitos bribed Yannai for Yehoshua ben Gamla. Line 23-28: tanna adds goats; why omit; goats are for sin and distress him; bull is for himself and priests, he knows them; not all Israel; Ravina: policeman saying. Lines 29-40: 'all seven days' mishna; baraita Rabbi Yehuda ben Nekosa feeds fine flour and eggs to loosen; the Sages reject: brings to heating; Sumakhos for Rabbi Meir: not alef-bet-yod (etrog, eggs, old wine) or alef-bet-bet-yod (adds fatty meat), some add white wine; the Sages: a zav, attribute to food; Elazar ben Pinehas for Rabbi Yehuda ben Beteira: not het-gimel-bet-yod (milk, cheese, egg, wine) nor gimel-bet-mem (bean water, fatty meat, muryas), nor anything bringing impurity; to include: five things bring impurity, garlic... line 41 catchword והשחלים.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ומאי ארבע או חמש"
+   },
+   "problem": "Step 1 gives lines 1-4 (the Rabbis and Rabbi Yehuda calculations) to Abaye; the Hebrew has no named speaker, it is the Gemara's own explanation. Abaye appears only on the previous amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].lineId",
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-018a-l04",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבא אמר כולה רבי"
+   },
+   "problem": "Step 2 (Rava reads the whole baraita as Rabbi) links to l04 / line 4, which is Rabbi Yehuda's calculation. Rava's words stand on lines 7-8 (l07).",
+   "fix": "Link yoma-018a-l07, line 7"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "the Mishnah’s statement that Rabbi always says five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אי הכי מאי רבי אומר"
+   },
+   "problem": "Wrong layer: Rabbi's 'always five' is a statement of the baraita, not the Mishnah.",
+   "fix": "the baraita’s statement"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "remains difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לעולם חמש קשיא"
+   },
+   "problem": "The topic ends unresolved (the Gemara says kashya), so finalRuling must be empty; it is filled with a derived summary of positions.",
+   "fix": "Empty finalRuling"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Throughout the eight days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כל שבעת הימים"
+   },
+   "problem": "The mishna says all seven days (shivat hayamim); the write-up says eight days three times (coreTension 'eight-day', step-05 'the eight days', prerequisite 'eight-day'). The page's own glossary says seven.",
+   "fix": "seven days / seven-day"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עם חשיכה לא היו מניחין"
+   },
+   "problem": "Step 5 (no big meal at nightfall) is the mishna, lines 12-17. Rav Asi speaks only about Marta bat Baitos (line 21-22).",
+   "fix": "Mishna"
+  },
+  {
+   "id": "F7",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs[0].lineId",
+    "sugyot[1].argumentFlow[3].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-018a-l23",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עם חשיכה לא היו מניחין"
+   },
+   "problem": "Step 5 links to l23 / line 23 (the goats passage), but the nightfall food limit stands on lines 16-17 (segment l12).",
+   "fix": "Link yoma-018a-l12, line 16 or 17"
+  },
+  {
+   "id": "F8",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0].lineId",
+    "sugyot[1].argumentFlow[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-018a-l18",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תרקבא דדינרי"
+   },
+   "problem": "Step 3 (Marta bat Baitos, Rav Asi) links to l18 / line 18 (the baraita about the High Priest being greater than his brethren). Her story stands on lines 21-22.",
+   "fix": "Link yoma-018a-l21, line 21 or 22"
+  },
+  {
+   "id": "F9",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs[0].lineId",
+    "sugyot[1].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-018a-l21",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "תנא אף השעירים"
+   },
+   "problem": "Step 4 (goats, bull, Ravina) links to l21 / line 21 (Marta bat Baitos); the goats discussion starts at line 23-24 and runs to line 29.",
+   "fix": "Link yoma-018a-l23, line 23"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ותנא דידן מאי טעמא לא תנא שעירים"
+   },
+   "problem": "Step 4 gives the Tosefta, the Gemara's questions, the answers and Ravina's saying to the Mishna; the mishna says nothing about goats, the Gemara raises the question.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שיהא גדול מאחיו בכח"
+   },
+   "problem": "Nothing on lines of either topic mentions or derives a general rule that doubt is treated stringently. In the first topic it is about Second Temple appointments, in the second about foods and emission.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (accepts/rejects)",
+   "quote": "It accepts fine flour and eggs for the High Priest because they may arouse him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמרו לו כל שכן שאתה מביאו לידי חימום"
+   },
+   "problem": "Rabbi Yehuda ben Nekosa proposes feeding fine flour and eggs, and the Sages answer that this brings him to arousal. The Gemara does not accept it; Sumakhos then lists eggs among the forbidden foods.",
+   "fix": "It reports a proposal to feed him fine flour and eggs, which is rejected because it may arouse him"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs[0].lineId",
+    "sugyot[2].argumentFlow[0].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "yoma-018a-l29",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "חמשה דברים מביאים את האדם לידי טומאה"
+   },
+   "problem": "Step 1 (the five foods beginning with garlic) links to l29 / line 29; that baraita stands on lines 39-40 (segment l39).",
+   "fix": "Link yoma-018a-l39, line 39 or 40"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "of the king. 'Do not cross paths with him in the market' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "משמר מקדים ובא מערב שבת"
+   },
+   "problem": "The English of Rashi 13 (a watch that comes early on Shabbat eve) is the English of Rashi 50 (dayla is an officer of the king; do not pass him in the market), and the reverse. Each Hebrew says the other.",
+   "fix": "Swap the two English lines"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "High Priest. 'Tarkeva' - half a se'ah, two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כרחן שוהין שם והרי היא כשבת"
+   },
+   "problem": "The English of Rashi 26 (they must remain there, like a Shabbat) is the English of Rashi 48 (High Priest; tarkeva half a se'ah, two kav), and the reverse.",
+   "fix": "Swap the two English lines"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "but one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אבל בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says a baal keri is impure (טמא) even when involuntary, in contrast to a zav; the English says pure.",
+   "fix": "one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added or wrong clarification",
+   "quote": "the watch on whom this closing duty falls must divide from ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "משמר שיצא לו מעשר בעי מיפלג"
+   },
+   "problem": "The Hebrew speaks of the watch that goes out (שיצא), which divides from ten; the closing payment belongs to the incoming watch. The English attaches the closing duty to the watch that divides from ten.",
+   "fix": "the outgoing watch must divide from ten",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "structure",
+   "quote": "Third, the Gemara contrasts the ideal qualifications of a High Priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שיהא גדול מאחיו בכח"
+   },
+   "problem": "The summary puts the qualifications and Marta (the second topic) under the third topic, and the foods topic is described as an afterthought. Content is right, the topic count is blurred.",
+   "fix": "Describe the second topic as the qualifications and Marta, the third as the foods",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The elders read the Yom Kippur service with the KG",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מסרו לו זקנים מזקני בית דין"
+   },
+   "problem": "finalRuling for a narrative and analytical topic restates the mishna's procedure and adds the Gemara's explanation without naming the source as a ruling.",
+   "fix": "Empty or name the Mishna",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The High Priest and a zav examining himself should avoid foods that may cause a seminal emission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "quote": "אין מאכילין אותו"
+   },
+   "problem": "Stated as a general rule, but the lines give named baraitot (Sumakhos, Elazar ben Pineḥas) and the Sages' rejection of Rabbi Yehuda ben Nekosa, not an unnamed ruling.",
+   "fix": "Name the sources or empty",
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[0].lineId",
+    "sugyot[0].argumentFlow[2].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "yoma-018a-l07",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אי הכי מאי רבי אומר"
+   },
+   "problem": "Step 3 centres on the 'always five' difficulty, which stands on line 11 (segment l11), but links to l07.",
+   "fix": "Link yoma-018a-l11",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English (segmentEn) was only skimmed against the Hebrew; owner layer",
+  "Tosefta and Sukkah references in Rashi were not checked outside the packet"
+ ]
+}

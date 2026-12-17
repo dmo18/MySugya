@@ -1,0 +1,6 @@
+Ledger filled at /tmp/rev/mc1-18a-l2/ledger.json: 195 entries across 3 topics (s01, s02, s03), 570 quoted claims. I added a continuity declaration for s01 (17b lines 14-25, P9 background only).
+Defects recorded: S2 on yoma-18a-s01 argumentFlow[step-01].speaker, because the step says "Gemara" but prerequisiteKnowledge[0] says the explanation continues Abaye's statement from 17b. S3 on yoma-18a-s02 conceptRefs[0], where a prose sentence stands in a reference field and "wealth is not a prerequisite" is stated as a conclusion rather than an inference. No S1.
+End states: s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE (ends on ואלו הן השום with the catchword below). All stale-content sweep categories are found=false with specific notes.
+Checker result: FAIL, but only because of the two recorded defects, which need a repair or a lead ruling. Every quote, range and continuity check passes.
+Outside the write-up: I noticed no problems in the Sefaria English or the Hebrew layout.
+mc1-18a-l2: entries=195 claims=570 defects S1=0 S2=1 S3=1

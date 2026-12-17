@@ -1,0 +1,15 @@
+I wrote /tmp/adj2/18a/rulings.json after reading only the clean packet (packet-v2.json). Every reviewer finding except c2 F11 describes a defect that is not in the clean text.
+
+- **mc1-18a-c1 F1-F10:** all 10 are REJECTED as planted. The clean page has Rav Yosef answering and Ravina citing the saying, no Rambam sentence, an empty finalRuling on topic 3, "impure" for the zav, "two ways", and correct Rashi English at n=23/42, 26/51 and 56.
+- **mc1-18a-c2 F1-F10:** all 10 are REJECTED as planted. The clean page has Rava correctly speaking in step 2, "impure", "two ways", an empty finalRuling, and Rashi credited in quizSeeds[2]. Rashi n=1/12 and 38/49 are not exchanged, and the ahaMoment has no general rule about doubt.
+- **mc1-18a-c2 F11:** CONFIRMED at S3. The clean sugyot[1].visualizableElements[0].item says "KG".
+- **Ledger defects:**
+  - Three CONFIRMED at S3: dafLevel.glossary[0].en ("before Yom Kippur" is not stated in the Hebrew), s02 prerequisiteKnowledge[0] (same reason) and s02 visualizableElements[0].item ("KG").
+  - Four REJECTED:
+    - s01 prerequisiteKnowledge[0] (topic starts at line 1, so a background item from 17b is allowed).
+    - s03 display.title (the shown English and Rashi support "seminal").
+    - s03 glossary[1].en (the shown English says "small fish pickled in brine").
+    - s03 takeaway (the shown English supports "impurity caused by an emission").
+- I found no S1 or S2 in the clean text. No ownerLayer flags were used.
+
+mc1-18a-i2: CONFIRMED=4 REJECTED=24 SPILLOVER=0
