@@ -1103,7 +1103,11 @@ def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], ke
     if v == "CONFIRMED":
         return ruling.get("severity", finding.get("severity")) not in BLOCKING
     if v == "PLANTED":
-        return not reports_plant(finding, key)
+        # Second outside audit (2026-12-17): a real error in the clean text can
+        # sit beside a plant in the same field, and a finding that quotes the
+        # plant then hides it. Every S1 or S2 the lead calls a planted catch
+        # is therefore ruled by the independent adjudicator on the clean text.
+        return True
     return False
 
 
@@ -1224,13 +1228,16 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                  and ruling.get("severity", f.get("severity")) in BLOCKING and owner_layer_finding(f, packet))
         if v12 and (owner or needs_independent_ruling(f, ruling, key)):
             ind = independent.get(fid)
-            if not (isinstance(ind, dict) and ind.get("verdict") in VERDICTS
+            ind_verdicts = VERDICTS_V12 if ruling.get("verdict") == "PLANTED" else VERDICTS
+            if not (isinstance(ind, dict) and ind.get("verdict") in ind_verdicts
                     and len(str(ind.get("reason") or "").strip()) >= 20):
                 problems.append(f"finding {fid}: the lead's {ruling['verdict']} "
                                 f"{ruling.get('severity', '')} takes a reviewer {f.get('severity')} off the page "
                                 + ("as an owner-layer flag " if owner else "")
                                 + "and needs an independent adjudicator's ruling")
                 continue
+            if ruling.get("verdict") == "PLANTED" and ind.get("verdict") in ("PLANTED", "REJECTED"):
+                continue  # the adjudicator found the clean text right: a planted catch, not a real finding
             if owner and not (ind.get("verdict") == "CONFIRMED" and ind.get("ownerLayer") is True):
                 owner = False  # the adjudicator did not confirm it is Sefaria's English, so it counts in full
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
