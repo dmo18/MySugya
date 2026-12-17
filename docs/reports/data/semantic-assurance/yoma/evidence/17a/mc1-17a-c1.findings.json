@@ -1,0 +1,151 @@
+{
+  "reviewId": "mc1-17a-c1",
+  "daf": "17a",
+  "pageReading": "One unit, lines 1 to 9. Lines 1-2: the Gemara closes the 16b question: 'rather, must one not conclude it is Rabbi Eliezer ben Yaakov? Conclude from it' (anonymous Gemara). Lines 2-5: Rav Adda son of Rav Yitzchak says this chamber akztuyei maktziya (extends to the corners); one coming from the north sees it in the south, one coming from the south sees it in the north. Lines 5-6: the anonymous Gemara says it stands to reason it was in the southwest, and asks from where: from our raising a contradiction between showbread and showbread (two teachings). Lines 7-8: and we resolve it, as Rav Huna son of Rav Yehoshua said: one Master counts by way of the right and one by way of the left. Line 9: catchword 'Ei' (if); the proof's explanation follows on 17b. Rashi: 1-27 discuss the Rabbi Eliezer ben Yaakov conclusion and an alternative reading (Rav Adda bar Ahavah, Rabbi Yehuda's centered altar); 28-31 the Chamber of the Lambs was long, on the west, reaching both corners; 31-34 southwest, and the tanna of Tamid agrees (ומודי) but lists from south to north; 34-39 it was assumed Tamid counts rightward from north, putting showbread in the northeast against Middot's southeast; 39-44 Middot counts rightward explicitly, Tamid can be read leftward; 45 catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Adda bar Rav Yitzchak",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב"},
+      "problem": "The conclusion that Middot follows Rabbi Eliezer ben Yaakov is the anonymous Gemara, before Rav Adda's statement begins on line 2. The step's own text says 'The Gemara concludes'.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Adda bar Rav Yitzchak",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "ומסתברא דבמערבית דרומית הואי ממאי מדרמינן"},
+      "problem": "'It stands to reason ... from where? From our raising a contradiction' is the anonymous Gemara's comment, not Rav Adda's statement.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].text", "sugyot[0].learning.takeaway.text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three",
+      "hebrew": {"src": "g", "lines": [6], "quote": "לחם הפנים אלחם הפנים"},
+      "problem": "The contradiction is between two teachings (showbread against showbread, Tamid against Middot), and Rav Huna resolves two counting orders (one Master right, one Master left). 'Three teachings' and 'three lists' are wrong; finalRuling itself says two lists.",
+      "fix": "the two teachings on the showbread chamber; two lists of the chambers"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "The Gemara states that the tanna of Middot says explicitly that he counts by way of the right",
+      "hebrew": {"src": "r", "lines": [40, 41], "quote": "תנא דמדות קא חשיב דרך ימין כדמפרש בהדיא"},
+      "problem": "The Gemara (lines 7-8) only says one Master counts right and the other left. Identifying Middot as the explicit rightward count and Tamid as readable leftward is Rashi's explanation.",
+      "fix": "As Rashi explains, the tanna of Middot says explicitly that he counts by way of the right, while the mishna of Tamid ..."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "מר קא חשיב דרך ימין"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling; the sentence adds a claim beyond the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "ומר קא חשיב דרך שמאל"},
+      "problem": "The topic is analytical (the location of chambers and counting order) and its resolution says the proof is cut off at the foot of the amud; no ruling is stated in the lines. finalRuling must be empty.",
+      "fix": "(empty)"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.coreTension"],
+      "severity": "S1",
+      "rule": "S1 reversed term (agrees/disagrees)",
+      "quote": "yet Rashi says the tanna of Tamid disagrees about its place",
+      "hebrew": {"src": "r", "lines": [32], "quote": "ומודי בה תנא דתמיד"},
+      "problem": "Rashi says the tanna of Tamid agrees (ומודי) that the chamber is closer to the southwest; he only lists it from south to north. The write-up reverses it.",
+      "fix": "yet Rashi says the tanna of Tamid agrees about its place and only lists it in a different order"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "the tanna of Tamid also disagrees to this",
+      "hebrew": {"src": "r", "lines": [32], "quote": "ומודי בה תנא דתמיד"},
+      "problem": "מודי means agrees/concedes, not disagrees.",
+      "fix": "and the tanna of Tamid also agrees to this"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "chamber of the lambs akztuyei maktziya [reached into the corners]' - it is seen at both corners, for it is long",
+      "hebrew": {"src": "r", "lines": [16], "quote": "באמצע עזרה כיצד תן עשרים ואחד"},
+      "problem": "Line 16 says 'in the middle of the Courtyard. How? Allot twenty-one'; the English given belongs to Rashi 28.",
+      "fix": "in the middle of the Courtyard - how? Allot twenty-one"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[28].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "in the middle of the Courtyard - how? Allot twenty-one",
+      "hebrew": {"src": "r", "lines": [28], "quote": "לשכת הטלאים אקצויי מקציא"},
+      "problem": "Line 28 is the lemma on the Chamber of the Lambs reaching to the corners; the English given belongs to Rashi 16.",
+      "fix": "chamber of the lambs akztuyei maktziya [reached into the corners]' - it is seen at both corners, for it is long"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[18].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "in the north. 'From the contradiction we raise regarding the showbread chamber' - for it was assumed that he counts",
+      "hebrew": {"src": "r", "lines": [18], "quote": "נמצא אמצעו של מזבח"},
+      "problem": "Line 18 says 'it turns out the middle of the altar is at sixty-seven and a half, the middle of the Courtyard; but this'; the English given belongs to Rashi 34.",
+      "fix": "it turns out the middle of the altar falls at sixty-seven and a half, which is the middle of the Courtyard! But this"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[34].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "it turns out the middle of the altar falls at sixty-seven and a half, which is the middle of the Courtyard! But this",
+      "hebrew": {"src": "r", "lines": [34], "quote": "מדרמינן לחם הפנים"},
+      "problem": "Line 34 ends the previous comment ('in the north') and opens the lemma on the showbread contradiction; the English given belongs to Rashi 18.",
+      "fix": "in the north. 'From the contradiction we raise regarding the showbread chamber' - for it was assumed that he counts"
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[0].topicTags"],
+      "severity": "S3",
+      "rule": "P4",
+      "quote": "beit-hamoked",
+      "problem": "The Gemara on this page does not name Beit HaMoked; it appears only in Rashi 37 as one chamber in a list. Loose tag.",
+      "fix": "Drop or keep as background tag."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 26, "rashiLinesChecked": 45, "segmentsChecked": 5},
+  "notChecked": ["Rashi 1 'obscured to him by the extra step' (מעלה יתירה): the exact sense of Rashi's opening is not fully reconstructable from the page alone; left unreported.", "relatedSugyot ids on 16b and 17b cannot be checked from the packet."]
+}

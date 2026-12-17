@@ -1,0 +1,5 @@
+I reviewed Yoma 17a blind and wrote 13 findings to /tmp/rev/mc1-17a-c5/findings.json. The self-check prints "OK: form checks pass".
+Wrong names and speakers (S1): "Rav Huna bar Rav ben Yaakov" stands where line 1 has Rabbi Eliezer ben Yaakov, "Rabbi Eliezer Yehoshua" stands where line 7 has Rav Huna son of Rav Yehoshua, and argumentFlow[1].speaker says Gemara where line 2 names Rav Adda.
+Reversed or swapped Rashi (S1): coreTension and rashi[32].en say the tanna of Tamid disagrees, but Rashi 32 has ומודי (he agrees). The English of Rashi 6 and 30 is swapped, and so is the English of Rashi 22 and 36.
+Wrong layer and beyond the page (S2): coreMove credits Rashi's description of the chamber to the Gemara, the takeaway adds a Rambam ruling, ahaMoment adds a rule on doubts that the page never states, and finalRuling is filled in on an analytical topic that is cut off (P3).
+mc1-17a-c5: S1=9 S2=4 S3=0

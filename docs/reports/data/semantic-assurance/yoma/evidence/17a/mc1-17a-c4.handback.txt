@@ -1,0 +1,9 @@
+Review mc1-17a-c4 finished. I read the Hebrew first, then Rashi, then every write-up field, all 45 Rashi helper lines, links and line ranges. The findings are in /tmp/rev/mc1-17a-c4/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+S1 findings (10):
+- Argument-flow speakers: step 1 names Rav Huna but line 1 is the Gemara. Step 4 names Rav Adda but line 7 is Rav Huna bar Rav Yehoshua.
+- Number: "three teachings" and "three lists" where the page compares two.
+- Rashi 32: "disagrees" for מודי, which means agrees. coreTension repeats the reversal.
+- English swapped between Rashi 12 and 22, and between Rashi 13 and 17.
+S2 findings (3): finalRuling is filled in (P3). display.whats adds "The Rambam rules in accordance with this view", which is not on the page. Step 4 credits Rashi's explanation to the Gemara.
+No S3 findings were logged. I could not check the relatedSugyot ids (17b s02), because the packet does not show them.
+mc1-17a-c4: S1=10 S2=3 S3=0
