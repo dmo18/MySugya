@@ -379,7 +379,23 @@ or by `measured_cert.py history-check` on every pull request.
 - **Waivers name the owner's decision.** `roundLimitWaiver` is
   `{ownerDecision: <the owner's message or decision card id>, date, reason}`,
   and a new or changed waiver fails the pull request unless its manifest
-  carries `ownerApprovedRoundLimitWaiver`.
+  carries `ownerApprovedRoundLimitWaiver`. Since the second outside audit
+  (2026-12-17) a pull request that adds or changes a waiver is never merged
+  by Claude: it is left open for the owner to merge, so the merge itself is
+  the owner's approval. The repository still cannot authenticate the owner.
+
+- **Every planted catch is ruled independently (second outside audit,
+  2026-12-17).** A real error can sit in the same field as a plant, and a
+  finding that quotes only the plant would hide it. Every reviewer S1 or S2
+  the lead rules PLANTED now needs an independent adjudicator's ruling on the
+  clean text (PLANTED or REJECTED clears it as a planted catch; CONFIRMED
+  counts it in full), whatever `reports_plant` says.
+
+- **Owner spot-check.** After each batch the owner picks one measured page at
+  random (Claude does not choose it) and has it checked by an outside model
+  the owner controls, with only the final Hebrew and English. Any S1 or S2 it
+  finds that the record missed is logged in
+  `docs/reports/owner-spot-checks.md` and counts against the batch.
 
 - **No way back to 1.1.** A record below 1.2 is accepted only while it is
   exactly a record frozen in `scripts/baselines/measured_v11_pins.json`;

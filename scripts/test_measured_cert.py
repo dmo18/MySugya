@@ -473,6 +473,18 @@ def _changed(seed: dict) -> str:
     return a[max(0, pre - 10): len(a) - suf + 10]
 
 
+BASE_IND: dict = {"adjudications": []}
+
+
+def dump_ind(ind: dict) -> None:
+    """Write a test's independent rulings beside the fixture's rulings on the planted catches."""
+    doc = copy.deepcopy(ind)
+    have = {a.get("adjudicatorId") for a in doc.get("adjudications") or []}
+    doc["adjudications"] = list(doc.get("adjudications") or []) + [
+        copy.deepcopy(a) for a in BASE_IND["adjudications"] if a["adjudicatorId"] not in have]
+    mc._dump(doc, str(mc.independent_rulings_path("demo", "2a")))
+
+
 def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus", "sonnet"), extra: dict | None = None) -> dict:
     """Standard 1.2 evidence: harness agent ids, models, verbatim hand-backs,
     a ruling on every S1 or S2 finding, the lead's model named."""
@@ -504,6 +516,15 @@ def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus
     for rid, rows in (rulings or {}).items():
         adj["reviews"].setdefault(rid, {}).update(rows)
     mc._dump(adj, str(ev / "adjudication.json"))
+    # Second outside audit: every planted catch the lead rules PLANTED is also
+    # ruled by an independent adjudicator on the clean text.
+    planted_rows = {rid: {fid: {"verdict": "PLANTED", "reason": "Only the planted change; the clean text is right here."}
+                          for fid, r in rows.items() if r.get("verdict") == "PLANTED"}
+                    for rid, rows in adj["reviews"].items()}
+    BASE_IND["adjudications"] = [{"adjudicatorId": "mc1-2a-i9", "adjudicatorModel": "sonnet", "agentId": "a" + "9" * 16,
+                                  "rulings": {k: v for k, v in planted_rows.items() if v}}]
+    (ev / "mc1-2a-i9.handback.txt").write_text(f"mc1-2a-i9: {HANDBACK}", encoding="utf-8")
+    dump_ind({"adjudications": []})
     mc._dump({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "claims": [{"claim": "c"}]}]}]}, str(mc.ledger_path("demo", "2a")))
     (ev / "mc1-2a-l1.ledger.json").write_bytes(mc.ledger_path("demo", "2a").read_bytes())
     for rid in ("mc1-2a-c1", "mc1-2a-c2", "mc1-2a-l1"):
@@ -611,23 +632,23 @@ def test_v12() -> None:
                       f"the lead's {verdict} {sev or ''} of a reviewer S2 needs an independent ruling")
             ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
                                       "rulings": {"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "Line 2 does say the Mishnah is quoted."}}}}]}
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
             rec, problems = mc.build_record("demo", "2a", meta)
             check(problems == [] and st(rec)[0] == "MEASURED", "an independent rejection on another model clears the finding")
             ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"] = {"verdict": "CONFIRMED", "severity": "S2", "reason": "The layer is wrong, Rashi says this."}
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             rec, problems = mc.build_record("demo", "2a", meta)
             check(problems == [] and st(rec)[0] == "INCOMPLETE", "the independent ruling, not the lead's, decides")
             ind["adjudications"][0]["adjudicatorModel"] = "opus"
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             check(any("differ from the lead" in x for x in mc.build_record("demo", "2a", meta)[1]),
                   "an independent adjudicator on the lead's model is refused")
             ind["adjudications"][0]["adjudicatorModel"] = "sonnet"
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             rec, _ = mc.build_record("demo", "2a", meta)
             ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"]["verdict"] = "REJECTED"
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             check(st(rec)[0] == "INVALID", "independent rulings changed after the record was assembled are refused")
     finally:
         (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
@@ -678,11 +699,11 @@ def test_v12_redteam() -> None:
                                 rulings={"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "The Hebrew on line 2 supports the write-up."}}})
             ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "claude-opus-4", "agentId": "a" + "4" * 16,
                                       "rulings": {"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "Line 2 does say the Mishnah is quoted."}}}}]}
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
             check(mc.build_record("demo", "2a", meta)[1] != [], "an adjudicator on another spelling of the lead's model is refused")
             ind["adjudications"][0].update(adjudicatorModel="sonnet", agentId="a" + "2" * 16)
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             rec3, probs = mc.build_record("demo", "2a", meta)
             check(st(rec3)[0] == "INVALID", "an adjudicator that shares a reviewer's session is refused")
 
@@ -690,7 +711,7 @@ def test_v12_redteam() -> None:
             ind["adjudications"][0]["agentId"] = "a" + "4" * 16
             ind["adjudications"].append({"adjudicatorId": "mc1-2a-i2", "adjudicatorModel": "haiku", "agentId": "a" + "5" * 16,
                                          "rulings": {"mc1-2a-c2": {"R2": {"verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says otherwise."}}}})
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             (ev / "mc1-2a-i2.handback.txt").write_text(f"mc1-2a-i2: {HANDBACK}", encoding="utf-8")
             check(any("already ruled" in x for x in mc.build_record("demo", "2a", meta)[1]), "a second independent ruling cannot override the first")
 
@@ -895,7 +916,7 @@ def test_v12_redteam() -> None:
                                 rulings={"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}})
             ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
                                       "rulings": {"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}}}]}
-            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            dump_ind(ind)
             (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK} spray", encoding="utf-8")
             rec, probs = mc.build_record("demo", "2a", meta)
             check(probs == [] and st(rec)[0] == "INCOMPLETE", "a reviewer with more than five rejected S1/S2 findings is not a clean review")
@@ -1011,7 +1032,7 @@ def test_owner_layer() -> None:
                 meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [f]})
                 ev = mc.evidence_dir("demo", "2a")
                 if independent:
-                    mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+                    dump_ind(ind)
                     (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
                 if flags is not None:
                     meta["ownerLayerFlags"] = flags
@@ -1058,9 +1079,41 @@ def test_owner_layer() -> None:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
 
+def test_planted_needs_independent() -> None:
+    """Second outside audit (2026-12-17): a real error beside a plant in the
+    same field could be filed away as a planted catch by the lead alone. Every
+    S1 or S2 the lead rules PLANTED now needs an independent ruling, and that
+    ruling decides."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            meta = evidence_v12(root)
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(not problems and st(rec)[0] == "MEASURED", "planted catches with independent PLANTED rulings measure")
+            mc.independent_rulings_path("demo", "2a").unlink()
+            check(any("needs an independent" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "the lead alone cannot rule a planted catch PLANTED")
+            meta = evidence_v12(root)
+            BASE_IND["adjudications"][0]["rulings"]["mc1-2a-c1"]["F0"] = {
+                "verdict": "CONFIRMED", "severity": "S2", "reason": "The clean text has a real error in this same field."}
+            dump_ind({"adjudications": []})
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(not problems and rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
+                  "an independent CONFIRMED on a planted catch blocks the page")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer):
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

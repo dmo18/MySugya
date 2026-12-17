@@ -20,7 +20,11 @@ paths, and rule from the page:
 Some findings touch a path where an error was planted in that reviewer's
 copy. You get the clean page, so judge only the clean text: if the clean text
 has the error the finding describes, rule CONFIRMED; if the finding only
-describes the planted change, rule REJECTED and say so.
+describes the planted change, rule PLANTED (or REJECTED) and say so. Since
+the second outside audit (2026-12-17) you rule every finding the lead calls
+a planted catch, because a real error can sit in the same field as a plant.
+Read the whole clean field, not only the quoted words: if anything the
+finding describes is wrong in the clean text, rule CONFIRMED.
 
 Every ruling needs a reason of at least 20 characters that quotes the
 Hebrew it rests on. Do not guess: if the page cannot decide, say so and rule
