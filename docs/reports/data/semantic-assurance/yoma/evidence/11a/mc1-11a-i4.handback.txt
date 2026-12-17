@@ -1,0 +1,24 @@
+I ruled on every finding in both to-rule.json files and wrote /tmp/adj7/11a/rulings.json and /tmp/adj7/11b/rulings.json. All 14 rulings are CONFIRMED and none is REJECTED. Seven are raised from the reviewers' S3 to S2, and I judged none of them to be S1. Each reason quotes the Hebrew it rests on. I swapped the spaced dashes in the Hebrew quotes for hyphens, so the files contain no em or en dashes.
+
+**11a (4 findings, review id mc1-11a-d1, v1)**
+- F9 is S3 under P2. The words "כולה חדא גזירה" end segment l03, and the link names l06, which begins later on the same Vilna line 6.
+- F22 is raised to S2 under P1. The summary says the difficulty is "resolved only on 11b", and step-06 says the Gemara "begins to qualify this baraita". Both say what the continuation is and credit the baraita's own words ("יכול שאני מרבה אף") to the Gemara.
+- F23 stays S3. The final baraita (l48) lists no woodshed, so "every version" overstates. The core point, that the items are grouped together, is true.
+- F24 is raised to S2. The summary, oneLine and step-01 call "שערי בתים" (gates of houses) public gates, and credit the Gemara for what the baraita teaches.
+- stillOnFinalPage is false for F22 and F24. The final page has the revised wording.
+
+**11b (10 findings, review ids mc1-11b-d1, mc1-11b-d2 and mc1-11b-c6)**
+- d1 F3 is raised to S2. The takeaway's Kohen Gadol chamber sentence rests on 11a, outside a background-only prerequisite item.
+- d1 F11 is raised to S2. The page shows "חוקקין להשלים" only in the dome case, so "multiple halakhic contexts" turns one case into a general rule.
+- d1 F12 is raised to S2. The page gives only "שער המדי תנאי היא", so "all other exempt gate types are agreed upon" is an added claim stated as the answer.
+- d1 F17 is raised to S2. The page gives no reason for "דאית בה בית דירה", and the invented caretaker-as-personal-owner reason is written as the Gemara's.
+- d1 F18 stays S3 under P2. The three links name the later segment on a shared line.
+- d1 F22 stays S3. The catchword "והא" is on Vilna line 42, but segment l41b is placed at line 41. The link follows the owner's layout.
+- d2 F17 stays S3 under P2, the same shared-line pattern as d1 F18.
+- d2 F18 is raised to S2. "R. Meir's general tendency" is an added reason in the Gemara's mouth.
+- d2 F19 stays S3 under P7. The Rashi catchword English is a true but unbracketed addition.
+- c6 F13 stays S3 under P2. The link names l31 with line 33, the last line of that segment, which it shares with the next segment.
+- stillOnFinalPage is false for the five 11b S2 rulings (d1 F3, F11, F12, F17 and d2 F18). The final packets carry different text (packet-v4.json and packet-final.json are identical).
+
+mc1-11a-i4: CONFIRMED S1 0, CONFIRMED S2 2, CONFIRMED S3 2, REJECTED 0, other verdicts 0
+mc1-11b-i4: CONFIRMED S1 0, CONFIRMED S2 5, CONFIRMED S3 5, REJECTED 0, other verdicts 0

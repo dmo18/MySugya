@@ -1,0 +1,527 @@
+{
+ "reviewId": "mc1-11a-d1",
+ "daf": "11a",
+ "pageReading": "Lines 1-3 (from the 10b 'who is the tanna' question): baraita - all the gates there lacked a mezuza except Nicanor Gate, inside which was the Parhedrin chamber. Lines 3-6 Gemara: let us say Rabbanan not R. Yehuda, since for R. Yehuda the chamber itself is a decree and we would decree a decree for a decree; answer: even R. Yehuda, it is all one decree. Lines 6-10 baraita (ת\"ר): gates of houses, courtyards, cities, towns all obligated (bishe'arecha). Lines 10-17: Abaye asks Rav Safra why the Machoza gates (abulei) lack mezuza; Rav Safra: they are reinforcement for the akra dekuvei; Abaye: the akra itself should need one, since a prison-guard lives in it (baraita: synagogue with attendant's dwelling obligated). Lines 17-19: Abaye - rather, because of danger (baraita: individual mezuza checked twice a shavua, public twice a jubilee). Lines 19-22: R. Yehuda (tanna) - incident of an artavin checking mezuzot in Tzippori's upper market; a kasdor took 1000 zuz. Lines 22-26: Gemara asks from R. Elazar shluchei mitzva; answers fixed danger is different, Samuel verse (I Sam 16:2). Lines 26-31: Rav Kahana taught before Rav Yehuda: hay, cattle, wood, storehouses exempt because women ne'otot there = bathe; Rav Yehuda: then plain ones obligated? but baraita: cattle barn exempt. Lines 32-33: rather ne'otot = adorn; although women adorn there, exempt. Lines 33-36: Rav Kahana: a baraita obligates a barn where women adorn; if you say adorning is a tannaitic dispute, for me too the plain case is a tannaitic dispute. Lines 37-40 baraita: ביתך - storehouses exempt, some obligate; be'emet amru bathroom, tannery, bathhouse, mikveh and where women ne'otot exempt; each amora explains by his reasoning. Lines 41-45 Rav Kahana's version (plain case disputed, ne'otot = bathe; public vs private bathhouse). Lines 45-48 Rav Yehuda's version (exempt even adorning, some obligate adorning, plain all exempt; bathhouse group exempt for filth). Lines 48-51: challenge to Rav Yehuda from bishe'arecha baraita listing barn, coops, hay-store, wine/oil stores obligated; 'I might include even בית' - cut off, continues 11b.",
+ "findings": [
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "the man; and some say it is after his craft.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כל השערים שערי מזרח עזרה"
+   },
+   "problem": "Entry 1 explains 'All the gates' (eastern Temple courtyard gates) and 'gates of provinces'; its English is the English of entry 17 (Artavin as a man's name or craft).",
+   "fix": "'All the gates' - the eastern gates of the Temple courtyard. 'The gates of provinces alike' - there is a province",
+   "id": "F1"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "'All the gates' - the eastern gates of the Temple courtyard. 'The gates of provinces alike' - there is a province",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "האיש ואמרי לה על שם האומנות"
+   },
+   "problem": "Entry 17 says the man (Artavin), and some say it is named for the craft; its English belongs to entry 1.",
+   "fix": "the man; and some say it is after his craft.",
+   "id": "F2"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "storehouses' - of wine, of oil, and of grain, and no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והיו רובן ישראל לאקרא דכובי"
+   },
+   "problem": "Entry 4 says most (of Machoza) were Israelites, then explains akra dekuvei; the English shown is entry 22's (storehouses of wine, oil, grain).",
+   "fix": "most of whose people were Israelites. 'to the akra of Kuvei' - a structure is built over them, called Kuvei,",
+   "id": "F3"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew line (P7)",
+   "quote": "most of whose people were Israelites. 'to the akra of Kuvei' - a structure is built over them, called Kuvei,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "של יין ושמן ותבואה"
+   },
+   "problem": "Entry 22 explains 'storehouses' as of wine, oil and grain where no one dwells; its English is entry 4's.",
+   "fix": "storehouses' - of wine, of oil, and of grain, and no",
+   "id": "F4"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "all liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דכולי עלמא פטור"
+   },
+   "problem": "Rashi says that in Rav Yehuda's reading the plain case is exempt according to all; the English says all liable.",
+   "fix": "all exempt. 'and in which the women make use' -",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not three separate ones layered on each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ונגזור גזירה לגזירה"
+   },
+   "problem": "The problem is two decrees (the chamber decree and a decree on top of it for the gate); the answer is that it is one decree. The write-up speaks of three decrees, which the page never mentions.",
+   "fix": "not two separate decrees, one layered on the other",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "whose view the Mishnah (all Temple gates lack mezuza except Nicanor Gate) reflects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "לימא רבנן היא"
+   },
+   "problem": "The Temple-gates teaching is a baraita (introduced on 10b with דתנו רבנן, and every other field calls it a baraita), not a Mishnah.",
+   "fix": "whose view the baraita (all Temple gates lack mezuza except Nicanor Gate) reflects",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "which had one because caretakers resided in its chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שלפנים ממנו לשכת פרהדרין"
+   },
+   "problem": "The page's reason is only that the Parhedrin chamber lay inside the Nicanor Gate. Caretakers or gabba'im living in its chambers appears nowhere on the page or in Rashi (the context lines tie the chamber to the High Priest).",
+   "fix": "which had one because the Parhedrin chamber (which itself had a mezuza) lay just inside it",
+   "id": "F8"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "כולה חדא גזירה"
+   },
+   "problem": "The answer 'even R. Yehuda, it is all one decree' stands on line 6 at the end of segment l03; the link names segment l06 (the next baraita) on the same Vilna line.",
+   "fix": "lineId yoma-011a-l03, vilnaLine 5 or 6",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 names",
+   "quote": "Rav Yehuda relates that a certain Artavan",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-011a-l19",
+    "quote": "וְאָמַר רַבִּי יְהוּדָה"
+   },
+   "problem": "The incident is told by Rabbi Yehuda, the tanna, inside the baraita (pointed רַבִּי, enShown 'Rabbi Yehuda'), not by the amora Rav Yehuda.",
+   "fix": "R. Yehuda (the tanna, in the baraita) relates that a certain Artavan",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara establishes that city gates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ת\"ר בשעריך"
+   },
+   "problem": "The rule that gates of houses, courtyards, cities and towns require a mezuza is a baraita (תנו רבנן), not the Gemara's own statement.",
+   "fix": "speaker: Baraita; 'A baraita teaches that gates of houses, courtyards, cities and towns require a mezuza'",
+   "id": "F11"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "א\"ל אביי לרב ספרא"
+   },
+   "problem": "The question why the Machoza gates lack a mezuza is asked by Abaye to Rav Safra, not by the anonymous Gemara.",
+   "fix": "Abaye (asking Rav Safra)",
+   "id": "F12"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אלא אמר אביי משום סכנה"
+   },
+   "problem": "The real answer (danger) is Abaye's, supported by a baraita; the step names the Gemara as speaker.",
+   "fix": "Abaye",
+   "id": "F13"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "היכא דקביע היזקא שאני"
+   },
+   "problem": "The page uses the Samuel verse only to show that a fixed danger is different; it says nothing about doubts being treated stringently.",
+   "fix": "Delete the sentence.",
+   "id": "F14"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 added reason (Rashi gives a different one)",
+   "quote": "if a defective mezuza was found",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שלא יאמר המלך כשפים עשיתם בשערי עירי"
+   },
+   "problem": "Nothing on the page ties the fine to finding a defective mezuza; the danger, per Rashi, is that the ruler would accuse the checkers of sorcery on the city gates, and the official simply took 1000 zuz from the checker.",
+   "fix": "Because checking the public mezuzot exposed the checker to the authorities (Rashi: the king would say you performed sorcery on his gates), as when an official took 1000 zuz from a checker in Tzippori; this fixed danger is not covered by mitzva-agent protection.",
+   "id": "F15"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Rav Yehuda teaches before Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תני רב כהנא קמיה דרב יהודה"
+   },
+   "problem": "Rav Kahana teaches before Rav Yehuda; Rav Yehuda objects from the cattle-barn baraita; Rav Kahana says 'for me too the plain case is a tannaitic dispute' (line 33-36); Rav Kahana's reading has the plain case disputed and ne'otot = bathe, Rav Yehuda's has adorning disputed and the plain case exempt by all; the closing challenge is to Rav Yehuda (ולרב יהודה). The write-up exchanges the two sages throughout (the page summary and the sourceRef notes have it right).",
+   "fix": "Exchange Rav Yehuda and Rav Kahana back in every listed field, e.g. 'Rav Kahana teaches before Rav Yehuda ... Rav Yehuda objects ... Rav Kahana concludes ...'; step-06: 'The Gemara challenges Rav Yehuda'.",
+   "id": "F16"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תני רב כהנא קמיה דרב יהודה"
+   },
+   "problem": "The baraita is taught by Rav Kahana; Rav Yehuda is the one who objects.",
+   "fix": "Rav Kahana (teaching), Rav Yehuda (objecting)",
+   "id": "F17"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "א\"ל רב כהנא"
+   },
+   "problem": "'For me too the plain case is a tannaitic dispute' continues Rav Kahana's reply (lines 33-36).",
+   "fix": "Rav Kahana",
+   "id": "F18"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+   },
+   "problem": "The step presents both amoraim's reconstructions of the baraita, laid out by the Gemara; naming Rav Kahana as speaker of the whole step credits him with Rav Yehuda's reading too.",
+   "fix": "Gemara",
+   "id": "F19"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "moving together as one liable group across every reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שפטורין מן המזוזה"
+   },
+   "problem": "The four storehouses are the exempt group in the baraita (and in every amora's reading of the plain or adorning case); 'liable' reverses it.",
+   "fix": "moving together as one exempt group across every reading",
+   "id": "F20"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לדידי נמי סתמא תנאי"
+   },
+   "problem": "The topic is left as a tannaitic dispute and its resolution field says unresolved on this amud; the 'ruling' is the write-up's own methodological takeaway, not a ruling stated on the lines.",
+   "fix": "Empty (null).",
+   "id": "F21"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P1",
+   "quote": "a difficulty resolved only on 11b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "יכול שאני מרבה אף"
+   },
+   "problem": "The amud ends inside the baraita (יכול שאני מרבה אף בית); saying the difficulty is resolved on 11b, and that 'the Gemara begins to qualify this baraita', describes the continuation and credits the baraita's own words to the Gemara.",
+   "fix": "the daf closes mid-sentence inside that baraita (\"I might have thought I include even...\"), which continues on 11b.",
+   "id": "F22"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "all four storehouse types travel together in every version of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "ורפת ולולין ומתבן ואוצרות יין"
+   },
+   "problem": "The final baraita lists barn, coops, hay-store and wine/oil stores (no woodshed), so 'every version' overstates slightly.",
+   "fix": "all four storehouse types travel together in the ביתך baraita and its readings",
+   "id": "F23"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "all four types of public gates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "שערי בתים"
+   },
+   "problem": "The four kinds include gates of houses, which are not public gates.",
+   "fix": "all four types of gates (houses, courtyards, cities, towns)",
+   "id": "F24"
+  },
+  {
+   "id": "F25",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-011a-l26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 names (owner-only layer)",
+   "quote": "Rabbi Yehuda said to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-011a-l26",
+    "quote": "אֲמַר לֵיהּ רַב יְהוּדָה"
+   },
+   "problem": "The pointed Hebrew names the amora Rav Yehuda (רַב), before whom Rav Kahana taught; the English shown says Rabbi Yehuda.",
+   "fix": "Rav Yehuda said to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters not compared with a printed Vilna (out of scope)",
+  "Segment l17 English 'twice every seven years' for בשבוע: a valid reading, not judged"
+ ]
+}

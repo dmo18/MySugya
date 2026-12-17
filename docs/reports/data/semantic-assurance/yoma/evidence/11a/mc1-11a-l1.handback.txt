@@ -1,0 +1,12 @@
+Ledger for 11a filled at /tmp/rev/mc1-11a-l1/ledger.json (review id mc1-11a-l1). I never wrote a leadRuling.
+
+1. Entries filled: 169 across the three topics (topic 1: 50, topic 2: 55, topic 3: 64). Every entry has claims with quotes, or a note for METADATA entries. The end states are COMPLETE, COMPLETE and MID_SENTENCE (topic 3 ends at "יכול שאני מרבה אף", with the catchword "בית" on line 51). The stale-content sweep is filled for all 16 categories in each topic, each with a note that names what I looked at.
+2. Claims quoted: 456. Each Hebrew quote was checked by my own script and by the checker. The three previous-amud quotes (10b lines 14, 16 and 18) are on topic 1's prerequisiteKnowledge[1]. They carry previousAmudContext true, and I filled topic 1's continuity block (10b, lines 14-18).
+3. Defects recorded: S1=0, S2=0, S3=5 (the template repeats dafLevel entries under each topic, so the checker lists them once per topic).
+   - dafLevel.glossary[1].he: it gives אינן נזוקין, but the page reads אין ניזוקין (line 22). Variant form, same sense (P6).
+   - dafLevel.glossary[1].translit: "einan nizzokin" follows the same variant.
+   - topic 2, argumentFlow[step-04].text, learning.ahaMoment and quizSeeds[1].answer: "I have come to sacrifice to the Lord" stands on Vilna line 26, one line past topic 2's range of 6-25. It is the end of segment l19, which begins inside the range (P11).
+4. Checker result: after fixing quote problems, only these recorded S3 defects remain. The run ends "ledger check: FAIL" because each defect needs a repair or a lead ruling.
+5. I found no S1 or S2 defect in the Hebrew-to-field support. No field imports a next-amud conclusion. I used the catchword on line 51 and the cut-off sentence on line 50 only as P1 and P13 allow.
+
+mc1-11a-l1: defects S1=0 S2=0 S3=5

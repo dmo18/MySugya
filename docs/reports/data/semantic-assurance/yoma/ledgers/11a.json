@@ -1,0 +1,7330 @@
+{
+ "module": "yoma",
+ "daf": "11a",
+ "candidateFingerprint": "1c8cf7f2b4217ac089513fd036694a93aaccc2f6c3f79c2403e529be3ff0fe10",
+ "topics": [
+  {
+   "sugyaId": "yoma-011a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 6
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "10b",
+    "startVilnaLine": 14,
+    "endVilnaLine": 18,
+    "justification": "Background only: the Gemara of 10b asks who taught this baraita and records the Rabbis and R. Yehuda on the Parhedrin chamber's mezuza; the topic's own claims rest on lines 1 to 6 of 11a."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read each field against its own Hebrew lines for the wrong speaker, wrong name, wrong number or reversed direction; none found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field and each named amora (Rav Safra, Abaye, Rav Kahana, Rav Yehuda, R. Elazar) against the Hebrew; none stale."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the speaker field, step text and summary for each step; they name the same person."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, hint and quiz answers with the page; all say the same as the Hebrew shows."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field closes an argument the page leaves open (resolution and takeaway of the last topic say not settled)."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the first lines of 11b; nothing here states what only 11b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Quoted every claim to a line, Rashi entry or segment on this page; no unsupported claim found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz seeds against the lines and Rashi; the answers match the Hebrew."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field appears in this ledger; the resolution fields state only what the page shows."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary, the one-line and the short summary against the lines in order; they agree with the page."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, blocker and anchor against the lines; all current."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read each misconception and correction against the lines and Rashi; each is a real mistaken reading with a correct answer."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is among the ledger entries for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read each visualizable element against the lines it depicts; all match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Read each sourceRef note against its Vilna line and segment; each note names words on the cited lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every quoted Gemara line lies inside the topic range, shared edge lines excepted, and the line 26 verse words are quoted as a segment (P11)."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A decree made to protect another decree. The Gemara raises it as an objection ('and shall we arise and decree a decree for a decree?') and answers that for the Nicanor Gate and the Parhedrin chamber it is all one decree.",
+     "claims": [
+      {
+       "claim": "a decree made to protect another decree, raised as an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "answer that it is all one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      },
+      {
+       "claim": "the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "the Parhedrin chamber inside the gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "גְּזֵירָה לִגְזֵירָה",
+     "claims": [
+      {
+       "claim": "the phrase gezeira ligzeira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Gezeira ligzeira",
+     "claims": [
+      {
+       "claim": "the phrase gezeira ligzeira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Agents of a mitzva are not harmed: R. Elazar's statement, cited on this page. The Gemara answers that where harm is fixed it is different (Rashi: the ruler's pretexts are always ready), citing Samuel's words 'How can I go? Saul will hear and kill me.'",
+     "claims": [
+      {
+       "claim": "R. Elazar: agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Rashi: the ruler's pretexts are always ready",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "המושל מזומנות תמיד"
+       }
+      },
+      {
+       "claim": "Samuel's words, Saul will hear and kill me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שְׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִין",
+     "claims": [
+      {
+       "claim": "agents of a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ניזוקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Shluchei mitzva einan nizzokin",
+     "claims": [
+      {
+       "claim": "agents of a mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ניזוקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Storehouse. Rav Kahana's baraita exempts a hay house, a cattle house, a wood house and storehouses (Rashi: of wine, oil and grain, where no one lives) from mezuza; Rav Kahana and Rav Yehuda read its reason, 'women ne'otot in them', differently.",
+     "claims": [
+      {
+       "claim": "Rav Kahana teaches hay house, cattle house, wood house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "storehouses exempt from mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ובית האוצרות פטורים מן המזוזה"
+       }
+      },
+      {
+       "claim": "Rashi: storehouses of wine, oil and grain",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "של יין ושמן ותבואה"
+       }
+      },
+      {
+       "claim": "Rashi: no one lives in it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "אדם דר בו"
+       }
+      },
+      {
+       "claim": "the reason: women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "Rav Kahana: ne'otot means bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: ne'otot means adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "אוֹצָר",
+     "claims": [
+      {
+       "claim": "storehouses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ובית האוצרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Otsar",
+     "claims": [
+      {
+       "claim": "storehouses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ובית האוצרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "11a begins by asking whether the baraita on the Temple gates (none of the gates there had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber) follows the Rabbis and not R. Yehuda, for whom the chamber's own mezuza is a decree; the Gemara answers that even R. Yehuda can hold it, because it is all one decree. A baraita then teaches that gates of houses, courtyards, provinces and towns all carry the mitzva. Abaye asks Rav Safra why the Rabbis put no mezuza on the gates of Machoza; Rav Safra's answer, that they were built to reinforce the akra of Kuvei, is rejected, and Abaye answers that it was because of danger, citing a baraita on how often mezuzot are checked and Rabbi Yehuda's report that an official took 1000 zuz from an examiner of mezuzot in Tzippori. Against R. Elazar's rule that agents of a mitzva are not harmed, the Gemara answers that a place where harm is fixed is different, citing Samuel's words 'Saul will hear and kill me.' Rav Kahana then teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt because women ne'otot in them, explained as bathing. Rav Yehuda objects from a baraita and reads ne'otot as adorning themselves; Rav Kahana objects from another baraita and argues that, as Rav Yehuda must speak of a tannaitic dispute, so may he, citing the baraita on 'your house' ('and some obligate'). Each amora reads that baraita by his own view, and the amud ends in the middle of a baraita on 'your gates' that the Gemara cites against Rav Yehuda.",
+     "claims": [
+      {
+       "claim": "baraita: no gate there had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "except the Nicanor Gate with the Parhedrin chamber inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "chamber inside the gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "for R. Yehuda the chamber's own mezuza is a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "even R. Yehuda can hold it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "it is all one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      },
+      {
+       "claim": "gates of houses and courtyards carry the mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "gates of provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "Abaye asks Rav Safra about the gates of Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      },
+      {
+       "claim": "why the Rabbis made no mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "Rav Safra: reinforcement for the akra of Kuvei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "Abaye rejects: the akra itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "baraita on how often mezuzot are checked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "public mezuza twice in a jubilee",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פעמים ביובל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's report of the examiner in Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בשוק העליון של"
+       }
+      },
+      {
+       "claim": "an official took 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ומצאו קסדור אחד ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "R. Elazar: agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "Rav Kahana teaches before Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      },
+      {
+       "claim": "hay house, cattle house, wood house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "exempt because women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "explained as bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda objects from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "baraita that a cattle barn is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "Rav Yehuda reads ne'otot as adorning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects from another baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      },
+      {
+       "claim": "so may he: the plain case is a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "baraita on your house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      },
+      {
+       "claim": "and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "each amora reads it by his own view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      },
+      {
+       "claim": "baraita on 'your gates' cited against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד שערי בתים"
+       }
+      },
+      {
+       "claim": "the amud ends mid-baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Let us say the baraita is the Rabbis and not R. Yehuda",
+     "claims": [
+      {
+       "claim": "suggests the baraita is the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The baraita on the gates and the Nicanor Gate",
+     "claims": [
+      {
+       "claim": "baraita: no gate had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "except the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Let us say it is the Rabbis and not R. Yehuda",
+     "claims": [
+      {
+       "claim": "let us say it is the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara itself raises the suggestion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The baraita: none of the gates there (Rashi: the eastern gates of the Temple courtyard) had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber. The Gemara suggests it follows the Rabbis and not R. Yehuda, since for R. Yehuda the chamber's mezuza is itself a decree, and shall we then decree a decree for a decree?",
+     "claims": [
+      {
+       "claim": "none of the gates there had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השערים שהיו שם לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "Rashi: the eastern gates of the courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שערי מזרח עזרה"
+       }
+      },
+      {
+       "claim": "except the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "the Parhedrin chamber inside it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "suggestion: the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "for R. Yehuda the chamber's mezuza is itself a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "and shall we decree a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A proposal: the Gemara puts forward an attribution (let us say the Rabbis and not R. Yehuda) on lines 3 to 5 before testing it."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Even R. Yehuda: it is all one decree",
+     "claims": [
+      {
+       "claim": "even R. Yehuda: it is all one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even if you say R. Yehuda; it is all one decree",
+     "claims": [
+      {
+       "claim": "even if you say R. Yehuda; one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Even if you say it is R. Yehuda, the whole thing is one decree, so the gate's mezuza is not a second decree added for the first.",
+     "claims": [
+      {
+       "claim": "even if you say it is R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "the whole is one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      },
+      {
+       "claim": "so no second decree is added: the gate and the chamber (inference from the question about a decree for a decree)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An answer: lines 5 to 6 reply to the objection by redescribing the case as one decree."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: a short two-step exchange on lines 1 to 6 about the tanna of a baraita and the principle of a decree for a decree."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the Parhedrin chamber's mezuza is itself a decree for R. Yehuda, how can the Nicanor Gate's mezuza still fit his view?",
+     "claims": [
+      {
+       "claim": "the chamber is itself a decree for R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "how can the gate fit his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The Gemara suggests the baraita on the Temple gates follows the Rabbis and not R. Yehuda, then answers that even R. Yehuda can hold it, since it is all one decree.",
+     "claims": [
+      {
+       "claim": "suggests the baraita follows the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "then answers even R. Yehuda, one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "A baraita says that none of the gates there (Rashi: the eastern gates of the Temple courtyard) had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber. The Gemara suggests that it follows the Rabbis and not R. Yehuda: for R. Yehuda the chamber's own mezuza is a decree, and would we then add a decree for a decree? It answers that even R. Yehuda can hold it, because the whole thing is one decree.",
+     "claims": [
+      {
+       "claim": "none of the gates there had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "Rashi: eastern gates of the courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שערי מזרח עזרה"
+       }
+      },
+      {
+       "claim": "except the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "chamber inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "follows the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "for R. Yehuda the chamber's own mezuza is a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "even R. Yehuda can hold it, one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "whole thing is one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The tanna behind the Temple-gates baraita",
+     "claims": [
+      {
+       "claim": "the baraita on the Temple gates and whose view it follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara tests whose view the Temple-gates baraita follows. For R. Yehuda the Parhedrin chamber's mezuza is itself a decree, so a mezuza on the gate in front of it would look like a decree for a decree. The Gemara answers that the gate and the chamber are all one decree, so even R. Yehuda can hold the baraita.",
+     "claims": [
+      {
+       "claim": "tests whose view the baraita follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "for R. Yehuda the chamber's mezuza is itself a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "gate and chamber one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      },
+      {
+       "claim": "even R. Yehuda can hold it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The gate's mezuza is explained by what lies behind it: the baraita says the Parhedrin chamber was inside the Nicanor Gate, and the Gemara counts the gate's mezuza and the chamber's as one decree.",
+     "claims": [
+      {
+       "claim": "the chamber inside the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "the baraita names the gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "counted as one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that the chamber and the gate are not two decrees: 'it is all one decree.'",
+     "claims": [
+      {
+       "claim": "the answer: it is all one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "For R. Yehuda the Parhedrin chamber's mezuza is itself a decree. A mezuza on the gate in front of the chamber would then be a decree added for a decree, which the Gemara's question ('and shall we arise and decree a decree for a decree?') treats as unacceptable.",
+     "claims": [
+      {
+       "claim": "for R. Yehuda the chamber's mezuza is itself a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "a decree for a decree, asked as a question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why would a mezuza on the Nicanor Gate seem to rule out R. Yehuda as the author of the baraita?",
+     "claims": [
+      {
+       "claim": "the Nicanor Gate and R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "the suggestion that the baraita is not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The page does not explain why a decree for a decree is avoided; it only raises it as a question. The answer does not say such decrees are allowed; it says this case is a single decree.",
+     "claims": [
+      {
+       "claim": "the decree for a decree is raised only as a question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "the answer says this case is a single decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Gates there: no mezuza. Nicanor Gate: mezuza, because the Parhedrin chamber is inside it. R. Yehuda too: it is all one decree.",
+     "claims": [
+      {
+       "claim": "gates there had no mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "Parhedrin chamber inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "R. Yehuda too: one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "rabbinic legislation limits",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbinic legislation limits fits: lines 4 to 6 turn on whether the Rabbis would decree a decree for a decree."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "A proposed attribution ('let us say it is the Rabbis and not R. Yehuda') rests on a rhetorical question about decreeing a decree for a decree, and is turned back by describing the case differently: 'it is all one decree.'",
+     "claims": [
+      {
+       "claim": "let us say it is the Rabbis and not R. Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "rhetorical question: decree a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "turned back: one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Even R. Yehuda can hold the baraita, because the mezuza on the gate and the mezuza on the chamber are one decree.",
+     "claims": [
+      {
+       "claim": "even R. Yehuda can hold it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "the gate and the chamber are one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara first ties the baraita to the Rabbis to avoid a decree for a decree, then removes the problem by counting the gate and the chamber as a single decree, so R. Yehuda can hold it too.",
+     "claims": [
+      {
+       "claim": "first the Rabbis, to avoid a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "לימא רבנן היא ולא ר' יהודה"
+       }
+      },
+      {
+       "claim": "a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "one decree, so R. Yehuda can hold it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אפילו תימא ר' יהודה"
+       }
+      },
+      {
+       "claim": "one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits: lines 3 to 6 settle how to count the gate's and the chamber's mezuza (one decree), a concept, not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita ties its mezuza to the Parhedrin chamber, which was inside it, not to the gate's prominence.",
+     "claims": [
+      {
+       "claim": "the Parhedrin chamber was inside the gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      },
+      {
+       "claim": "the exception is named for the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Nicanor Gate had a mezuza because it was the most important gate.",
+     "claims": [
+      {
+       "claim": "the Nicanor Gate had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "That the Rabbis avoid making a decree to protect another decree (gezeira ligzeira)",
+     "claims": [
+      {
+       "claim": "the Gemara asks: shall we decree a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      },
+      {
+       "claim": "the term gezeira ligzeira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 10b: the Gemara asked who taught this baraita, and R. Yehuda holds that the Parhedrin chamber's mezuza is a rabbinic enactment, while the Rabbis hold it is required",
+     "claims": [
+      {
+       "claim": "Gemara asked who taught this baraita",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מאן תנא להא דתנו רבנן"
+       }
+      },
+      {
+       "claim": "Rabbis: a forced dwelling counts as a dwelling",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "שמה דירה"
+       }
+      },
+      {
+       "claim": "R. Yehuda: it is only a rabbinic enactment",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומדרבנן הוא דתקינו לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "Basic Temple geography and gate structure",
+     "claims": [
+      {
+       "claim": "the Nicanor Gate and the chamber inside it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "the gates of the Temple",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "כל השערים שהיו שם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because the Parhedrin chamber was inside it.",
+     "claims": [
+      {
+       "claim": "the Parhedrin chamber was inside it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the baraita, why did the Nicanor Gate have a mezuza when the other gates there did not?",
+     "claims": [
+      {
+       "claim": "no gate there had a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "except the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because, the Gemara answers, the mezuza on the gate and on the chamber is all one decree, not a second decree added to protect the first.",
+     "claims": [
+      {
+       "claim": "the Gemara answers: it is all one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      },
+      {
+       "claim": "not a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Temple-gates baraita not amount to a decree for a decree for R. Yehuda?",
+     "claims": [
+      {
+       "claim": "R. Yehuda and a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היא גופה גזירה"
+       }
+      },
+      {
+       "claim": "a decree for a decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ונגזור גזירה לגזירה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The gates there (Rashi: the eastern gates of the courtyard), with only the Nicanor Gate bearing a mezuza and the Parhedrin chamber inside it",
+     "claims": [
+      {
+       "claim": "gates with no mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא היה להם מזוזה"
+       }
+      },
+      {
+       "claim": "Rashi: eastern gates of the courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שערי מזרח עזרה"
+       }
+      },
+      {
+       "claim": "only the Nicanor Gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חוץ משער ניקנור"
+       }
+      },
+      {
+       "claim": "Parhedrin chamber inside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שלפנים ממנו לשכת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Gate and chamber under one decree",
+     "claims": [
+      {
+       "claim": "gate and chamber under one decree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כולה חדא גזירה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-011a-s02",
+   "lineRange": {
+    "startVilnaLine": 6,
+    "endVilnaLine": 25
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read each field against its own Hebrew lines for the wrong speaker, wrong name, wrong number or reversed direction; none found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field and each named amora (Rav Safra, Abaye, Rav Kahana, Rav Yehuda, R. Elazar) against the Hebrew; none stale."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the speaker field, step text and summary for each step; they name the same person."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, hint and quiz answers with the page; all say the same as the Hebrew shows."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field closes an argument the page leaves open (resolution and takeaway of the last topic say not settled)."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the first lines of 11b; nothing here states what only 11b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Quoted every claim to a line, Rashi entry or segment on this page; no unsupported claim found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz seeds against the lines and Rashi; the answers match the Hebrew."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field appears in this ledger; the resolution fields state only what the page shows."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary, the one-line and the short summary against the lines in order; they agree with the page."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, blocker and anchor against the lines; all current."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read each misconception and correction against the lines and Rashi; each is a real mistaken reading with a correct answer."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is among the ledger entries for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read each visualizable element against the lines it depicts; all match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Read each sourceRef note against its Vilna line and segment; each note names words on the cited lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every quoted Gemara line lies inside the topic range, shared edge lines excepted, and the line 26 verse words are quoted as a segment (P11)."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Baraita: all kinds of gates carry the mitzva",
+     "claims": [
+      {
+       "claim": "the baraita on your gates covers the kinds of gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "all carry the mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "חובת מצוה למקום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The Sages taught: 'your gates'",
+     "claims": [
+      {
+       "claim": "The Sages taught, your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ת\"ר בשעריך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "The Sages taught: a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ת\"ר בשעריך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "A baraita expounds 'your gates': gates of houses, gates of courtyards, gates of provinces and gates of towns alike carry the mitzva, as it says 'And you shall write them on the doorposts of your house and on your gates.'",
+     "claims": [
+      {
+       "claim": "a baraita expounds your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ת\"ר בשעריך אחד"
+       }
+      },
+      {
+       "claim": "gates of houses and courtyards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "carry the mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "חובת מצוה למקום"
+       }
+      },
+      {
+       "claim": "as it says: write them on the doorposts of your house and on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וכתבתם"
+       }
+      },
+      {
+       "claim": "and your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "על מזוזות ביתך ובשעריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A citation: lines 6 to 10 quote a baraita and its verse as the Gemara's source for the rule, without argument."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Abaye asks Rav Safra about the gates of Machoza",
+     "claims": [
+      {
+       "claim": "Abaye asks Rav Safra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "א\"ל אביי לרב"
+       }
+      },
+      {
+       "claim": "about the gates of Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abaye's question to Rav Safra",
+     "claims": [
+      {
+       "claim": "Abaye's question to Rav Safra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "א\"ל אביי לרב"
+       }
+      },
+      {
+       "claim": "Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Abaye's objection: the akra itself should need a mezuza",
+     "claims": [
+      {
+       "claim": "the akra itself should need a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "should need a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "תבעי מזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye said to Rav Safra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "א\"ל אביי לרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Abaye asks Rav Safra why the Rabbis put no mezuza on the gates (abulei) of Machoza. Rav Safra answers that they were made as reinforcement for the akra of Kuvei (Rashi: a structure built over the gates). Abaye objects that the akra itself should need a mezuza, since it has a dwelling for the prison guard, as a baraita teaches that a synagogue with a dwelling for its attendant requires a mezuza.",
+     "claims": [
+      {
+       "claim": "Abaye asks Rav Safra why the Rabbis made no mezuza on the gates of Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "להו רבנן מזוזה"
+       }
+      },
+      {
+       "claim": "Rav Safra: reinforcement for the akra of Kuvei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "Rashi: a structure built over the gates",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בנין בנוי עליהן"
+       }
+      },
+      {
+       "claim": "Abaye: the akra itself should need a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "a dwelling for the prison guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אית בה דירה לשומר"
+       }
+      },
+      {
+       "claim": "prison guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בית האסורין"
+       }
+      },
+      {
+       "claim": "a synagogue with a dwelling for its attendant requires a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בית הכנסת שיש"
+       }
+      },
+      {
+       "claim": "attendant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בו בית דירה לחזן הכנסת חייבת במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A question: lines 10 to 16 open with Abaye asking why the gates of Machoza have no mezuza and then press it with an objection."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Abaye: because of danger",
+     "claims": [
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abaye: because of danger, and the baraita on checking",
+     "claims": [
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "the baraita on checking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יחיד נבדקת פעמים בשבוע ושל רבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda's report of the examiner in Tzippori",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's report of the examiner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וא\"ר יהודה מעשה בארטבין"
+       }
+      },
+      {
+       "claim": "in Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בשוק העליון של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Rather, Abaye said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rather, Abaye says, it was because of danger (Rashi: lest the king say they performed sorcery on his city's gates). He cites a baraita that a private mezuza is checked twice in seven years and a public one twice in a jubilee, and Rabbi Yehuda's report of an examiner (artavin; Rashi: the man's name, or his trade) checking mezuzot in the upper market of Tzippori, whom an official (kasdor) found and took 1000 zuz from.",
+     "claims": [
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "Rashi: lest the king say they performed sorcery on his city's gates",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "המלך כשפים עשיתם בשערי עירי"
+       }
+      },
+      {
+       "claim": "a private mezuza checked twice in seven years (shavua, set against the jubilee)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "a public one twice in a jubilee",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פעמים ביובל"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's report of an examiner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "וא\"ר יהודה מעשה בארטבין"
+       }
+      },
+      {
+       "claim": "Rashi: the man's name or his trade",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "האיש ואמרי לה על שם האומנות"
+       }
+      },
+      {
+       "claim": "checking mezuzot in the upper market of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "an official found him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "צפורי ומצאו קסדור אחד ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "and took 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "kasdor",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "קסדור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An answer: lines 17 to 22 give Abaye's own reply to the question and support it with a baraita and an incident."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's rule, and the answer: fixed harm is different",
+     "claims": [
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "But did not R. Elazar say agents of a mitzva are not harmed",
+     "claims": [
+      {
+       "claim": "did not R. Elazar say agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Where harm is fixed it is different, and the verse about Samuel",
+     "claims": [
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "the verse about Samuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks and answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: did not R. Elazar say that agents of a mitzva are not harmed? It answers that where harm is fixed it is different (Rashi: the ruler's pretexts are always ready), as it is written: Samuel said 'How can I go? Saul will hear and kill me,' and God said 'Take a heifer with you and say: I have come to sacrifice to the Lord.'",
+     "claims": [
+      {
+       "claim": "did not R. Elazar say agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Rashi: the ruler's pretexts are always ready",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "המושל מזומנות תמיד"
+       }
+      },
+      {
+       "claim": "as it is written",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דכתיב"
+       }
+      },
+      {
+       "claim": "Samuel: how can I go, Saul will hear and kill me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "God: take a heifer in your hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ויאמר ה' עגלת בקר תקח בידך ואמרת"
+       }
+      },
+      {
+       "claim": "say: I have come to sacrifice to the Lord",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-011a-l19",
+        "quote": "לזבוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An answer: the step ends by answering R. Elazar's rule with the verse about Samuel, lines 22 to 26."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: lines 6 to 25 hold a baraita, a two-stage exchange between amoraim, and an objection from R. Elazar's rule, each stated plainly."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the baraita obligates city gates, why did the Rabbis leave Machoza's gates without a mezuza, and why does R. Elazar's rule not remove the danger?",
+     "claims": [
+      {
+       "claim": "a baraita obligating city gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "why Machoza gates had no mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משום סכנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "A baraita obligates gates of houses, courtyards, provinces and towns; Abaye explains that Machoza's gates had no mezuza because of danger, and the Gemara says R. Elazar's rule does not cover a place where harm is fixed.",
+     "claims": [
+      {
+       "claim": "gates of houses, courtyards, provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "A baraita teaches that gates of houses, courtyards, provinces and towns all carry the mitzva of mezuza, from 'on the doorposts of your house and on your gates.' Abaye asks Rav Safra why the Rabbis put no mezuza on the gates of Machoza (Rashi: a city most of whose people were Israelites). Rav Safra says those gates were built as reinforcement for the akra of Kuvei (Rashi: a structure built over them). Abaye objects that the akra itself should need a mezuza, since it holds a dwelling for the prison guard, as a synagogue with a dwelling for its attendant needs one. Rather, Abaye says, it was because of danger (Rashi: lest the king say they performed sorcery on his city's gates). He cites a baraita that a private mezuza is checked twice in seven years and a public one twice in a jubilee, and Rabbi Yehuda's report that an official found an examiner checking mezuzot in the upper market of Tzippori and took 1000 zuz from him. The Gemara asks: did not R. Elazar say agents of a mitzva are not harmed? It answers that where harm is fixed it is different, as Samuel said 'How can I go? Saul will hear and kill me.'",
+     "claims": [
+      {
+       "claim": "the baraita on gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "on the doorposts of your house and on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "על מזוזות ביתך ובשעריך"
+       }
+      },
+      {
+       "claim": "Abaye asks Rav Safra about Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      },
+      {
+       "claim": "Rashi: Israelites were most of its people",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והיו רובן ישראל"
+       }
+      },
+      {
+       "claim": "Rav Safra: reinforcement for the akra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "Rashi: a building over the gates",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בנין בנוי עליהן"
+       }
+      },
+      {
+       "claim": "Abaye: the akra itself needs a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "the prison guard dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אית בה דירה לשומר"
+       }
+      },
+      {
+       "claim": "a synagogue with an attendant dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בית הכנסת שיש"
+       }
+      },
+      {
+       "claim": "because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "Rashi: lest the king say sorcery",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "המלך כשפים עשיתם בשערי עירי"
+       }
+      },
+      {
+       "claim": "private mezuza checked twice in seven years",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "public one twice in a jubilee",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פעמים ביובל"
+       }
+      },
+      {
+       "claim": "an official found an examiner in the upper market of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "took 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel: how can I go",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Which gates require a mezuza, and why Machoza's had none",
+     "claims": [
+      {
+       "claim": "which gates: houses, courtyards, provinces, towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "Machoza's gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      },
+      {
+       "claim": "no mezuza made",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Two steps about city gates. First, why did Machoza's gates lack a mezuza? Rav Safra's answer (they only reinforce the akra of Kuvei) is rejected by Abaye, who answers that it was because of danger, citing the baraita on checking mezuzot and Rabbi Yehuda's report of the examiner in Tzippori from whom an official took 1000 zuz. Second, the Gemara asks how there can be danger if agents of a mitzva are not harmed, and answers that a place where harm is fixed is different, as Samuel's fear of Saul shows.",
+     "claims": [
+      {
+       "claim": "why Machoza gates lacked a mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "reinforce the akra of Kuvei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "Abaye rejects it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "the baraita on checking mezuzot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "the examiner in Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "a place where harm is fixed is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel's fear of Saul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The proof that fixed harm is different comes from Samuel: sent to anoint David (Rashi: at God's word), he asked 'How can I go? Saul will hear and kill me,' and God told him to take a heifer and say 'I have come to sacrifice to the Lord.' Samuel is not described as checking a mezuza.",
+     "claims": [
+      {
+       "claim": "Samuel: how can I go, Saul will hear and kill me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "Rashi: to anoint David at the word of God",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "למשוח את דוד ע\"פ הדיבור"
+       }
+      },
+      {
+       "claim": "God: take a heifer in your hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ויאמר ה' עגלת בקר תקח בידך ואמרת"
+       }
+      },
+      {
+       "claim": "say: I have come to sacrifice",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-011a-l19",
+        "quote": "לזבוח"
+       }
+      },
+      {
+       "claim": "the proof that fixed harm is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Abaye explains the omission by danger, not by an exemption, and the Gemara defends this against R. Elazar's rule by saying that where harm is fixed the case is different, citing Samuel's fear of Saul.",
+     "claims": [
+      {
+       "claim": "Abaye: because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "against R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel's fear of Saul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The baraita puts gates of provinces and towns under the mitzva, yet the Rabbis left Machoza's gates without a mezuza. Rav Safra's answer that they only reinforce the akra fails, since the akra itself houses the prison guard.",
+     "claims": [
+      {
+       "claim": "the baraita: provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "Machoza's gates had none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "Rav Safra's answer: reinforce the akra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "the akra itself houses the prison guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אית בה דירה לשומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If city gates carry a mezuza obligation, why did Machoza's gates have none, and why does the rule that agents of a mitzva are not harmed not settle the matter?",
+     "claims": [
+      {
+       "claim": "why Machoza had none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "city gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Keep the two people apart: the examiner in Tzippori is the one from whom an official took 1000 zuz; Samuel appears only in the verse the Gemara cites. And Machoza's gates lacked a mezuza because of danger, not because city gates are exempt: the baraita obligates them.",
+     "claims": [
+      {
+       "claim": "the examiner in Tzippori: 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "Samuel appears only in the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "Machoza lacked a mezuza because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "the baraita obligates city gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Your gates: houses, courtyards, provinces, towns. Machoza: no mezuza, because of danger. Tzippori examiner: 1000 zuz taken. R. Elazar's rule yields where harm is fixed: Samuel and Saul.",
+     "claims": [
+      {
+       "claim": "houses, courtyards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "provinces, towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "Machoza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הני אבולי דמחוזא"
+       }
+      },
+      {
+       "claim": "because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "Tzippori examiner: 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "where harm is fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel and Saul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "halakhic principle with exception",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Halakhic principle with exception fits: lines 22 to 26 state R. Elazar's principle and then the exception where harm is fixed."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "A first answer (the gates only reinforce the akra) is rejected from a baraita about a synagogue with an attendant's dwelling. The second answer (danger) is supported by a baraita and an incident, then defended against R. Elazar's principle with a verse.",
+     "claims": [
+      {
+       "claim": "first answer: reinforce the akra",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "הנהו חזוק לאקרא"
+       }
+      },
+      {
+       "claim": "rejected from a baraita on a synagogue with an attendant dwelling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בית הכנסת שיש"
+       }
+      },
+      {
+       "claim": "second answer: danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "supported by a baraita on checking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "and an incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "defended against R. Elazar's principle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "with a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "On this page Abaye's answer stands: Machoza's gates had no mezuza because of danger, and R. Elazar's rule does not cover a place where harm is fixed.",
+     "claims": [
+      {
+       "claim": "Abaye's answer: danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule does not cover a place where harm is fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The gates of Machoza were left without a mezuza because of danger, and the Gemara says R. Elazar's rule that agents of a mitzva are not harmed does not apply where harm is fixed, citing Samuel's words 'Saul will hear and kill me.'",
+     "claims": [
+      {
+       "claim": "Machoza without a mezuza because of danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "R. Elazar's rule: agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "does not apply where harm is fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel's words, Saul will hear and kill me",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Legal principle fits: the step ends on a stated rule and its limit (agents of a mitzva are not harmed, except where harm is fixed), lines 22 to 23."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita puts gates of provinces and towns under the mitzva. Rav Safra's answer that Machoza's gates only reinforce the akra was rejected; Abaye's answer is danger (Rashi: the king might say they performed sorcery on his city's gates).",
+     "claims": [
+      {
+       "claim": "the baraita puts provinces and towns under the mitzva",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "Rav Safra's answer: reinforce the akra, rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ואקרא דכובי גופה"
+       }
+      },
+      {
+       "claim": "Abaye's answer: danger",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "Rashi: lest the king say sorcery on his city's gates",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "המלך כשפים עשיתם בשערי עירי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Machoza's gates lacked mezuzot because city gates are not obligated.",
+     "claims": [
+      {
+       "claim": "Machoza lacked mezuzot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "city gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The examiner in Tzippori is the one from whom an official took 1000 zuz. Samuel is cited only for his words 'How can I go? Saul will hear and kill me,' to show that where harm is fixed the case is different.",
+     "claims": [
+      {
+       "claim": "the examiner in Tzippori: 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "Samuel's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Samuel checked (or refused to check) a mezuza and was endangered for it.",
+     "claims": [
+      {
+       "claim": "the examiner checked mezuzot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "Samuel's fear of Saul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "That a mezuza is affixed on doorposts, from the verse 'on the doorposts of your house and on your gates'",
+     "claims": [
+      {
+       "claim": "on the doorposts of your house and on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "על מזוזות ביתך ובשעריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "That a mezuza must be checked from time to time (the baraita on this page gives how often)",
+     "claims": [
+      {
+       "claim": "a mezuza is checked from time to time",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "נבדקת פעמים בשבוע ושל רבים"
+       }
+      },
+      {
+       "claim": "public one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "פעמים ביובל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "R. Elazar's rule, cited on this page, that agents of a mitzva are not harmed",
+     "claims": [
+      {
+       "claim": "R. Elazar's rule that agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because of danger, Abaye says (Rashi: the king might say they performed sorcery on his city's gates). Checking mezuzot exposed the examiner: in Tzippori an official found one and took 1000 zuz from him.",
+     "claims": [
+      {
+       "claim": "because of danger, Abaye says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא אמר אביי משום סכנה"
+       }
+      },
+      {
+       "claim": "Rashi: the king might say sorcery on the gates of his city",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "המלך כשפים עשיתם בשערי עירי"
+       }
+      },
+      {
+       "claim": "the examiner checking mezuzot in Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אחד שהיה בודק מזוזות בשוק העליון של"
+       }
+      },
+      {
+       "claim": "an official found him and took 1000 zuz",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ומצאו קסדור אחד ונטל ממנו אלף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why did Machoza's city gates lack mezuzot even though city gates generally require them?",
+     "claims": [
+      {
+       "claim": "Machoza gates lacked mezuzot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מ\"ט לא עבדו"
+       }
+      },
+      {
+       "claim": "city gates generally require them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Where harm is fixed it is different, as Samuel said 'How can I go? Saul will hear and kill me,' and God told him to take a heifer and say he had come to sacrifice.",
+     "claims": [
+      {
+       "claim": "where harm is fixed it is different",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      },
+      {
+       "claim": "Samuel's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      },
+      {
+       "claim": "God: take a heifer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ויאמר ה' עגלת בקר תקח בידך ואמרת"
+       }
+      },
+      {
+       "claim": "say I have come to sacrifice",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-011a-l19",
+        "quote": "לזבוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the Gemara answer to R. Elazar's rule that agents of a mitzva are not harmed?",
+     "claims": [
+      {
+       "claim": "R. Elazar's rule that agents of a mitzva are not harmed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "City gate with mezuza on doorpost",
+     "claims": [
+      {
+       "claim": "city gate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שערי מדינות ואחד שערי עיירות"
+       }
+      },
+      {
+       "claim": "with mezuza on the doorpost",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "על מזוזות ביתך ובשעריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Contrast: R. Elazar's rule that agents of a mitzva are not harmed, and a place where harm is fixed",
+     "claims": [
+      {
+       "claim": "R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "a place where harm is fixed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "היכא דקביע היזקא שאני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Sequence: an official takes 1000 zuz from the examiner in Tzippori -> the objection from R. Elazar's rule -> the answer from Samuel's fear of Saul",
+     "claims": [
+      {
+       "claim": "an official takes 1000 zuz from the examiner in Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ונטל ממנו אלף"
+       }
+      },
+      {
+       "claim": "the objection from R. Elazar's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+       }
+      },
+      {
+       "claim": "the answer from Samuel's fear of Saul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "איך אלך ושמע שאול והרגני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-011a-s03",
+   "lineRange": {
+    "startVilnaLine": 26,
+    "endVilnaLine": 51
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read each field against its own Hebrew lines for the wrong speaker, wrong name, wrong number or reversed direction; none found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked every speaker field and each named amora (Rav Safra, Abaye, Rav Kahana, Rav Yehuda, R. Elazar) against the Hebrew; none stale."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared the speaker field, step text and summary for each step; they name the same person."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared resolution, takeaway, hint and quiz answers with the page; all say the same as the Hebrew shows."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked that no field closes an argument the page leaves open (resolution and takeaway of the last topic say not settled)."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Compared fields with the first lines of 11b; nothing here states what only 11b shows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Quoted every claim to a line, Rashi entry or segment on this page; no unsupported claim found."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz seeds against the lines and Rashi; the answers match the Hebrew."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling field appears in this ledger; the resolution fields state only what the page shows."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary, the one-line and the short summary against the lines in order; they agree with the page."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, blocker and anchor against the lines; all current."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read each misconception and correction against the lines and Rashi; each is a real mistaken reading with a correct answer."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is among the ledger entries for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read each visualizable element against the lines it depicts; all match."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Read each sourceRef note against its Vilna line and segment; each note names words on the cited lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every quoted Gemara line lies inside the topic range, shared edge lines excepted, and the line 26 verse words are quoted as a segment (P11)."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana: four storehouses exempt because women 'ne'otot' there, meaning bathe",
+     "claims": [
+      {
+       "claim": "Rav Kahana teaches the four storehouses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "exempt because women ne'otot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "meaning bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana's teaching before Rav Yehuda",
+     "claims": [
+      {
+       "claim": "Rav Kahana's teaching before Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda's objection from the cattle-barn baraita",
+     "claims": [
+      {
+       "claim": "Rav Yehuda's objection from the cattle-barn baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "cattle barn baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt from mezuza because women ne'otot in them, and ne'otot is explained as bathing. Rav Yehuda objects: if the reason is bathing, plain ones would be obligated, yet a baraita teaches that a cattle barn is exempt.",
+     "claims": [
+      {
+       "claim": "Rav Kahana teaches before Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      },
+      {
+       "claim": "hay house, cattle house, wood house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "and storehouses exempt from mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ובית האוצרות פטורים מן המזוזה"
+       }
+      },
+      {
+       "claim": "because women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "explained as bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda objects: if the reason is bathing, plain ones are obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "חייבין"
+       }
+      },
+      {
+       "claim": "a baraita: a cattle barn is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "assertion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An assertion: lines 26 to 29 state Rav Kahana's teaching and its reason as a bare claim, before it is challenged."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda reads ne'otot as 'adorn themselves'; Rav Kahana objects",
+     "claims": [
+      {
+       "claim": "ne'otot means adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "רב כהנא ושהנשים מתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, ne'otot means adorn themselves",
+     "claims": [
+      {
+       "claim": "Rather, ne'otot means adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא מאי נאותות מתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana's objection",
+     "claims": [
+      {
+       "claim": "Rav Kahana's objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "רב כהנא ושהנשים מתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda",
+     "claims": [
+      {
+       "claim": "Rav Kahana answers him (to Rav Yehuda), so the preceding reading is Rav Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "רב כהנא ושהנשים מתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda proposes that ne'otot means adorn themselves, and the teaching says: even though women adorn themselves in them, they are exempt. Rav Kahana objects from a baraita: a cattle barn is exempt from mezuza, but one in which women adorn themselves is obligated.",
+     "claims": [
+      {
+       "claim": "ne'otot means adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "even though women adorn themselves in them, they are exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אע\"פ שהנשים מתקשטות בהן פטורין"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "רב כהנא ושהנשים מתקשטות"
+       }
+      },
+      {
+       "claim": "a cattle barn is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "one in which women adorn themselves is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A proposal: lines 32 to 33 put forward a new reading of ne'otot (adorn) that is then challenged."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana: you must speak of a tannaitic dispute, and so may I",
+     "claims": [
+      {
+       "claim": "what do you have to say: a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלא מאי אית לך למימר"
+       }
+      },
+      {
+       "claim": "the plain case too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, what do you have to say; for me too the plain case is a tannaitic dispute",
+     "claims": [
+      {
+       "claim": "what do you have to say; for me too the plain case is a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "אלא מאי אית לך למימר"
+       }
+      },
+      {
+       "claim": "plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The baraita on 'your house'",
+     "claims": [
+      {
+       "claim": "the baraita on your house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana speaks: for me too (his own reading)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana argues that Rav Yehuda would have to say the adorning case is a tannaitic dispute, and for his own reading the plain case is a tannaitic dispute too. He cites a baraita: 'your house' means a house designated for you, excluding a hay house, a cattle house, a wood house and storehouses, which are exempt from mezuza, and some obligate them.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda must say the adorning case is a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מתקשטות תנאי היא"
+       }
+      },
+      {
+       "claim": "and for me too the plain case is a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "your house means a house designated for you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      },
+      {
+       "claim": "excluding the hay house, cattle house, wood house, storehouses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "פרט לבית התבן ולבית הבקר ולבית"
+       }
+      },
+      {
+       "claim": "exempt from mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "שפטורין מן המזוזה"
+       }
+      },
+      {
+       "claim": "some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "counter_objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A counter-objection: lines 36 to 38 answer the objection by turning it back on the objector and citing a baraita."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "The baraita goes on: in truth they said",
+     "claims": [
+      {
+       "claim": "in truth they said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "באמת אמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In truth they said",
+     "claims": [
+      {
+       "claim": "in truth they said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "באמת אמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Each amora explains it by his reasoning",
+     "claims": [
+      {
+       "claim": "each amora explains it by his reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "the baraita continues: in truth they said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "באמת אמרו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The same baraita continues: in truth they said, a bathroom, a tannery, a bathhouse, an immersion house, and those in which women ne'otot are exempt from mezuza. The Gemara says that Rav Kahana explains it by his reasoning and Rav Yehuda by his.",
+     "claims": [
+      {
+       "claim": "in truth they said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "באמת אמרו"
+       }
+      },
+      {
+       "claim": "a bathroom, a tannery, a bathhouse, an immersion house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה"
+       }
+      },
+      {
+       "claim": "those in which women ne'otot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ושהנשים נאותות"
+       }
+      },
+      {
+       "claim": "are exempt from mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "בהן פטורים מן המזוזה"
+       }
+      },
+      {
+       "claim": "Rav Kahana explains by his reasoning and Rav Yehuda by his",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A citation: lines 38 to 40 quote the continuation of the baraita and the Gemara's remark that each amora explains it by his reasoning."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "How Rav Kahana and Rav Yehuda each read the baraita",
+     "claims": [
+      {
+       "claim": "Rav Kahana reads the baraita by his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ביתך"
+       }
+      },
+      {
+       "claim": "Rav Yehuda reads it by his",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ורב יהודה מתרץ לטעמיה הכי קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana's reading",
+     "claims": [
+      {
+       "claim": "Rav Kahana's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "If so, this is the bathhouse; public and private bathhouse",
+     "claims": [
+      {
+       "claim": "if so, this is the bathhouse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אי הכי היינו מרחץ"
+       }
+      },
+      {
+       "claim": "public and private bathhouse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אשמעינן מרחץ דרבים ואשמעינן מרחץ דיחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda's reading begins at the end of the line",
+     "claims": [
+      {
+       "claim": "Rav Yehuda's reading begins at the end of the line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "ורב יהודה מתרץ לטעמיה הכי קתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara reports each amora and asks \"if so\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אי הכי היינו מרחץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana reads: the four storehouses are exempt in the plain case, and some obligate them in the plain case; and in truth they said that a bathroom, a tannery, a bathhouse, an immersion house and places where women ne'otot, meaning bathe, are exempt. The Gemara asks that this is the same as the bathhouse, and answers that the baraita teaches both a public bathhouse, whose filth is great, and a private one, whose filth is not great and which one might have thought obligated. Rav Yehuda reads: the storehouses are exempt even where women adorn themselves, and some obligate where they adorn, but in the plain case all agree they are exempt; and a bathroom, a tannery, a bathhouse and an immersion house are exempt even though women adorn themselves in them, because their filth is great.",
+     "claims": [
+      {
+       "claim": "Rav Kahana reads: the four exempt in the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שפטורים מן המזוזה בסתם"
+       }
+      },
+      {
+       "claim": "and some obligate them in the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ויש שמחייבים בסתם"
+       }
+      },
+      {
+       "claim": "in truth they said: a bathroom, a tannery, a bathhouse, an immersion house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה"
+       }
+      },
+      {
+       "claim": "places where women ne'otot, meaning bathe, are exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "ושהנשים נאותות בהן ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "if so, this is the bathhouse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אי הכי היינו מרחץ"
+       }
+      },
+      {
+       "claim": "teaches the public bathhouse and the private one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "אשמעינן מרחץ דרבים ואשמעינן מרחץ דיחיד"
+       }
+      },
+      {
+       "claim": "public: its filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מרחץ דרבים דנפיש"
+       }
+      },
+      {
+       "claim": "private: its filth is not great, one might have thought it obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אבל מרחץ דיחיד דלא נפיש זוהמיה"
+       }
+      },
+      {
+       "claim": "say it is obligated in mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אימא ליחייב במזוזה"
+       }
+      },
+      {
+       "claim": "Rav Yehuda reads: the storehouses exempt even where women adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אפי' מתקשטות ויש מחייבין במתקשטות"
+       }
+      },
+      {
+       "claim": "in the plain case all agree it is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אבל סתם דברי הכל פטור"
+       }
+      },
+      {
+       "claim": "a bathroom, a tannery... exempt even though women adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "אע\"פ שהנשים מתקשטות בהן פטורין מן המזוזה"
+       }
+      },
+      {
+       "claim": "because their filth is great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "משום דנפיש זוהמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An interpretation: lines 41 to 48 give each amora's reading of one baraita, in the form of an interpretation of its words."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "A baraita on 'your gates' against Rav Yehuda; the amud ends mid-sentence",
+     "claims": [
+      {
+       "claim": "according to Rav Yehuda the plain case is exempt by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "סתמא דברי הכל פטור"
+       }
+      },
+      {
+       "claim": "a baraita on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      },
+      {
+       "claim": "one might think I include even",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "And according to Rav Yehuda, the plain case is exempt by all?",
+     "claims": [
+      {
+       "claim": "and according to Rav Yehuda, the plain case is exempt by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "סתמא דברי הכל פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "One might think I include even",
+     "claims": [
+      {
+       "claim": "one might think I include even",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Catchword; the sentence continues on 11b",
+     "claims": [
+      {
+       "claim": "the sentence breaks off at the end of line 50",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "סתמא דברי הכל פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks: according to Rav Yehuda all agree the plain case is exempt, but a baraita on 'your gates' teaches that gates of houses, courtyards, provinces and towns, and a barn, chicken coops, a hay store, wine stores and oil stores are obligated in mezuza. The baraita goes on 'One might think I include even ...', and the sentence is cut off at the foot of the amud; it continues on 11b.",
+     "claims": [
+      {
+       "claim": "according to Rav Yehuda all agree the plain case is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ולרב"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: plain case exempt by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "סתמא דברי הכל פטור"
+       }
+      },
+      {
+       "claim": "but a baraita on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      },
+      {
+       "claim": "gates of houses, courtyards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "שערי בתים ואחד שערי חצירות"
+       }
+      },
+      {
+       "claim": "provinces and towns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "ואחד שערי מדינות"
+       }
+      },
+      {
+       "claim": "and a barn, chicken coops, a hay store, wine stores and oil stores are obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "ורפת ולולין ומתבן ואוצרות יין ואוצרות שמן חייבין במזוזה"
+       }
+      },
+      {
+       "claim": "one might think I include even",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A challenge: lines 48 to 50 set a baraita against Rav Yehuda's claim, opened by the formula veha-tanya."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Advanced fits: lines 26 to 51 chain two readings of one word, objections from several baraitot, and two competing readings of one baraita."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why does Rav Yehuda reject 'bathe' as the meaning of ne'otot, and how does Rav Kahana answer when Rav Yehuda's 'adorn' reading meets a baraita of its own?",
+     "claims": [
+      {
+       "claim": "Rav Yehuda rejects bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "his adorn reading meets a baraita of its own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      },
+      {
+       "claim": "Rav Kahana answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana reads 'women ne'otot in them' as bathing and Rav Yehuda as adorning; each is challenged from a baraita, each reads the baraita on 'your house' by his own view, and the amud ends with a challenge to Rav Yehuda.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: adorning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "each challenged from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "baraita on your house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      },
+      {
+       "claim": "each reads it by his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      },
+      {
+       "claim": "ends with a challenge to Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt from mezuza because women ne'otot in them, explained as bathing. Rav Yehuda objects: then plain ones would be obligated, yet a baraita exempts a cattle barn. So he reads ne'otot as adorning: even though women adorn themselves there, they are exempt. Rav Kahana objects from a baraita that a cattle barn where women adorn themselves is obligated, and argues that as Rav Yehuda must call the adorning case a tannaitic dispute, the plain case is a tannaitic dispute too, citing the baraita on 'your house' ('and some obligate'), which goes on to exempt a bathroom, a tannery, a bathhouse, an immersion house and places where women ne'otot. Each amora reads this baraita by his own view, and the Gemara then cites a baraita on 'your gates' against Rav Yehuda, which is cut off mid-sentence at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rav Kahana teaches before Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      },
+      {
+       "claim": "hay house, cattle house, wood house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "exempt because women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "explained as bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda objects: plain ones would be obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "yet a baraita exempts a cattle barn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "he reads ne'otot as adorning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "even though women adorn themselves there, they are exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אע\"פ שהנשים מתקשטות בהן פטורין"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects: a barn where women adorn is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      },
+      {
+       "claim": "as Rav Yehuda must call the adorning case a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מתקשטות תנאי היא"
+       }
+      },
+      {
+       "claim": "the plain case is a tannaitic dispute too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "your house, and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "goes on to exempt a bathroom, a tannery, a bathhouse, an immersion house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה"
+       }
+      },
+      {
+       "claim": "and places where women ne'otot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ושהנשים נאותות"
+       }
+      },
+      {
+       "claim": "each amora reads it by his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      },
+      {
+       "claim": "a baraita on 'your gates' against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      },
+      {
+       "claim": "cut off mid-sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Storehouses and mezuza: Rav Kahana and Rav Yehuda on 'ne'otot'",
+     "claims": [
+      {
+       "claim": "ne'otot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "Rav Kahana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "תני רב כהנא קמיה דרב"
+       }
+      },
+      {
+       "claim": "storehouses and mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Two readings of one phrase, 'women ne'otot in them': bathe (Rav Kahana) or adorn themselves (Rav Yehuda). Each reading meets a baraita. Rav Kahana answers that either way a tannaitic dispute must be admitted, and the baraita on 'your house' ('and some obligate') is read by each amora to place the dispute where his reading needs it: in the plain case for Rav Kahana, in the adorning case for Rav Yehuda. The amud ends in the middle of a baraita cited against Rav Yehuda.",
+     "claims": [
+      {
+       "claim": "two readings of women ne'otot in them: bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "each reading meets a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "either way a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "Rav Kahana: the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שפטורים מן המזוזה בסתם"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: the adorning case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ויש מחייבין במתקשטות"
+       }
+      },
+      {
+       "claim": "the amud ends in the middle of a baraita cited against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana turns the objection around: if Rav Yehuda must say the adorning case is a tannaitic dispute, Rav Kahana may say the plain case is one, and the baraita's words 'and some obligate' let each amora place the dispute where his reading needs it.",
+     "claims": [
+      {
+       "claim": "if Rav Yehuda must say the adorning case is a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מתקשטות תנאי היא"
+       }
+      },
+      {
+       "claim": "the plain case may be one for Rav Kahana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "each places the dispute by his reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana answers that each reading meets a tannaitic dispute: Rav Yehuda would have to call the adorning case a dispute, so the plain case may be one too, as the baraita on 'your house' says 'and some obligate.' Each amora then reads that baraita in line with his view.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda would have to call the adorning case a dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מתקשטות תנאי היא"
+       }
+      },
+      {
+       "claim": "so the plain case may be one too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "the baraita on your house: and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "each amora reads it by his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "If ne'otot means bathe, the exemption rests on bathing, so a plain storehouse would be obligated, against a baraita that exempts a cattle barn. If it means adorn, a baraita obligates a cattle barn where women adorn themselves.",
+     "claims": [
+      {
+       "claim": "the reason is bathing, so a plain storehouse would be obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "against a baraita that exempts a cattle barn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "a baraita obligates a cattle barn where women adorn themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does 'women ne'otot in them' mean, and how does each meaning change which storehouses are exempt from mezuza?",
+     "claims": [
+      {
+       "claim": "women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "bathe or adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "which storehouses are exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Keep the two readings apart. For Rav Kahana the four storehouses are disputed in the plain case (Rashi: where women adorn, all obligate). For Rav Yehuda they are disputed where women adorn, and all agree the plain case is exempt. The bathroom, tannery, bathhouse and immersion house are a separate clause of the baraita ('in truth they said').",
+     "claims": [
+      {
+       "claim": "Rav Kahana: the four disputed in the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "שפטורים מן המזוזה בסתם"
+       }
+      },
+      {
+       "claim": "some obligate in the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ויש שמחייבים בסתם"
+       }
+      },
+      {
+       "claim": "Rashi: where they adorn, all obligate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מתקשטות דכ\"ע חייבין"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: disputed where women adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ויש מחייבין במתקשטות"
+       }
+      },
+      {
+       "claim": "all agree the plain case is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אבל סתם דברי הכל פטור"
+       }
+      },
+      {
+       "claim": "a separate clause: in truth they said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "באמת אמרו"
+       }
+      },
+      {
+       "claim": "bathroom, tannery, bathhouse, immersion house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana: ne'otot = bathe; the dispute is over the plain case. Rav Yehuda: ne'otot = adorn; the dispute is over adorning, and the plain case is exempt by all. Last word: the 'your gates' baraita against Rav Yehuda, cut off.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: ne'otot = bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "the dispute is over the plain case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ויש שמחייבים בסתם"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: ne'otot = adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "the dispute is over adorning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ויש מחייבין במתקשטות"
+       }
+      },
+      {
+       "claim": "the plain case is exempt by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "אבל סתם דברי הכל פטור"
+       }
+      },
+      {
+       "claim": "the 'your gates' baraita against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      },
+      {
+       "claim": "cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "interpretive dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Interpretive dispute fits: lines 29 to 48 are two amoraim disputing what one word means and how one baraita reads."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Each reading of ne'otot is challenged from a baraita: Rav Yehuda challenges 'bathe' from the cattle-barn baraita, and Rav Kahana challenges 'adorn' from the baraita on a barn where women adorn themselves. Rav Kahana then shows that either side must admit a tannaitic dispute, and each amora reads the same baraita in his own way.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda challenges bathe from the cattle-barn baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "טעמא דרוחצות הא סתמא"
+       }
+      },
+      {
+       "claim": "the baraita that a cattle barn is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "Rav Kahana challenges adorn from the baraita on a barn where women adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      },
+      {
+       "claim": "either side must admit a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      },
+      {
+       "claim": "each amora reads the same baraita his own way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Not settled on this amud. Each amora reads the baraita on 'your house' by his own view, and the amud ends in the middle of a baraita cited against Rav Yehuda.",
+     "claims": [
+      {
+       "claim": "each amora reads the baraita on your house by his view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      },
+      {
+       "claim": "the amud ends in the middle of a baraita cited against Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      },
+      {
+       "claim": "the baraita on your gates",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         49,
+         49
+        ],
+        "quote": "והתניא בשעריך אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana (bathe) and Rav Yehuda (adorn) each keep their reading of ne'otot by placing the tannaitic dispute of the baraita on 'your house' where it suits him; the last challenge, against Rav Yehuda, is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda: adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "the dispute of the baraita on your house placed where it suits each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה"
+       }
+      },
+      {
+       "claim": "and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "the last challenge, against Rav Yehuda, is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "יכול שאני מרבה אף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Open question fits: the amud ends in the middle of a baraita cited against Rav Yehuda (line 50), with the challenge unanswered on the page."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana keeps 'bathe'. He argues that Rav Yehuda too must speak of a tannaitic dispute, and the baraita on 'your house' ('and some obligate') shows a dispute that each amora places according to his reading: in the plain case for Rav Kahana, in the adorning case for Rav Yehuda.",
+     "claims": [
+      {
+       "claim": "Rav Kahana keeps bathe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rav Yehuda too must speak of a tannaitic dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מתקשטות תנאי היא"
+       }
+      },
+      {
+       "claim": "the baraita on your house: and some obligate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ויש מחייבין"
+       }
+      },
+      {
+       "claim": "in the plain case for Rav Kahana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ויש שמחייבים בסתם"
+       }
+      },
+      {
+       "claim": "in the adorning case for Rav Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ויש מחייבין במתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana gives up his reading of ne'otot and simply concludes that the matter is unresolved.",
+     "claims": [
+      {
+       "claim": "Rav Kahana's reading of ne'otot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "he answers instead of giving up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "לדידי נמי סתמא תנאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "That mezuza requires a 'dwelling' - a space used for genuine human residential purposes",
+     "claims": [
+      {
+       "claim": "Rashi: it is not a dwelling",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "דלאו דירה היא"
+       }
+      },
+      {
+       "claim": "your house, the one designated for you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "That an ambiguous term in a baraita can be reinterpreted when the current reading is contradicted by another source",
+     "claims": [
+      {
+       "claim": "an ambiguous term is reinterpreted when contradicted: ne'otot as adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "after a contradicting baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "והתניא רפת בקר פטורה מן המזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[2]",
+     "class": "SEMANTIC",
+     "value": "Basic storehouse structure and use in Talmudic times",
+     "claims": [
+      {
+       "claim": "a hay house, a cattle house, a wood house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "storehouses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ובית האוצרות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because women ne'otot in them, explained as bathing (Rashi: a place of disgrace where they stand undressed, so a mezuza there is not fitting to the honor of Heaven).",
+     "claims": [
+      {
+       "claim": "because women ne'otot in them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שהנשים נאותות בהן"
+       }
+      },
+      {
+       "claim": "explained as bathing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "Rashi: a place of disgrace where they stand undressed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גנאי הוא שעומדות שם ערומות"
+       }
+      },
+      {
+       "claim": "not the honor of Heaven for a mezuza to be there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כבוד שמים להיות שם מזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In the teaching Rav Kahana brings, why are a hay house, a cattle house, a wood house and storehouses exempt from mezuza, and what does ne'otot mean there?",
+     "claims": [
+      {
+       "claim": "a hay house, cattle house, wood house and storehouses exempt from mezuza",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "בית התבן ובית הבקר ובית העצים"
+       }
+      },
+      {
+       "claim": "and what ne'otot means",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda reads it as adorning themselves (exempt even though women adorn there); Rav Kahana cites a baraita that a cattle barn is exempt but one in which women adorn themselves is obligated.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda reads it as adorning themselves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "exempt even though women adorn there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "אע\"פ שהנשים מתקשטות בהן פטורין"
+       }
+      },
+      {
+       "claim": "Rav Kahana: a cattle barn is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      },
+      {
+       "claim": "but one in which women adorn is obligated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which reading of ne'otot does Rav Yehuda propose, and what baraita does Rav Kahana bring against it?",
+     "claims": [
+      {
+       "claim": "Rav Yehuda proposes: ne'otot means adorn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "Rav Kahana brings a baraita against it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והתניא רפת בקר פטורה מן המזוזה ושהנשים מתקשטות בה חייבת במזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of 'ne'otot' (bathe for Rav Kahana, adorn for Rav Yehuda), each met by a baraita",
+     "claims": [
+      {
+       "claim": "bathe (Rav Kahana)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ומאי נאותות רוחצות"
+       }
+      },
+      {
+       "claim": "adorn (Rav Yehuda)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מאי נאותות מתקשטות"
+       }
+      },
+      {
+       "claim": "each met by a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "רפת בקר פטורה מן המזוזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The baraita on 'your house' read two ways: the dispute placed in the plain case (Rav Kahana) or in the adorning case (Rav Yehuda)",
+     "claims": [
+      {
+       "claim": "the baraita on your house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ביתך ביתך המיוחד לך"
+       }
+      },
+      {
+       "claim": "the dispute in the plain case (Rav Kahana)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "ויש שמחייבים בסתם"
+       }
+      },
+      {
+       "claim": "in the adorning case (Rav Yehuda)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ויש מחייבין במתקשטות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
