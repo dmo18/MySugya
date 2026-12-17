@@ -17094,7 +17094,7 @@ const DAF_CONTENT = {
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-008a-l11",
+                lineId: "yoma-008a-l08",
                 vilnaLine: 11,
                 note: "Excluding a broken tzitz"
               }
@@ -17287,7 +17287,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "dispute",
             label: "Baraita: three views on sprinkling days",
-            speaker: "Baraita",
+            speaker: "Gemara, citing a baraita",
             text: "The Gemara asks whether these tanaim parallel other tanaim, and cites a baraita: 'this one and that one' (Rashi: the Yom Kippur High Priest and the parah priest) are sprinkled all seven days from all the chataot there - R. Meir. R. Yosei: only third and seventh. R. Chanina Segan HaKohanim: the parah priest all seven, the High Priest on Yom Kippur only third and seventh.",
             sourceRefs: [
               {
@@ -17433,7 +17433,7 @@ const DAF_CONTENT = {
               },
               {
                 sourceType: "gemara",
-                lineId: "yoma-008a-l39",
+                lineId: "yoma-008a-l38",
                 vilnaLine: 39,
                 note: "'מעלה בעלמא'"
               }
