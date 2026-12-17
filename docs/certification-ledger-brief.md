@@ -53,7 +53,11 @@ The one command you may run is the ledger checker you were given.
    MID_SENTENCE, MID_QUESTION, MID_PROOF, MID_ARGUMENT,
    OTHER_OPEN_CONTINUATION (how the amud's last line ends), and go through
    `staleContentSweep`: for each category set `found` and write a short
-   `note` that names what you looked at.
+   `note` that names what you looked at. The sweep is about the write-up
+   (the authored fields). A `found: true` stops the topic from being
+   certified until the write-up is repaired. The Sefaria English shown
+   beside the Hebrew and the Hebrew layout are the owner's layers, not the
+   write-up: report a problem there in your summary, not in the sweep.
 5. Run the checker, fix what it reports about your quotes, and run it again
    until only genuine defects remain. Never change a quote to something that
    is not the real support for the claim just to satisfy the checker.
