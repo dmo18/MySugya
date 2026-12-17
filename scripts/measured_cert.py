@@ -1834,6 +1834,18 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
         kp = ev / f"{r.get('reviewId')}.key.json"
         if not kp.exists() and legacy_review(module, daf, str(r.get("reviewId"))):
             continue
+        if not kp.exists() and r.get("role") == "ledger" and r.get("candidateFingerprint") != rec.get("candidateFingerprint"):
+            # A ledger audit has no seed key; it is bound by its own immutable
+            # copy, whose fingerprint the template took from the page it
+            # audited. It may stand on an earlier version only if that copy
+            # names that version and a keyed review of the record names it too
+            # (11b, 2026-12-17: ledger audits of repaired earlier versions).
+            lp = ev / f"{r.get('reviewId')}.ledger.json"
+            lfp = json.loads(lp.read_text(encoding="utf-8")).get("candidateFingerprint") if lp.exists() else None
+            keyed = {x.get("candidateFingerprint") for x in rec["reviews"] if (ev / f"{x.get('reviewId')}.key.json").exists()}
+            if lfp != r.get("candidateFingerprint") or lfp not in keyed:
+                probs.append(f"{r.get('reviewId')}: a ledger audit of an earlier version must be bound by its own ledger copy to a version a keyed review names")
+            continue
         if not kp.exists():
             # A review with no seed key cannot be bound to a packet, so it is
             # counted on the final page (second red-team: a keyless S1 review

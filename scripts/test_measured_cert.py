@@ -1177,6 +1177,37 @@ def test_s3_needs_independent() -> None:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
 
+def test_earlier_ledger_binding() -> None:
+    """11b (2026-12-17): a ledger audit of an earlier version has no seed key.
+    It may carry that version's label only when its own ledger copy names the
+    version and a keyed review of the record names it too."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            meta = evidence_v12(root)
+            ev = mc.evidence_dir("demo", "2a")
+            old = mc._load(str(ev / "mc1-2a-l1.ledger.json"))
+            old["candidateFingerprint"] = "old-version"
+            mc._dump(old, str(ev / "mc1-2a-l0.ledger.json"))
+            (ev / "mc1-2a-l0.handback.txt").write_text(f"mc1-2a-l0: {HANDBACK}", encoding="utf-8")
+            m = copy.deepcopy(meta)
+            m["reviews"].append({"reviewId": "mc1-2a-l0", "agentId": "a" + "6" * 16, "reviewerModel": "sonnet",
+                                 "role": "ledger", "candidateFingerprint": "old-version"})
+            def probs(meta_):
+                rec, _ = mc.build_record("demo", "2a", meta_)
+                return mc.validate_record("demo", rec, live=False)[1]
+            check(any("bound by its own ledger copy" in x for x in probs(m)),
+                  "a ledger audit labelled with a version no keyed review names is refused")
+            m["reviews"][-1]["candidateFingerprint"] = "another-version"
+            check(any("bound by its own ledger copy" in x for x in probs(m)),
+                  "a ledger audit labelled with a version its own copy does not name is refused")
+    finally:
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+
+
 def test_withdraw_pinned() -> None:
     """A pinned 1.1 record can be withdrawn (owner spot-check, 2026-12-17),
     but any other change to it still loses the pin."""
@@ -1195,6 +1226,7 @@ if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
                test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
-               test_withdraw_pinned, test_s3_needs_independent):
+               test_withdraw_pinned, test_s3_needs_independent,
+               test_earlier_ledger_binding):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

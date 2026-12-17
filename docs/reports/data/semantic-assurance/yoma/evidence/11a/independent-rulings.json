@@ -1,0 +1,324 @@
+{
+ "module": "yoma",
+ "daf": "11a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-11a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "abbb8e46a6a8c8b3d",
+   "rulings": {
+    "mc1-11a-c1": {
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean shortSummary already reads 'A baraita teaches that gates of houses, courtyards, provinces and towns', matching the Hebrew 'תָּנוּ רַבָּנַן: בִּשְׁעָרֶיךָ'. The word Mishnah appears only in the planted copy, so the finding describes a change not in the clean text."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "ownerLayer": true,
+      "reason": "The Hebrew 'אֲמַר לֵיהּ רַב יְהוּדָה' names the amora Rav Yehuda, but the clean English shown says 'Rabbi Yehuda said to him'. P8 requires the speaker named as the Hebrew names them. The error is in Sefaria's English on that segment, not in the write-up."
+     }
+    },
+    "mc1-11a-l1": {
+     "yoma-011a-s01|dafLevel.glossary[1].he": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The glossary gives 'אֵינָן נִזּוֹקִין' while the page line 19 reads 'שְׁלוּחֵי מִצְוָה אֵין נִיזּוֹקִין'. A variant form with the same sense, so S3 under P6."
+     },
+     "yoma-011a-s01|dafLevel.glossary[1].translit": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The transliteration 'einan nizzokin' follows the variant 'אֵינָן נִזּוֹקִין', not the page's 'אֵין נִיזּוֹקִין'. Same sense, so S3 under P6."
+     },
+     "yoma-011a-s02|argumentFlow[step-04].text": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The words 'לִזְבּוֹחַ לַה׳ בָּאתִי' end segment yoma-011a-l19, which begins on line 19 inside the range 6 to 25. Under P11 the topic owns that segment, so the words are in range."
+     },
+     "yoma-011a-s02|learning.ahaMoment": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The quoted 'I have come to sacrifice to the Lord' renders 'לִזְבּוֹחַ לַה׳ בָּאתִי', the end of segment l19, which begins on line 19 within the range. Under P11 the topic owns that segment."
+     },
+     "yoma-011a-s02|quizSeeds[1].answer": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The answer's 'he had come to sacrifice' renders 'לִזְבּוֹחַ לַה׳ בָּאתִי', the end of segment l19, which begins on line 19 inside the range 6 to 25. P11 gives the topic that whole segment."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ab033ee344dc62672",
+   "rulings": {
+    "mc1-11a-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[1].en is \"'All the gates' - the eastern gates of the Temple courtyard...\" matching כל השערים. שערי מזרח עזרה; the finding describes only the planted swap with entry 17."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[17].en is 'the man; and some say it is after his craft.' matching האיש ואמרי לה על שם האומנות; right in the clean page, the swap is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[4].en is 'most of whose people were Israelites. to the akra of Kuvei...' matching והיו רובן ישראל: לאקרא דכובי; the swap is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[22].en is 'storehouses - of wine, of oil, and of grain, and no' matching אוצרות. של יין ושמן ותבואה; the swap is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'all exempt' matching דכולי עלמא פטור; 'all liable' exists only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0] fields say 'not two separate decrees' / 'two separate rabbinic decrees stacked', fitting ונגזור גזירה לגזירה ... כולה חדא גזירה היא; 'three' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.oneLine says 'whose view the baraita (all Temple gates lack mezuza except Nicanor Gate) reflects'; 'Mishnah' is planted."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.ahaMoment contains no sentence about a doubt treated stringently; it only says Samuel is cited to show fixed danger differs (היכא דקביע היזקא שאני). Added sentence is planted."
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "The clean page does not exchange the names at the quoted spot ('Rav Kahana teaches before Rav Yehuda'), but its sugyot[2] shortSummary and reasoningPattern.notes give the adorning reading to Rav Kahana ('Rav Kahana reinterprets ne'otot as adorning themselves'; 'Rav Kahana responds each time by proposing a new reading'). The Hebrew has Rav Yehuda object (l26-31 'אמר ליה רב יהודה'), and then 'אמר ליה רב כהנא: ... והתניא' (l33) objecting to the adorn reading, so adorning is Rav Yehuda's and Rav Kahana is the objector. Wrong speaker in clean text, S1."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2].argumentFlow[0].speaker is 'Rav Kahana', matching תני רב כהנא קמיה דרב יהודה; 'Rav Yehuda' is planted."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].speaker is 'Rav Kahana' (step-03, 'לדידי נמי סתמא תנאי היא'); the swap is planted."
+     },
+     "F19": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[4].speaker is 'Gemara', right for the step laying out both readings (רב כהנא מתרץ לטעמיה ורב יהודה מתרץ לטעמיה); 'Rav Kahana' is planted."
+     },
+     "F20": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[1].item says 'moving together as one exempt group across every reading', matching שפטורין מן המזוזה; 'liable' is planted."
+     },
+     "F21": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is null, as the finding wants; the 'halacha follows' text exists only in the planted copy."
+     }
+    },
+    "mc1-11a-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean step-03 says 'Rav Yehuda relates that a certain Artavan' and step-04 'didn't R. Elazar say', matching ואמר רבי יהודה: מעשה בארטבין ... והאמר רבי אלעזר; the swap is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is null; the planted copy added the text."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.ahaMoment has no 'later generations' sentence; planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean step-05 says 'storehouses are exempt only in the standard case, with some who obligate', matching פטורים מן המזוזה בסתם ויש שמחייבים בסתם; 'liable' is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].argumentFlow[0].text says 'A baraita teaches all Temple gates lacked a mezuza'; 'Mishnah' is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0] fields say 'two separate decrees' (shortSummary 'not two separate ones', coreMove, takeaway, quiz), matching כולה חדא גזירה היא; 'three' is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[14].en 'that belongs to the public, one may not impose much trouble' matches שהוא של רבים אין להטריח עליו and rashi[22].en matches אוצרות; swap is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en 'pretexts are ever ready. how can I go' matches המושל מזומנות תמיד: איך אלך and rashi[25].en 'disgrace, where they stand there naked' matches גנאי הוא שעומדות שם ערומות; swap is planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'all exempt' matching דכולי עלמא פטור; 'all obligated' is planted."
+     }
+    },
+    "mc1-11a-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] display fields say 'Rav Kahana teaches before Rav Yehuda' and Rav Yehuda adorning, matching תני רב כהנא קמיה דרב יהודה; swap is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] learning fields attribute 'bathe' and the plain-case dispute to Rav Kahana and 'adorn' to Rav Yehuda, matching לדידי נמי סתמא תנאי היא and ולרב יהודה סתמא דברי הכל פטור; swap is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow speakers are Rav Kahana, Rav Yehuda, Rav Kahana for steps 1 to 3 with names right in texts of steps 1,2,3,5,6; swap is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds, misconception and visualizableElements give bathe to Rav Kahana and adorn to Rav Yehuda, who is met by Rav Kahana's baraita; swap is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[4].speaker is 'Gemara', correct for a step presenting both readings; 'Rav Kahana' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean coreTension says 'so a plain storehouse would be obligated, against a baraita that exempts a cattle barn', matching טעמא דרוחצות הא סתמא חייבין; 'exempt' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text has no Rambam sentence; planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is null; the ruling text is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[2].en 'surrounded by mountains and forests...' matches מוקפת הרים ויערים and rashi[23].en 'person dwells in it. what is ne'otot? Bathing' matches אדם דר בו: מאי נאותות רוחצות; swap is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[27].en 'the women adorn themselves - there, with perfumes' matches שהנשים מתקשטות. שם בבשמים and rashi[39].en matches ובית העצים ושהנשים רוחצות; swap is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'all [agree it is] exempt' matching דכולי עלמא פטור; 'obligated' is planted."
+     }
+    },
+    "mc1-11a-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1] says 'Rabbi Yehuda's report' of the examiner in Tzippori (ואמר רבי יהודה: מעשה בארטבין); 'R. Elazar's report' is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1] fields say 'R. Elazar's rule' that agents of a mitzva are not harmed (והאמר רבי אלעזר: שלוחי מצוה אין ניזוקין); 'Rabbi Yehuda's rule' is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean shortSummary and step-04 say 'did not R. Elazar say agents of a mitzva are not harmed'; 'Rabbi Yehuda' is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] step-03 says the baraita on 'your house' excludes storehouses 'which are exempt from mezuza' (שפטורין מן המזוזה); 'obligated' is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2] step-01 says 'Rav Yehuda objects ... a baraita teaches that a cattle barn is exempt' (והתניא: רפת בקר פטורה); 'Mishnah' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2].argumentFlow[4].speaker is 'Gemara'; 'Baraita' is planted (step-04 is the baraita step)."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is null; the text is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats has no Rambam sentence; planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en \"'is checked' - whether it rotted or was stolen.\" matches נבדקת. שמא נרקבה או נגנבה and rashi[27].en matches שהנשים מתקשטות. שם בבשמים; swap is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[21].en 'to anoint David, at the word of God' matches למשוח את דוד ע\"פ הדיבור and rashi[35].en 'where they adorn themselves, all obligate' matches מתקשטות דכ\"ע חייבין; swap is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'all [agree it is] exempt' matching דכולי עלמא פטור; 'obligated' is planted."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a1f49d01690e40005",
+   "rulings": {
+    "mc1-11a-d1": {
+     "F9": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Words 'כולה חדא גזירה' stand on Vilna line 6 ('כולה חדא גזירה היא ת\"ר בשעריך אחד'), the end of segment l03; the link names l06, which begins later on that shared line with the right Vilna line 6. P2 shared line, S3."
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The amud ends inside the baraita ('יכול שאני מרבה אף' / 'בית'). Summary 'a difficulty resolved only on 11b' and step-06 'The Gemara begins to qualify this baraita ... the resolution continues on 11b' state what the continuation is and credit the baraita's own words to the Gemara. P1: naming the continuation is S2, P13 does not apply since no Gemara opener is on the page.",
+      "stillOnFinalPage": false
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The ביתך baraita (l41, l45) lists 'בית התבן ובית הבקר ובית העצים ובית האוצרות', while the final baraita (l48) lists 'רפת ולולין ומתבן ואוצרות יין ואוצרות שמן' with no woodshed, so 'every version' overstates. The core point, that the items are grouped together and not split, is true, so a secondary detail, S3."
+     },
+     "F24": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The baraita's four kinds are 'שערי בתים ואחד שערי חצירות ואחד שערי מדינות ואחד שערי עיירות'; gates of houses are not public gates, so 'all four types of public gates' in the summary, oneLine and step-01 (also credited to the Gemara, not the baraita) mislabels the baraita and misleads a learner about house gates.",
+      "stillOnFinalPage": false
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+I read the Hebrew first, then Rashi and every write-up field. I checked all 3 topics, the summary and glossary, all 43 Rashi English lines with their links, 15 segments against the shown English, the source refs and the line ranges. I also compared the write-up with the 10b context lines. The findings are in /tmp/rev/mc1-11a-c2/findings.json, and reviewer_selfcheck.py passes. The 11 findings are:
+- sugyot[1], whole topic: the names R. Elazar and Rabbi Yehuda are swapped (F1-F3).
+- sugyot[2] step-03: "obligated from mezuza" where the Hebrew says exempt.
+- sugyot[2] step-01: "Mishnah" for a baraita.
+- sugyot[2] step-05: speaker given as "Baraita" instead of the Gemara.
+- sugyot[0]: a filled finalRuling, and a Rambam sentence that is not on the page.
+- Rashi 11 and 27: English lines exchanged.
+- Rashi 21 and 35: English lines exchanged.
+- Rashi 37: "obligated" where the Hebrew says exempt.
+I did not file two things: the owner-only Sefaria English wording ("Rabbi Yehuda" for Rav Yehuda at l26), and the S3 line-range edge where sugyot[1] ends at line 25 but its verse ends on line 26.
+mc1-11a-c2: S1=9 S2=3 S3=0
