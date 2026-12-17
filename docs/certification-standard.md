@@ -368,13 +368,32 @@ or by `measured_cert.py history-check` on every pull request.
   and a new or changed waiver fails the pull request unless its manifest
   carries `ownerApprovedRoundLimitWaiver`.
 
+- **No way back to 1.1.** A record below 1.2 is accepted only while it is
+  exactly a record frozen in `scripts/baselines/measured_v11_pins.json`;
+  any new or rewritten record declares 1.2, and pins may only be removed.
+- **Version labels are bound to packets.** Reviews built from one packet
+  carry one version label and one label covers one packet, so reviews of the
+  final page cannot be relabelled as other versions. Model names are compared
+  by family (`claude-opus-4-1` is opus). Agent ids are unique across
+  reviewers, independent adjudicators and the escalation adjudicator, every
+  hand-back names its own id and no two are the same text, a severity other
+  than exactly S1, S2 or S3 is refused, a finding id is used once, and one
+  finding gets at most one independent ruling. Under 1.2 the escalation
+  adjudicator also has an agent id and hand-back, and its model is checked
+  against the models the reviews actually record. Every committed evidence
+  file except `adjudication.json` and `independent-rulings.json` (both
+  append-only) is immutable.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review
 something that must be forged consistently in several places, and they let an
 outside auditor test it. Proof of independence comes only from outside: a
 blind recheck or audit by a party the lead does not control, such as the
-owner's own check with another vendor's model.
+owner's own check with another vendor's model. Owner authorizations on a pull
+request manifest (a waiver, like the known-findings authorization) are
+written by the session that opens the pull request, so they record the
+owner's decision rather than prove it.
 
 ## What this standard does not do
 

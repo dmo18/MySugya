@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (261 checks).
+`scripts/test_measured_cert.py` (287 checks).
 
 ## Point by point
 
@@ -59,6 +59,27 @@ reported only that way). Under 1.2 every S1/S2 finding is ruled on, the
 adjudication template lists planted matches with a flag saying whether the
 finding quotes planted text, and a finding that quotes only clean text cannot
 be ruled PLANTED without an independent ruling.
+
+## Blind red-team of the first 1.2 code
+
+Before merging, a separate agent on a different model (Sonnet; the lead is
+Opus) got only the code, the tests and the standard and tried to make a page
+pass when it should not. It demonstrated ten loopholes by running code; all
+are closed in the same pull request, each with a test in
+`test_v12_redteam` or `test_history_check`:
+
+| # | Loophole | Fix |
+|---|---|---|
+| G1 | Setting a record's standardVersion back to 1.1 (or "1.x") switched every 1.2 rule off | 1.1 rules only for records pinned byte for byte in `scripts/baselines/measured_v11_pins.json`; history-check refuses a new or rewritten record below 1.2 and new pins |
+| G2 | Relabelling reviews of the final page as other versions hid their findings and beat the review cap | One packet, one version label, and one label, one packet |
+| G3 | The escalation block was content-free and trusted a typed list of reviewer models | Under 1.2 it needs an agent id and hand-back; reviewer models come from the reviews |
+| G4 | "S1 ", "s1" or no severity counted as S3 | Any other severity is refused; a finding id may be used once |
+| G5 | An independent adjudicator could reuse a reviewer's session, and model aliases passed as different models | Agent ids unique across every role; models compared by family |
+| G6 | A later independent ruling silently overrode an earlier one | One independent ruling per finding |
+| G7 | A finding quoting a plant and a real error could be ruled PLANTED by the lead alone | PLANTED alone only when every path touches a plant and every quoted piece is planted text |
+| G8 | Escalation files and other evidence could be edited after commit | Every evidence file except the two append-only ruling files is immutable |
+| G9 | The waiver authorization sits on a manifest the same session writes | Not fixable in the repository; recorded as a limit, like every owner authorization |
+| G10 | All hand-backs could be one shared text | Each hand-back names its own review id and no two may be identical |
 
 ## What is still not proven
 

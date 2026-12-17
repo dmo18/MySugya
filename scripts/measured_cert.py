@@ -98,11 +98,40 @@ MAX_PENDING_RECORDS = 1
 MEASURED_ID_PREFIX = "mc1"
 
 
+KNOWN_STANDARD_VERSIONS = ("1.1", "1.2")
+V11_PINS = Path(__file__).resolve().parent / "baselines" / "measured_v11_pins.json"
+
+
 def is_v12(rec: Dict[str, Any]) -> bool:
-    try:
-        return tuple(int(x) for x in str(rec.get("standardVersion", "0")).split(".")[:2]) >= V12
-    except ValueError:
-        return False
+    return str(rec.get("standardVersion")) == "1.2"
+
+
+def _pins(module: str) -> Dict[str, Any]:
+    if not V11_PINS.exists():
+        return {}
+    return json.loads(V11_PINS.read_text(encoding="utf-8")).get(module) or {}
+
+
+def legacy_pinned(module: str, rec: Dict[str, Any]) -> bool:
+    """A record keeps the 1.1 rules only while it is exactly the record that
+    was frozen when standard 1.2 came in (red-team 2026-12-17: setting
+    standardVersion back to 1.1 switched every 1.2 rule off)."""
+    pin = (_pins(module).get("records") or {}).get(str(rec.get("daf")))
+    return bool(pin) and pin == digest(rec)
+
+
+def pinned_evidence(module: str, daf: str) -> set:
+    return {Path(k).name for k in (_pins(module).get("evidence") or {}) if k.startswith(f"evidence/{daf}/")}
+
+
+def model_family(name: Any) -> str:
+    """Canonical model family, so "opus", "Claude-Opus-4-1" and "opus" with a
+    hidden character are one model (red-team 2026-12-17)."""
+    flat = re.sub(r"[^a-z0-9]", "", str(name or "").lower())
+    for fam in ("opus", "sonnet", "haiku", "fable", "gpt", "gemini", "llama", "mistral", "grok", "deepseek"):
+        if fam in flat:
+            return fam
+    return flat
 
 
 def assurance_dir(module: str) -> Path:
@@ -937,23 +966,30 @@ _PIECE_SPLIT = re.compile(r"\.\.\.|\u2026|[\"\u201c\u201d\u2018\u2019'()\n]|\s-\
 
 
 def reports_plant(finding: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
-    """True when the finding quotes text that the planted edit put in and the
-    clean page does not have. Such a finding is about the plant. A finding
-    that only quotes text present on the clean page may be about a real
-    error, so the lead cannot dismiss it as PLANTED alone."""
+    """True when the finding is only about a planted error: every path it
+    names touches a planted error, and every piece of its quote stands in the
+    planted text, at least one of them where the clean page differs. A
+    finding that also quotes clean text, or names a path no plant touched, may
+    report a real error too, so the lead cannot call it PLANTED alone
+    (red-team 2026-12-17: a combined finding hid a real error)."""
     if not key:
         return False
+    seeds = [s for s in key.get("seeds") or [] if not s.get("void")]
     fpaths = {_norm_path(p) for p in finding.get("paths") or []}
-    pieces = [x.strip(" .,;:") for k in ("quote", "problem") for x in _PIECE_SPLIT.split(str(finding.get(k) or ""))]
+    if not fpaths:
+        return False
+    touched = [s for s in seeds if _touches({_norm_path(p) for p in s.get("paths") or []}, fpaths)]
+    for fp in fpaths:
+        if not any(_touches({_norm_path(p) for p in s.get("paths") or []}, {fp}) for s in touched):
+            return False
+    pieces = [x.strip(" .,;:") for x in _PIECE_SPLIT.split(str(finding.get("quote") or ""))]
     pieces = [x for x in pieces if len(x) >= 4]
-    for seed in key.get("seeds") or []:
-        if seed.get("void") or not _touches({_norm_path(p) for p in seed.get("paths") or []}, fpaths):
-            continue
-        for e in seed.get("edits") or []:
-            after, before = str(e.get("after") or ""), str(e.get("before") or "")
-            if any(x in after and x not in before for x in pieces):
-                return True
-    return False
+    if not pieces:
+        return False
+    afters = [(str(e.get("after") or ""), str(e.get("before") or "")) for s in touched for e in s.get("edits") or []]
+    if not all(any(x in a for a, _ in afters) for x in pieces):
+        return False
+    return any(x in a and x not in b for x in pieces for a, b in afters)
 
 
 def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
@@ -993,7 +1029,14 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
     ids = set()
     for f in findings_doc.get("findings") or []:
         fid = f.get("id")
+        if v12 and fid in ids:
+            problems.append(f"finding id {fid!r} is used twice in one findings file")
         ids.add(fid)
+        if v12 and f.get("severity") not in SEVERITIES:
+            # "S1 ", "s1" or a missing severity would otherwise count as S3
+            # (red-team 2026-12-17).
+            problems.append(f"finding {fid}: severity {f.get('severity')!r} is not one of {', '.join(SEVERITIES)}")
+            continue
         ruling = rulings.get(fid)
         if fid in planted and (not v12 or (ruling is None and f.get("severity") not in BLOCKING)):
             continue
@@ -1022,6 +1065,8 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
         if ruling["verdict"] == "CONFIRMED":
             sev = ruling.get("severity", f.get("severity"))
+            if v12 and "severity" in ruling and ruling["severity"] not in SEVERITIES:
+                sev = None
             if sev not in SEVERITIES:
                 problems.append(f"finding {fid}: confirmed ruling needs a severity")
                 continue
@@ -1046,22 +1091,32 @@ def load_independent(module: str, daf: str, adjudication: Dict[str, Any]) -> Tup
         return {}, []
     probs: List[str] = []
     doc = json.loads(path.read_text(encoding="utf-8"))
-    lead_model = str(adjudication.get("leadModel") or "").strip().lower()
+    lead_model = model_family(adjudication.get("leadModel"))
     merged: Dict[str, Dict[str, Any]] = {}
+    ids_seen = set()
     for a in doc.get("adjudications") or []:
         aid = str(a.get("adjudicatorId") or "")
         if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-i\d+", aid):
             probs.append(f"independent adjudication {aid!r}: id must be {MEASURED_ID_PREFIX}-{daf}-i<n>")
-        model = str(a.get("adjudicatorModel") or "").strip().lower()
+        if aid in ids_seen:
+            probs.append(f"{aid}: adjudicator id used twice")
+        ids_seen.add(aid)
+        model = model_family(a.get("adjudicatorModel"))
         if not model or not lead_model or model == lead_model:
             probs.append(f"{aid}: adjudicatorModel must be named and differ from the lead's model (leadModel in adjudication.json)")
         if not AGENT_ID.fullmatch(str(a.get("agentId") or "")):
             probs.append(f"{aid}: agentId must be the harness agent id")
         hb = evidence_dir(module, daf) / f"{aid}.handback.txt"
-        if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200:
-            probs.append(f"{aid}: verbatim hand-back {_rel(hb)} is missing or too short")
+        if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200 or aid not in hb.read_text(encoding="utf-8"):
+            probs.append(f"{aid}: verbatim hand-back {_rel(hb)} is missing, too short or does not name its id")
         for rid, rows in (a.get("rulings") or {}).items():
-            merged.setdefault(rid, {}).update(rows or {})
+            for fid, ruling in (rows or {}).items():
+                if fid in merged.setdefault(rid, {}):
+                    # One independent ruling per finding: a later adjudicator
+                    # may not override an earlier one (red-team 2026-12-17).
+                    probs.append(f"{aid}: {rid}/{fid} was already ruled by another independent adjudicator")
+                    continue
+                merged[rid][fid] = ruling
     return merged, probs
 
 
@@ -1123,6 +1178,8 @@ def _handback(ev: Path, rid: str, out: Dict[str, Any], problems: List[str]) -> N
     hb = ev / f"{rid}.handback.txt"
     if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200:
         problems.append(f"{rid}: verbatim hand-back {_rel(hb)} is missing or too short")
+    elif rid not in hb.read_text(encoding="utf-8"):
+        problems.append(f"{rid}: hand-back does not name its review id")
     else:
         out["evidence"]["handback"] = file_sha256(hb)
 
@@ -1175,6 +1232,17 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
     probs: List[str] = []
     model = str(esc.get("adjudicatorModel") or "").strip().lower()
     reviewers = [str(m).strip().lower() for m in esc.get("reviewerModels") or [] if str(m).strip()]
+    if is_v12(rec):
+        # 1.2: the models are taken from the reviews themselves, not from a
+        # list the lead types, and the adjudicator is a real session with
+        # its own hand-back (red-team 2026-12-17).
+        model = model_family(esc.get("adjudicatorModel"))
+        reviewers = sorted({model_family(r.get("reviewerModel")) for r in rec.get("reviews") or []} - {""})
+        if not AGENT_ID.fullmatch(str(esc.get("agentId") or "")):
+            probs.append("agentId must be the harness agent id of the adjudicator's session")
+        hb = evidence_dir(module, daf) / f"{esc.get('adjudicatorId')}.handback.txt"
+        if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200 or str(esc.get("adjudicatorId")) not in hb.read_text(encoding="utf-8"):
+            probs.append("the adjudicator's verbatim hand-back is missing, too short or does not name its id")
     if not model:
         probs.append("adjudicatorModel missing")
     if not reviewers:
@@ -1262,7 +1330,10 @@ def _valid_clean(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
 
 def committed_packet_digests(module: str, daf: str) -> set:
     out = set()
+    pinned = pinned_evidence(module, daf)
     for kp in sorted(evidence_dir(module, daf).glob("*.key.json")):
+        if kp.name in pinned:
+            continue
         try:
             out.add(json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest"))
         except ValueError:
@@ -1289,6 +1360,30 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     prove a review took place (see the standard)."""
     probs: List[str] = []
     seen: Dict[str, str] = {}
+    ev = evidence_dir(module, daf)
+    # Agent ids are unique across reviewers, independent adjudicators and the
+    # escalation adjudicator: nobody rules on a page they also reviewed.
+    others: List[Tuple[str, str]] = []
+    ipath = independent_rulings_path(module, daf)
+    if ipath.exists():
+        for a in json.loads(ipath.read_text(encoding="utf-8")).get("adjudications") or []:
+            others.append((str(a.get("adjudicatorId")), str(a.get("agentId") or "")))
+    esc = rec.get("escalation") if isinstance(rec.get("escalation"), dict) else {}
+    if esc:
+        others.append((str(esc.get("adjudicatorId")), str(esc.get("agentId") or "")))
+    for oid, aid in others:
+        if aid in seen:
+            probs.append(f"{oid}: agentId {aid} also ran {seen[aid]}")
+        elif aid:
+            seen[aid] = oid
+    hb_digests: Dict[str, str] = {}
+    for hb in sorted(ev.glob("*.handback.txt")):
+        if hb.name in pinned_evidence(module, daf):
+            continue
+        d = file_sha256(hb)
+        if d in hb_digests:
+            probs.append(f"{hb.name}: same text as {hb_digests[d]}; every hand-back is its own session's report")
+        hb_digests[d] = hb.name
     for r in rec["reviews"]:
         rid = r.get("reviewId")
         aid = str(r.get("agentId") or "")
@@ -1304,18 +1399,39 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
             probs.append(f"{rid}: reviewerModel missing")
     if not str(adjudication.get("leadModel") or "").strip():
         probs.append("adjudication.json must name leadModel")
-    ipath = independent_rulings_path(module, daf)
     if ipath.exists() and rec.get("independentRulingsSha256") != file_sha256(ipath):
         probs.append("independent rulings file changed since the record was assembled")
     # Every review whose evidence is committed must be in the record, so a
     # review that found something cannot be left out.
     listed = {r.get("reviewId") for r in rec["reviews"]}
-    esc = (rec.get("escalation") or {}).get("adjudicatorId")
-    for f in sorted(evidence_dir(module, daf).glob(f"{MEASURED_ID_PREFIX}-*")):
-        rid = re.sub(r"\.(findings|key)\.json$|\.handback\.txt$", "", f.name)
-        if rid == f.name or rid in listed or rid == esc or re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-i\d+", rid):
+    esc_id = esc.get("adjudicatorId")
+    pinned = pinned_evidence(module, daf)
+    for f in sorted(ev.iterdir()) if ev.exists() else []:
+        if f.name in pinned or f.name in ("adjudication.json", "independent-rulings.json") \
+                or re.fullmatch(r"(adjudication|record)-withdrawn-[0-9a-z-]+\.json", f.name):
             continue
-        probs.append(f"{f.name}: evidence of review {rid} is committed but the review is not in the record")
+        rid = re.sub(r"\.(findings|key)\.json$|\.handback\.txt$|\.json$", "", f.name, flags=re.I)
+        if rid in listed or rid == esc_id or re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-i\d+", rid):
+            continue
+        probs.append(f"{f.name}: evidence file not tied to any review, adjudicator or escalation in the record")
+    # A review's version label is bound to the packet its key was built from:
+    # one packet, one label, and one label, one packet (red-team 2026-12-17:
+    # relabelling reviews of the final page as other versions hid them).
+    by_digest: Dict[str, set] = {}
+    by_fp: Dict[str, set] = {}
+    for r in rec["reviews"]:
+        kp = ev / f"{r.get('reviewId')}.key.json"
+        if not kp.exists() or kp.name in pinned:
+            continue
+        dg = json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest")
+        by_digest.setdefault(str(dg), set()).add(r.get("candidateFingerprint"))
+        by_fp.setdefault(str(r.get("candidateFingerprint")), set()).add(str(dg))
+    for dg, fps in by_digest.items():
+        if len(fps) > 1:
+            probs.append(f"reviews of one packet ({dg[:12]}) carry different version labels")
+    for fp, dgs in by_fp.items():
+        if len(dgs) > 1:
+            probs.append(f"version {fp[:12]} is labelled on reviews of different packets")
     return probs
 
 
@@ -1354,6 +1470,11 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         return "INVALID", problems
     if rec["schemaVersion"] != RECORD_SCHEMA or rec["module"] != module:
         return "INVALID", ["schemaVersion or module mismatch"]
+    if str(rec.get("standardVersion")) not in KNOWN_STANDARD_VERSIONS:
+        return "INVALID", [f"standardVersion must be one of {', '.join(KNOWN_STANDARD_VERSIONS)}"]
+    if not is_v12(rec) and not legacy_pinned(module, rec):
+        # Only the records frozen when 1.2 came in keep the 1.1 rules.
+        return "INVALID", ["a record below standard 1.2 must be exactly a record pinned in scripts/baselines/measured_v11_pins.json"]
     wd = rec.get("withdrawn")
     if wd is not None:
         # The record is kept as history but no longer measures the page; the
@@ -1411,7 +1532,7 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
                 incomplete.append(f"{n} confirmation reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
                                   "reviewers are not replaced until two come back clean, the page is held for the owner")
-        models = {str(r.get("reviewerModel", "")).strip().lower() for r in clean}
+        models = {model_family(r.get("reviewerModel")) for r in clean}
         if len(clean) >= REQUIRED_CLEAN_REVIEWS and len(models) < 2:
             incomplete.append("the clean reviews of the final page must come from at least two different models")
     if versions > MAX_CANDIDATES and not waived:
@@ -1554,14 +1675,17 @@ def history_problems(module: str, base: str) -> List[str]:
             probs.append(f"{bf}: deleted (measured history only grows; withdraw a record instead)")
             continue
         old_text = _git("show", f"{base}:{bf}")
-        if re.search(r"\.(findings|key)\.json$|\.handback\.txt$", bf):
+        name = Path(bf).name
+        if "/evidence/" in bf and name not in ("adjudication.json", "independent-rulings.json"):
+            # Every evidence file except the two append-only ruling files is
+            # immutable once committed (red-team 2026-12-17: an escalation
+            # file could be edited after commit).
             if hp.read_text(encoding="utf-8") != old_text:
-                probs.append(f"{bf}: committed review evidence changed")
+                probs.append(f"{bf}: committed evidence changed")
             continue
         if not bf.endswith(".json"):
             continue
         old, new = json.loads(old_text), json.loads(hp.read_text(encoding="utf-8"))
-        name = Path(bf).name
         if name == "adjudication.json":
             for rid, rows in (old.get("reviews") or {}).items():
                 for fid, ruling in (rows or {}).items():
@@ -1575,6 +1699,12 @@ def history_problems(module: str, base: str) -> List[str]:
                 if json.dumps(a, sort_keys=True) not in have:
                     probs.append(f"{bf}: independent adjudication {a.get('adjudicatorId')} changed or removed")
         elif "reviews" in old and "/evidence/" not in bf and "/ledgers/" not in bf:
+            if new != old and new.get("standardVersion") != STANDARD_VERSION \
+                    and {k: v for k, v in new.items() if k != "withdrawn"} != {k: v for k, v in old.items() if k != "withdrawn"}:
+                # A record written or rewritten in a pull request is under the
+                # standard in force; only a withdrawal may touch an old one
+                # (red-team 2026-12-17: standardVersion could be lowered).
+                probs.append(f"{bf}: a new or rewritten record must declare standardVersion {STANDARD_VERSION}")
             if old.get("withdrawn") is not None:
                 # A withdrawn record may be replaced by a new measurement. Its
                 # evidence files stay (checked above), and under 1.2 every
@@ -1587,6 +1717,22 @@ def history_problems(module: str, base: str) -> List[str]:
                     probs.append(f"{bf}: review {r.get('reviewId')} dropped from the record")
                 if r.get("candidateFingerprint") not in new_fps:
                     probs.append(f"{bf}: reviewed version {str(r.get('candidateFingerprint'))[:12]} dropped from the record")
+    for hp in sorted(assurance_dir(module).glob("*.json")):
+        rel = hp.relative_to(REPO).as_posix()
+        if rel not in base_files and json.loads(hp.read_text(encoding="utf-8")).get("standardVersion") != STANDARD_VERSION:
+            probs.append(f"{rel}: a new record must declare standardVersion {STANDARD_VERSION}")
+    pins_rel = V11_PINS.relative_to(REPO).as_posix() if V11_PINS.is_relative_to(REPO) else None
+    if pins_rel:
+        try:
+            old_pins = json.loads(_git("show", f"{base}:{pins_rel}")).get(module) or {}
+        except subprocess.CalledProcessError:
+            old_pins = None
+        if old_pins is not None:
+            new_pins = _pins(module)
+            for part in ("records", "evidence"):
+                for k, v in (new_pins.get(part) or {}).items():
+                    if (old_pins.get(part) or {}).get(k) != v:
+                        probs.append(f"{pins_rel}: {part} pin {k} is new or changed; pins may only be removed")
     manifest = REPO / ".worker-manifest.json"
     auths = set()
     if manifest.exists():
