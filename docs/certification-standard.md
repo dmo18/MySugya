@@ -48,13 +48,16 @@ one it does not cover.
 
 Findings in the two owner-only layers never get fixed by a reviewer. They are
 listed in the certificate as "flagged for the owner" and do not block it.
-Under standard 1.2 the tool enforces this (2026-12-17): a confirmed S1 or S2
-whose layer is `segmentEn` or `layout` and whose every path is a segment's
-shown English or layout (`segments[<id>].en`, `segments[<id>].layout`) is
-counted as owner-flagged, not as S1 or S2, and the record stays incomplete
-until `ownerLayerFlags` lists it as `<reviewId> <findingId>`. A finding that
-names any write-up, Rashi, source-link or line-range path still counts in
-full, so a write-up error cannot be relabelled out of the count.
+Under standard 1.2 the tool enforces this for the Gemara English shown
+(2026-12-17): a confirmed S1 or S2 is counted as owner-flagged, not as S1 or
+S2, only when its layer is `segmentEn`, every path is `segments[<id>].en` of a
+segment on the reviewed packet whose English is Sefaria's own (not a project
+correction), its Hebrew is quoted from that segment, and an independent
+adjudicator on another model confirmed it. The record lists it under
+`ownerFlaggedFindings` and stays incomplete until `ownerLayerFlags` has an
+entry that opens with `<reviewId> <findingId>`. Layout findings still count
+in full, because the layout fingerprint also carries topic placement, which
+overlaps the line ranges the certification repairs.
 
 ## Severity: the fixed bar
 

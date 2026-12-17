@@ -983,9 +983,11 @@ def test_history_check() -> None:
 
 
 def test_owner_layer() -> None:
-    """Owner-only layers (2026-12-17): a confirmed S1 or S2 in the Gemara English
-    shown or the layout is flagged for the owner, never blocks the page, and must
-    be listed in ownerLayerFlags. A write-up finding cannot be relabelled out."""
+    """Owner-only Gemara English (2026-12-17): a confirmed S1 or S2 in Sefaria's
+    shown English is flagged for the owner, never blocks the page, needs an
+    independent ruling and must be listed in ownerLayerFlags. A write-up,
+    layout, invented-segment or project-correction finding cannot be
+    relabelled out of the count (red-team of PR 859)."""
     import tempfile
 
     saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
@@ -997,29 +999,51 @@ def test_owner_layer() -> None:
                 return mc.validate_record("demo", rec, live=False)
 
             seg = {"id": "O1", "severity": "S2", "layer": "segmentEn", "paths": ["segments[demo-002a-l01].en"],
-                   "problem": "The shown English names the wrong speaker.", "quote": "x"}
+                   "problem": "The shown English names the wrong speaker.", "quote": "x",
+                   "hebrew": {"src": "g", "lines": 1, "quote": "רב נחמן"}}
             confirmed = {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
                                               "reason": "Real error in the Sefaria English shown; owner layer."}}}
-            meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [seg]})
-            rec, problems = mc.build_record("demo", "2a", meta)
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
+                                                                       "reason": "The English shown names the wrong speaker."}}}}]}
+
+            def build(f, flags=None, independent=True):
+                meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [f]})
+                ev = mc.evidence_dir("demo", "2a")
+                if independent:
+                    mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+                    (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
+                if flags is not None:
+                    meta["ownerLayerFlags"] = flags
+                return mc.build_record("demo", "2a", meta)
+
+            rec, problems = build(seg, independent=False)
+            check(any("owner-layer flag" in x for x in problems), "the lead alone cannot park an owner-layer S2")
+            rec, problems = build(seg)
             check(not problems and rec["reviews"][0]["confirmed"]["S2"] == 0
                   and rec["reviews"][0]["confirmed"].get("ownerFlagged") == 1, "an owner-layer S2 is counted apart")
             res = st(rec)
             check(res[0] == "INCOMPLETE" and any("ownerLayerFlags" in x for x in res[1]),
                   "an owner-layer finding must be listed in ownerLayerFlags")
-            meta["ownerLayerFlags"] = ["mc1-2a-c1 O1: the shown English names the wrong speaker (Sefaria layer)."]
-            rec, _ = mc.build_record("demo", "2a", meta)
+            for flags in (["see mc1-2a-c1", "O1 whatever"], ["NOT mc1-2a-c1 O1"], ["mc1-2a-c1 O12: other"]):
+                rec, _ = build(seg, flags)
+                check(st(rec)[0] != "MEASURED", f"loose flag text {flags} does not list the finding")
+            rec, _ = build(seg, ["mc1-2a-c1 O1: the shown English names the wrong speaker (Sefaria layer)."])
             check(st(rec)[0] == "MEASURED", "a listed owner-layer finding does not block the page")
-            for bad in ({"layer": "writeup"}, {"paths": ["sugyot[0].display.title"]},
+            for bad in ({"layer": "writeup"}, {"layer": "layout", "paths": ["segments[demo-002a-l01].layout"]},
+                        {"paths": ["segments[demo-002a-l01]"]}, {"paths": ["segments[demo-002a-l99].en"]},
+                        {"paths": ["segments[sugyot[0].en"]},
+                        {"hebrew": {"src": "g", "lines": 2, "quote": "רב נחמן"}},
                         {"paths": ["segments[demo-002a-l01].en", "sugyot[0].display.title"]}):
                 f = dict(seg, **bad)
-                if "sugyot[0].display.title" in f["paths"]:
-                    f["quote"] = "t"
-                meta = evidence_v12(root, rulings=confirmed, extra={"mc1-2a-c1": [f]})
-                meta["ownerLayerFlags"] = ["mc1-2a-c1 O1: listed."]
-                rec, _ = mc.build_record("demo", "2a", meta)
-                check(rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
-                      f"a finding with {bad} still counts as S2 and blocks")
+                rec, _ = build(f, ["mc1-2a-c1 O1: listed."])
+                check(rec["reviews"][0]["confirmed"].get("ownerFlagged", 0) == 0 and st(rec)[0] != "MEASURED",
+                      f"a finding with {bad} is not owner-flagged and blocks")
+            p = packet()
+            check(mc.owner_layer_finding(seg, p), "a finding on Sefaria's shown English is owner-only")
+            p["segments"][0]["enIsProjectCorrection"] = True
+            check(not mc.owner_layer_finding(seg, p), "a project-authored English correction is not owner-only")
+            check(not mc.owner_layer_finding(seg, None), "without the reviewed packet nothing is owner-only")
     finally:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
