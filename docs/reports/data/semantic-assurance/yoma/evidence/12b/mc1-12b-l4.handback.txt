@@ -1,0 +1,30 @@
+mc1-12b-l4
+
+Ledger filled at /tmp/rev/mc1-12b-l4/ledger.json: 198 entries (the 193 template entries plus 5 Rashi placement entries I added), 401 quoted claims. All quotes were found on their cited lines and inside the topic ranges. Nine recorded defects are open, so the checker fails; the only problems it still reports are "records a defect, needs repair or lead ruling".
+
+Final checker output (the 9 defect lines first, in the order the checker prints them):
+PROBLEM: yoma-12b-s01 dafLevel.summary: ledger records a defect (S3 ...); needs a repair, or a lead ruling of S3 or NONE with its reason
+PROBLEM: yoma-12b-s01 argumentFlow[step-01].text: ledger records a defect (S3 ...); same
+PROBLEM: yoma-12b-s01 display.oneLine: ledger records a defect (S3 ...); same
+PROBLEM: yoma-12b-s01 display.whats: ledger records a defect (S3 ...); same
+PROBLEM: yoma-12b-s03 rashi[57].links ... rashi[61].links: ledger records a defect (S2 ...); same (5 lines)
+(The checker also repeats the dafLevel.summary line under s02 and s03.)
+ledger check: FAIL
+
+Defects recorded:
+- S3, s01 dafLevel.summary: says line 1 ends an answer begun on 12a, which only the previous amud shows.
+- S3, s01 argumentFlow[step-01].text: says "the answer begun on 12a concludes". The checker allows previous-amud support only for background and speaker fields.
+- S3, s01 display.oneLine: says the answer "begun on 12a" ends. Same reason as above.
+- S3, s01 display.whats: says the amud opens with the end of the answer to 12a's question. Same reason as above.
+- S2, Rashi entries 57, 58, 59, 60 and 61, each its own entry (path rashi[n].links, in topic s03). They comment on words that stand on 13a ("שאם עבר ועבד", "פשיטא", "מהו דתימא", "הא קא חייש", "טומאה שכיחא", "נימרו אינהו"), but they are shown under Gemara line 41 (Rabba bar bar Chana, Rabbi Yochanan), which does not hold those words. The cause is that linking across amudim is prohibited, so the lead may rule this tooling-forced. The S2 stands under the standard's rule on a Rashi line shown under a line it does not explain. Entry 57 also links to l33 and l35, which are fine.
+
+Other Rashi placement and source-link checks: every other Rashi link was read against its Hebrew and is correct (entries 1-4 to l01, 5-9 to l04/l06, 10-22 to l06/l11/l12, 23-37 to l13/l19, 38-54 to l19/l22/l26/l29, 55-56 to l29/l31/l33, 62 catchword to l42). Source-link note quotes on the argument steps are all on the cited Vilna lines. Rabbi Dosa's closing words "שלא ישתמש בהן יוה"כ אחר" run onto line 31, outside s02's range 4-30, so I quoted them by pointed segment yoma-012b-l29 (P11).
+
+Other fixes and notes:
+- I filled the s01 continuity block (12a lines 33-45) so that the speaker "Rav Pappa" and the first prerequisite item could quote 12a (src "p").
+- dafEndState: s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE (ends on "הלכה", which continues on 13a). The staleContentSweep has a specific note for every category, all found = false.
+- I found no S1 anywhere.
+
+Not checked: the English of the Gemara segments (Sefaria) and the page layout, which are flagged for the owner; whether the Hebrew letters match a printed Vilna; the relatedSugyot descriptions (the ledger has no entries for them); source-link note text beyond the quote; and the app's real rendering of the Rashi placement (I judged placement from the packet's linkedGemaraLineIds only).
+
+mc1-12b-l4: FAIL

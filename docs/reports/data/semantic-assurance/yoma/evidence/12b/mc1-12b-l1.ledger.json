@@ -1,0 +1,6940 @@
+{
+ "module": "yoma",
+ "daf": "12b",
+ "candidateFingerprint": "052609fd720671fed567de8510c622876f668d6c428869e797a5e5583d82ed9f",
+ "topics": [
+  {
+   "sugyaId": "yoma-12b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 3
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "12a",
+    "startVilnaLine": 35,
+    "endVilnaLine": 45,
+    "justification": "Line 1 of 12b opens with 'עבודתו מחנכתו', the answer of Rav Pappa whose first word 'עבודתו' ends 12a (line 45); the background item quotes the question and Abaye's answer on 12a lines 35-45."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field against lines 1-3 and Rashi 1-4; no leftover wrong reading of 'his service initiates him'."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Speaker 'Rav Pappa' step-01 checked against 12a foot (line 44) and the Gemara voice on step-02."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with the summary and display.whats; no two fields name different speakers."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked takeaway, coreMove and oneLine against the summary; all give the same answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The answer is given on the page itself ('his service initiates him'); nothing is presented as closed that is open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields for 13a content; only the catchword is on the page and s01 mentions nothing from 13a."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim has a quote in lines 1-3 or Rashi 1-4 or the 12a foot for the background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items answered by line 3 and lines 2-3 respectively."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No final ruling is authored for this topic; nothing stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's first sentence matches lines 1-3."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learning.* fields read against lines 1-3 and Rashi 2-3."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions are corrected by line 3 and lines 2-3."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is authored for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 2-3 and Rashi 1."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Source ref notes on steps 01 and 02 are all words present on lines 1 and 3."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All quotes for this topic are in lines 1-3 except the declared 12a background and the dafLevel entries."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "His service initiates him: said of the replacement High Priest, compared to the vessels made after Moses, which were initiated by their use in the service rather than by anointing.",
+     "claims": [
+      {
+       "claim": "The phrase 'his service initiates him' is the Gemara's own wording on line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "The phrase is applied 'here too' to the High Priest, by comparison with vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Later vessels (from then on) are the comparison class",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      },
+      {
+       "claim": "Rashi: performing the service initiates him into the High Priesthood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "עֲבוֹדָתוֹ מְחַנַּכְתּוֹ",
+     "claims": [
+      {
+       "claim": "The Hebrew term is the opening words of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "avodato mechanakhto",
+     "claims": [
+      {
+       "claim": "The transliterated phrase is the one in the Hebrew text, singular form",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי עבודתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The priestly belt. Rashi counts it among the four garments that the High Priest and the common priest both wear (tunic, trousers, turban, belt). Whether the common priest's belt is of kilayim or of fine linen is disputed on this amud.",
+     "claims": [
+      {
+       "claim": "The belt (avnet) of the common priest is introduced by Rav Dimi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "Rashi names tunic and trousers among the garments both wear",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "כתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "Rashi names turban and belt as the other two shared garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומצנפת ואבנט אין ביניהם אלא"
+       }
+      },
+      {
+       "claim": "One tanna says one material for the common priest's belt (dispute)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חד אמר של"
+       }
+      },
+      {
+       "claim": "The other says fine linen, so the material of the common priest's belt is disputed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחד אמר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אַבְנֵט",
+     "claims": [
+      {
+       "claim": "The Hebrew word avnet appears in this form on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבנטו של כהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "avnet",
+     "claims": [
+      {
+       "claim": "The unsuffixed form avnet appears on line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אלא אבנט דברי רבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A mixture of diverse kinds, here wool and linen. According to Ravin, all agree the High Priest's belt during the rest of the year is of kilayim.",
+     "claims": [
+      {
+       "claim": "Kilayim is one pole of the dispute, set against linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של"
+       }
+      },
+      {
+       "claim": "Ravin: all agree the High Priest's belt the rest of the year is kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דברי הכל של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "כִּלְאַיִם",
+     "claims": [
+      {
+       "claim": "The Hebrew word kilayim stands on line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "הכל של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "kilayim",
+     "claims": [
+      {
+       "claim": "The Hebrew form kilayim on line 7 matches the transliteration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאמר של כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Fine linen. According to Ravin, all agree the High Priest's belt on Yom Kippur is of fine linen.",
+     "claims": [
+      {
+       "claim": "Butz is the second material in the dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "Ravin: on Yom Kippur all agree the High Priest's belt is of butz (line 14-15)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "בּוּץ",
+     "claims": [
+      {
+       "claim": "The Hebrew word butz begins line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בוץ בשאר ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "butz",
+     "claims": [
+      {
+       "claim": "The Hebrew word butz stands on line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Worn, threadbare garments. Rabbi reads 'he shall put on' as including them; Rashi explains that even worn garments are fit for the service.",
+     "claims": [
+      {
+       "claim": "The word shechakin comes at the end of Rabbi's reading of 'he shall put on'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לרבות את השחקין"
+       }
+      },
+      {
+       "claim": "The reading is Rabbi's, within his two responses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "Rashi: even the worn garments...",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "שאף השחקין"
+       }
+      },
+      {
+       "claim": "...are fit for the service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "כשרים לעבודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "שְּׁחָקִין",
+     "claims": [
+      {
+       "claim": "The Hebrew word appears here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "shechakin",
+     "claims": [
+      {
+       "claim": "The word appears in the verse-derivation line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A priest of Tzippori who was appointed in place of a High Priest who became disqualified. Rabbi Yosei cites his case, in which the Sages said the second is fit neither as High Priest nor as common priest.",
+     "claims": [
+      {
+       "claim": "Yosef ben Elem of Tzippori: an incident where a disqualification befell",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "He was appointed in place of the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בכהן גדול ומינוהו תחתיו"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei is the one who cites the incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "The Sages said the first returns and the second is not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ראשון חוזר לעבודתו שני אינו ראוי לא"
+       }
+      },
+      {
+       "claim": "Not fit for either High Priest or common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "יוֹסֵף בֶּן אִלֵּם",
+     "claims": [
+      {
+       "claim": "The name appears here in the Vilna line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "Yosef ben Elem",
+     "claims": [
+      {
+       "claim": "Elem and Tzippori both on line 36",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "בן אלם בציפורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of the answer begun on 12a: the replacement High Priest needs no separate initiation, because 'his service initiates him' (lines 1-3). A baraita is cited: the vessels Moses made were consecrated by their anointing, and from then on vessels were initiated by their use in the service; here too, his service initiates him. Next, Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree about the common priest's belt, one saying it is of kilayim (wool and linen) and one saying it is of fine linen, without saying who holds which (lines 4-6). The Gemara tries to show that Rabbi is the one who says kilayim, from a baraita in which Rabbi says the only difference between a High Priest and a common priest is the belt and Rabbi Elazar son of Rabbi Shimon says not even the belt, reading it as speaking of Yom Kippur; it then rejects the proof: the baraita may speak of the rest of the year and only of the four garments both priests wear (lines 6-13). Ravin then reports: all agree the High Priest's belt is of fine linen on Yom Kippur and of kilayim the rest of the year; they disagree only about the common priest's belt, all year round, Rabbi saying kilayim and Rabbi Elazar son of Rabbi Shimon saying linen (lines 13-19). Rashi says the two reports do not differ except that Ravin specifies who holds which. Rav Nachman bar Yitzchak says a baraita supports this: on 'upon his flesh... he shall put on' (the ash-removal verse), Rabbi Yehuda says the extra 'he shall put on' includes the turban and the belt; Rabbi Dosa says it includes the High Priest's Yom Kippur garments, which are fit for a common priest; Rabbi answers with two objections (the High Priest's Yom Kippur belt is not the common priest's belt, and garments used for the severe sanctity should not serve the light sanctity) and reads the word as including worn garments (lines 19-28). The Gemara notes that Rabbi Dosa follows his own reasoning: a baraita reads 'and he shall leave them there' as requiring the garments to be stored away (genizah), while Rabbi Dosa says it means only that they are not to be used on another Yom Kippur (lines 29-31). Finally a baraita: if a disqualification befell the High Priest and another was appointed in his place, the first returns to his service. Rabbi Meir says all the commandments of the High Priesthood are upon the second; Rabbi Yosei says the second is fit neither as High Priest nor as common priest, and supports this with the incident of Yosef ben Elem of Tzippori, where the Sages said the same, giving enmity and 'one raises in holiness and does not lower' as the reasons (lines 31-41). At the foot of the amud Rabba bar bar Chana begins a statement in the name of Rabbi Yochanan with the word 'halakha'; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "The amud opens with 'his service initiates him' (lines 1-3)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי לא תניא"
+       }
+      },
+      {
+       "claim": "Baraita: Moses's vessels were consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "Later vessels initiated by their service; here too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי"
+       }
+      },
+      {
+       "claim": "Rav Dimi reports on the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "Rabbi and R. Elazar are named, one says (material) without saying which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רבי ורבי אלעזר ברבי שמעון חד אמר של"
+       }
+      },
+      {
+       "claim": "One kilayim and one fine linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "The Gemara tries to conclude that Rabbi is the one who says kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      },
+      {
+       "claim": "Rabbi: the only difference is the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכהן הדיוט אלא אבנט דברי רבי"
+       }
+      },
+      {
+       "claim": "R. Elazar: not even the belt, then the question when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אומר אף לא אבנט אימת אי נימא"
+       }
+      },
+      {
+       "claim": "Reading it as speaking of Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אלא לאו"
+       }
+      },
+      {
+       "claim": "The proof is rejected: it speaks of the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "...and only of the garments that are equal in both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "השנה ובהנך דשוין"
+       }
+      },
+      {
+       "claim": "Ravin: the High Priest's belt on Yom Kippur is linen by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      },
+      {
+       "claim": "...and kilayim the rest of the year by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשאר ימות השנה דברי הכל של כלאים"
+       }
+      },
+      {
+       "claim": "They disagree only about the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      },
+      {
+       "claim": "...in both periods",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      },
+      {
+       "claim": "Rabbi kilayim, R. Elazar (linen, next line)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar says linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      },
+      {
+       "claim": "Rashi: no difference between Ravin and Rav Dimi except one detail",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרב דימי ליכא מידי אלא דרב דימי"
+       }
+      },
+      {
+       "claim": "Ravin specified who holds which",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ורבין פירש בהדיא רבי אומר של"
+       }
+      },
+      {
+       "claim": "Rav Nachman bar Yitzchak says we learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Baraita on the 'upon his flesh' verse and the extra 'shall put on'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נמי תנינא על בשרו מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "Rashi: the verse is about the removal of the ashes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "תרומת הדשן כתיב"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: includes turban and belt for the removal of the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa: the High Priest's (Yom Kippur) garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      },
+      {
+       "claim": "...which are fit for a common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "גדול ביום הכפורים שהן כשרין לכהן הדיוט"
+       }
+      },
+      {
+       "claim": "Rabbi answers with two objections",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "First objection: the High Priest's Yom Kippur belt is not the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "של כ\"ג ביום הכיפורים לא זה הוא אבנטו של"
+       }
+      },
+      {
+       "claim": "Second objection: severe sanctity garments for light sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קדושה חמורה תשמש בהן קדושה קלה"
+       }
+      },
+      {
+       "claim": "Rabbi reads the word as including worn garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa follows his own reasoning, from a baraita on 'and he shall leave them there'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה דתניא והניחם שם"
+       }
+      },
+      {
+       "claim": "Baraita: genizah required; Rabbi Dosa says only that they are not used",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה רבי דוסא אומר שלא"
+       }
+      },
+      {
+       "claim": "...on another Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ישתמש בהן יוה\"כ אחר"
+       }
+      },
+      {
+       "claim": "Baraita: another is appointed, the first returns to service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "Rabbi Meir: all commandments of the High Priesthood upon the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: the second is not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "Incident of Yosef ben Elem of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "Reasons: enmity and 'one raises in holiness and does not lower'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "Rabba bar bar Chana in the name of Rabbi Yochanan begins a statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "The amud ends with the single word 'halakha'; the sentence is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "His service initiates him",
+     "claims": [
+      {
+       "claim": "The label restates the Gemara's phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "עבודתו מחנכתו",
+     "claims": [
+      {
+       "claim": "The note quotes the opening words of line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa is the speaker whose answer starts at the foot of 12a",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "חייב מיתה ורב פפא אמר"
+       }
+      },
+      {
+       "claim": "His answer's first word ends 12a and is repeated at the head of 12b",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "עבודתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The answer begun on 12a concludes: the replacement High Priest needs no separate initiation; his service initiates him.",
+     "claims": [
+      {
+       "claim": "The answer 'his service initiates him' opens the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      },
+      {
+       "claim": "The amud opens with the answer's words and no introduction, so it continues one begun before",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Rashi: his performing the service is what initiates him to the High Priesthood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "answer: the lines give the conclusion 'his service initiates him' that resolves the question left open on 12a."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "The vessels made after Moses",
+     "claims": [
+      {
+       "claim": "'From then on' marks the vessels made after Moses",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "מי לא תניא כל הכלים",
+     "claims": [
+      {
+       "claim": "The note quotes the baraita's opening",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "עבודתן מחנכתן הכא נמי",
+     "claims": [
+      {
+       "claim": "The note quotes the 'here too' line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "The Gemara itself introduces a baraita with 'was it not taught'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "A baraita is cited: the vessels Moses made were consecrated by their anointing; from then on, their service initiated them. Here too, his service initiates him.",
+     "claims": [
+      {
+       "claim": "A baraita is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      },
+      {
+       "claim": "Moses's vessels were consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "From then on a different mode applies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      },
+      {
+       "claim": "Their service initiated them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      },
+      {
+       "claim": "Here too, his service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "proof: the baraita on vessels after Moses is brought with 'here too' as support for the answer."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.12b.1",
+     "claims": [
+      {
+       "claim": "The reference Yoma.12b.1 is the segment that begins on line 1",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "intermediate: a short analogy from one baraita, no dispute and no technical term beyond the vessels' consecration."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How can the vessels made after Moses show that the replacement High Priest needs no separate act of initiation?",
+     "claims": [
+      {
+       "claim": "The vessels Moses made are anointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "The later vessels are initiated by service, here too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי"
+       }
+      },
+      {
+       "claim": "The question is about how the High Priest is initiated",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The answer begun on 12a ends: the replacement High Priest is initiated by his own service, just as vessels made after Moses were initiated by use rather than by anointing.",
+     "claims": [
+      {
+       "claim": "The amud opens with the answer's words, a continuation of an earlier amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "It ends: his own service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Vessels were initiated by use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא"
+       }
+      },
+      {
+       "claim": "Rashi: later vessels were not anointed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכאן ואילך לא נמשחו כלים חדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "His service initiates him: the replacement High Priest",
+     "claims": [
+      {
+       "claim": "His service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      },
+      {
+       "claim": "The replacement is initiated to the High Priesthood (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of the answer to 12a's question of how the replacement High Priest is initiated: 'his service initiates him.' A baraita is cited as support: the vessels Moses made were consecrated by their anointing, and from then on vessels were initiated by their use in the service. Here too, his service initiates him. Rashi explains that the Yom Kippur service is valid only by a High Priest, so performing it initiates him into the High Priesthood.",
+     "claims": [
+      {
+       "claim": "The amud opens on 'his service initiates him'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      },
+      {
+       "claim": "The first words are the end of an answer to a question from before this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "A baraita is cited as support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      },
+      {
+       "claim": "Moses's vessels consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "From then on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      },
+      {
+       "claim": "Here too, his service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Rashi: the service is valid only through a High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שאינה כשירה אלא בכהן"
+       }
+      },
+      {
+       "claim": "Rashi: his performing it initiates him into the High Priesthood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The very service he is appointed to perform is what makes him High Priest, just as using a later vessel in the Temple is what consecrated it.",
+     "claims": [
+      {
+       "claim": "The service itself makes him High Priest (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      },
+      {
+       "claim": "Later vessels were not anointed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכאן ואילך לא נמשחו כלים חדשים"
+       }
+      },
+      {
+       "claim": "Later vessels are consecrated by their service, and so is he",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The answer compares him to the vessels made after Moses: those were not anointed, their use in the service initiated them. In the same way the replacement's own service initiates him.",
+     "claims": [
+      {
+       "claim": "The comparison to the later vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן הכא נמי"
+       }
+      },
+      {
+       "claim": "Those vessels were not anointed (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכאן ואילך לא נמשחו כלים חדשים"
+       }
+      },
+      {
+       "claim": "Same for the replacement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The vessels Moses made needed anointing to be consecrated, so one might think a new High Priest also needs some separate act of initiation before he serves.",
+     "claims": [
+      {
+       "claim": "Moses's vessels needed anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "Rashi: only those were consecrated by anointing (the tension the write-up describes)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אותם במשיחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If a replacement High Priest is appointed on Yom Kippur, what initiates him into the office?",
+     "claims": [
+      {
+       "claim": "What initiates him into the High Priesthood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      },
+      {
+       "claim": "The service is the Yom Kippur service, valid only through the High Priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עצמה שאינה כשירה אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may read the comparison as saying the vessels after Moses were never consecrated at all. The baraita says they were consecrated, but by their use in the service ('their service initiates them'), not by anointing.",
+     "claims": [
+      {
+       "claim": "The baraita: their service initiates them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      },
+      {
+       "claim": "Not by anointing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכאן ואילך לא נמשחו כלים חדשים"
+       }
+      },
+      {
+       "claim": "Only they (Moses's) were consecrated by anointing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אותם במשיחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Moses's vessels: anointed. Every later vessel: put to use. The replacement High Priest: like a later vessel.",
+     "claims": [
+      {
+       "claim": "Moses's vessels: anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "Later vessels: their service initiates them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      },
+      {
+       "claim": "The replacement is like them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the replacement High Priest needs no separate initiation: his own service initiates him, as later vessels were initiated by their use.",
+     "claims": [
+      {
+       "claim": "His own service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Later vessels were initiated by use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      },
+      {
+       "claim": "No separate act is named; Rashi explains his service initiates him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "logical_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "logical_principle: lines 2-3 state a general rule about later vessels (their service initiates them) and apply it by analogy."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The answer on this amud is that his service itself initiates him, as the vessels made after Moses were initiated by their use.",
+     "claims": [
+      {
+       "claim": "The correction: his service itself initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Vessels after Moses initiated by use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The replacement High Priest must first undergo some separate initiation before he may begin the Yom Kippur service.",
+     "claims": [
+      {
+       "claim": "The false belief (a separate initiation) is what the amud's answer excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "עבודתו מחנכתו מי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says their use in the service initiated them ('their service initiates them'); only the vessels Moses made were consecrated by anointing.",
+     "claims": [
+      {
+       "claim": "The baraita: their service initiates them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      },
+      {
+       "claim": "Only Moses's vessels are said to be consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The vessels made after Moses were never consecrated, since they were not anointed.",
+     "claims": [
+      {
+       "claim": "The baraita says something happens from then on, not that nothing does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On 12a the Gemara asks how the replacement High Priest is initiated if the disqualification befell after the morning tamid; Abaye answers that he puts on the eight garments and turns [the offering] with a fork, and Rav Pappa's answer begins at the foot of 12a with the word 'his service'.",
+     "claims": [
+      {
+       "claim": "12a: the case of a disqualification after (the morning tamid)",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אירע בו פסול אחר"
+       }
+      },
+      {
+       "claim": "12a: how is he initiated after the morning tamid",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "תמיד של שחר במה מחנכין אותו"
+       }
+      },
+      {
+       "claim": "Abaye: puts on eight garments and turns with the tube/fork",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "אמר אביי לובש שמונה ומהפך בצינורא"
+       }
+      },
+      {
+       "claim": "Rav Pappa's answer begins at the foot of 12a",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "חייב מיתה ורב פפא אמר"
+       }
+      },
+      {
+       "claim": "...with the word 'his service'",
+       "previousAmudContext": true,
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "עבודתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The vessels of the Tabernacle that Moses made were anointed to consecrate them.",
+     "claims": [
+      {
+       "claim": "The page itself: Moses's vessels consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שעשה משה משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "Rashi's verse: and he anointed them and sanctified them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "וימשחם ויקדש אותם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "His own service initiates him; no separate initiation is mentioned.",
+     "claims": [
+      {
+       "claim": "His service initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      },
+      {
+       "claim": "Rashi names no separate act",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "עובדה מחנכתו לכהונה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to the answer on this amud, what initiates the replacement High Priest?",
+     "claims": [
+      {
+       "claim": "The answer on this amud is the one given at this line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "They were not consecrated by anointing like Moses's vessels; their use in the service initiated them.",
+     "claims": [
+      {
+       "claim": "Not anointed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מכאן ואילך לא נמשחו כלים חדשים"
+       }
+      },
+      {
+       "claim": "Moses's vessels were consecrated by anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "Later vessels were initiated by use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the baraita say about the vessels made after Moses?",
+     "claims": [
+      {
+       "claim": "The question is about the baraita on the vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מי לא תניא כל הכלים"
+       }
+      },
+      {
+       "claim": "and what is said of vessels from then on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מכאן ואילך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Moses anointing the vessels he made, beside a later vessel simply being used in the Temple service",
+     "claims": [
+      {
+       "claim": "Moses anointing his vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "משיחתן מקדשתן"
+       }
+      },
+      {
+       "claim": "A later vessel being used in service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "עבודתן מחנכתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "contrast: lines 2 and 3 set anointing (Moses's vessels) against initiation by use (later vessels)."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The replacement High Priest beginning the Yom Kippur service, the service itself serving as his initiation",
+     "claims": [
+      {
+       "claim": "The Yom Kippur service is valid only by a High Priest (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שאינה כשירה אלא בכהן"
+       }
+      },
+      {
+       "claim": "The service itself initiates him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "הכא נמי עבודתו מחנכתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "action: the element depicts the replacement performing the service on line 3, which is the initiating act."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-12b-s02",
+   "lineRange": {
+    "startVilnaLine": 4,
+    "endVilnaLine": 30
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read lines 4-30 and Rashi 5-54 against all fields; no stale error found other than none."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Dimi, Gemara, Ravin, Rav Nachman, Rabbi Dosa, Rabbi in steps 01-09 against the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The belt positions (Rabbi kilayim, R. Elazar linen) agree in steps, takeaway, quiz and whats."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway says the dispute is not decided; memoryAnchor and oneLine agree."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Rabbi's last word is an objection; the write-up does not claim a halakhic decision on the belt."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field mentions 12a conclusions beyond lines shown; no 13a content present."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim quoted from lines 4-30 or Rashi 5-54."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The three quiz items answered by lines 13-19, 9-13 and 29-30."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling is authored for this topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary sentences for lines 4-31 match the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learning.* read against Ravin's report and Rabbi's objection."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The three misconceptions are each corrected by lines 17-19, Rashi 24-27 and line 30."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is authored for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both elements match lines 14-19 and 20-28."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Source ref notes are exact words from lines 4, 6, 9, 11, 12, 13, 18, 19, 21, 22, 24, 26, 28, 29, 30."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Quotes are within lines 4-30; the last words of Rabbi Dosa stand on line 31 but are covered by Rashi 43."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi: a dispute about the common priest's belt",
+     "claims": [
+      {
+       "claim": "Rav Dimi's report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר"
+       }
+      },
+      {
+       "claim": "the dispute concerns the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבנטו של כהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "כי אתא רב דימי אמר אבנטו של כהן הדיוט",
+     "claims": [
+      {
+       "claim": "Exact words of line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר אבנטו של כהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi",
+     "claims": [
+      {
+       "claim": "Rav Dimi is the one who came and said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree about the common priest's belt: one says kilayim, one says fine linen. Rashi notes he did not say which of them holds which, and that the reading has no 'on Yom Kippur'.",
+     "claims": [
+      {
+       "claim": "The two disputants are named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רבי ורבי אלעזר ברבי שמעון"
+       }
+      },
+      {
+       "claim": "One says kilayim and one says linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "Rashi: Rav Dimi did not specify which of them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "לא פירש הי מינייהו דאמר של"
+       }
+      },
+      {
+       "claim": "Rashi: we do not read 'on Yom Kippur' in this text",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ולא גרסינן ביום"
+       }
+      },
+      {
+       "claim": "Rashi gives the reason, no Yom Kippur distinction for a common priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "הכפורים דהא בכהן הדיוט אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "tradition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "tradition: Rav Dimi relays a received report (the 'כי אתא' formula, 'when he came') of a dispute between two tannaim."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Attempt: Rabbi is the one who says kilayim",
+     "claims": [
+      {
+       "claim": "The Gemara's attempt that Rabbi is the one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      },
+      {
+       "claim": "Rabbi says kilayim, to be derived from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאמר של כלאים דתניא אין בין כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "תסתיים דרבי הוא",
+     "claims": [
+      {
+       "claim": "Exact words of line 6",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The Gemara's own suggestion in anonymous voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara suggests that Rabbi is the one who says kilayim, citing a baraita: the only difference between a High Priest and a common priest is the belt, says Rabbi; Rabbi Elazar son of Rabbi Shimon says not even the belt.",
+     "claims": [
+      {
+       "claim": "The Gemara suggests Rabbi is the one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      },
+      {
+       "claim": "...who says kilayim, citing a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאמר של כלאים דתניא אין בין כהן גדול"
+       }
+      },
+      {
+       "claim": "Rabbi: the only difference is the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכהן הדיוט אלא אבנט דברי רבי"
+       }
+      },
+      {
+       "claim": "R. Elazar son of R. Shimon: not even the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אומר אף לא אבנט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "proof: 'תסתיים' introduces a proposed proof from a baraita about who holds which view."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "When? Not the rest of the year, so Yom Kippur",
+     "claims": [
+      {
+       "claim": "The Gemara asks when",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אימת אי נימא"
+       }
+      },
+      {
+       "claim": "Not the rest of the year, so Yom Kippur is the conclusion offered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ביום הכפורים אמרי לא לעולם בשאר ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אימת אי נימא",
+     "claims": [
+      {
+       "claim": "Exact words of line 9",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אימת אי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "אלא לאו",
+     "claims": [
+      {
+       "claim": "Exact words of line 11 (ends 'rather is it not')",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "משמש בשמונה והדיוט בארבעה אלא לאו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Anonymous Gemara question 'when, if we say...'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אימת אי נימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "When does the baraita speak of? During the rest of the year there are many differences, since the High Priest serves in eight garments and the common priest in four. So it must speak of Yom Kippur (Rashi: the High Priest's belt is then linen, so a difference means the common priest's is kilayim).",
+     "claims": [
+      {
+       "claim": "When does the baraita speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אימת אי נימא"
+       }
+      },
+      {
+       "claim": "In the rest of the year there are many differences",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בשאר ימות השנה טובא איכא"
+       }
+      },
+      {
+       "claim": "High Priest eight garments, common priest four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "משמש בשמונה והדיוט בארבעה"
+       }
+      },
+      {
+       "claim": "Rather, is it not so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אלא לאו"
+       }
+      },
+      {
+       "claim": "...Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ביום הכפורים אמרי"
+       }
+      },
+      {
+       "claim": "Rashi: the High Priest's belt then is linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "הכפורים. דשל כהן גדול דבוץ"
+       }
+      },
+      {
+       "claim": "Rashi: so the difference means the common priest's is kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ואשמועינן דשל הדיוט דכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "question: 'אימת' (when?) asks in which situation the baraita speaks, and the 'אלא לאו' that follows only proposes an answer."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "No: the rest of the year, in the shared garments",
+     "claims": [
+      {
+       "claim": "No: actually the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "in the shared garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "השנה ובהנך דשוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אמרי לא לעולם בשאר ימות",
+     "claims": [
+      {
+       "claim": "Exact words of line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "'They say: no' is the Gemara's own anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "The proof is rejected: the baraita may speak of the rest of the year, and only of the garments both priests wear (Rashi: tunic, trousers, turban and belt). Rashi explains that on this reading the High Priest's belt is kilayim and the baraita teaches the common priest's is linen.",
+     "claims": [
+      {
+       "claim": "The proof is rejected, the rest of the year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "Only in those that are equal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "השנה ובהנך דשוין"
+       }
+      },
+      {
+       "claim": "Rashi: tunic and trousers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דהיינו כתונת ומכנסים"
+       }
+      },
+      {
+       "claim": "Rashi: and turban and belt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ומצנפת ואבנט אין ביניהם אלא"
+       }
+      },
+      {
+       "claim": "Rashi: the High Priest's belt is kilayim and it teaches...",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "דכהן גדול בשל כלאים ואשמעינן דשל"
+       }
+      },
+      {
+       "claim": "...the common priest's is linen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "הדיוט דבוץ ודקאמרת טובא איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "rejection: 'אמרי לא לעולם' (they say: no, actually) rejects the proposed Yom Kippur reading."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Ravin: Rabbi says kilayim, Rabbi Elazar son of Rabbi Shimon says linen",
+     "claims": [
+      {
+       "claim": "Ravin's report",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "כי אתא רבין אמר אבנטו"
+       }
+      },
+      {
+       "claim": "Rabbi kilayim, R. Elazar (linen, line 19)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "כי אתא רבין אמר",
+     "claims": [
+      {
+       "claim": "Exact words of line 13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "כי אתא רבין אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "אומר של כלאים ורבי אלעזר בר' שמעון",
+     "claims": [
+      {
+       "claim": "Exact words of line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Ravin",
+     "claims": [
+      {
+       "claim": "Ravin is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "כי אתא רבין אמר אבנטו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Ravin reports: the High Priest's belt on Yom Kippur is of fine linen and during the rest of the year of kilayim, according to all. The dispute is only about the common priest's belt, both during the year and on Yom Kippur: Rabbi says kilayim, Rabbi Elazar son of Rabbi Shimon says linen.",
+     "claims": [
+      {
+       "claim": "High Priest's belt on Yom Kippur: all agree (linen, line 15)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      },
+      {
+       "claim": "...of fine linen; the rest of the year all agree kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בוץ בשאר ימות השנה דברי הכל של כלאים"
+       }
+      },
+      {
+       "claim": "The dispute is only about the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      },
+      {
+       "claim": "both in the year and on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      },
+      {
+       "claim": "Rabbi kilayim, R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "...linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "tradition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "tradition: Ravin, like Rav Dimi, relays a report he brought (the 'כי אתא' formula) with the positions assigned."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak: we learned it too; Rabbi Yehuda's reading",
+     "claims": [
+      {
+       "claim": "We learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אמר רב נחמן בר יצחק אף אנן",
+     "claims": [
+      {
+       "claim": "Exact words of line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "להביא מצנפת ואבנט להרמת הדשן",
+     "claims": [
+      {
+       "claim": "Exact words of line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak",
+     "claims": [
+      {
+       "claim": "Rav Nachman bar Yitzchak speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "Rav Nachman bar Yitzchak says a baraita supports this (Rashi: that Rabbi is the one who says kilayim). On 'upon his flesh', the baraita asks what the extra 'he shall put on' teaches; Rabbi Yehuda says it includes the turban and the belt for the removal of the ashes.",
+     "claims": [
+      {
+       "claim": "Rav Nachman: we too learned (a baraita)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Rashi: 'we too have learned this'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אף אנן נמי תנינא"
+       }
+      },
+      {
+       "claim": "Rashi: Rabbi is the one who says kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא דאמר של כלאים"
+       }
+      },
+      {
+       "claim": "The baraita asks what 'shall put on' teaches on 'upon his flesh'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נמי תנינא על בשרו מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "Includes turban and belt for the removal of the ashes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+       }
+      },
+      {
+       "claim": "This is Rabbi Yehuda's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ר' יהודה רבי דוסא אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "support: Rav Nachman bar Yitzchak brings 'we too learned' a baraita to support the report."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa: the High Priest's Yom Kippur garments are fit for a common priest",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa: includes the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      },
+      {
+       "claim": "fit for a common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "גדול ביום הכפורים שהן כשרין לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "רבי דוסא אומר להביא בגדי כהן",
+     "claims": [
+      {
+       "claim": "Exact words of line 22",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa says 'he shall put on' includes the High Priest's Yom Kippur garments, which are fit for a common priest.",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa says it includes the High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      },
+      {
+       "claim": "Of Yom Kippur, fit for a common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "גדול ביום הכפורים שהן כשרין לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "position: lines 22-23 simply state Rabbi Dosa's own view of what the extra 'shall put on' includes."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi's two objections; 'he shall put on' includes worn garments",
+     "claims": [
+      {
+       "claim": "Rabbi's two objections",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "'He shall put on' includes worn garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "רבי אומר שתי תשובות בדבר",
+     "claims": [
+      {
+       "claim": "Exact words of line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "ועוד בגדים שנשתמשתה בהן",
+     "claims": [
+      {
+       "claim": "Exact words of line 26",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ועוד בגדים שנשתמשתה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "לרבות את השחקין",
+     "claims": [
+      {
+       "claim": "Exact words of line 28",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi",
+     "claims": [
+      {
+       "claim": "Rabbi speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi raises two objections: the High Priest's Yom Kippur belt is not the common priest's belt (Rashi: the first is linen, the common priest's is kilayim all year); and shall garments used for the severe sanctity serve the light sanctity? Rather, 'he shall put on' includes worn garments.",
+     "claims": [
+      {
+       "claim": "Two objections",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "First: the Yom Kippur High Priest's belt is not (the common priest's)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "של כ\"ג ביום הכיפורים לא זה הוא אבנטו של"
+       }
+      },
+      {
+       "claim": "...the common priest's belt; and further, garments used",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כהן הדיוט ועוד בגדים שנשתמשתה בהן"
+       }
+      },
+      {
+       "claim": "...for severe sanctity serve for light sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קדושה חמורה תשמש בהן קדושה קלה"
+       }
+      },
+      {
+       "claim": "Rather the word includes worn garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      },
+      {
+       "claim": "Rashi: the first is linen, the common priest's all year...",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "של בוץ ודכהן הדיוט כל הימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "refutation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "refutation: Rabbi answers Rabbi Dosa with two objections, 'שתי תשובות', that reject his reading."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa follows his own reasoning",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa follows his own reasoning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "ואזדא ר' דוסא לטעמיה",
+     "claims": [
+      {
+       "claim": "Exact words of line 29",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "מלמד שטעונין גניזה רבי דוסא אומר",
+     "claims": [
+      {
+       "claim": "Exact words of line 30",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה רבי דוסא אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "Anonymous Gemara observation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara notes that Rabbi Dosa is consistent: a baraita reads 'and he shall leave them there' as teaching that the garments require storing away (genizah); Rabbi Dosa says it means only that they are not to be used on another Yom Kippur.",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa follows his reasoning, a baraita on 'and leave them there'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה דתניא והניחם שם"
+       }
+      },
+      {
+       "claim": "The baraita: they require genizah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says (that he shall not...)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רבי דוסא אומר שלא"
+       }
+      },
+      {
+       "claim": "Rashi: not use them for another Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בהן ליום הכפורים אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "support: the baraita on 'and he shall leave them there' is brought to show Rabbi Dosa is consistent."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.12b.2",
+     "claims": [
+      {
+       "claim": "Yoma.12b.2 is the segment that begins on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.12b.8",
+     "claims": [
+      {
+       "claim": "Yoma.12b.8 is the segment that begins on line 22",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "intermediate: many named tannaim and amoraim and three layers of argument but each step follows from the last."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "In the baraita Rav Nachman bar Yitzchak cites, what does Rabbi's first objection to Rabbi Dosa imply about the common priest's belt?",
+     "claims": [
+      {
+       "claim": "The baraita is brought by Rav Nachman bar Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Rabbi's first objection to Rabbi Dosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "The Yom Kippur belt is not the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "של כ\"ג ביום הכיפורים לא זה הוא אבנטו של"
+       }
+      },
+      {
+       "claim": "Rashi: the common priest's belt is kilayim all year, hence the implication",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "של בוץ ודכהן הדיוט כל הימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree whether the common priest's belt is of kilayim or of linen; an attempted proof of who holds which is rejected; Ravin specifies that Rabbi says kilayim, and Rav Nachman bar Yitzchak cites a baraita in support.",
+     "claims": [
+      {
+       "claim": "Rav Dimi on the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "kilayim or linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "An attempted proof of who holds which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      },
+      {
+       "claim": "The proof is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "Ravin: Rabbi says kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "Rav Nachman cites a baraita in support",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The common priest's belt: kilayim or fine linen?",
+     "claims": [
+      {
+       "claim": "The common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "kilayim or fine linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree about the common priest's belt: one says it is of kilayim, the other of fine linen (Rashi: he did not say who holds which, and the words 'on Yom Kippur' are not part of the reading). The Gemara tries to show that Rabbi says kilayim from a baraita: Rabbi says the only difference between a High Priest and a common priest is the belt; Rabbi Elazar son of Rabbi Shimon says not even the belt. During the rest of the year there are many differences (eight garments against four), so the Gemara suggests the baraita speaks of Yom Kippur. It rejects this: the baraita may speak of the rest of the year and only of the four garments both priests wear. Ravin then reports: all agree the High Priest's belt is of fine linen on Yom Kippur and of kilayim the rest of the year; the dispute is only about the common priest's belt, both during the year and on Yom Kippur, Rabbi saying kilayim and Rabbi Elazar son of Rabbi Shimon linen. Rav Nachman bar Yitzchak says a baraita supports this. On the ash-removal verse, Rabbi Yehuda reads 'he shall put on' as including the turban and belt; Rabbi Dosa reads it as including the High Priest's Yom Kippur garments, which are fit for a common priest; Rabbi objects that the High Priest's Yom Kippur belt is not the common priest's belt, and that garments used for the severe sanctity should not serve the light sanctity, and reads the word as including worn garments. The Gemara adds that Rabbi Dosa follows his own reasoning: on 'and he shall leave them there' a baraita says the garments require storing away (genizah), while Rabbi Dosa says only that they are not to be used on another Yom Kippur.",
+     "claims": [
+      {
+       "claim": "Rav Dimi reports a dispute on the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "כי אתא רב דימי אמר אבנטו של כהן הדיוט"
+       }
+      },
+      {
+       "claim": "kilayim or linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "Rashi: he did not say who holds which",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "לא פירש הי מינייהו דאמר של"
+       }
+      },
+      {
+       "claim": "Rashi: 'on Yom Kippur' is not in the text",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ולא גרסינן ביום"
+       }
+      },
+      {
+       "claim": "Baraita: the only difference is the belt, Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "לכהן הדיוט אלא אבנט דברי רבי"
+       }
+      },
+      {
+       "claim": "R. Elazar: not even the belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אומר אף לא אבנט"
+       }
+      },
+      {
+       "claim": "Rest of the year, many differences",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בשאר ימות השנה טובא איכא"
+       }
+      },
+      {
+       "claim": "eight garments against four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "משמש בשמונה והדיוט בארבעה"
+       }
+      },
+      {
+       "claim": "The Gemara suggests Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אלא לאו"
+       }
+      },
+      {
+       "claim": "It rejects this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "the four garments both wear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "השנה ובהנך דשוין"
+       }
+      },
+      {
+       "claim": "Ravin: the High Priest's belt on Yom Kippur is of (butz) by all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      },
+      {
+       "claim": "rest of the year kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשאר ימות השנה דברי הכל של כלאים"
+       }
+      },
+      {
+       "claim": "dispute only about the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      },
+      {
+       "claim": "both periods",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      },
+      {
+       "claim": "Rabbi kilayim, R. Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "Rav Nachman: supported by a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "the 'upon his flesh' verse and the extra word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נמי תנינא על בשרו מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: turban and belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa: High Priest's garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      },
+      {
+       "claim": "Rabbi's objections",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "severe sanctity to light sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קדושה חמורה תשמש בהן קדושה קלה"
+       }
+      },
+      {
+       "claim": "worn garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa follows his reasoning on 'and he shall leave them there'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה דתניא והניחם שם"
+       }
+      },
+      {
+       "claim": "genizah versus 'not to be used'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה רבי דוסא אומר שלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The support for Ravin's report comes from Rabbi's own objection to Rabbi Dosa: 'the High Priest's Yom Kippur belt is not the common priest's belt'. Rashi reads it as linen against kilayim.",
+     "claims": [
+      {
+       "claim": "Rabbi's objection to Rabbi Dosa",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "רבי אומר שתי תשובות בדבר"
+       }
+      },
+      {
+       "claim": "The Yom Kippur belt is not the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "של כ\"ג ביום הכיפורים לא זה הוא אבנטו של"
+       }
+      },
+      {
+       "claim": "Rashi on that objection",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "של כהן גדול ביום הכפורים לא זהו"
+       }
+      },
+      {
+       "claim": "Rashi: linen against kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "של בוץ ודכהן הדיוט כל הימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Ravin's report names the positions: Rabbi says kilayim, Rabbi Elazar son of Rabbi Shimon says linen. Rav Nachman bar Yitzchak cites a baraita in support (Rashi: that Rabbi is the one who says kilayim). In it Rabbi objects to Rabbi Dosa that the High Priest's Yom Kippur belt is not the common priest's belt; Rashi explains that the first is linen and the common priest's is kilayim.",
+     "claims": [
+      {
+       "claim": "Ravin: Rabbi kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      },
+      {
+       "claim": "Rav Nachman cites a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Rashi: Rabbi is the one who says kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "הוא דאמר של כלאים"
+       }
+      },
+      {
+       "claim": "Rabbi to Rabbi Dosa: not the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "של כ\"ג ביום הכיפורים לא זה הוא אבנטו של"
+       }
+      },
+      {
+       "claim": "Rashi: the belt fit for the common priest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אבנטו הכשר להדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi reports the dispute without saying who holds which view, and the Gemara's attempt to settle it from the baraita about the only difference between the two priests is turned back, since that baraita can be read as speaking of the rest of the year.",
+     "claims": [
+      {
+       "claim": "Rav Dimi names two and does not match them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רבי ורבי אלעזר ברבי שמעון חד אמר של"
+       }
+      },
+      {
+       "claim": "The Gemara's attempt to settle it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תסתיים דרבי הוא"
+       }
+      },
+      {
+       "claim": "The attempt is turned back (rest of the year)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Is the common priest's belt made of kilayim (wool and linen) or of fine linen, and which tanna holds which view?",
+     "claims": [
+      {
+       "claim": "kilayim or linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כלאים וחד אמר של בוץ"
+       }
+      },
+      {
+       "claim": "which tanna holds which",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רבי ורבי אלעזר ברבי שמעון חד אמר של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to mix up the High Priest's two belts with the common priest's one belt. According to Ravin all agree about the High Priest (linen on Yom Kippur, kilayim the rest of the year); the dispute is only about the common priest, and it is the same all year round.",
+     "claims": [
+      {
+       "claim": "High Priest's belt on Yom Kippur: all agree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      },
+      {
+       "claim": "the rest of the year: all agree kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשאר ימות השנה דברי הכל של כלאים"
+       }
+      },
+      {
+       "claim": "dispute only about the common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      },
+      {
+       "claim": "same in both periods",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi: two names, two views, no match. Ravin: Rabbi says kilayim, Rabbi Elazar says linen. Rav Nachman bar Yitzchak: 'we learned it too.'",
+     "claims": [
+      {
+       "claim": "Rav Dimi: two names, two views, no match",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "רבי ורבי אלעזר ברבי שמעון חד אמר של"
+       }
+      },
+      {
+       "claim": "Ravin: Rabbi kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      },
+      {
+       "claim": "Rav Nachman: we learned it too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The dispute itself is not decided on this amud: Rabbi holds the common priest's belt is of kilayim, Rabbi Elazar son of Rabbi Shimon holds it is of linen, as Ravin reports and as Rav Nachman bar Yitzchak supports from a baraita.",
+     "claims": [
+      {
+       "claim": "Rabbi kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      },
+      {
+       "claim": "Rav Nachman supports from a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רב נחמן בר יצחק אף אנן"
+       }
+      },
+      {
+       "claim": "Rabbi's last word is an objection on garments and no decision between the tannaim is stated on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "open_question: the page reports positions but does not rule between Rabbi and Rabbi Elazar."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "According to Ravin the dispute about the common priest's belt applies both during the year and on Yom Kippur: Rabbi says kilayim, Rabbi Elazar son of Rabbi Shimon says linen.",
+     "claims": [
+      {
+       "claim": "Ravin: the dispute is both in the year and on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      },
+      {
+       "claim": "Rabbi kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "All agree the common priest's belt is linen on Yom Kippur, to match the High Priest's linen belt that day.",
+     "claims": [
+      {
+       "claim": "The stated belief (all agree on Yom Kippur) is what Ravin excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "בשאר ימות השנה בין ביום הכפורים שרבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi says there is no difference between them except that Rav Dimi did not specify who holds which view, and Ravin did.",
+     "claims": [
+      {
+       "claim": "Rashi: no difference except Rav Dimi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לרב דימי ליכא מידי אלא דרב דימי"
+       }
+      },
+      {
+       "claim": "did not specify which",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "לא פירש הי מינייהו דאמר של"
+       }
+      },
+      {
+       "claim": "Ravin specified",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ורבין פירש בהדיא רבי אומר של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Dimi and Ravin give opposite reports of the dispute.",
+     "claims": [
+      {
+       "claim": "Ravin gives his report after Rav Dimi, not opposite to it (Rashi 24)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "כי אתא רבין אמר אבנטו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The view that they require genizah is the baraita's first opinion. Rabbi Dosa says only that they are not to be used on another Yom Kippur, which fits his view that a common priest may use them.",
+     "claims": [
+      {
+       "claim": "The baraita: genizah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa says only that (they are not used)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רבי דוסא אומר שלא"
+       }
+      },
+      {
+       "claim": "Rashi: not use them for another Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בהן ליום הכפורים אחר"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa's view that a common priest may use them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "גדול ביום הכפורים שהן כשרין לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Dosa holds the High Priest's Yom Kippur garments must be stored away and never used again.",
+     "claims": [
+      {
+       "claim": "The misconception reverses what Rabbi Dosa says here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רבי דוסא אומר שלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The common priest serves in four garments and the High Priest in eight",
+     "claims": [
+      {
+       "claim": "The page states eight and four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "משמש בשמונה והדיוט בארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur the High Priest performs part of the service in linen garments",
+     "claims": [
+      {
+       "claim": "Rashi: the High Priest served in the Yom Kippur garments within",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ששימש בהן לפנים"
+       }
+      },
+      {
+       "claim": "The Yom Kippur belt is of linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "It is of kilayim; Rabbi Elazar son of Rabbi Shimon says it is of linen.",
+     "claims": [
+      {
+       "claim": "Rabbi kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אומר של כלאים ורבי אלעזר בר' שמעון"
+       }
+      },
+      {
+       "claim": "R. Elazar linen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אומר של בוץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Ravin, what does Rabbi hold about the common priest's belt?",
+     "claims": [
+      {
+       "claim": "The report is Ravin's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "כי אתא רבין אמר אבנטו"
+       }
+      },
+      {
+       "claim": "about the common priest's belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "During the rest of the year there are many differences (eight garments against four); the answer is that the baraita speaks only of the garments both priests wear.",
+     "claims": [
+      {
+       "claim": "many differences",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "בשאר ימות השנה טובא איכא"
+       }
+      },
+      {
+       "claim": "eight and four",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "משמש בשמונה והדיוט בארבעה"
+       }
+      },
+      {
+       "claim": "the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      },
+      {
+       "claim": "the garments both wear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "השנה ובהנך דשוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara first say the baraita ('the only difference is the belt') cannot speak of the rest of the year, and how is that answered?",
+     "claims": [
+      {
+       "claim": "The Gemara's first reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אימת אי נימא"
+       }
+      },
+      {
+       "claim": "how it is answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמרי לא לעולם בשאר ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Only that the garments are not to be used on another Yom Kippur, against the view that they require genizah.",
+     "claims": [
+      {
+       "claim": "Rabbi Dosa: only that (not used)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רבי דוסא אומר שלא"
+       }
+      },
+      {
+       "claim": "against the genizah view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "מלמד שטעונין גניזה"
+       }
+      },
+      {
+       "claim": "...another Yom Kippur (Rashi)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "בהן ליום הכפורים אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "What does Rabbi Dosa say 'and he shall leave them there' means?",
+     "claims": [
+      {
+       "claim": "'and he shall leave them there'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואזדא ר' דוסא לטעמיה דתניא והניחם שם"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa's reading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "רבי דוסא אומר שלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Three belts side by side: the High Priest's on Yom Kippur (fine linen), the High Priest's during the year (kilayim), and the common priest's (disputed)",
+     "claims": [
+      {
+       "claim": "High Priest's belt on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ביום הכפורים דברי הכל של"
+       }
+      },
+      {
+       "claim": "High Priest's belt in the year: kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "בשאר ימות השנה דברי הכל של כלאים"
+       }
+      },
+      {
+       "claim": "common priest's belt disputed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "לא נחלקו אלא באבנטו של כהן הדיוט בין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "contrast: the belts of High Priest (Yom Kippur and year) and common priest are set against each other on lines 14-18."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The verse 'he shall put on... upon his flesh' and the three readings of the extra 'he shall put on': Rabbi Yehuda (turban and belt), Rabbi Dosa (the Yom Kippur garments), Rabbi (worn garments)",
+     "claims": [
+      {
+       "claim": "the verse and the extra 'shall put on'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נמי תנינא על בשרו מה תלמוד לומר ילבש"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: turban and belt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+       }
+      },
+      {
+       "claim": "Rabbi Dosa: Yom Kippur garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רבי דוסא אומר להביא בגדי כהן"
+       }
+      },
+      {
+       "claim": "Rabbi: worn garments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מה תלמוד לומר ילבש לרבות את השחקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "text: the element is a verse with three readings of one word, lines 20-28."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-12b-s03",
+   "lineRange": {
+    "startVilnaLine": 31,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read lines 31-42 and Rashi 55-62 against all fields; no old reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rabbi Meir, Rabbi Yosei, Sages, Rabba bar bar Chana and Rabbi Yochanan checked against lines 33-41."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The Meir/Yosei views are consistent between steps, whats, quiz and misconceptions."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "takeaway.text and misconceptions[2] say the halakha is not stated, matching the last line."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The cut-off 'halakha' is not completed in any field; the takeaway type is open_question."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Fields say only that the sentence continues on the next amud and name no content from 13a."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "One field adds 'raised for a day' (recorded as S2); one adds 'before Yom Kippur' (S3); the rest are quoted."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items answered by lines 34-35 and 39-41."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No finalRuling is authored; none is stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary sentences for lines 31-42 match the Hebrew."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learning.* read against lines 31-42 and Rashi 56-57; memoryAnchor has the S2 above."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions each corrected by lines 33-34, Rashi 56, line 42."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related-sugya field is authored for this topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "All three elements match lines 33-40."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Source ref notes are exact words from lines 31, 34, 35, 39, 41 and 42."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All quotes in lines 31-42 and Rashi 55-62."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "The first returns; what of the second?",
+     "claims": [
+      {
+       "claim": "The first returns, the second...",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "...what of the second (Rabbi Yosei)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אירע בו פסול",
+     "claims": [
+      {
+       "claim": "Exact words of line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "שני אינו ראוי",
+     "claims": [
+      {
+       "claim": "Exact words of line 34",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita: Rabbi Meir / Rabbi Yosei",
+     "claims": [
+      {
+       "claim": "'תנו רבנן' introduces a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      },
+      {
+       "claim": "Rabbi Meir is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "If a disqualification befell the High Priest and another was appointed in his place, the first returns to his service. Rabbi Meir: all the commandments of the High Priesthood are upon the second. Rabbi Yosei: the second is fit neither as High Priest nor as common priest.",
+     "claims": [
+      {
+       "claim": "A disqualification befell him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      },
+      {
+       "claim": "another appointed; the first returns to his service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "Rabbi Meir: all commandments of the High Priesthood upon the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: the second is not fit...",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "...as High Priest or as common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לא לכ\"ג ולא לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "dispute: lines 33-35 set Rabbi Meir against Rabbi Yosei on the status of the second priest."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yosei's proof: Yosef ben Elem of Tzippori",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei's incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "Yosef ben Elem of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אמר ר' יוסי מעשה",
+     "claims": [
+      {
+       "claim": "Exact words of line 35",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "כ\"ג משום",
+     "claims": [
+      {
+       "claim": "Exact words of line 39",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כ\"ג משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yosei",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei recounts the incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yosei recounts that Yosef ben Elem of Tzippori was appointed in place of a High Priest who became disqualified, and the Sages said the first returns to his service and the second is fit neither as High Priest nor as common priest. The reasons are given: not as High Priest because of enmity, not as common priest because one raises in holiness and does not lower.",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei recounts an incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "Yosef ben Elem of Tzippori, a disqualification befell",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "appointed in his place; the Sages said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בכהן גדול ומינוהו תחתיו ואמרו חכמים"
+       }
+      },
+      {
+       "claim": "the first returns, the second not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ראשון חוזר לעבודתו שני אינו ראוי לא"
+       }
+      },
+      {
+       "claim": "neither as High Priest nor common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      },
+      {
+       "claim": "enmity; because one raises in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "מורידין אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "incident",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "incident: line 35 opens 'מעשה' (an incident) and lines 36-40 narrate it."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan on the halakha (cut off)",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan, via Rabba bar bar Chana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "on the halakha (cut off)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "אמר רבה בר בר חנה א\"ר יוחנן",
+     "claims": [
+      {
+       "claim": "Exact words of line 41",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "הלכה",
+     "claims": [
+      {
+       "claim": "The single word of line 42",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+     "claims": [
+      {
+       "claim": "Rabba bar bar Chana, in the name of Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rabba bar bar Chana begins a statement in the name of Rabbi Yochanan with the word 'halakha'; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "begins with the word 'halakha'; the amud ends here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      },
+      {
+       "claim": "The amud's last Rashi entry is the catchword of the next page",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         62,
+         62
+        ],
+        "quote": "כיון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "statement: lines 41-42 give only the introduction of an amora's statement in another's name."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.12b.11",
+     "claims": [
+      {
+       "claim": "Yoma.12b.11 is the segment that begins on line 31",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.12b.13",
+     "claims": [
+      {
+       "claim": "Yoma.12b.13 is the segment that begins on line 35",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "intermediate: a Tosefta dispute with a named incident and two short reasons."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why, according to Rabbi Yosei and the Sages in Yosef ben Elem's case, can the replacement serve neither as High Priest nor as common priest?",
+     "claims": [
+      {
+       "claim": "The Sages in the case: second not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ראשון חוזר לעבודתו שני אינו ראוי לא"
+       }
+      },
+      {
+       "claim": "neither High Priest nor common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      },
+      {
+       "claim": "the two reasons",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "Yosef ben Elem's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "A baraita: when the disqualified High Priest returns to his service, Rabbi Meir says all the commandments of the High Priesthood are upon the replacement, while Rabbi Yosei says he is fit neither as High Priest nor as common priest, citing the case of Yosef ben Elem of Tzippori.",
+     "claims": [
+      {
+       "claim": "The first returns to his service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "cites Yosef ben Elem of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "When the first High Priest returns: Rabbi Meir and Rabbi Yosei on the replacement",
+     "claims": [
+      {
+       "claim": "The first returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "Rabbi Meir on the replacement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei on the replacement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A baraita: if a disqualification befell the High Priest and another was appointed in his place, the first returns to his service. Rabbi Meir says all the commandments of the High Priesthood are upon the second (Rashi: he does not let his hair grow or rend his garments, does not become impure for relatives, is forbidden a widow, and serves in eight garments). Rabbi Yosei says the second is fit neither as High Priest nor as common priest. Rabbi Yosei supports his view with an incident: Yosef ben Elem of Tzippori was appointed in place of a High Priest who became disqualified, and the Sages said the first returns to his service and the second is fit for neither office. The reasons are then given: not as High Priest because of enmity, not as common priest because one raises in holiness and does not lower. At the foot of the amud Rabba bar bar Chana begins a statement in the name of Rabbi Yochanan with the word 'halakha'; the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "A baraita: a disqualification befell the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      },
+      {
+       "claim": "another appointed, the first returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו ראשון חוזר לעבודתו שני"
+       }
+      },
+      {
+       "claim": "Rabbi Meir: all commandments upon the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rashi: hair, rending, impurity for relatives",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "לא פורע ולא פורם ואינו מטמא לקרובים"
+       }
+      },
+      {
+       "claim": "Rashi: a widow, eight garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "ומוזהר על האלמנה ומשמש בשמונה בגדים"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "He supports his view with an incident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "Yosef ben Elem of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "The Sages said first returns, second not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ראשון חוזר לעבודתו שני אינו ראוי לא"
+       }
+      },
+      {
+       "claim": "The reasons: enmity; raises in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "Rabba bar bar Chana in Rabbi Yochanan's name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "with the word 'halakha', cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Under Rabbi Yosei the replacement is blocked from both sides at once: enmity keeps him from serving as High Priest, and 'one does not lower in holiness' keeps him from serving as a common priest.",
+     "claims": [
+      {
+       "claim": "neither office",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      },
+      {
+       "claim": "enmity above; do not lower below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir places all the commandments of the High Priesthood on the replacement (Rashi includes that he serves in eight garments). Rabbi Yosei says he is fit for neither office, and supports this with the case of Yosef ben Elem, where the reasons given are enmity (against serving as High Priest) and 'one raises in holiness and does not lower' (against serving as common priest).",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: all the commandments of the High Priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rashi: includes serving in eight garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "ומוזהר על האלמנה ומשמש בשמונה בגדים"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "supported by a case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "reasons given: enmity, raising in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The replacement cannot simply go on as a second High Priest beside the first, yet having served as High Priest he cannot simply return to being a common priest.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir keeps the High Priesthood's commandments on him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "only Rabbi Yosei says he is fit for neither",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: states as a general 'cannot' what Rabbi Yosei and the Sages say; Rabbi Meir's view on whether he serves is not stated on the page."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When the disqualified High Priest returns to his service, what is the status of the priest who was appointed in his place?",
+     "claims": [
+      {
+       "claim": "When a disqualification befell the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "ת\"ר אירע בו פסול"
+       }
+      },
+      {
+       "claim": "the first returns; status of the one appointed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו ראשון חוזר לעבודתו שני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may assume the replacement simply goes back to being a common priest. Neither view on this amud says so: Rabbi Meir keeps the High Priesthood's commandments on him, and Rabbi Yosei rules out the common priesthood because one does not lower in holiness.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: High Priesthood commandments on him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ראשון חוזר לעבודתו שני אינו ראוי לא"
+       }
+      },
+      {
+       "claim": "not lowered in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Yosef ben Elem of Tzippori: raised for a day, then fit for neither office.",
+     "claims": [
+      {
+       "claim": "Page shows the appointment and nothing about a day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "appointed in his stead, no duration",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בכהן גדול ומינוהו תחתיו ואמרו חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: 'raised for a day' adds a detail the Hebrew does not give; the page says only that he was appointed in the High Priest's place, with no duration."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud Rabbi Meir and Rabbi Yosei disagree about the replacement once the first High Priest returns; Rabbi Yosei supports his view with the case of Yosef ben Elem. Rabbi Yochanan's statement about the halakha begins at the foot of the amud and is cut off.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "supported by the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר ר' יוסי מעשה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "begins at the foot and is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "open_question: the page states two views and an incident and does not decide between them."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Neither view on this amud says so. Rabbi Meir keeps all the commandments of the High Priesthood upon him; Rabbi Yosei says he is not fit as a common priest, because one raises in holiness and does not lower.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir keeps the High Priesthood's commandments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei: not fit as a common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      },
+      {
+       "claim": "because one raises in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Once the first High Priest returns, the replacement simply goes back to being a common priest.",
+     "claims": [
+      {
+       "claim": "The stated belief is what Rabbi Yosei excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir says all the commandments of the High Priesthood are upon him; Rashi counts among them that he serves in eight garments, besides the restrictions on hair, rending garments, impurity for relatives and a widow.",
+     "claims": [
+      {
+       "claim": "Rabbi Meir: all the commandments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rashi: hair, rending, relatives",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "לא פורע ולא פורם ואינו מטמא לקרובים"
+       }
+      },
+      {
+       "claim": "Rashi: widow and eight garments",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "ומוזהר על האלמנה ומשמש בשמונה בגדים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir holds only that the replacement keeps the High Priest's personal restrictions.",
+     "claims": [
+      {
+       "claim": "The page says 'all' commandments, not only the personal restrictions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "Rabba bar bar Chana's statement in Rabbi Yochanan's name breaks off after the word 'halakha' at the foot of the amud; this amud does not show whose view it follows.",
+     "claims": [
+      {
+       "claim": "Rabba bar bar Chana begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמר רבה בר בר חנה א\"ר יוחנן"
+       }
+      },
+      {
+       "claim": "breaks off after 'halakha'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The amud ends by deciding the halakha between Rabbi Meir and Rabbi Yosei.",
+     "claims": [
+      {
+       "claim": "The amud ends on this single word, no ruling is stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "הלכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "A High Priest who became disqualified before Yom Kippur could be replaced by another priest",
+     "claims": [
+      {
+       "claim": "The appointment is stated without a date",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומינו אחר תחתיו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: 'before Yom Kippur' is not in the baraita (line 31-32 speak of a disqualification and an appointment with no date)."
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The High Priest has restrictions a common priest does not have, such as on marrying a widow and on becoming impure for relatives",
+     "claims": [
+      {
+       "claim": "Rashi: no impurity for relatives, warned regarding a widow",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "ואינו מטמא לקרובים ומוזהר על האלמנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He is fit neither as High Priest nor as common priest.",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei: the second is not fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "שני אינו ראוי"
+       }
+      },
+      {
+       "claim": "neither High Priest nor common priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "לא לכ\"ג ולא לכהן הדיוט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Yosei, what is the replacement's status once the first High Priest returns?",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei's status of the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Not as High Priest because of enmity; not as common priest because one raises in holiness and does not lower.",
+     "claims": [
+      {
+       "claim": "Not as High Priest, because...",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "כ\"ג משום"
+       }
+      },
+      {
+       "claim": "enmity; common priest: one raises and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "...lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "מורידין אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What two reasons are given in the case of Yosef ben Elem for why the second may serve in neither office?",
+     "claims": [
+      {
+       "claim": "The Yosef ben Elem case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "the second serves in neither office",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Rabbi Meir's replacement (all commandments of the High Priesthood upon him) beside Rabbi Yosei's replacement (fit for neither office)",
+     "claims": [
+      {
+       "claim": "Rabbi Meir's replacement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yosei's replacement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "contrast: Rabbi Meir's replacement (line 33) and Rabbi Yosei's (line 34) are set side by side."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Yosef ben Elem of Tzippori, appointed in place of a disqualified High Priest",
+     "claims": [
+      {
+       "claim": "Yosef ben Elem of Tzippori",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ביוסף בן אלם בציפורי שאירע בו פסול"
+       }
+      },
+      {
+       "claim": "appointed in place of the High Priest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בכהן גדול ומינוהו תחתיו ואמרו חכמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "people",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "people: the element depicts a named person, Yosef ben Elem of Tzippori, line 36."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The replacement blocked above (enmity if he serves as High Priest) and below (one does not lower in holiness)",
+     "claims": [
+      {
+       "claim": "Blocked by enmity and by not lowering in holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "איבה כהן הדיוט משום מעלין בקודש ולא"
+       }
+      },
+      {
+       "claim": "above and below",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "לכהן גדול ולא לכהן הדיוט כ\"ג משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "relationship",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "relationship: the two reasons on lines 39-40 close the replacement in between the two offices."
+    }
+   ]
+  }
+ ]
+}

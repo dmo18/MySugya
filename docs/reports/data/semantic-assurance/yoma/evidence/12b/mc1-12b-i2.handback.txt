@@ -1,0 +1,7 @@
+I ruled on all 74 findings in /tmp/adj2/12b/rulings.json, which parses as valid JSON. There were no ledger defects, so ledgerRulings is empty.
+
+One finding is CONFIRMED. mc1-12b-d2 F6 is the source link on Rav Dimi's step (sugyot[1].argumentFlow[1].sourceRefs[0].lineId = yoma-012b-l06, line 6). The clean packet has this link. Vilna line 6 does hold the end of Rav Dimi's words, but those words belong to segment l04, and l06 begins later on that line. That is the shared-line case in the standard's P2, so I ruled S3, not the reviewer's S2.
+
+Every other finding is PLANTED. In each case I read the whole clean field and found it correct, so the finding describes only the change planted in the reviewer's copy. That includes the Rashi "valid only through a High Priest" in rashi[1], the exchanged Rashi English entries, the speaker and name fields, the empty finalRuling, and the absence of any Rambam or later-practice sentence.
+
+mc1-12b-i2: PLANTED=73 CONFIRMED=1 REJECTED=0 SPILLOVER=0

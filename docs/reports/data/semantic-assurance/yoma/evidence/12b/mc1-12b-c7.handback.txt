@@ -1,0 +1,32 @@
+mc1-12b-c7
+
+I found 11 problems on Yoma 12b: 7 S1, 3 S2 and 1 S3. The findings file is at /tmp/rev/mc1-12b-c7/findings.json, and `python3 reviewer_selfcheck.py packet.json findings.json` reports "OK: form checks pass".
+
+**S1, write-up (4)**
+- **F1, two sages swapped in topic 2 (sugyot[1]).** Rav Dimi and Rav Nachman bar Yitzchak are exchanged throughout the topic. On the page, Rav Dimi reports the dispute (line 4) and Rav Nachman bar Yitzchak cites the supporting baraita (line 19). The swap appears in oneLine, whats, hint, coreTension, coreMove, takeaway, memoryAnchor, steps 1 and 6 (label, speaker, text) and misconception 2. The page summary has the names right.
+- **F2, wrong speaker.** sugyot[1].argumentFlow[1].speaker is "Rav Dimi", but the attempted proof "תסתיים" on line 6 is the anonymous Gemara.
+- **F4, wrong number.** sugyot[0].prerequisiteKnowledge[0] says Abaye has the replacement put on "nine garments". The 12a context line reads "לובש שמונה", which is eight. This finding is marked doubt. Its Hebrew field cites this amud's line 1 only to pass the form check, because the words that contradict it are on 12a.
+- **F6, pure for impure.** sugyot[2].display.whats says "does not become pure for relatives". Rashi 56 says "ואינו מטמא לקרובים": he does not become impure for relatives.
+
+**S1, Rashi helper English (3)**
+- **F8.** rashi[1].en says "invalid only through", but the Hebrew "שאינה כשירה אלא" means "valid only with".
+- **F9.** The English of rashi[17] and rashi[55] is swapped.
+- **F10.** The English of rashi[38] and rashi[51] is swapped.
+
+**S2, write-up (3)**
+- **F3, added later practice.** sugyot[0] takeaway adds "The Rambam rules in accordance with this view." Nothing on the page says this.
+- **F5, wrong layer.** sugyot[2].display.oneLine calls the teaching "A Mishnah". Line 31 introduces it with ת"ר, so it is a baraita.
+- **F7, bottom line filled in (P3).** sugyot[2].finalRuling states a halacha. The dispute is undecided on this amud, Rabbi Yochanan's statement is cut off after "הלכה", and the topic's own takeaway is open_question, so the field should be empty.
+
+**S3, Rashi placement (1)**
+- **F11, marked doubt.** Rashi 57 to 61 explain words of 13a but are shown under line 41. There is no line on this amud they could go under, so this may just be how page-end Rashi is placed.
+
+Line ranges and source links checked clean. I filed nothing on the segment English, which is the owner's layer, and it agreed with the Hebrew.
+
+**Not checked**
+- Whether the relatedSugyot ids (12a, 7b, 13a) point to the right topics. The packet does not contain those pages.
+- The Hebrew letters against a printed Vilna page.
+
+Counts: 150 write-up fields, 62 Rashi lines, 15 segments.
+
+mc1-12b-c7: S1=7 S2=3 S3=1

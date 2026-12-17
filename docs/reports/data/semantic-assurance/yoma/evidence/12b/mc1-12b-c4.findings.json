@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-12b-c4",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: Rav Pappa's answer, his service initiates him, proof from vessels after Moses. 4-6: Rav Dimi reports Rabbi and R. Elazar b. R. Shimon dispute on common priest's belt. 6-12: Gemara tries a proof from the baraita (only difference is the belt), suggests Yom Kippur, rejected (rest of year, shared garments). 13-19: Ravin specifies. 19-28: Rav Nachman bar Yitzchak cites baraita on 'upon his flesh': R. Yehuda turban and belt, R. Dosa High Priest's YK garments, Rabbi two objections, worn garments. 29-31: R. Dosa follows his reasoning on genizah. 31-41: baraita on replacement High Priest: R. Meir, R. Yosei, incident of Yosef ben Elem, reasons enmity and one elevates; 41-42 Rabba bar bar Hana in R. Yohanan's name 'halakha', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   },
+   "problem": "The first report of the dispute (line 4) is by Rav Dimi, not Rav Nachman bar Yitzchak. The summary itself says Rav Dimi.",
+   "fix": "Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree about the common priest's belt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   },
+   "problem": "Same exchange of names: Rav Dimi made the first report.",
+   "fix": "Rav Dimi reports"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   },
+   "problem": "Speaker of step-01 is Rav Dimi (line 4).",
+   "fix": "Rav Dimi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן בר יצחק אף אנן"
+   },
+   "problem": "The baraita support (line 19) is cited by Rav Nachman bar Yitzchak, not Rav Dimi.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi cites a baraita in support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן בר יצחק אף אנן"
+   },
+   "problem": "Rav Nachman bar Yitzchak, not Rav Dimi, cites the supporting baraita.",
+   "fix": "Rav Nachman bar Yitzchak cites a baraita in support"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi says a baraita supports this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן בר יצחק אף אנן"
+   },
+   "problem": "Same exchange: the supporting baraita is from Rav Nachman bar Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak says a baraita supports this"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rav Dimi supports from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן בר יצחק אף אנן"
+   },
+   "problem": "Support from a baraita is Rav Nachman bar Yitzchak's.",
+   "fix": "as Rav Nachman bar Yitzchak supports from a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "except that Rav Nachman bar Yitzchak did not specify",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אלא דרב דימי"
+   },
+   "problem": "Rashi (entry 24) says Rav Dimi did not specify who holds which.",
+   "fix": "except that Rav Dimi did not specify who holds which view"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of Hebrew",
+   "quote": "his service is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "עבודתו כשירה"
+   },
+   "problem": "Rashi says if he served in eight garments his service is valid (כשירה); the English says invalid.",
+   "fix": "his service is valid"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[23].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "'when Ravin came, etc' - between Ravin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אילימא בשאר ימות השנה"
+   },
+   "problem": "English of entries 10 and 23 are exchanged: entry 10 (Hebrew about the rest of the year, kohen gadol serves in kilayim) shows English 'the belt. when Ravin came'; entry 23 (Hebrew 'Ravin') shows 'if we say during the rest of the year'.",
+   "fix": "Swap the two English lines back"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[58].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "'in those that are equal' - in those garments that both",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דהא כה\"ג הוא אלא דאמרו רבנן"
+   },
+   "problem": "English of entries 20 and 58 are exchanged: entry 58 (about the second priest being a valid High Priest) shows 'in those that are equal'; entry 20 (בהנך דשוין) shows the text about the second returning.",
+   "fix": "Swap the two English lines back"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עבודתו מחנכתו"
+   },
+   "problem": "No ruling is stated in these lines; the topic is analytical, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רבי אומר שתי"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "A Mishnah: when the disqualified High Priest returns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ת\"ר אירע בו פסול"
+   },
+   "problem": "The passage is a baraita (תנו רבנן, introduced by the Gemara), not a Mishnah; the topic's own 'whats' says baraita.",
+   "fix": "A baraita"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "איבה כהן הדיוט משום מעלין"
+   },
+   "problem": "Only two reasons are given (enmity; one elevates and does not downgrade), and the answer lists two.",
+   "fix": "What two reasons are given"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (Rashi)",
+   "quote": "is permitted a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ומוזהר על האלמנה"
+   },
+   "problem": "Rashi says the second is warned against (forbidden) a widow, not permitted.",
+   "fix": "is forbidden a widow"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English and layout flagged for owner only, read but not judged"
+ ]
+}

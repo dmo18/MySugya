@@ -1,0 +1,17 @@
+I read the Hebrew first, then checked Rashi Hebrew against its English for all 62 lines. I also checked every field of the 3 topics, the summary, the glossary, every argumentFlow speaker, the source line refs and line ranges, and the 14 segments. reviewer_selfcheck.py passes: "OK: form checks pass". Findings are in /tmp/rev/mc1-12b-c2/findings.json.
+
+Findings:
+- S1: Rashi English swapped between entries 6 and 9, and between 16 and 48.
+- S1: Rashi 1 English reverses "valid only through a High Priest" to "invalid only".
+- S1: the s01 prerequisite says Abaye wears "nine garments"; the previous amud says eight.
+- S1: the s03 step-01 speaker is Rabba bar bar Chana, but the baraita on those lines is "ת"ר".
+- S1 (doubtful): the s03 prerequisite says "becoming pure for relatives"; it should be impure.
+- S2: "This became the accepted practice in later generations" in s02 whats.
+- S2: "The Rambam rules in accordance with this view" in the s02 takeaway.
+- S2: s02 finalRuling is filled although the dispute is undecided.
+- S3: s02 step-04 puts the belt materials in the Gemara's mouth, but they come from Rashi.
+- S3: s03 memoryAnchor says "raised for a day", which is not on the page.
+
+Not checked: relatedSugyot targets on other amudim, and the placement of Rashi 59-61 under l35.
+
+mc1-12b-c2: S1=5 S2=3 S3=2
