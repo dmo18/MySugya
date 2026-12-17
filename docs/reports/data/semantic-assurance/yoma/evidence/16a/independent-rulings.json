@@ -1,0 +1,290 @@
+{
+ "module": "yoma",
+ "daf": "16a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-16a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a80f69fbdf0227561",
+   "rulings": {
+    "mc1-16a-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text of sugyot[0].argumentFlow[0].speaker is Rav Huna, matching אמר רב הונא מאן תנא; the finding describes only the planted change, not in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is Gemara, matching ה\"נ מסתברא דר\"א בן יעקב היא; the finding describes only the planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean resolution says Rav Adda bar Ahava rejects this as decisive proof, matching רב אדא בר אהבה אמר הא מני רבי יהודה היא; the 'accepts' wording is only in the planted copy."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "No Rambam sentence exists in the clean display.whats or learning.ahaMoment of sugyot[1] (checked the whole packet); fields end with המזבח ממוצע ועומד באמצע עזרה consistent text. Planted change only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 13 reads 'it follows that the first clause is also Rabbi Eliezer ben Yaakov's' for מכלל דרישא ר\"א בן יעקב and Rashi 16 reads 'the walls, etc.' for הכתלים וכו'; English is correctly placed, the exchange is only the planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 15 translates דמדות ר\"א קאמר לה and clean Rashi 34 translates היתה הכותל גבוה אע\"פ שהשערים; each English fits its own line, the exchange is the planted change only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 23 reads 'at the foot of the Temple Mount, through which one enters the rampart' for לרגלי הר הבית שבו נכנסין לחיל and Rashi 33 quotes 'toward the front of the Tent of Meeting' for אל נוכח פני אהל מועד; no exchange in the clean text."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Step 7 (sugyot[1].argumentFlow[6]) credits Rav Adda bar Ahava with 'Rabbi Yehuda holds ... thirty-two cubits', but the measure stands in the baraita introduced by דתניא רבי יהודה אומר; reviewer flags doubt and the page cannot clearly decide, so confirmed at S2 (P8/wrong layer credited) and not cleared on doubt."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Step links name segment l01 (Rav Huna stands on line 5: אמר רב הונא מאן תנא) and l32 (Rav Adda bar Ahava and the baraita on 33: רב אדא בר אהבה אמר ... דתניא); right segment, first line given, so P2 S3."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Step 6 (argumentFlow[5]) is labelled Rav Adda bar Ahava challenges the proof, from רב אדא בר אהבה אמר הא מני, yet typed elaboration; a loosely fitting type is P4 S3."
+     }
+    },
+    "mc1-16a-d2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text has thirty-two cubits in every cited field, matching ושלשים ושתים אמות היו לו; no 'thirty-three' appears anywhere in the clean packet. Planted change only."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean hint reads 'Which two explanations are offered', matching the two views הא מני רבי יהודה היא and R. Eliezer ben Yaakov; 'three' is only in the planted copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[4].speaker is Gemara, matching אי אמרת בשלמא רבי אליעזר בן יעקב היא; the Rav Adda speaker is only the planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 18 reads 'throughout all the structures of the Temple Mount, they were' for בכל בניני הר הבית היו; own line's English, exchange is planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 39 reads 'be able to see the entrance of the Sanctuary' for היה יכול לראות את פתח ההיכל; correct in the clean text."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 31 reads 'within it, the entrance of the Sanctuary, when he' for שלפנים הימנו פתחו של היכל; correct in the clean text."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 60 reads 'the floor of the Courtyard of Israel rose thirteen and a half cubits ... altar nine' for קודם שהגיע למזבח והמזבח גובהו תשע; correct in the clean text."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 41 reads 'higher, until the floor level of the Sanctuary's entrance' for ועולה עד שקרקע פתח ההיכל; correct in the clean text."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 59 reads 'it is Rabbi Yehuda's view, who says the altar stood in the middle' for ר' יהודה היא דאמר המזבח עומד; correct in the clean text."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "No Rambam sentence is in the clean sugyot[0].display.whats; it ends with the House of Oils line matching אבא שאול אומר בה היו נותנין יין ושמן. Planted change only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway.text of sugyot[0] has no rule about a doubt treated stringently; it speaks of identifying the tannaitic view, matching אמר רב הונא מאן תנא מדות. Planted change only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[0].text says Middot reflects his 'individual view', not a communal view, matching אמר רב הונא מאן תנא מדות ר\"א בן יעקב היא; 'communal view' is only in the planted copy."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean prerequisiteKnowledge[0] reads 'The Mishnah in Middot lists several Temple chambers', not baraita, and the source says דתנן עזרת נשים; planted change only."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean glossary text 'The low barrier' adds 'low', which is not on the page; Rashi 48 says only והיא מחיצה העשויה נקבים נקבים (a lattice partition). Minor added detail, S3."
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Topic 1 is analytical and its finalRuling 'identifies R. Eliezer ben Yaakov as the author' plus 'resolving the contradiction' is not a halachic ruling; P3 says it should be empty. Source only has אמר רב הונא מאן תנא מדות ר\"א בן יעקב היא. Logged at the reviewer's S3."
+     },
+     "F17": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean coreMove says Rav Huna identifies the author 'using a second Middot mishna' where he admits שכחתי מה היתה משמשת, but the proof from this mishna is the Gemara's (דתנן ... אמר ר\"א בן יעקב שכחתי, and step 2 speaker is Gemara). Under P5 an inference put in a named speaker's mouth is S2, so raised from S3."
+     },
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Tag beit-hamoked in sugyot[0].topicTags: Beit HaMoked is not on this page (no מוקד in the Hebrew or Rashi; it appears on 15b). Loose tag, P4 S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-16a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a39da7f8807cdf4be",
+   "rulings": {
+    "mc1-16a-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The sentence about a doubt treated stringently is not in the clean sugyot[0].display.whats, which ends 'ואבא שאול אומר בה היו נותנין יין ושמן' as wine and oil; only the planted change had it."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.takeaway.text ends 'the page ends before the matter is closed' and has no rule about doubts; the quoted sentence is only the planted text on 'הא מני רבי יהודה היא'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is the empty string, correct for an identification of the tanna ('מאן תנא מדות ר\"א בן יעקב היא'); the quoted halacha sentence is not on the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].argumentFlow[0].speaker is 'Mishnah (Middot)', right for 'דרומית מזרחית היא לשכה שהיו עושין בה לחם הפנים'; 'baraita (Middot)' was the planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].argumentFlow[3].speaker is 'R. Eliezer ben Yaakov (in the mishna)', correct for 'אמר ר\"א בן יעקב שכחתי מה היתה משמשת'; 'Rav Huna' was only the planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[7].speaker is 'Rav Adda bar Ahava', correct for 'רב אדא בר אהבה אמר הא מני'; 'Baraita (Rabbi Yehuda)' appears in the clean page only at step 9 (index 8), rightly."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean packet rashi n=12 'מבערב: אמר ר\"א בן יעקב שכחתי' has English 'the evening before. Rabbi Eliezer ben Yaakov said, I have forgotten' and n=49 'אותה בדפי עץ ארוכים וקצרים' has the soreg boards English; no exchange, it was planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean packet rashi n=16 'הכתלים וכו' ולא מצית מוקמת' has English 'the walls, etc.' - and you cannot establish it', and n=23 'לרגלי הר הבית שבו נכנסין לחיל' has the rampart English; the exchange is not on the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "In the clean packet rashi n=41 'ועולה עד שקרקע פתח ההיכל' has English 'higher, until the floor level of the Sanctuary's entrance' and n=48 'ההר לרבנן: לפנים ממנו סורג' has the soreg English; no exchange on the clean page."
+     }
+    },
+    "mc1-16a-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=4 'דסתמיה דמתניתין דמדות קיימי כוותיה: היתה אורך' has English 'since the unattributed mishna of Middot follows his opinion. It was in length', and n=56 'דכותל מזרחי נמוך' has the low-wall English; the swap was only planted."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=7 'ונתן על האש אשר' has English 'as it is written (Numbers 6): and he shall put it on the fire', and n=18 'שהיו שם. בכל בניני הר הבית' has the structures English; no exchange on the clean page."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=26 'הגדולה: שכהן השורף את הפרה' has English 'great Courtyard. That the priest who burns the heifer', and n=53 'מעלות. הרי שגבה קרקע היכל' has the nineteen and a half cubits English; the swap is not in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[6].speaker is 'Gemara', correct for 'אלא לאו שמע מינה רבי אליעזר בן יעקב היא'; 'Rav Adda bar Ahava' was only the planted speaker."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].argumentFlow[8].speaker is 'Baraita (Rabbi Yehuda)', correct for 'דתניא רבי יהודה אומר'; 'Gemara, citing mishnayot' is not in the clean page."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.coreMove reads 'Rashi explains that it follows that the earlier clauses are his statement too', crediting Rashi (n=13 'מכלל דרישא ר\"א בן יעקב'), not the Gemara; the finding describes only the planted wording."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text has no Rambam sentence; it ends with 'the first clause is his statement too' on 'אמר ר\"א בן יעקב שכחתי'; the quoted sentence was planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.takeaway.text has no Rambam sentence and ends 'the page ends before the matter is closed' on 'רב אדא בר אהבה אמר הא מני'; the quoted sentence is not on the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty, which P3 requires for an identification of the tanna ('אמר ר\"א בן יעקב שכחתי'); the 'halacha follows' text is not on the clean page."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].learning.resolution says Rav Huna's identification 'is not challenged on this amud', yet 'רב אדא בר אהבה אמר הא מני רבי יהודה היא' contests the support for it, so the wording sits loosely (P1 style S3); doubt resolves to confirmed at the reviewer's S3."
+     }
+    },
+    "mc1-16a-l1": {
+     "yoma-16a-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Summary says the mishna was 'begun on the previous amud' on the Hall of the Hearth chambers; line 1 'דרומית מזרחית היא לשכה שהיו עושין בה לחם הפנים' names no hall, the hall and start rest on 15b lines 26-27 'ארבע לשכות היו לבית המוקד'. Background only, not a false claim, so S3."
+     },
+     "yoma-16a-s01|argumentFlow[step-01].label": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Label names 'the Hall of the Hearth' but line 1 'דרומית מזרחית היא לשכה שהיו עושין' does not (only Sefaria's added English does; 15b gives 'בית המוקד'). Naming the hall is correct and harmless, so S3."
+     },
+     "yoma-16a-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "First sentence ties lines 1 to 5 to the Hall of the Hearth list begun on 15b ('ארבע לשכות היו לבית המוקד'); the Hebrew of line 1 shows only the chambers. Same background wording as the summary, S3."
+     },
+     "yoma-16a-s01|visualizableElements[0].item": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Item calls lines 1 to 5 'chambers of the Hall of the Hearth', a name the Hebrew 'דרומית מזרחית היא לשכה שהיו עושין בה לחם הפנים' lacks (15b has it); the courtyard chambers on lines 6 to 20 are right. Image-prompt wording only, S3."
+     },
+     "yoma-16a-s02|argumentFlow[step-05].sourceRefs[0].note": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Link names lineId l30 with vilnaLine 30, but 'היינו דאיכסי ליה פיתחא' stands on line 31, the last line of segment l30 shared with l31; P2 rules the segment's first line instead of the words' line as S3."
+     },
+     "yoma-16a-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Item credits Rav Huna, whose words 'אמר רב הונא מאן תנא מדות' are on line 5, outside this topic's range 20-35; line 20 'ה\"נ מסתברא דר\"א בן יעקב היא' shows only that the claim exists. It is labeled background on the same amud, so S3 not S2."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,5294 @@
+{
+ "module": "yoma",
+ "daf": "16a",
+ "candidateFingerprint": "d00c450356a1b387b09b12fc2207abd5c46b99f86520b5b7b92a85326e981a41",
+ "topics": [
+  {
+   "sugyaId": "yoma-16a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "15b",
+    "startVilnaLine": 21,
+    "endVilnaLine": 31,
+    "justification": "Lines 1 to 5 of this amud finish the Middot list of chambers begun in lines 26 to 31 of 15b; the topic uses 15b lines 21 to 31 only as background in one prerequisite item."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the whole write-up of lines 1-20 against the Hebrew line by line; no earlier error remains."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Huna (line 5), REB (line 17) and Abba Shaul (line 18) match the Hebrew speakers."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Speaker fields, steps and learning fields all give REB as the one who forgot and Abba Shaul as the one who names the chamber."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway, quiz and misconception fields all say Middot is REB's and nothing else."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic does not claim more than Rav Huna's identification and Rashi's inference; no closure beyond the lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing here depends on 16b; the topic ends at line 20."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every field was quoted from lines 1-20 or Rashi; only the name Hall of the Hearth rests on 15b (logged S3 on the affected fields)."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz seeds match lines 5-6 and 17-20."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic states no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary agrees with both topics and with line 35 catchword."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Learner question, tension, move, resolution and anchor all agree with lines 5-17."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The Abba Shaul misconception matches lines 17-19."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugyot are listed by id only (15b s04, 16a s02); no prose to go stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The diagram item names the chambers of lines 1-5 and 6-20; only the hall name rests on 15b."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "All source links for steps 1-5 land on lines carrying the quoted words."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Line refs 1-18 lie inside 1-20; prerequisite quotes 15b as background only."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Chamber of the House of Oils: Abba Shaul's name for the southwest chamber of the Women's Courtyard, whose use R. Eliezer ben Yaakov said he forgot.",
+     "claims": [
+      {
+       "claim": "Abba Shaul gives the chamber its name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והיא היתה נקראת"
+       }
+      },
+      {
+       "claim": "the chamber is the southwest one (west-south)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מערבית דרומית אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "R. Eliezer ben Yaakov says he forgot its use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "it is one of the Women's Courtyard chambers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לשכת בית שמניא",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשכת בית שמניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "lishkat beit shemanya",
+     "claims": [
+      {
+       "claim": "transliterates the printed name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשכת בית שמניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A lattice partition inside the eastern wall of the Temple Mount; Rashi describes it as full of holes, like the latticework of a rope bed.",
+     "claims": [
+      {
+       "claim": "Rashi: the soreg is a partition made with holes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "והיא מחיצה העשויה נקבים נקבים"
+       }
+      },
+      {
+       "claim": "Rashi: it stood inside the eastern wall",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "היה שם לפנים מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "Rashi: like the latticework of a rope bed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "כסירוגי מטה של חבלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "סוֹרֵג",
+     "claims": [
+      {
+       "claim": "the word soreg in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן לפנים ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "soreg",
+     "claims": [
+      {
+       "claim": "transliterates soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The ten-cubit space inside the soreg, holding twelve steps (Rashi: an open space called cheil).",
+     "claims": [
+      {
+       "claim": "the cheil is ten cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      },
+      {
+       "claim": "it holds twelve steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "it lies inside the soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ותנן לפנים ממנו"
+       }
+      },
+      {
+       "claim": "Rashi: an open space called cheil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "היה מקום פנוי י' אמות והוא נקרא חיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "חֵיל",
+     "claims": [
+      {
+       "claim": "the word cheil in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "cheil",
+     "claims": [
+      {
+       "claim": "transliterates cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The platform that R. Eliezer ben Yaakov places on the extra step, with three half-cubit steps (Rashi: the platform of the Levites).",
+     "claims": [
+      {
+       "claim": "REB places a platform on the extra step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "the platform has three half-cubit steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ובו שלש מעלות של חצי חצי אמה"
+       }
+      },
+      {
+       "claim": "Rashi: the platform of the Levites",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "של לוים בנוי עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "דּוּכָן",
+     "claims": [
+      {
+       "claim": "the word dukhan in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וגבוה אמה ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "dukhan",
+     "claims": [
+      {
+       "claim": "transliterates dukhan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וגבוה אמה ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Lines 1 to 5 finish the mishna in Middot, begun on the previous amud, on the chambers of the Hall of the Hearth: the southeast chamber where the shewbread was made, the northeast chamber where the Hasmoneans stored away the altar stones the gentile kings had defiled, and the northwest chamber from which one went down to the immersion room. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov, and a Middot mishna on the four corner chambers of the Women's Courtyard is cited, in which R. Eliezer ben Yaakov says he forgot what the southwest chamber was used for and Abba Shaul says wine and oil were kept there. The Gemara adds support from a mishna that the eastern wall was low so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance: counting the steps cited from other mishnayot, the entrance is hidden only with R. Eliezer ben Yaakov's extra step and platform, while on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava answers that the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the baraita breaks off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "lines 1 to 4 list the southeast, northeast and northwest chambers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "southeast chamber: shewbread made there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בה לחם הפנים"
+       }
+      },
+      {
+       "claim": "northeast chamber: Hasmoneans stored defiled altar stones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מזרחית צפונית בה גנזו"
+       }
+      },
+      {
+       "claim": "the stones were defiled by gentile kings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אבני מזבח ששקצום מלכי"
+       }
+      },
+      {
+       "claim": "northwest chamber: one went down to the immersion room",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "צפונית מערבית בה יורדין"
+       }
+      },
+      {
+       "claim": "the list is the mishna of Middot (Rav Huna: who taught Middot)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      },
+      {
+       "claim": "Rav Huna: the tanna of Middot is REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Middot mishna on the Women's Courtyard chambers cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "REB says he forgot the southwest chamber's use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Abba Shaul: wine and oil were put there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      },
+      {
+       "claim": "Gemara adds support: so too it stands to reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      },
+      {
+       "claim": "all walls high except the eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי שהכהן השורף את הפרה"
+       }
+      },
+      {
+       "claim": "the priest burning the heifer stands on the Mount of Anointing and sees the Sanctuary entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "המשחה ומכוון ורואה כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "while the blood is sprinkled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בשעת הזאת הדם"
+       }
+      },
+      {
+       "claim": "steps cited from other mishnayot (twelve, fifteen, twelve)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "fifteen steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה"
+       }
+      },
+      {
+       "claim": "twelve steps between the Entrance Hall and the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האולם ולמזבח כ\"ב אמה ושתים עשרה מעלות"
+       }
+      },
+      {
+       "claim": "REB: extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "on REB the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "on the Rabbis half a cubit is seen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava: it is Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's baraita: altar centered in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "thirty-two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "the baraita breaks off at the foot (catchword ten)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: \"the previous amud\", the chambers of the Hall of the Hearth, are named only on 15b (lines 26-27); the Hall is not named on this page.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: \"the previous amud\", the chambers of the Hall of the Hearth, are named only on 15b (lines 26-27); the Hall is not named on this page."
+     }
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Middot ends its list of the Hall of the Hearth chambers",
+     "claims": [
+      {
+       "claim": "Middot list ends with these chambers (southeast)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "northwest chamber is the last listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "צפונית מערבית בה יורדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the name \"Hall of the Hearth\" in this label is given only on 15b (line 26); line 1 itself names no hall.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: the name \"Hall of the Hearth\" in this label is given only on 15b (line 26); line 1 itself names no hall."
+     }
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Southeast chamber: the shewbread",
+     "claims": [
+      {
+       "claim": "southeast chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "shewbread",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "בה לחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Northwest chamber: down to the immersion room",
+     "claims": [
+      {
+       "claim": "northwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "צפונית מערבית בה יורדין"
+       }
+      },
+      {
+       "claim": "to the immersion room",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "לבית הטבילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah (Middot)",
+     "claims": [
+      {
+       "claim": "the list is a mishna (Middot), the layer being learned from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "Rav Huna then asks who taught Middot, so the list is the Middot mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The southeast chamber was where the shewbread was made; in the northeast chamber the Hasmoneans stored away the altar stones that the gentile kings had defiled; from the northwest chamber one went down to the immersion room.",
+     "claims": [
+      {
+       "claim": "southeast chamber: shewbread made",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "northeast chamber: Hasmoneans stored altar stones",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מזרחית צפונית בה גנזו"
+       }
+      },
+      {
+       "claim": "the stones were defiled by the gentile kings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אבני מזבח ששקצום מלכי"
+       }
+      },
+      {
+       "claim": "Rashi: they had burned incense on it to idols",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שהקטירו עליה לעבודת כוכבים"
+       }
+      },
+      {
+       "claim": "northwest chamber: down to the immersion room",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "בה יורדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "mishna",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines state a plain mishna list of chambers and their uses, which is what the mishna step type marks."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: Middot is R. Eliezer ben Yaakov's",
+     "claims": [
+      {
+       "claim": "Rav Huna and the tanna of Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      },
+      {
+       "claim": "answer: R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: who taught Middot",
+     "claims": [
+      {
+       "claim": "Rav Huna asks who taught Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Huna",
+     "claims": [
+      {
+       "claim": "Rav Huna is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rav Huna asks who taught Middot and answers: R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "Rav Huna asks who taught Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מאן תנא"
+       }
+      },
+      {
+       "claim": "and answers REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "identification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Huna asks who taught Middot and names REB, an identification of the tanna rather than a ruling or an argument."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "The Women's Courtyard and its corner chambers",
+     "claims": [
+      {
+       "claim": "the Women's Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "its corner chambers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "היו בד' מקצועותיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "135 by 135 cubits",
+     "claims": [
+      {
+       "claim": "135 by 135 cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נשים היתה אורך מאה ושלשים וחמש על"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Chamber of the nazirites",
+     "claims": [
+      {
+       "claim": "chamber of the nazirites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "היא היתה לשכת הנזירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Woodshed",
+     "claims": [
+      {
+       "claim": "woodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "היא היתה לשכת דיר העצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[3].note",
+     "class": "SEMANTIC",
+     "value": "Chamber of the lepers",
+     "claims": [
+      {
+       "claim": "chamber of the lepers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היא היתה לשכת המצורעין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah (Middot), cited in support",
+     "claims": [
+      {
+       "claim": "the cited text is introduced as a Middot mishna (\"for we learned\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "cited in support of Rav Huna's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "The Women's Courtyard measured 135 by 135 cubits, with a chamber in each of its four corners: in the southeast the chamber of the nazirites, where they cooked their peace offerings, shaved their hair and cast it under the pot; in the northeast the woodshed, where blemished priests checked the wood for worms, since wood with a worm is unfit for the altar; in the northwest the chamber of the lepers.",
+     "claims": [
+      {
+       "claim": "length and width 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אורך מאה ושלשים וחמש על"
+       }
+      },
+      {
+       "claim": "width 135",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "רוחב מאה ושלשים וחמש"
+       }
+      },
+      {
+       "claim": "four chambers in the four corners",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וארבע לשכות"
+       }
+      },
+      {
+       "claim": "southeast: chamber of the nazirites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דרומית מזרחית היא היתה לשכת הנזירים"
+       }
+      },
+      {
+       "claim": "nazirites cook their peace offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "נזירים מבשלים את שלמיהן"
+       }
+      },
+      {
+       "claim": "shave their hair and cast it under the pot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שערן ומשלחין תחת הדוד"
+       }
+      },
+      {
+       "claim": "northeast: woodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "היא היתה לשכת דיר העצים"
+       }
+      },
+      {
+       "claim": "blemished priests check the wood for worms",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "כהנים בעלי מומין עומדין ומתליעין בעצים"
+       }
+      },
+      {
+       "claim": "wood with a worm is unfit for the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "שכל עץ שיש בו תולעת פסול לגבי מזבח"
+       }
+      },
+      {
+       "claim": "northwest: chamber of the lepers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "צפונית מערבית היא היתה לשכת המצורעין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Middot mishna is cited by \"for we learned\" to back Rav Huna's identification, so support fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov: 'I forgot'",
+     "claims": [
+      {
+       "claim": "REB says he forgot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov: I forgot",
+     "claims": [
+      {
+       "claim": "REB: I forgot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov (in the mishna)",
+     "claims": [
+      {
+       "claim": "REB speaks inside the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מערבית דרומית אמר ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "Of the southwest chamber, R. Eliezer ben Yaakov says that he forgot what it was used for. Rashi explains that it follows that the first clause is his statement too.",
+     "claims": [
+      {
+       "claim": "southwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מערבית דרומית"
+       }
+      },
+      {
+       "claim": "REB says he forgot what it was used for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Rashi: it follows that the first clause is also his statement",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מכלל דרישא ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "REB's \"I forgot\" is the clue from which Rashi infers the whole list is his, so proof fits the role of the line."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Abba Shaul: the Chamber of the House of Oils",
+     "claims": [
+      {
+       "claim": "Abba Shaul",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      },
+      {
+       "claim": "Chamber of the House of Oils",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשכת בית שמניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Abba Shaul: wine and oil",
+     "claims": [
+      {
+       "claim": "Abba Shaul: wine and oil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Abba Shaul (in the mishna)",
+     "claims": [
+      {
+       "claim": "Abba Shaul speaks inside the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Abba Shaul says that wine and oil were placed there, and it was called the Chamber of the House of Oils.",
+     "claims": [
+      {
+       "claim": "Abba Shaul: wine and oil were put there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "היו נותנין יין ושמן"
+       }
+      },
+      {
+       "claim": "it was called the Chamber of the House of Oils",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והיא היתה נקראת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "opinion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abba Shaul gives a named view on the forgotten chamber (\"Abba Shaul says\"), which is an opinion."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16a.1",
+     "claims": [
+      {
+       "claim": "concept reference points to the Middot list of chambers at the head of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16a.2",
+     "claims": [
+      {
+       "claim": "concept reference points to Rav Huna's identification of the tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 to 20 are a list of chambers with one attribution question; plain Hebrew, a modest chain of inference through Rashi, so intermediate is a fair label."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why would a mishna in which R. Eliezer ben Yaakov says he forgot one chamber's use point to him as the tanna of Middot?",
+     "claims": [
+      {
+       "claim": "REB says he forgot one chamber's use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "and the question is whether this points to him as the tanna of Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: the tanna of Middot is R. Eliezer ben Yaakov",
+     "claims": [
+      {
+       "claim": "Rav Huna says the tanna of Middot is REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      },
+      {
+       "claim": "title names REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Middot list of the chambers of the Hall of the Hearth ends on lines 1 to 5. Rav Huna says that the tanna of Middot is R. Eliezer ben Yaakov. A Middot mishna on the four corner chambers of the Women's Courtyard is cited in support: of the southwest chamber R. Eliezer ben Yaakov says he forgot what it was used for, and Abba Shaul says wine and oil were kept there.",
+     "claims": [
+      {
+       "claim": "Middot chamber list ends on lines 1 to 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "Rav Huna: the tanna of Middot is REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אמר רב הונא מאן תנא"
+       }
+      },
+      {
+       "claim": "Middot mishna on the Women's Courtyard cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "four corner chambers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וארבע לשכות"
+       }
+      },
+      {
+       "claim": "REB says he forgot the southwest chamber's use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Abba Shaul: wine and oil were kept there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "היו נותנין יין ושמן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the first sentence ties lines 1 to 5 to the Hall of the Hearth list begun on 15b; the page itself (line 1) shows only the chambers, not the hall.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: the first sentence ties lines 1 to 5 to the Hall of the Hearth list begun on 15b; the page itself (line 1) shows only the chambers, not the hall."
+     }
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Chamber of the House of Oils: Abba Shaul's name for the southwest chamber of the Women's Courtyard, whose use R. Eliezer ben Yaakov said he forgot.",
+     "claims": [
+      {
+       "claim": "Abba Shaul gives the chamber its name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והיא היתה נקראת"
+       }
+      },
+      {
+       "claim": "the southwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מערבית דרומית"
+       }
+      },
+      {
+       "claim": "REB said he forgot its use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "לשכת בית שמניא",
+     "claims": [
+      {
+       "claim": "the term as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשכת בית שמניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "lishkat beit shemanya",
+     "claims": [
+      {
+       "claim": "transliterates the printed name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "לשכת בית שמניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "A sage's admission that he forgot one chamber is the evidence that he is the one reciting the other three.",
+     "claims": [
+      {
+       "claim": "REB says he forgot one chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Rashi: it follows that the first clause is also his",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מכלל דרישא ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Huna says that Middot is taught by R. Eliezer ben Yaakov. The support is the Middot mishna on the Women's Courtyard: after the chambers of the nazirites, the wood and the lepers, R. Eliezer ben Yaakov says he forgot the use of the southwest chamber. Rashi explains that it follows that the earlier clauses are his statement too.",
+     "claims": [
+      {
+       "claim": "Rav Huna: Middot is taught by REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      },
+      {
+       "claim": "support is the Middot mishna on the Women's Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "nazirites chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "היא היתה לשכת הנזירים"
+       }
+      },
+      {
+       "claim": "woodshed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "היא היתה לשכת דיר העצים"
+       }
+      },
+      {
+       "claim": "lepers chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "היא היתה לשכת המצורעין"
+       }
+      },
+      {
+       "claim": "REB says he forgot the use of the southwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Rashi: the earlier clauses are his statement too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מכלל דרישא ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav Huna names a single tanna for Middot, and the mishna cited in support has R. Eliezer ben Yaakov speak in the first person about one of the chambers.",
+     "claims": [
+      {
+       "claim": "Rav Huna names a single tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      },
+      {
+       "claim": "REB speaks in the first person about one chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What in the mishna on the Women's Courtyard chambers points to R. Eliezer ben Yaakov as the tanna of Middot?",
+     "claims": [
+      {
+       "claim": "the mishna on the Women's Courtyard chambers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "pointing to REB as the tanna of Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may take Abba Shaul, who supplies the missing use, as the tanna of the list; the mishna gives Abba Shaul's words as a separate, named view, and Rav Huna names R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "Abba Shaul supplies the missing use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      },
+      {
+       "claim": "his words are a separate named view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      },
+      {
+       "claim": "Rav Huna names REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'I forgot' is a first-person signature: the one who forgot the fourth chamber recited the first three.",
+     "claims": [
+      {
+       "claim": "\"I forgot\" said by REB about the fourth chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Rashi: the first clause is his statement too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מכלל דרישא ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Huna's identification is not challenged on this amud: Middot is taught by R. Eliezer ben Yaakov, or as Rashi puts it, the unattributed mishna of Middot follows his view.",
+     "claims": [
+      {
+       "claim": "Middot is taught by REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rashi: the unattributed mishna of Middot follows his view",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דסתמיה דמתניתין דמדות קיימי כוותיה"
+       }
+      },
+      {
+       "claim": "the topic ends with the Gemara adding support but no challenge to Rav Huna on these lines",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this mishna, R. Eliezer ben Yaakov's 'I forgot' about the fourth chamber is the sign that he is the one reciting the list (Rashi: the first clause is his statement too).",
+     "claims": [
+      {
+       "claim": "REB's \"I forgot\" about the fourth chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Rashi: the first clause is his statement too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מכלל דרישא ר\"א בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "logical_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states a principle of inference (a sage's \"I forgot\" shows he recites the list), a logical principle and not a ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The mishna gives Abba Shaul's words as a separate view introduced by his name; Rav Huna names R. Eliezer ben Yaakov, the one who says he forgot, as the tanna of Middot.",
+     "claims": [
+      {
+       "claim": "Abba Shaul's words are a separate view introduced by his name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      },
+      {
+       "claim": "Rav Huna names REB as tanna of Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      },
+      {
+       "claim": "REB is the one who says he forgot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Abba Shaul, who knows the use of the southwest chamber, is the tanna of the Middot list.",
+     "claims": [
+      {
+       "claim": "Abba Shaul knows the use of the southwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "היו נותנין יין ושמן"
+       }
+      },
+      {
+       "claim": "Abba Shaul is named as a separate speaker, not as the tanna of the list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (15b): a mishna cited there places the Chamber of the Lambs in the northwest corner, while the Middot mishna on the chambers of the Hall of the Hearth puts the lambs in the southwest chamber; lines 1 to 5 here finish that Middot list.",
+     "claims": [
+      {
+       "claim": "15b: the Chamber of the Lambs is in the northwest corner",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "הטלאים הית' במקצוע"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Middot mishna puts the lambs in the southwest chamber",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "מערבית דרומית היא היתה לשכת טלי קרבן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "15b cites the Middot list of chambers of the Hall of the Hearth",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ארבע לשכות היו לבית המוקד"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "lines 1 to 5 here finish that list",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדות ר\"א בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav Huna, which tanna taught tractate Middot?",
+     "claims": [
+      {
+       "claim": "Rav Huna and who taught Middot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אמר רב הונא מאן תנא מדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov says he forgot what it was used for; Abba Shaul says wine and oil were placed there and it was called the Chamber of the House of Oils.",
+     "claims": [
+      {
+       "claim": "REB says he forgot what it was used for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Abba Shaul: wine and oil were placed there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "היו נותנין יין ושמן"
+       }
+      },
+      {
+       "claim": "called the Chamber of the House of Oils",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "והיא היתה נקראת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "In the mishna on the Women's Courtyard, what do R. Eliezer ben Yaakov and Abba Shaul each say about the southwest chamber?",
+     "claims": [
+      {
+       "claim": "the Women's Courtyard mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דתנן עזרת"
+       }
+      },
+      {
+       "claim": "REB and Abba Shaul on the southwest chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר\"א בן יעקב שכחתי"
+       }
+      },
+      {
+       "claim": "Abba Shaul's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אבא שאול אומר בה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Corner plans of the chambers of the Hall of the Hearth named on lines 1 to 5 and of the four corner chambers of the Women's Courtyard on lines 6 to 20",
+     "claims": [
+      {
+       "claim": "chambers named on lines 1 to 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דרומית מזרחית היא לשכה שהיו עושין"
+       }
+      },
+      {
+       "claim": "four corner chambers of the Women's Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וארבע לשכות"
+       }
+      },
+      {
+       "claim": "their corners, e.g. southeast nazirites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "דרומית מזרחית היא היתה לשכת הנזירים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the item calls lines 1 to 5 chambers of the Hall of the Hearth, a name that is on 15b only; also \"lines 6 to 20\" for the courtyard chambers is fine.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: the item calls lines 1 to 5 chambers of the Hall of the Hearth, a name that is on 15b only; also \"lines 6 to 20\" for the courtyard chambers is fine."
+     }
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item is a plan of chambers in corners with their uses, which a diagram shows."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-16a-s02",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 35
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field of lines 20-35 against the Hebrew; no earlier error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Gemara, REB (line 29), the Rabbis (line 31), Rav Adda bar Ahava and Rabbi Yehuda (line 33) match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Steps, learning fields and quiz agree on who says which view."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Secondary fields keep both the Gemara's \"learn from it\" and Rav Adda bar Ahava's answer; none declares one the winner."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The page ends mid-baraita on the catchword; the write-up says the exchange is not settled here."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The baraita's continuation (ten cubits, eleven cubits) is not stated anywhere; only that it breaks off is."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim has Hebrew on lines 20-35 or Rashi under them."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz seeds match lines 29-34 and Rashi."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic gives no ruling."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary matches this topic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Tension, move, resolution, takeaway and anchor agree with lines 30-35."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception about \"learn from it\" matches lines 32-33."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "Related sugya is listed by id only."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both items match the steps and the altar on lines 29-34."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links land on the right segments; step-05 names line 30 while the words stand on line 31 (logged S3, P2)."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All references lie in 20-35; the Rav Huna prerequisite rests on line 5 (logged S3)."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "So too it stands to reason: the low eastern wall",
+     "claims": [
+      {
+       "claim": "so too it stands to reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      },
+      {
+       "claim": "the low eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "So too it stands to reason",
+     "claims": [
+      {
+       "claim": "so too it stands to reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "All walls high except the eastern wall",
+     "claims": [
+      {
+       "claim": "all walls high except the eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שם היו גבוהין חוץ מכותל מזרחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara itself says \"so too it stands to reason\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara adds that it is reasonable that Middot is R. Eliezer ben Yaakov's, citing a mishna: all the walls there were high except the eastern wall, so that the priest who burns the red heifer, standing on the Mount of Anointing, could look toward the entrance of the Sanctuary while sprinkling the blood.",
+     "claims": [
+      {
+       "claim": "the Gemara adds that it stands to reason that Middot is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      },
+      {
+       "claim": "citing a mishna: all the walls were high",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "בן יעקב היא דתנן כל הכתלים שהיו"
+       }
+      },
+      {
+       "claim": "except the eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "the priest burning the heifer stands on the Mount of Anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שהכהן השורף את הפרה עומד בהר"
+       }
+      },
+      {
+       "claim": "and looks toward the Sanctuary entrance while the blood is sprinkled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ומכוון ורואה כנגד פתחו של היכל בשעת הזאת הדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara cites a mishna (the low eastern wall) to back its claim that Middot is REB's, so support fits the role of \"so too it stands to reason\" and \"for we learned\"."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Entrances, soreg and cheil",
+     "claims": [
+      {
+       "claim": "entrances",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "הפתחים שהיו שם גובהן עשרים אמה"
+       }
+      },
+      {
+       "claim": "soreg and cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן לפנים ממנו החיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Entrances twenty cubits high",
+     "claims": [
+      {
+       "claim": "entrances twenty cubits high",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "גובהן עשרים אמה ורוחבן עשר אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Soreg, cheil and twelve steps",
+     "claims": [
+      {
+       "claim": "soreg, cheil and twelve steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן לפנים ממנו החיל עשר אמות ושתים עשרה מעלות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing mishnayot",
+     "claims": [
+      {
+       "claim": "the Gemara repeats \"and we learned\" for each mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ותנן כל"
+       }
+      },
+      {
+       "claim": "several mishnayot are cited in a row",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ותנן לפנים ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "All the entrances there were twenty cubits high and ten cubits wide; inside was the soreg, and inside it the cheil, ten cubits, with twelve steps, each half a cubit high and half a cubit deep.",
+     "claims": [
+      {
+       "claim": "entrances twenty cubits high",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "גובהן עשרים אמה"
+       }
+      },
+      {
+       "claim": "ten cubits wide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ורוחבן עשר אמות"
+       }
+      },
+      {
+       "claim": "inside it a soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ותנן לפנים ממנו"
+       }
+      },
+      {
+       "claim": "inside it the cheil, ten cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      },
+      {
+       "claim": "twelve steps there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "each half a cubit high and half a cubit deep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "רום מעלה חצי אמה ושילחה חצי אמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines repeat mishnayot (\"and we learned\") on entrance height, soreg and cheil, which is citation."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Fifteen steps, then twelve more",
+     "claims": [
+      {
+       "claim": "fifteen steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה"
+       }
+      },
+      {
+       "claim": "then twelve more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "שתים עשרה מעלות היו שם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Fifteen steps",
+     "claims": [
+      {
+       "claim": "fifteen steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Twelve steps between the Entrance Hall and the altar",
+     "claims": [
+      {
+       "claim": "twelve steps between the Entrance Hall and the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האולם ולמזבח כ\"ב אמה ושתים עשרה מעלות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing mishnayot",
+     "claims": [
+      {
+       "claim": "the Gemara cites mishnayot again with \"and we learned\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ותנן בין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Fifteen steps rise from within the Women's Courtyard, the steps that descend from the Israelites' Courtyard to the Women's Courtyard; between the Entrance Hall and the altar, twenty-two cubits, there were twelve more steps. Each step was half a cubit high and half a cubit deep.",
+     "claims": [
+      {
+       "claim": "fifteen steps rise from within the Women's Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה היורדות"
+       }
+      },
+      {
+       "claim": "those descending from the Israelites' Courtyard to the Women's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מעזרת ישראל לעזרת נשים"
+       }
+      },
+      {
+       "claim": "between the Entrance Hall and the altar, twenty-two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האולם ולמזבח כ\"ב אמה"
+       }
+      },
+      {
+       "claim": "twelve steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "each half a cubit high and half a cubit deep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "רום מעלה חצי אמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "measurement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines give step counts and cubit sizes (\"fifteen steps\", \"twenty-two cubits\"), numbers fed into the argument, so measurement fits."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov's extra step and platform",
+     "claims": [
+      {
+       "claim": "REB's extra step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה"
+       }
+      },
+      {
+       "claim": "and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Extra step and platform",
+     "claims": [
+      {
+       "claim": "extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a mishna (R. Eliezer ben Yaakov)",
+     "claims": [
+      {
+       "claim": "the Gemara cites a mishna with \"and we learned: REB says\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ותנן ר\"א בן יעקב אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "R. Eliezer ben Yaakov says there was another step there, one cubit high, with a platform placed on it that had three steps of half a cubit each.",
+     "claims": [
+      {
+       "claim": "REB says there was a step there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ר\"א בן יעקב אומר מעלה היתה שם"
+       }
+      },
+      {
+       "claim": "one cubit high",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וגבוה אמה"
+       }
+      },
+      {
+       "claim": "a platform on it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ודוכן"
+       }
+      },
+      {
+       "claim": "with three half-cubit steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ובו שלש מעלות של חצי חצי אמה"
+       }
+      },
+      {
+       "claim": "Rashi: an additional step in the Israelites' Courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "עוד בעזרת ישראל וגבוהה אמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "REB's extra step and platform are quoted from a mishna (\"and we learned, REB says\"), a citation."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "On R. Eliezer ben Yaakov's view the entrance is hidden",
+     "claims": [
+      {
+       "claim": "on REB's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי אמרת בשלמא ר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The entrance was hidden",
+     "claims": [
+      {
+       "claim": "the entrance was hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the link names vilnaLine 30, the first line of segment l30, but the words \"the entrance was hidden\" stand on line 31 (P2 ruling).",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: the link names vilnaLine 30, the first line of segment l30, but the words \"the entrance was hidden\" stand on line 31 (P2 ruling)."
+     }
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara itself says \"granted if you say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אי אמרת בשלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Granted if it is R. Eliezer ben Yaakov's: that is why the entrance was hidden from the priest. Rashi explains that this is why the eastern wall had to be low.",
+     "claims": [
+      {
+       "claim": "granted if it is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אי אמרת בשלמא ר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "that is why the entrance was hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "Rashi: that is why the eastern wall had to be low (the unattributed mishna is REB's)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         56,
+         56
+        ],
+        "quote": "דכותל מזרחי נמוך כדי לראות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "reasoning",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Granted, if you say REB, that is why the entrance was hidden\" is the Gemara working out the consequence of one attribution, reasoning."
+    },
+    {
+     "path": "argumentFlow[step-06].label",
+     "class": "SEMANTIC",
+     "value": "On the Rabbis' view half a cubit is visible",
+     "claims": [
+      {
+       "claim": "the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא אי אמרת רבנן"
+       }
+      },
+      {
+       "claim": "half a cubit visible",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Half a cubit in view",
+     "claims": [
+      {
+       "claim": "half a cubit in view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara raises the difficulty \"but if you say the Rabbis\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא אי אמרת רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].text",
+     "class": "SEMANTIC",
+     "value": "But if it is the Rabbis', there is half a cubit through which the entrance can be seen.",
+     "claims": [
+      {
+       "claim": "but if it is the Rabbis'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא אי אמרת רבנן"
+       }
+      },
+      {
+       "claim": "there is half a cubit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      },
+      {
+       "claim": "through which the entrance appears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "דמתחזי ליה פיתחא בגוויה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-06].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"But if you say the Rabbis, there is half a cubit in view\" is the Gemara's objection to the other attribution, a challenge."
+    },
+    {
+     "path": "argumentFlow[step-07].label",
+     "class": "SEMANTIC",
+     "value": "Learn from it: R. Eliezer ben Yaakov",
+     "claims": [
+      {
+       "claim": "learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה"
+       }
+      },
+      {
+       "claim": "REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Learn from it",
+     "claims": [
+      {
+       "claim": "learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara says \"rather, learn from it\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].text",
+     "class": "SEMANTIC",
+     "value": "Rather, learn from it that it is R. Eliezer ben Yaakov's.",
+     "claims": [
+      {
+       "claim": "rather, learn from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה"
+       }
+      },
+      {
+       "claim": "that it is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-07].type",
+     "class": "METADATA",
+     "value": "conclusion",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Rather, learn from it that it is REB's\" is the Gemara's own concluding inference from the two cases."
+    },
+    {
+     "path": "argumentFlow[step-08].label",
+     "class": "SEMANTIC",
+     "value": "Rav Adda bar Ahava: it is Rabbi Yehuda's",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר"
+       }
+      },
+      {
+       "claim": "it is Rabbi Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הא מני רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Adda bar Ahava",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Adda bar Ahava",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].text",
+     "class": "SEMANTIC",
+     "value": "Rav Adda bar Ahava says: whose is this? It is Rabbi Yehuda's.",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava says: whose is this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני"
+       }
+      },
+      {
+       "claim": "it is Rabbi Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-08].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Adda bar Ahava answers \"whose is this? Rabbi Yehuda's\", setting a different attribution against the Gemara's conclusion; challenge is a loose but fair label."
+    },
+    {
+     "path": "argumentFlow[step-09].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda: the altar in the middle of the courtyard",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "altar in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The altar centered in the courtyard",
+     "claims": [
+      {
+       "claim": "the altar centered in the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita (Rabbi Yehuda)",
+     "claims": [
+      {
+       "claim": "a baraita (\"for it was taught\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי יהודה אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda says that the altar was centered and stood in the middle of the courtyard, and it had thirty-two cubits. The baraita breaks off at the foot of the amud. Rashi explains that the centered altar's height blocked the lower entrance.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda says",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "the altar was centered and stood in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "it had thirty-two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "the baraita breaks off at the foot of the amud (catchword)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "Rashi: the altar's height blocked the lower entrance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גובהו סותם את הפתח התחתון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-09].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"For it was taught\" quotes Rabbi Yehuda's baraita on the altar, a citation of a source for his view."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16a.5",
+     "claims": [
+      {
+       "claim": "concept reference points to the mishna on the low eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי שהכהן השורף את הפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16a.8",
+     "claims": [
+      {
+       "claim": "concept reference points to the steps of the mishnayot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[2]",
+     "class": "SEMANTIC",
+     "value": "Yoma.16a.10",
+     "claims": [
+      {
+       "claim": "concept reference points to Rabbi Yehuda's altar in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 to 35 chain several mishnayot with cubit arithmetic and two attributions, more demanding than plain narrative, so intermediate is a fair label."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why does the low eastern wall fit R. Eliezer ben Yaakov rather than the Rabbis, and whom does Rav Adda bar Ahava name instead?",
+     "claims": [
+      {
+       "claim": "the low eastern wall fits REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אי אמרת בשלמא ר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "rather than the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אלא אי אמרת רבנן"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava names Rabbi Yehuda instead",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The low eastern wall: R. Eliezer ben Yaakov or Rabbi Yehuda?",
+     "claims": [
+      {
+       "claim": "the low eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "REB or Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara supports Rav Huna from a mishna: all the walls there were high except the eastern wall, so that the priest burning the red heifer on the Mount of Anointing could see the Sanctuary entrance while sprinkling the blood. It cites the twenty-cubit entrances and the steps: twelve in the cheil, fifteen up to the Israelites' Courtyard, twelve between the Entrance Hall and the altar, and R. Eliezer ben Yaakov's extra one-cubit step with a platform of three half-cubit steps. On his view the entrance is hidden, which explains the low wall; on the Rabbis' count half a cubit of it stays in view. Rav Adda bar Ahava says the mishna is Rabbi Yehuda's, citing his baraita that the altar was centered in the middle of the courtyard and had thirty-two cubits; the amud ends inside that baraita.",
+     "claims": [
+      {
+       "claim": "the Gemara supports with a mishna: so too it stands to reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      },
+      {
+       "claim": "all walls high except the eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שם היו גבוהין חוץ מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "priest burning the heifer on the Mount of Anointing sees the Sanctuary entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ומכוון ורואה כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "while the blood is sprinkled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בשעת הזאת הדם"
+       }
+      },
+      {
+       "claim": "twenty-cubit entrances",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "גובהן עשרים אמה"
+       }
+      },
+      {
+       "claim": "twelve steps in the cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות ושתים עשרה מעלות"
+       }
+      },
+      {
+       "claim": "fifteen steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ט\"ו מעלות עולות מתוכה"
+       }
+      },
+      {
+       "claim": "twelve between the Entrance Hall and the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האולם ולמזבח כ\"ב אמה ושתים עשרה מעלות"
+       }
+      },
+      {
+       "claim": "REB's extra one-cubit step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה"
+       }
+      },
+      {
+       "claim": "platform with three half-cubit steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ובו שלש מעלות של חצי חצי אמה"
+       }
+      },
+      {
+       "claim": "on his view the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "on the Rabbis' count half a cubit in view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava: Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "altar centered in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "thirty-two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "the amud ends inside the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A lattice partition inside the eastern wall of the Temple Mount; Rashi describes it as full of holes, like the latticework of a rope bed.",
+     "claims": [
+      {
+       "claim": "Rashi: the soreg is a partition with holes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "והיא מחיצה העשויה נקבים נקבים"
+       }
+      },
+      {
+       "claim": "Rashi: inside the eastern wall",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "היה שם לפנים מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "Rashi: like a rope bed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "כסירוגי מטה של חבלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "סוֹרֵג",
+     "claims": [
+      {
+       "claim": "the word soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן לפנים ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "soreg",
+     "claims": [
+      {
+       "claim": "transliterates soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The ten-cubit space inside the soreg, holding twelve steps (Rashi: an open space called cheil).",
+     "claims": [
+      {
+       "claim": "ten cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      },
+      {
+       "claim": "twelve steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "inside the soreg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ותנן לפנים ממנו"
+       }
+      },
+      {
+       "claim": "Rashi: an open space called cheil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "היה מקום פנוי י' אמות והוא נקרא חיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חֵיל",
+     "claims": [
+      {
+       "claim": "the word cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "cheil",
+     "claims": [
+      {
+       "claim": "transliterates cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "החיל עשר אמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The platform that R. Eliezer ben Yaakov places on the extra step, with three half-cubit steps (Rashi: the platform of the Levites).",
+     "claims": [
+      {
+       "claim": "REB places a platform on the step",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "three half-cubit steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ובו שלש מעלות של חצי חצי אמה"
+       }
+      },
+      {
+       "claim": "Rashi: the platform of the Levites",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         55
+        ],
+        "quote": "של לוים בנוי עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "דּוּכָן",
+     "claims": [
+      {
+       "claim": "the word dukhan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וגבוה אמה ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "dukhan",
+     "claims": [
+      {
+       "claim": "transliterates dukhan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וגבוה אמה ודוכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The same lowered wall can be explained by a higher floor (R. Eliezer ben Yaakov's extra step and platform) or by an altar standing in the line of sight (Rabbi Yehuda, as Rashi explains).",
+     "claims": [
+      {
+       "claim": "a higher floor from REB's extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "REB: the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: altar in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "Rashi: the altar's height blocks the lower entrance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גובהו סותם את הפתח התחתון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara cites mishnayot on the entrances (twenty cubits high), the soreg and the cheil, and the steps, then R. Eliezer ben Yaakov's extra step and platform. On his view the entrance is hidden, which is why the wall was low; on the Rabbis' view half a cubit of it can be seen. So the Gemara concludes that the mishna is R. Eliezer ben Yaakov's. Rav Adda bar Ahava assigns it instead to Rabbi Yehuda, who holds that the altar was centered in the middle of the courtyard; Rashi explains that the altar's height then blocks the lower entrance.",
+     "claims": [
+      {
+       "claim": "mishnayot on entrances twenty cubits high",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "גובהן עשרים אמה"
+       }
+      },
+      {
+       "claim": "the soreg and the cheil",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "סורג ותנן לפנים ממנו החיל"
+       }
+      },
+      {
+       "claim": "the steps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "ושתים עשרה מעלות היו שם"
+       }
+      },
+      {
+       "claim": "REB's extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "on his view the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "on the Rabbis' view half a cubit is seen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      },
+      {
+       "claim": "the Gemara concludes it is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava assigns it to Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "altar centered in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "Rashi: its height blocks the lower entrance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גובהו סותם את הפתח התחתון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The mishna has the eastern wall low so the priest can see the Sanctuary entrance; the Gemara asks on whose count of steps the entrance would otherwise be hidden.",
+     "claims": [
+      {
+       "claim": "the mishna has the eastern wall low so the priest sees the entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "חוץ מכותל מזרחי שהכהן השורף את הפרה"
+       }
+      },
+      {
+       "claim": "the entrance seen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ומכוון ורואה כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "the Gemara asks on whose count the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אי אמרת בשלמא ר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "and the difficulty on the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "On whose measurements would the Sanctuary entrance be hidden from the priest on the Mount of Anointing, so that the eastern wall had to be low?",
+     "claims": [
+      {
+       "claim": "the priest on the Mount of Anointing sees the entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ומכוון ורואה כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "on whose count is the entrance hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "אי אמרת בשלמא ר\"א בן יעקב"
+       }
+      },
+      {
+       "claim": "the eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to stop at the Gemara's 'learn from it' and miss that Rav Adda bar Ahava then attributes the same mishna to Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "the Gemara's \"learn from it\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava then attributes the mishna to Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Extra step and platform: R. Eliezer ben Yaakov; altar in the middle: Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "extra step and platform: REB",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "altar in the middle: Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara's conclusion that the mishna is R. Eliezer ben Yaakov's is answered by Rav Adda bar Ahava, who attributes it to Rabbi Yehuda. Rabbi Yehuda's baraita breaks off at the foot of the amud, so the exchange is not settled on this page.",
+     "claims": [
+      {
+       "claim": "the Gemara concludes it is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava attributes it to Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "the baraita breaks off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this amud the low eastern wall is read two ways: as R. Eliezer ben Yaakov's, because his extra step hides the entrance, and, by Rav Adda bar Ahava, as Rabbi Yehuda's, with the altar in the middle of the courtyard; the page ends before the matter is closed.",
+     "claims": [
+      {
+       "claim": "REB: his extra step hides the entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Ahava: Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "altar in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "the page ends mid-baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The page ends with the wall explained two ways and the baraita cut off, so open_question describes the unsettled state."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Right after it, Rav Adda bar Ahava says the mishna is Rabbi Yehuda's and cites his baraita on the altar in the middle of the courtyard; that baraita breaks off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava says it is Rabbi Yehuda's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "his baraita on the altar in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "it breaks off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara's 'learn from it' settles that the mishna of the low eastern wall is R. Eliezer ben Yaakov's.",
+     "claims": [
+      {
+       "claim": "the Gemara's \"learn from it\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אלא לאו שמע מינה"
+       }
+      },
+      {
+       "claim": "settles it is REB's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "the mishna of the low eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Rav Huna's statement, earlier on this amud, that Middot is taught by R. Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "Middot is REB's (the claim the Gemara now supports); the speaker Rav Huna is on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ה\"נ מסתברא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: the attribution to Rav Huna rests on line 5, outside this topic's range; lines 20-21 show only that the claim that Middot is REB's was already made.",
+     "leadRuling": {
+      "severity": "S3",
+      "ruling": "Logged S3 under the standard: the attribution to Rav Huna rests on line 5, outside this topic's range; lines 20-21 show only that the claim that Middot is REB's was already made."
+     }
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "The gates of the Temple Mount, the Women's Courtyard and the great Courtyard stood in a line with the Sanctuary entrance (Rashi on lines 20 to 23).",
+     "claims": [
+      {
+       "claim": "Rashi: the gate of the Temple Mount opposite the gate of the Women's Courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "מכוונים זה כנגד זה שער הר הבית"
+       }
+      },
+      {
+       "claim": "Rashi: the gate of the Courtyard opposite the entrance of the Sanctuary",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושער העזרה כנגד פתח ההיכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "On his view the Sanctuary entrance was hidden from the priest on the Mount of Anointing (Rashi: the Sanctuary floor stood twenty and a half cubits above the lower floor), which explains the low eastern wall; on the Rabbis' count half a cubit of the entrance could be seen.",
+     "claims": [
+      {
+       "claim": "on REB's view the entrance is hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "the priest sees the entrance from the Mount of Anointing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ומכוון ורואה כנגד פתחו של היכל"
+       }
+      },
+      {
+       "claim": "Rashi: the Sanctuary floor twenty and a half cubits above the lower floor",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         57,
+         57
+        ],
+        "quote": "קרקע ההיכל מקרקע התחתון כ' אמה וחצי"
+       }
+      },
+      {
+       "claim": "which explains the low eastern wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "on the Rabbis' count half a cubit is seen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "הא איכא פלגא דאמתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why do R. Eliezer ben Yaakov's extra step and platform matter to the eastern-wall argument?",
+     "claims": [
+      {
+       "claim": "REB's extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "the eastern-wall argument",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda, who says in a baraita that the altar was centered and stood in the middle of the courtyard and had thirty-two cubits; Rashi explains that its height blocked the lower entrance. The baraita breaks off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי יהודה אומר"
+       }
+      },
+      {
+       "claim": "altar centered, in the middle of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "thirty-two cubits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      },
+      {
+       "claim": "Rashi: its height blocked the lower entrance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גובהו סותם את הפתח התחתון"
+       }
+      },
+      {
+       "claim": "the baraita breaks off at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ושלשים ושתים אמות היו לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Whose view does Rav Adda bar Ahava say the mishna of the low eastern wall follows, and what does that tanna say about the altar?",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Ahava names the tanna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"
+       }
+      },
+      {
+       "claim": "what he says about the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Elevation profile from the eastern gate through the Women's and Israelites' courtyards to the Sanctuary entrance",
+     "claims": [
+      {
+       "claim": "the eastern gate (the eastern wall)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חוץ מכותל מזרחי"
+       }
+      },
+      {
+       "claim": "the Women's Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "לעזרת נשים"
+       }
+      },
+      {
+       "claim": "the Israelites' Courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "מעזרת ישראל"
+       }
+      },
+      {
+       "claim": "the Sanctuary entrance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כנגד פתחו של היכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An elevation profile of gates, steps and entrance is a diagram of heights."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two ways the entrance is hidden: R. Eliezer ben Yaakov's extra step and platform, and Rabbi Yehuda's centered altar as Rashi explains it",
+     "claims": [
+      {
+       "claim": "REB's extra step and platform",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "מעלה היתה שם וגבוה אמה ודוכן"
+       }
+      },
+      {
+       "claim": "the entrance hidden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "היינו דאיכסי ליה פיתחא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's centered altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "המזבח ממוצע ועומד באמצע עזרה"
+       }
+      },
+      {
+       "claim": "Rashi explains its height blocks the entrance",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גובהו סותם את הפתח התחתון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets REB's extra step against Rabbi Yehuda's centered altar as two accounts of the hidden entrance, a contrast."
+    }
+   ]
+  }
+ ]
+}

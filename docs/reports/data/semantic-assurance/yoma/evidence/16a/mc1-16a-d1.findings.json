@@ -1,0 +1,140 @@
+{
+  "reviewId": "mc1-16a-d1",
+  "daf": "16a",
+  "pageReading": "Lines 1-5 (to לבית הטבילה): end of the baraita listing the four chambers of the Beit HaMoked (southeast: shewbread; northeast: Hasmoneans stored the defiled altar stones; northwest: descent to the immersion chamber), the baraita set against the mishna in the previous amud. Lines 5-6: Rav Huna says the tanna of Middot is R. Eliezer ben Yaakov. Lines 6-20: proof (דתנן) from Middot: the Women's Courtyard is 135 by 135 with four corner chambers (southeast nazirites, northeast wood store where blemished priests check wood for worms, northwest lepers), and on the southwest R. Eliezer ben Yaakov says he forgot its use while Abba Shaul says wine and oil were kept there, the Chamber of Beit Shemanya. Lines 20-32: the Gemara (הכי נמי מסתברא) adds a second proof: all walls high except the eastern wall so the priest burning the red heifer on the Mount of Olives can see the Sanctuary entrance; gateways 20 cubits high; soreg; cheil of 10 cubits with 12 steps of half a cubit; 15 steps from the Israelite to the Women's Courtyard; 22 cubits between the Ulam and the altar with 12 steps; R. Eliezer ben Yaakov adds a one-cubit step with a platform with three half-cubit steps. Lines 30-32: granted for R. Eliezer ben Yaakov the entrance is hidden, but for the Rabbis half a cubit remains visible, so it is R. Eliezer ben Yaakov. Lines 33-34: Rav Adda bar Ahava says it is Rabbi Yehuda, citing a baraita (דתניא) that the altar stands centered in the courtyard and is 32 cubits; line 35 עשר is the catchword, the baraita continues on 16b. Rashi (via 57-60): for R. Eliezer ben Yaakov the floor rises 20.5 cubits; for the Rabbis 19.5 leaving half a cubit; for Rabbi Yehuda the centered 9-cubit-high altar blocks the lower entrance (13.5 plus 9). Nothing is decided at the end of the amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Gemara",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "אמר רב הונא מאן תנא"},
+      "problem": "The step states Rav Huna's attribution of Middot (its own label says Rav Huna), but the speaker is given as the Gemara.",
+      "fix": "Rav Huna"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[0].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Adda bar Ahava",
+      "hebrew": {"src": "g", "lines": [20, 21], "quote": "ה\"נ מסתברא דר\"א בן יעקב היא"},
+      "problem": "The elevation test that supports R. Eliezer ben Yaakov is the anonymous Gemara (הכי נמי מסתברא); Rav Adda bar Ahava only appears at line 33 to dispute it. The step's own text says 'The Gemara tests'.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.resolution"],
+      "severity": "S1",
+      "rule": "S1 wrong direction of an argument (accepts/rejects)",
+      "quote": "Rav Adda bar Ahava accepts this as decisive proof",
+      "hebrew": {"src": "g", "lines": [33], "quote": "רב אדא בר אהבה אמר הא מני רבי יהודה היא"},
+      "problem": "Rav Adda bar Ahava does not accept the proof; he attributes the low eastern wall to Rabbi Yehuda instead, so the proof for R. Eliezer ben Yaakov is not decisive.",
+      "fix": "Rav Adda bar Ahava rejects it as decisive proof and argues that Rabbi Yehuda's centered, thirty-two-cubit altar also blocks the lower entrance."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice / added ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [33, 34], "quote": "המזבח ממוצע ועומד באמצע עזרה"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling; the page ends with Rav Adda bar Ahava's attribution unresolved. The sentence adds a later codifier's ruling the page does not contain.",
+      "fix": "Delete the sentence in both fields."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "Rav Huna identifies R. Eliezer ben Yaakov as the author of Tractate Middot, so the chamber placements in Middot's mishnah reflect his tannaitic view, resolving the contradiction.",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "מאן תנא מדות"},
+      "problem": "This is a purely analytical attribution of authorship, not a halachic ruling stated in the topic's lines; under P3 finalRuling must be empty for an analytical topic.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The elevation calculation initially supports R. Eliezer ben Yaakov, but Rav Adda bar Ahava disputes its decisiveness by offering Rabbi Yehuda's centered altar as an alternative explanation for the hidden entrance.",
+      "hebrew": {"src": "g", "lines": [33], "quote": "הא מני רבי יהודה היא"},
+      "problem": "The topic is analytical and the dispute is unresolved and cut off at the foot of the amud; under P3 finalRuling must be empty. It is a summary of the argument, not a ruling.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en", "rashi[16].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged between two lines), P7",
+      "quote": "the walls, etc.' - and you cannot establish it",
+      "hebrew": {"src": "r", "lines": [13], "quote": "מכלל דרישא ר\"א בן יעקב"},
+      "problem": "The English of Rashi 13 and 16 is exchanged. Rashi 13 says 'etc. It follows that the first clause is R. Eliezer ben Yaakov'; Rashi 16 says 'the walls etc. And you cannot establish it'.",
+      "fix": "rashi[13].en: \"etc.' - it follows that the first clause is also Rabbi Eliezer ben Yaakov's\"; rashi[16].en: \"the walls, etc.' - and you cannot establish it\""
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en", "rashi[34].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged between two lines), P7",
+      "quote": "the wall were too high - even though the gateways",
+      "hebrew": {"src": "r", "lines": [15], "quote": "דמדות ר\"א קאמר לה"},
+      "problem": "The English of Rashi 15 and 34 is exchanged. Rashi 15 says 'of Middot R. Eliezer stated it. As we learned: all'; Rashi 34 says 'the wall were high even though the gates'.",
+      "fix": "rashi[15].en: \"mishna of Middot is Rabbi Eliezer's own statement. 'As we learned: all\"; rashi[34].en: \"the wall were high - even though the gateways\""
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[23].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged between two lines), P7",
+      "quote": "toward the front of the Tent of Meeting,' etc. And if",
+      "hebrew": {"src": "r", "lines": [23], "quote": "לרגלי הר הבית שבו נכנסין לחיל"},
+      "problem": "The English of Rashi 23 and 33 is exchanged. Rashi 23 says 'at the foot of the Temple Mount, through which one enters the cheil'; Rashi 33 quotes Numbers 19:4 'toward the front of the Tent of Meeting etc. And if'.",
+      "fix": "rashi[23].en: \"at the foot of the Temple Mount, through which one enters the rampart (cheil)\"; rashi[33].en: \"toward the front of the Tent of Meeting,' etc. And if\""
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[6].speaker"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (baraita given as the amora's own words)",
+      "quote": "Rav Adda bar Ahava",
+      "hebrew": {"src": "g", "lines": [33, 34], "quote": "דתניא רבי יהודה אומר"},
+      "problem": "The centered thirty-two-cubit altar is Rabbi Yehuda's statement in a baraita that Rav Adda bar Ahava cites, not Rav Adda's own words; the step's text itself says 'Rabbi Yehuda holds'.",
+      "fix": "Baraita (Rabbi Yehuda), cited by Rav Adda bar Ahava",
+      "doubt": true
+    },
+    {
+      "id": "F11",
+      "layer": "sourceRef",
+      "paths": ["sugyot[1].argumentFlow[5].sourceRefs", "sugyot[1].argumentFlow[6].sourceRefs", "sugyot[0].argumentFlow[0].sourceRefs"],
+      "severity": "S3",
+      "rule": "P2",
+      "quote": "",
+      "problem": "These links name the right segment but give its first line (32, 1) rather than the line the words stand on (Rav Adda bar Ahava and the baraita on 33-34; Rav Huna on 5).",
+      "fix": "Keep the segment; line 33 for steps 6 and 7 of topic 2, line 5 for step 1 of topic 1 if the checker allows."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[5].type"],
+      "severity": "S3",
+      "rule": "P4",
+      "quote": "elaboration",
+      "problem": "Step labelled as Rav Adda bar Ahava's challenge is typed as elaboration; challenge fits better.",
+      "fix": "challenge"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 62, "rashiLinesChecked": 61, "segmentsChecked": 11},
+  "notChecked": ["Whether the 'three texts' in sugyot[0].learning.coreMove matches the previous amud's sources fully; only the context lines of 15b were available.", "Sefaria segment English (owner layer) read for agreement only; no finding filed."]
+}

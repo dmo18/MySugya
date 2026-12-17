@@ -1,0 +1,7 @@
+Ledger for Yoma 16a is filled at /tmp/rev/mc1-16a-l1/ledger.json. The checker still fails, but only on the six S3 defects I recorded, which need a repair or a lead ruling.
+1. Entries filled: 154 (69 for yoma-16a-s01 and 85 for yoma-16a-s02). Claims quoted: 336. Both topics have dafEndState (s01 COMPLETE, s02 MID_SENTENCE, ending on the catchword "עשר") and a full staleContentSweep. s01 also has a continuity declaration for its previous-amud background item.
+2. Defects, all S3, none S1 or S2. Four in s01 (dafLevel.summary, argumentFlow[step-01].label, display.whats, visualizableElements[0].item): the name "Hall of the Hearth" and "the previous amud" appear only on 15b, and line 1 names no hall. Two in s02: argumentFlow[step-05].sourceRefs[0].note links vilnaLine 30 while the words "the entrance was hidden" stand on line 31 (P2), and prerequisiteKnowledge[0] attributes the statement to Rav Huna, whose words are on line 5, outside the topic's range.
+3. Checker result: ledger-check prints FAIL. Every quote problem is fixed, and I wrote no leadRuling.
+4. Beyond the write-up, I saw nothing to report in the Sefaria English or the layout.
+5. A sourceRef or Rashi observation: none beyond the S3 above.
+mc1-16a-l1: entries=154 claims=336 defects S1=0 S2=0 S3=6

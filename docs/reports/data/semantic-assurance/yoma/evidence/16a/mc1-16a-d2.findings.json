@@ -1,0 +1,341 @@
+{
+ "reviewId": "mc1-16a-d2",
+ "daf": "16a",
+ "pageReading": "Lines 1-5: Mishna in Middot chambers (SE shewbread, NE Hasmonean altar stones, NW descent to immersion hall); Rav Huna asks who taught Middot: R. Eliezer ben Yaakov. Lines 6-19: Middot mishna on four Women's Courtyard chambers (SE nazirites, NE woodshed, NW lepers, SW R. EbY forgot; Abba Shaul: House of Oils), inferring Middot is R. EbY. Lines 20-32: 'so too it stands to reason': Middot mishnayot on walls, entrances 20x10, soreg, cheil 10 with 12 steps, 15 steps, 12 steps between Hall and altar, R. EbY's extra step and platform. Granted R. EbY the entrance was hidden; if Rabbis, half cubit visible; so Middot is R. EbY. Rav Adda bar Ahava: whose is it? R. Yehuda, baraita: altar centered in the courtyard, 32 cubits (continues, line 35 catchword 'ten').",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty-three",
+   "problem": "Rabbi Yehuda's baraita gives the altar as thirty-two cubits, not thirty-three. The summary says thirty-two, so the page contradicts itself.",
+   "fix": "Use thirty-two cubits in every field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ושלשים ושתים אמות היו לו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three explanations",
+   "problem": "Only two explanations are named (R. Eliezer ben Yaakov's added elevation, Rabbi Yehuda's centered altar), and the question itself lists two.",
+   "fix": "Which two explanations are offered ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "הא מני רבי יהודה היא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "problem": "The 'granted, if you say R. Eliezer ben Yaakov, that explains the hidden entrance' is the Gemara's voice; Rav Adda bar Ahava speaks only from line 33 (and the next step).",
+   "fix": "speaker: Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אי אמרת בשלמא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "be able to see the entrance of the Sanctuary",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "בכל בניני הר הבית היו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "throughout all the structures of the Temple Mount",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "היה יכול לראות את פתח ההיכל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "rose thirteen and a half cubits above the lower floor",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שלפנים הימנו פתחו של היכל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "the entrance of the Sanctuary, when he",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "קודם שהגיע למזבח והמזבח גובהו תשע"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "that teaches the eastern wall had to be low",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ועולה עד שקרקע פתח ההיכל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi line English does not translate its Hebrew",
+   "quote": "higher, until the floor level",
+   "problem": "The English shown for this Rashi line belongs to a different Rashi line; it does not translate this line's Hebrew.",
+   "fix": "Replace with the English of this line's own Hebrew (the English now shown fits another line, see the neighbouring swapped entry: 18<->39, 31<->60, 41<->59).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ר' יהודה היא דאמר המזבח עומד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling of the Rambam is on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר רב הונא מאן תנא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "the general rule that a doubt is always treated stringently",
+   "problem": "A halachic rule about doubt is not on the page or in its Rashi.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר רב הונא מאן תנא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "communal view",
+   "problem": "The page gives Rabbi Eliezer ben Yaakov's own statement; nothing speaks of a communal view.",
+   "fix": "reflect his view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר ר\"א בן יעקב שכחתי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The baraita in Middot",
+   "problem": "Middot is cited as a mishna (דתנן), not a baraita.",
+   "fix": "The mishna in Middot ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "דתנן עזרת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "initially supports R. Eliezer ben Yaakov, but Rav Adda bar Ahava disputes",
+   "problem": "The topic is analytical and undecided at the foot of the amud; finalRuling should be empty.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "הא מני רבי יהודה היא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "tag/detail",
+   "quote": "The low barrier",
+   "problem": "Rashi 48 describes the soreg as a lattice partition; 'low' is not on the page.",
+   "fix": "The lattice barrier ..."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "identifies R. Eliezer ben Yaakov as the author of Tractate Middot",
+   "problem": "Analytical topic; finalRuling is not a ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "using a second Middot mishna",
+   "problem": "The inference from the admission of forgetting is made by the Gemara (line 16 onward), not Rav Huna, who only states the attribution.",
+   "fix": "The Gemara supports him with ..."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].topicTags[5]"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "beit-hamoked",
+   "problem": "Beit HaMoked is not on this page.",
+   "fix": "Remove tag."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Sefaria English segments (owner layer) read only for gross errors",
+  "relatedSugyot ids on other amudim"
+ ]
+}
