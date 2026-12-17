@@ -23647,7 +23647,7 @@ const DAF_CONTENT = {
   "11a": {
     canonicalRef: "Yoma 11a",
     daf: "11a",
-    summary: "11a opens by identifying the tanna behind the baraita that all Temple gates lacked a mezuza except Nicanor Gate, concluding even R. Yehuda could hold it since gate and chamber form one combined rabbinic decree. The Gemara then broadens to general mezuza law: city gates and all four types of public gates require a mezuza, but Machoza's city gates lacked one due to the danger of checking - public mezuzot are checked only twice per jubilee, and a checker could be fined 1000 zuz. The rest of the daf debates whether storehouses for hay, cattle, wood, and general storage require a mezuza: Rav Kahana teaches before Rav Yehuda that all four are exempt because 'nashim ne'otot bahen' (women make use of them), a phrase the two amora'im read differently (bathe vs. adorn themselves) as each reading is challenged by a conflicting baraita, until Rav Kahana concludes the whole matter - both the meaning of the phrase and the status of standard storehouses - is a tannaitic dispute. A further baraita listing bathroom, tannery, bathhouse, and mikveh as always exempt is read by each amora according to his own reasoning, and the daf closes mid-sentence on a baraita that appears to obligate even barns, hay-storehouses, and wine/oil storehouses, a difficulty resolved only on 11b.",
+    summary: "11a begins by asking whether the baraita on the Temple gates (none of the gates there had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber) follows the Rabbis and not R. Yehuda, for whom the chamber's own mezuza is a decree; the Gemara answers that even R. Yehuda can hold it, because it is all one decree. A baraita then teaches that gates of houses, courtyards, provinces and towns all carry the mitzva. Abaye asks Rav Safra why the Rabbis put no mezuza on the gates of Machoza; Rav Safra's answer, that they were built to reinforce the akra of Kuvei, is rejected, and Abaye answers that it was because of danger, citing a baraita on how often mezuzot are checked and Rabbi Yehuda's report that an official took 1000 zuz from an examiner of mezuzot in Tzippori. Against R. Elazar's rule that agents of a mitzva are not harmed, the Gemara answers that a place where harm is fixed is different, citing Samuel's words 'Saul will hear and kill me.' Rav Kahana then teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt because women ne'otot in them, explained as bathing. Rav Yehuda objects from a baraita and reads ne'otot as adorning themselves; Rav Kahana objects from another baraita and argues that, as Rav Yehuda must speak of a tannaitic dispute, so may he, citing the baraita on 'your house' ('and some obligate'). Each amora reads that baraita by his own view, and the amud ends in the middle of a baraita on 'your gates' that the Gemara cites against Rav Yehuda.",
     sugyot: [
       {
         id: "yoma-011a-s01",
@@ -23662,28 +23662,28 @@ const DAF_CONTENT = {
         },
         display: {
           title: "The tanna behind the Temple-gates baraita",
-          oneLine: "The Gemara identifies whose view the baraita (all Temple gates lack mezuza except Nicanor Gate) reflects, and shows even R. Yehuda can hold it.",
-          shortSummary: "A baraita states all Temple gates lacked a mezuza except the Nicanor Gate, which had one because caretakers resided in its chambers. The Gemara asks whose view this is. The concern: if the baraita reflects R. Yehuda's position, does it create a gezeira ligzeira - a rabbinic decree protecting a rabbinic decree (Parhedrin chamber decree + Temple-gates decree)? The Gemara resolves this by treating the gate and the Parhedrin chamber as one unified decree, not two separate ones layered on each other.",
-          whats: "The Gemara identifies whose view the Temple-gates baraita reflects. The challenge: if it is R. Yehuda's view, then the Parhedrin chamber already has a mezuza only by rabbinic decree - can we pile a second rabbinic decree on top of that (the Temple-gates decree)? The Gemara resolves: the gate and chamber are treated as one unified decree, avoiding the gezeira ligzeira problem.",
-          hint: "The rule against gezeira ligzeira (a decree to protect a decree) is a significant principle limiting rabbinic legislation - so how does the Gemara let this baraita hold even for R. Yehuda?"
+          oneLine: "The Gemara suggests the baraita on the Temple gates follows the Rabbis and not R. Yehuda, then answers that even R. Yehuda can hold it, since it is all one decree.",
+          shortSummary: "A baraita says that none of the gates there (Rashi: the eastern gates of the Temple courtyard) had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber. The Gemara suggests that it follows the Rabbis and not R. Yehuda: for R. Yehuda the chamber's own mezuza is a decree, and would we then add a decree for a decree? It answers that even R. Yehuda can hold it, because the whole thing is one decree.",
+          whats: "The Gemara tests whose view the Temple-gates baraita follows. For R. Yehuda the Parhedrin chamber's mezuza is itself a decree, so a mezuza on the gate in front of it would look like a decree for a decree. The Gemara answers that the gate and the chamber are all one decree, so even R. Yehuda can hold the baraita.",
+          hint: "If the Parhedrin chamber's mezuza is itself a decree for R. Yehuda, how can the Nicanor Gate's mezuza still fit his view?"
         },
         learning: {
-          learnerQuestion: "Why does it matter which tanna authored the Temple-gates baraita? And what is the gezeira ligzeira problem?",
-          coreTension: "If R. Yehuda holds the Parhedrin mezuza is only rabbinic, then requiring mezuza for the Nicanor Gate (to protect people from thinking the Parhedrin chamber lacks one) would be a decree protecting a decree - normally forbidden. The Gemara needs to show this is not actually gezeira ligzeira.",
-          coreMove: "The Gemara collapses the gate and chamber into one combined rabbinic decree rather than treating them as two separate decrees in sequence. This avoids the prohibition on stacking rabbinic decrees.",
-          resolution: "The Temple-gates baraita can reflect R. Yehuda's position because gate and chamber form a single unit - the decree applies to the whole structure, not to each part separately.",
+          learnerQuestion: "Why would a mezuza on the Nicanor Gate seem to rule out R. Yehuda as the author of the baraita?",
+          coreTension: "For R. Yehuda the Parhedrin chamber's mezuza is itself a decree. A mezuza on the gate in front of the chamber would then be a decree added for a decree, which the Gemara's question ('and shall we arise and decree a decree for a decree?') treats as unacceptable.",
+          coreMove: "The Gemara answers that the chamber and the gate are not two decrees: 'it is all one decree.'",
+          resolution: "Even R. Yehuda can hold the baraita, because the mezuza on the gate and the mezuza on the chamber are one decree.",
           takeaway: {
-            type: "legal_principle",
-            text: "Rabbinic decrees that apply to connected structures can be treated as one ruling rather than two stacked decrees. The prohibition on gezeira ligzeira applies to distinct independent decrees, not to one ruling that covers a connected structure."
+            type: "conceptual",
+            text: "The Gemara first ties the baraita to the Rabbis to avoid a decree for a decree, then removes the problem by counting the gate and the chamber as a single decree, so R. Yehuda can hold it too."
           },
           reasoningPattern: {
             id: "gezeira-ligzeira-avoidance",
             category: "rabbinic legislation limits",
-            notes: "The Gemara avoids the gezeira ligzeira problem by recharacterizing the two rulings (gate + chamber) as one. This is a standard Talmudic move: when a logical problem threatens a ruling, reframe the ruling's scope."
+            notes: "A proposed attribution ('let us say it is the Rabbis and not R. Yehuda') rests on a rhetorical question about decreeing a decree for a decree, and is turned back by describing the case differently: 'it is all one decree.'"
           },
-          ahaMoment: "The Nicanor Gate specifically had a mezuza (unlike all other Temple gates) because a caretaker lived in its chambers. The gate requirement follows the residence - once someone genuinely lives there, the whole entrance requires a mezuza.",
-          learningBlocker: "Students may not understand why gezeira ligzeira is forbidden. The concern is that stacking rabbinic decrees leads to ever-expanding obligations that were never intended by Torah law. The Sages limited this by prohibiting decrees whose sole purpose is to protect another decree.",
-          memoryAnchor: "All Temple gates: no mezuza. Nicanor Gate: mezuza - because someone lived there. R. Yehuda can hold this without gezeira ligzeira because gate and chamber are one unit, not two decrees stacked."
+          ahaMoment: "The gate's mezuza is explained by what lies behind it: the baraita says the Parhedrin chamber was inside the Nicanor Gate, and the Gemara counts the gate's mezuza and the chamber's as one decree.",
+          learningBlocker: "The page does not explain why a decree for a decree is avoided; it only raises it as a question. The answer does not say such decrees are allowed; it says this case is a single decree.",
+          memoryAnchor: "Gates there: no mezuza. Nicanor Gate: mezuza, because the Parhedrin chamber is inside it. R. Yehuda too: it is all one decree."
         },
         lines: [
           { id: "yoma-011a-l01", kind: "gemara", he: "כׇּל הַשְּׁעָרִים שֶׁהָיוּ שָׁם לֹא הָיָה לָהֶם מְזוּזָה,\nחוּץ מִשַּׁעַר נִיקָנוֹר, שֶׁלִּפְנִים מִמֶּנּוּ לִשְׁכַּת\nפַּרְהֶדְרִין.",
@@ -23696,31 +23696,37 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "question",
-            label: "Who authored the Temple-gates baraita?",
+            type: "proposal",
+            label: "Let us say the baraita is the Rabbis and not R. Yehuda",
             speaker: "Gemara",
-            text: "A baraita teaches all Temple gates lacked a mezuza except Nicanor Gate (where caretakers resided). The Gemara asks: whose position does this reflect?",
+            text: "The baraita: none of the gates there (Rashi: the eastern gates of the Temple courtyard) had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber. The Gemara suggests it follows the Rabbis and not R. Yehuda, since for R. Yehuda the chamber's mezuza is itself a decree, and shall we then decree a decree for a decree?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l01",
                 vilnaLine: 1,
-                note: "Question about the baraita's authorship"
+                note: "The baraita on the gates and the Nicanor Gate"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l03",
+                vilnaLine: 3,
+                note: "Let us say it is the Rabbis and not R. Yehuda"
               }
             ]
           },
           {
             id: "step-02",
-            type: "resolution",
-            label: "Even R. Yehuda - gate and chamber are one decree",
+            type: "answer",
+            label: "Even R. Yehuda: it is all one decree",
             speaker: "Gemara",
-            text: "Even R. Yehuda can hold this view, because the decree applies to the gate and chamber as a unified structure. There is no gezeira ligzeira problem when a single decree covers connected elements.",
+            text: "Even if you say it is R. Yehuda, the whole thing is one decree, so the gate's mezuza is not a second decree added for the first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-011a-l06",
-                vilnaLine: 6,
-                note: "Resolution: unified decree avoids the stacking problem"
+                lineId: "yoma-011a-l03",
+                vilnaLine: 5,
+                note: "Even if you say R. Yehuda; it is all one decree"
               }
             ]
           }
@@ -23728,33 +23734,33 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The prohibition on gezeira ligzeira (stacking rabbinic decrees)",
-          "R. Yehuda's position that the Parhedrin chamber mezuza is only rabbinic",
+          "That the Rabbis avoid making a decree to protect another decree (gezeira ligzeira)",
+          "Background from 10b: the Gemara asked who taught this baraita, and R. Yehuda holds that the Parhedrin chamber's mezuza is a rabbinic enactment, while the Rabbis hold it is required",
           "Basic Temple geography and gate structure"
         ],
         misconceptions: [
           {
             misconception: "The Nicanor Gate had a mezuza because it was the most important gate.",
-            correction: "It had a mezuza because people (caretakers) lived in the chambers attached to it, not because of the gate's architectural or ritual prominence."
+            correction: "The baraita ties its mezuza to the Parhedrin chamber, which was inside it, not to the gate's prominence."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Temple gates diagram with Nicanor Gate highlighted as the only one with a mezuza"
+            item: "The gates there (Rashi: the eastern gates of the courtyard), with only the Nicanor Gate bearing a mezuza and the Parhedrin chamber inside it"
           },
           {
-            item: "Gate + chamber as unified structure diagram"
+            item: "Gate and chamber under one decree"
           }
         ],
         quizSeeds: [
           {
-            question: "Why did the Nicanor Gate have a mezuza when all other Temple gates did not?",
-            answer: "Because caretakers (gabba'im) resided in the chambers attached to the Nicanor Gate, making those chambers genuine residences that required a mezuza."
+            question: "According to the baraita, why did the Nicanor Gate have a mezuza when the other gates there did not?",
+            answer: "Because the Parhedrin chamber was inside it."
           },
           {
-            question: "Why does the Temple-gates decree not constitute a gezeira ligzeira for R. Yehuda?",
-            answer: "Because the gate and the Parhedrin chamber are treated as one unified structure subject to one decree, not two separate rabbinic decrees stacked on each other."
+            question: "Why does the Temple-gates baraita not amount to a decree for a decree for R. Yehuda?",
+            answer: "Because, the Gemara answers, the mezuza on the gate and on the chamber is all one decree, not a second decree added to protect the first."
           }
         ],
         finalRuling: "",
@@ -23781,29 +23787,29 @@ const DAF_CONTENT = {
           endVilnaLine: 25
         },
         display: {
-          title: "Which gates require a mezuza - and the danger of checking",
-          oneLine: "City gates and all four types of public gates require a mezuza, but Machoza's gates lacked one because checking a mezuza risked a 1000-zuz fine.",
-          shortSummary: "The Gemara establishes that city gates require a mezuza. It then asks why Machoza (a major Jewish city) had no mezuzot on its city gates. Rav Safra says the gates were structural reinforcements built into the wall, not real gates. Abaye challenges: then the fortified structure itself should require a mezuza. The real answer is danger: public mezuzot are checked only twice per jubilee (50 years), and Rav Yehuda relates that a certain Artavan who was checking mezuzot in the upper market of Tzippori was caught by an official and fined 1000 zuz. The Gemara asks: doesn't R. Elazar say agents of a mitzva are not harmed? It answers that this protection does not apply where the danger is fixed and known in advance, proving the point from the verse where Samuel feared Saul would kill him if he went to anoint David - an unrelated proof text about fixed danger, not a mezuza-checking incident.",
-          whats: "Two questions about city-gate mezuzot. First: why did Machoza's city gates lack mezuzot? Rav Safra's structural answer is rejected by Abaye. The real reason is danger: Rav Yehuda reports that Artavan was fined 1000 zuz by an official after checking mezuzot in Tzippori's upper market. The Gemara objects that agents of a mitzva are not harmed, and answers that this protection has an exception when the danger is fixed and predictable - proven from the verse where Samuel, told to anoint David, feared Saul would kill him if he found out.",
-          hint: "The principle 'shluchei mitzva einan nizzokin' (agents of a mitzva are not harmed) has a crucial exception - so how could Artavan still be fined 1000 zuz for checking a mezuza?"
+          title: "Which gates require a mezuza, and why Machoza's had none",
+          oneLine: "A baraita obligates gates of houses, courtyards, provinces and towns; Abaye explains that Machoza's gates had no mezuza because of danger, and the Gemara says R. Elazar's rule does not cover a place where harm is fixed.",
+          shortSummary: "A baraita teaches that gates of houses, courtyards, provinces and towns all carry the mitzva of mezuza, from 'on the doorposts of your house and on your gates.' Abaye asks Rav Safra why the Rabbis put no mezuza on the gates of Machoza (Rashi: a city most of whose people were Israelites). Rav Safra says those gates were built as reinforcement for the akra of Kuvei (Rashi: a structure built over them). Abaye objects that the akra itself should need a mezuza, since it holds a dwelling for the prison guard, as a synagogue with a dwelling for its attendant needs one. Rather, Abaye says, it was because of danger (Rashi: lest the king say they performed sorcery on his city's gates). He cites a baraita that a private mezuza is checked twice in seven years and a public one twice in a jubilee, and Rabbi Yehuda's report that an official found an examiner checking mezuzot in the upper market of Tzippori and took 1000 zuz from him. The Gemara asks: did not R. Elazar say agents of a mitzva are not harmed? It answers that where harm is fixed it is different, as Samuel said 'How can I go? Saul will hear and kill me.'",
+          whats: "Two steps about city gates. First, why did Machoza's gates lack a mezuza? Rav Safra's answer (they only reinforce the akra of Kuvei) is rejected by Abaye, who answers that it was because of danger, citing the baraita on checking mezuzot and Rabbi Yehuda's report of the examiner in Tzippori from whom an official took 1000 zuz. Second, the Gemara asks how there can be danger if agents of a mitzva are not harmed, and answers that a place where harm is fixed is different, as Samuel's fear of Saul shows.",
+          hint: "If the baraita obligates city gates, why did the Rabbis leave Machoza's gates without a mezuza, and why does R. Elazar's rule not remove the danger?"
         },
         learning: {
-          learnerQuestion: "If agents of a mitzva are divinely protected, why would checking a mezuza carry any real risk?",
-          coreTension: "The general principle protects mitzva agents from harm, but Artavan was fined 1000 zuz for checking a mezuza in Tzippori. The exception for 'fixed and predictable danger' explains why divine protection did not shield him.",
-          coreMove: "The Gemara distinguishes between unpredictable danger (covered by mitzva-agent protection) and danger that is fixed and known in advance (not covered), then proves the exception from Samuel's own words when told to anoint David.",
-          resolution: "Machoza's gates lacked mezuzot because the danger of checking was real and predictable: an official could fine the checker 1000 zuz, as happened to Artavan in Tzippori. This is the kind of fixed danger that mitzva-agent protection does not eliminate.",
+          learnerQuestion: "If city gates carry a mezuza obligation, why did Machoza's gates have none, and why does the rule that agents of a mitzva are not harmed not settle the matter?",
+          coreTension: "The baraita puts gates of provinces and towns under the mitzva, yet the Rabbis left Machoza's gates without a mezuza. Rav Safra's answer that they only reinforce the akra fails, since the akra itself houses the prison guard.",
+          coreMove: "Abaye explains the omission by danger, not by an exemption, and the Gemara defends this against R. Elazar's rule by saying that where harm is fixed the case is different, citing Samuel's fear of Saul.",
+          resolution: "On this page Abaye's answer stands: Machoza's gates had no mezuza because of danger, and R. Elazar's rule does not cover a place where harm is fixed.",
           takeaway: {
             type: "legal_principle",
-            text: "Mitzva-agent protection is not a blanket exemption from all harm. When danger is specific, predictable, and human in origin (like a legal fine), one should not rely on divine protection and may legitimately avoid the risky action."
+            text: "The gates of Machoza were left without a mezuza because of danger, and the Gemara says R. Elazar's rule that agents of a mitzva are not harmed does not apply where harm is fixed, citing Samuel's words 'Saul will hear and kill me.'"
           },
           reasoningPattern: {
             id: "shluchei-mitzva-exception",
             category: "halakhic principle with exception",
-            notes: "The exception (fixed predictable danger) is as important as the rule. Knowing when a principle does not apply is as essential as knowing the principle itself."
+            notes: "A first answer (the gates only reinforce the akra) is rejected from a baraita about a synagogue with an attendant's dwelling. The second answer (danger) is supported by a baraita and an incident, then defended against R. Elazar's principle with a verse."
           },
-          ahaMoment: "The proof for the exception comes from Samuel's own fear when God told him to anoint David: 'How can I go? Saul will hear and kill me.' Samuel never checked a mezuza - the Gemara cites him only to show that even a prophet recognizes fixed, known danger as different from ordinary risk.",
-          learningBlocker: "Students may conflate Artavan, who actually checked mezuzot and was fined, with Samuel, who is quoted only as a scriptural proof text about fixed danger. The Gemara actually says public mezuzot are required - the Machoza case is an exception justified by specific predictable danger, not a general exemption for public gates.",
-          memoryAnchor: "City gates need mezuza. Machoza: no mezuza. Why? Artavan was fined 1000 zuz for checking a mezuza in Tzippori. Mitzva-agent protection does not cover predictable human penalties - proven from Samuel's fear of Saul, a separate proof text, not a mezuza story."
+          ahaMoment: "The proof that fixed harm is different comes from Samuel: sent to anoint David (Rashi: at God's word), he asked 'How can I go? Saul will hear and kill me,' and God told him to take a heifer and say 'I have come to sacrifice to the Lord.' Samuel is not described as checking a mezuza.",
+          learningBlocker: "Keep the two people apart: the examiner in Tzippori is the one from whom an official took 1000 zuz; Samuel appears only in the verse the Gemara cites. And Machoza's gates lacked a mezuza because of danger, not because city gates are exempt: the baraita obligates them.",
+          memoryAnchor: "Your gates: houses, courtyards, provinces, towns. Machoza: no mezuza, because of danger. Tzippori examiner: 1000 zuz taken. R. Elazar's rule yields where harm is fixed: Samuel and Saul."
         },
         lines: [
           { id: "yoma-011a-l06", kind: "gemara", he: "תָּנוּ רַבָּנַן: ״בִּשְׁעָרֶיךָ״ — אֶחָד\nשַׁעֲרֵי בָתִּים וְאֶחָד שַׁעֲרֵי חֲצֵירוֹת וְאֶחָד\nשַׁעֲרֵי מְדִינוֹת וְאֶחָד שַׁעֲרֵי עֲיָירוֹת יֵשׁ בָּהֶן\nחוֹבַת מִצְוָה לַמָּקוֹם, מִשּׁוּם שֶׁנֶּאֱמַר: ״וּכְתַבְתָּם\nעַל מְזוּזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ״.",
@@ -23822,61 +23828,79 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "assertion",
-            label: "City gates require a mezuza",
-            speaker: "Gemara",
-            text: "The Gemara establishes that city gates and all four types of public gates require a mezuza. This raises the question about Machoza.",
+            type: "citation",
+            label: "Baraita: all kinds of gates carry the mitzva",
+            speaker: "Baraita",
+            text: "A baraita expounds 'your gates': gates of houses, gates of courtyards, gates of provinces and gates of towns alike carry the mitzva, as it says 'And you shall write them on the doorposts of your house and on your gates.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l06",
                 vilnaLine: 6,
-                note: "General rule: city gates require mezuza"
+                note: "The Sages taught: 'your gates'"
               }
             ]
           },
           {
             id: "step-02",
             type: "question",
-            label: "Why did Machoza's city gates lack mezuzot?",
-            speaker: "Gemara",
-            text: "Rav Safra's answer: the Machoza gates were structural reinforcements built into the city wall, not real gates. Abaye rejects this: then the whole fortified structure should require a mezuza.",
+            label: "Abaye asks Rav Safra about the gates of Machoza",
+            speaker: "Abaye",
+            text: "Abaye asks Rav Safra why the Rabbis put no mezuza on the gates (abulei) of Machoza. Rav Safra answers that they were made as reinforcement for the akra of Kuvei (Rashi: a structure built over the gates). Abaye objects that the akra itself should need a mezuza, since it has a dwelling for the prison guard, as a baraita teaches that a synagogue with a dwelling for its attendant requires a mezuza.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l10",
                 vilnaLine: 10,
-                note: "Rav Safra's answer rejected by Abaye"
+                note: "Abaye's question to Rav Safra"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l10",
+                vilnaLine: 13,
+                note: "Abaye's objection: the akra itself should need a mezuza"
               }
             ]
           },
           {
             id: "step-03",
-            type: "resolution",
-            label: "Real reason: danger from the checking fine",
-            speaker: "Gemara",
-            text: "The real reason Machoza's gates lacked mezuzot: public mezuzot are only checked twice per jubilee. Rav Yehuda relates that a certain Artavan, while checking mezuzot in the upper market of Tzippori, was caught by an official who fined him 1000 zuz.",
+            type: "answer",
+            label: "Abaye: because of danger",
+            speaker: "Abaye",
+            text: "Rather, Abaye says, it was because of danger (Rashi: lest the king say they performed sorcery on his city's gates). He cites a baraita that a private mezuza is checked twice in seven years and a public one twice in a jubilee, and Rabbi Yehuda's report of an examiner (artavin; Rashi: the man's name, or his trade) checking mezuzot in the upper market of Tzippori, whom an official (kasdor) found and took 1000 zuz from.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l17",
                 vilnaLine: 17,
-                note: "The danger reasoning and the Artavan incident"
+                note: "Abaye: because of danger, and the baraita on checking"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l19",
+                vilnaLine: 19,
+                note: "Rabbi Yehuda's report of the examiner in Tzippori"
               }
             ]
           },
           {
             id: "step-04",
-            type: "support",
-            label: "Proof from Samuel: fixed danger is an exception to mitzva-agent protection",
+            type: "answer",
+            label: "R. Elazar's rule, and the answer: fixed harm is different",
             speaker: "Gemara",
-            text: "The Gemara objects: didn't R. Elazar say agents of a mitzva are not harmed - so how was Artavan fined? It answers that this protection does not apply where the danger is fixed and known in advance, proving this from Samuel's words when told to anoint David: 'How can I go? Saul will hear and kill me.' Samuel's fear of a known, predictable threat is the proof text - he is not described as checking or declining to check a mezuza.",
+            text: "The Gemara asks: did not R. Elazar say that agents of a mitzva are not harmed? It answers that where harm is fixed it is different (Rashi: the ruler's pretexts are always ready), as it is written: Samuel said 'How can I go? Saul will hear and kill me,' and God said 'Take a heifer with you and say: I have come to sacrifice to the Lord.'",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l19",
-                vilnaLine: 19,
-                note: "R. Elazar's principle, the exception for fixed danger, and the Samuel proof text"
+                vilnaLine: 22,
+                note: "But did not R. Elazar say agents of a mitzva are not harmed"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l19",
+                vilnaLine: 23,
+                note: "Where harm is fixed it is different, and the verse about Samuel"
               }
             ]
           }
@@ -23884,18 +23908,18 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The principle that agents of a mitzva are divinely protected",
-          "The exception when danger is fixed and predictable",
-          "Mezuza checking obligations and the consequences of finding a defective mezuza"
+          "That a mezuza is affixed on doorposts, from the verse 'on the doorposts of your house and on your gates'",
+          "That a mezuza must be checked from time to time (the baraita on this page gives how often)",
+          "R. Elazar's rule, cited on this page, that agents of a mitzva are not harmed"
         ],
         misconceptions: [
           {
-            misconception: "Machoza's gates lacked mezuzot because they were not real gates or not obligated.",
-            correction: "City gates are obligated. Machoza's gates lacked mezuzot because of the specific danger of the checking fine - a predictable legal risk that mitzva-agent protection does not cover."
+            misconception: "Machoza's gates lacked mezuzot because city gates are not obligated.",
+            correction: "The baraita puts gates of provinces and towns under the mitzva. Rav Safra's answer that Machoza's gates only reinforce the akra was rejected; Abaye's answer is danger (Rashi: the king might say they performed sorcery on his city's gates)."
           },
           {
-            misconception: "Samuel checked (or refused to check) a mezuza and was fined or endangered for it.",
-            correction: "The mezuza-checking incident and 1000-zuz fine happened to Artavan in Tzippori's upper market. Samuel is quoted only for an unrelated verse - his fear that Saul would kill him if he went to anoint David - cited purely as scriptural proof that fixed, known danger is an exception to mitzva-agent protection."
+            misconception: "Samuel checked (or refused to check) a mezuza and was endangered for it.",
+            correction: "The examiner in Tzippori is the one from whom an official took 1000 zuz. Samuel is cited only for his words 'How can I go? Saul will hear and kill me,' to show that where harm is fixed the case is different."
           }
         ],
         relatedSugyot: [],
@@ -23904,20 +23928,20 @@ const DAF_CONTENT = {
             item: "City gate with mezuza on doorpost"
           },
           {
-            item: "Contrast: predictable danger (fine) vs. unpredictable danger (accident)"
+            item: "Contrast: R. Elazar's rule that agents of a mitzva are not harmed, and a place where harm is fixed"
           },
           {
-            item: "Timeline: Artavan checks a mezuza and is fined -> Gemara's objection from mitzva-agent protection -> proof from Samuel's fear of Saul"
+            item: "Sequence: an official takes 1000 zuz from the examiner in Tzippori -> the objection from R. Elazar's rule -> the answer from Samuel's fear of Saul"
           }
         ],
         quizSeeds: [
           {
             question: "Why did Machoza's city gates lack mezuzot even though city gates generally require them?",
-            answer: "Because checking public mezuzot carried a risk of a 1000-zuz fine if a defective mezuza was found, and since this danger was fixed and predictable, the protection for mitzva-agents did not apply."
+            answer: "Because of danger, Abaye says (Rashi: the king might say they performed sorcery on his city's gates). Checking mezuzot exposed the examiner: in Tzippori an official found one and took 1000 zuz from him."
           },
           {
-            question: "When does the principle 'shluchei mitzva einan nizzokin' NOT apply?",
-            answer: "When the danger is fixed and predictable. Divine protection applies to unexpected supernatural danger, not to predictable human-imposed consequences like legal fines."
+            question: "What does the Gemara answer to R. Elazar's rule that agents of a mitzva are not harmed?",
+            answer: "Where harm is fixed it is different, as Samuel said 'How can I go? Saul will hear and kill me,' and God told him to take a heifer and say he had come to sacrifice."
           }
         ],
         finalRuling: "",
@@ -23944,29 +23968,29 @@ const DAF_CONTENT = {
           endVilnaLine: 51
         },
         display: {
-          title: "Storehouses and the mezuza dispute between Rav Kahana and Rav Yehuda",
-          oneLine: "Rav Kahana and Rav Yehuda dispute what 'nashim ne'otot bahen' (women make use of them) means for exempting hay, cattle, wood and general storehouses from mezuza, and the debate ends as a tannaitic dispute.",
-          shortSummary: "Rav Kahana teaches before Rav Yehuda that storehouses for hay, cattle, wood, and general storage are all exempt from mezuza because women 'ne'otot' there, first explained as bathing. Rav Yehuda objects from a baraita that a cattle barn is exempt unconditionally, so Rav Kahana reinterprets ne'otot as adorning themselves - but a different baraita obligates a barn where women adorn themselves. Rav Kahana concludes both the meaning of ne'otot and the status of a standard storehouse are unresolved tannaitic disputes. Each amora then reads a further baraita (bathroom, tannery, bathhouse, mikveh always exempt) according to his own position, before a final baraita seemingly obligating barns and wine/oil storehouses cuts off mid-sentence.",
-          whats: "The storehouse debate shows how a single ambiguous phrase - 'nashim ne'otot bahen' - can be read two ways (bathe vs. adorn) and how each reading is tested against a conflicting baraita until the amora concedes the underlying law itself is disputed among tanna'im, not just the phrase's meaning. Hay, cattle, wood, and general storehouses are treated as one group throughout; there is no obligated/exempt split among these four in either amora's position - the dispute is whether the group is exempt only when women use it a certain way, or exempt outright.",
-          hint: "Can you track both layers of disagreement—what 'ne'otot' means and whether a standard storehouse is obligated or exempt—and explain why Rav Kahana concludes that both questions are tannaitic disputes?"
+          title: "Storehouses and mezuza: Rav Kahana and Rav Yehuda on 'ne'otot'",
+          oneLine: "Rav Kahana reads 'women ne'otot in them' as bathing and Rav Yehuda as adorning; each is challenged from a baraita, each reads the baraita on 'your house' by his own view, and the amud ends with a challenge to Rav Yehuda.",
+          shortSummary: "Rav Kahana teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt from mezuza because women ne'otot in them, explained as bathing. Rav Yehuda objects: then plain ones would be obligated, yet a baraita exempts a cattle barn. So he reads ne'otot as adorning: even though women adorn themselves there, they are exempt. Rav Kahana objects from a baraita that a cattle barn where women adorn themselves is obligated, and argues that as Rav Yehuda must call the adorning case a tannaitic dispute, the plain case is a tannaitic dispute too, citing the baraita on 'your house' ('and some obligate'), which goes on to exempt a bathroom, a tannery, a bathhouse, an immersion house and places where women ne'otot. Each amora reads this baraita by his own view, and the Gemara then cites a baraita on 'your gates' against Rav Yehuda, which is cut off mid-sentence at the foot of the amud.",
+          whats: "Two readings of one phrase, 'women ne'otot in them': bathe (Rav Kahana) or adorn themselves (Rav Yehuda). Each reading meets a baraita. Rav Kahana answers that either way a tannaitic dispute must be admitted, and the baraita on 'your house' ('and some obligate') is read by each amora to place the dispute where his reading needs it: in the plain case for Rav Kahana, in the adorning case for Rav Yehuda. The amud ends in the middle of a baraita cited against Rav Yehuda.",
+          hint: "Why does Rav Yehuda reject 'bathe' as the meaning of ne'otot, and how does Rav Kahana answer when Rav Yehuda's 'adorn' reading meets a baraita of its own?"
         },
         learning: {
-          learnerQuestion: "Why does the meaning of one word - 'ne'otot' - decide whether a storehouse needs a mezuza?",
-          coreTension: "A storehouse is exempt from mezuza only if it is not a genuine dwelling. 'Nashim ne'otot bahen' is the baraita's stated reason for exemption, but the word is ambiguous, and each proposed meaning is immediately contradicted by another baraita.",
-          coreMove: "Rather than settle on one meaning of 'ne'otot,' Rav Kahana ultimately argues that both the meaning of the word and the status of an ordinary (unmarked) storehouse are themselves disputed among tanna'im - the contradictions are not errors to reconcile but evidence of a real halakhic disagreement.",
-          resolution: "Left as a tannaitic dispute on this daf; the underlying question of standard storehouses continues on 11b, but this daf ends before stating its resolution.",
+          learnerQuestion: "What does 'women ne'otot in them' mean, and how does each meaning change which storehouses are exempt from mezuza?",
+          coreTension: "If ne'otot means bathe, the exemption rests on bathing, so a plain storehouse would be obligated, against a baraita that exempts a cattle barn. If it means adorn, a baraita obligates a cattle barn where women adorn themselves.",
+          coreMove: "Rav Kahana answers that each reading meets a tannaitic dispute: Rav Yehuda would have to call the adorning case a dispute, so the plain case may be one too, as the baraita on 'your house' says 'and some obligate.' Each amora then reads that baraita in line with his view.",
+          resolution: "Not settled on this amud. Each amora reads the baraita on 'your house' by his own view, and the amud ends in the middle of a baraita cited against Rav Yehuda.",
           takeaway: {
-            type: "legal_principle",
-            text: "When a legal formula's key term is ambiguous and each reading collides with a separate baraita, the Gemara may conclude that the underlying halakha is a genuine tannaitic dispute rather than force a single resolution."
+            type: "open_question",
+            text: "Rav Kahana (bathe) and Rav Yehuda (adorn) each keep their reading of ne'otot by placing the tannaitic dispute of the baraita on 'your house' where it suits him; the last challenge, against Rav Yehuda, is cut off at the foot of the amud."
           },
           reasoningPattern: {
             id: "ambiguous-term-reinterpretation-under-pressure",
             category: "interpretive dispute",
-            notes: "Rav Yehuda repeatedly refutes Rav Kahana's stated reason for an exemption by citing a baraita that contradicts the current reading of 'ne'otot.' Rav Kahana responds each time by proposing a new reading, until the pattern itself becomes the answer: this is a dispute, not a definition to be nailed down."
+            notes: "Each reading of ne'otot is challenged from a baraita: Rav Yehuda challenges 'bathe' from the cattle-barn baraita, and Rav Kahana challenges 'adorn' from the baraita on a barn where women adorn themselves. Rav Kahana then shows that either side must admit a tannaitic dispute, and each amora reads the same baraita in his own way."
           },
-          ahaMoment: "The exemption is never about hay vs. wood vs. wine specifically - all four storehouse types travel together in every version of the baraita. The entire fight is over what 'ne'otot' means and whether that meaning extends to the ordinary, non-marked case.",
-          learningBlocker: "Students may assume the four storehouse types (hay, cattle, wood, general storage) are being split into obligated and exempt subsets. They are not - in every reading, all four are grouped together, and the only variable is the interpretation of 'ne'otot' and the standard-use question.",
-          memoryAnchor: "Ne'otot = bathe (round 1) -> refuted by cattle-barn baraita. Ne'otot = adorn (round 2) -> refuted by a barn-where-they-adorn baraita. Round 3: it's a tannaitic dispute, on both questions."
+          ahaMoment: "Rav Kahana turns the objection around: if Rav Yehuda must say the adorning case is a tannaitic dispute, Rav Kahana may say the plain case is one, and the baraita's words 'and some obligate' let each amora place the dispute where his reading needs it.",
+          learningBlocker: "Keep the two readings apart. For Rav Kahana the four storehouses are disputed in the plain case (Rashi: where women adorn, all obligate). For Rav Yehuda they are disputed where women adorn, and all agree the plain case is exempt. The bathroom, tannery, bathhouse and immersion house are a separate clause of the baraita ('in truth they said').",
+          memoryAnchor: "Rav Kahana: ne'otot = bathe; the dispute is over the plain case. Rav Yehuda: ne'otot = adorn; the dispute is over adorning, and the plain case is exempt by all. Last word: the 'your gates' baraita against Rav Yehuda, cut off."
         },
         lines: [
           { id: "yoma-011a-l26", kind: "gemara", he: "תָּנֵי רַב כָּהֲנָא קַמֵּיהּ דְּרַב\nיְהוּדָה: בֵּית הַתֶּבֶן וּבֵית הַבָּקָר וּבֵית הָעֵצִים\nוּבֵית הָאוֹצָרוֹת פְּטוּרִים מִן הַמְּזוּזָה, מִפְּנֵי\nשֶׁהַנָּשִׁים נְאוֹתוֹת בָּהֶן. וּמַאי ״נְאוֹתוֹת״? רוֹחֲצוֹת.\nאֲמַר לֵיהּ רַב יְהוּדָה: טַעְמָא דְּרוֹחֲצוֹת, הָא סְתָמָא\n— חַיָּיבִין? וְהָתַנְיָא: רֶפֶת בָּקָר פְּטוּרָה מִן הַמְּזוּזָה!",
@@ -24001,102 +24025,138 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "assertion",
-            label: "Rav Kahana: hay, cattle, wood, storehouse - all exempt because women 'ne'otot' there = bathe",
+            label: "Rav Kahana: four storehouses exempt because women 'ne'otot' there, meaning bathe",
             speaker: "Rav Kahana",
-            text: "Rav Kahana teaches before Rav Yehuda that storehouses for hay, cattle, wood, and general storage are all exempt from mezuza because women 'ne'otot' (make use of) them - explained as bathing there. Rav Yehuda objects: if the reason is bathing, a standard (non-bathing) storehouse should be obligated - but a baraita says a cattle barn is exempt unconditionally.",
+            text: "Rav Kahana teaches before Rav Yehuda that a hay house, a cattle house, a wood house and storehouses are exempt from mezuza because women ne'otot in them, and ne'otot is explained as bathing. Rav Yehuda objects: if the reason is bathing, plain ones would be obligated, yet a baraita teaches that a cattle barn is exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l26",
                 vilnaLine: 26,
-                note: "Rav Kahana's baraita and Rav Yehuda's first challenge from the unconditional cattle-barn exemption"
+                note: "Rav Kahana's teaching before Rav Yehuda"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l26",
+                vilnaLine: 30,
+                note: "Rav Yehuda's objection from the cattle-barn baraita"
               }
             ]
           },
           {
             id: "step-02",
-            type: "counter",
-            label: "Reinterpreting ne'otot as 'adorn themselves' - and a new contradiction",
-            speaker: "Gemara",
-            text: "The Gemara reinterprets: 'ne'otot' means women adorn themselves there, and the baraita teaches that even where women adorn themselves, the storehouse is exempt. Rav Kahana's revised reading is itself contradicted: a baraita states that a barn where women adorn themselves IS obligated in mezuza.",
+            type: "proposal",
+            label: "Rav Yehuda reads ne'otot as 'adorn themselves'; Rav Kahana objects",
+            speaker: "Rav Yehuda",
+            text: "Rav Yehuda proposes that ne'otot means adorn themselves, and the teaching says: even though women adorn themselves in them, they are exempt. Rav Kahana objects from a baraita: a cattle barn is exempt from mezuza, but one in which women adorn themselves is obligated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l32",
                 vilnaLine: 32,
-                note: "Second reading of ne'otot and its own contradicting baraita"
+                note: "Rather, ne'otot means adorn themselves"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l32",
+                vilnaLine: 33,
+                note: "Rav Kahana's objection"
               }
             ]
           },
           {
             id: "step-03",
-            type: "resolution",
-            label: "Rav Kahana: it is a tannaitic dispute - on both questions",
+            type: "counter_objection",
+            label: "Rav Kahana: you must speak of a tannaitic dispute, and so may I",
             speaker: "Rav Kahana",
-            text: "Rav Kahana concludes that whether 'adorning' produces exemption is itself a dispute among tanna'im - and, by the same token, so is the status of a standard storehouse, since a baraita on the exclusion of 'your house' both exempts these storehouses and notes that some obligate them.",
+            text: "Rav Kahana argues that Rav Yehuda would have to say the adorning case is a tannaitic dispute, and for his own reading the plain case is a tannaitic dispute too. He cites a baraita: 'your house' means a house designated for you, excluding a hay house, a cattle house, a wood house and storehouses, which are exempt from mezuza, and some obligate them.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l36",
                 vilnaLine: 36,
-                note: "Rav Kahana generalizes: both the adorning question and the standard-use question are tannaitic disputes"
+                note: "Rather, what do you have to say; for me too the plain case is a tannaitic dispute"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l36",
+                vilnaLine: 37,
+                note: "The baraita on 'your house'"
               }
             ]
           },
           {
             id: "step-04",
-            type: "support",
-            label: "A further baraita: bathroom, tannery, bathhouse, mikveh always exempt",
+            type: "citation",
+            label: "The baraita goes on: in truth they said",
             speaker: "Baraita",
-            text: "A baraita states that in truth, a bathroom, a tannery, a bathhouse, and an immersion-house, and any place of which women make use, are exempt from mezuza - a ruling that fits neither Rav Kahana's nor Rav Yehuda's position as stated, so each interprets it according to his own reasoning.",
+            text: "The same baraita continues: in truth they said, a bathroom, a tannery, a bathhouse, an immersion house, and those in which women ne'otot are exempt from mezuza. The Gemara says that Rav Kahana explains it by his reasoning and Rav Yehuda by his.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l38",
                 vilnaLine: 38,
-                note: "The 'be'emet amru' baraita and the need for each amora to reconcile it with his own view"
+                note: "In truth they said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l38",
+                vilnaLine: 40,
+                note: "Each amora explains it by his reasoning"
               }
             ]
           },
           {
             id: "step-05",
-            type: "assertion",
-            label: "Rav Kahana's and Rav Yehuda's respective readings of the be'emet amru baraita",
+            type: "interpretation",
+            label: "How Rav Kahana and Rav Yehuda each read the baraita",
             speaker: "Gemara",
-            text: "Rav Kahana reads the baraita as: storehouses are exempt only in the standard case, with some who obligate the standard case; the bathroom/tannery/bathhouse/mikveh group is exempt because women bathe there, and both public and private bathhouses are included despite the private bathhouse having less filth. Rav Yehuda reads it as: storehouses are exempt even where women adorn themselves, with some who obligate the adorning case; but everyone agrees the standard case is exempt, and the bathroom/tannery/bathhouse/mikveh group is exempt because its filth is extensive.",
+            text: "Rav Kahana reads: the four storehouses are exempt in the plain case, and some obligate them in the plain case; and in truth they said that a bathroom, a tannery, a bathhouse, an immersion house and places where women ne'otot, meaning bathe, are exempt. The Gemara asks that this is the same as the bathhouse, and answers that the baraita teaches both a public bathhouse, whose filth is great, and a private one, whose filth is not great and which one might have thought obligated. Rav Yehuda reads: the storehouses are exempt even where women adorn themselves, and some obligate where they adorn, but in the plain case all agree they are exempt; and a bathroom, a tannery, a bathhouse and an immersion house are exempt even though women adorn themselves in them, because their filth is great.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l41",
                 vilnaLine: 41,
-                note: "Rav Kahana's reconciliation, including the public-vs-private bathhouse distinction"
+                note: "Rav Kahana's reading"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l44",
+                vilnaLine: 44,
+                note: "If so, this is the bathhouse; public and private bathhouse"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l45",
                 vilnaLine: 45,
-                note: "Rav Yehuda's reconciliation begins at the end of the line and continues through line 48"
+                note: "Rav Yehuda's reading begins at the end of the line"
               }
             ]
           },
           {
             id: "step-06",
-            type: "complication",
-            label: "A baraita seemingly obligating barns and storehouses challenges Rav Yehuda - daf ends mid-sentence",
+            type: "challenge",
+            label: "A baraita on 'your gates' against Rav Yehuda; the amud ends mid-sentence",
             speaker: "Gemara",
-            text: "The Gemara challenges Rav Yehuda: does everyone really agree the standard storehouse is exempt? A baraita on 'your gates' lists gates of houses, courtyards, cities, and towns, and also a barn, chicken coops, a hay-storehouse, and wine and oil storehouses, as all obligated in mezuza. The Gemara begins to qualify this baraita but the daf cuts off mid-word; the resolution continues on 11b.",
+            text: "The Gemara asks: according to Rav Yehuda all agree the plain case is exempt, but a baraita on 'your gates' teaches that gates of houses, courtyards, provinces and towns, and a barn, chicken coops, a hay store, wine stores and oil stores are obligated in mezuza. The baraita goes on 'One might think I include even ...', and the sentence is cut off at the foot of the amud; it continues on 11b.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l48",
                 vilnaLine: 48,
-                note: "The obligating baraita challenging Rav Yehuda"
+                note: "And according to Rav Yehuda, the plain case is exempt by all?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-011a-l48",
+                vilnaLine: 50,
+                note: "One might think I include even"
               },
               {
                 sourceType: "gemara",
                 lineId: "yoma-011a-l51",
                 vilnaLine: 51,
-                note: "Daf ends mid-sentence; continues on 11b"
+                note: "Catchword; the sentence continues on 11b"
               }
             ]
           }
@@ -24110,27 +24170,27 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "Hay and cattle storehouses are exempt while wood and wine storehouses are obligated, as if the four types split into two groups.",
-            correction: "All four storehouse types (hay, cattle, wood, general storage) are grouped together in every version of the baraita discussed on this daf. The dispute is not about which of the four types is obligated, but about what 'ne'otot' means and whether the standard (unmarked) case is exempt or obligated - a question left as an unresolved tannaitic dispute."
+            misconception: "Rav Kahana gives up his reading of ne'otot and simply concludes that the matter is unresolved.",
+            correction: "Rav Kahana keeps 'bathe'. He argues that Rav Yehuda too must speak of a tannaitic dispute, and the baraita on 'your house' ('and some obligate') shows a dispute that each amora places according to his reading: in the plain case for Rav Kahana, in the adorning case for Rav Yehuda."
           }
         ],
         relatedSugyot: [],
         visualizableElements: [
           {
-            item: "Two successive readings of 'ne'otot' (bathe, then adorn), each defeated by a different baraita"
+            item: "Two readings of 'ne'otot' (bathe for Rav Kahana, adorn for Rav Yehuda), each met by a baraita"
           },
           {
-            item: "The four storehouse types (hay, cattle, wood, general storage) moving together as one exempt group across every reading"
+            item: "The baraita on 'your house' read two ways: the dispute placed in the plain case (Rav Kahana) or in the adorning case (Rav Yehuda)"
           }
         ],
         quizSeeds: [
           {
-            question: "According to the baraita Rav Kahana first teaches, why are storehouses for hay, cattle, wood, and general storage exempt from mezuza?",
-            answer: "Because 'nashim ne'otot bahen' (women make use of them) - first explained to mean that women bathe there, making it inappropriate to affix a mezuza."
+            question: "In the teaching Rav Kahana brings, why are a hay house, a cattle house, a wood house and storehouses exempt from mezuza, and what does ne'otot mean there?",
+            answer: "Because women ne'otot in them, explained as bathing (Rashi: a place of disgrace where they stand undressed, so a mezuza there is not fitting to the honor of Heaven)."
           },
           {
-            question: "What is Rav Kahana's ultimate resolution to the repeated contradictions over the meaning of 'ne'otot'?",
-            answer: "That both the meaning of 'ne'otot' and the status of a standard (unmarked) storehouse are themselves disputed among tanna'im, rather than a single settled halakha."
+            question: "Which reading of ne'otot does Rav Yehuda propose, and what baraita does Rav Kahana bring against it?",
+            answer: "Rav Yehuda reads it as adorning themselves (exempt even though women adorn there); Rav Kahana cites a baraita that a cattle barn is exempt but one in which women adorn themselves is obligated."
           }
         ],
         finalRuling: "",
@@ -24150,17 +24210,17 @@ const DAF_CONTENT = {
       {
         he: "גְּזֵירָה לִגְזֵירָה",
         translit: "Gezeira ligzeira",
-        en: "A decree to protect a decree - normally prohibited in rabbinic legislation. The Gemara avoids this problem for the Temple-gates ruling by treating gate and chamber as one unified structure subject to a single decree."
+        en: "A decree made to protect another decree. The Gemara raises it as an objection ('and shall we arise and decree a decree for a decree?') and answers that for the Nicanor Gate and the Parhedrin chamber it is all one decree."
       },
       {
         he: "שְׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִין",
         translit: "Shluchei mitzva einan nizzokin",
-        en: "Agents performing a mitzva are not harmed. A general principle of divine protection, with a crucial exception: when danger is fixed and predictable (like a legal fine), one may not rely on this protection."
+        en: "Agents of a mitzva are not harmed: R. Elazar's statement, cited on this page. The Gemara answers that where harm is fixed it is different (Rashi: the ruler's pretexts are always ready), citing Samuel's words 'How can I go? Saul will hear and kill me.'"
       },
       {
         he: "אוֹצָר",
         translit: "Otsar",
-        en: "Storehouse or treasury. The Gemara debates whether storehouses for hay, cattle, wood, and general storage require a mezuza, turning on the meaning of 'nashim ne'otot bahen' and left as an unresolved tannaitic dispute."
+        en: "Storehouse. Rav Kahana's baraita exempts a hay house, a cattle house, a wood house and storehouses (Rashi: of wine, oil and grain, where no one lives) from mezuza; Rav Kahana and Rav Yehuda read its reason, 'women ne'otot in them', differently."
       }
     ],
     rashiLines: [
