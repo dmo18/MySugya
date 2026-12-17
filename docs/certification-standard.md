@@ -56,7 +56,8 @@ correction), the English it quotes is in that segment's shown English and
 nowhere in the write-up or the Rashi English, its Hebrew is quoted from that
 segment, the reviewer filed it as S1 or S2 (a lead cannot raise an S3 into
 this class), and an independent adjudicator on another model confirmed it
-with `"ownerLayer": true`. The record lists it under
+with `"ownerLayer": true`; without that ruling it counts in full as an S1 or
+S2. The record lists it under
 `ownerFlaggedFindings` and stays incomplete until `ownerLayerFlags` has an
 entry that opens with `<reviewId> <findingId>`. Layout findings still count
 in full, because the layout fingerprint also carries topic placement, which

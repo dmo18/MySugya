@@ -1226,6 +1226,10 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
             continue
         owner = (v12 and ruling.get("verdict") == "CONFIRMED" and f.get("severity") in BLOCKING
                  and ruling.get("severity", f.get("severity")) in BLOCKING and owner_layer_finding(f, packet))
+        if v12 and owner and not needs_independent_ruling(f, ruling, key) and not isinstance(independent.get(fid), dict):
+            # The lead confirmed it as a real error; without an independent
+            # confirmation that it is the owner's layer it simply counts in full.
+            owner = False
         if v12 and (owner or needs_independent_ruling(f, ruling, key)):
             ind = independent.get(fid)
             ind_verdicts = VERDICTS_V12 if ruling.get("verdict") == "PLANTED" else VERDICTS

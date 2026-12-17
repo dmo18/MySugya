@@ -1066,7 +1066,9 @@ def test_owner_layer() -> None:
                 return mc.build_record("demo", "2a", meta)
 
             rec, problems = build(seg, independent=False)
-            check(any("owner-layer flag" in x for x in problems), "the lead alone cannot park an owner-layer S2")
+            check(not any(r["confirmed"].get("ownerFlagged") for r in rec["reviews"])
+                  and any(r["confirmed"]["S2"] for r in rec["reviews"]) and st(rec)[0] != "MEASURED",
+                  "the lead alone cannot park an owner-layer S2: without an independent ruling it counts in full")
             rec, problems = build(seg)
             check(not problems and rec["reviews"][0]["confirmed"]["S2"] == 0
                   and rec["reviews"][0]["confirmed"].get("ownerFlagged") == 1, "an owner-layer S2 is counted apart")
