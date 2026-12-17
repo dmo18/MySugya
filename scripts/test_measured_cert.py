@@ -1222,11 +1222,23 @@ def test_withdraw_pinned() -> None:
     check(mc.validate_record("yoma", r, live=False)[0] == "INVALID", "a withdrawn pinned record that was also edited loses its pin")
 
 
+def test_quote_word_boundary() -> None:
+    """A quote counts as planted text only as whole words: "agrees" is not in
+    the clean "disagrees" (Yoma 14b d1 F4, 2026-12-17)."""
+    seed = {"id": "SEED-01", "kind": "rashi-polarity", "severity": "S1", "layer": "rashiEn", "paths": ["rashi[3].en"],
+            "edits": [{"path": "rashi[3].en", "before": "Yom Kippur disagrees with the mishnayot of the order",
+                       "after": "Yom Kippur agrees with the mishnayot of the order"}]}
+    check(mc.quotes_plant({"quote": "agrees with the mishnayot of the order"}, seed),
+          "a quote of the planted word is a catch even when the clean word contains it")
+    check(not mc.quotes_plant({"quote": "with the mishnayot of the order"}, seed),
+          "a quote of words the clean text also has is not a catch")
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
                test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
                test_withdraw_pinned, test_s3_needs_independent,
-               test_earlier_ledger_binding):
+               test_earlier_ledger_binding, test_quote_word_boundary):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

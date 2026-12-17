@@ -1,0 +1,15 @@
+I read the Hebrew of Yoma 14b first, lines 1 to 31, then checked all 59 Rashi lines (the English and which Gemara lines they show under), all 10 segments, and every write-up field, line range and source link against it. Findings are in /tmp/rev/mc1-14b-c3/findings.json, and reviewer_selfcheck.py passes it.
+
+S1 findings:
+- Topic s02: Rav Huna and R. Shimon Ish HaMitzpa are swapped throughout.
+- Topic s02 background: the burnt-offering blood is said to go on "three" corners. Rashi on the page says two.
+- Topic s03, step 5: Abaye is given as the speaker, but the Gemara speaks there.
+- Rashi 13 and 38: the English says "agrees" where the Hebrew says disagrees.
+- Rashi 24 and 41: the English of the two lines is swapped.
+
+S2 findings:
+- Topic s01: a sentence on later practice and a Rambam ruling, neither on the page.
+- Topic s03, step 4: the baraita is called a Mishnah.
+- Topic s03: the bottom-line ruling is filled in although the dispute is left open on this page.
+
+mc1-14b-c3: S1=6 S2=4 S3=0

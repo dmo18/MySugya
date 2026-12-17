@@ -1,0 +1,15 @@
+Ledger audit of Yoma 14b, review id mc1-14b-l1. I filled /tmp/rev/mc1-14b-l1/ledger.json in place and never wrote a leadRuling.
+
+1. Entries filled: all entries in the three topics (s01, s02, s03). That covers the page summary, the glossary, and every authored field. METADATA entries have a one-sentence note and SEMANTIC entries have claims.
+2. Claims quoted: about 330 claims. Each is a Hebrew quote from a Gemara line (src g), a Rashi entry (src r) or the previous amud (src p). The Rashi quotes are used for the five/two lamp assignment and Abba Shaul's order. The previous-amud quotes (14a lines 18, 19, 20, 42, 45) all back s01 prerequisiteKnowledge[0] and carry previousAmudContext true.
+3. Defects recorded: S1=0, S2=0, S3=2.
+   - s01 display.oneLine: "pure again at sunset" is the write-up's own inference. The Hebrew says only that he immerses and waits for sunset (P5).
+   - s01 display.whats: "whatever the sprinkling did to him is over before the next day's service" is the write-up's own inference, with the same Hebrew basis (P5).
+4. Other points:
+   - All dafEndState and stale-content sweep fields are filled. s01 and s02 are COMPLETE. s03 is MID_SENTENCE, because line 31 is only "בעידן", the start of the Rabbis' answer.
+   - The live page has no continuity declaration on s01, and the checker refused the previous-amud quotes without one. I wrote one into the ledger's s01 `continuity` field, covering 14a lines 18 to 45. The lead should confirm that is acceptable.
+   - Possible S3, not recorded as defects: the glossary headword pointing אִישׁ הַמִּצְפֶּה (segol) differs from the segment's הַמִּצְפָּה (qamets), and קְטֹרֶת differs from the segment's קְטוֹרֶת. I judged both pointing-style variants (P6 S3).
+   - Possible S3, not recorded as a defect: the s02 range ends at line 15, but the last words "המצפה הוא" of segment l14 stand at the head of line 16. That is a P11 coordinate point.
+5. Checker result: ledger-check reports FAIL. It lists only the two recorded S3 defects above, each of which needs a repair or a lead ruling of S3 or NONE. No quote problems remain.
+
+mc1-14b-l1: defects S1=0 S2=0 S3=2

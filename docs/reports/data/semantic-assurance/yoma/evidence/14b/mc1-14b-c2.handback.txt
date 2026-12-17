@@ -1,0 +1,16 @@
+I read the Hebrew of 14b first, then checked these against it: all three topics, the summary, the glossary, each argumentFlow speaker, the reversal words, prerequisiteKnowledge, all 59 Rashi English lines and their links, the source links and line ranges, and the segment English. The findings are in /tmp/rev/mc1-14b-c2/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+The main errors I found:
+- In topic 2 (yoma-14b-s02), Rav Huna and R. Yochanan are swapped across many fields. The Hebrew has Rav Huna on Tamid (line 7) and R. Yochanan on the order of Yoma (lines 14-15).
+- In topic 2, a prerequisite item says the blood goes on "three" corners. Rashi 22 says two corners.
+- In topic 1, the oneLine says he is "impure again at sunset".
+- In topic 1, finalRuling states a halacha the page does not give.
+- In topic 3, the speaker of Abba Shaul's reason is given as Abaye, not the Gemara.
+- In topic 3, the whats adds "The Rambam rules in accordance with this view."
+- In topic 3, the Rabbis' reading is called a reading "of the Mishnah" instead of the verse.
+- Rashi English is swapped between entries 6 and 10, and between entries 24 and 33.
+- Rashi 13 English says "agrees" where the Hebrew says disagrees.
+
+Not checked: the Hebrew letters against a printed Vilna, and the Sefaria English beyond comparing it with the Hebrew.
+
+mc1-14b-c2: S1=15 S2=3 S3=0

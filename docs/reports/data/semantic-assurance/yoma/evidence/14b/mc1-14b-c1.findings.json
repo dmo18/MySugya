@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-14b-c1",
+  "daf": "14b",
+  "pageReading": "L1: end of the 14a mishna quote (dip the tops of the stalks and sprinkle). L1-3: Abaye: even say R. Akiva; the priest serves all day, toward evening (ulefanya) they sprinkle on him, he immerses and does ha'arev shemesh (becomes pure at sunset). L3-4: the Gemara quotes the mishna: burns the incense and tends the lamps, so incense first. L5-7: contradiction from Tamid: inner altar ashes, menorah, then incense. L7-8: Rav Huna: the tanna of Tamid is R. Shimon Ish HaMitzpa. L8-11: but we hear the opposite of him: mishna (Tamid) northeast corner gives east-north, southwest gives west-south; L11-14: a teaching on it: R. Shimon Ish HaMitzpa changes in the Tamid, at southwest he gives west and then south. L14-16: Rather R. Yochanan: the tanna of Seder Yoma is R. Shimon Ish HaMitzpa. L16-20: Yoma against Yoma: second lottery (slaughter, toss, inner altar ashes, menorah ashes, limbs to ramp), third lottery new ones for incense. L20-22: Abaye: here tending of two lamps, there tending of five. L22-24: Gemara: is incense the break? But Abaye's traditional order has the blood of the tamid as the break. L24-28: They say: that is Abba Shaul, this the Rabbis; baraita: not tend then burn but burn then tend; Abba Shaul: tends then burns. L28-30: Abba Shaul's verse (bevoker bevoker behetivo et hanerot, then yaktirena). L30-31: and the Rabbis? what does the Merciful One say: be'idan (cut off, continues on 15a). Rashi: 1-2 dipping measure; 2-8 Tamid mishnayot order; 9-26 Rav Huna and the corner gifts; 26-35 R. Shimon's change; 36-40 R. Yochanan, Yoma disagrees with Tamid; 41-51 lotteries, new priests; 51-54 pause between five and two lamps, our tanna has incense as break; 54-58 Abaye's order, the baraita, Abba Shaul with the blood as the pause; 59 catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.oneLine"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure/impure)",
+      "quote": "and is impure again at sunset",
+      "hebrew": {"src": "g", "lines": [3, 3], "quote": "וטביל ועביד הערב השמש"},
+      "problem": "After immersion, ha'arev shemesh (sunset) makes him pure, not impure. The oneLine reverses the outcome.",
+      "fix": "immerses, and is pure at sunset."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice / ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אביי אמר אפילו תימא"},
+      "problem": "Nothing on the page reports any later codifier's ruling; Abaye only gives an answer to a difficulty.",
+      "fix": "Delete the Rambam sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion: Abaye keeps the mishna in line even with R. Akiva by timing",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אביי אמר אפילו תימא"},
+      "problem": "Abaye's statement is an analytical answer to a difficulty, not a ruling the lines state; the field must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice / ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [14, 15], "quote": "מאן תנא סדר יומא"},
+      "problem": "The topic is a tanna-attribution discussion; no ruling, and certainly no Rambam, is on the page.",
+      "fix": "Delete the Rambam sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.title", "sugyot[2].display.oneLine", "sugyot[2].display.whats", "sugyot[2].learning.coreMove", "sugyot[2].learning.learningBlocker", "sugyot[2].learning.ahaMoment", "sugyot[2].learning.memoryAnchor", "sugyot[2].argumentFlow[1].label", "sugyot[2].argumentFlow[1].text", "sugyot[2].misconceptions[0].misconception", "sugyot[2].misconceptions[0].correction", "sugyot[2].misconceptions[1].correction", "sugyot[2].visualizableElements[0].item", "sugyot[2].visualizableElements[1].item", "sugyot[2].quizSeeds[0].question", "sugyot[2].quizSeeds[0].answer", "sugyot[2].quizSeeds[1].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "Five lamps or three? ... here it speaks of tending three lamps, there of tending five lamps ... between the three mishnayot of Yoma ... assigns the three orders",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "כאן בהטבת שתי נרות כאן בהטבת חמש נרות"},
+      "problem": "Abaye distinguishes tending two lamps from tending five (Rashi 52: חוזר ומטיב שתים). The topic says three throughout; it also speaks of 'three orders' and 'three mishnayot' where the page has two (Abba Shaul's and the Rabbis'; the two Yoma mishnayot). The step's own source note and the summary and glossary say two, so the screen contradicts itself.",
+      "fix": "Replace 'three lamps' with 'two lamps' everywhere in the topic; 'the two orders'; 'the two mishnayot of Yoma'."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[5].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Abaye",
+      "hebrew": {"src": "g", "lines": [30, 30], "quote": "ורבנן מאי קאמר רחמנא"},
+      "problem": "The question 'and the Rabbis?' on lines 30-31 is the anonymous Gemara, not Abaye.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[5].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer / misleading",
+      "quote": "their reading of the Mishnah begins with the word",
+      "hebrew": {"src": "g", "lines": [28, 30], "quote": "ורבנן מאי קאמר רחמנא"},
+      "problem": "The Gemara asks how the Rabbis read the verse ('what is the Merciful One saying'), not the Mishnah.",
+      "fix": "their reading of the verse begins with the word"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en", "rashi[40].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "since we hear him disagree with the unattributed mishna of Tamid ... arranged one after another in the order of his service",
+      "hebrew": {"src": "r", "lines": [3, 3], "quote": "סדורות זו אחר זו כסדר עבודתו"},
+      "problem": "Entry 3's English belongs to entry 40 (דשמעינן ליה דפליג אסתמיה דתמיד) and entry 40's English belongs to entry 3 (סדורות זו אחר זו כסדר עבודתו מי שזכה לפייס בדישון מזבח).",
+      "fix": "rashi[3].en: 'arranged one after another in the order of his service: the one who merited the lottery for the removal of ashes from the altar'; rashi[40].en: 'since we hear him disagree with the unattributed mishna of Tamid.'"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en", "rashi[59].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "'From evening' [the catchword: the first word of the next amud's Rashi] ... and gives westward, southward, since a burnt offering requires",
+      "hebrew": {"src": "r", "lines": [21, 21], "quote": "ונותן מערבה דרומה שהעולה טעונה"},
+      "problem": "Entry 21 (ונותן מערבה דרומה שהעולה טעונה) is labeled as the catchword, while entry 59, the actual catchword מערב, carries entry 21's English.",
+      "fix": "rashi[21].en: 'and gives westward, southward, since a burnt offering requires'; rashi[59].en: 'From evening' [the catchword: the first word of the next amud's Rashi]."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[38].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite",
+      "quote": "which agrees with the mishnayot of the order",
+      "hebrew": {"src": "r", "lines": [38, 38], "quote": "דפליג אמשניות דסדר"},
+      "problem": "דפליג means 'which disagrees', not 'agrees'.",
+      "fix": "which disagrees with the mishnayot of the order"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 59, "segmentsChecked": 10},
+  "notChecked": ["Segment English l28 cites 'He shall burn it' as Exodus 30:8; the quoted yaktirena is part of 30:7, but the verse number cannot be decided from the page alone (owner layer, not filed).", "Rashi 37 Hebrew 'מאן תנא לסדר תמיד' looks like it may be a printing variant; its English was not judged beyond its rendering."]
+}

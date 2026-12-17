@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-14b-c3",
+  "daf": "14b",
+  "pageReading": "L1-3: end of the 14a citation (dip the tops of the stalks and sprinkle); Abaye: even say R. Akiva, the priest serves all day, toward evening (ulefanya) they sprinkle him, he immerses and becomes pure at sunset. L3-7: the Gemara quotes our mishna 'he burns the incense and tends the lamps', so incense first, and contrasts the Tamid mishna (inner altar ashes, menorah, incense). L7-14: Rav Huna: the tanna of Tamid is R. Shimon Ish HaMitzpa; objection: we hear the opposite of him, since Tamid's mishna has east-north at the northeast corner and west-south at the southwest corner, and a teaching on it says R. Shimon Ish HaMitzpa changes in the Tamid: west and then south. L14-16: rather R. Yochanan: the tanna of the order of Yoma is R. Shimon Ish HaMitzpa (Rashi: Yoma disagrees with Tamid's mishnayot, as R. Shimon does). L16-20: contradiction Yoma against Yoma: second lottery (slaughter, sprinkle, inner altar ashes, menorah, limbs to ramp), third lottery for incense. L20-22: Abaye: here tending two lamps, there five. L22-24: challenge: does the incense interrupt them? Abaye's traditional order has the blood of the Tamid interrupting. L24-28: answer (amri): that is Abba Shaul, this the Rabbis; baraita (dtanya): not tend then burn but burn then tend; Abba Shaul: tend then burn. L28-30: Gemara: Abba Shaul's reason, verse 'in the morning... when he tends the lamps' then 'yaktirena'. L30-31: and the Rabbis? What does the Merciful One say: be'idan... cut off, continues on 15a.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.oneLine", "sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.coreTension", "sugyot[1].learning.coreMove", "sugyot[1].learning.learningBlocker", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.ahaMoment", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[1].label", "sugyot[1].argumentFlow[1].speaker", "sugyot[1].argumentFlow[1].text", "sugyot[1].argumentFlow[2].label", "sugyot[1].argumentFlow[2].text", "sugyot[1].argumentFlow[3].label", "sugyot[1].argumentFlow[3].text", "sugyot[1].misconceptions[0].misconception", "sugyot[1].misconceptions[1].misconception", "sugyot[1].misconceptions[1].correction", "sugyot[1].visualizableElements[1].item", "sugyot[1].quizSeeds[0].answer", "sugyot[1].quizSeeds[1].question", "sugyot[1].quizSeeds[1].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8 names: Rav Huna and R. Shimon Ish HaMitzpa exchanged through the topic",
+      "quote": "Rav Huna Ish HaMitzpa",
+      "hebrew": {"src": "g", "lines": [7], "quote": "אמר רב הונא מאן תנא תמיד"},
+      "problem": "The Hebrew has Rav Huna attributing Tamid to R. Shimon Ish HaMitzpa, and R. Yochanan attributing Yoma to R. Shimon Ish HaMitzpa. The topic has R. Shimon as the speaker and a nonexistent 'Rav Huna Ish HaMitzpa' as the tanna throughout.",
+      "fix": "Rav Huna says Tamid is R. Shimon Ish HaMitzpa's; the teaching shows R. Shimon Ish HaMitzpa departing from Tamid; R. Yochanan says the order of Yoma is R. Shimon Ish HaMitzpa's. Step-02 speaker: Rav Huna."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: later practice added",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [2], "quote": "דעביד עבודה כוליה יומא"},
+      "problem": "The page gives only Abaye's answer; nothing on the page says anything about later practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page: ruling from a later authority added",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [1], "quote": "אביי אמר אפילו תימא"},
+      "problem": "Abaye's answer is a deflection of a difficulty; the page cites no ruling and no Rambam.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].prerequisiteKnowledge[1]"],
+      "severity": "S1",
+      "rule": "S1 wrong number (Rashi on the page)",
+      "quote": "three opposite corners",
+      "hebrew": {"src": "r", "lines": [22], "quote": "שתי מתנות שהן ארבע בשתי קרנות"},
+      "problem": "Rashi and the mishna on the page show the burnt-offering blood given on two diagonally opposite corners (northeast and southwest), not three.",
+      "fix": "Blood of a burnt offering is put on two diagonally opposite corners of the altar, in two gifts that are four."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[3].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "A Mishnah: one should not tend the lamps",
+      "hebrew": {"src": "g", "lines": [25], "quote": "דתניא לא ייטיב"},
+      "problem": "Dtanya introduces a baraita, not a Mishnah; the step's own note and the whats say baraita.",
+      "fix": "A baraita: one should not tend the lamps..."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[4].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Abaye",
+      "hebrew": {"src": "g", "lines": [28], "quote": "מאי טעמא דאבא שאול"},
+      "problem": "The question and the verse for Abba Shaul's reason are the anonymous Gemara, not Abaye.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled on an unresolved topic",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [30], "quote": "ורבנן מאי קאמר רחמנא"},
+      "problem": "The topic's resolution says the dispute is undecided and cut off on this amud; finalRuling must be empty, and presenting the open question as halacha is misleading.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew",
+      "quote": "that we hear that he agrees with the unattributed mishna of tractate",
+      "hebrew": {"src": "r", "lines": [13], "quote": "דשמעינן ליה דפליג אסתמיה"},
+      "problem": "Pliga means he disagrees with the anonymous mishna of Tamid; the English says agrees.",
+      "fix": "that we hear that he disagrees with the unattributed mishna of tractate"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[38].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew",
+      "quote": "which agrees with the mishnayot of the order",
+      "hebrew": {"src": "r", "lines": [38], "quote": "דפליג אמשניות דסדר"},
+      "problem": "Rashi says Yoma disagrees with the mishnayot of the Tamid order; the English says agrees.",
+      "fix": "which disagrees with the mishnayot of the order"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[24].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English exchanged between two lines",
+      "quote": "'The second lottery' - in our chapter further ahead (25a)",
+      "hebrew": {"src": "r", "lines": [24, 41], "quote": "הדם בארבע רוחות המזבח"},
+      "problem": "Entry 24 (blood on the four sides of the altar) carries the English of entry 41 (The second lottery, 25a), and entry 41 carries entry 24's English.",
+      "fix": "rashi[24].en: 'the blood on the four sides of the altar, corresponding to the four'; rashi[41].en: ''The second lottery' - in our chapter further ahead (25a)'"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 59, "segmentsChecked": 10},
+  "notChecked": ["Segment English l28 cites Exodus 30:8 for 'He shall burn it', though the word stands in Exodus 30:7; owner layer and verse numbers are not on the page, so not filed.", "Hebrew letters against a printed Vilna were not checked."]
+}
