@@ -9,18 +9,6 @@
   },
   {
    "kind": "label",
-   "key": "yoma-011b-l41b",
-   "finding": "11b: yoma-011b-l41b is labelled line 41 but its first word is on printed line 42",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
-   "kind": "catchword-row",
-   "key": "11b",
-   "finding": "11b: printed catchword row 42 ('והא') has no segment",
-   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
-   "kind": "label",
    "key": "yoma-015b-l30",
    "finding": "15b: yoma-015b-l30 is labelled line 30 but its first word is on printed line 31",
    "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
