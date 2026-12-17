@@ -1,0 +1,442 @@
+{
+ "reviewId": "mc1-11b-d1",
+ "daf": "11b",
+ "pageReading": "Lines 1-10: end of the baraita begun at the foot of 11a (bshearekha ... rafat, lulin, matben, otzrot obligated; 'might I include even...'): gatehouse, akhsadra, balcony excluded since 'bayit' is designated for dwelling (1-3); bathroom, tannery, bathhouse, immersion house excluded since 'bayit' is made for honor (3-6); Temple Mount, chambers, courtyards excluded since 'bayit' is non-sacred (7-9). Line 10: tiyuvta - Rav Yehuda (who held plain storehouses exempt by all) is refuted; Rashi: the plain case is a tannaitic dispute.\nLines 10-15: Rav Shmuel bar Yehuda taught before Rava: six gates exempt from mezuza - hay house, cattle house, wood house, storehouses, Median gate, unroofed gate, gate under ten high. Rava: you opened with six and ended with seven. Reply (amar leih, 15): the Median gate is a tannaitic dispute.\nLines 16-18: baraita: a dome - R. Meir obligates, the Sages exempt; all agree that if its base has ten it is obligated. Lines 18-24: Abaye: all agree that ten high with under three at the base is nothing, and three at the base but not ten high is nothing; they disagree only where ten high, three at the base, under four wide, with room to carve to complete four: R. Meir - carve to complete; the Rabbis - do not.\nLines 24-31: baraita: synagogue, woman's house, partners' house obligated in mezuza; obvious? lest you say 'your house' not hers / not theirs. Say so? 'that your days may be multiplied and your children's' - do these not need life? Then why 'your house'? Rava: the way you enter; one lifts the right foot first (Rashi: on the right as one enters).\nLines 31-36: another baraita: synagogue, partners', woman's house become impure with negaim; obvious? lest you say 'lo' not hers / not theirs; say so? 'in a house of the land of your possession'. Then why 'lo'? One who keeps his house to himself, will not lend vessels and says he has none - God exposes him when his house is emptied; excluding one who lends his vessels.\nLines 36-41: does a synagogue become impure? Baraita: synagogues and study halls excluded by 'asher lo habayit'. Gemara: no difficulty - R. Meir vs Rabbis (baraita: synagogue with attendant's residence obligated in mezuza; without - R. Meir obligates, Sages exempt). Or both Rabbis: with vs without residence. Or both without residence, and (line 42 catchword 'veha') continues on 12a; unresolved here.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four reasons for exemption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     9
+    ],
+    "quote": "מה בית מיוחד לדירה"
+   },
+   "problem": "The baraita on lines 1-9 gives three exclusions from 'bayit' (designated for dwelling, made for honor, non-sacred), not four. The topic says 'four' categories/reasons/conditions throughout, while its own lists name only three (and whats says three).",
+   "fix": "Three: 'three reasons for exemption', 'three categories', 'three conditions (dwelling, honor, non-sacred)', 'three-part framework'.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].sourceRefs[2].note",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].prerequisiteKnowledge[2]",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument / misidentified refutation",
+   "quote": "This third category is a definitive refutation of Rav Yehuda's position that the Parhedrin chamber mezuza was a Torah obligation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל כרחך סתמא תנאי היא"
+   },
+   "problem": "The tiyuvta on line 10 refutes Rav Yehuda's claim (11a, context) that plain storehouses are exempt according to all; the same baraita obligates hay and storage houses, so, as Rashi says, the plain case is a tannaitic dispute. It has nothing to do with the Temple exclusion or a Parhedrin chamber mezuza being Torah-level (that 11a discussion concerned the tanna R. Yehuda and a decree). The write-up repeatedly ties the refutation to the third (Temple) exclusion and to a Parhedrin claim.",
+   "fix": "The baraita as a whole (which obligates hay houses and storehouses) is a conclusive refutation of Rav Yehuda's view that plain storehouses are exempt according to all; the plain case is a tannaitic dispute (Rashi).",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S2 beyond the page (doubt), Parhedrin decree from previous amud",
+   "doubt": true,
+   "quote": "This is why the KG's personal chamber required a special decree",
+   "problem": "The Kohen Gadol's chamber and its decree are not on 11b; the takeaway rests on 11a material and is not a background item.",
+   "fix": "Drop the last sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt/obligated)",
+   "quote": "gate types obligated from mezuza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "פטורין מן המזוזה"
+   },
+   "problem": "Rav Shmuel bar Yehuda's list is of gates exempt from mezuza, not obligated.",
+   "fix": "gate types exempt from mezuza",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "פתחת בששה וסלקת בשבעה"
+   },
+   "problem": "This step is a named sage's exchange (Rava's objection 'you began with six and ended with seven' and the reply that the Median gate is a tannaitic dispute), not the anonymous Gemara; the step's own text says 'Rava explains'.",
+   "fix": "Rava (as the step's text says; see notChecked on who gives the reply)",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited (Abaye omitted)",
+   "doubt": true,
+   "quote": "Rava explains the Median gate involves a tannaitic dispute: R. Meir holds that if you could theoretically carve the arch",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "אמר אביי דכ\"ע"
+   },
+   "problem": "The explanation that the dispute is about carving to complete (lines 21-24) is Abaye's statement (line 18), not part of the reply about the Median gate. The write-up credits it to Rava and never mentions Abaye.",
+   "fix": "The reply says the Median gate is a tannaitic dispute (R. Meir obligates a dome, the Rabbis exempt). Abaye explains: they disagree only where it is ten high with three at its base but not four wide, and there is room to carve to complete four: R. Meir holds one carves to complete, the Rabbis hold one does not.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].misconceptions[0].correction",
+    "glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: what is carved/completed",
+   "doubt": true,
+   "quote": "if you could theoretically carve the arch to create standard doorposts of the required dimension, it is as if they already exist",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואין ברחבה ד' ויש בה לחוק להשלימה לארבעה"
+   },
+   "problem": "Per Abaye the dispute is about width: an opening ten high with three at its base whose width is under four, where one could carve to complete it to four (Rashi 7, 23-25: no gate without width four; carve and widen the hollow). The write-up says the carving creates doorposts and that the dome has no doorposts; it also omits that all agree a dome with ten at its base is obligated (line 17).",
+   "fix": "R. Meir: where the opening is ten high and three at its base but narrows below four wide, we view it as carved to complete a width of four, so it is obligated; the Rabbis: one does not carve to complete, so it is exempt.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added / undecided dispute presented as decided",
+   "quote": "In practice, the Median gate is treated as exempt by most (since the Rabbis are the majority view against R. Meir on this)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ר\"מ סבר חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+   },
+   "problem": "The page leaves the dispute undecided and says nothing about practice or majority.",
+   "fix": "Delete the sentence; the dispute is left undecided on this amud.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ר\"מ סבר חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+   },
+   "problem": "The topic ends in an undecided dispute between R. Meir and the Rabbis; no ruling is stated on these lines, and the resolution field itself says unresolved.",
+   "fix": "Empty (null).",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided dispute presented as decided",
+   "doubt": true,
+   "quote": "Halakhic dimensional requirements are assessed based on the current reality, not on what could theoretically be made",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ר\"מ סבר חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+   },
+   "problem": "States the Rabbis' side as the general rule; the page does not decide between R. Meir and the Rabbis.",
+   "fix": "The dispute is whether a measure that could be completed by carving counts as complete: R. Meir yes, the Rabbis no; the page does not decide.",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "S2 beyond the page (doubt)",
+   "doubt": true,
+   "quote": "This principle appears in multiple halakhic contexts wherever minimum dimensions matter",
+   "problem": "Claims about R. Meir applying this principle across many contexts are not on this page.",
+   "fix": "Limit to this case.",
+   "id": "F11"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S2 beyond the page (doubt)",
+   "doubt": true,
+   "quote": "All other exempt gate types are agreed upon",
+   "problem": "The page does not say the other gates are undisputed; indeed the storehouses were just shown (tiyuvta, line 10) to be subject to a tannaitic dispute.",
+   "fix": "The Median gate is set aside because it is subject to a tannaitic dispute (R. Meir obligates a dome, the Rabbis exempt).",
+   "id": "F12"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A second, related Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "The source is a baraita (tanya iddakh), not a Mishnah.",
+   "fix": "A second, related baraita teaches",
+   "id": "F13"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling added beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מטמאין בנגעים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "id": "F14"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "לא קשיא הא ר\"מ הא רבנן"
+   },
+   "problem": "The resolution 'this is R. Meir, that is the Rabbis' is the Gemara's answer; the baraita is only cited as support.",
+   "fix": "Gemara",
+   "id": "F15"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ואיבעית אימא הא והא רבנן"
+   },
+   "problem": "The second resolution ('if you wish say both are the Rabbis') is the Gemara's, not a baraita.",
+   "fix": "Gemara",
+   "id": "F16"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference (doubt)",
+   "doubt": true,
+   "quote": "Because the caretaker lives in a residence attached to the synagogue, effectively functioning as the personal owner of the structure",
+   "problem": "The page gives no reason for the residence distinction; the caretaker-as-owner explanation is the write-up's own inference presented as the answer.",
+   "fix": "Mark it as an inference, or say the page does not give the reason.",
+   "id": "F17"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[2].lineId",
+    "sugyot[1].argumentFlow[2].sourceRefs[1].lineId",
+    "sugyot[2].argumentFlow[4].sourceRefs[2].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 shared line, neighbouring segment",
+   "quote": "yoma-011b-l10",
+   "problem": "Each link names the segment that begins later on the shared line, while the quoted words (tiyuvta on line 10; 've-rabbanan sevrei' on line 24; 'perat le-mashil' on line 36) belong to the preceding segment (l07, l21, l33). Vilna lines are right.",
+   "fix": "yoma-011b-l07, yoma-011b-l21, yoma-011b-l33 respectively",
+   "id": "F18"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "dedicates his house to himself' - that his utensils of use",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואפי' ר\"מ מודה"
+   },
+   "problem": "Entries 18 and 36 have swapped English: 18 (של ד' ואפי' ר\"מ מודה שאין כאן) is about the dome; 36 (שמייחד ביתו לו. שכלי תשמישו) is about the stingy homeowner.",
+   "fix": "18: \"of four'; and even Rabbi Meir concedes that there is no\"; 36: \"dedicates his house to himself' - that his utensils of use\"",
+   "id": "F19"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "This ('of cities') is the catchword anticipating 12a's opening comment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "כמדה של מטה"
+   },
+   "problem": "Entries 26 and 39 have swapped English: 26 (כמדה של מטה שאין החומה הולכת) is about the dome's wall; 39 (דכרכים) is the catchword.",
+   "fix": "26: 'to the measure of below; for the wall does not go on,'; 39: catchword note.",
+   "id": "F20"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reversed",
+   "quote": "is implied as exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חייב משמע"
+   },
+   "problem": "Rashi says whoever desires life is implied to be obligated, not exempt.",
+   "fix": "is implied as obligated.",
+   "id": "F21"
+  },
+  {
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-011b-l41b].layout",
+    "sugyot[3].argumentFlow[3].sourceRefs[1].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword / layout (owner layer)",
+   "doubt": true,
+   "quote": "",
+   "problem": "The final word והא stands alone on Vilna line 42 (the catchword; 12a opens 'והא דכרכים'), but segment l41b is placed at line 41 and the step-04 link cites vilnaLine 41. Flag for the owner.",
+   "fix": "Segment start line 42; link vilnaLine 42 if the tooling allows.",
+   "id": "F22"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Who speaks the reply on line 15 ('א\"ל שער המדי תנאי היא'): the segment English and write-up give Rava; logically it may be Rav Shmuel bar Yehuda answering Rava's objection. The unpointed and pointed text do not name the speaker, so not filed.",
+  "display.hint fields of s01 and s02 are statements, not questions (authoring contract issue, not a semantic finding).",
+  "Segment English (owner layer) read for agreement; no contradiction with the Hebrew found beyond the line-15 speaker question above."
+ ]
+}

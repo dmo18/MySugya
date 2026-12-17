@@ -1,0 +1,13 @@
+Ledger for daf 11b is filled at /tmp/rev/mc1-11b-l2/ledger.json (review id mc1-11b-l2). I read the Hebrew lines, the pointed segments and the Rashi first, then the write-up. I did not write any leadRuling.
+
+1. Entries filled: 231 of 231 across the four topics (s01 62, s02 56, s03 63, s04 50). The METADATA entries have a one-sentence note, and every SEMANTIC entry has claims.
+2. Claims quoted: 490, each with Hebrew copied from a Vilna line (g), a Rashi entry (r) or the previous amud (p). The p quotes are only the four background claims in s01 prerequisiteKnowledge[0] and [1], on 11a lines 47, 49 and 50. I filled the s01 `continuity` declaration (previous amud 11a, lines 47 to 51) because the checker requires it for those quotes. dafEndState is COMPLETE, COMPLETE, COMPLETE, MID_SENTENCE. The stale-content sweep is filled for all four topics with a note naming what I looked at.
+3. Defects recorded: 9 entries, all S3 and no S1 or S2.
+   - s01 dafLevel.summary, argumentFlow[step-04].text, learning.resolution and quizSeeds[1].answer: they name Rav Yehuda's view and the barns and storehouses, which are on 11a and not in the Hebrew of 11b (only תיובתא is). The English shown on the screen does state it.
+   - s02 learning.coreMove, learning.learningBlocker and learning.reasoningPattern.notes: they fold Abaye's two stated cases into one "less than three at the foot, or less than ten high" rule (P5).
+   - s03 prerequisiteKnowledge[0]: the priest's inspection and Leviticus 14 are not on the page.
+   - s04 learning.ahaMoment: it assigns the including baraita to R. Meir, but the Hebrew only says הא ר"מ הא רבנן (P5).
+4. Flagged for the owner, not recorded as a defect: the English shown for segment l15 says "Rava said to him" for the reply about the Median gate (אמר ליה שער המדי תנאי היא). The Hebrew does not name the speaker, and the write-up correctly says unnamed. This is in the owner-only segmentEn layer. I noted it in the s02 sweep.
+5. Checker result: the last run printed FAIL, and the only problems left are those recorded S3 defects, so no quote problems remain. The checker lists the dafLevel.summary defect once under every topic, 21 lines in all. Each defect needs a repair or a lead ruling of S3 or NONE.
+
+mc1-11b-l2: defects S1=0 S2=0 S3=9

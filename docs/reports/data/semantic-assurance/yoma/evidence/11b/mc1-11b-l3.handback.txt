@@ -1,0 +1,12 @@
+Ledger for Yoma 11b filled and written to /tmp/rev/mc1-11b-l3/ledger.json. The checker passes.
+
+1. Entries filled: 231 across the four topics (62, 56, 63 and 50 per topic), covering the page-level glossary and summary, every sugya field, and the metadata notes.
+2. Claims quoted: 485. Each quote was asserted against its cited line before the checker ran. Rashi quotes use `src` "r". Previous-amud quotes appear only in the s01 prerequisites, with a continuity block declared (11a lines 49 to 51). The catchword claim in s04 quotes across lines 41 and 42.
+3. Defects recorded: S1=0, S2=0, S3=0. The staleContentSweep has every category `found:false`, each with a note naming what was read. dafEndState is COMPLETE for s01 to s03 and MID_ARGUMENT for s04. In s04 the third answer on line 41 ("הא והא דלית בה בית דירה") runs into the catchword והא on line 42.
+4. Checker result: PASS.
+5. Not entered as defects, for the lead:
+   - **Step-01 of s01 (not a defect):** "One might include a gatehouse..." relies on the יכול שאני מרבה that sits on 11a line 50. Page line 1 shows the same pattern as lines 3 and 7, so I treated it as the baraita's own structure (P5-type, S3 at most).
+   - **Owner layer (Sefaria English):** segment l15 English shows "Rava said to him" for the reply on line 15 (א"ל שער המדי תנאי היא). The Hebrew names no speaker, and the write-up deliberately leaves the speaker unnamed. This is a possible mismatch for the owner to look at, not a write-up defect.
+   - **s02 prerequisite[0]:** "handbreadth" (the unit for the heights and widths) is not a word on the page, which uses only numerals (ג' ד' י'). I quoted the numerals and did not flag it.
+
+mc1-11b-l3: 231 entries, 485 claims, defects S1=0 S2=0 S3=0, checker PASS

@@ -1,0 +1,12 @@
+I read the Hebrew first, then checked the 16 segments and 39 Rashi lines. I also checked the summary, the glossary and all four topics, covering every field, argumentFlow speaker, source link and line range. Findings are in /tmp/rev/mc1-11b-c4/findings.json, and reviewer_selfcheck.py passes.
+
+Main findings:
+- **Topic 2 (the six gates):** R. Meir and Rav Shmuel bar Yehuda are swapped across the topic. "Abaye" is also named as the speaker of the reply to Rava.
+- **Rashi English:** entry 7 says "obligated" where the Hebrew has פוטרין. The English lines for entries 11 and 26 are exchanged, and so are those for 20 and 24.
+- **Topic 3 (synagogue, woman's house, partners' house):** `finalRuling` is filled in, which breaks P3. The write-up counts "four houses" where the baraita lists three; I filed that as doubtful.
+- **Topic 1 (end of the baraita):** "the Mishnah says house" names the wrong layer. An unsupported claim that the Rambam rules this way is also added.
+- **Topic 4 (synagogue and plague impurity):** `prerequisiteKnowledge` says a synagogue becomes "pure" with plagues, which is the opposite of the previous topic's baraita.
+
+Not checked: the Hebrew letters against a printed Vilna.
+
+mc1-11b-c4: S1=8 S2=4 S3=0

@@ -1,0 +1,22 @@
+I reviewed Yoma 11b blind and found 11 problems at S1 or S2 level, plus one minor S3. The findings are in /tmp/rev/mc1-11b-c5/findings.json, and the self-check passes ("OK: form checks pass").
+
+S1 (false):
+- F1: Topic 1 swaps Rav Shmuel bar Yehuda and Rava throughout. The Hebrew says Rav Shmuel bar Yehuda taught the list before Rava (lines 10-11). The swap appears in oneLine, shortSummary, whats, learnerQuestion, argumentFlow[0-2] and quizSeeds[0]. The page summary has it right.
+- F2: Topic 2 says "the same four houses" in several fields. Both baraitot name three: a synagogue, a woman's house and a partners' house (lines 24-25).
+- F6: Topic 0, prerequisiteKnowledge[0], says Rav Yehuda held these places "liable". On 11a he holds them exempt according to everyone ("ולרב יהודה סתמא דברי הכל פטור", previous amud lines 48-49).
+- F7: rashi[7].en reads "the Sages obligated". The Hebrew lemma is "פוטרין", the Sages exempt.
+- F8 to F11: two pairs of Rashi helper English lines are exchanged, rashi[2] with rashi[22] and rashi[20] with rashi[35].
+
+S2 (misleading):
+- F3: Topic 1's takeaway adds "the source of the general rule that a doubt is always treated stringently". The page leaves the dispute undecided and says nothing of the kind.
+- F4: Topic 3 has a finalRuling, "The halacha follows this conclusion...". The topic is analytical and cut off at the end of the amud, so the field must be empty under P3.
+- F5: Topic 0's shortSummary gives "perforce the unspecified case is a tannaitic dispute" to the Gemara. That is Rashi's comment (rashi[4]).
+
+S3:
+- F12 (marked doubtful): Topic 1, argumentFlow[3].speaker labels a baraita citation only as the unnamed reply.
+
+Not checked:
+- I did not file a finding on the Sefaria English for segment l15, which says "Rava said to him" where the Hebrew does not name the speaker. After Rava's objection the reply seems more likely to come from Rav Shmuel bar Yehuda, but I cannot show from the page that "Rava" is wrong.
+- Layout was checked only against the Vilna line list in the packet, not against a scan.
+
+mc1-11b-c5: S1=8 S2=3 S3=1

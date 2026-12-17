@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-11b-c1",
+ "daf": "11b",
+ "pageReading": "Lines 1-9: end of the baraita begun on 11a (bayit): one might include a gatehouse, portico, balcony; 'house' is designated for dwelling, so those not for dwelling are excluded (1-3); one might include a bathroom, tannery, bathhouse, ritual bath; a house is made for honor, so those not made for honor are excluded (3-6); one might include the Temple Mount, chambers, courtyards; a house is chol, so sacred places are excluded (7-9). Line 10: teyuvta (of Rav Yehuda, 11a); Rashi: perforce the unspecified case is a tannaitic dispute. Lines 10-15: Rav Shmuel bar Yehuda taught before Rava six gates exempt and listed seven; Rava (a\"l): you opened with six and closed with seven; reply (a\"l, unnamed, logically Rav Shmuel bar Yehuda): the Median gate is a tannaitic dispute. Lines 16-18: baraita, a dome: R. Meir obligates, Sages exempt, all agree if ten at its foot it is obligated. Lines 18-24: Abaye: all agree ten high without three at its foot is nothing, three at its foot without ten high is nothing; they disagree only on ten high, three at foot, under four wide with room to carve to four: R. Meir carves to complete, Rabbanan do not. Lines 24-31: baraita: synagogue, woman's house, partners' house obligated in mezuza; lest you say 'your house' not hers/theirs; the verse of long life for your days and your children's; then 'your house' is for Rava: the way of your entering, right foot first. Lines 31-36: another baraita: synagogue, partners' house, woman's house become impure with plagues; lest you say 'lo' not hers/theirs; verse 'the land of your possession'; 'lo' is the one who keeps his house to himself and will not lend his vessels, God publicizes him when he empties his house; excluding one who lends. Lines 36-38: challenge: a baraita excludes synagogues and study halls (designated for him). Lines 38-40: answer one: R. Meir vs Rabbanan, from the baraita: synagogue with an attendant's residence obligated in mezuza, without one R. Meir obligates and Sages exempt. Lines 40-41: answer two: both Rabbanan, with residence vs without. Line 41: answer three begins: both without a residence; line 42 catchword והא, continues on 12a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: perforce the unspecified case is a tannaitic dispute.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל כרחך סתמא תנאי היא"
+   },
+   "problem": "The words 'perforce the unspecified case is a tannaitic dispute' are Rashi on teyuvta, not a statement of the Gemara; the Gemara says only תיובתא.",
+   "fix": "Rashi: perforce the unspecified case is a tannaitic dispute."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "יכול שאני מרבה אף הר הבית והלשכות"
+   },
+   "problem": "The third exclusion (Temple Mount, chambers, courtyards) is still the baraita's own words, like the two before it; the Gemara speaks only at teyuvta on line 10.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged), P8",
+   "quote": "Rava taught before Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תני רב שמואל בר יהודה קמיה דרבא"
+   },
+   "problem": "Rav Shmuel bar Yehuda taught the list of six gates before Rava, and Rava objected 'you opened with six and closed with seven'. The topic reverses them throughout (Rava lists, Rav Shmuel bar Yehuda objects, the reply is to Rav Shmuel bar Yehuda). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Shmuel bar Yehuda taught before Rava that six gates are exempt and named seven; Rava objected: you opened with six and closed with seven. The reply (speaker not named): the Median gate is a tannaitic dispute."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (agrees / disagrees), Rashi contradicted",
+   "quote": "Rashi adds that even R. Meir disagrees there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואפי' ר\"מ מודה"
+   },
+   "problem": "Rashi says even R. Meir concedes (מודה) that such a dome is nothing; the field says he disagrees, the opposite, and contradicts the topic's own misconception correction.",
+   "fix": "Rashi adds that even R. Meir agrees there"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "פרט למשאיל כליו לאחרים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling; the sentence adds a codification claim from outside the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.shortSummary",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.reasoningPattern.notes",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Answer three: both are the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואיבעית אימא הא והא רבנן"
+   },
+   "problem": "The contradiction is between two baraitot, answer one assigns them to two tannaim (R. Meir and the Rabbis), the 'both are the Rabbis, residence or none' answer is answer two, and the amud gives two complete answers before the third breaks off. These fields say three baraitot, three tannaim, three complete answers and call the residence answer 'answer three'.",
+   "fix": "Two baraitot; two tannaim; 'Answer two: both are the Rabbis, with a residence or without'; 'two complete answers, and a third that breaks off'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unresolved, cut-off topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הא והא דלית בה בית דירה"
+   },
+   "problem": "The topic is an unresolved contradiction cut off at the end of the amud; no ruling is stated, and the field also restates the takeaway as halacha. finalRuling must be empty.",
+   "fix": "null"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines, P7",
+   "quote": "is considered packed, and there is no aspect here of the name 'an opening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     17
+    ],
+    "quote": "שיתחיל העיגול ותתמעט רחבה"
+   },
+   "problem": "Entry 10 says 'before the curve begins and its width diminishes' but carries the English of entry 17 (סמיכתא היא ואין כאן צד שם פתח); entry 17 carries entry 10's English 'the curve begins and its width diminishes'.",
+   "fix": "rashi[10].en: 'the curve begins and its width diminishes,'; rashi[17].en: 'is considered packed, and there is no aspect here of the name 'an opening''"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines, P1, P7",
+   "quote": "'of cities' [the catchword: the first word of the next amud's Rashi, printed at the foot of the page]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דכל פחות מג' גובה ארעא"
+   },
+   "problem": "Entry 16 (ולאו כלום היא. דכל פחות מג' גובה ארעא) is given the catchword English, and the catchword entry 39 (דכרכים) is given entry 16's English 'nothing' - for anything less than three in height, the earth'.",
+   "fix": "rashi[16].en: 'nothing' - for anything less than three in height, the earth'; rashi[39].en: the catchword note."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (obligated / exempt)",
+   "quote": "that it is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שחייבת שאפי' שהכל סתום"
+   },
+   "problem": "Rashi says the dome with ten at its foot is obligated (שחייבת); the English says exempt.",
+   "fix": "that it is obligated; for even if all is closed from ten"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-011b-l15].en"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "S2 speaker named that the page does not support, P10 (owner layer)",
+   "quote": "Rava <b>said to him:</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-011b-l15",
+    "quote": "אֲמַר לֵיהּ: שַׁעַר הַמָּדִי תַּנָּאֵי הִיא"
+   },
+   "problem": "Rava is the one who objected (lines 14-15); the reply that the Median gate is a tannaitic dispute answers him and is unnamed in the Hebrew, so attributing it to Rava makes him answer his own objection. The write-up correctly says the speaker is not named.",
+   "fix": "He said to him (or: Rav Shmuel bar Yehuda said to him). Flag for the owner."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan (not in packet).",
+  "Whether the segment English for l15 is Sefaria's text or a later change; only its disagreement with the Hebrew flow is reported."
+ ]
+}

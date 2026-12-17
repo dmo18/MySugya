@@ -1,0 +1,13 @@
+Ledger audit of Yoma 11b, review id mc1-11b-l1. The filled ledger is /tmp/rev/mc1-11b-l1/ledger.json.
+
+1. Entries filled: 231 of 231 across the four topics (s01 62, s02 56, s03 63, s04 50). Every topic has its `dafEndState` and a 16-category `staleContentSweep` with notes. The end states are COMPLETE for s01, s02 and s03, and MID_SENTENCE for s04.
+2. Claims quoted: 498 Hebrew quotes, as `g` (Gemara line) and `r` (Rashi entry). `METADATA` entries have a one-sentence note.
+3. Defects recorded: S1=0, S2=1, S3=16.
+   - S2, s04 `learning.takeaway.text`: it says the third answer "breaks off before its distinction is stated". The page shows only "both without a residence" and the catchword והא. What the continuation does is shown only on 12a (P1).
+   - S3, s01 (13 entries): `dafLevel.summary`, step-04 label and text, `display.hint`, `oneLine`, `shortSummary`, `title`, `whats`, `learning.coreTension`, `learning.resolution`, `quizSeeds[1].answer`, `prerequisiteKnowledge[0]` and `[1]`. They state Rav Yehuda's view, or that the baraita obligates barns and storehouses. The 11b Hebrew shows only תיובתא and Rashi entry 4. The rest is on 11a, and these are not background fields. The topic has no continuity declaration (`continuity` is null in the ledger), so the previous-amud quote the checker needs is refused. The S3 level is my judgment: most of these fields name 11a explicitly, and the English shown for line 7 names Rav Yehuda.
+   - S3, s02 `learning.learningBlocker` and `misconceptions[0].correction`: both say Rashi adds that even R. Meir agrees. Rashi states that concession only on the less-than-three case (entry 18), not on the not-ten-high case.
+   - S3, s04 `learning.ahaMoment`: it says the Gemara assigns the including baraita to R. Meir. The Hebrew says only הא ר"מ הא רבנן, so the assignment is the write-up's inference (P5).
+4. Checker result: FAIL. Every remaining PROBLEM line is one of the 17 recorded defects above. The checker prints the `dafLevel.summary` defect again under s02, s03 and s04. No quote or placement problems remain. I wrote no `leadRuling`. Each defect needs a repair or a lead ruling of S3 or NONE.
+5. Not checked: the Rashi helper English, Sefaria English and layout layers, which are outside this ledger.
+
+mc1-11b-l1: defects S1=0 S2=1 S3=16

@@ -1,0 +1,20 @@
+I read the Hebrew page of Yoma 11b first, lines 1 to 42, then the Rashi Hebrew. After that I checked every write-up field in all four topics, the summary, the glossary, all 39 Rashi helper English lines and their links, every line range and source link, and the 16 segments of English shown. The findings are in /tmp/rev/mc1-11b-c1/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+S1 findings (8):
+- Topic 2 swaps Rav Shmuel bar Yehuda and Rava all the way through.
+- Topic 1, step 3 names the Gemara as speaker, but the words are the baraita's.
+- Topic 2 says R. Meir "disagrees", where Rashi says he concedes (מודה).
+- Topic 4 counts "three" where the page has two: two baraitot, two tannaim, and the residence answer is answer two.
+- Rashi English is swapped between entries 10 and 17, and between entries 16 and 39.
+- Rashi entry 11 says "exempt" where the Hebrew says obligated (שחייבת).
+
+S2 findings (3):
+- Topic 1 credits Rashi's words to the Gemara.
+- Topic 3 adds a ruling by the Rambam that is not on the page.
+- Topic 4 has a bottom-line ruling filled in, though its discussion is unresolved and breaks off at the end of the amud.
+
+One more S2, marked as doubtful, is in the English shown beside segment l15, which is the owner's layer to fix. It says "Rava said to him" for the unnamed reply to Rava's own objection.
+
+I did not check the Hebrew letters against a printed Vilna page.
+
+mc1-11b-c1: S1=8 S2=3 S3=0

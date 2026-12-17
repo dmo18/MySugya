@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-11b-c2",
+ "daf": "11b",
+ "pageReading": "Lines 1-10: end of the baraita from 11a: gatehouse, portico, balcony excluded as not designated for dwelling; bathroom, tannery, bathhouse, ritual bath not made for honor; Temple Mount, chambers, courtyards sacred; line 10 תיובתא (refutation). Lines 10-24: Rav Shmuel bar Yehuda taught six exempt gates before Rava, Rava objects six/seven, reply Median gate is tannaitic dispute; baraita on a dome, R. Meir obligates, Rabbis exempt; Abaye limits to ten high, three at foot, under four wide, carve out to complete; R. Meir carves, Rabbis do not. Lines 24-36: baraita synagogue, woman's and partners' house obligated in mezuza; obvious, lest you say your house; length of days verse; why your house, Rava the way of your entering; parallel baraita on nega'im, his not hers, land of your possession, why his, one who will not lend vessels. Lines 36-42: synagogue and nega'im challenged by a baraita excluding synagogues; answer R. Meir versus Rabbis, from baraita on synagogue with a residence; second both Rabbis residence or not; third both without a residence, breaks off at the catchword והא.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "against Rav Yehuda's view on 11a that unspecified ones are liable according to everyone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תיובתא תני רב"
+   },
+   "problem": "Rav Yehuda held such places are exempt according to everyone (as the topic's own other fields say); the step reverses it.",
+   "fix": "that unspecified ones are exempt according to everyone"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל כרחך סתמא תנאי היא"
+   },
+   "problem": "No Hebrew or Rashi on the page states or implies this general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rav Shmuel bar Yehuda lists six liable gates but names seven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ששה שערים פטורין מן המזוזה"
+   },
+   "problem": "The six gates are exempt, not liable.",
+   "fix": "lists six exempt gates but names seven"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "חוקקין להשלים ורבנן סברי אין חוקקין להשלים"
+   },
+   "problem": "finalRuling is filled with a ruling although the topic's own resolution says the dispute is not decided; the page states no ruling.",
+   "fix": "null"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P5 speaker named without support",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "א\"ל שער המדי תנאי היא"
+   },
+   "problem": "The Hebrew only says 'said to him'; the same topic's whats says the speaker is not named, and the English shown beside line 15 says Rava said it.",
+   "fix": "Gemara (speaker not named)",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not its Hebrew",
+   "quote": "of the hollow, in the proper manner, like this. 'Rabbi Meir holds' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועל כרחך סתמא תנאי היא"
+   },
+   "problem": "English belongs to the Hebrew of entry 29; entry 4 says perforce the unspecified case is a tannaitic dispute and the Median gate is made as a dome.",
+   "fix": "and perforce, the unspecified case [of these storehouses] is a Tannaitic dispute. 'and the Median gate' - which they make as a dome, for so they make"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not its Hebrew",
+   "quote": "and perforce, the unspecified case [of these storehouses] is a Tannaitic dispute. 'and the Median gate' - which they make as a dome, for so they make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לחלל כמשפט כזה"
+   },
+   "problem": "English belongs to the Hebrew of entry 4; entry 29 is 'to the hollow in the proper manner like this. Rabbi Meir holds'.",
+   "fix": "of the hollow, in the proper manner, like this. 'Rabbi Meir holds' -"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not its Hebrew",
+   "quote": "is considered packed, and there is no aspect here of the name 'an opening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "פוטרין. שאין שער בלא"
+   },
+   "problem": "English is the Hebrew of entry 17; entry 7 says the Sages exempt, for there is no gate without a width of four.",
+   "fix": "exempt. For there is no gate without a width of four"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not its Hebrew",
+   "quote": "exempt' - for there is no gate without a width of four handbreadths,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "סמיכתא היא ואין כאן צד שם פתח"
+   },
+   "problem": "English is the Hebrew of entry 7; entry 17 says 'is considered packed, and there is no aspect here of the name opening'.",
+   "fix": "is considered packed, and there is no aspect here of the name 'an opening'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "is implied as exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חייב משמע"
+   },
+   "problem": "Hebrew says it implies obligated.",
+   "fix": "is implied as obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "with a Mishnah that excludes synagogues and study halls",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "והתניא יכול יהיו"
+   },
+   "problem": "The challenge is a baraita (והתניא), not a Mishnah.",
+   "fix": "with a baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "receives three complete answers, and a third that breaks off",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואיבעית אימא הא והא"
+   },
+   "problem": "Two answers are complete (R. Meir and the Rabbis; both the Rabbis); the third breaks off. The resolution field says two.",
+   "fix": "receives two complete answers, and a third that breaks off"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 numbering",
+   "quote": "Answer three: both are the Rabbis, with a residence or without",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "הא והא רבנן"
+   },
+   "problem": "The second answer is called 'Answer three', the same name as the answer that breaks off; it is the second (the same wording is in notes, visualizableElements[0].item and whats).",
+   "fix": "Answer two"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "Answer one assigns the baraitot to three tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "הא ר\"מ הא רבנן"
+   },
+   "problem": "Answer one assigns them to two, R. Meir and the Rabbis.",
+   "fix": "to two tannaim"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "The three baraitot seem to give opposite answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והתניא יכול יהיו"
+   },
+   "problem": "Two baraitot are set against each other.",
+   "fix": "The two baraitot",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against print; Sefaria English (owner layer)"
+ ]
+}

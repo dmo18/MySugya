@@ -1,0 +1,276 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "11b",
+ "candidateFingerprint": "b464f29a78b367f0d59af5d587ad43c8fdbb310918b8afbfe3322aba47b8fcab",
+ "layerFingerprints": {
+  "writeup": "f854cd0c263daa7cd2f10c5e40904cf02d4549d3e9040006e530ae79c3546cf2",
+  "rashiEn": "1c4c28cf467be783bbca5cf23a594c0cf092dbab03b407e455bf75e254037824",
+  "rashiLink": "5ed23ad7a19807338c3aba426944654dc427461435590ef86109b9af18a0e6d7",
+  "segmentEn": "beb19f6e5faf040c5b81a9e5f7dd66b2b0797ced2831b8a12807409e6edcd552",
+  "layout": "aac60737e62a6639af8af7a40ec7c31ebbde249ad15daaf7e536b4a656acf78a",
+  "rashiHe": "be069647d159ddf896b05eb2a0d06db3dac467d26a8df54b7b02f74b183b2d26"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-11b-d1",
+   "contextId": "not-recorded:mc1-11b-d1",
+   "role": "discovery",
+   "candidateFingerprint": "c13002d369de6af3607e2e362bbc0868f81d9edfb82c387086f58c9a7432cc49",
+   "provenance": "not-recorded",
+   "provenanceNote": "Discovery review of the page as found, run before standard 1.2 required harness agent ids and verbatim hand-backs; its findings and seed key are kept and every S1 or S2 in it is ruled.",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 3,
+    "S2": 7,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "95d5842f8a5e697552e0cffdeebfddf5fea78786ce963d1265d6f8e3d6802981",
+    "key": "1ab36d2f5abf6ffc006c97ef40df6ba8fcce00273929ff9126bc63a3bcae5bbf"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-d2",
+   "contextId": "not-recorded:mc1-11b-d2",
+   "role": "discovery",
+   "candidateFingerprint": "c13002d369de6af3607e2e362bbc0868f81d9edfb82c387086f58c9a7432cc49",
+   "provenance": "not-recorded",
+   "provenanceNote": "Discovery review of the page as found, run before standard 1.2 required harness agent ids and verbatim hand-backs; its findings and seed key are kept and every S1 or S2 in it is ruled.",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 1,
+    "S2": 6,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "91a95bea89dc4f1553818ab8c7b4c50b4c0349eac9fd252b8aee11df672bc446",
+    "key": "4906d2fee3e7524c24a9ce25d8fd0e32cce663ad639616fa66e24a352d1b83d0"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c1",
+   "contextId": "a50ce4e953bb42e20",
+   "role": "discovery",
+   "candidateFingerprint": "be9f1a1b01d56a670dbf973420e8105181bf913658904003ed96865f6a0caf3c",
+   "reviewerModel": "opus",
+   "agentId": "a50ce4e953bb42e20",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "dca987cff506d442718f3f5f40ccd5a0eac8c1926d90363e2884a3b429c1d8e3",
+    "handback": "02b09652674d88108e9b0c9841b9633d49f01fb494d6a7ba64cb9e278c290c05",
+    "key": "dc60e2b71da6e0555cec5207a503dddd828bf8fe020ea002a83b9eda95b6f96a"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c2",
+   "contextId": "ab14199a3b0a82578",
+   "role": "discovery",
+   "candidateFingerprint": "be9f1a1b01d56a670dbf973420e8105181bf913658904003ed96865f6a0caf3c",
+   "reviewerModel": "sonnet",
+   "agentId": "ab14199a3b0a82578",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8ad3f121e7997377c5db4b787aae51cdaba68b3c971701c9954c8b462e6a8d35",
+    "handback": "6f9b0ddb7a6381c2535a19d5244360ba30abc2ba3729983363c23b513e05b73b",
+    "key": "cc38b4ad15cbc8363dd513275212c85392ab6623fe7a2da3ba2fcdaf1ac85584"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l1",
+   "contextId": "a7c6851311792ecab",
+   "role": "ledger",
+   "candidateFingerprint": "be9f1a1b01d56a670dbf973420e8105181bf913658904003ed96865f6a0caf3c",
+   "reviewerModel": "sonnet",
+   "agentId": "a7c6851311792ecab",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6d2777c6378bc75131c17545e874c5e710a78efad9ae34dbcf47051c50c63374",
+    "handback": "1cf071e076824e5f167dd723fdbf3260c8a2bf292c828f22488b702d5add0cdc"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 498
+  },
+  {
+   "reviewId": "mc1-11b-c3",
+   "contextId": "a3b9bcd2a0247a0fe",
+   "role": "discovery",
+   "candidateFingerprint": "7509a637c64e8d142e8066f9d5d2fbe624a9865a6d19e53d9508224d00b4d216",
+   "reviewerModel": "opus",
+   "agentId": "a3b9bcd2a0247a0fe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "07027a898f223386d3f04d1ee4533cce1b937e8c8f9037e9c594aa097aaa5281",
+    "handback": "d54f22273d40deec19d1fc58d872fc87ccfe9a6cfca2ad6181edcce43048decf",
+    "key": "43c018126a45aa4e5cf01ab2ae920aea94f5332d3cac9fdfd3983d81a09daa67"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c4",
+   "contextId": "a44860eea240759fc",
+   "role": "discovery",
+   "candidateFingerprint": "7509a637c64e8d142e8066f9d5d2fbe624a9865a6d19e53d9508224d00b4d216",
+   "reviewerModel": "sonnet",
+   "agentId": "a44860eea240759fc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e7bc0759c006a68f2bc80182fa30add5667f058debc601b9947a4e59102c358a",
+    "handback": "e35e8dd40777dffd40ad649667e69b2a2e2dc3db4291f75e7ab36145e4807c47",
+    "key": "eb76dd8bca6a0e322c0fcea811cf6407790ac9d68048a913228debce1788c656"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l2",
+   "contextId": "a871658aaf9431929",
+   "role": "ledger",
+   "candidateFingerprint": "7509a637c64e8d142e8066f9d5d2fbe624a9865a6d19e53d9508224d00b4d216",
+   "reviewerModel": "sonnet",
+   "agentId": "a871658aaf9431929",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 9
+   },
+   "evidence": {
+    "ledger": "1160954ab9d16c13972910f050b891ddea27bd60708607f138b046e278e70ad6",
+    "handback": "ceebb23c26f945ab1f1bfc6c7a1522e0db6b4da8ed5edf9c0a029b5f13ee1981"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 490
+  },
+  {
+   "reviewId": "mc1-11b-c5",
+   "contextId": "a4019be91600d8c82",
+   "role": "confirmation",
+   "candidateFingerprint": "b464f29a78b367f0d59af5d587ad43c8fdbb310918b8afbfe3322aba47b8fcab",
+   "reviewerModel": "opus",
+   "agentId": "a4019be91600d8c82",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3a0330cefc17d670d8a6839dfbbf08a0beadd3dc0983b2159fbe40b56fc9566e",
+    "handback": "5d090d1fc385651b1f633e30c41cbb66bc2f20c47363ea3414e6a03dd107d36b",
+    "key": "d34c13257ae875a5634f9f44017ac0a3ec2065cf75c368496dfd484575a7d690"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c6",
+   "contextId": "a6c1a8b37979a8c25",
+   "role": "confirmation",
+   "candidateFingerprint": "b464f29a78b367f0d59af5d587ad43c8fdbb310918b8afbfe3322aba47b8fcab",
+   "reviewerModel": "sonnet",
+   "agentId": "a6c1a8b37979a8c25",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "9096b57f0541c7ab43552f80be611cb6dc2d11b8c3c8671520b42e9fa868db03",
+    "handback": "4dcbe2862baaa9888d7482d1d5325c8621d9ae4e6f92857d84cadc3fc957d7ee",
+    "key": "ef68245b5dc6bddc6d83dc70b38e3d66e49c74f7644dd4382a9b48b161ecb830"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l3",
+   "contextId": "aa4a3f9a33e8be7ce",
+   "role": "ledger",
+   "candidateFingerprint": "b464f29a78b367f0d59af5d587ad43c8fdbb310918b8afbfe3322aba47b8fcab",
+   "reviewerModel": "sonnet",
+   "agentId": "aa4a3f9a33e8be7ce",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "971f662cd47a3c7dc9a0ba1a3117be2bfd606fe82c015a4545eb777123838208",
+    "handback": "ab69852b787272a8468b6cb1864819b876ea3088acec0a9c56ff5df83b74e7c4"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 485,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "997f553554e51b56a14b51cca50d62ba8d3016f45f3b45a9c78eacaf4c4d6838",
+ "independentRulingsSha256": "37094ea4d6a2a390c712d4826b7e83288714b28d736f6213078bda8aa029100e",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [
+  "mc1-11b-c1 F11: Sefaria's English on segment yoma-011b-l15 names Rava as the speaker of 'said to him', where the Hebrew אמר ליה names no speaker and Rava is the one being answered. Owner layer (the shown Gemara English); flagged for the owner, not changed here."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
+ ]
+}

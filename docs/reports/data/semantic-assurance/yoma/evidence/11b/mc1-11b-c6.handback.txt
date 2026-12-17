@@ -1,0 +1,21 @@
+Review mc1-11b-c6 is done. Findings are in /tmp/rev/mc1-11b-c6/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+I made 13 findings.
+- **Rashi helper English (5 S1):**
+  - Entries 10 and 21 have their English swapped.
+  - Entries 17 and 24 have their English swapped.
+  - Entry 11 says "exempt" where the Hebrew says שחייבת (obligated).
+- **Write-up, S1 (4):**
+  - Topic 1, step 5: Abaye's statement is credited to "Rav Shmuel bar Yehuda".
+  - Topic 1, misconception correction: "even R. Meir disagrees", but Rashi says ומודה (concedes). This also contradicts the same topic's learningBlocker.
+  - Topic 2, quiz answer 0: Rashi's "whoever desires life" is called "exempt", but he says חייב (obligated).
+  - Topic 2: "four houses" appears in 5 places (shortSummary, ahaMoment, two step labels, one visualizableElements item). The baraita lists only three.
+- **Write-up, S2 (3):**
+  - Topic 2 finalRuling is filled with the takeaway text, presented as halacha (P3).
+  - Topic 3 `whats` adds "The Rambam rules in accordance with this view." That is not on the page.
+  - Topic 0 shortSummary credits Rashi's "perforce the unspecified case is a tannaitic dispute" to the Gemara.
+- **Source link (1 S3, P2):** Topic 2, step 4 links the line-33 words ובא אשר לו הבית to segment l31, while line 33 is where segment l33 starts.
+
+I checked every Rashi line and all four topics field by field. I did not check the Sefaria English beyond comparing it with the write-up.
+
+mc1-11b-c6: S1=9 S2=3 S3=1
