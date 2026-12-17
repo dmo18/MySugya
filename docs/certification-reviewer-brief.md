@@ -60,7 +60,15 @@ Rules of independence:
      the context lines you have.
 4. Check every Rashi helper English line against its Hebrew line, and check
    that each Rashi line is shown under a Gemara segment whose words it
-   explains.
+   explains. Rashi is printed without vowels, so a word can often be read
+   more than one way. When a line quotes or explains a verse, look the verse
+   up in context and work out who does what to whom: the subject, the object,
+   whether the verb acts on someone else or on the subject itself
+   (reflexive), active or passive, and person and number. Then check that the
+   English says the same. Example: in Numbers 19:19, וחטאו ביום השביעי means
+   "and he (the pure man) shall purify him (the impure man) on the seventh
+   day", not "and he shall purify himself". Getting the actor or the person
+   acted on wrong changes the meaning (S1 under P7).
 5. Check each topic's line range and each source link.
 6. Compare the write-up with the English shown beside the same lines. If
    they disagree, decide from the Hebrew which one is wrong.

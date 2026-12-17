@@ -1140,9 +1140,24 @@ def test_planted_needs_independent() -> None:
         mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
 
 
+def test_withdraw_pinned() -> None:
+    """A pinned 1.1 record can be withdrawn (owner spot-check, 2026-12-17),
+    but any other change to it still loses the pin."""
+    rec = mc._load(str(mc.assurance_dir("yoma") / "8a.json"))
+    rec.pop("withdrawn", None)
+    if str(rec.get("standardVersion")) != "1.1" or not mc.legacy_pinned("yoma", rec):
+        return
+    r = copy.deepcopy(rec)
+    r["withdrawn"] = {"date": "2026-12-17", "reason": "Withdrawn after the owner spot-check found an S1 in the Rashi English."}
+    check(mc.validate_record("yoma", r, live=False)[0] == "WITHDRAWN", "a pinned 1.1 record can be withdrawn")
+    r["notes"] = list(r.get("notes") or []) + ["edited"]
+    check(mc.validate_record("yoma", r, live=False)[0] == "INVALID", "a withdrawn pinned record that was also edited loses its pin")
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent):
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
+               test_withdraw_pinned):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")
