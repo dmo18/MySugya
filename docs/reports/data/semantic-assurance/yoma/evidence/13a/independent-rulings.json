@@ -1,0 +1,268 @@
+{
+ "module": "yoma",
+ "daf": "13a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-13a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a36c156fbcc06c0ec",
+   "rulings": {
+    "mc1-13a-c1": {
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean page already credits Rashi: the correction reads 'Rashi explains, let them also be concerned for the impurity of two, and there would be no end', matching Rashi line 2 'חיישינן נמי לטומאה דתרי ואין לדבר סוף'. The quoted 'The Gemara states...' is only the planted change, not in the clean text."
+     }
+    },
+    "mc1-13a-l1": {
+     "yoma-13a-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The 'begun at the foot of 12b' remark rests on the previous amud, not on line 1 'הֲלָכָה כְּרַבִּי יוֹסֵי, וּמוֹדֶה רַבִּי יוֹסֵי שֶׁאִם עָבַר'; true and orienting only, so S3 (P9 background)."
+     },
+     "yoma-13a-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening claim that the amud begins mid-ruling rests on 12b; line 1 'הֲלָכָה כְּרַבִּי יוֹסֵי' does not show it. True and orienting, not misleading, so S3."
+     },
+     "yoma-13a-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The verse pointer rests on line 16 '״בֵּיתוֹ״ אָמַר רַחֲמָנָא', outside range 5-15; it is a coordinate point and true, so S3 under P11 spirit, while the wife claim stands on line 6 'אַף אִשָּׁה אַחֶרֶת מַתְקִינִין לוֹ'."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-13a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "abcd1e4f86c908d48",
+   "rulings": {
+    "mc1-13a-d1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean learningBlocker says 'Rav rejects the analogy', matching 'קמ\"ל' (teaches us); 'accepts' exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean misconception correction says 'R. Yosei explicitly concedes the service is valid', matching 'שאם עבר ועבד עבודתו כשרה'; 'invalid' is the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean display.whats and sugyot[1] takeaway.text contain no Rambam sentence; the sentence exists only in the planted copy."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].argumentFlow[3].speaker is 'Gemara / Rabbanan', fitting 'ורבנן נימרו אינהו לנפשייהו'; 'R. Yehuda' is the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2] says 'two houses' throughout (הוה ליה שני בתים) and 'first three ... third also' in coreMove is consistent; 'three houses' is only in the planted copy."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[5].en says 'the get is found to be valid retroactively', matching 'נמצא גט למפרע'; 'invalid' is the plant."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[8].en is 'so that the get is not a get. And this entire sugya has no' and rashi[23].en is 'so-and-so's death, and also from today it is a get', each matching its Hebrew; the exchange is the plant."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[16].en ('the get is not a get. on condition that you do not die') and rashi[20].en ('since all the days of her life she is bound to him') match their Hebrew; the swap is the plant."
+     }
+    },
+    "mc1-13a-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean display.whats says 'R. Yosei agrees that if the replacement violated this and served anyway, his service is valid', matching 'ומודה ר' יוסי שאם עבר'; 'disagrees' is the plant."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[5].en says 'valid retroactively', matching 'נמצא גט למפרע'; 'invalid' is the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[13].en ('answer that could be given, for with one answer it removes') and rashi[24].en ('if she became unfaithful ...') match their Hebrew; the exchange is the plant."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[21].en ('require an actual severance. all the days of the life of so-and-so') and rashi[27].en ('if her counterpart does not die, she has a get') match their Hebrew; the swap is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1] says 'not a run of two deaths' and 'even for two deaths', matching 'למיתה דתרתי לא חיישינן'; 'three' is only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean argumentFlow[3].text and quizSeeds[0].answer attribute the wine ruling to Rava ('Rava ruled ...', 'per Rava'), matching 'והאמר רבא הרי זה גיטיך'; 'R. Yehuda' is the plant."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean takeaway.text, finalRuling and prerequisiteKnowledge[2] say 'R. Yehuda's two-wife problem / backup wife position', matching 'ר' יהודה אומר'; 'Rava' is the plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean argumentFlow[0].text says 'two houses at once, which his house (singular) forbids', matching 'ולא בעד שני בתים'; 'permits' is the plant."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean ahaMoment fields of sugyot[0] and [2] contain no Rambam or later-practice sentence; they exist only in the planted copy."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].argumentFlow[2].speaker is 'Gemara' (the step opens 'The Gemara presses R. Yehuda', Hebrew 'אמרו לו'); 'R. Yehuda' is the plant."
+     }
+    },
+    "mc1-13a-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[5].en says 'valid retroactively' for 'נמצא גט למפרע'; 'invalid' is the plant."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[8].en ('since the get is not a get. And this whole sugya, there are no') and rashi[13].en ('that could be raised, for with one [rebuttal] it dismisses it') match their Hebrew; the swap is the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[12].en ('a way to answer thus ... does not answer all the rebuttals') and rashi[29].en (catchword note for 'אם') match their Hebrew; the exchange is the plant."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean argumentFlow[0].speaker is 'Rabba bar bar Chana citing R. Yochanan' and prerequisiteKnowledge[1] says 'by Rabba bar bar Chana in the name of R. Yochanan', matching 'אמר רבה בר בר חנה א\"ר יוחנן הלכה'; the swap is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].argumentFlow[2].speaker is 'Gemara', fitting 'מהו דתימא ... קמ\"ל'; the reporting-sages label is the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0] takeaway.text ends with 'Rav's ruling rules out treating him as a rival' and has no 'later generations' sentence; it exists only in the planted copy."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].display.hint says 'may become impure', matching 'טומאה שכיחא'; 'pure' is the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].display.whats has no 'general rule that a doubt is always treated stringently' sentence; it exists only in the planted copy."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].finalRuling is the empty string, as P3 requires for the cut-off topic ('ואיגלי מלתא למפרע' unresolved); the filled ruling is the plant."
+     }
+    },
+    "mc1-13a-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1] says 'death of two' and 'impurity of two', matching 'למיתה דתרתי לא חיישינן'; 'three' is only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0] whats/text/finalRuling say 'Rav Yehuda ... in Rav's name' (אמר רב יהודה אמר רב) and speaker is 'Rabba bar bar Chana citing R. Yochanan'; the swapped names are the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean argumentFlow[0].speaker reads 'Rabba bar bar Chana citing R. Yochanan', correct against the 12b foot 'אמר רבה בר בר חנה'; 'Rav Yehuda bar bar Chana' is the plant."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean prerequisiteKnowledge[1] says 'Rabba bar bar Chana in the name of R. Yochanan', correct against 12b; the changed name is the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0].argumentFlow[1].speaker is 'Gemara' for 'פשיטא'; the two-sage label is the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[0] takeaway.text has no 'general rule that a doubt is always treated stringently' sentence; it exists only in the planted copy."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[1].finalRuling is the empty string; the 'halacha follows this conclusion' text is the plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean sugyot[2].argumentFlow[0].text says 'the verse says his house, not two houses' (ביתו אמר רחמנא); 'the Mishnah says' is the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[14].en ('by answering in another way, until it set it up') and rashi[22].en ('this is a severance. And she may remarry after') match their Hebrew; the swap is the plant."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[24].en ('if she acted corruptly there is no liability [as] a married') and rashi[28].en ('retroactively, and there is only one house here') match their Hebrew; the swap is the plant."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "",
+      "reason": "Clean rashi[5].en says 'valid retroactively' for 'נמצא גט למפרע'; 'invalid' is the plant."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-13a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ac70d106a3eb9b4b0",
+   "rulings": {
+    "mc1-13a-d1": {
+     "F18": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P2: the Vilna line is right but the segment named begins later on that line. 'קמ\"ל: ר' יהודה אומר' is line 5 and the words 'קא משמע לן' stand in segment l04, yet the link names l05; 'אפילו למיתה דתרין חיישינן' (line 12) stands in l08, link names l12; 'כל שכן דמזדרז טפי ומי' (line 15) stands in l12, link names l15. Tooling debt, not a wrong line."
+     },
+     "F19": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The ids 'yoma-13a-l02' and 'yoma-13a-l01' are not segment ids (form is yoma-013a-lNN), but the Vilna lines are right: 'פשיטא מהו דתימא הויא ליה צרה מחיים' is line 4 and 'הלכה כר' יוסי ומודה ר' יוסי שאם עבר' is line 1. Form defect only, no learner is misled about the text."
+     }
+    },
+    "mc1-13a-d2": {
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The lineId 'yoma-13a-l02' names no segment on this page, but vilnaLine 4 is right: 'הויא ליה צרה מחיים' stands on line 4 in segment yoma-013a-l04. Malformed id with a correct line is the same tooling-form S3 as in P2."
+     }
+    }
+   }
+  }
+ ]
+}

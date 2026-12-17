@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-13a-c1",
+  "daf": "13a",
+  "pageReading": "L1-2: (ruling begun at foot of 12b by Rabba bar bar Chana in the name of R. Yochanan) halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. L2-4: Rav Yehuda in Rav's name: halacha follows R. Yosei, and R. Yosei concedes that if the first dies the second returns to his service. L4-5: Gemara: obvious! Lest you say he is like a rival in lifetime, it teaches us. L5-6: Mishnah quoted: R. Yehuda says they even prepare another wife. L6-8: Gemara: do the Rabbanan not worry for 'lest'? Answer for them: impurity is common, death is not. L8-9: Mishnah: they said to him, if so there is no end; Gemara: they spoke well. L9-11: R. Yehuda: concern for death of one, not of two. L11-12: Rabbanan: if there is concern, even for two. L12-13: let the Rabbanan say so for themselves (Rashi: a second priest for impurity); answer: the Kohen Gadol is diligent. L14-15: if diligent why another priest? Making a rival makes him more diligent. L15-17: is preparation enough? 'his house', she is not his house; he betroths her. L17-20: not his house until married; he marries her; then two houses, 'his house' not two. L20-21: he divorces her; then the difficulty returns. L21-23: conditional: 'on condition that you die'; perhaps she does not die, two houses. L23-25: 'that you do not die'; perhaps she does not die, get valid, other dies, no house. L25-27: 'that one of you dies'; perhaps neither dies, two houses. L27-29: furthermore, is such a get valid? Rava: 'all the days of my life and your life' is not severance; 'all the days of so-and-so's life' is severance. L29-32: 'that your counterpart does not die'; perhaps the counterpart dies in the middle of the service and it is revealed retroactively (cut off, continues on 13b). Rashi: diligent = guards from impurity; on 'that you die' the get is valid retroactively if she dies; the whole sugya's answers cannot stand, it teaches 'if you say so one can answer thus'; catchword at entry 29.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi line whose English says the opposite of the Hebrew (P7)",
+      "quote": "the get is found to be invalid retroactively",
+      "hebrew": {"src": "r", "lines": [5], "quote": "נמצא גט למפרע"},
+      "problem": "Rashi says that if she dies that day the get turns out to be a get (valid) retroactively, which is why there is only one house. 'Invalid' reverses it and contradicts the next words.",
+      "fix": "the get is found to be a valid get retroactively"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[8].en", "rashi[13].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (English exchanged between two lines)",
+      "quote": "that could be raised, for with one [rebuttal] it dismisses it",
+      "hebrew": {"src": "r", "lines": [8], "quote": "שאין הגט גט וכל סוגיא זאת אין"},
+      "problem": "Entry 8 reads 'since the get is not a get, and this whole sugya, there are no' but carries the English of entry 13 ('that could be raised, for with one it dismisses it'), and entry 13 (שיש להשיב כי באחת הוא מסלקו) carries entry 8's English. The two helper lines are exchanged.",
+      "fix": "rashi[8].en: since the get is not a get. And this whole sugya, there are no; rashi[13].en: that could be raised, for with one [rebuttal] it dismisses it"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en", "rashi[29].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (English exchanged between two lines)",
+      "quote": "This ('if') is the catchword anticipating 13b's opening comment.",
+      "hebrew": {"src": "r", "lines": [12], "quote": "להשיב כן ואינו משיב כל תשובות"},
+      "problem": "Entry 12 says 'a way to answer thus, and it does not answer all the rebuttals' but is labelled as the catchword; entry 29 (the catchword אם) carries entry 12's translation. The two are exchanged.",
+      "fix": "rashi[12].en: a way to answer thus', and it does not answer all the rebuttals; rashi[29].en: This ('if') is the catchword anticipating 13b's opening comment."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker", "sugyot[0].prerequisiteKnowledge[1]"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker, P8 names",
+      "quote": "R. Yochanan bar bar Chana citing Rabba",
+      "hebrew": {"src": "g", "lines": [1], "quote": "הלכה כר' יוסי"},
+      "problem": "The ruling begun at the foot of 12b is 'אמר רבה בר בר חנה א\"ר יוחנן הלכה' (context line 41): Rabba bar bar Chana citing R. Yochanan. The names are exchanged in the speaker and in the background item ('by R. Yochanan bar bar Chana in the name of Rabba').",
+      "fix": "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); background: begun there by Rabba bar bar Chana in the name of R. Yochanan."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav",
+      "hebrew": {"src": "g", "lines": [4, 5], "quote": "מהו דתימא הויא ליה צרה מחיים קמ\"ל"},
+      "problem": "Step-03 is the Gemara's anonymous answer to its own 'pshita' question ('mahu deteima ... kamashma lan'), not a statement by the amoraim who gave the rulings.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "שאם מת ראשון שחוזר לעבודתו"},
+      "problem": "Nothing on the page speaks of practice in later generations.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.hint"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure / impure)",
+      "quote": "concerned that the Kohen Gadol may become pure",
+      "hebrew": {"src": "g", "lines": [7], "quote": "טומאה שכיחא"},
+      "problem": "The concern is that the Kohen Gadol may become impure (tumah); 'pure' reverses it.",
+      "fix": "concerned that the Kohen Gadol may become impure"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].misconceptions[2].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi as Gemara)",
+      "quote": "The Gemara states, let them also be concerned for the impurity of two, and there would be no end.",
+      "hebrew": {"src": "r", "lines": [2], "quote": "חיישינן נמי לטומאה דתרי ואין לדבר סוף"},
+      "problem": "The Gemara says only 'let them say it for themselves'; the explanation that they should be concerned for the impurity of two and there would be no end is Rashi's.",
+      "fix": "Rashi explains: let them also be concerned for the impurity of two, and there would be no end."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "r", "lines": [10, 11], "quote": "ואינו אלא כי מלמדין אותנו"},
+      "problem": "Neither the Gemara nor Rashi on this page says anything about a general rule that doubts are treated stringently; Rashi only says the sugya teaches 'if you say so, one can answer thus'.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line must be empty when the topic is unresolved or cut off",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "ואיגלי מלתא למפרע"},
+      "problem": "The topic's own takeaway is open_question and the objection is cut off at the foot of the amud; no ruling is stated, so finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 29, "segmentsChecked": 13},
+  "notChecked": ["The Vilna letters were not compared with a printed edition.", "The Sefaria segment English (owner layer) was read only for agreement with the write-up; its editorial explanation in l29a was not adjudicated."]
+}

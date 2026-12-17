@@ -1,0 +1,11 @@
+Ledger for 13a filled at /tmp/rev/mc1-13a-l1/ledger.json (review id mc1-13a-l1).
+1. Entries filled: 204 (all SEMANTIC and METADATA entries in the three topics; dafEndState set to COMPLETE, COMPLETE, MID_SENTENCE; staleContentSweep notes written for every category; continuity declared for s01).
+2. Claims quoted: 438. Every quote is on its cited line. Previous-amud quotes (src p) are used only for s01 argumentFlow[step-01].speaker and s01 prerequisiteKnowledge[0] and [1].
+3. Defects recorded: S1=0, S2=0, S3=3.
+ - S3, s01 dafLevel.summary: the remark that the ruling was begun at the foot of 12b rests on 12b, not on any Hebrew of this amud.
+ - S3, s01 display.whats: the sentence saying the amud opens mid-ruling begun at the foot of 12b has the same problem.
+ - S3, s02 prerequisiteKnowledge[0]: the pointer to the verse on "his house" in the next topic rests on line 16, outside this topic's range of lines 5-15. The wife claim in the same item is quoted from line 6.
+ I rated the first two S3 because the statement is true and only orienting. The standard's wording, "a claim that rests on another amud", could also be read as S2. I did not find any S1 or S2.
+4. Checker result: ledger-check reports FAIL, and the only problems listed are those 3 recorded defects. They need a repair or a lead ruling of S3 or NONE. No quote problems remain.
+5. Other notes. The step type, takeaway type and difficulty labels fit loosely or well, and I recorded no defect on them. The end of the amud ("למפרע") is a cut-off sentence, and 13b's first line continues it. The ledger check treated my "cut off, continues on 13b" claims as supported by the last line.
+mc1-13a-l1: defects S1=0 S2=0 S3=3
