@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-16b-c3",
+ "daf": "16b",
+ "pageReading": "L1-3 (to כותליו): end of R. Yehuda's baraita begun on 16a (cited by Rav Adda bar Ahava): of the altar's 32 cubits, 10 face the Heichal entrance, 11 north, 11 south, so the altar is aligned with the Heichal and its walls. L3-5 (ואי סלקא דעתך): Gemara challenges: if Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? It cites Middot (L5-18): courtyard 187 by 135; east-west: Israelites 11, priests 11, altar 32, Ulam to altar 22, Heichal 100, 11 behind the Kaporet; south-north 135: ramp and altar 62, altar to rings 8, rings 24, rings to tables 4, tables to nanasin 4, nanasin to wall 8, remainder between ramp and wall and the place of the nanasin. L18-20: Gemara repeats: if Middot is R. Yehuda's, is the altar in the middle? Most of the altar stands in the south. L21 אלא: catchword, the next step (and its answer) is on 17a; question open on this amud. Rashi: 1-4 explain 10/11/11 against the Heichal's 20-cubit space and 6-cubit walls; 5-10 this is the Gemara's refutation of Rav Adda; 11-22 the 187 count; 22-35 the 135 count, rings, tables, nanasin, remainder; 35-61 arithmetic: half width 67.5, 27 cubits of the altar in the south half, entrance exposed 2 cubits so it must be R. Eliezer ben Yaakov, Rashi's doubts and his teacher's 12/13 split; 62 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the altar thirty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים ושתים"
+   },
+   "problem": "Middot gives the altar thirty-two cubits east to west (and R. Yehuda's baraita on 16a also says thirty-two, context line 34 ושלשים ושתים אמות). The write-up says thirty-three.",
+   "fix": "the altar thirty-two (and in prerequisiteKnowledge: had thirty-two cubits)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three between the Entrance Hall and the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "בין האולם ולמזבח עשרים ושתים"
+   },
+   "problem": "Middot gives twenty-two cubits between the Entrance Hall and the altar, not twenty-three.",
+   "fix": "twenty-two between the Entrance Hall and the altar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the ramp and the altar sixty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "Middot gives the ramp and the altar together sixty-two cubits; the write-up says sixty-three in these fields (the page glossary, memoryAnchor and step-03 source note correctly say 62, so the screen also contradicts itself).",
+   "fix": "the ramp and the altar sixty-two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Continued from 16a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואי סלקא דעתך מדות"
+   },
+   "problem": "Step 2 is the Gemara's own challenge (ואי סלקא דעתך ... מי משכחת ליה), not a continuation of the 16a statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "נמצא מזבח מכוון"
+   },
+   "problem": "Lines 1 to 3 are the end of R. Yehuda's baraita cited by Rav Adda bar Ahava on 16a (context: דתניא רבי יהודה אומר ... עשר), not the Gemara's own statement; the label itself says the page opens mid-sentence continuing from 16a.",
+   "fix": "R. Yehuda's baraita (continued from 16a)",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "Nothing on the page concerns doubts or stringency; the page is about the altar's placement in Middot's count.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "The page cites no Rambam and reaches no ruling; the question is left open on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "The page cites no Rambam and reaches no ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בדרום קאי אלא"
+   },
+   "problem": "The topic is analytical and its resolution says it is unanswered on this amud (ends with אלא); finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "from what was not counted in the mishna, since it counted a hundred and ten cubits from the ramp",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ולא פירש עכשיו מקום פנוי"
+   },
+   "problem": "The English of Rashi 23 and 43 are exchanged: 23 says ולא פירש עכשיו מקום פנוי (it did not yet specify the empty space), 43 says מהנותר שלא מנה במשנה שהרי מאה ועשר אמות מנה מן הכבש.",
+   "fix": "rashi 23: etc.' - and it did not yet specify the empty space; rashi 43: from what was not counted in the mishna, since it counted a hundred and ten cubits from the ramp"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "need to be specified since its width is specified in the book of Ezekiel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שנותנים בהן צוארי בהמות"
+   },
+   "problem": "The English of Rashi 29 and 34 are exchanged: 29 says the rings are where they place the animals' necks when slaughtering; 34 says the tables' place did not need specifying since Ezekiel gives it.",
+   "fix": "rashi 29: into which they place the necks of the animals when slaughtering; rashi 34: need to be specified since its width is specified in the book of Ezekiel (40) - that surplus"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "perhaps it is included, together with the place of the nanasin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ששחיטתן בצפון"
+   },
+   "problem": "The English of Rashi 30 and 53 are exchanged: 30 says most-sacred offerings slaughtered in the north, and tables on which innards are rinsed; 53 says perhaps the tables are included with the nanasin in the 25 extra cubits.",
+   "fix": "rashi 30: offerings of the most sacred order, whose slaughter is in the north. 'Tables' - on which they rinse the innards of; rashi 53: perhaps it is included, together with the place of the nanasin, within that portion ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Sefaria English interpolations (e.g. l01 note on lowering the eastern wall) checked only for agreement with the page, not against outside sources.",
+  "Shekalim 9b and Ezekiel 40 references in Rashi not looked up (outside the packet)."
+ ]
+}

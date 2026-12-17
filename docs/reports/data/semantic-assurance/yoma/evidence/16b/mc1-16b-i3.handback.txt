@@ -1,0 +1,9 @@
+I read the clean 16b packet and checked every finding against it. All 25 findings (12 from c3, 13 from c4) describe planted changes that the clean page does not contain, so I rejected all of them. Each ruling is REJECTED at S3, and its reason says the quoted text is only the planted change.
+
+The clean page already has the numbers 32, 22 and 62 and an empty finalRuling. It has no Rambam, doubt or later-practice sentences. The speaker labels are correct as written, and the Rashi English on each cited entry matches its own Hebrew. I found no real error in any of the fields the findings point to. There were no ledger defects, so `ledgerRulings` is empty.
+
+I used REJECTED instead of PLANTED because the brief allows either, and I assumed the validator accepts REJECTED.
+
+Rulings are in /tmp/adj3/16b/rulings.json.
+
+mc1-16b-i3: CONFIRMED=0 REJECTED=25 SPILLOVER=0
