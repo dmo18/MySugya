@@ -525,3 +525,16 @@ confirmed S1 or S2 is fixed and its page re-measured before its record is
 built. The first sweep (2a to 15b, 1,276 lines) confirmed 8a Rashi 11 and 18
 (S1) and 8b Rashi 19 (S2), all on pages measured before the rule, and found
 none on 11a to 15b.
+
+## Every reviewer S3 is ruled independently (from 2026-12-17)
+
+The 8a error the owner found had already been caught on 2026-12-11: a blind
+reviewer reported "and he shall purify himself" for וחטאו, explained that it
+should be "him", and rated it S3. The lead logged it as S3 on its own word,
+so it stayed on a measured page. Under standard 1.2 every reviewer finding
+rated S3 that is not a planted catch therefore needs a lead ruling and an
+independent ruling on another model, like an S1 or S2 the lead takes off the
+page. The independent severity decides: an S3 the adjudicator rates S1 or S2
+blocks the page. `measured_cert.py` enforces this for every 1.2 record
+(tests: `test_s3_needs_independent`).
+

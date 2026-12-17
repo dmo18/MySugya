@@ -1095,9 +1095,14 @@ def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], ke
     page. Rejecting it, calling it spillover, lowering it to S3, or calling a
     finding about clean text a planted catch needs a ruling by an independent
     blind adjudicator on a different model (outside audit 2026-12-16)."""
-    if finding.get("severity") not in BLOCKING:
-        return False
     v = ruling.get("verdict")
+    if finding.get("severity") not in BLOCKING:
+        # Owner spot-check of 8a (2026-12-17): a reviewer caught a real S1 in
+        # the Rashi English but rated it S3, and the lead logged it as S3
+        # alone. A reviewer's S3 is therefore ruled on by the independent
+        # adjudicator too, unless it touches a planted error, so an
+        # underrated error cannot stay on the page as "minor".
+        return v != "PLANTED"
     if v in ("REJECTED", "SPILLOVER"):
         return True
     if v == "CONFIRMED":
@@ -1211,6 +1216,9 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
         if fid in planted and (not v12 or (ruling is None and f.get("severity") not in BLOCKING)):
             continue
         if ruling is None:
+            if v12 and fid not in planted:
+                problems.append(f"finding {fid} ({f.get('severity')}) has no lead ruling")
+                continue
             if f.get("severity") in BLOCKING:
                 what = "matches a planted error" if fid in planted else "is not a planted error"
                 problems.append(f"finding {fid} ({f.get('severity')}) {what} and has no lead ruling")
@@ -1235,6 +1243,9 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
             ind_verdicts = VERDICTS_V12 if ruling.get("verdict") == "PLANTED" else VERDICTS
             if not (isinstance(ind, dict) and ind.get("verdict") in ind_verdicts
                     and len(str(ind.get("reason") or "").strip()) >= 20):
+                if f.get("severity") not in BLOCKING:
+                    problems.append(f"finding {fid}: a reviewer S3 needs an independent adjudicator's ruling on its severity")
+                    continue
                 problems.append(f"finding {fid}: the lead's {ruling['verdict']} "
                                 f"{ruling.get('severity', '')} takes a reviewer {f.get('severity')} off the page "
                                 + ("as an owner-layer flag " if owner else "")
