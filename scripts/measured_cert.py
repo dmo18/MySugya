@@ -40,6 +40,7 @@ from typing import Any, Dict, List, Tuple
 
 from semantic_certification import (
     CONTEXT_CROSS_REFERENCE_PATHS,
+    CROSS_REFERENCE_ALLOWED_SEMANTIC_TOP_KEYS,
     NON_SEMANTIC_KEYS,
     REPO,
     STALE_SWEEP_CATEGORIES,
@@ -972,6 +973,7 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                 inventory.append({"path": path, "verdict": "REVIEWED", "boundarySafe": True, "crossReference": False, "supportingLines": [], "note": note})
             else:
                 spans, prev_spans, quotes = [], [], []
+                xref = False
                 for c in e["claims"]:
                     hb = c["hebrew"]
                     quotes.append(hb["quote"])
@@ -981,6 +983,13 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                         continue
                     if hb["src"] == "g":
                         a, b = _span(hb["lines"])
+                        # A related-topic reason may quote another topic's lines on this
+                        # daf when the auditor flags the claim as context; ledger_check
+                        # allows exactly that, so the audit marks it a cross-reference,
+                        # which the certification core permits for relatedSugyot only.
+                        if (not path.startswith("dafLevel.") and not (lo <= a and b <= hi) and c.get("previousAmudContext")
+                                and path.split("[")[0].split(".")[0] in CROSS_REFERENCE_ALLOWED_SEMANTIC_TOP_KEYS):
+                            xref = True
                     elif hb["src"] == "r":
                         r0, r1 = _span(hb["lines"])
                         starts = [s for s in _rashi_start_lines(packet, r0, r1) if path.startswith("dafLevel.") or lo <= s <= hi] or [lo]
@@ -996,7 +1005,7 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                             a = b = lo
                     spans.append({"daf": daf, "startVilnaLine": a, "endVilnaLine": b})
                 role = next((r for pat, r in CONTEXT_CROSS_REFERENCE_PATHS if pat.match(path)), None)
-                entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": bool(prev_spans),
+                entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": bool(prev_spans) or xref,
                          "supportingLines": spans + prev_spans,
                          "note": (note + " " if note else "") + "Verified Hebrew: " + " | ".join(quotes)}
                 if prev_spans and role:
