@@ -162,6 +162,15 @@ added here in the same pull request, and applies to all later pages.
   reference, is S3. An added fact that the line does not contain (a reason,
   a case, a ruling) is S2. Anything added that is wrong is S1. A line may
   start or stop mid sentence, because entries follow the printed lines.
+  Rashi is unpointed, so a quoted or explained verse is read by its grammar
+  in context: subject, object, reflexive or not, active or passive, person
+  and number. English that gives the wrong actor or the wrong person acted
+  on is S1 (precedent: Yoma 8a Rashi 11, where וחטאו in Numbers 19:19 was
+  given as "and he shall purify himself" for "and he shall purify him",
+  missed by two blind reviewers and a ledger audit and caught by the
+  owner's spot-check on 2026-12-17). Since then every batch also gets a
+  standing two-model blind sweep of all Rashi helper English for this class
+  before its records are built (see "Rashi grammar sweep" below).
 - **P8 Names and titles.** A speaker must be named as the Hebrew names them.
   A title such as "the Great" is not the amora Rabba (S1).
 - **P9 Background from the previous amud.** Allowed only as a
@@ -504,3 +513,15 @@ answered by outside audits, not by the code.
   audits reduce that risk and do not remove it.
 - It does not certify the pages measured before it. A page is `MEASURED`
   only when it has its own assurance record.
+
+## Rashi grammar sweep (from 2026-12-17)
+
+Before the assurance records of a batch are built, every Rashi helper
+English line on every page of the batch is read by two blind reviewers on two
+different models, each with the Hebrew line, the cited verse in context and
+this standard, and asked only for errors of who does what to whom (P7). Each
+S1 or S2 either reports gets an independent ruling on another model. A
+confirmed S1 or S2 is fixed and its page re-measured before its record is
+built. The first sweep (2a to 15b, 1,276 lines) confirmed 8a Rashi 11 and 18
+(S1) and 8b Rashi 19 (S2), all on pages measured before the rule, and found
+none on 11a to 15b.

@@ -11,3 +11,4 @@ reopens the page.
 
 | Date | Batch | Page | Checked by | New S1/S2 | Notes |
 |---|---|---|---|---|---|
+| 2026-12-17 | 2a to 10b | 8a | D (outside model) | 1 S1 | Rashi 11: "and he shall purify himself" for וחטאו (Numbers 19:19) should be "and he shall purify him". Confirmed. The 8a record is withdrawn. The follow-up two-model sweep of all Rashi English on 2a to 15b also confirmed 8a Rashi 18 (S1) and 8b Rashi 19 (S2); the 8b record is withdrawn too. See `docs/reports/data/rashi-grammar-sweep-2026-12-17/`. |

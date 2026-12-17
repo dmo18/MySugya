@@ -106,5 +106,9 @@
  "notes": [
   "This record replaces the one withdrawn on 2026-12-11. That record was withdrawn because the seed keys of the reviews it counted as final could not be bound to the committed page. The page itself has not changed since. On 2026-12-16 two new blind reviewers (mc1-8b-e1, mc1-8b-e2) each read a freshly seeded packet built from the committed page, and only these two are counted here. The earlier reviews (mc1-8b-d1, mc1-8b-d2, mc1-8b-c1, mc1-8b-c2, mc1-8b-recheck) are not counted and are not listed as reviews; their findings and key files stay in the evidence folder as history, and the repairs they led to are listed above.",
   "The claim ledger (mc1-8b-ledger) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes."
- ]
+ ],
+ "withdrawn": {
+  "date": "2026-12-17",
+  "reason": "Withdrawn after the Rashi grammar sweep of 2026-12-17, which followed the owner spot-check of 8a, confirmed an S2 at Rashi 19 (he did not sprinkle for נמצא שלא הזה בשלישי, he was not sprinkled on). The page is being fixed and re-measured."
+ }
 }

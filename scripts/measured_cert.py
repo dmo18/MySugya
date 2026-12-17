@@ -1881,7 +1881,12 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         return "INVALID", ["schemaVersion or module mismatch"]
     if str(rec.get("standardVersion")) not in KNOWN_STANDARD_VERSIONS:
         return "INVALID", [f"standardVersion must be one of {', '.join(KNOWN_STANDARD_VERSIONS)}"]
-    if not is_v12(rec) and not legacy_pinned(module, rec):
+    unwithdrawn = {k: v for k, v in rec.items() if k != "withdrawn"}
+    if not is_v12(rec) and not legacy_pinned(module, rec) and not (
+            rec.get("withdrawn") is not None and legacy_pinned(module, unwithdrawn)):
+        # A pinned 1.1 record may still be withdrawn: the withdrawal is the
+        # only change history-check allows to an old record, and a withdrawn
+        # record never measures its page.
         # Only the records frozen when 1.2 came in keep the 1.1 rules.
         return "INVALID", ["a record below standard 1.2 must be exactly a record pinned in scripts/baselines/measured_v11_pins.json"]
     wd = rec.get("withdrawn")
