@@ -56,7 +56,8 @@ correction), the English it quotes is in that segment's shown English and
 nowhere in the write-up or the Rashi English, its Hebrew is quoted from that
 segment, the reviewer filed it as S1 or S2 (a lead cannot raise an S3 into
 this class), and an independent adjudicator on another model confirmed it
-with `"ownerLayer": true`. The record lists it under
+with `"ownerLayer": true`; without that ruling it counts in full as an S1 or
+S2. The record lists it under
 `ownerFlaggedFindings` and stays incomplete until `ownerLayerFlags` has an
 entry that opens with `<reviewId> <findingId>`. Layout findings still count
 in full, because the layout fingerprint also carries topic placement, which
@@ -439,7 +440,12 @@ or by `measured_cert.py history-check` on every pull request.
   catches and every review valid). Each ledger audit keeps its own immutable
   copy (`<reviewId>.ledger.json`), the page's ledger must equal the final
   audit's copy, and a ledger defect the lead leaves on the page needs an
-  independent ruling. An escalation block is allowed only past the version
+  independent ruling. When the final page has two ledger audits (2026-12-17,
+  11a: the first auditor cited a segment's tail by a printed line outside
+  the topic and marked it in its sweep), the page's ledger is the last one,
+  and every defect the earlier one recorded needs a lead ruling of S3 or
+  NONE and an independent ruling, because nothing was repaired after it.
+  The lead never edits an auditor's ledger beyond adding lead rulings. An escalation block is allowed only past the version
   limit, is always validated, and its file is `<adjudicatorId>.json`. Reviews
   frozen with the 1.1 records must still be listed and still count in a 1.2
   record of their page; they never count as clean final reviews.

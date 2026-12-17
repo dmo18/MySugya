@@ -1226,6 +1226,10 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
             continue
         owner = (v12 and ruling.get("verdict") == "CONFIRMED" and f.get("severity") in BLOCKING
                  and ruling.get("severity", f.get("severity")) in BLOCKING and owner_layer_finding(f, packet))
+        if v12 and owner and not needs_independent_ruling(f, ruling, key) and not isinstance(independent.get(fid), dict):
+            # The lead confirmed it as a real error; without an independent
+            # confirmation that it is the owner's layer it simply counts in full.
+            owner = False
         if v12 and (owner or needs_independent_ruling(f, ruling, key)):
             ind = independent.get(fid)
             ind_verdicts = VERDICTS_V12 if ruling.get("verdict") == "PLANTED" else VERDICTS
@@ -1762,6 +1766,9 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     pinned = pinned_evidence(module, daf)
     ind_ids = {oid for oid, _ in others if oid != esc_id}
     allowed = {"adjudication.json", "independent-rulings.json"}
+    final_ledgers = [r.get("reviewId") for r in rec["reviews"]
+                     if r.get("role") == "ledger" and r.get("candidateFingerprint") == rec.get("candidateFingerprint")]
+    last_final_ledger = final_ledgers[-1] if final_ledgers else None
     for r in rec["reviews"]:
         rid = r.get("reviewId")
         if r.get("role") == "ledger":
@@ -1770,9 +1777,22 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
             allowed |= {f"{rid}.handback.txt", f"{rid}.ledger.json"}
             copy_p = ev / f"{rid}.ledger.json"
             lp = ledger_path(module, daf)
-            if r.get("candidateFingerprint") == rec.get("candidateFingerprint") and copy_p.exists() and lp.exists() \
-                    and copy_p.read_bytes() != lp.read_bytes():
-                probs.append(f"{rid}: the page's ledger is not this audit's committed copy")
+            if r.get("candidateFingerprint") == rec.get("candidateFingerprint") and copy_p.exists() and lp.exists():
+                if rid == last_final_ledger:
+                    if copy_p.read_bytes() != lp.read_bytes():
+                        probs.append(f"{rid}: the page's ledger is not this audit's committed copy")
+                else:
+                    # An earlier ledger audit of the same final page (the
+                    # standard allows two per version). Nothing was repaired
+                    # after it, so every defect it recorded needs a lead
+                    # ruling of S3 or NONE, and through _review_evidence an
+                    # independent ruling; none can be skipped as repaired.
+                    for d in ledger_rulings(json.loads(copy_p.read_text(encoding="utf-8"))):
+                        lr = d.get("leadRuling")
+                        if not (isinstance(lr, dict) and lr.get("severity") in ("S3", "NONE")
+                                and len(str(lr.get("ruling") or "").strip()) >= 20):
+                            probs.append(f"{rid}: earlier ledger audit of the final page records a defect at "
+                                         f"{d.get('sugyaId')} {d.get('path')} with no lead ruling of S3 or NONE")
             continue
         allowed |= {f"{rid}.findings.json", f"{rid}.key.json", f"{rid}.handback.txt"}
         kp = ev / f"{rid}.key.json"
