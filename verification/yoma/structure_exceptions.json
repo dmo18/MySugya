@@ -8,18 +8,6 @@
    "reason": "Helper English on the page-end Rashi catchword says the comment is cut off or continues, but the previous Rashi line ends with ':' (precedent P1). Fix by rashi-translation-review, one PR per amud. Found by the 2026-12-11 pipeline review."
   },
   {
-   "kind": "label",
-   "key": "yoma-015b-l30",
-   "finding": "15b: yoma-015b-l30 is labelled line 30 but its first word is on printed line 31",
-   "reason": "Segment's vilna_line label is earlier than the printed line its first word is on (vilna_break_audit STARTLABEL). A label change renames the line id, so it goes through the segment-placement path with that page's certification (docs/reports/vilna-line-breaks-2026-12-10.md)."
-  },
-  {
-   "kind": "catchword-row",
-   "key": "15b",
-   "finding": "15b: printed catchword row 31 ('דרומית') has no segment",
-   "reason": "The printed catchword row at the foot of the page has no segment. Adding one needs the catchword-row semantic repair path with owner approval per page (docs/operator-recipes.md); known since 2026-12-10."
-  },
-  {
    "kind": "catchword-row",
    "key": "18a",
    "finding": "18a: printed catchword row 41 ('והשחלים') has no segment",

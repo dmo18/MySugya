@@ -609,10 +609,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-088a-s02",
   "yoma-12b-s01",
   "yoma-12b-s03",
-  "yoma-15b-s01",
-  "yoma-15b-s02",
-  "yoma-15b-s03",
-  "yoma-15b-s04",
   "yoma-16a-s01",
   "yoma-16a-s02",
   "yoma-16b-s01",
@@ -35875,7 +35871,7 @@ const DAF_CONTENT = {
   "15b": {
     canonicalRef: "Yoma 15b",
     daf: "15b",
-    summary: "This amud discusses the altar’s purity, the order and placement of the tamid’s blood applications, the relationship between olah- and chatat-style procedures, and the Chamber of the Lambs in the Beit HaMoked.",
+    summary: "The amud opens with the end of an answer begun on 15a: the altar's tohoro is the body of the altar itself, as in 'like the very sky for latohar' (Rashi: its top, where the incense is raked aside). The Gemara then asks three questions on the order of sprinkling (the olah-style placing before the chatat-style one, the northeast and southwest corners, the northeast first) and answers each; shows from 'upon the olat hatamid' that a matter of the chatat is cast upon the olah; and sets a mishna placing the Chamber of the Lambs in the northwest corner against a source placing it in the southwest, a contradiction still open where the amud ends.",
     sugyot: [
       {
         id: "yoma-15b-s01",
@@ -35889,22 +35885,22 @@ const DAF_CONTENT = {
           endVilnaLine: 2
         },
         display: {
-          title: "Tohoro resolved: 'purity' means the altar's bare top surface",
-          oneLine: "Rabba bar Sheila identifies the altar's 'tohoro' as its exposed top surface.",
-          whats: "Rabba bar Sheila resolves the final question from 15a about 'tohoro': what does 'the purity of the altar' mean? He answers that it means the top surface of the altar itself. The verse 'like the very sky for purity' supplies the usage of the word, and the altar's top is where the incense ashes are cleared away and the pure gold becomes visible.",
-          hint: "How does the verse's use of 'purity' help identify the altar's cleared top, where its pure gold is visible?"
+          title: "Tohoro: the body of the altar itself",
+          oneLine: "The answer begun on 15a ends: tohoro means the body of the altar itself, as in 'like the very sky for latohar'.",
+          whats: "The amud opens with the end of an answer, begun on 15a, about the altar's 'tohoro'. It means the body of the altar itself, as it is written: 'like the very sky for purity (latohar)'. Rashi explains: on the altar's top, called tohoro because the priest clears away the incense burned on it in the morning, rakes it aside, and sprinkles on the uncovered spot.",
+          hint: "What does the verse 'like the very sky for latohar' show about where the altar's tohoro is?"
         },
         learning: {
-          learnerQuestion: "What part of the altar does the term 'tohoro,' its purity, refer to?",
-          coreTension: "'Tohoro' (purity) is an abstract word, but the sugya needs it to identify a concrete physical location on the altar where blood is sprinkled.",
-          coreMove: "Rabba bar Sheila identifies 'tohoro' as the altar's top surface by citing the verse 'like the very sky for purity'; after the incense ashes are cleared from that surface, the pure gold is visible.",
-          learningBlocker: "It is tempting to hear 'purity' and think of a specially sanctified zone rather than a plain physical surface. The verse proof shows the term is doing ordinary descriptive work: the top is 'pure' simply because it is the cleared, exposed face of the altar.",
+          learnerQuestion: "What part of the altar does the term 'tohoro' refer to?",
+          coreTension: "'Tohoro' sounds like a word for purity, yet here it has to name a place on the altar where blood is sprinkled.",
+          coreMove: "The answer places tohoro on the body of the altar itself and cites 'like the very sky for latohar' for the word; Rashi adds that this is the altar's top, cleared of the incense burned on it in the morning.",
+          learningBlocker: "It is easy to hear 'purity' as a ritual status. As Rashi explains it, the word here names a spot on the altar's top that has been cleared and uncovered.",
           takeaway: {
             type: "derivation_principle",
-            text: "An ambiguous term in a halakhic ruling can be fixed to a precise physical referent by citing a verse that uses the same term in an unambiguous descriptive sense elsewhere."
+            text: "The Gemara locates the altar's tohoro on the body of the altar itself and supports the word with the verse 'like the very sky for latohar'."
           },
-          ahaMoment: "The word 'purity' (tohoro) is being used architecturally - the 'pure part' of the altar is its top, the part exposed and cleared of incense ash.",
-          memoryAnchor: "Tohoro = the altar top: incense ashes cleared away, pure gold visible. 'Like the very sky for purity' supplies the word's usage."
+          ahaMoment: "On Rashi's reading the altar's 'purity' is a cleared surface: its top, uncovered once the morning incense is raked aside.",
+          memoryAnchor: "Tohoro = the altar itself (Rashi: its top, cleared of incense). Verse: 'like the very sky for latohar'."
         },
         lines: [
           { id: "yoma-015b-l01", kind: "gemara", he: "אַגּוּפֵיהּ דְּמִזְבֵּחַ, דִּכְתִיב: ״וּכְעֶצֶם הַשָּׁמַיִם\nלָטֹהַר״.",
@@ -35914,16 +35910,16 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "resolution",
-            label: "Rabba bar Sheila: tohoro = altar top",
+            type: "answer",
+            label: "Tohoro is the body of the altar itself",
             speaker: "Rabba bar Sheila",
-            text: "Tohoro refers to the top surface of the altar itself. The verse 'like the very sky for purity' supplies the usage of the term; after the incense ashes are cleared from the altar's top, its pure gold is visible.",
+            text: "Tohoro means the body of the altar itself, as it is written: 'like the very sky for purity (latohar)'. Rashi: on its top, where the incense is raked aside and the spot is uncovered.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l01",
                 vilnaLine: 1,
-                note: "Resolution of the tohoro question"
+                note: "On the body of the altar itself, with the verse"
               }
             ]
           }
@@ -35933,12 +35929,12 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The altar's top is exposed after the incense ashes are cleared."
+          "On 15a the Gemara cites the mishna 'he sprinkles from it on the tohoro of the altar seven times' and asks whether tohoro means half of the altar, as people call midday tihara; Rabba bar Sheila began to answer: 'No, on the body of the altar itself'."
         ],
         misconceptions: [
           {
-            misconception: "A natural but incorrect assumption is that 'tohoro' names a special, separately sanctified section of the altar.",
-            correction: "It simply means the altar's top surface, the part exposed and cleared, not a distinct sanctified zone.",
+            misconception: "'Tohoro' names the altar's state of ritual purity rather than a place on it.",
+            correction: "The Gemara reads it as a place, the body of the altar itself, citing 'like the very sky for latohar'; Rashi: its top, so called because the incense is cleared away from there.",
             correctedByStepId: "step-01"
           }
         ],
@@ -35950,25 +35946,25 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Diagram of the altar's top surface (tohoro), showing the incense ashes cleared away and the pure gold visible.",
+            item: "Diagram of the altar's top (tohoro), with the morning incense raked aside and the uncovered spot where the blood is sprinkled, as Rashi describes it.",
             type: "place"
           }
         ],
         quizSeeds: [
           {
-            question: "What does 'tohoro shel mizbeach' mean and how does Rabba bar Sheila prove it?",
-            answer: "It means the top surface of the altar. Rabba bar Sheila cites 'like the very sky for purity' for the usage of the term; the altar's top is where the incense ashes are cleared away and the pure gold becomes visible.",
+            question: "What does the altar's 'tohoro' refer to, and what verse is cited for it?",
+            answer: "The body of the altar itself, as it is written 'like the very sky for latohar'. Rashi explains it as the altar's top, cleared of the incense burned on it in the morning.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-15b-l01",
+                lineId: "yoma-015b-l01",
                 vilnaLine: 1,
-                note: "Resolution of the tohoro question"
+                note: "On the body of the altar itself, with the verse"
               }
             ]
           }
         ],
-        finalRuling: "Rabba bar Sheila establishes from the verse that tohoro means the altar's bare top surface.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -35995,22 +35991,22 @@ const DAF_CONTENT = {
           endVilnaLine: 14
         },
         display: {
-          title: "Three loose ends in R. Shimon's blood choreography, each tied off",
-          oneLine: "Why olah comes before chatat, why the northeast-southwest pair of corners is used rather than the southeast-northwest pair, and why the northeast corner comes first are each resolved with a specific answer.",
-          whats: "Three follow-up questions about R. Shimon ish HaMitzpah's blood-sprinkling procedure are resolved. First: why perform the olah procedure before the chatat procedure? Second: why use the northeast and southwest corners rather than the southeast and northwest corners? Third: why begin at the northeast corner rather than the southwest corner?",
-          hint: "Why does olah come first, why is its blood applied at the northeastern corner, and why is that corner encountered first?"
+          title: "Three questions on the order of sprinkling, three answers",
+          oneLine: "The Gemara asks why the olah-style placing comes first, why the northeast and southwest corners are used, and why the northeast comes first, and answers each.",
+          whats: "The Gemara asks three questions about the order of sprinkling under discussion (R. Shimon Ish HaMitzpah's, as the English shown notes). Why the olah-style placing first and then the chatat-style one? Since it is an olah, that comes first. Why the northeast and southwest corners, and not the southeast and then the northwest? An olah requires a base (yesod), and the southeast corner had no base. Why the northeast first and then the southwest? Since the Master said that all turns are only to the right, toward the east, 'that one he meets first' (ברישא בההוא פגע). Rashi explains how: going up the ramp on the south and turning right, the priest first reaches the southeast corner, which has no base, and goes around to the northeast, so the northeast is the first corner where he can place the blood.",
+          hint: "What fact about the offering or about the altar answers each of the three questions?"
         },
         learning: {
-          learnerQuestion: "R. Shimon's dual olah-and-chatat blood rite raises three practical questions: why does the olah procedure come first, why are the northeast and southwest corners used instead of the southeast and northwest corners, and why does the northeast corner come first?",
-          coreTension: "Each question exposes a place where the abstract dual-requirement ruling has to meet a concrete physical constraint of the altar (sequence, foundation structure, walking direction), and it is not obvious in advance that the ruling survives contact with those constraints.",
-          coreMove: "Each question is resolved by a specific fact: the tamid is an olah, the southeastern corner lacks the yesod required for olah blood so the northeastern corner is used instead, and the rule of rightward turns makes the priest encounter the northeastern corner first.",
-          learningBlocker: "It is easy to expect one unifying explanation for all three difficulties. Instead each is resolved independently, by a different specific principle, showing that a complex ritual choreography can rest on several narrow technical facts rather than one grand rule.",
+          learnerQuestion: "Why does the olah-style placing come first, why are the northeast and southwest corners used, and why does the northeast corner come first?",
+          coreTension: "Each part of the order could have been arranged another way: the chatat-style placing first, the southeast and northwest corners, or the southwest before the northeast.",
+          coreMove: "Each question gets its own answer: it is an olah, so the olah-style placing comes first; an olah requires a base and the southeast corner had none; and since all turns are to the right toward the east, the northeast is the first corner he meets where he can place the blood (Rashi: the southeast, reached before it, has no base).",
+          learningBlocker: "The second and third answers rest on the altar's layout, which Rashi supplies: the base ran along the whole north and west and only one cubit into the east and the south, so the southeast corner had none; and a priest who goes up the ramp on the south and turns right reaches the southeast corner before the northeast.",
           takeaway: {
             type: "conceptual",
-            text: "A ritual procedure built from two overlapping sacrificial categories can be fully specified, sequence, exceptions, and direction of movement, once each point of friction is matched to its own governing principle rather than forced under a single explanation."
+            text: "Each part of this order of sprinkling has its own answer on the page: the offering is an olah, an olah requires a base that the southeast corner lacks, and turns go to the right toward the east."
           },
-          ahaMoment: "Each question has a precise technical answer - the sugya is showing how halakhic principles interact when a single act must satisfy two different sacrificial categories.",
-          memoryAnchor: "Three questions, three answers: (1) olah first because the tamid is an olah, (2) southeast lacks a yesod, so use northeast, (3) turn right and encounter northeast first."
+          ahaMoment: "On Rashi's account the northeast is not the first corner the priest reaches: he first reaches the southeast, which has no base, so the northeast is the first corner where he can place the blood.",
+          memoryAnchor: "Olah, so olah-style first; no base at the southeast; turn right, pass the southeast, place at the northeast."
         },
         lines: [
           { id: "yoma-015b-l02", kind: "gemara", he: "מַאי שְׁנָא דְּיָהֵיב עוֹלָה בְּרֵישָׁא וַהֲדַר\nיָהֵיב דְּחַטָּאת? נִיתֵּיב בְּרֵישָׁא דְּחַטָּאת, וַהֲדַר\nנִיתֵּיב דְּעוֹלָה! כֵּיוָן דְּעוֹלָה הִיא, הִיא קָדְמָה\nבְּרֵישָׁא.",
@@ -36027,90 +36023,90 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "question",
-            label: "Why olah before chatat in the corner sequence?",
+            label: "Why the olah-style placing before the chatat-style one?",
             speaker: "Gemara",
-            text: "R. Shimon prescribes sprinkling in the olah manner first and then in the chatat manner. Why does the olah procedure take priority?",
+            text: "Why does he place the blood in the olah manner first and then in the chatat manner? Let him place it in the chatat manner first and then in the olah manner.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l02",
                 vilnaLine: 2,
-                note: "First question: why olah before chatat"
+                note: "Why olah-style first"
               }
             ]
           },
           {
             id: "step-02",
-            type: "resolution",
-            label: "Tamid IS an olah - so olah comes first",
+            type: "answer",
+            label: "It is an olah, so it comes first",
             speaker: "Gemara",
-            text: "The tamid itself is an olah. The olah identity precedes the chatat identity in this sacrifice, so olah-applications come first.",
+            text: "Since it is an olah, the olah-style placing comes first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-015b-l05",
-                vilnaLine: 5,
-                note: "Resolution: tamid is inherently an olah"
+                lineId: "yoma-015b-l02",
+                vilnaLine: 4,
+                note: "Since it is an olah, it comes first"
               }
             ]
           },
           {
             id: "step-03",
             type: "question",
-            label: "Why northeast and southwest rather than southeast and northwest?",
+            label: "Why northeast and southwest, not southeast and northwest?",
             speaker: "Gemara",
-            text: "Why is the blood applied at the northeastern and southwestern corners rather than the southeastern and northwestern corners?",
+            text: "Why does he place the blood on the northeast and southwest corners? Let him place it on the southeast and then the northwest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l05",
                 vilnaLine: 5,
-                note: "Second question about the choice of corners"
+                note: "Question about the choice of corners"
               }
             ]
           },
           {
             id: "step-04",
-            type: "resolution",
-            label: "The southeast lacks a yesod, so the northeast is used",
+            type: "answer",
+            label: "An olah requires a base; the southeast had none",
             speaker: "Gemara",
-            text: "Olah blood requires a yesod below its application point. The southeastern corner lacks a yesod, so the blood is applied at the northeastern corner instead, which does have one.",
+            text: "An olah requires a base (yesod), and the southeast corner had no base.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-015b-l09",
-                vilnaLine: 9,
-                note: "Resolution of the yesod problem"
+                lineId: "yoma-015b-l05",
+                vilnaLine: 7,
+                note: "An olah requires a base"
               }
             ]
           },
           {
             id: "step-05",
             type: "question",
-            label: "Why is the northeastern corner reached before the southwestern corner?",
+            label: "Why northeast first and then southwest?",
             speaker: "Gemara",
-            text: "Why is blood applied first at the northeastern corner rather than at the southwestern corner?",
+            text: "Why does he place the blood first on the northeast and then on the southwest? Let him place it first on the southwest and then on the northeast.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l09",
                 vilnaLine: 9,
-                note: "Third question about direction of approach"
+                note: "Question about which corner comes first"
               }
             ]
           },
           {
             id: "step-06",
-            type: "resolution",
-            label: "All altar turns go right, so northeast is encountered first",
+            type: "answer",
+            label: "Turns go right, toward the east; that corner is the first he can use",
             speaker: "Gemara",
-            text: "All turns made at the altar go only to the right, toward the east, so the priest encounters the northeastern corner first while circling the altar.",
+            text: "Since the Master said that all turns you make should be only to the right, toward the east, 'that one he meets first' (ברישא בההוא פגע), that is, the first corner with a base. Rashi: he goes up the ramp on the south, turns right, finds no base at the southeast corner, and goes on to the northeast.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l09",
-                vilnaLine: 9,
-                note: "Resolution by the rule of rightward turns"
+                vilnaLine: 12,
+                note: "All turns only to the right, toward the east"
               }
             ]
           }
@@ -36127,8 +36123,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "R. Shimon applies olah-style blood at the same corner regardless of yesod availability.",
-            correction: "The southeastern corner lacks a yesod, so R. Shimon's olah-blood application moves to the northeastern corner, which does have one.",
+            misconception: "The southeast and northwest corners would serve as well as the northeast and southwest corners.",
+            correction: "An olah requires a base, and the southeast corner had no base, so that pair is not used.",
             correctedByStepId: "step-04"
           }
         ],
@@ -36144,53 +36140,53 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Altar diagram showing the southeastern corner without a yesod and the blood application at the northeastern corner",
+            item: "Altar diagram: the base along the north and west sides and one cubit into the east and south, with no base at the southeast corner (Rashi); the blood placed at the northeast and southwest corners",
             type: "place"
           },
           {
-            item: "Three-panel sequence: (1) olah first because the tamid is an olah; (2) southeast lacks a yesod, so northeast is used; (3) rightward movement encounters northeast first",
+            item: "Three panels: (1) it is an olah, so the olah-style placing comes first; (2) no base at the southeast, so the northeast and southwest corners; (3) turning right from the ramp, he passes the southeast (no base) and places first at the northeast",
             type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does R. Shimon ish HaMitzpah prescribe olah-style sprinkling before chatat-style sprinkling?",
-            answer: "Because the tamid is inherently an olah - its primary identity is as a burnt offering, so the olah application has priority.",
+            question: "Why is the olah-style placing done before the chatat-style placing?",
+            answer: "Since it is an olah, the olah-style placing comes first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-15b-l05",
-                vilnaLine: 5,
-                note: "Resolution: tamid is inherently an olah"
+                lineId: "yoma-015b-l02",
+                vilnaLine: 4,
+                note: "Since it is an olah, it comes first"
               }
             ]
           },
           {
-            question: "How is the northeast corner problem resolved in R. Shimon's blood rite?",
-            answer: "The southeastern corner has no yesod, so the olah blood application, which requires a yesod, is placed at the northeastern corner instead.",
+            question: "Why are the southeast and northwest corners not used?",
+            answer: "An olah requires a base (yesod), and the southeast corner had no base.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-15b-l09",
-                vilnaLine: 9,
-                note: "Resolution of the yesod problem"
+                lineId: "yoma-015b-l05",
+                vilnaLine: 7,
+                note: "An olah requires a base"
               }
             ]
           },
           {
-            question: "Why is blood applied at the northeastern corner before the southwestern corner?",
-            answer: "All turns made at the altar go only to the right, toward the east, so the priest encounters the northeastern corner first while circling the altar.",
+            question: "Why is the blood placed at the northeast corner before the southwest corner?",
+            answer: "Since the Master said that all turns are only to the right, toward the east, the Gemara says he meets that corner first; Rashi explains that he passes the southeast corner, which has no base, so the northeast is the first where he can place the blood.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l09",
-                vilnaLine: 9,
-                note: "Resolution by the rule of rightward turns"
+                vilnaLine: 12,
+                note: "All turns only to the right, toward the east"
               }
             ]
           }
         ],
-        finalRuling: "The three specific follow-up questions about R. Shimon’s corner sequence are resolved within this passage: the tamid is an olah, the southeastern corner lacks a yesod, and rightward movement reaches the northeastern corner first.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
@@ -36219,22 +36215,22 @@ const DAF_CONTENT = {
           endVilnaLine: 19
         },
         display: {
-          title: "Which way does the equation run? Reading 'chatat upon olah'",
-          oneLine: "The Gemara proves that the tamid-olah receives the chatat-style blood procedure, rather than the New Moon chatat receiving the olah procedure.",
-          whats: "Does the Torah apply the chatat procedure to the tamid-olah, or apply the olah procedure to the New Moon chatat? The verse about offering the chatat in addition to the tamid-olah settles which offering receives the other's procedure.",
-          hint: "Which offering does the verse prove receives the other offering's blood procedure?"
+          title: "Which way does it run? A matter of the chatat cast upon the olah",
+          oneLine: "The Gemara asks whether the olah takes the chatat's procedure or the chatat takes the olah's, and answers from 'upon the olat hatamid'.",
+          whats: "The Gemara asks: from where do we know that the Merciful One said to do the olah with the procedure of a chatat? Perhaps He said to do the chatat (of the New Moon, Rashi) with the procedure of an olah. That cannot enter your mind, as it is written: 'upon the olat hatamid shall it be done, and its libation'. What is the Merciful One saying? Cast a matter of the chatat upon the olah.",
+          hint: "Which offering does the verse 'upon the olat hatamid' show takes the other's procedure?"
         },
         learning: {
-          learnerQuestion: "Does the tamid-olah receive the chatat procedure, or does the New Moon chatat receive the olah procedure?",
-          coreTension: "The two offerings and two blood procedures can be paired in opposite ways: chatat procedure on the tamid-olah, or olah procedure on the New Moon chatat.",
-          coreMove: "The verse stating that the chatat is offered in addition to the tamid-olah establishes that the chatat matter is cast onto the olah: the tamid receives the chatat-style blood procedure.",
-          learningBlocker: "The difficulty is keeping straight which offering receives the other offering's blood procedure; the verse identifies the tamid-olah as the offering modified by the chatat procedure.",
+          learnerQuestion: "Does the olah take the chatat's procedure, or does the chatat (of the New Moon, Rashi) take the olah's?",
+          coreTension: "The link between the two offerings could run either way: the chatat's procedure on the olah, or the olah's procedure on the chatat.",
+          coreMove: "The verse says the chatat is done 'upon the olat hatamid', which the Gemara reads as: cast a matter of the chatat upon the olah.",
+          learningBlocker: "The difficulty is keeping straight which offering takes the other's procedure; the Gemara reads the verse as putting the chatat matter on the olah.",
           takeaway: {
             type: "derivation_principle",
-            text: "When two offerings and their procedures are linked, the verse can determine which offering receives the other's procedure; here the tamid-olah receives the chatat-style application."
+            text: "The Gemara reads 'upon the olat hatamid' as casting a matter of the chatat upon the olah, not the olah's procedure upon the chatat."
           },
-          ahaMoment: "The proof identifies not merely a procedure but its recipient: the chatat procedure is applied to the tamid-olah.",
-          memoryAnchor: "Two possibilities: chatat procedure on tamid-olah, or olah procedure on New Moon chatat. The verse chooses the tamid-olah."
+          ahaMoment: "On the Gemara's reading, the verse's 'upon the olat hatamid' puts the chatat matter upon the olah.",
+          memoryAnchor: "A chatat matter upon the olah: 'upon the olat hatamid'."
         },
         lines: [
           { id: "yoma-015b-l14", kind: "gemara", he: "וּמִמַּאי דִּבְעוֹלָה הוּא דְּקָאָמַר\nרַחֲמָנָא עֲבֵיד בַּהּ מַעֲשֵׂה חַטָּאת, וְדִילְמָא:\nבְּחַטָּאת הוּא דְּקָאָמַר רַחֲמָנָא עֲבֵיד בַּהּ\nמַעֲשֵׂה עוֹלָה! לָא סָלְקָא דַּעְתָּךְ, דִּכְתִיב: ״עַל עוֹלַת\nהַתָּמִיד יֵעָשֶׂה וְנִסְכּוֹ״, מַאי קָאָמַר רַחֲמָנָא: מִידֵּי\nדְּחַטָּאת שְׁדִי אַעוֹלָה.",
@@ -36245,15 +36241,30 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "question",
-            label: "Which offering receives the other's procedure?",
+            label: "Which offering takes the other's procedure?",
             speaker: "Gemara",
-            text: "Does the chatat procedure apply to the tamid-olah, or does the olah procedure apply to the New Moon chatat? The verse says to cast a matter of the chatat upon the olah, so the tamid-olah receives the chatat procedure.",
+            text: "From where do we know that the Merciful One said to do the olah with the procedure of a chatat? Perhaps He said to do the chatat (of the New Moon, Rashi) with the procedure of an olah.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l14",
                 vilnaLine: 14,
-                note: "Question about which offering’s procedure is applied to the other"
+                note: "Which way the procedure runs"
+              }
+            ]
+          },
+          {
+            id: "step-02",
+            type: "answer",
+            label: "A matter of the chatat upon the olah",
+            speaker: "Gemara",
+            text: "That cannot enter your mind, as it is written: 'upon the olat hatamid shall it be done, and its libation'. What is the Merciful One saying? Cast a matter of the chatat upon the olah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-015b-l14",
+                vilnaLine: 17,
+                note: "Upon the olat hatamid"
               }
             ]
           }
@@ -36265,9 +36276,9 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "The alternative is whether chatat blood is physically poured onto the olah animal.",
-            correction: "The actual alternatives are chatat procedure on the tamid-olah or olah procedure on the New Moon chatat; the verse proves the first.",
-            correctedByStepId: "step-01"
+            misconception: "The question is whether chatat blood is physically poured onto the olah animal.",
+            correction: "The question is which offering takes the other's procedure; the Gemara answers that a matter of the chatat is cast upon the olah.",
+            correctedByStepId: "step-02"
           }
         ],
         relatedSugyot: [
@@ -36282,25 +36293,25 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two offerings and two possible procedure pairings: chatat procedure on the tamid-olah versus olah procedure on the New Moon chatat",
+            item: "Two possible pairings: the chatat's procedure on the olah, or the olah's procedure on the chatat (of the New Moon, Rashi); the verse 'upon the olat hatamid' chooses the first",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "Which offering receives the other offering's blood procedure?",
-            answer: "The alternatives are chatat procedure on the tamid-olah or olah procedure on the New Moon chatat. The verse proves that the tamid-olah receives the chatat-style procedure.",
+            question: "Which offering takes the other's procedure, and from which words?",
+            answer: "The olah takes the chatat's procedure: the Gemara reads 'upon the olat hatamid' as 'cast a matter of the chatat upon the olah'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-15b-l14",
-                vilnaLine: 14,
-                note: "Directional question about the verse equation"
+                lineId: "yoma-015b-l14",
+                vilnaLine: 17,
+                note: "Upon the olat hatamid"
               }
             ]
           }
         ],
-        finalRuling: "The tamid-olah receives the chatat-style blood application, not the reverse.",
+        finalRuling: "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
@@ -36322,27 +36333,27 @@ const DAF_CONTENT = {
         sugyaNumber: 4,
         lineRange: {
           startLineId: "yoma-015b-l19",
-          endLineId: "yoma-015b-l30",
+          endLineId: "yoma-015b-l31",
           startVilnaLine: 19,
-          endVilnaLine: 30
+          endVilnaLine: 31
         },
         display: {
-          title: "Same Temple, two floor plans: the Chamber of the Lambs contradiction begins on 15b",
-          oneLine: "Tractate Tamid and Tractate Middot place the Chamber of the Lambs in different corners of the Beit HaMoked, leaving a contradiction unresolved here.",
-          whats: "The mishna from Tractate Tamid places the Chamber of the Lambs in one corner, while Tractate Middot's mishna places it in a different corner, with the contradiction continuing on the next page.",
-          hint: "How can Tractate Tamid and Tractate Middot place the Chamber of the Lambs in different corners?"
+          title: "Chamber of the Lambs: northwest in one source, southwest in another",
+          oneLine: "The Gemara sets the mishna in Tamid, which puts the Chamber of the Lambs in the northwest corner, against a source that makes the southwest chamber the lambs' chamber; the amud ends with no answer.",
+          whats: "We learned there (in tractate Tamid, Rashi): the appointee (the deputy High Priest, Rashi) said, 'Go and bring a lamb from the Chamber of the Lambs'. That mishna places the Chamber of the Lambs in the northwest corner and lists four chambers there: the lambs, the seals, the Beit HaMoked, and the one where the showbread was made. The Gemara then raises a contradiction from another source (the mishna in Middot, as the English shown identifies it): four chambers belonged to the Beit HaMoked, two in sacred ground and two in non-sacred ground, and the southwest one was the chamber of the sacrificial lambs. The list breaks off at the end of the amud and continues on the next.",
+          hint: "Where does each of the two sources put the Chamber of the Lambs?"
         },
         learning: {
-          learnerQuestion: "Tamid and Middot both describe the four-chamber Beit HaMoked, but they put the Chamber of the Lambs in different corners. How can two descriptions of the same physical room disagree?",
-          coreTension: "The mishna from Tractate Tamid locates the Chamber of the Lambs in one corner of the Beit HaMoked, while Tractate Middot's description places it in a different corner.",
-          coreMove: "The Gemara raises the contradiction between the Tamid mishna, which places the Chamber of the Lambs in the northwest, and the Middot mishna, which places it in the southwest, and leaves the contradiction unresolved here.",
-          learningBlocker: "It is easy to expect an outright resolution, but this amud only presents the two conflicting locations and leaves the contradiction open.",
+          learnerQuestion: "The Tamid mishna and the source raised against it both describe four chambers of the Beit HaMoked. In which corner does each place the Chamber of the Lambs?",
+          coreTension: "The Tamid mishna puts the Chamber of the Lambs in the northwest corner; the second source makes the southwest chamber the chamber of the sacrificial lambs.",
+          coreMove: "The Gemara cites the Tamid mishna and then raises a contradiction from the second source; no answer is given on this amud.",
+          learningBlocker: "It is easy to expect an answer here, but this amud only sets the two locations side by side; it ends while the second source is still listing the chambers.",
           takeaway: {
             type: "open_question",
-            text: "The Chamber of the Lambs is placed in different corners by Tamid and Middot. This sugya raises the contradiction without resolving which location is correct; the discussion continues on the next daf."
+            text: "The two sources give different corners for the Chamber of the Lambs, northwest and southwest. The contradiction is raised here and is not resolved on this amud; the discussion continues on the next amud."
           },
-          ahaMoment: "The Tamid and Middot mishnayot give two different corners for the Chamber of the Lambs, and the question of how to reconcile them remains open as this page ends.",
-          memoryAnchor: "Chamber of the Lambs: two locations, two tractates, one Temple. The contradiction launches the 16a debate."
+          ahaMoment: "The second source also counts four chambers, but in it the southwest chamber, not a northwest one, holds the sacrificial lambs.",
+          memoryAnchor: "Chamber of the Lambs: Tamid says northwest, the source raised against it says southwest. Still open as the amud ends."
         },
         lines: [
           { id: "yoma-015b-l19", kind: "gemara", he: "תְּנַן הָתָם: אָמַר לָהֶם\nהַמְמוּנֶּה צְאוּ וְהָבִיאוּ טָלֶה מִלִּשְׁכַּת בֵּית\nהַטְּלָאִים. וַהֲלֹא, לִשְׁכַּת הַטְּלָאִים הָיְתָה בְּמִקְצוֹעַ\nצְפוֹנִית מַעֲרָבִית. וְאַרְבַּע לְשָׁכוֹת הָיוּ שָׁם,\nאַחַת לִשְׁכַּת הַטְּלָאִים, וְאַחַת לִשְׁכַּת\nהַחוֹתָמוֹת, וְאַחַת לִשְׁכַּת בֵּית הַמּוֹקֵד,\nוְאַחַת לִשְׁכָּה שֶׁעוֹשִׂין בָּהּ לֶחֶם הַפָּנִים.",
@@ -36351,53 +36362,59 @@ const DAF_CONTENT = {
           { id: "yoma-015b-l26", kind: "gemara", he: "וּרְמִינְהוּ: אַרְבַּע לְשָׁכוֹת הָיוּ לְבֵית הַמּוֹקֵד,\nכְּקִטּוֹנִיּוֹת הַפְּתוּחוֹת לַטְּרַקְלִין, שְׁתַּיִם בַּקּוֹדֶשׁ,\nוּשְׁתַּיִם בַּחוֹל, וְרָאשֵׁי פְּסֵפָסִין מַבְדִּילִין בֵּין\nקוֹדֶשׁ לַחוֹל. וּמָה הָיוּ מְשַׁמְּשׁוֹת? מַעֲרָבִית\nדְּרוֹמִית — הִיא הָיְתָה לִשְׁכַּת טְלֵי קׇרְבָּן.",
             vilna_line: 26, en: "<b>And</b> the Gemara <b>raises a contradiction</b> from a mishna in tractate <i>Middot</i>: <b>Four chambers were</b> open <b>into the Hall of the Hearth like small</b> semi-open <b>rooms [<i>kitoniyyot</i>] that open into a</b> central <b>hall [<i>teraklin</i>]. Two</b> of these chambers were located in the <b>sacred</b> area, in the Temple courtyard, <b>and two</b> of the chambers <b>were</b> located <b>in the non-sacred</b> area of the Temple Mount. <b>And the tops of</b> wooden <b>stakes [<i>pispasin</i>]</b> in the Hall of the Hearth <b>divided between the sacred</b> area and the <b>non-sacred</b> area to apprise the people in both areas where they were located and what conduct is required. <b>And what</b> purpose did these chambers <b>serve?</b> The <b>southwest</b> chamber <b>was the Chamber of the Sacrificial Lambs;</b>", en_lit: "And raises a contradiction Four chambers were into the Hall of the Hearth like small rooms [kitoniyyot] that open into a hall [teraklin]. Two sacred and two were in the non-sacred And the tops of stakes [pispasin] divided between the sacred non-sacred And what serve? southwest was the Chamber of the Sacrificial Lambs;",
             sefaria_ref: "Yoma.15b.7", commentaries: { rashi: [], tosafot: [] } },
-          { id: "yoma-015b-l30", kind: "gemara", he: "דְּרוֹמִית",
-            vilna_line: 30, en: "",
+          { id: "yoma-015b-l31", kind: "gemara", he: "דְּרוֹמִית",
+            vilna_line: 31, en: "",
             sefaria_ref: "Yoma.15b.8", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {
             id: "step-01",
-            type: "premise",
-            label: "Tamid: Chamber of Lambs in one location",
-            speaker: "Mishna",
-            text: "A mishna from Tractate Tamid, cited here in the Gemara of Yoma, places the Chamber of the Lambs in one corner.",
+            type: "case",
+            label: "Tamid: the Chamber of the Lambs is in the northwest",
+            speaker: "Gemara, citing a mishna (in Tamid, Rashi)",
+            text: "We learned there: the appointee said, 'Go and bring a lamb from the Chamber of the Lambs'. The Chamber of the Lambs was in the northwest corner, and four chambers were there: the Chamber of the Lambs, the Chamber of the Seals, the Chamber of the Beit HaMoked, and the chamber where the showbread was made.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l19",
-                vilnaLine: 19,
-                note: "Tamid's location for the Chamber"
+                vilnaLine: 21,
+                note: "Chamber of the Lambs in the northwest corner"
               }
             ]
           },
           {
             id: "step-02",
             type: "contradiction",
-            label: "Middot places it in a different corner",
-            speaker: "Mishna",
-            text: "Tractate Middot's description of the four Beit HaMoked chambers places the Chamber of the Lambs in a different corner, creating a direct contradiction.",
+            label: "Raised against it: the southwest chamber held the lambs",
+            speaker: "Gemara",
+            text: "The Gemara raises a contradiction from another source: four chambers belonged to the Beit HaMoked, like small rooms opening onto a hall, two in sacred ground and two in non-sacred ground, with the tops of stakes dividing between sacred and non-sacred. The southwest chamber was the chamber of the sacrificial lambs.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-015b-l26",
                 vilnaLine: 26,
-                note: "Middot's contradictory placement"
+                note: "The contradiction is raised"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-015b-l26",
+                vilnaLine: 29,
+                note: "The southwest chamber held the sacrificial lambs"
               }
             ]
           },
           {
             id: "step-03",
-            type: "question",
-            label: "The two mishnayot contradict one another",
+            type: "unresolved",
+            label: "The amud ends with no answer",
             speaker: "Gemara",
-            text: "The Gemara points out that the two mishnayot give conflicting placements for the Chamber of the Lambs. It raises the contradiction here without resolving it.",
+            text: "The amud ends while the second source is still listing the chambers; no answer to the contradiction is given on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-015b-l30",
-                vilnaLine: 30,
-                note: "The Gemara points out the contradiction between the two mishnayot's placements"
+                lineId: "yoma-015b-l26",
+                vilnaLine: 29,
+                note: "Last chamber listed on this amud"
               }
             ]
           }
@@ -36412,8 +36429,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "Tractates always agree on Temple topography since they describe the same physical structure.",
-            correction: "Two descriptions of the same Temple space can appear to disagree; recognizing a contradiction is the first step, not proof the sources are wrong.",
+            misconception: "Both sources put the Chamber of the Lambs in the northwest corner.",
+            correction: "The Tamid mishna puts it in the northwest corner; the source raised against it makes the southwest chamber the chamber of the sacrificial lambs.",
             correctedByStepId: "step-02"
           }
         ],
@@ -36425,35 +36442,41 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Beit HaMoked floor plan with four chambers labeled; the Chamber of the Lambs shown in two different corners per the two contradictory tractate descriptions",
+            item: "Beit HaMoked plan with four corner chambers; the Chamber of the Lambs marked in the northwest (Tamid mishna) and in the southwest (the source raised against it)",
             type: "place"
           },
           {
-            item: "Side-by-side: Tamid's location for the Chamber vs Middot's location",
+            item: "Side by side: the Tamid mishna's northwest location and the second source's southwest location",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the contradiction between Tractates Tamid and Middot regarding the Chamber of the Lambs?",
-            answer: "Both tractates describe the four-chamber Beit HaMoked, but they place the Chamber of the Lambs in different corners. The contradiction is raised here and continues on the next page.",
+            question: "In which corner does each source place the Chamber of the Lambs?",
+            answer: "The Tamid mishna places it in the northwest corner; the source raised against it says the southwest chamber was the chamber of the sacrificial lambs. The contradiction is not resolved on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-15b-l26",
-                vilnaLine: 26,
-                note: "Middot's contradictory placement"
+                lineId: "yoma-015b-l19",
+                vilnaLine: 21,
+                note: "Chamber of the Lambs in the northwest corner"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-015b-l26",
+                vilnaLine: 29,
+                note: "The southwest chamber held the sacrificial lambs"
               }
             ]
           }
         ],
-        finalRuling: "The contradiction between the two mishnayot is raised here but is not resolved within this amud.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "beit-hamoked",
           "chamber-of-the-lambs",
-          "tractate-middot",
+          "tractate-tamid",
           "temple-layout",
           "contradiction",
           "contradictory-mishnayot"
@@ -36468,7 +36491,7 @@ const DAF_CONTENT = {
       {
         he: "לָטֹהַר",
         translit: "latohar",
-        en: "For purity — the expression in Exodus 24:10 cited to explain tohoro as the exposed top surface of the altar."
+        en: "For purity: the word in 'like the very sky for latohar' (Exodus 24:10), cited to show that the altar's tohoro is the body of the altar itself."
       }
     ],
     rashiLines: [
@@ -37398,7 +37421,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-015b-l30"
+          "yoma-015b-l31"
         ]
       }
     ],
