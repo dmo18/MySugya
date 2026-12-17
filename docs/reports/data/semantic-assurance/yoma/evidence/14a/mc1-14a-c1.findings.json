@@ -1,0 +1,142 @@
+{
+  "reviewId": "mc1-14a-c1",
+  "daf": "14a",
+  "pageReading": "Lines 1-12 (topic s01): the amud opens mid-sentence in Rava's second explanation of R. Yehuda's 'all day' (begun on 13b with 'אלא אמר רבא מאי כל היום'): the mourning High Priest does not serve all day, a decree lest he eat (line 1). Line 2: Rav Adda bar Ahava says to Rava (א\"ל רב אדא בר אהבה לרבא): did R. Yehuda decree lest he eat? The mishna has R. Yehuda prepare another wife lest his wife die, and if she dies he serves, with no decree (lines 2-6). Rava answers (lines 6-10): on Yom Kippur no one eats, so he will not come to eat; here everyone eats. Lines 10-12: anonymous Gemara asks whether aninut even applies since she is divorced, and answers that even if aninut does not apply he is distraught. Lines 12-17: Mishnah: all seven days the High Priest sprinkles the blood, burns incense, tends the lamps, offers head and leg; other days he offers if he wishes, since he offers a portion first and takes a portion first. Lines 17-47 (s03): Gemara asks who taught it; Rav Chisda: not R. Akiva, who holds a pure person on whom sprinkling falls becomes impure (lines 17-20). Baraita (דתניא, line 20): R. Akiva vs Chakhamim (only things receptive to impurity, lines 20-24). Gemara: 'what is it' - as a mishna teaches about intending to sprinkle on an animal or person and the residue on the hyssop (lines 24-27). Gemara: R. Akiva's reason from the superfluous 'on the impure'; the Rabbis use it for receptive items, and for a pure person a kal vachomer (lines 28-33). R. Akiva: Solomon's verse (lines 33-34). Rabbis: the verse refers to sprinkler and sprinkled being pure, toucher impure (lines 35-36). Challenge from 'umazeh mei hanidda yechabes begadav'; mazeh = toucher rejected; mazeh = carrier, teaching the measure of sprinkling (lines 36-41). Question for the view that sprinkling needs no measure; answer: on a man's back no measure, in a vessel a measure, citing a mishna 'enough to dip the tips' cut off at line 47 (ראשי). Rashi follows the lines; the remainder (stalks, Abaye) is on 14b.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.title", "sugyot[0].display.oneLine", "sugyot[0].display.whats", "sugyot[0].learning.coreTension", "sugyot[0].learning.coreMove", "sugyot[0].learning.ahaMoment", "sugyot[0].learning.learningBlocker", "sugyot[0].learning.takeaway.text", "sugyot[0].argumentFlow[0].speaker", "sugyot[0].argumentFlow[0].label", "sugyot[0].argumentFlow[1].speaker", "sugyot[0].argumentFlow[1].label", "sugyot[0].argumentFlow[1].text", "sugyot[0].argumentFlow[2].speaker", "sugyot[0].argumentFlow[2].label", "sugyot[0].misconceptions[0].misconception", "sugyot[0].misconceptions[0].correction", "sugyot[0].quizSeeds[0].question", "sugyot[0].quizSeeds[1].question", "sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic), P8",
+      "quote": "Rava challenges Rav Adda bar Ahava: did R. Yehuda decree lest he eat?",
+      "hebrew": {"src": "g", "lines": [2, 3], "quote": "א\"ל רב אדא בר אהבה לרבא ומי גזר רבי יהודה שמא יאכל"},
+      "problem": "Throughout s01 Rava and Rav Adda bar Ahava are exchanged. On the page Rava gives the explanation 'decree lest he eat' (begun at the foot of 13b, 'אלא אמר רבא') and answers about Yom Kippur; Rav Adda bar Ahava is the one who challenges Rava. The prerequisite item also says Abaye rejected Rav Adda bar Ahava's first explanation, but 13b line 25-28 shows it was Rava's. The glossary, summary and step-02 sourceRef note have it right, so the screen also contradicts itself.",
+      "fix": "Swap the names back in every listed field: Rava explains 'all day' as a decree lest he eat and answers that on Yom Kippur no one eats; Rav Adda bar Ahava challenges Rava; Abaye rejected Rava's first explanation and Rava begins a new one."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line: a ruling the write-up derives itself; topic is analytical",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [6, 7], "quote": "אמר ליה הכי השתא"},
+      "problem": "The topic is an amoraic explanation and defense of R. Yehuda's words; no line states a halachic ruling, and nothing says the halacha follows it. The bottom line is invented.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later codification added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [12, 13], "quote": "כל שבעת הימים הוא זורק את הדם"},
+      "problem": "Nothing on the page or in Rashi mentions the Rambam or later practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The source is a Mishnah on 'And the pure shall sprinkle on the impure'",
+      "hebrew": {"src": "g", "lines": [20, 21], "quote": "דתניא והזה הטהור על הטמא"},
+      "problem": "R. Akiva's dispute with the Sages is introduced by דתניא, a baraita, not a Mishnah (step-02 label correctly says Baraita).",
+      "fix": "The source is a baraita on 'And the pure shall sprinkle on the impure'"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[3].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "R. Akiva",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "מאי היא כדתנן נתכוון להזות על הבהמה"},
+      "problem": "The step 'what is it? as we learned...' is the anonymous Gemara illustrating the Sages' rule with a mishna; R. Akiva does not say it (the step's own label says Gemara).",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term in a Rashi report",
+      "quote": "Rashi: 'on the pure' comes for this teaching",
+      "hebrew": {"src": "r", "lines": [36, 37], "quote": "על הטמא לדרשא אתא"},
+      "problem": "Rashi says 'on the impure' (על הטמא) is used by the Sages for this teaching, not 'on the pure'.",
+      "fix": "Rashi: 'on the impure' comes for this teaching"
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew, P7",
+      "quote": "from the extra 'upon the pure,'",
+      "hebrew": {"src": "r", "lines": [35, 35], "quote": "מעל הטמא יתירא"},
+      "problem": "Rashi says R. Akiva derives it from the superfluous 'upon the impure' (מעל הטמא), not 'upon the pure'.",
+      "fix": "from the extra 'upon the impure,' as explained further on."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged with entry 40), P7",
+      "quote": "no sprinkling that lands on them called sprinkling,",
+      "hebrew": {"src": "r", "lines": [1, 1], "quote": "לומר שאינו עובד כל היום. עד הלילה"},
+      "problem": "Entry 1 is the comment 'to say that he does not serve all day: until night; but at night if he comes to burn'; its English is the translation of entry 40.",
+      "fix": "'To say that he does not serve the whole day' - until night; but at night, if he comes to burn"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[40].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged with entry 1), P7",
+      "quote": "'To say that he does not serve the whole day' - until night; but at night, if he comes to burn",
+      "hebrew": {"src": "r", "lines": [40, 40], "quote": "הזאה הניתזת עליהן קרויה הזיה"},
+      "problem": "Entry 40 says 'no sprinkling that splashes on them is called sprinkling'; the English given is entry 1's.",
+      "fix": "no sprinkling that lands on them called sprinkling,"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[17].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged with entry 55), P7",
+      "quote": "of a person - any amount that one puts on him",
+      "hebrew": {"src": "r", "lines": [17, 17], "quote": "מדשן מן אפר הפתילות"},
+      "problem": "Entry 17 is 'the lamps: he removes the ash of the wicks'; the English given belongs to entry 55 (אגבא דגברא).",
+      "fix": "lamps' - he removes the ash from the burnt wicks"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[55].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged with entry 17), P7",
+      "quote": "lamps' - he removes the ash from the burnt wicks",
+      "hebrew": {"src": "r", "lines": [55, 55], "quote": "כל שהוא שנותן עליו"},
+      "problem": "Entry 55 says 'of a man: any amount that one puts on him'; the English given is entry 17's.",
+      "fix": "of a person - any amount that one puts on him"
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[2].alternateAngles[0].angle"],
+      "severity": "S2",
+      "rule": "S2 misleading number (doubt: could be S1 wrong number)",
+      "quote": "Solomon's verse read three ways",
+      "hebrew": {"src": "g", "lines": [33, 35], "quote": "ור' עקיבא היינו דקאמר שלמה"},
+      "problem": "The page and the field's own description give two readings of Solomon's verse (R. Akiva's and the Sages'), not three.",
+      "fix": "Solomon's verse read two ways",
+      "doubt": true
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 58, "segmentsChecked": 12},
+  "notChecked": ["Hebrew letters against a printed Vilna were not checked; segment English (owner layer) was read and no disagreement with the Hebrew found."]
+}

@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-14a-c2",
+ "daf": "14a",
+ "pageReading": "Lines 1-12 (end of 13b sentence): Rava explains R. Yehuda's 'all day' as a decree lest he eat (line 1). Rav Adda bar Ahava objects (lines 2-6) from R. Yehuda's own ruling that another wife is prepared and if she dies he serves. Rava answers: on Yom Kippur no one eats, on other days everyone eats (6-10). Gemara: does onen status even take effect since she is divorced; granted not, is he not troubled (10-12). Mishna 12-17: all seven days he sprinkles blood, burns incense, tends lamps, offers head and leg; other days if he wishes, since he takes a portion first. Gemara 17-: Rav Chisda says not R. Akiva, who says sprinkling makes the pure impure (17-20); baraita: R. Akiva on the impure pure, on the pure impure; Sages only things that receive impurity (20-24); mishna of the animal/person sprinkling (24-27); R. Akiva's reason, Sages' kal vachomer (28-33); Solomon's verse, Sages reply (33-36); 'he who sprinkles' pure? touches, carries, measure (36-41); measure in a vessel, mishna cut off at 'rashei' (41-47).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרבא"
+   },
+   "problem": "Rava gives the explanation of 'all day' (step 1) and the answer about Yom Kippur (step 3); Rav Adda bar Ahava is the one who objects (step 2). Speakers are exchanged in all three steps.",
+   "fix": "step-01 speaker Rava; step-02 speaker Rav Adda bar Ahava; step-03 speaker Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, sages exchanged through a whole topic",
+   "quote": "Rava asks Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "א\"ל רב אדא בר אהבה לרבא"
+   },
+   "problem": "Throughout topic 0 the write-up says Rav Adda bar Ahava explains and answers and Rava challenges. The Hebrew has Rav Adda bar Ahava challenging Rava, and Rava answering. (The summary and glossary have it right, so the screen contradicts itself.) Example in step-02 text: 'Rava asks Rav Adda bar Ahava'; whats: 'in the middle of Rav Adda bar Ahava's explanation'.",
+   "fix": "Swap the two names in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "P9 / S1 background contradicts context",
+   "quote": "Abaye rejected Rav Adda bar Ahava's first explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב אדא בר אהבה לרבא"
+   },
+   "problem": "The context lines (13b) show Rava explaining 'all day' and Abaye objecting to Rava, and Rava starting a new explanation. Rav Adda bar Ahava is not the explainer there.",
+   "fix": "Say Abaye rejected Rava's first explanation and Rava begins a new one at the foot of 13b."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר ליה הכי השתא"
+   },
+   "problem": "No ruling is stated in the lines; a Gemara explanation and discussion are presented as halacha, and it also names Rava where the topic's other fields name Rav Adda bar Ahava.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שכהן גדול מקריב"
+   },
+   "problem": "Nothing in the mishna or Rashi concerns doubt or a stringency rule; the mishna grounds his option in his right to a portion first.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the blood of the daily offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "של תמידין כדי שיהא רגיל"
+   },
+   "problem": "This explanation (daily offerings, accustomed, lamps ash) is Rashi's, not the Gemara's; the mishna topic has no Gemara.",
+   "fix": "Rashi: the blood of the daily offerings, so that he becomes accustomed..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וחכמים אומרים"
+   },
+   "problem": "Step-03 (label 'The Sages') is the Sages' view in the baraita, not Rav Chisda.",
+   "fix": "speaker: The Sages"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 opposite of Hebrew",
+   "quote": "all day he is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כל היום אסור באכילת"
+   },
+   "problem": "Rashi says he is forbidden to eat consecrated food all day; English says permitted.",
+   "fix": "all day he is forbidden to eat"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "in the chapter of the mixture (80a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בפרק התערובת"
+   },
+   "problem": "The English of 28 belongs to 54 and the reverse. Entry 28 (אכילת קדשים: בראש. מנה יפה) is shown as 'in the chapter of the mixture (80a). on the body', and 54 (בפרק התערובת) as 'of eating consecrated foods. first - a choice portion'. Also 'בראש' is rendered 'on the body' instead of 'first'.",
+   "fix": "28: 'of eating consecrated foods: first - a choice portion'; 54: 'in the chapter of the mixture (80a)'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "status of sprinkling upon it, and they become like water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "היכי עביד עבודה"
+   },
+   "problem": "English of 30 and 49 exchanged: 30 (לקמן בשמעתין: היכי עביד עבודה) shows the English of 49 and 49 (הזאה עליה והוו להו כמים) shows 'further on in this topic. how does he perform the service'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "three different rules",
+   "problem": "Only two rules are then listed.",
+   "fix": "two rules"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a impure person",
+   "problem": "Grammar.",
+   "fix": "an impure person"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "relatedSugyot ids 13b-s03 and 14b-s01 (not in packet)",
+  "segment English is owner layer; only read for agreement"
+ ]
+}

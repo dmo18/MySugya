@@ -1,0 +1,11 @@
+Ledger for 14a is filled at /tmp/rev/mc1-14a-l1/ledger.json (review id mc1-14a-l1). The checker reports FAIL, but only because of the three S3 defects I recorded. Every quote passes.
+
+1. Entries filled: 176 across the three topics (yoma-14a-s01, s02, s03). Each topic has dafEndState set (s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE, because line 46 ends "כדי שיטבול" and line 47 is only the catchword "ראשי") and all 16 staleContentSweep categories noted. The s01 sweep notes record that the step-04 source link on line 10 names "divorced", which stands on line 11. The s03 sweep notes record that the step-03 link on line 22 sits at the Sages' opening, with their words on lines 23-24.
+2. Claims quoted: 353 Hebrew claims, from Vilna lines, Rashi entries, the pointed segments for conceptRefs, and previous-amud 13b lines. METADATA entries carry specific notes.
+3. Defects recorded: S1=0, S2=0, S3=3. All three are on s02 and have the same cause. Rashi's purpose clause "כדי שיהא רגיל ומזומן בעבודת יוה"כ" (Rashi entries 15-16) is attached to the blood only. The write-up spreads it over all four services. The entries are learning.takeaway.text, misconceptions[0].correction and visualizableElements[0].item. The Gemara English shown on screen does extend the purpose to all the tasks, so a lead may reasonably rule these S3 or NONE. I wrote no leadRuling.
+4. Continuity: I added a continuity declaration to s01 (continuesFromPreviousAmud true, previousAmud 13b, lines 1 to 29). The checker required it for the previous-amud quotes. Those quotes support the speaker "Rava" on step-01 and the two prerequisiteKnowledge items. The start and end line values and the justification text are my own wording, because no file I was given said how to fill them. The lead should confirm they are acceptable.
+5. Checker result: after the last run, the only output is "ledger check: FAIL", and the only PROBLEM lines are those three recorded defects. No quote, continuity or note problems remain.
+
+Not checked beyond the packet: I did not check the Hebrew letters against the print or the Sefaria English. The verse reference "Numbers 19:19" in s03 visualizableElements[2] is not in the Hebrew. It is correct and shown in the English, so I treated it as not a finding.
+
+mc1-14a-l1: defects S1=0 S2=0 S3=3

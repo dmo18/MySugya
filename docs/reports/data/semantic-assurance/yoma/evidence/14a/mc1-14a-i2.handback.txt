@@ -1,0 +1,10 @@
+I ruled on 46 findings across the four reviews (d1 11, d2 13, c1 12, c2 10) against the clean packets and ruled PLANTED on every one. For each I read the whole clean field. The clean text is correct at every cited path, so each finding describes only the swapped or added text planted in that reviewer's copy. I found nothing real in any of those fields.
+
+- **Speakers:** the clean write-ups have Rava as explainer and answerer, Rav Adda bar Ahava as challenger, R. Yehuda for the backup-wife mishna, and Chakhamim for the Sages' step.
+- **Rashi English:** each cited entry (2, 33, 35, 52, 22, 41, 24, 43, 50, 1, 40, 17, 55, 28, 54, 30, 49) matches its printed Hebrew.
+- **Added sentences:** the "later generations", Rambam and doubt-stringency sentences are absent from the clean text.
+- **Other cited fields:** `finalRuling` is empty in v2, "baraita" is used where a finding says "Mishnah", and the alternate angle says "two ways".
+
+`ledgerDefects` is empty, so there are no ledger rulings. `/tmp/adj2/14a/rulings.json` parses.
+
+mc1-14a-i2: PLANTED=46 CONFIRMED=0 REJECTED=0 SPILLOVER=0

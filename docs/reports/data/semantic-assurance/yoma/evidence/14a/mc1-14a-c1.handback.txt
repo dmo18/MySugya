@@ -1,0 +1,16 @@
+I read the whole 14a Hebrew page and all 58 Rashi lines first, then checked every write-up field of the 3 topics, the summary, the glossary, every Rashi helper English line and its links, the source links, the line ranges and all 12 segment English lines. Findings are in /tmp/rev/mc1-14a-c1/findings.json, and reviewer_selfcheck.py passes.
+
+- **S1:**
+  - In s01, Rava and Rav Adda bar Ahava are swapped all through the topic, including the 13b background item.
+  - In s03, step-04's speaker is "R. Akiva", but it should be the Gemara.
+  - The step-03 Rashi note and rashi[35] both say "on the pure" where Rashi says "on the impure".
+  - The Rashi English is swapped between entries 1 and 40, and between entries 17 and 55.
+- **S2:**
+  - s01 has an invented finalRuling.
+  - s02's ahaMoment adds a line about the Rambam.
+  - s03's whats calls the baraita a Mishnah.
+  - The alternateAngles title says "three ways" where the page gives two (marked doubt).
+
+No problems found in the segment English, the Rashi links or the line ranges. The Hebrew letters were not checked against a printed Vilna.
+
+mc1-14a-c1: S1=8 S2=4 S3=0
