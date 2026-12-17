@@ -1249,11 +1249,37 @@ def test_ledger_waiver() -> None:
         check(any("ledger audits of one version" in x for x in mc.validate_record("yoma", r, live=False)[1]),
               "the 15b record needs its waiver")
 
+def test_related_topic_cross_reference() -> None:
+    """A related-topic reason that quotes another topic's lines on the same
+    daf, flagged as context (which ledger_check allows), becomes a
+    cross-reference in the final audit, as the certification core permits for
+    relatedSugyot. Without the flag it stays a local claim (found on 8a)."""
+    led = mc._load(str(mc.ledger_path("yoma", "9a")))
+    for t in led["topics"]:
+        hi = t["lineRange"]["endVilnaLine"]
+        e = next((x for x in t["entries"] if x["path"].startswith("relatedSugyot[") and x.get("claims")), None)
+        if e is None:
+            continue
+        other = hi + 1
+        for flagged in (True, False):
+            L = copy.deepcopy(led)
+            tt = next(x for x in L["topics"] if x["sugyaId"] == t["sugyaId"])
+            ee = next(x for x in tt["entries"] if x["path"] == e["path"])
+            ee["claims"] = [{"claim": "the next topic", "hebrew": {"src": "g", "lines": [other, other], "quote": "x"},
+                             "previousAmudContext": flagged}]
+            inv = mc.ledger_to_final_audits("yoma", "9a", L)[t["sugyaId"]]["fieldInventory"]
+            got = next(x for x in inv if x["path"] == e["path"])["crossReference"]
+            check(got is flagged, f"related-topic quote outside the range, context flag {flagged}: crossReference {flagged}")
+        return
+    check(False, "9a ledger has a related-topic entry to test with")
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
                test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
                test_withdraw_pinned, test_s3_needs_independent,
-               test_earlier_ledger_binding, test_quote_word_boundary, test_ledger_waiver):
+               test_earlier_ledger_binding, test_quote_word_boundary, test_ledger_waiver,
+               test_related_topic_cross_reference):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

@@ -390,9 +390,15 @@ or by `measured_cert.py history-check` on every pull request.
   `{ownerDecision: <the owner's message or decision card id>, date, reason}`,
   and a new or changed waiver fails the pull request unless its manifest
   carries `ownerApprovedRoundLimitWaiver`. Since the second outside audit
-  (2026-12-17) a pull request that adds or changes a waiver is never merged
-  by Claude: it is left open for the owner to merge, so the merge itself is
-  the owner's approval. The repository still cannot authenticate the owner.
+  (2026-12-17) a pull request that adds or changes a waiver was left open
+  for the owner to merge, so the merge itself was the owner's approval. The
+  owner overrode that rule the same day ("Don't ask me to merge, you are
+  supposed to auto merge"; "Override the rule that wouldn't let you merge a
+  waiver", messages cmsg_01S9Qp6SdGLURg9CpaL7vX2KVtu5ZwdL5tbkVkJQkwv4A1 and
+  cmsg_01S9Qp6SdGLURg9CpaL7vX2KAq9HUEe947fzqWhuc8uAkS): Claude merges a
+  waiver pull request once its checks pass, and the waiver must still cite
+  the owner's own decision. The repository still cannot authenticate the
+  owner.
 
 - **Every planted catch is ruled independently (second outside audit,
   2026-12-17).** A real error can sit in the same field as a plant, and a
