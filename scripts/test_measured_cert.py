@@ -490,7 +490,12 @@ def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus
         _, key = mc.seed_packet(packet(), rng)
         fs = [{"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted",
                "quote": _changed(seed)} for i, seed in enumerate(key["seeds"])]
-        fs += (extra or {}).get(rid, [])
+        fs += copy.deepcopy((extra or {}).get(rid, []))
+        for f in fs:
+            # the findings form every 1.2 review is checked against
+            f.setdefault("layer", "writeup")
+            f.setdefault("rule", "S1")
+            f.setdefault("hebrew", {"src": "g", "lines": 1, "quote": "רב נחמן"})
         mc._dump(key, str(ev / f"{rid}.key.json"))
         mc._dump({"reviewId": rid, "pageReading": "x", "findings": fs}, str(ev / f"{rid}.findings.json"))
         planted = set(mc.score_seeds(key, {"findings": fs})["seedFindingIds"])
@@ -719,7 +724,8 @@ def test_v12_redteam() -> None:
             _, k_old = mc.seed_packet(old_packet, 5)
             mc._dump(k_old, str(ev / "mc1-2a-d1.key.json"))
             mc._dump({"reviewId": "mc1-2a-d1", "pageReading": "x", "findings": [
-                {"id": "R2", "severity": "S2", "paths": ["sugyot[0].display.title"], "problem": "Title wrong", "quote": "Rav Nachman"}]},
+                {"id": "R2", "severity": "S2", "paths": ["sugyot[0].display.title"], "problem": "Title wrong", "quote": "Rav Nachman",
+                 "layer": "writeup", "rule": "S2", "hebrew": {"src": "g", "lines": 1, "quote": "רב נחמן"}}]},
                 str(ev / "mc1-2a-d1.findings.json"))
             (ev / "mc1-2a-d1.handback.txt").write_text(f"mc1-2a-d1: {HANDBACK} old version", encoding="utf-8")
             adj = mc._load(str(ev / "adjudication.json"))
@@ -839,6 +845,36 @@ def test_v12_redteam() -> None:
             finally:
                 mc.pinned_evidence = saved_pins
 
+            # fifth red-team, 2026-12-17
+            saved_rows = mc._topic_rows
+            mc._topic_rows = lambda module, daf: [("t1", {}, {})]  # type: ignore[assignment]
+            try:
+                ok = {"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title"}]}]}
+                check(mc.ledger_shape_problems("demo", "2a", ok) == [], "a plain ledger has no shape problems")
+                for bad, what in (
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "lineRange", "defect": "ends early",
+                                                                 "leadRuling": {"severity": "S2", "ruling": "Confirmed by the lead, left as is."}}]}]},
+                     "a defect on a structural path with a blocking ruling"),
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "sourceRefs", "defect": "wrong line"}]}]}, "a defect with no ruling"),
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "defect": "wrong speaker"}, {"path": "display.title"}]}]},
+                     "a defect shadowed by a duplicate path"),
+                    ({"topics": [{"sugyaId": "t1", "entries": []}, {"sugyaId": "t1x", "entries": [{"path": "display.title", "defect": "x"}]}]},
+                     "a defect under an unknown topic"),
+                ):
+                    check(mc.ledger_shape_problems("demo", "2a", bad) != [], f"ledger: {what} is seen")
+            finally:
+                mc._topic_rows = saved_rows
+            key = mc._load(str(ev / "mc1-2a-c1.key.json")) if (ev / "mc1-2a-c1.key.json").exists() else None
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            sd = key["seeds"][0]
+            container = sd["paths"][0].rsplit(".", 1)[0] if "." in sd["paths"][0] else sd["paths"][0]
+            check(not mc.reports_plant({"paths": [container], "quote": _changed(sd)}, key) or container == sd["paths"][0],
+                  "a container path is not an exact planted path")
+            fdoc = mc._load(str(ev / "mc1-2a-c2.findings.json"))
+            mc._dump({"reviewId": "mc1-2a-c2", "Findings": fdoc["findings"]}, str(ev / "mc1-2a-c2.findings.json"))
+            check(any("findings list" in x for x in mc.build_record("demo", "2a", meta)[1]), "a misspelled findings key is refused, not read as clean")
+
             for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
                 check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
             check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")
@@ -895,6 +931,12 @@ def test_history_check() -> None:
             check(any("authorization" in x for x in mc.history_problems("demo", "HEAD")), "a new waiver needs the owner's authorization")
             (root / ".worker-manifest.json").write_text(json.dumps({"authorizations": [mc.WAIVER_AUTH]}))
             check(mc.history_problems("demo", "HEAD") == [], "with the authorization the waiver passes")
+            git("add", "-A")
+            git("commit", "-qm", "authorized waiver")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_y"})))
+            check(any("authorization" in x for x in mc.history_problems("demo", "HEAD")),
+                  "a merged authorization is not reused by a later pull request")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_x"})))
             (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, standardVersion="1.1")))
             check(any("standardVersion" in x for x in mc.history_problems("demo", "HEAD")), "a record cannot be moved back to an older standard")
             (root / "a" / "demo" / "2b.json").write_text(json.dumps({"daf": "2b", "standardVersion": "1.1", "reviews": []}))

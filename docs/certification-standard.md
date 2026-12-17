@@ -415,6 +415,15 @@ or by `measured_cert.py history-check` on every pull request.
   frozen with the 1.1 records must still be listed and still count in a 1.2
   record of their page; they never count as clean final reviews.
 
+- **Fifth red-team, same day.** Every defect anywhere in a ledger is seen:
+  each topic id must be a topic of the page, each path appears once per
+  topic, and any recorded defect needs a repair or a lead ruling of S3 or
+  NONE (then an independent ruling under 1.2), whatever the path. The lead
+  may rule PLANTED alone only on exact planted paths, not a container. A
+  findings file must hold a findings list and passes the findings rules
+  against its stored packet. A waiver authorization counts only on a
+  manifest the pull request itself wrote.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review

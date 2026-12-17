@@ -757,6 +757,42 @@ def _rashi_start_lines(packet: Dict[str, Any], n_first: int, n_last: int) -> Lis
     return lines
 
 
+def ledger_shape_problems(module: str, daf: str, ledger: Dict[str, Any]) -> List[str]:
+    """Every defect anywhere in the ledger is seen (fifth red-team
+    2026-12-17: defects on structural paths, under a duplicate path entry or
+    under an unknown topic id were never read). Each topic id must be a topic
+    of the page, each path appears once per topic, and every recorded defect
+    needs a repair or a lead ruling of S3 or NONE with its reason."""
+    probs: List[str] = []
+    known = {sid for sid, _, _ in _topic_rows(module, daf)}
+    seen_topics = set()
+    for t in ledger.get("topics") or []:
+        if not isinstance(t, dict):
+            probs.append("ledger topics must be objects")
+            continue
+        sid = t.get("sugyaId")
+        if sid not in known:
+            probs.append(f"ledger topic {sid!r} is not a topic of this page")
+        if sid in seen_topics:
+            probs.append(f"ledger topic {sid!r} appears twice")
+        seen_topics.add(sid)
+        paths = set()
+        for e in t.get("entries") or []:
+            if not isinstance(e, dict):
+                probs.append(f"{sid}: ledger entries must be objects")
+                continue
+            if e.get("path") in paths:
+                probs.append(f"{sid} {e.get('path')}: path appears twice in the ledger")
+            paths.add(e.get("path"))
+            if e.get("defect"):
+                ruling = e.get("leadRuling")
+                if not (isinstance(ruling, dict) and ruling.get("severity") in ("S3", "NONE")
+                        and isinstance(ruling.get("ruling"), str) and len(ruling["ruling"].strip()) >= 20):
+                    probs.append(f"{sid} {e.get('path')}: ledger records a defect ({e['defect']}); it needs a repair, "
+                                 "or a lead ruling of S3 or NONE with its reason")
+    return probs
+
+
 def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
     """Every SEMANTIC path needs at least one claim whose Hebrew quote is
     really on the cited lines, inside the topic's own range."""
@@ -766,6 +802,7 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
         return ["ledger must be an object with a topics array"]
     if ledger.get("candidateFingerprint") != candidate_fingerprint(module, daf):
         problems.append("ledger.candidateFingerprint differs from the live page (the page changed after the ledger was written)")
+    problems.extend(ledger_shape_problems(module, daf, ledger))
     by_id = {t.get("sugyaId"): t for t in ledger["topics"] if isinstance(t, dict)}
     for sid, doc, sugya in _topic_rows(module, daf):
         topic = by_id.get(sid)
@@ -1019,7 +1056,9 @@ def reports_plant(finding: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
         return False
     touched = [s for s in seeds if _touches({_norm_path(p) for p in s.get("paths") or []}, fpaths)]
     for fp in fpaths:
-        if not any(_touches({_norm_path(p) for p in s.get("paths") or []}, {fp}) for s in touched):
+        # Exact planted paths only: a container path also covers fields the
+        # plant did not touch (fifth red-team 2026-12-17).
+        if not any(fp in {_norm_path(p) for p in s.get("paths") or []} for s in touched):
             return False
     pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
     pieces = [x for x in pieces if len(x) >= 4]
@@ -1229,6 +1268,10 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
     if not fpath.exists():
         return out, [f"{rid}: findings file {_rel(fpath)} is missing"]
     findings = json.loads(fpath.read_text(encoding="utf-8"))
+    if v12 and not (isinstance(findings, dict) and isinstance(findings.get("findings"), list)
+                    and all(isinstance(f, dict) for f in findings["findings"])):
+        # Fifth red-team 2026-12-17: a misspelled "findings" key read as no findings.
+        return out, [f"{rid}: findings file must hold a findings list of objects"]
     if findings.get("reviewId") != rid:
         problems.append(f"{rid}: findings file names review {findings.get('reviewId')!r}")
     out["evidence"]["findings"] = file_sha256(fpath)
@@ -1244,6 +1287,10 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
             problems.extend(f"{rid}: {x}" for x in key_problems(key))
             problems.extend(f"{rid}: {x}" for x in recompute_key_problems(module, daf, key))
         score = score_seeds(key, findings, quote_required=v12)
+        if v12:
+            stored = load_stored_packet(module, daf, str(key.get("cleanPacketDigest") or ""))
+            if stored is not None:
+                problems.extend(f"{rid}: {x}" for x in check_findings(stored, findings))
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
         out["evidence"]["key"] = file_sha256(kpath)
     independent = {}
@@ -1981,7 +2028,14 @@ def history_problems(module: str, base: str) -> List[str]:
     manifest = REPO / ".worker-manifest.json"
     auths = set()
     if manifest.exists():
-        auths = set(json.loads(manifest.read_text(encoding="utf-8")).get("authorizations") or [])
+        try:
+            base_manifest = _git("show", f"{base}:.worker-manifest.json")
+        except subprocess.CalledProcessError:
+            base_manifest = None
+        # As in ci-check, a manifest counts only when this pull request wrote
+        # it (fifth red-team 2026-12-17: a merged authorization was reused).
+        if manifest.read_text(encoding="utf-8") != base_manifest:
+            auths = set(json.loads(manifest.read_text(encoding="utf-8")).get("authorizations") or [])
     for hp in sorted(assurance_dir(module).glob("*.json")):
         rel = hp.relative_to(REPO).as_posix()
         new_w = json.loads(hp.read_text(encoding="utf-8")).get("roundLimitWaiver")

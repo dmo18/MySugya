@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (310 checks).
+`scripts/test_measured_cert.py` (318 checks).
 
 ## Point by point
 
@@ -121,7 +121,19 @@ A third fresh agent found four more, all closed with tests (304 checks):
 | K5 | history-check crashed on a stored gzip packet | Compared as bytes |
 | K6 | Plants never land in Rashi placement, source links or line ranges | Recorded as a limit; those layers are covered by the ledger and the structure gates |
 
-Rounds found ten, nine, four and six loopholes, the later ones narrower.
+## Fifth blind red-team
+
+| # | Loophole | Fix |
+|---|---|---|
+| L1 | Ledger defects on structural paths (line ranges, source links), shadowed by a duplicate path, or under an unknown topic id were never read | Every defect anywhere in the ledger needs a repair or an S3/NONE ruling; unknown topics and duplicate paths are refused |
+| L2 | A container path let the lead rule a real error PLANTED alone | Exact planted paths only |
+| L3 | A misspelled "findings" key read as no findings | The file must hold a findings list and pass the findings rules against its stored packet |
+| L4 | A merged waiver authorization was reused by a later pull request | Counts only on a manifest the pull request wrote |
+
+The fifth auditor also confirmed that `list-checked` (what the app shows as
+checked) agrees with `validate` in every case it tried.
+
+Rounds found ten, nine, four, six and four loopholes.
 
 ## What is still not proven
 
