@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-5b-v1",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: continuing from 5a, 'a matter written in this topic' vs 'a matter not written in this topic, from where?'. Lines 2-5: R. Nachman bar Yitzchak derives by gezerah shavah petach-petach; Rav Mesharshiya from 'ushmartem et mishmeret Hashem'; Rav Ashi from 'ki chen tzuveiti'. Lines 5-8: baraita glosses 'ki chen tzuveiti' (aninut), 'ka'asher tziveiti' (at the time of the act), 'ka'asher tziva Hashem' (not of my own). Lines 9-12: R. Yosei bar Chanina: trousers are not written in the passage; 've-zeh hadavar' includes trousers and the tenth of the ephah. Lines 12-15: trousers are in the garments passage; for the tenth of the ephah, gezerah shavah zeh-zeh from 'zeh korban Aharon uvanav'. Lines 15-18: R. Yochanan in the name of R. Shimon ben Yochai: even reading the passage is indispensable, from 'zeh hadavar asher tziva Hashem'. Lines 19-22: 'how did he dress them?' - what was, was; in the future Moses is with them; rather it is to explain the verses. Lines 22-25: sons of R. Chiya and R. Yochanan dispute Aaron then sons vs at once. Lines 25-33: Abaye: tunic and mitre agreed, dispute on the belt; each side's verses; challenge to the at-once view. Line 34: catchword 'amar'. Note: Rashi paths use the entry number n as given in the packet.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not what the Hebrew line says (English exchanged between two lines)",
+   "quote": "it is not written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ולמה לי חד מכל הני"
+   },
+   "problem": "Entry 37 (Hebrew: 'and why do I need one of all these') carries the English of entry 53 ('and it was given to you to bear the sin of the congregation ... Rosh Chodesh goat ... Shevuot'), and entry 53 carries the English of entry 37 ('Why do I need one of all these'). The two English lines are exchanged.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en",
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not what the Hebrew line says (English exchanged between two lines)",
+   "quote": "the printed catchword: the first word of Rashi on the next amud",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ובניו משמע חגירתם של אב ובנים"
+   },
+   "problem": "Entry 61 (a full comment on the girding in the command passage) shows the catchword English, and entry 68 (the single catchword 'amar') shows the English of entry 61 ('and his sons' - implying that the girding of the father and sons was in one sequence ...').",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "by a kal vachomer from the stringent case of ma'aser",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "אסורין לאונן מקל וחומר ממעשר"
+   },
+   "problem": "The Hebrew continues (entry 42) 'ממעשר הקל', from the lenient case of ma'aser; the English says stringent, reversing the kal vachomer.",
+   "fix": "from the lenient case of ma'aser"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Sons of R. Chiya and R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר אביי בכתונת ומצנפת"
+   },
+   "problem": "Step-05 (tunic and mitre agreed, dispute only about the belt) is Abaye's statement, not the sons of R. Chiya and R. Yochanan, who are the disputants.",
+   "fix": "speaker: Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "names three items from one phrase",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "המכנסים ועשירית האיפה"
+   },
+   "problem": "R. Yosei bar Chanina includes two items, the trousers and the tenth of the ephah, not three (the same field answers 'The trousers and the tenth of the ephah'). Same error in the quiz question ('What three items') and the visual element ('three items').",
+   "fix": "two items in all three places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "links three passages through a shared word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אתיא זה זה"
+   },
+   "problem": "A gezerah shavah links two passages through a shared word (as the glossary says); 'three' is wrong.",
+   "fix": "links two passages"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts both the past ('what was, was') and the future ('Moses is with them') as reasons to ask",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מאי דהוה הוה"
+   },
+   "problem": "The Gemara rejects both the past and the future readings ('what was, was'; 'when Aaron and his sons come, Moses is with them'). Other fields of the same topic say rejected.",
+   "fix": "The Gemara rejects both the past and the future as reasons to ask, and keeps the question only as a way to understand the verses."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah then glosses three phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ת\"ר כי כן צויתי"
+   },
+   "problem": "The gloss on the three phrases is introduced by 'תנו רבנן', a baraita, not a Mishnah (every other field says baraita).",
+   "fix": "A baraita then glosses three phrases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that 'petach ohel moed' is extra in the command passage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מועד [יתירא] וכן"
+   },
+   "problem": "That 'petach ohel moed' is redundant in the command passage is Rashi's explanation (bracketed [יתירא] in Rashi); the Gemara only says 'petach petach'.",
+   "fix": "Rashi states that 'petach ohel moed' is extra in the command passage"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מניין שאף מקרא פרשה"
+   },
+   "problem": "Nothing on the page speaks of later practice or acceptance; the sentence is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אהרן ואחר כך בניו"
+   },
+   "problem": "finalRuling states a halachic ruling although the topic's resolution says the challenge is still open at the end of the amud and the Gemara states no ruling; it also just repeats the takeaway.",
+   "fix": "Empty string."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "requiresUnderstanding yoma-005a-s02: id on the previous amud, cannot be checked from the packet",
+  "Rashi link to the catchword entry 68 is a boundary entry, not judged",
+  "Sefaria English (segmentEn) read only for agreement with the Hebrew; no finding"
+ ]
+}

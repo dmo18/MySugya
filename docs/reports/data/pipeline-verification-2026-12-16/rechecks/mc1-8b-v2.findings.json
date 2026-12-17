@@ -1,0 +1,191 @@
+{
+ "reviewId": "mc1-8b-v2",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: end of a teaching contrasting the two separated priests: one's separation is for holiness (brethren touch him), the other's for purity (do not); Gemara: this is R. Meir or R. Yosei, since for R. Chanina Segan HaKohanim there would be also the difference of sprinkling all seven days. Lines 4-8: R. Yosei b'R. Chanina objects: granted days 1-3 and 5-7 (perhaps third/seventh), but the fourth: no doubt of third or seventh. Lines 10-14: Gemara: by your reasoning sprinkling all seven is impossible (shvut, Shabbat), so seven apart from the fourth. Lines 14-21: Rava: the Yom Kippur kohen gadol depends on the fixing of the month, separated on 3 Tishrei; the parah priest depends on us, separated on the fourth day of the week so his fourth falls on Shabbat. Lines 21-28: Mishnah: Chamber of Parhedrin; baraita R. Yehuda: was it not Balvati? At first Balvati; because money was given for the priesthood and they changed every twelve months like the parhedrin, Parhedrin. Lines 29-32: Mishnah (Demai) bakers separate only terumat maaser and challah; Gemara: granted terumah gedolah not, as it was taught: lefi (catchword, cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing meaning",
+   "quote": "to be lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להחמיר בטהרתו מפני"
+   },
+   "problem": "Rashi says להחמיר (to be stringent) in his purity; the English says lenient, the opposite.",
+   "fix": "to be stringent in his purity, because of the leniency they practice with him"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "called, the Chamber of Nobles. 'At first' - all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "שמא היום יום שלישי לטומאתו"
+   },
+   "problem": "Rashi 9 (about perhaps today is the third day of his impurity) carries the English of Rashi 29 (Chamber of Nobles, at first); Rashi 29 carries the English that belongs to 9.",
+   "fix": "Exchange the two English lines"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "in the market: they did not obligate them to bring up the second tithe of demai to Jerusalem,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שאם היה הראשון לפרישה"
+   },
+   "problem": "Rashi 12 (if the first day of separation was the third) carries the English of Rashi 44 (bakers, second tithe of demai) and 44 carries the English of 12.",
+   "fix": "Exchange the two English lines"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "perhaps he became pure an hour before separating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פרישתו נטמא"
+   },
+   "problem": "Rashi says that perhaps an hour before his separation he became impure (נטמא), not pure. Quiz seed 0 of the same topic says impure.",
+   "fix": "Rashi: perhaps he became impure an hour before separating"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "לה רבי יוסי ברבי חנינא"
+   },
+   "problem": "The objection on lines 4-10 is attributed by the Hebrew to R. Yosei b'R. Chanina by name, and the step's own label names him; the speaker field says Gemara.",
+   "fix": "speaker: R. Yosei b'R. Chanina",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah names two items (terumat maaser and challah); the question says three and its own answer lists two.",
+   "fix": "Which two items did the Sages obligate bakers to separate"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "A claim about the Rambam's ruling rests on nothing on this amud.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בתחלה היו קורין אותה"
+   },
+   "problem": "Topic 2 is a narrative/historical explanation of a name with no stated ruling; finalRuling must be empty and presents a halachic ruling.",
+   "fix": "finalRuling: empty"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the first word of a cited Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "בשלמא תרומה גדולה לא דתניא"
+   },
+   "problem": "The citation that breaks off at 'lefi' is introduced by דתניא, so it is a baraita, not a Mishnah (the Mishnah is the one cited on line 29).",
+   "fix": "after the first word of a cited baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Sefaria English and layout layers are owner-only and were read for same-screen agreement only; no disagreement found with the write-up beyond the findings above."
+ ]
+}

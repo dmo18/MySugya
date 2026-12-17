@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-5a-v1",
+ "daf": "5a",
+ "pageReading": "Lines 1-9: Rav Yosef says semikha is the difference between the one who says all that is written about the milu'im invalidates and the one who says what does not invalidate for generations does not invalidate in them; for generations, baraita on 'vesamach venirtza' (does semikha atone? only blood; so, if one made it shirei mitzva, Scripture counts it as though he did not atone, yet he atoned). Lines 10-18: Rav Nachman bar Yitzchak, tenufah, parallel baraita 'litenufa lechaper'. Lines 18-23: Rav Pappa, prisha of seven; for generations from 'matkinin' not 'mafrishin' (mishna). Lines 23-24: Ravina, ribui seven and meshicha seven. Lines 27-34: baraita on 'vechiper hakohen asher yimshach' - 7+7 from 'shiv'at yamim yilbashem', 7+1 and 1+7 from 'asher yimshach... mikol makom'. Lines 34-37: meshicha seven lechatchila - two answers (the verse needed to exclude it; or hekesh from 'ubigdei hakodesh... limshacha bahem'). Lines 38-40: reason of the one who says all that is written invalidates - R. Yitzchak bar Bisna: 'kacha' means invalidation; 'tinach kol' breaks off, catchword 'milta'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "\"speaker\": \"Rav Nachman bar Yitzchak\" (step-01)",
+   "problem": "Step-01 is Rav Yosef naming semikha (label and note say so); the speaker field names Rav Nachman bar Yitzchak, who names tenufah on line 10.",
+   "fix": "speaker: Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רב יוסף סמיכה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling",
+    "sugyot[1].conceptRefs[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through a whole topic)",
+   "quote": "R. Yitzchak bar Bisna names ribui seven and anointing seven as the difference ... Ravina derives 'everything written holds back' from 'thus'",
+   "problem": "Throughout topic 2 the two sages are exchanged. The Hebrew has Ravina naming ribui seven and anointing seven (line 23-24, as the step-01 note and the glossary say) and R. Yitzchak bar Bisna giving 'ככה' as the reason of the one who says everything written holds back (line 38). The write-up credits the first to R. Yitzchak bar Bisna and the second to Ravina; step-02 also credits the baraita step to Ravina (the Gemara cites it).",
+   "fix": "Ravina: ribui seven and anointing seven; R. Yitzchak bar Bisna: 'thus' denotes indispensability; fix title, step labels, speakers, takeaway, memoryAnchor, quiz question, concept person (person.ravina belongs to step-01 only); step-02 speaker Gemara.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24,
+     38
+    ],
+    "quote": "רבינא אמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an analytical, cut-off topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling states a halachic ruling; the topic is a derivation about the milu'im and ends mid-sentence, no ruling stated in the lines, and it rules on one side of an undecided dispute.",
+   "fix": "Empty string.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "תינח כל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "the Mishnah 'and the holy garments of Aaron... to be anointed in them",
+   "problem": "The juxtaposition source is a verse (Exodus 29:29) cited by the Gemara ('אמר קרא'), not a Mishnah.",
+   "fix": "the verse 'and the holy garments of Aaron...'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ובגדי הקדש אשר לאהרן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "P1 naming what the continuation is",
+   "quote": "The Gemara begins a response with 'tinach kol milta'",
+   "problem": "Only the next amud shows what 'tinach kol' leads to; calling it a response (and step-06 a 'challenge') says what the continuation is.",
+   "fix": "The Gemara begins 'tinach kol milta' and the sentence breaks off at the end of the amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "תינח כל"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The added sentence about a general rule of doubt has no basis in these lines; it turns the baraita into a source of an unrelated rule.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כאילו לא כפר וכפר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Gemara states: 'remnants of a mitzva' means he did not bother to count it as a mitzva and did not lean",
+   "problem": "That explanation is Rashi (entries 1-4), not the Gemara.",
+   "fix": "Rashi explains: ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שלא חש לחשוב אותה מצוה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[0].en",
+    "rashi[24].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 helper English exchanged between two lines",
+   "quote": "'What does Scripture teach?' - if it is to teach",
+   "problem": "English of entry 1 and entry 25 are exchanged: entry 25 (מה תלמוד לומר. אם ללמד) shows the 'Something that does not invalidate ... residual mitzvah' English and entry 1 shows the 'What does Scripture teach' English.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מה תלמוד לומר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[18].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 helper English exchanged between two lines",
+   "quote": "(Exodus 29): 'and the sacred garments which are Aaron's",
+   "problem": "English of entries 5 and 19 are exchanged: entry 5 (מן המובחר: ולא קתני מפרישין) shows the Exodus 29 garments quote and entry 19 shows 'in the choicest manner... they separate him'.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ולא קתני מפרישין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[16].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 helper English exchanged between two lines",
+   "quote": "'seven days shall he fill' etc. (Leviticus 8), and every filling-of-hands",
+   "problem": "English of entries 10 and 17 are exchanged: entry 10 (ימים רצופים כשממנין אותו בכהונה) shows the 'seven days shall he fill' English and entry 17 shows 'consecutive days when he is appointed'.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ימים רצופים כשממנין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 loose wording",
+   "quote": "'As if he had not atoned' - in the choicest manner",
+   "problem": "Reads as if the atonement was in the choicest manner; the glossary and write-up say 'not in the choicest way'. Hebrew 'מן המובחר' after 'כאילו לא כיפר' means not at the choicest level.",
+   "fix": "'As if he had not atoned' - i.e. not in the choicest manner.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against print; Sefaria English accuracy (owner layer); requiresUnderstanding/relatedSugyot ids on other amudim; Rashi link for entry 39 (אפילו שעה אחת) shown under l35 - could not tell which segment it explains from the page",
+  "Rashi entry 40 helper English text about the catchword was not judged"
+ ]
+}

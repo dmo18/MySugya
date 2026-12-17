@@ -67,6 +67,15 @@ ROLES = ("discovery", "confirmation", "ledger", "blind-recheck")
 # not clean after that is held for the owner with its open findings; it is not
 # repaired and reviewed again without the owner's written go-ahead.
 MAX_CANDIDATES = 4
+# Automated escalation (owner decision 2026-12-16: "How long until we have an
+# automated system before asking me to review things?"). A page that is still
+# not clean after MAX_CANDIDATES versions goes to one independent blind
+# adjudicator on a different model than every reviewer of the page, who rules
+# on each open S1/S2 finding from the Hebrew. The page may then take further
+# repaired versions up to this hard cap, each measured in full exactly as
+# before. Past the cap the page is held and listed for the owner; nothing
+# about the bar or the measurement changes.
+ESCALATION_MAX_CANDIDATES = 6
 VERDICTS = ("CONFIRMED", "REJECTED", "SPILLOVER")
 # Certificates land in a content pull request and the record follows in the
 # next docs pull request, so one page may be in flight. More than that fails.
@@ -309,6 +318,9 @@ def _set(root: Any, path: str, value: Any) -> None:
 PROSE_SKIP = re.compile(r"(sourceRefs|\.id$|\.type$|topicTags|conceptRefs|relatedSugyot|requiresUnderstanding|difficulty|\.he$|translit|category|image|correctedByStepId)")
 
 
+UNPLANTABLE = re.compile(r"(distractors|misconceptions\[\d+\]\.misconception)")
+
+
 def _prose_fields(authored: Dict[str, Any]) -> List[Tuple[str, str]]:
     out: List[Tuple[str, str]] = []
     _walk_strings(authored, "", out)
@@ -326,11 +338,22 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
         def bare(x: str) -> str:
             return re.sub(r"\s*\(.*?\)", "", x).strip().lower()
 
+        def who(x: str) -> str:
+            # The named speaker without its qualifier: "Gemara, citing a
+            # baraita" and "Gemara" name the same speaker.
+            return re.split(r"[,;(]", bare(x))[0].strip()
+
         speakers = sorted({s.get("speaker") for s in flow if s.get("speaker")})
-        if len({bare(x) for x in speakers}) >= 2:
+        if len({who(x) for x in speakers}) >= 2:
             # Several steps, so a page with one or two topics still reaches the minimum number of plants.
             for i in rng.sample(range(len(flow)), min(3, len(flow))):
-                others = [s for s in speakers if flow[i].get("speaker") and bare(s) != bare(flow[i]["speaker"])]
+                # A plant must name a different speaker. Dropping a qualifier
+                # ("Gemara, citing a baraita" to "Gemara") or naming one of
+                # several speakers already listed is not an error a reviewer
+                # can be blamed for missing (missed-plant analysis 2026-12-16).
+                cur = flow[i].get("speaker") or ""
+                others = [s for s in speakers if cur and who(s) != who(cur) and who(s) not in bare(cur)
+                          and who(cur) not in bare(s)]
                 if others:
                     other = rng.choice(others)
                     cands.append({"kind": "speaker-swap", "severity": "S1", "edits": [(f"{base}.argumentFlow[{i}].speaker", flow[i]["speaker"], other)]})
@@ -340,7 +363,8 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
                 names[m] = names.get(m, 0) + 1
         usable = sorted(n for n, c in names.items() if c >= 2 and not any(n != o and n in o for o in names))
         def core(n: str) -> str:
-            return re.sub(r"^(R\.|Rabbi|Rav) ", "", n)
+            # Spelling variants of one name (Abahu, Abbahu) are the same sage.
+            return re.sub(r"(.)\1", r"\1", re.sub(r"^(R\.|Rabbi|Rav) ", "", n).lower())
 
         pairs = [(x, y) for x in usable for y in usable if x < y and core(x) != core(y)]
         if pairs:
@@ -358,14 +382,21 @@ def _candidates(packet: Dict[str, Any], rng: random.Random) -> List[Dict[str, An
                 edits = [(f"{base}.{p}", v, re.sub(rf"\b{word}\b", repl, v)) for p, v in hits]
                 cands.append({"kind": "coherent-number", "severity": "S1", "note": f"{word} changed to {repl} in every field of the topic", "edits": edits})
                 break
+        # Wrong answers and misconceptions state something false on purpose, so
+        # flipping or relabelling a word in them is not a real error; and a
+        # background item about the previous amud cannot be checked from this
+        # packet. Plants stay out of those fields (missed-plant analysis
+        # 2026-12-16: 12 of the 23 misses on 2a to 10b were plants of this kind).
+        plantable = [(p, v) for p, v in prose if not UNPLANTABLE.search(p)
+                     and not (p.startswith("prerequisiteKnowledge") and v.lstrip().lower().startswith("background"))]
         for a, b in POLARITY:
             for x, y in ((a, b), (b, a)):
-                hits = [(p, v) for p, v in prose if re.search(rf"\b{x}\b", v) and not re.search(rf"\b{y}\b", v)]
+                hits = [(p, v) for p, v in plantable if re.search(rf"\b{x}\b", v) and not re.search(rf"\b{y}\b", v)]
                 if hits:
                     p, v = rng.choice(hits)
                     cands.append({"kind": "polarity-flip", "severity": "S1", "edits": [(f"{base}.{p}", v, re.sub(rf"\b{x}\b", y, v, count=1))]})
         for a, b in LAYER_WORDS:
-            hits = [(p, v) for p, v in prose if a in v]
+            hits = [(p, v) for p, v in plantable if a in v]
             if hits:
                 p, v = rng.choice(hits)
                 cands.append({"kind": "layer-swap", "severity": "S2", "edits": [(f"{base}.{p}", v, v.replace(a, b, 1))]})
@@ -493,7 +524,15 @@ def _span(lines: Any) -> Tuple[int, int]:
 
 
 def _norm_path(p: str) -> str:
-    return re.sub(r"rashi\[0+(\d)", r"rashi[\1", re.sub(r"\s+", "", p))
+    # The packet nests every authored field under writeup.sugyot[i].authored,
+    # so a reviewer who copies the packet's own nesting writes
+    # sugyot[i].authored.<field> or writeup.sugyot[i].authored.<field>. Both
+    # name the same field as the seed key's sugyot[i].<field> (blind recheck
+    # 2026-12-16: a review that caught nine plants scored two on this alone).
+    p = re.sub(r"\s+", "", p)
+    p = re.sub(r"^writeup\.", "", p)
+    p = re.sub(r"^(sugyot\[\d+\])\.authored\.", r"\1.", p)
+    return re.sub(r"rashi\[0+(\d)", r"rashi[\1", p)
 
 
 MAX_SEEDS_PER_FINDING = 2
@@ -975,6 +1014,52 @@ def adjudication_template(module: str, daf: str, review_ids: List[str]) -> Dict[
     return out
 
 
+def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: set) -> List[str]:
+    """Check the escalation block that lets a page past MAX_CANDIDATES.
+
+    The adjudicator must be on a different model than every reviewer of the
+    page, must have ruled on every finding it was given with a reason, and its
+    file must be the one the record was assembled with. Like every evidence
+    file it is written by the lead's session, so this proves consistency, not
+    that the adjudication took place (see the standard)."""
+    esc = rec.get("escalation")
+    if not isinstance(esc, dict):
+        return ["no escalation block"]
+    probs: List[str] = []
+    model = str(esc.get("adjudicatorModel") or "").strip().lower()
+    reviewers = [str(m).strip().lower() for m in esc.get("reviewerModels") or [] if str(m).strip()]
+    if not model:
+        probs.append("adjudicatorModel missing")
+    if not reviewers:
+        probs.append("reviewerModels missing")
+    if model and model in reviewers:
+        probs.append("the adjudicator's model also reviewed this page")
+    if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-x\d+", str(esc.get("adjudicatorId") or "")):
+        probs.append(f"adjudicatorId must be {MEASURED_ID_PREFIX}-{daf}-x<n>")
+    fname = esc.get("file")
+    epath = evidence_dir(module, daf) / str(fname or "")
+    if not fname or not epath.exists():
+        probs.append("escalation file missing")
+        return probs
+    if esc.get("sha256") != file_sha256(epath):
+        probs.append("escalation file changed since the record was assembled")
+    try:
+        doc = _load(str(epath))
+    except (OSError, ValueError):
+        return probs + ["escalation file is not JSON"]
+    if doc.get("candidateFingerprint") not in candidates:
+        probs.append("the escalation ruled on a version of the page no review saw")
+    rulings = doc.get("rulings")
+    if not isinstance(rulings, list) or not rulings:
+        probs.append("escalation file has no rulings")
+    else:
+        for r in rulings:
+            if not isinstance(r, dict) or r.get("verdict") not in VERDICTS or len(str(r.get("reason") or "").strip()) < 20 \
+                    or not str(r.get("finding") or "").strip():
+                probs.append(f"escalation ruling {r.get('finding') if isinstance(r, dict) else r!r} needs finding, verdict and reason")
+    return probs
+
+
 def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str, Any], List[str]]:
     """Assemble the assurance record. `meta` carries what only the lead knows
     (which review saw which candidate, the context ids, findings before repair,
@@ -1000,9 +1085,16 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
     final = [r for r in rec["reviews"] if r["candidateFingerprint"] == rec["candidateFingerprint"]]
     rec["openFindings"] = {sev: max((r["confirmed"][sev] for r in final), default=0) if sev in BLOCKING
                            else sum(r["confirmed"][sev] for r in final) for sev in SEVERITIES}
-    for k in ("leadFindingsBeforeRepair", "ownerLayerFlags", "limitations", "notes", "roundLimitWaiver"):
+    for k in ("leadFindingsBeforeRepair", "ownerLayerFlags", "limitations", "notes", "roundLimitWaiver", "escalation"):
         if k in meta:
-            rec[k] = meta[k]
+            rec[k] = copy.deepcopy(meta[k])
+    esc = rec.get("escalation")
+    if isinstance(esc, dict) and isinstance(esc.get("file"), str):
+        epath = evidence_dir(module, daf) / esc["file"]
+        if epath.exists():
+            esc["sha256"] = file_sha256(epath)
+        else:
+            problems.append(f"escalation file {esc['file']} not found")
     rec.setdefault("limitations", [])
     return rec, problems
 
@@ -1086,8 +1178,14 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     incomplete: List[str] = []
     candidates = {r["candidateFingerprint"] for r in reviews}
     if len(candidates) > MAX_CANDIDATES and len(str(rec.get("roundLimitWaiver", "")).strip()) < 30:
-        incomplete.append(f"{len(candidates)} versions of this page were reviewed (limit {MAX_CANDIDATES}); "
-                          "the page is held for the owner and needs roundLimitWaiver citing the owner's go-ahead")
+        if len(candidates) > ESCALATION_MAX_CANDIDATES:
+            incomplete.append(f"{len(candidates)} versions of this page were reviewed (hard cap {ESCALATION_MAX_CANDIDATES} "
+                              "with escalation); the page is held for the owner and needs roundLimitWaiver citing the owner's go-ahead")
+        else:
+            esc_probs = escalation_problems(module, daf, rec, candidates)
+            if esc_probs:
+                incomplete.append(f"{len(candidates)} versions of this page were reviewed (limit {MAX_CANDIDATES}); "
+                                  "versions past the limit need a valid blind escalation adjudication: " + "; ".join(esc_probs))
     if len(clean) < REQUIRED_CLEAN_REVIEWS:
         incomplete.append(f"{len(clean)} of {REQUIRED_CLEAN_REVIEWS} required clean, valid reviews of the final candidate")
     final_ledgers = [r for r in reviews if r["role"] == "ledger" and r.get("candidateFingerprint") == rec["candidateFingerprint"]]
@@ -1249,7 +1347,14 @@ def main() -> int:
                   "Try another --rng value.", file=sys.stderr)
             return 1
     elif args.cmd == "check-findings":
-        problems = check_findings(_load(args.packet), _load(args.findings))
+        packet_doc, findings_doc = _load(args.packet), _load(args.findings)
+        problems = check_findings(packet_doc, findings_doc)
+        # Path form (not part of validate, so records assembled before
+        # 2026-12-16 keep their meaning): every path must exist in this packet
+        # and an English quote must stand at one of its paths.
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from reviewer_selfcheck import path_problems
+        problems += path_problems(packet_doc, findings_doc)
         for x in problems:
             print("PROBLEM:", x)
         return 1 if problems else 0

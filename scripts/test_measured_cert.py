@@ -350,8 +350,105 @@ def test_stale_record_fails_validate() -> None:
     check(rc_clean == 0, "the unchanged records pass validate")
 
 
+def test_escalation() -> None:
+    """Past MAX_CANDIDATES a page needs a blind adjudicator on another model,
+    and past ESCALATION_MAX_CANDIDATES it is held for the owner."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def state(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            meta = evidence(root)
+            ev = mc.evidence_dir("demo", "2a")
+            rec, _ = mc.build_record("demo", "2a", meta)
+            check(state(rec)[0] == "MEASURED", "sanity: the synthetic page measures")
+            mc.MAX_CANDIDATES = 0  # every version is now past the normal limit
+            st, why = state(rec)
+            check(st == "INCOMPLETE" and any("escalation" in w for w in why), "past the limit, no escalation: not measured")
+            ruling = {"candidateFingerprint": rec["candidateFingerprint"], "rulings": [
+                {"finding": "c1/R9", "verdict": "REJECTED", "reason": "The Hebrew on line 2 says what the write-up says."}]}
+            mc._dump(ruling, str(ev / "mc1-2a-x1.json"))
+            esc = {"adjudicatorId": "mc1-2a-x1", "adjudicatorModel": "model-b", "reviewerModels": ["model-a"], "file": "mc1-2a-x1.json"}
+            rec2, problems = mc.build_record("demo", "2a", dict(meta, escalation=esc))
+            check(problems == [] and state(rec2)[0] == "MEASURED", "a valid blind escalation lets the page past the limit")
+            rec3, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, adjudicatorModel="model-a")))
+            check(state(rec3)[0] == "INCOMPLETE", "an adjudicator on a reviewer's model does not count")
+            rec4, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, adjudicatorId="x1")))
+            check(state(rec4)[0] == "INCOMPLETE", "the adjudicator id must be an mc1 escalation id for this page")
+            mc._dump(dict(ruling, candidateFingerprint="never-reviewed"), str(ev / "mc1-2a-x1.json"))
+            rec5, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc))
+            check(state(rec5)[0] == "INCOMPLETE", "an escalation of a version no review saw does not count")
+            mc._dump(dict(ruling, rulings=[{"finding": "c1/R9", "verdict": "REJECTED", "reason": "no"}]), str(ev / "mc1-2a-x1.json"))
+            rec6, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc))
+            check(state(rec6)[0] == "INCOMPLETE", "every escalation ruling needs a real reason")
+            mc._dump(ruling, str(ev / "mc1-2a-x1.json"))
+            rec7, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc))
+            mc._dump(dict(ruling, rulings=ruling["rulings"] * 2), str(ev / "mc1-2a-x1.json"))
+            check(state(rec7)[0] == "INCOMPLETE", "an escalation file changed after the record was assembled is refused")
+            mc._dump(ruling, str(ev / "mc1-2a-x1.json"))
+            mc.ESCALATION_MAX_CANDIDATES = 0
+            st, why = state(rec7)
+            check(st == "INCOMPLETE" and any("hard cap" in w for w in why), "past the hard cap the page is held for the owner")
+            rec8, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc,
+                                      roundLimitWaiver="The owner approved another round on the decision card of 2026-12-16."))
+            check(state(rec8)[0] == "MEASURED", "the owner's written go-ahead still lifts the hard cap")
+    finally:
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES) = saved
+
+
+def test_plant_rules() -> None:
+    """Plants that would not be real errors are never made (2026-12-16)."""
+    p = packet()
+    t = p["writeup"]["sugyot"][0]["authored"]
+    t["argumentFlow"] = [
+        {"id": "step-01", "type": "case", "speaker": "Gemara, citing a baraita", "text": "It is permitted."},
+        {"id": "step-02", "type": "case", "speaker": "Gemara", "text": "It is overridden."},
+    ]
+    t["quizSeeds"] = [{"question": "Why?", "answer": "Because it is permitted.", "distractors": ["Because it is forbidden", "Because the Mishnah says so"]}]
+    t["misconceptions"] = [{"misconception": "It is forbidden and the Mishnah says so.", "correction": "x"}]
+    t["prerequisiteKnowledge"] = ["Background only (previous amud): the Mishnah says it is forbidden."]
+    t["display"]["whats"] = "Rabbi Abahu and R. Abbahu discuss it; Rabbi Abahu says it is permitted. R. Abbahu repeats it."
+    for rng in range(1, 40):
+        _, key = mc.seed_packet(p, rng)
+        for seed in key["seeds"]:
+            for e in seed["edits"]:
+                if seed["kind"] in ("polarity-flip", "layer-swap"):
+                    check("distractors" not in e["path"] and ".misconception" not in e["path"]
+                          and "prerequisiteKnowledge" not in e["path"], "no polarity or layer plant in a false-on-purpose or background field")
+                if seed["kind"] == "speaker-swap":
+                    check(False, "no speaker plant between two forms of the same speaker")
+                if seed["kind"] == "coherent-name-swap":
+                    check("Abahu" not in seed["note"] or "Abbahu" not in seed["note"], "no name plant between two spellings of one sage")
+
+
+def test_selfcheck_paths() -> None:
+    import reviewer_selfcheck as rs
+
+    p = packet()
+    ok = {"findings": [
+        {"id": "F1", "layer": "rashiEn", "paths": ["rashi[2].en"], "quote": "only with difficulty"},
+        {"id": "F2", "layer": "writeup", "paths": ["writeup.sugyot[0].authored.argumentFlow[1].speaker"], "quote": "Rav Sheshet"},
+        {"id": "F3", "layer": "writeup", "paths": ["sugyot[0].display.whats"], "quote": "Rav Nachman says ... two things"},
+        {"id": "F4", "layer": "lineRange", "paths": ["sugyot[0].lineRange"], "quote": "1-3"},
+    ]}
+    check(rs.path_problems(p, ok) == [], "paths in the packet's scheme, with the packet's own nesting, pass")
+    zero_based = {"findings": [{"id": "F1", "layer": "rashiEn", "paths": ["rashi[1].en"], "quote": "only with difficulty"}]}
+    check(rs.path_problems(p, zero_based), "a Rashi path counted from 0 instead of by n is caught by its quote")
+    missing = {"findings": [{"id": "F1", "layer": "writeup", "paths": ["sugyot[3].display.whats"], "quote": "anything at all"}]}
+    check(rs.path_problems(p, missing), "a path that does not exist is caught")
+    key = {"seeds": [{"id": "SEED-01", "kind": "speaker-swap", "severity": "S1", "paths": ["sugyot[0].argumentFlow[1].speaker"]}]}
+    found = {"findings": [{"id": "F1", "severity": "S1", "paths": ["writeup.sugyot[0].authored.argumentFlow[1].speaker"]}]}
+    check(mc.score_seeds(key, found)["caught"] == 1, "a catch written with the packet's own nesting is scored")
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
-               test_stale_record_fails_validate, test_review_bound_to_page):
+               test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
+               test_selfcheck_paths):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

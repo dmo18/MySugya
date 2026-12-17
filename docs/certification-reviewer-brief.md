@@ -1,7 +1,7 @@
 # Reviewer brief (measured certification)
 
-Give this file, `docs/certification-standard.md` and one packet file to each
-blind reviewer. Give nothing else. In particular: no earlier findings, no
+Give this file, `docs/certification-standard.md`, one packet file and a copy
+of `scripts/reviewer_selfcheck.py` to each blind reviewer. Give nothing else. In particular: no earlier findings, no
 certificate state, no audit reports, no other reviewer's output.
 
 ## Your job
@@ -16,6 +16,7 @@ Rules of independence:
   open any other file in the repository, do not search the web, and do not
   look at git history. Other copies of this page exist on disk and reading
   them would void your review.
+- Write every file, scratch scripts included, inside your own folder only.
 - The packet may contain deliberately planted errors. You are not told where
   or how many. Treat every line as real and report whatever is wrong.
 
@@ -46,7 +47,17 @@ Rules of independence:
    summary and the glossary, not only the ones that look suspicious.
    Check names, numbers, who is speaking, which way each argument points,
    which layer says it (Mishnah, baraita, Gemara, Rashi), and whether the
-   lines are inside the topic's range.
+   lines are inside the topic's range. Three places where reviewers have
+   missed real errors (missed-plant analysis, 2026-12-16), so check each one
+   on purpose:
+   - every `argumentFlow[i].speaker`, one by one, against who speaks on that
+     step's lines (a named sage, the Gemara, a Mishnah, a baraita);
+   - single words that reverse a statement, in every sentence of every field:
+     pure / impure, permitted / forbidden, obligated / exempt, valid /
+     invalid, communal / individual, accepts / rejects, before / after;
+   - `prerequisiteKnowledge` items: what they say about this page must match
+     the page, and what they say about the previous amud must not contradict
+     the context lines you have.
 4. Check every Rashi helper English line against its Hebrew line, and check
    that each Rashi line is shown under a Gemara segment whose words it
    explains.
@@ -88,9 +99,21 @@ summary. The file:
 
 Rules for the file:
 
+- Paths, exactly as the packet's `pathScheme` gives them. Topic fields are
+  `sugyot[i].<field>` with `i` counted from 0, without `writeup.` and
+  without `.authored`. Rashi lines are `rashi[n]` with the `n` printed in
+  the packet's rashi list, which starts at 1 (not the position in the list).
+- Before you hand in, run `python3 reviewer_selfcheck.py packet.json
+  <your findings file>` in your folder and fix every form problem it prints
+  (a path that does not exist, an English quote that is not at its paths,
+  Hebrew that is not on the cited lines). It checks form only; it never
+  tells you whether a finding is right. A file with form problems can void
+  your review.
+
 - `paths` uses the packet's own paths, exactly: `summary`, `glossary[2].en`,
-  `sugyot[1].display.oneLine`, `sugyot[0].argumentFlow[3].text` (indexes
-  start at 0), `rashi[17].en`, `rashi[17].links`,
+  `sugyot[1].display.oneLine`, `sugyot[0].argumentFlow[3].text` (these
+  indexes start at 0), `rashi[17].en`, `rashi[17].links` (17 is the Rashi
+  line's own `n`),
   `segments[yoma-006b-l14].en`, `segments[yoma-006b-l14].layout`,
   `sugyot[1].lineRange`. When one mistake is repeated in several fields, make
   one finding and list every path.

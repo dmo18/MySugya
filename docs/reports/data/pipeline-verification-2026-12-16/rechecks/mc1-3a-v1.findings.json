@@ -1,0 +1,195 @@
+{
+ "reviewId": "mc1-3a-v1",
+ "daf": "3a",
+ "pageReading": "Line 1: completes Rav Ashi's statement from 2b: for paz\"r kash\"b Shemini is separate, but for tashlumin it is tashlumin of the first, proved from the Mishnah (lines 2-4) that one who did not celebrate the first Yom Tov celebrates through the whole festival and the last Yom Tov. Line 4: 'and say Atzeret (Shavuot), separation of seven for one day'; R. Abba (5-7): derive one bull and one ram from one bull and one ram, excluding Atzeret (two rams). Lines 7-13: works for the view Yom Kippur has one ram; for two rams, baraita: Rebbi one ram (here = Numbers), R. Eliezer b. R. Shimon two. Lines 13-16: even so, one is the day's obligation, one mussaf; Atzeret both obligation. Lines 16-19: 'and say Rosh Hashana, seven for one day'; R. Abbahu: his own bull and ram from his own, excluding Atzeret and Rosh Hashana which are communal. Gemara: this works for the view that 'kach lecha' means from your own; line 20 ends with catchword 'ועשה', sentence open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than the Hebrew; P7",
+   "quote": "the first - this shows that it is subordinate to it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "קרבנו שוה לכל"
+   },
+   "problem": "English of entries 6 and 20 are exchanged. Entry 6 (its offering is the same as all other days) is given the English of 'it is tashlumin of the first - so it is subordinate to it'; entry 20 ('tashlumin of the first, thus it is subordinate') is given 'its own offering count is not equal to all the other days'.",
+   "fix": "Entry 6: 'its offering is the same as for all the other days of the festival'. Entry 20: 'of the first. This shows that it is subordinate to it.'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the individual offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "קרבן ציבור"
+   },
+   "problem": "Rashi says the ram was a communal offering (קרבן ציבור); English says individual.",
+   "fix": "'meaning, the communal offering on Yom Kippur'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between lines; P7",
+   "quote": "'And make' - the printed catchword: the first word of Rashi on the next amud.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ואיל אחד לעולה"
+   },
+   "problem": "English of entries 29 and 38 are exchanged. Entry 29 (verse continuation 'and one ram for a burnt-offering, the one in Pinchas for mussaf. There,') carries the catchword note; entry 38 (the catchword ועשה) carries the translation of entry 29.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Rashi on the lines",
+   "quote": "(Rashi: the individual ram in Acharei Mot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "קרבן ציבור"
+   },
+   "problem": "Rashi (entry 26) calls the Acharei Mot ram a communal offering; the write-up says individual. Also contradicts sugyot[1].argumentFlow[2].text which says communal.",
+   "fix": "'the communal ram in Acharei Mot'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; P5",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "חד לחובת היום"
+   },
+   "problem": "Later halachic ruling by the Rambam is not on this page; added in two fields.",
+   "fix": "Delete both sentences."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separation of eight for one day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דפרישת שבעה"
+   },
+   "problem": "The Hebrew says separation of seven for one day (דפרישת שבעה ליום אחד), same as the other topics; the topic says eight in five fields.",
+   "fix": "Replace 'eight' with 'seven' everywhere in the topic."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הניחא למ\"ד קח"
+   },
+   "problem": "The words 'הניחא למאן דאמר קח לך משלך' are the Gemara's question after R. Abbahu's answer, not R. Abbahu's statement (the English shown says 'The Gemara asks: This works out well').",
+   "fix": "speaker: Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rashi cites 'take for yourself a calf' as the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "הוא דכתיב קח לך עגל"
+   },
+   "problem": "Rashi cites a verse ('as it is written, take for yourself a calf'), not a Mishnah.",
+   "fix": "'Rashi cites the verse ...'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הניחא למ\"ד קח"
+   },
+   "problem": "The topic ends cut off and open (its own resolution says so); the page states no ruling. finalRuling must be empty.",
+   "fix": "finalRuling: empty string"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Sefaria English beyond comparing with the write-up",
+  "S3 level items such as s03 range ending at 19 while its catchword segment starts on line 20 (judged P1/P11, not reported)"
+ ]
+}

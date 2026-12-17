@@ -172,6 +172,14 @@ added here in the same pull request, and applies to all later pages.
   corrected when the entry's authorization is next revised. P1 stays S2 for
   every Rashi entry the app shows (ruled on 4b, entry 61).
 
+- **P13 Kind of a cut-off sentence.** When the opening formula of a sentence
+  cut off at the foot of the amud is on the page (for example תינח, an
+  objection opener), naming the kind of move that formula signals ("the
+  Gemara begins a response", step type `challenge`) is S3: the page shows the
+  kind. Saying what the continuation argues or concludes stays S2 under P1
+  (ruled on 5a, 2026-12-16, after two blind rechecks rated the 5a note S2
+  and four earlier reviewers rated it S3).
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing
@@ -227,14 +235,26 @@ added here in the same pull request, and applies to all later pages.
   errors.** A reviewer who misses planted errors cannot vouch for a page.
 - **Stopping rule.** Two clean valid reviews of the same final page, never
   "the first reviewer who says clean".
-- **Stop rule for a page that does not settle.** At most four versions of one
-  page go in front of reviewers: the page as found and three repaired
-  candidates. If the third repaired candidate still has a confirmed S1 or S2,
-  the page is held: its open findings go to the owner, the registry keeps its
-  honest state, and work moves to the next page. A held page is taken up
-  again only on the owner's written go-ahead, quoted in the record
-  (`roundLimitWaiver`). This is the only round limit; older ones in plans and
-  status notes no longer apply. A reviewer who fails the planted-error test
+- **Stop rule for a page that does not settle, with automated escalation
+  (amended 2026-12-16).** At most four versions of one page go in front of
+  reviewers on the normal path: the page as found and three repaired
+  candidates. If the third repaired candidate still has a confirmed S1 or
+  S2, the page is escalated instead of waiting for the owner: one
+  independent blind adjudicator, on a different model than every reviewer
+  of the page, gets the packet of that version, this standard and the open
+  S1/S2 findings without the lead's rulings, and rules on each from the
+  Hebrew (CONFIRMED, REJECTED or SPILLOVER, with a reason). Its file is kept
+  as `evidence/<daf>/<adjudicatorId>.json` and named in the record's
+  `escalation` block (`adjudicatorId` `mc1-<daf>-x<n>`, `adjudicatorModel`,
+  `reviewerModels`, `file`); `measured_cert.py validate` checks it. The page
+  may then take at most two more repaired versions (hard cap: six versions
+  in all), each measured in full with two fresh blind reviewers and new
+  planted errors, exactly as before. Nothing about the bar changes. If the
+  sixth version is still not clean, the page is held: its open findings are
+  listed for the owner, the registry keeps its honest state, and work moves
+  on. A held page is taken up again only on the owner's written go-ahead,
+  quoted in the record (`roundLimitWaiver`). This is the only round limit;
+  older ones in plans and status notes no longer apply. A reviewer who fails the planted-error test
   is replaced by a fresh reviewer on the same candidate and does not use up a
   version.
 - **S3 findings wait for the next real change.** Fixing an S3 changes the page,
@@ -262,6 +282,18 @@ impure), a wrong layer, a bottom line filled in, a sentence about later
 practice added, Rashi English exchanged between two lines or reversed. The
 key stays with the lead. The lead reads the key before use and re-rolls a
 plant that does not produce a real error.
+
+Plants are never put where the change would not be an error or cannot be
+checked from the packet (amended 2026-12-16, after 12 of the 23 missed plants
+on 2a to 10b turned out to be of these kinds): no polarity or layer plant in
+a quiz distractor or a misconception (both state something false on
+purpose) or in a background item about the previous amud; a speaker plant
+must name a different speaker, not drop a qualifier ("Gemara, citing a
+baraita" to "Gemara"); a name plant never exchanges two spellings of one
+sage. Reviewers check the form of their findings file with
+`reviewer_selfcheck.py` before hand-in, and the lead's `check-findings` runs
+the same path checks, so a catch is not lost to a path written in another
+convention.
 
 Short pages have fewer places to plant. The seeder then plants more than one
 error of a kind and fills from whichever layer has room; `seed` fails when it
