@@ -1,0 +1,163 @@
+{
+  "reviewId": "mc1-15b-c5",
+  "daf": "15b",
+  "pageReading": "L1-2: end of Rabba bar Sheila's answer begun on 15a: tohoro of the altar means the body (top) of the altar itself, as written 'like the very sky for purity (latohar)'. L2-5: Gemara asks why the olah-style placing comes before the chatat-style one; answer: since it is an olah it comes first. L5-9: why NE and SW rather than SE then NW? They answer: an olah requires a base and the SE corner had no base. L9-14: why NE first then SW rather than SW first? Since the Master said all turns are only to the right toward the east, that is the one he meets first (Rashi: up the ramp on the south, turns right, meets SE which has no base, goes on to NE). L14-19: how do we know the olah takes the chatat procedure and not the chatat (of Rosh Chodesh, Rashi) the olah's? Verse 'upon the olat hatamid shall it be done and its libation': cast a chatat matter upon the olah. L19-25: Tanan hatam (Tamid, Rashi): the appointee (segan) said bring a lamb from the Chamber of the Lambs; it was in the NW corner, four chambers there: lambs, seals, Beit HaMoked, showbread. L26-30: contradiction (Middot): four chambers of the Beit HaMoked, like small rooms opening to a hall, two in sacred and two in non-sacred, tops of pispasin divide; SW was the chamber of sacrificial lambs. L31: catchword (next amud continues the list). Contradiction unresolved on this amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "he sprinkles from it on the tohoro of the altar eight times",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "וכעצם השמים לטהר"},
+      "problem": "The mishna quoted in the context lines of 15a reads 'הזה ממנו על טהרו של מזבח שבע פעמים': seven times, not eight. (Hebrew quote given is the page's own words on tohoro; the number is on the previous amud's last lines in the packet context.)",
+      "fix": "he sprinkles from it on the tohoro of the altar seven times"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion: The Gemara locates the altar's tohoro on the body of the altar itself",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אגופיה דמזבח דכתיב וכעצם השמים"},
+      "problem": "The topic is a purely analytical explanation of a word; no halachic ruling is stated, yet the bottom line presents it as 'the halacha follows'.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].glossary[0].en"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "the word in the Mishnah 'like the very sky for latohar'",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "דכתיב וכעצם השמים לטהר"},
+      "problem": "'Like the very sky for latohar' is a verse (dikhtiv, Exodus 24:10), not a Mishnah.",
+      "fix": "the word in the verse 'like the very sky for latohar' (Exodus 24:10)"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 added claim beyond the page",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [13, 14], "quote": "ברישא בההוא פגע"},
+      "problem": "Nothing on the page derives a rule about doubts; the answer concerns the order of corners when turning right. Invented general rule.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.hint"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "Which offering does the Mishnah 'upon the olat hatamid' show takes the other's procedure?",
+      "hebrew": {"src": "g", "lines": [17, 18], "quote": "דכתיב על עולת התמיד יעשה ונסכו"},
+      "problem": "'Upon the olat hatamid' is a verse (dikhtiv), not a Mishnah.",
+      "fix": "Which offering does the verse 'upon the olat hatamid' show takes the other's procedure?"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[3].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 added later practice beyond the page",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [29, 30], "quote": "היא היתה לשכת טלי קרבן"},
+      "problem": "The page only raises an unresolved contradiction about the chamber's location; it says nothing about later practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[3].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion: The two sources give different corners for the Chamber of the Lambs",
+      "hebrew": {"src": "g", "lines": [26, 26], "quote": "ורמינהו ארבע לשכות"},
+      "problem": "The topic is an unresolved contradiction cut off at the end of the amud; finalRuling must be empty, and it labels an open question as halacha.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P3 (analytical topic)",
+      "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+      "problem": "The topic is an exegetical derivation, not a halachic ruling; the bottom-line field should probably be empty under P3, though it is honestly labeled as the Gemara's reading.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "to the right, he first encounters the southeastern corner",
+      "hebrew": {"src": "r", "lines": [1], "quote": "אגופיה דמזבח. על גגו"},
+      "problem": "The English belongs to entry 35; this line says 'On the body of the altar: on its roof; why called tohoro? because he cleans and clears away'.",
+      "fix": "'On the body of the altar itself' - on its roof [its top]; and why the term 'tohoro'? Because he cleans and clears away"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "'On the body of the altar itself' - on its roof [its top]; and why the term 'tohoro'? Because he cleans and clears away",
+      "hebrew": {"src": "r", "lines": [35], "quote": "לימין פוגע בקרן מזרחית דרומית"},
+      "problem": "The English belongs to entry 1; this line says 'to the right, he meets the southeast corner'.",
+      "fix": "to the right, he first encounters the southeastern corner"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[19].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "northwestern' - of the chamber of the hearth, which was a large hall, where they would light",
+      "hebrew": {"src": "r", "lines": [19], "quote": "מדבחא (בראשית מט) לפיכך לא היה"},
+      "problem": "The English belongs to entry 56; this line is the end of the Targum quote 'the altar' (Genesis 49), therefore there was no...",
+      "fix": "the altar' (Genesis 49) - therefore there was no"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[56].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "the altar' (Genesis 49) - therefore there was no",
+      "hebrew": {"src": "r", "lines": [56], "quote": "צפונית מערבית. של בית המוקד שהיה טרקלין גדול"},
+      "problem": "The English belongs to entry 19; this line says 'northwest: of the Beit HaMoked, which was a large hall, and they would light'.",
+      "fix": "northwestern' - of the chamber of the hearth, which was a large hall, where they would light"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[24].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "in addition to a burnt-offering.' 'We learned there' - in tractate Tamid, though it is not truly fitting to place it in the Gemara",
+      "hebrew": {"src": "r", "lines": [24], "quote": "אבל בזבחים שייך למיתנייה דאיירי"},
+      "problem": "The English belongs to entry 47; this line says 'but in Zevachim it is fitting to teach it, since it deals'.",
+      "fix": "but in Zevachim it applies, to teach it, since it deals"
+    },
+    {
+      "id": "F14",
+      "layer": "rashiEn",
+      "paths": ["rashi[47].en"],
+      "severity": "S1",
+      "rule": "P7 / S1 Rashi English not of this line",
+      "quote": "but in Zevachim it applies, to teach it, since it deals",
+      "hebrew": {"src": "r", "lines": [47], "quote": "תנן התם. במסכת תמיד"},
+      "problem": "The English belongs to entry 24; this line says 'upon the olat. We learned there: in tractate Tamid, and it is not fitting to fix it in the Gemara'.",
+      "fix": "in addition to a burnt-offering.' 'We learned there' - in tractate Tamid, though it is not truly fitting to place it in the Gemara"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 66, "segmentsChecked": 8},
+  "notChecked": ["Segment English (owner layer) read but not graded in detail; Sefaria's l09 explanatory gloss about the priest on the south side differs in emphasis from Rashi but no finding filed.", "conceptRefs values (e.g. '1-2' on sugyot[0]) not graded."]
+}

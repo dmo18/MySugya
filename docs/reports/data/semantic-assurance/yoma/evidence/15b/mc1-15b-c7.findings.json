@@ -1,0 +1,175 @@
+{
+  "reviewId": "mc1-15b-c7",
+  "daf": "15b",
+  "pageReading": "L1-2: end of Rabba bar Shila's answer begun on 15a: tohoro is the body (top) of the altar, verse 'like the very sky for latohar' (Rashi 1-3: its top, cleared of the morning incense). L2-5: Gemara asks why the olah-style placing precedes the chatat-style one; answer: since it is an olah it comes first. L5-9: why northeast and southwest and not southeast and northwest; 'amri': an olah requires a yesod and the southeast corner had none (Rashi 4-20 from Middot and Zevachim). L9-14: why northeast before southwest; since all turns are only to the right toward the east, he meets that one first (Rashi 34-45: up the ramp on the south, turning right he reaches the southeast first, which has no base, and circles to the northeast). L14-19: how do we know the olah takes the chatat's procedure and not the chatat (of Rosh Chodesh, Rashi 45) the olah's; 'upon the olat hatamid', cast a chatat matter upon the olah. L19-25: Tamid mishna: the appointee says bring a lamb from the Chamber of the Lambs, which was in the northwest corner, four chambers there (lambs, seals, beit hamoked, showbread). L26-30: contradiction from Middot: four chambers to the Beit HaMoked, two in sacred and two in non-sacred ground, pispasin divide; the southwest one was the chamber of the sacrificial lambs. L31: catchword. The contradiction is unanswered on this amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (exchanged between two lines)",
+      "quote": "'by way of the right' and nothing more. 'In the first corner",
+      "hebrew": {"src": "r", "lines": [2], "quote": "הקטורת שנשרף עליו בבקר וחותיהו אילך ואילך"},
+      "problem": "The English of rashi 2 and rashi 33 are exchanged. Rashi 2 speaks of the incense burned in the morning being raked aside; rashi 33 says 'only by way of the right and nothing more. In the first'.",
+      "fix": "rashi[2].en: 'the incense that was burned on it in the morning, and rakes it this way and that, and sprinkles on the spot'; rashi[33].en: 'by way of the right, and nothing more. \"First"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (other half of exchange F1)",
+      "quote": "the incense that was burned on it in the morning, and rakes it this way and that, and sprinkles on the spot",
+      "hebrew": {"src": "r", "lines": [33], "quote": "אלא דרך ימין ותו לא"},
+      "problem": "Rashi 33 says 'only by way of the right and nothing more; first'; its English belongs to rashi 2.",
+      "fix": "'by way of the right' and nothing more. 'First"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[18].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (exchanged with rashi 23)",
+      "quote": "the right, toward the east' - here 'toward the east' does not apply,",
+      "hebrew": {"src": "r", "lines": [18], "quote": "כדמתרגמינן באחסנתיה יתבני"},
+      "problem": "Rashi 18 is the Targum citation 'as we translate: in his portion the altar will be built'; the English shown is that of rashi 23.",
+      "fix": "as we translate: 'in his inheritance was built"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[23].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (exchanged with rashi 18)",
+      "quote": "as we translate: 'in his inheritance was built",
+      "hebrew": {"src": "r", "lines": [23], "quote": "ימין למזרח. הכא לא שייך למזרח"},
+      "problem": "Rashi 23 says 'the right, toward the east: here toward the east does not apply'; the English shown is that of rashi 18.",
+      "fix": "the right, toward the east' - here 'toward the east' does not apply,"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[47].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (exchanged with rashi 50)",
+      "quote": "but rather because we heard that he disputes the order of the daily-offering; they establish the unattributed teaching",
+      "hebrew": {"src": "r", "lines": [47], "quote": "תנן התם. במסכת תמיד"},
+      "problem": "Rashi 47 reads 'upon the olat. We learned there: in tractate Tamid, and it is not fitting to fix it in the Gemara'; the English shown is that of rashi 50.",
+      "fix": "in addition to a burnt-offering.' 'We learned there' - in tractate Tamid, though it is not truly fitting to place it in the Gemara"
+    },
+    {
+      "id": "F6",
+      "layer": "rashiEn",
+      "paths": ["rashi[50].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not that line's Hebrew (exchanged with rashi 47)",
+      "quote": "in addition to a burnt-offering.' 'We learned there' - in tractate Tamid, though it is not truly fitting to place it in the Gemara",
+      "hebrew": {"src": "r", "lines": [50], "quote": "אלא משום דשמעינן ליה דפליג אסדר תמיד"},
+      "problem": "Rashi 50 says 'but because we heard that he disputes the order of Tamid, they establish its unattributed teaching'; the English shown belongs to rashi 47.",
+      "fix": "but rather because we heard that he disputes the order of the daily-offering; they establish the unattributed teaching"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi presented as the Gemara)",
+      "quote": "The Gemara states: on the altar's top, called tohoro because the priest clears away the incense burned on it in the morning",
+      "hebrew": {"src": "r", "lines": [1, 2], "quote": "על גגו ומאי לשון טהרו"},
+      "problem": "The Gemara says only 'on the body of the altar' with the verse; the top, the clearing of the morning incense and the uncovered spot are Rashi's explanation.",
+      "fix": "Rashi explains: on the altar's top, called tohoro because the priest clears away the incense burned on it in the morning, rakes it aside, and sprinkles on the uncovered spot."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אגופיה דמזבח דכתיב וכעצם השמים"},
+      "problem": "Nothing on the page speaks of doubts or stringency; the line only identifies tohoro as the body of the altar.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].glossary[0].en"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (verse called a Mishnah)",
+      "quote": "the word in the Mishnah 'like the very sky for latohar'",
+      "hebrew": {"src": "g", "lines": [1], "quote": "דכתיב וכעצם השמים"},
+      "problem": "'Like the very sky for latohar' is a verse (dichtiv, Exodus 24:10), not a Mishnah.",
+      "fix": "the word in the verse 'like the very sky for latohar' (Exodus 24:10)"
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for an analytical topic",
+      "quote": "The halacha follows this conclusion: Each part of this order of sprinkling has its own answer on the page",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "עולה טעונה יסוד"},
+      "problem": "The topic explains the order of sprinkling; no halachic ruling is stated, and 'the halacha follows' is the write-up's own derivation.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[3].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled for an unresolved topic",
+      "quote": "The halacha follows this conclusion: The two sources give different corners for the Chamber of the Lambs",
+      "hebrew": {"src": "g", "lines": [26], "quote": "ורמינהו ארבע לשכות היו לבית המוקד"},
+      "problem": "The topic is an unanswered contradiction (resolution open on this amud); finalRuling must be empty and 'the halacha follows' is invented.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[3].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later ruling added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [29, 30], "quote": "היא היתה לשכת טלי קרבן"},
+      "problem": "The page states no ruling and does not mention the Rambam; the contradiction is still open.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreTension"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1/S2 wrong number",
+      "quote": "The link between the three offerings could run either way",
+      "hebrew": {"src": "g", "lines": [14, 15], "quote": "דבעולה הוא דקאמר רחמנא עביד בה מעשה חטאת"},
+      "problem": "The question concerns two offerings, the olah and the chatat; there is no third.",
+      "fix": "The link between the two offerings could run either way"
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P3 bottom line on a derivation topic",
+      "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+      "problem": "The topic is an exegetical answer rather than a halachic ruling; P3 suggests empty for purely analytical topics. It is stated on the page in so many words, so at most minor.",
+      "fix": "Leave finalRuling empty, or keep as is if the lead treats it as the Gemara's stated rule."
+    },
+    {
+      "id": "F15",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-015b-l09].en"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P10 same-screen agreement (owner layer, flag only)",
+      "quote": "Since the animal to be offered is slaughtered to the north of the altar, he <b>first</b> sprinkles blood at the corner that <b>he encounters</b> first.",
+      "problem": "The Sefaria gloss explains 'he meets it first' by slaughter in the north; Rashi (34-37) and the write-up explain it by going up the ramp on the south and turning right past the baseless southeast corner. Flag for the owner.",
+      "fix": "Owner decision."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 110, "rashiLinesChecked": 66, "segmentsChecked": 8},
+  "notChecked": ["conceptRefs values (e.g. '1-2' on sugyot[0]) not judged against any standard; topicTags checked only for fit."]
+}

@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-15b-d2",
+ "daf": "15b",
+ "pageReading": "L1-2: Rabba bar Sheila (from 15a): tohoro means on top of the altar itself, verse 'like the very sky for purity'. L2-4: Gemara asks of R. Shimon Ish HaMitzpa why olah procedure before chatat; since tamid is olah. L5-8: why northeast then southwest, not southeast first; olah needs yesod, southeast had none. L9-14: why northeast first: all turns to the right (to the east), first corner encountered. L14-19: how do we know the verse means the chatat procedure cast on olah, not the New Moon chatat given the olah procedure; verse 'al olat hatamid ye'aseh'. L19-25: Mishna in Tamid: chamber of lambs in the northwest corner, four chambers there. L26-31: Gemara raises contradiction from Middot (four chambers of Beit HaMoked, two in sacred, two in profane area; southwest was the chamber of the sacrificial lambs); cut off at the page end (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "wrong direction (pure/impure)",
+   "quote": "where its impure gold is visible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וכעצם השמים"
+   },
+   "problem": "The altar top reveals pure gold (and the verse is about purity); 'impure' reverses the sense.",
+   "fix": "where its pure gold is visible"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer, P3",
+   "quote": "establishes from the Mishnah that tohoro",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דכתיב וכעצם השמים"
+   },
+   "problem": "No Mishnah is cited; the explanation rests on the verse in the Gemara (and the finalRuling states no ruling).",
+   "fix": "Empty, or: Rabba bar Sheila explains tohoro from the verse.",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דעולה היא היא קדמה"
+   },
+   "problem": "Nothing on the page says R. Shimon's procedure became accepted practice later.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "wrong line (P2)",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דעולה היא היא קדמה"
+   },
+   "problem": "The answer 'since it is an olah it comes first' is on Vilna line 4 (segment l02), not line 5/segment l05.",
+   "fix": "Link yoma-015b-l02, line 4."
+  },
+  {
+   "id": "F5",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].quizSeeds[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "wrong line (P2)",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "עולה טעונה"
+   },
+   "problem": "The yesod answer ('olah requires a base, southeast had none') is on lines 7-8 (segment l05), not line 9/segment l09.",
+   "fix": "Link yoma-015b-l05, line 7."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "as we translate: 'in his inheritance was built",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כדמתרגמינן באחסנתיה יתבני"
+   },
+   "problem": "English of entries 5 and 18 are exchanged: 5 (Hebrew: we say in Zevachim 'el yesod') carries the translation of 'be-achsanteih yitbeni', and 18 carries the Zevachim sentence.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "of the courtyard, which was of marble; and at its corners were chambers, opening like small rooms",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בנתינת כבש המזבח לדרום"
+   },
+   "problem": "English of entries 25 and 58 are exchanged (25 Hebrew is about the altar ramp to the south; 58 Hebrew is about marble courtyard and chambers).",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "in addition to a burnt-offering.' 'We learned there' - in tractate Tamid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "תנן התם במסכת תמיד"
+   },
+   "problem": "English of entries 30 and 47 are exchanged (30 Hebrew: bar Yechezkel standing on twelve oxen; 47 Hebrew: on olat, we learned there in Tamid).",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].visualizableElements"
+   ],
+   "severity": "S2",
+   "rule": "wrong number",
+   "quote": "The three offerings and three blood procedures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וממאי דבעולה הוא"
+   },
+   "problem": "Page has two offerings (tamid olah and the New Moon chatat) and two possible procedure directions; 'three' is wrong (and the visual element says 'Two offerings and three possible pairings').",
+   "fix": "two offerings and two procedures",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three conflicting locations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     29
+    ],
+    "quote": "צפונית מערבית"
+   },
+   "problem": "Only two mishnayot (Tamid: northwest, Middot: southwest) and two locations appear; 'three' mishnayot/tractates/corners is false (the step-03 note itself says two).",
+   "fix": "Change three to two throughout (also visualizableElements[0].item)."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The contradiction between the three mishnayot is raised here but is not resolved within this amud.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "finalRuling must be empty for an unresolved or cut-off topic; it states no ruling.",
+   "fix": "Empty string.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The three specific follow-up questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דעולה היא היא קדמה"
+   },
+   "problem": "finalRuling is a write-up summary, not a ruling stated on the lines.",
+   "fix": "Empty string.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "Step-03 links the catchword segment l30 for a claim that rests on l19 and l26.",
+   "fix": "Link l26.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "segment layout / Sefaria English accuracy beyond comparison with Hebrew",
+  "Rashi 66 catchword English 'had been profaned' (S3 at most)"
+ ]
+}

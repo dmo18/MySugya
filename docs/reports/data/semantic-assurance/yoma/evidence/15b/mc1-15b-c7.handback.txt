@@ -1,0 +1,28 @@
+I reviewed Yoma 15b and found 15 problems: 6 at S1, 7 at S2 and 2 at S3. The self-check passes ("OK: form checks pass").
+
+S1 findings (Rashi helper English):
+- F1 rashi[2].en (paths also list rashi[33].en): it shows rashi 33's English ("by way of the right and nothing more"). The Hebrew of line 2 is about the incense being raked aside.
+- F2 rashi[33].en: it shows rashi 2's English. The Hebrew of line 33 is "אלא דרך ימין ותו לא".
+- F3 rashi[18].en: it shows rashi 23's English. The Hebrew of line 18 is the Targum quote "באחסנתיה יתבני".
+- F4 rashi[23].en: it shows rashi 18's English. The Hebrew of line 23 is "ימין למזרח. הכא לא שייך למזרח".
+- F5 rashi[47].en: it shows rashi 50's English. The Hebrew of line 47 is "תנן התם. במסכת תמיד".
+- F6 rashi[50].en: it shows rashi 47's English. The Hebrew of line 50 is "דשמעינן ליה דפליג אסדר תמיד".
+
+S2 findings:
+- F7 sugyot[0].display.whats: "The Gemara states" credits Rashi's explanation (the altar's top, the incense cleared away) to the Gemara.
+- F8 sugyot[0].learning.ahaMoment: the added "source of the general rule that a doubt is always treated stringently" is not on the page.
+- F9 sugyot[0].glossary[0].en: it calls the verse "like the very sky for latohar" a Mishnah. The page cites it as a verse with דכתיב.
+- F10 sugyot[1].finalRuling: "The halacha follows this conclusion" is filled in on an analytical topic (P3).
+- F11 sugyot[3].finalRuling: "The halacha follows this conclusion" is filled in on a topic whose contradiction is still unanswered (P3).
+- F12 sugyot[3].learning.ahaMoment: "The Rambam rules in accordance with this view" is not on the page.
+- F13 sugyot[2].learning.coreTension (marked doubt): it says "three offerings", but the question involves only two, the olah and the chatat.
+
+S3 findings:
+- F14 (doubt) sugyot[2].finalRuling holds an exegetical reading, not a halachic ruling, which may fall under P3.
+- F15 (doubt, owner layer) segments[yoma-015b-l09].en: the Sefaria gloss explains "he meets that corner first" differently from Rashi and the write-up.
+
+Line ranges and source links look correct. All the other Rashi lines and their placements under the Gemara lines also look correct.
+
+The findings file is /tmp/rev/mc1-15b-c7/findings.json.
+
+Review id mc1-15b-c7: S1 6, S2 7, S3 2.

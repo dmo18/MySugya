@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-15b-c4",
+ "daf": "15b",
+ "pageReading": "Lines 1: end of Rabba bar Sheila's answer begun on 15a, tohoro is aguphiya demizbeach, verse latohar. 2-4: why olah-style sprinkling before chatat-style; since it is an olah it comes first. 5-8: why northeast/southwest and not southeast/northwest; olah needs a yesod, southeast had none. 9-13: why northeast first; all turns are to the right toward the east, he meets that one first. 14-19: how do we know olah takes chatat procedure and not the reverse; not so, per 'al olat hatamid', cast a chatat matter on the olah. 19-25: Tamid mishna, Chamber of the Lambs in the northwest corner, four chambers. 26-31: raised against it, Middot: four chambers of the Beit HaMoked, southwest is the chamber of the sacrificial lambs; catchword deromit; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "corner and places it there. And although the placing of blood is not",
+   "problem": "The English of entries 16 and 38 is swapped: entry 16 (the cubit of the base along the whole east) carries the English of entry 38 (circles to the northeast corner, blood not placed via the ramp).",
+   "fix": "Entry 16: 'was the cubit of the base along the whole east'; entry 38: 'corner and places it there. And although the placing of blood is not'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "היתה אמה היסוד של כל המזרח"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "examined, as we learned (Arachin 13a): 'they use no fewer than six examined lambs",
+   "problem": "English of entries 23 and 54 is swapped: entry 23 (here 'toward the east' does not apply) shows the Arachin lambs text and entry 54 the reverse.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הכא לא שייך למזרח"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "part of it was built within the sanctified courtyard, and part of it outside. 'And the tops of the partitions'",
+   "problem": "English of entries 60 and 65 is swapped: entry 60 (seals of the purchaser, Shekalim) shows the text about the chamber built partly in the courtyard, and entry 65 the reverse.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "מקצתה בנויה בתוך עזרה מקודשת"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; contradicts context line",
+   "quote": "eight times",
+   "problem": "The 15a mishna quoted on the context lines says 'על טהרו של מזבח שבע פעמים', seven times, not eight.",
+   "fix": "'he sprinkles from it on the tohoro of the altar seven times'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח דכתיב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion: The Gemara locates the altar's tohoro on the body of the altar itself and supports the word with the verse 'like the very sky for latohar'.",
+   "problem": "No ruling is stated on these lines; this is a word explanation, not a stated halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח דכתיב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion: The two sources give different corners for the Chamber of the Lambs",
+   "problem": "The topic is a contradiction left open at the end of the amud; a ruling 'the halacha follows this conclusion' is false and contradicts the topic's own takeaway.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ורמינהו ארבע לשכות היו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page says nothing about a general rule of stringency in doubt; the verse is read as casting a chatat matter on the olah.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "על עולת התמיד יעשה ונסכו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that he passes the southeast corner, which has no base",
+   "problem": "The Gemara only says turns go to the right and he meets that corner first; passing the southeast, which has no base, is Rashi's explanation (entries 34-37).",
+   "fix": "'Rashi explains that he passes the southeast corner...'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "לא יהו אלא דרך ימין למזרח"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 Rashi blended into the Gemara",
+   "quote": "The Gemara states: on the altar's top, called tohoro because the priest clears away the incense",
+   "problem": "The top, the clearing of incense and the sprinkling on the uncovered spot are Rashi's words (entries 1-3), not the Gemara's.",
+   "fix": "'Rashi adds: ...'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose",
+   "quote": "both describe four chambers of the Beit HaMoked",
+   "problem": "The Tamid mishna lists four chambers in the corner, one of which is the Beit HaMoked; only the second source speaks of four chambers of the Beit HaMoked.",
+   "fix": "Reword.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     25
+    ],
+    "quote": "וארבע לשכות היו שם"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 loose",
+   "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+   "problem": "A derivation, not a ruling stated as such; harmless wording but P3 says empty when merely analytical.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "מידי דחטאת שדי אעולה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "segment English and layout (owner layers)",
+  "source link line numbers only spot checked"
+ ]
+}

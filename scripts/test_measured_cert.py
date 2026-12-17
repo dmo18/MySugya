@@ -1234,11 +1234,26 @@ def test_quote_word_boundary() -> None:
           "a quote of words the clean text also has is not a catch")
 
 
+def test_ledger_waiver() -> None:
+    """An owner's round-limit waiver covers a third ledger audit of an earlier
+    version only, never of the final version (owner decision 2026-12-17)."""
+    counts = {"earlier": 3, "final": 1}
+    check(mc.ledger_count_problems(counts, "final", False), "three ledger audits of one version are refused without a waiver")
+    check(not mc.ledger_count_problems(counts, "final", True), "a waiver covers three ledger audits of an earlier version")
+    check(mc.ledger_count_problems({"earlier": 1, "final": 3}, "final", True),
+          "a waiver never covers more than two ledger audits of the final version")
+    rec = mc._load(str(mc.assurance_dir("yoma") / "15b.json"))
+    if "roundLimitWaiver" in rec:
+        r = copy.deepcopy(rec)
+        r.pop("roundLimitWaiver")
+        check(any("ledger audits of one version" in x for x in mc.validate_record("yoma", r, live=False)[1]),
+              "the 15b record needs its waiver")
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
                test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check, test_owner_layer, test_planted_needs_independent,
                test_withdraw_pinned, test_s3_needs_independent,
-               test_earlier_ledger_binding, test_quote_word_boundary):
+               test_earlier_ledger_binding, test_quote_word_boundary, test_ledger_waiver):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

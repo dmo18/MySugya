@@ -1,0 +1,12 @@
+Ledger audit of 15b (review id mc1-15b-l1). The filled ledger is /tmp/rev/mc1-15b-l1/ledger.json.
+
+1. Entries filled: 176, across 4 topics (s01 to s04). All four topics have `dafEndState` and a full stale-content sweep with notes. `dafEndState` is COMPLETE for s01 to s03 and MID_SENTENCE for s04, which ends on the catchword "דרומית" with the list unfinished. I added a continuity declaration for s01 (15a lines 44-47) so its previous-amud quotes are accepted.
+2. Claims quoted: 414 Hebrew quotes (Gemara, Rashi, and previous-amud lines for the s01 speaker and prerequisite). No `leadRuling` was written. The checker reports no quote problems.
+3. Defects recorded: S1=0, S2=2, S3=5.
+   - S2, s02 `argumentFlow[step-06].text` and `display.whats`: each says the northeast corner is the one he meets first, then quotes Rashi (entries 34 to 37) that he first reaches the southeast and goes around to the northeast. Two parts of one field disagree.
+   - S3, s02 `learning.coreMove`, `learning.memoryAnchor`, `quizSeeds[2].answer` and `visualizableElements[1].item`: each states northeast-first flatly, while Rashi on the same lines says southeast is reached first. `learning.ahaMoment` does disclose Rashi's reading.
+   - S3, s01 `display.whats`: it names Rabba bar Sheila, but no Hebrew on 15b names him. Only the previous amud does, and only the speaker field may rest on that.
+4. Not recorded as defects: the attribution to R. Shimon Ish HaMitzpah (s02) and "Middot" (s04) rest on the shown English, and the write-up says so. The takeaway "discussion continues on the next amud" (s04) relies only on the catchword, per P1.
+5. Checker result: FAIL, solely because of the 7 recorded defects. They need a repair or a lead ruling.
+
+mc1-15b-l1: defects S1=0 S2=2 S3=5

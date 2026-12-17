@@ -1,0 +1,10 @@
+I read the Hebrew first, then checked all 66 Rashi helper English lines, the Rashi links, the topic ranges, the source links and every write-up field of the 4 topics. I also read the summary and glossary, and checked each argumentFlow speaker and the polarity words. The findings are in /tmp/rev/mc1-15b-c4/findings.json and the form check passes. Segment English and layout were not checked, since those are owner layers.
+S1 findings: three pairs of Rashi helper English lines are swapped (entries 16 and 38, 23 and 54, 60 and 65). The 15a mishna in the s01 prerequisiteKnowledge is quoted as "eight times", but the context line says seven.
+S2 findings:
+- s01 takeaway adds "accepted practice in later generations".
+- s01 finalRuling gives a ruling the page does not state.
+- s04 finalRuling says "the halacha follows" on a topic left open.
+- s03 ahaMoment adds a general rule about doubt.
+- s02 quizSeeds[2].answer credits Rashi's point about passing the southeast corner to the Gemara.
+S3 findings: s01 whats blends Rashi into the Gemara, the s04 learnerQuestion is loose, and the s03 finalRuling is a derivation rather than a ruling.
+mc1-15b-c4: S1=4 S2=5 S3=3

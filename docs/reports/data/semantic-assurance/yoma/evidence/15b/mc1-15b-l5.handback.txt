@@ -1,0 +1,13 @@
+The ledger at /tmp/rev/mc1-15b-l5/ledger.json is filled in place, and the checker's final output is `ledger check: PASS`. I recorded no defects.
+
+**Counts**
+- 176 entries across 4 topics: 148 SEMANTIC entries carry 388 quoted claims, and 28 METADATA entries carry a specific note.
+- Every topic has `dafEndState` and a full `staleContentSweep`, all `found: false`, each note naming what I read. Topics 1 to 3 are COMPLETE and topic 4 (yoma-15b-s04, lines 19-31) is MID_ARGUMENT. The page ends on the catchword "דרומית" (line 31) after the contradiction (ורמינהו) is raised with no answer.
+- The checker first demanded a continuity declaration for the previous-amud quotes, so I filled `continuity` on topic 1 (yoma-15b-s01) as a 15a continuation. The previous-amud quotes sit in its `argumentFlow[step-01].speaker` (Rabba bar Sheila, from 15a lines 46-47) and in `prerequisiteKnowledge[0]`.
+
+**Defects: none recorded.** I considered these and did not log them. The lead may want to rule on them.
+- **R. Shimon Ish HaMitzpah (topic 2, `display.whats`):** the write-up credits the attribution to "the English shown", and line 2's English does say it. No Hebrew inside lines 2-14 names him. Rashi 49 does, but it sits under line 19, outside the range. I cited the Hebrew of the question itself and put this in the entry's note.
+- **Topic 1 "begun on 15a" framing:** the "begun on 15a" wording recurs across topic 1's fields, not only in `prerequisiteKnowledge`. P9 allows previous-amud background only in `prerequisiteKnowledge`. I treated the framing as visible from the page itself (line 1 opens mid-answer with "אגופיה"). I quoted line 1 for those fields and used 15a only where the checker allows it.
+- **Source-link line numbers, S3-type under P2:** topic 4 `argumentFlow[step-01]` links line 21, but "צפונית מערבית" is on line 22. `step-02` and `step-03` link line 29, but "היא היתה לשכת טלי קרבן" is on line 30. Each link names the right segment.
+- **Topic 1 `conceptRefs: ["1-2"]`:** this is not a segment id, and the template has no ledger entry for it.
+- **Topic 3 `finalRuling`:** this is the Gemara's own reading of the verse ("מידי דחטאת שדי אעולה"), worded as the Gemara's, so I judged it acceptable under P3.

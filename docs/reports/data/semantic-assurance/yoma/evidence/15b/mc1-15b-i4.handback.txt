@@ -1,0 +1,27 @@
+Adjudicator report (ids mc1-15a-i4 and mc1-15b-i4). I worked only from the files in /tmp/adj7/15a and /tmp/adj7/15b. I wrote /tmp/adj7/15a/rulings.json and /tmp/adj7/15b/rulings.json. Every reason quotes the Hebrew it rests on.
+
+15a (11 reviewer S3 findings ruled; none rejected):
+- Two findings are raised above the reviewer's S3 and neither error is on the final page:
+  - d1 F25 is CONFIRMED S2, stillOnFinalPage false. The page calls the verse "ושעיר עזים אחד לחטאת לה' על עולת התמיד" the "Yom Kippur goat-chatat". That verse is Numbers 28:15, the New Moon offering. Rashi on 15b (entry 45) says "דראש חודש". The Hebrew on the page does not name Yom Kippur, so the page adds a false occasion beyond the page.
+  - d2 F20 is CONFIRMED S2, stillOnFinalPage false. The visual item says "R. Shimon's attempted combination and why it fails". On the page the refused proposals are the fuller combination and the height-based one ("לא מצינו דמים..."), and R. Shimon's scheme stands.
+- The other nine are CONFIRMED S3:
+  - d1 F5 and d2 F16: "oto" is in segment l12, which this topic owns (P11).
+  - d1 F6 and d2 F22: malformed ids "yoma-15a-l01" and "yoma-15a-l12" with the Vilna line right (P2).
+  - d1 F7: id "yoma-015a-l26" does not exist, Vilna line right (P2).
+  - d1 F14: the two lamps and five lamps are in two mishnayot, not listed inside the first chapter's one (Rashi 34-36).
+  - d1 F26 and d2 F19: finalRuling should be empty (P3).
+  - d2 F21: step type "support" for what the Gemara raises as a difficulty and Rav Pappa accepts (P4).
+
+15b (13 reviewer S3 findings ruled; none rejected, all S3):
+- d1 F10 and F12, c2 F10, c3 F10 and c4 F12: finalRuling on analytical topics (P3).
+- d1 F14 and F15: source link names the neighbouring segment on a shared line (P2).
+- d2 F13: link names the catchword segment l30 for a claim resting on lines 26-30 (P2).
+- d1 F16: catchword segment placed at startVilnaLine 30 instead of 31. Owner layer, marked ownerLayer true. v2 and later put it at l31.
+- c1 F11: shown English gives "slaughtered to the north" as the reason, against Rashi's ramp account. Sefaria's English, ownerLayer true, kept at the reviewer's S3 because the page cannot settle it.
+- c3 F11: "first corner with a base" is a gloss of Rashi, and the next sentence names Rashi (P5).
+- c3 F12: the Tamid identification is Rashi's, not credited in the oneLine.
+- c4 F11: "both describe four chambers of the Beit HaMoked" is loose, though Rashi 56-59 partly supports it.
+- No S1 or S2 on 15b, so there are no stillOnFinalPage flags.
+
+mc1-15a-i4: 11 rulings: CONFIRMED S1 0, CONFIRMED S2 2, CONFIRMED S3 9, REJECTED 0, SPILLOVER 0, PLANTED 0
+mc1-15b-i4: 13 rulings: CONFIRMED S1 0, CONFIRMED S2 0, CONFIRMED S3 13, REJECTED 0, SPILLOVER 0, PLANTED 0

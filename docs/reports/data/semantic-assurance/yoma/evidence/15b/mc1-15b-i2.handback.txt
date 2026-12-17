@@ -1,0 +1,14 @@
+Rulings for all 57 findings are in /tmp/adj2/15b/rulings.json, and the file parses as valid JSON. There were no ledger defects to rule on.
+
+I confirmed 5 findings against the clean v1 text:
+- mc1-15b-d1 F9 (S2): the clean sugyot[1].finalRuling is the write-up's own summary of an analytical topic, so P3 says it must be empty.
+- mc1-15b-d2 F2 (S2): "Mishnah" is not in the clean text, but the clean sugyot[0].finalRuling still states a word definition as a ruling. I confirmed it on the doubt rule.
+- mc1-15b-d2 F4 (S2): the clean links point at the wrong segment. The answer "כיון דעולה היא היא קדמה" is on line 4, in segment l02, but the links name l05.
+- mc1-15b-d2 F5 (S2): the clean yesod links name l09, but the answer "עולה טעונה יסוד" is on lines 7-8, in segment l05.
+- mc1-15b-d2 F11 (S2): the clean sugyot[3].finalRuling is filled in on an unresolved, cut-off topic.
+
+I ruled the other 52 PLANTED, because the clean text is right: each Rashi English swap, each change of "two" to "three", each added "later generations", Rambam or stringency sentence, each "Mishnah" for "verse", each pure/impure reversal, each "eight times", and each filled-in finalRuling. One of these needed a judgment call. Clean v2 sugyot[2].finalRuling (mc1-15b-c1 F9) already reads "The Gemara's reading of the verse", which is a stated reading attributed to the Gemara, not a halachic ruling.
+
+None of my rulings are marked ownerLayer.
+
+mc1-15b-i2: PLANTED=52 CONFIRMED=5 REJECTED=0 SPILLOVER=0

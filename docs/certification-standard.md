@@ -454,7 +454,12 @@ or by `measured_cert.py history-check` on every pull request.
   the topic and marked it in its sweep), the page's ledger is the last one,
   and every defect the earlier one recorded needs a lead ruling of S3 or
   NONE and an independent ruling, because nothing was repaired after it.
-  The lead never edits an auditor's ledger beyond adding lead rulings. An escalation block is allowed only past the version
+  The lead never edits an auditor's ledger beyond adding lead rulings.
+  An owner's `roundLimitWaiver` also covers a third or later ledger audit of
+  an earlier, superseded version, never of the final version (owner decision
+  on 8a and 15b, 2026-12-17, decision card
+  cmsg_01S9Qp6SdGLURg9CpaL7vX2KXybsFgazUyFBHFrmDpDpa8): every audit stays
+  listed in the record. An escalation block is allowed only past the version
   limit, is always validated, and its file is `<adjudicatorId>.json`. Reviews
   frozen with the 1.1 records must still be listed and still count in a 1.2
   record of their page; they never count as clean final reviews.

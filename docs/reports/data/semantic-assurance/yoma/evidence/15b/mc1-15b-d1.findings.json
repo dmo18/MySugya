@@ -1,0 +1,333 @@
+{
+ "reviewId": "mc1-15b-d1",
+ "daf": "15b",
+ "pageReading": "L1-2: continuation of Rabba bar Sheila from 15a: tohoro shel mizbeach is the body (top) of the altar, from 'u-che-etzem ha-shamayim la-tohar' (Rashi 1-3: the spot cleared of morning incense ash, uncovered). L2-5: Gemara asks why R. Shimon Ish HaMitzpa has olah-style placements before chatat-style; answer (L4-5): the tamid is an olah so it comes first. L5-9: why northeast and southwest rather than southeast and northwest? amri (L7-9): olah requires a yesod and the southeast corner has none (Rashi 4-19, Middot 3:1, Binyamin's portion). L9-14: why northeast before southwest? since all turns are to the right toward the east (Rami bar Yechezkel, 58b), he meets that corner first (Rashi 34-45: up the ramp from the south, turning right he meets southeast first, cannot place there, goes on to northeast). L14-19: how do we know the verse means olah gets chatat procedure, maybe New Moon chatat gets olah procedure? No: 'al olat ha-tamid ye'aseh ve-nisko' = cast the chatat matter onto the olah. L19-25: tenan hatam (Tamid): the memuneh sends for a lamb from the Chamber of Lambs, which was in the northwest corner; four chambers there (lambs, seals, Beit HaMoked, showbread). L26-30: ve-raminhu, Middot: four chambers of the Beit HaMoked, two in sacred, two in non-sacred ground, pispasin dividing; the southwest was the chamber of sacrificial lambs. Contradiction (northwest vs southwest) open at foot of page; L31 catchword 'deromit'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure / impure)",
+   "quote": "the impure gold visible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח דכתיב וכעצם השמים"
+   },
+   "problem": "The top of the altar is called tohoro from 'like the very sky for purity'; every other field and the shown English say the pure gold is visible. 'Impure' reverses it.",
+   "fix": "showing the incense ashes cleared away and the pure gold visible."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "התמיד יעשה ונסכו מאי קאמר רחמנא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the page only derives from the verse which offering takes the other's procedure.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Which offering does the Mishnah prove receives the other offering's blood procedure?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לא ס\"ד דכתיב על עולת"
+   },
+   "problem": "The proof is the Gemara's, from the verse in Numbers ('dichtiv al olat ha-tamid'); no Mishnah is cited in this topic.",
+   "fix": "Which offering does the verse show receives the other offering's blood procedure?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority / ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דחטאת שדי אעולה"
+   },
+   "problem": "The Rambam is not on the page; the page states only the Gemara's reading of the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Same Temple, three floor plans",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות היו לבית המוקד"
+   },
+   "problem": "The topic sets two sources against each other: the Tamid mishna (tenan hatam, line 19, northwest) and the Middot mishna (ve-raminhu, line 26, southwest). Many fields say three descriptions / three corners / three tractates / three mishnayot, which the page contradicts (the topic's own note and quiz say two).",
+   "fix": "Replace 'three' with 'two' throughout (two floor plans, two descriptions, two corners, two tractates, the two mishnayot)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "Setting the two sources against each other is the Gemara's move (ve-raminhu); the step's own text says 'The Gemara points out'. A Mishna does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "Rabba bar Sheila establishes from the verse that tohoro means the altar's bare top surface.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "problem": "The topic is a word-meaning explanation, not a halachic ruling; under P3 finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when unresolved",
+   "quote": "is raised here but is not resolved within this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "The topic's resolution/takeaway say the contradiction is open on this amud; P3 requires finalRuling to be empty. (It also repeats the 'three mishnayot' error of F5.)",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "doubt": true,
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The three specific follow-up questions about R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דעולה היא היא קדמה"
+   },
+   "problem": "This is a summary of the Gemara's analysis, not a ruling stated as such by a source; P3 asks for an empty finalRuling on a purely analytical topic.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P3 bottom line (analytical derivation)",
+   "quote": "The tamid-olah receives the chatat-style blood application, not the reverse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מידי דחטאת שדי אעולה"
+   },
+   "problem": "The Gemara does state this reading of the verse, but it is an interpretive derivation not named as any source's ruling; P3 prefers empty for analytical topics.",
+   "fix": "Leave empty, or name it as the Gemara's reading of the verse."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "in the chamber of the lambs.' 'But was it not'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הקטורת שנשרף עליו בבקר"
+   },
+   "problem": "Entry 2 (about clearing the morning incense ash from the altar top) carries the English of entry 55 (chamber of the lambs, ve-halo, be-miktzoa), and entry 55 carries entry 2's English. Each says something its Hebrew does not.",
+   "fix": "rashi[2].en: 'the ash of the incense that was burned on it in the morning, sweeping it aside, and he sprinkles on the spot'; rashi[55].en: 'in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Catchword: 'Which had been profaned'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הגילוי כדכתיב וכעצם השמים"
+   },
+   "problem": "Entry 3 (the uncovered spot, verse 'like the very sky for purity', 'olah requires') is labelled as the catchword ששיקצום, and the catchword entry 66 carries entry 3's English.",
+   "fix": "rashi[3].en: 'that has been uncovered, as it is written, and like the essence of the heavens for purity (latohar) - like letaher. A burnt-offering requires'; rashi[66].en: the catchword note for 'which had been profaned'."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "done via the ramp, since he stands on the floor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "עולה בכבש דהא על הרצפה עומד"
+   },
+   "problem": "Entry 39 (blood placement is not done via the ramp, he stands on the floor) carries entry 45's English (entrance of the Sanctuary, turns right; 'perhaps a sin-offering' of the New Moon) and entry 45 carries entry 39's.",
+   "fix": "rashi[39].en: 'done via the ramp, since he stands on the floor'; rashi[45].en: 'of the Sanctuary, and turns right from there. Perhaps regarding a sin-offering - of the New Moon,'"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs",
+    "sugyot[1].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P2 source link on a shared line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כיון דעולה היא היא קדמה"
+   },
+   "problem": "The answer 'since it is an olah it comes first' is in segment yoma-015b-l02 (lines 4-5); the link names yoma-015b-l05, the segment that begins later on line 5.",
+   "fix": "lineId yoma-015b-l02 (vilnaLine 4), if the checker allows."
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs",
+    "sugyot[1].quizSeeds[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P2 source link on a shared line",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "עולה טעונה"
+   },
+   "problem": "The yesod answer (amri olah te'unah yesod, lines 7-9) is in segment yoma-015b-l05; the link names yoma-015b-l09, which begins later on line 9.",
+   "fix": "lineId yoma-015b-l05 (vilnaLine 7)."
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[yoma-015b-l30].layout"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P1 catchword (owner-only layer, flagged)",
+   "quote": "",
+   "problem": "The catchword segment is given startVilnaLine 30, but the lone catchword stands on Vilna line 31; line 30 holds the end of segment l26. Flagged for the owner.",
+   "fix": "startVilnaLine 31."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Whether 'pure gold' (s01 whats/coreMove, also in the shown English) rests on anything on the page; Rashi speaks only of the uncovered spot, no gold. Not raised as a finding since the shown Sefaria English carries it.",
+  "Rashi Hebrew text against a printed edition (outside the packet)."
+ ]
+}

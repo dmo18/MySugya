@@ -1,0 +1,25 @@
+I found 14 errors on Yoma 15b: 7 at S1, 6 at S2 and 1 at S3. The findings are in /tmp/rev/mc1-15b-c5/findings.json. The self-check (`python3 reviewer_selfcheck.py packet.json findings.json`) printed "OK: form checks pass".
+
+S1 findings:
+- F1 `sugyot[0].prerequisiteKnowledge[0]`: it says the mishna has him sprinkle on the tohoro "eight times". The 15a context lines say seven (שבע פעמים). The number is only in the 15a context lines, so the Hebrew quote cited is from this page's lines 1-2 (וכעצם השמים לטהר), not the words that hold the number.
+- F9 `rashi[1].en`: the English belongs to entry 35 ("to the right, he first encounters the southeastern corner"). The line itself reads אגופיה דמזבח. על גגו.
+- F10 `rashi[35].en`: the English belongs to entry 1 (the tohoro / roof gloss). The line itself reads לימין פוגע בקרן מזרחית דרומית.
+- F11 `rashi[19].en`: the English belongs to entry 56 ("northwestern ... large hall"). The line itself reads מדבחא (בראשית מט) לפיכך לא היה.
+- F12 `rashi[56].en`: the English belongs to entry 19. The line itself reads צפונית מערבית. של בית המוקד.
+- F13 `rashi[24].en`: the English belongs to entry 47 ("We learned there - in tractate Tamid"). The line itself reads אבל בזבחים שייך למיתנייה.
+- F14 `rashi[47].en`: the English belongs to entry 24. The line itself reads תנן התם. במסכת תמיד.
+
+S2 findings:
+- F2 `sugyot[0].finalRuling`: "The halacha follows this conclusion" is filled in on a topic that only explains a word (P3).
+- F3 `sugyot[0].glossary[0].en`: calls 'like the very sky for latohar' a Mishnah. It is a verse (דכתיב).
+- F4 `sugyot[1].learning.ahaMoment`: adds "the source of the general rule that a doubt is always treated stringently". Nothing on the page says this.
+- F5 `sugyot[2].display.hint`: calls 'upon the olat hatamid' a Mishnah. It is a verse (דכתיב על עולת התמיד).
+- F6 `sugyot[3].learning.takeaway.text`: adds "This became the accepted practice in later generations." The page says nothing about later practice.
+- F7 `sugyot[3].finalRuling`: "The halacha follows this conclusion" is filled in on a contradiction that is still open when the amud ends (P3).
+
+S3 finding (marked as a doubt):
+- F8 `sugyot[2].finalRuling`: the bottom line is filled in on a topic that only reads a verse. It is honestly labelled as the Gemara's reading, so I rated it S3.
+
+Not checked: the Sefaria English beside the Gemara is the owner's layer, so I read it but did not grade it. I did not grade the `conceptRefs` values. Rashi placement, the line ranges and the source links all match the Hebrew.
+
+Review mc1-15b-c5: S1 = 7, S2 = 6, S3 = 1.

@@ -1,0 +1,9 @@
+Ledger audit of Yoma 15b, review id mc1-15b-l2. Ledger file: /tmp/rev/mc1-15b-l2/ledger.json. I did not write any leadRuling.
+
+1. Entries filled: 176 across the 4 topics (s01 to s04). Metadata entries carry a specific note, and each topic has its dafEndState and the 16-category staleContentSweep filled. s01 to s03 are COMPLETE. s04 is MID_SENTENCE, because the cited second source is cut off after naming only the southwest chamber and the last line is the catchword.
+2. Claims quoted: 411. Every quote is Hebrew copied from the cited Vilna line (g), the Rashi entry (r) or the previous amud (p). s01 declares a continuity block for 15a lines 45 to 47. Only the s01 speaker and prerequisiteKnowledge fields rest on 15a.
+3. Defects recorded: S1=0, S2=0, S3=3. All three are in s01, on dafLevel.summary, display.oneLine and display.whats. Each says the answer was "begun on 15a", which only the previous amud shows. The checker accepts previous-amud quotes only in background fields, so I quoted this page's first line instead and recorded the gap. The dafLevel.summary entry is shared by all four topics, so the checker repeats that one defect for s02 to s04. I made no other record against the page. I read the "R. Shimon Ish HaMitzpah" and "Middot" mentions as hedged pointers to the English shown on screen. I quoted only the Hebrew the page does support and worded those claims as such.
+4. Checker result: ledger-check reports FAIL. The only problems left are the 3 recorded S3 defects. Each needs a repair or a lead ruling of S3 or NONE with its reason. All quote-location, range, continuity and stock-answer problems are fixed.
+5. I found nothing that would be S1 or S2 (nothing false, misleading or beyond the page). The Rashi helper-English entries were read for placement only, not rated.
+
+mc1-15b-l2: defects S1=0 S2=0 S3=3

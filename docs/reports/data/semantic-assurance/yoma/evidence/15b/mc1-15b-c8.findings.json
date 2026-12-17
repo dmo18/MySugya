@@ -1,0 +1,119 @@
+{
+ "reviewId": "mc1-15b-c8",
+ "daf": "15b",
+ "pageReading": "L1-2: end of Rabba bar Sheila's answer begun on 15a: tohoro is on the body of the altar itself (verse 'like the very sky for purity'). L2-14: three questions on R. Shimon Ish HaMitzpah's order of blood placing: why olah-style first (L2-5, since it is an olah it comes first); why northeast then southwest, not southeast/northwest (L5-9, an olah needs a base, southeast had none); why northeast before southwest (L9-14, since all turns are to the right, 'that one he meets first'). L14-19: how do we know it is the olah that takes the chatat's procedure and not the (New Moon) chatat that takes the olah's? No: 'upon the olat hatamid', i.e. cast a matter of the chatat upon the olah. L19-31: 'we learned there' (Tamid): the appointee says bring a lamb from the Chamber of the Lambs, in the northwest corner, four chambers there; the Gemara raises a contradiction (Middot): four chambers of the Beit HaMoked, two in sacred and two in non-sacred ground, the southwest one was the Chamber of the Sacrificial Lambs; L31 is the catchword. Left open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": ["sugyot[3].argumentFlow[1].text", "sugyot[3].display.whats"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in sacred ground and three in non-sacred ground",
+   "hebrew": {"src": "g", "lines": [27, 28], "quote": "שתים בקודש ושתים בחול"},
+   "problem": "The source says two chambers in sacred ground and two in non-sacred ground, not three and three (which would also exceed four chambers).",
+   "fix": "two in sacred ground and two in non-sacred ground"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": ["sugyot[3].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion: The two sources give different corners",
+   "hebrew": {"src": "g", "lines": [26, 27], "quote": "ורמינהו ארבע לשכות"},
+   "problem": "The topic is an unresolved contradiction cut off at the end of the amud, so finalRuling must be empty; it also claims a halacha follows, which nothing on the page says.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": ["sugyot[3].display.hint", "sugyot[3].learning.learningBlocker", "sugyot[3].learning.takeaway.text"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sources",
+   "hebrew": {"src": "g", "lines": [26, 27], "quote": "ורמינהו ארבע לשכות"},
+   "problem": "The topic sets two sources against each other (the Tamid mishna and the one raised against it), not three. Hint says 'each of the three sources', learningBlocker 'three locations', takeaway 'The three sources'; finalRuling and the rest say two.",
+   "fix": "two sources / two locations"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.whats", "sugyot[1].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "S2 beyond the page (rule: nothing beyond the page)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {"src": "g", "lines": [12, 13], "quote": "כל פינות שאתה פונה"},
+   "problem": "Nothing on the page or in Rashi says this order became accepted practice in later generations.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[2].visualizableElements[0].item"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah 'upon the olat hatamid'",
+   "hebrew": {"src": "g", "lines": [17, 18], "quote": "דכתיב על עולת התמיד"},
+   "problem": "'Upon the olat hatamid' is a verse (dikhtiv), not a Mishnah.",
+   "fix": "the verse 'upon the olat hatamid'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[0].prerequisiteKnowledge[0]"],
+   "severity": "S1",
+   "rule": "S1 wrong number; prerequisite contradicts previous amud context",
+   "quote": "on the tohoro of the altar eight times",
+   "hebrew": {"src": "g", "lines": [1, 2], "quote": "אגופיה דמזבח דכתיב"},
+   "problem": "The 15a mishna quoted (last lines of 15a: 'הזה ממנו על טהרו של מזבח שבע פעמים') says seven times, not eight. (Hebrew quote cited is the nearest 15b line; the seven-times words stand on 15a line 44-45.)",
+   "fix": "seven times"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": ["rashi[12].en", "rashi[24].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "but in Zevachim it applies, to teach it, since it deals",
+   "hebrew": {"src": "r", "lines": [12], "quote": "אחת כשהצפון כלה למזרח"},
+   "problem": "The English of entries 12 and 24 is exchanged: 12 (Hebrew about the north ending toward the east and the south) shows 'but in Zevachim it applies...', and 24 (Hebrew 'אבל בזבחים שייך') shows 'at the point the north side ended toward the east, and on the south'.",
+   "fix": "swap the two English lines"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": ["rashi[19].en", "rashi[35].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "to the right, he first encounters the southeastern corner",
+   "hebrew": {"src": "r", "lines": [19], "quote": "מדבחא בראשית מט"},
+   "problem": "English of entries 19 and 35 is exchanged: 19 (Hebrew 'מדבחא (בראשית מט) לפיכך לא היה') shows 'to the right, he first encounters the southeastern corner', and 35 (Hebrew 'לימין פוגע בקרן מזרחית דרומית') shows 'the altar' (Genesis 49) - therefore there was no'.",
+   "fix": "swap the two English lines"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": ["rashi[39].en", "rashi[42].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "done via the ramp, since he stands on the floor",
+   "hebrew": {"src": "r", "lines": [42], "quote": "אפילו הכי כיון שבחטאת"},
+   "problem": "English of entries 39 and 42 is exchanged: 42 (Hebrew 'אפילו הכי כיון שבחטאת שניתנה...') shows 'done via the ramp, since he stands on the floor', and 39 (Hebrew 'עולה בכבש דהא על הרצפה עומד') shows 'nevertheless, since for a sin-offering...'.",
+   "fix": "swap the two English lines"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[2].finalRuling"],
+   "severity": "S3",
+   "rule": "P3/P4 loose fit",
+   "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+   "problem": "A derivation, not a halachic ruling; finalRuling is meant for a stated ruling. Logged only.",
+   "fix": "leave empty or accept as logged",
+   "doubt": true
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 130, "rashiLinesChecked": 66, "segmentsChecked": 7},
+ "notChecked": ["Segment layout and Sefaria English differences are owner-only layers; nothing wrong seen.", "Hebrew letters of the packet were not compared with an external print."]
+}

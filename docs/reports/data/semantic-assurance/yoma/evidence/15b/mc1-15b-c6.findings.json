@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-15b-c6",
+ "daf": "15b",
+ "pageReading": "15b l1: end of Rabba bar Shila's answer begun on 15a, tohoro = the altar itself (verse latohar), Rashi: its top. l2-4: why olah-style first (olah precedes). l5-8: why NE/SW not SE/NW (olah needs a yesod; SE had none). l9-14: why NE before SW (all turns to the right toward east, first he meets). l14-19: how do we know olah takes chatat procedure and not reverse; verse 'al olat hatamid' - cast a matter of chatat on olah. l19-25: Tamid mishna, Chamber of the Lambs in NW corner with four chambers. l26-31: raised contradiction from Middot: four chambers of Beit HaMoked, two sacred two non-sacred, SW was the lambs chamber; amud ends at catchword on l31, unresolved.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "the Mishnah 'like the very sky for latohar'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דכתיב וכעצם השמים"
+   },
+   "problem": "The phrase is a verse (דכתיב), not a Mishnah.",
+   "fix": "supports the word with the verse 'like the very sky for latohar'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "sentence about later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "אלא דרך ימין למזרח"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דכתיב וכעצם השמים"
+   },
+   "problem": "finalRuling states a halachic bottom line the lines do not give; these topics are analytical.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to Gemara)",
+   "quote": "The Gemara states it as the altar's top",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "problem": "The Gemara says only 'the body of the altar itself'; the top and incense is Rashi's explanation.",
+   "fix": "Rashi explains it as the altar's top"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three in sacred ground and three in non-sacred ground",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "שתים בקודש"
+   },
+   "problem": "The Hebrew says two in sacred ground and two in non-sacred (שתים בקודש ושתים בחול).",
+   "fix": "two in sacred ground and two in non-sacred ground"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "Only two sources are set against each other (the Tamid mishna and the one raised against it).",
+   "fix": "two sources"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong number, same error",
+   "quote": "the three locations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "Two locations (northwest, southwest), not three.",
+   "fix": "the two locations",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "Catchword: 'Which they had defiled' - printed at the foot of the page to show how the next amud begins; it is not a comment of its own.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אמה אחת כשהמערב כלה"
+   },
+   "problem": "Entry 13 is Rashi text about the base (one cubit where the west ends toward the south), not a catchword; English is exchanged with entry 66.",
+   "fix": "one cubit at the point the west side ended toward the south -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "one cubit at the point the west side ended toward the south -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     66
+    ],
+    "quote": "אמה אחת כשהמערב כלה"
+   },
+   "problem": "Entry 66 is the catchword ששיקצום; its English is entry 13's translation.",
+   "fix": "Catchword: 'Which they had defiled' - printed at the foot of the page; it is not a comment of its own."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "great bonfires, to warm the priests who walked barefoot on the pavement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ושל כל דרום בחלקו של בנימין"
+   },
+   "problem": "Hebrew says the whole south is in Binyamin's portion; English is entry 57's.",
+   "fix": "and along the whole south in Binyamin's portion,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "and along the whole south in Binyamin's portion,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "בו מדורות גדולות להתחמם"
+   },
+   "problem": "Hebrew speaks of great bonfires to warm the priests; English is entry 17's.",
+   "fix": "great bonfires, to warm the priests who walked barefoot on the pavement"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "in the chamber of the lambs.' 'But was it not' - like saying 'but it was in such-and-such a place.' 'At the corner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בההוא פגע. כשעלה בכבש"
+   },
+   "problem": "Entry 34 is 'בההוא פגע - when he goes up the ramp and turns'; English belongs to entry 55 (והלא).",
+   "fix": "'At the corner' he encountered - when he goes up the ramp and turns"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "he encountered' - when he goes up the ramp and turns",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "והלא. כמו והרי היא"
+   },
+   "problem": "Entry 55 explains 'והלא' and the northwest corner; English belongs to entry 34.",
+   "fix": "'But was it not' - like saying 'but it is in such-and-such a place.' 'In the corner"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מידי דחטאת שדי אעולה"
+   },
+   "problem": "An analytical derivation filled in as a bottom line; loosely named as the Gemara's reading.",
+   "fix": "leave empty",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Hebrew letters against print",
+  "Rashi 17/57/34/55 link placement only roughly"
+ ]
+}
