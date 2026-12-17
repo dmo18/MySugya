@@ -607,7 +607,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-087b-s03",
   "yoma-088a-s01",
   "yoma-088a-s02",
-  "yoma-17b-s02",
   "yoma-18a-s01",
   "yoma-18a-s02",
   "yoma-18a-s03",
@@ -40885,7 +40884,7 @@ const DAF_CONTENT = {
   "17b": {
     canonicalRef: "Yoma 17b",
     daf: "17b",
-    summary: "The page has two parts. First, it confirms that the Chamber of the Lambs was in the southwest, resolving the contradiction concerning the location of the chamber where the shewbread was prepared. The objection that all turns must be to the right is answered: that rule applies during Temple service, not to a mere reckoning. Second, the High Priest may choose first which offering to sacrifice and which portion to eat. A baraita says he takes one of the two Shavuot loaves and four or five shewbread loaves; Rabbi Yehuda HaNasi says he always takes five. Abaye resolves the baraita's apparent inconsistency by explaining that the Rabbis concede that it is inappropriate to give the High Priest a piece of a loaf.",
+    summary: "The page has two parts. First, the Gemara concludes that the Chamber of the Lambs was in the southwest: only then does the answer to the contradiction between the two sources on the shewbread chamber work, while if it was in the northwest there is in the end no answer for the shewbread. The objection from the Master's rule that all turns are only to the right is answered: that rule applies in the service, and here it is only a reckoning. Second, on the Mishnah's words that the High Priest sacrifices a portion first and takes a portion first, a baraita explains that he says 'this burnt-offering I sacrifice' or 'this sin-offering I eat', and that he takes one loaf of the two loaves and four or five of the shewbread; Rabbi says he always takes five, half to Aaron and half to his sons. The Gemara asks whether the baraita is split, its first and last clauses following Rabbi and its middle clause the Rabbis. Abaye answers that the first and middle clauses are the Rabbis, who concede that it is not fitting to give the High Priest a piece of a loaf.",
     sugyot: [
       {
         id: "yoma-17b-s01",
@@ -40899,22 +40898,22 @@ const DAF_CONTENT = {
           endVilnaLine: 8
         },
         display: {
-          title: "Operational rule, not descriptive rule: why 'turn right' does not govern the chamber's corner",
-          whats: "Confirmation that the Chamber of the Lambs was in the southwest. A brief objection based on the rule that all turns must be to the right is answered: that rule applies during Temple service, while here the leftward description is only a reckoning and no priest actually followed that route.",
+          title: "Chamber of the Lambs in the southwest; 'turn only right' is for the service, not a reckoning",
+          whats: "The Gemara concludes that the Chamber of the Lambs was in the southwest, since only then does the answer about the shewbread chamber work. It then objects from the Master's rule that all turns are only to the right, and answers that the rule applies in the service, while counting the chambers here is only a reckoning.",
           hint: "Why does the rule that all turns must be to the right not prevent a tanna from describing the chambers via the left?"
         },
         learning: {
-          learnerQuestion: "If priests are required to always turn right during service, shouldn't that same rule dictate the order in which the Talmud lists Temple chambers?",
+          learnerQuestion: "If every turn in the Temple must be to the right, how may a tanna count the chambers by way of the left?",
           coreTension: "How can one tanna envision the chambers via the left when the rule requires all turns to be made only to the right?",
-          coreMove: "The Gemara distinguishes two different things 'turning right' could mean: an operational halakha governing how a kohen physically moves during the Temple service, versus a literary convention for how a tanna sequences chamber locations in a description. Since kol piyot only governs the former, it cannot be imported to constrain or contradict the latter.",
-          resolution: "The SW corner placement stands confirmed; kol piyot does not apply to descriptive chamber-counting, only to actual priestly movement during service.",
+          coreMove: "First the Gemara closes the location question: if the Chamber of the Lambs was in the southwest, the answer to the shewbread contradiction works; if in the northwest, there is in the end no answer, so it was in the southwest. Then it limits the Master's rule: 'all turns that you turn are only to the right' applies in the service (בעבודה), while here it is a mere reckoning (חושבנא בעלמא), so counting by way of the left breaks no rule.",
+          resolution: "The southwest location stands. The rule that all turns are only to the right applies in the service, not to a mere reckoning of the chambers.",
           takeaway: {
             type: "logical_principle",
-            text: "A rule governing how an action is physically performed does not automatically govern how that same domain is described or counted in a text - operational halakha and literary convention are different categories."
+            text: "The Gemara limits the rule 'all turns that you turn are only to the right' to the service; counting the chambers by way of the left is only a reckoning, so the rule does not apply to it."
           },
-          ahaMoment: "Context matters: the 'always right' rule is operational (what priests do during service), not descriptive (how a tanna counts rooms). Applying it to room-listing order is a category error.",
-          learningBlocker: "Learners who just met kol piyot as a Temple-service halakha try to apply it everywhere a right turn appears, including chamber-listing order - but a rule about how kohanim walk during the rite says nothing about how a tanna sequences a written description.",
-          memoryAnchor: "SW corner confirmed. 'Always right' binds kohanim during actual service; it says nothing about the order a tanna lists rooms in a description."
+          ahaMoment: "The objection mixes two things: the rule binds what is done in the service, while the tanna's count of the chambers is only a reckoning.",
+          learningBlocker: "Learners who know the rule that all turns are to the right may apply it to any listing of the chambers, but the Gemara says it applies in the service and not to a mere reckoning.",
+          memoryAnchor: "Southwest confirmed. 'Only to the right' binds the service; a reckoning may count by way of the left."
         },
         lines: [
           { id: "yoma-017b-l01", kind: "gemara", he: "אִי אָמְרַתְּ בִּשְׁלָמָא בְּמַעֲרָבִית דְּרוֹמִית הֲוַאי,\nהַיְינוּ דִּמְתָרֵץ לֶחֶם הַפָּנִים אַלֶּחֶם הַפָּנִים.\nאֶלָּא אִי אָמְרַתְּ צְפוֹנִית מַעֲרָבִית הֲוַאי, סוֹף\nסוֹף מַאי תֵּירוּצָא דְּלֶחֶם הַפָּנִים! אֶלָּא לָאו\nשְׁמַע מִינַּהּ, בְּמַעֲרָבִית דְּרוֹמִית הֲוַאי. שְׁמַע\nמִינַּהּ.",
@@ -40927,46 +40926,52 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "verdict",
-            label: "SW corner confirmed for Chamber of the Lambs",
+            type: "conclusion",
+            label: "The Chamber of the Lambs was in the southwest",
             speaker: "Gemara",
-            text: "Final determination: the Chamber of the Lambs was in the southwest corner. If it were in the northwest, the Chamber of the Seals would interpose between it and the shewbread chamber, so Rav Huna's resolution would fail.",
+            text: "If the Chamber of the Lambs was in the southwest, that is how the contradiction between the two sources on the shewbread chamber is answered; if it was in the northwest, in the end what is the answer for the shewbread? So the Gemara concludes it was in the southwest.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l01",
                 vilnaLine: 1,
-                note: "Final verdict on chamber location"
+                note: "If in the southwest, the shewbread contradiction is answered"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-017b-l01",
+                vilnaLine: 5,
+                note: "Conclusion: it was in the southwest"
               }
             ]
           },
           {
             id: "step-02",
             type: "objection",
-            label: "Objection: How may the chambers be described via the left?",
+            label: "Objection: all turns must be to the right",
             speaker: "Gemara",
-            text: "The Gemara objects that all turns should be made only to the right, whereas one tanna's reckoning describes the chambers via the left.",
+            text: "The Gemara objects from what the Master said: all turns that you turn should be only by way of the right, to the east. How then may the chambers be counted by way of the left?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l06",
                 vilnaLine: 6,
-                note: "Objection from the rightward-turn rule"
+                note: "The Master's rule on turning right"
               }
             ]
           },
           {
             id: "step-03",
             type: "resolution",
-            label: "Response: 'always right' applies to service movement, not counting",
+            label: "Answer: the rule is for the service, this is a reckoning",
             speaker: "Gemara",
-            text: "The rule that priests always turn right applies when they are performing Temple service - walking around during rituals. It does not apply when scholars are theoretically listing or counting chamber locations.",
+            text: "That rule applies in the service; here it is only a reckoning of the chambers, so it does not apply.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l06",
-                vilnaLine: 6,
-                note: "Limitation of the rightward-turn rule to service context"
+                vilnaLine: 7,
+                note: "The rule applies in the service; here it is a mere reckoning"
               }
             ]
           }
@@ -40982,8 +40987,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The 'all turns to the right' rule constrains how the Talmud describes or lists Temple chambers.",
-            correction: "It only constrains actual priestly movement during service; chamber-listing order in a tanna's description is a separate, unrelated convention."
+            misconception: "The rule that all turns are to the right also binds how a tanna counts the Temple chambers.",
+            correction: "The Gemara says the rule applies in the service; counting the chambers is only a reckoning, so it may go by way of the left."
           }
         ],
         relatedSugyot: [
@@ -41000,20 +41005,20 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Why may a tanna enumerate the chambers leftward despite the rule that all turns must be to the right?",
-            answer: "Kol piyot is an operational halakha governing how kohanim physically move during Temple service; it does not govern the order in which a tanna lists or describes chamber locations in a text."
+            question: "Why may a tanna count the chambers by way of the left despite the rule that all turns must be to the right?",
+            answer: "The Gemara answers that the rule applies in the service, while counting the chambers is only a reckoning (חושבנא בעלמא)."
           },
           {
-            question: "What two different things could 'turning right' mean in this sugya, and which one does kol piyot actually regulate?",
-            answer: "It could mean a kohen's physical movement during service, or the literary order in which a tanna lists chambers. Kol piyot regulates only the first; chamber lists follow each tanna's own descriptive convention."
+            question: "Why does the Gemara conclude that the Chamber of the Lambs was in the southwest?",
+            answer: "Only if it was in the southwest does the answer to the contradiction about the shewbread chamber work; if it was in the northwest, in the end there is no answer for the shewbread."
           }
         ],
-        finalRuling: "Chamber of the Lambs = SW corner. 'All turns right' applies to service movement only.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
           "chamber-of-the-lambs",
-          "beit-hamoked",
+          "chamber-of-the-shewbread",
           "all-turns-right",
           "priestly-movement",
           "temple-layout",
@@ -41033,21 +41038,21 @@ const DAF_CONTENT = {
           startLineId: "yoma-017b-l09",
           endLineId: "yoma-017b-l25",
           startVilnaLine: 9,
-          endVilnaLine: 24
+          endVilnaLine: 25
         },
         display: {
-          title: "First portion, not a guaranteed half: the KG's Shewbread privilege",
-          whats: "Two topics. First: the High Priest may choose which offering to sacrifice and which sin-offering or guilt-offering to eat. Second: the baraita gives him one of the two Shavuot loaves and four or five Shewbread loaves. Rabbi Yehuda HaNasi says he always takes five, while the Rabbanan say he takes less than half.",
+          title: "The High Priest's first choice, and his share of the two loaves and the shewbread",
+          whats: "A baraita explains the Mishnah's words that the High Priest sacrifices a portion first and takes a portion first: he names the offering he will sacrifice or eat, takes one loaf of the two loaves and four or five of the shewbread, and Rabbi says he always takes five. The Gemara asks whether the baraita is split between Rabbi and the Rabbis; Abaye answers that its first and middle clauses are the Rabbis, who concede that a piece is not fitting for the High Priest.",
           hint: "How can the baraita say that the High Priest takes one of the two Shavuot loaves, yet only four or five of the twelve shewbread loaves?"
         },
         learning: {
           learnerQuestion: "If the High Priest's privilege is to take the first portion, why would he ever receive less than half the Shewbread loaves?",
-          coreTension: "The KG's privilege seems to entitle him to half of the loaves, yet the Rabbanan hold that his portion of the Shewbread is only four or five loaves, less than half.",
+          coreTension: "One loaf of the two loaves is half, which is Rabbi's view; four or five of the shewbread is not half, which is the Rabbis' view; and the last clause is Rabbi again. Is the baraita split, first and last clauses Rabbi and the middle clause the Rabbis?",
           coreMove: "The Gemara tests the baraita's clauses against the dispute. One of two Shavuot loaves appears to follow Rabbi Yehuda HaNasi's half-share rule; four or five Shewbread loaves appears to follow the Rabbanan, who give less than half; and the final clause explicitly gives Rabbi's ruling of five. Abaye instead assigns the first and middle clauses to the Rabbanan: although their share would be less than one Shavuot loaf, they concede that it is inappropriate to give the KG a piece, so he receives a whole loaf.",
           resolution: "The dispute remains between Rabbi Yehuda HaNasi, who says the KG always takes five, and the Rabbanan, who give him less than half. Abaye reads the first and middle clauses of the baraita as Rabbanan, with their concession that the KG receives a whole Shavuot loaf.",
           takeaway: {
             type: "legal_principle",
-            text: "A privilege to take 'the first portion' does not itself guarantee half of the total: the Rabbanan give the KG less than half of the Shewbread, while Rabbi Yehuda HaNasi says he always takes five."
+            text: "Even the Rabbis, who hold that the High Priest does not take half, give him a whole loaf of the two loaves, because it is not fitting to give the High Priest a piece."
           },
           ahaMoment: "Although the Rabbanan give the KG less than half, they concede that he takes one whole Shavuot loaf, since it is inappropriate to give the High Priest a piece of a loaf.",
           learningBlocker: "Learners may assume that 'takes the first portion' means the KG must receive half. The baraita instead records the Rabbanan's less-than-half position, while granting him one whole Shavuot loaf because giving him a piece would be inappropriate.",
@@ -41074,60 +41079,78 @@ const DAF_CONTENT = {
           {
             id: "step-01",
             type: "ruling",
-            label: "Mishna: KG sacrifices first and takes first",
-            speaker: "Mishna",
-            text: "The High Priest's privilege: he may choose first which burnt-offering or meal-offering to sacrifice and which sin-offering or guilt-offering to eat.",
+            label: "Mishnah: the High Priest sacrifices first and takes first",
+            speaker: "Mishnah (quoted by the Gemara)",
+            text: "The Gemara quotes the Mishnah: the High Priest sacrifices a portion first and takes a portion first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l09",
                 vilnaLine: 9,
-                note: "KG's first-portion right from mishna"
+                note: "Mishnah quoted"
               }
             ]
           },
           {
             id: "step-02",
             type: "elaboration",
-            label: "Shewbread loaf count varies: 4 or 5",
+            label: "Baraita: how he chooses first, and his loaves",
             speaker: "Baraita",
-            text: "The KG receives either four or five of the twelve Shewbread loaves.",
+            text: "How does he sacrifice first? He says: this burnt-offering I sacrifice, this meal-offering I sacrifice. How does he take first? He says: this sin-offering I eat, this guilt-offering I eat. And he takes one loaf of the two loaves, and four or five of the shewbread. Rabbi says: always five, as it says 'and it shall be for Aaron and his sons', half to Aaron and half to his sons.",
             sourceRefs: [
               {
                 sourceType: "gemara",
+                lineId: "yoma-017b-l09",
+                vilnaLine: 10,
+                note: "How he sacrifices first"
+              },
+              {
+                sourceType: "gemara",
                 lineId: "yoma-017b-l12",
-                vilnaLine: 12,
-                note: "4-or-5 Shewbread count"
+                vilnaLine: 14,
+                note: "One of the two loaves; four or five of the shewbread"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-017b-l12",
+                vilnaLine: 15,
+                note: "Rabbi: always five"
               }
             ]
           },
           {
             id: "step-03",
-            type: "dispute",
-            label: "Rabbi Yehuda HaNasi vs Rabbanan on KG's loaf portion",
-            speaker: "Rabbi Yehuda HaNasi / Rabbanan",
-            text: "Rabbi Yehuda HaNasi: the KG always takes five of the twelve Shewbread loaves, based on “for Aaron and his sons,” which gives half to Aaron and half to his sons. Rabbanan: the KG takes less than half, namely four or five loaves.",
+            type: "question",
+            label: "Is the baraita split between Rabbi and the Rabbis?",
+            speaker: "Gemara",
+            text: "The baraita is itself difficult: one loaf of the two loaves is Rabbi, who says he takes half; four or five of the shewbread is the Rabbis, who say he does not take half; and the last clause is Rabbi, always five. Are the first and last clauses Rabbi and the middle clause the Rabbis?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l17",
                 vilnaLine: 17,
-                note: "Dispute about KG's exact portion"
+                note: "This itself is difficult"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-017b-l17",
+                vilnaLine: 22,
+                note: "First and last Rabbi, middle the Rabbis?"
               }
             ]
           },
           {
             id: "step-04",
-            type: "elaboration",
-            label: "How are the two Shavuot loaves handled?",
-            speaker: "Gemara",
-            text: "The baraita says the KG takes one of the two Shavuot loaves, four or five of the Shewbread loaves, while Rabbi Yehuda HaNasi says he always takes five. The Gemara asks whether its first and last clauses follow Rabbi while its middle clause follows the Rabbanan.",
+            type: "resolution",
+            label: "Abaye: first and middle clauses are the Rabbis",
+            speaker: "Abaye",
+            text: "Abaye says: the first and middle clauses are the Rabbis, and the Rabbis concede about a piece, since it is not fitting to give it to the High Priest; so he takes a whole loaf of the two loaves.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-017b-l23",
                 vilnaLine: 23,
-                note: "Shavuot loaves in distribution"
+                note: "Abaye's answer"
               }
             ]
           }
@@ -41144,8 +41167,8 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The KG receives exactly half of the twelve Shewbread loaves.",
-            correction: "Per the Rabbanan, the KG takes less than half of the Shewbread—four or five loaves. They nevertheless give him one whole Shavuot loaf because it is inappropriate to give the High Priest a piece."
+            misconception: "Because the baraita gives the High Priest one of the two loaves, a half, the whole baraita must follow Rabbi.",
+            correction: "Abaye reads the first and middle clauses as the Rabbis, who say he does not take half but concede that a piece is not fitting for the High Priest, so he takes a whole loaf."
           }
         ],
         relatedSugyot: [
@@ -41171,20 +41194,20 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "What is the dispute between Rabbi Yehuda HaNasi and the Rabbanan about the KG's Shewbread portion?",
-            answer: "Rabbi Yehuda HaNasi holds that the KG always takes five of the twelve Shewbread loaves. The Rabbanan hold that he takes four or five loaves."
+            answer: "Rabbi holds that the High Priest always takes five of the shewbread, deriving half to Aaron and half to his sons from the verse. The Rabbis hold that he does not take half; the baraita's middle clause gives four or five."
           },
           {
             question: "How does Abaye resolve the apparent inconsistency within the baraita's own wording about the KG's portion?",
             answer: "He reads the baraita's opening and middle clauses as following the Rabbanan. They concede that the KG takes one whole Shavuot loaf because it is inappropriate to give him a piece; the closing clause follows Rabbi Yehuda HaNasi."
           }
         ],
-        finalRuling: "Disputed: Rabbi Yehuda HaNasi says the KG always takes five Shewbread loaves, while the Rabbanan hold that he takes less than half. Abaye reads the first and middle clauses of the baraita as Rabbanan, who concede that the KG receives a whole Shavuot loaf because giving him a piece is inappropriate.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
           "kg-rights",
           "shewbread",
-          "r-yehuda",
+          "rabbi-yehuda-hanasi",
           "rabbanan",
           "abaye",
           "priestly-distribution",
@@ -41200,7 +41223,7 @@ const DAF_CONTENT = {
       {
         he: "חַלּוֹת",
         translit: "chalot",
-        en: "The two loaves offered on the festival of Shavuot, one of which the High Priest may take."
+        en: "Loaves. In 'one loaf of the two loaves' (משתי חלות) Rashi explains that these are the two loaves of Shavuot; the baraita says the High Priest takes one of them."
       }
     ],
     rashiLines: [
