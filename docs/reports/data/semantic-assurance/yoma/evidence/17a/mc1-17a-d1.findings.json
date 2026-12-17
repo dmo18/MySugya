@@ -1,0 +1,164 @@
+{
+  "reviewId": "mc1-17a-d1",
+  "daf": "17a",
+  "pageReading": "L1-2a: the Gemara closes the 16b discussion: rather, conclude that Middot is R. Eliezer ben Yaakov, and it concludes so (shema minah). L2b-5a: Rav Adda son of Rav Yitzchak: the chamber (of the lambs) was set off from the corner (aktzuyei maktzia); to one coming from the north it appears in the south, to one coming from the south it appears in the north. L5-7a: the Gemara: it is reasonable that it was (more) in the southwest; from where? from the fact that we raise a contradiction shewbread against shewbread (Tamid northeast vs Middot southeast). L7-8: and we resolve: Rav Huna son of Rav Yehoshua said: one Master counts by way of the right, the other by way of the left. L9: catchword 'ee' (17b begins 'ee amart bishlama'). Rashi 1-27a on the closing of the 16b sugya (R. Eliezer ben Yaakov, altar measurements, an alternate reading of the Rav Adda bar Ahava passage, with 'lo garsinan'); 27b-33 on Rav Adda bar Yitzchak and the southwest reasoning (the tanna of Tamid agrees, modi); 34-39 the assumed rightward count and the Tamid/Middot shewbread contradiction (four chambers listed: lambs NW, seals SW, hearth SE, shewbread NE); 40-44 Middot counts right as it explicitly says, Tamid may count left; 45 catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats", "sugyot[0].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker name, P8",
+      "quote": "Rav Adda bar Rav Huna bar Rav",
+      "hebrew": {"src": "g", "lines": [2], "quote": "רב אדא בריה דרב יצחק אמר"},
+      "problem": "The speaker of the west-wall explanation is Rav Adda son of Rav Yitzchak, not Rav Adda bar Rav Huna bar Rav.",
+      "fix": "Rav Adda bar Rav Yitzchak"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Adda bar R. Yitzchak",
+      "hebrew": {"src": "g", "lines": [1], "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב"},
+      "problem": "The conclusion that Middot is R. Eliezer ben Yaakov is the anonymous Gemara closing the 16b discussion; Rav Adda bar Rav Yitzchak only begins speaking on line 2 with a different explanation.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.resolution", "sugyot[0].argumentFlow[3].speaker", "sugyot[0].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker name, P8",
+      "quote": "R. Yitzchak Yehoshua",
+      "hebrew": {"src": "g", "lines": [7], "quote": "אמר רב הונא בריה דרב יהושע"},
+      "problem": "The resolution of the shewbread contradiction is said by Rav Huna son of Rav Yehoshua; no 'R. Yitzchak Yehoshua' exists on the page (step-04's own label correctly says Rav Huna).",
+      "fix": "Rav Huna bar Rav Yehoshua"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "Middot follows R. Eliezer ben Yaakov; Rav Adda's west-wall account is refined toward the southwest and supported by R. Yitzchak Yehoshua's right-versus-left counting resolution.",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "רבי אליעזר בן יעקב היא שמע מינה"},
+      "problem": "The topic is purely analytical (attribution of a mishna and the layout of chambers); there is no halachic ruling, so finalRuling must be empty. It also repeats the wrong name for Rav Huna bar Rav Yehoshua.",
+      "fix": "(empty)"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"},
+      "problem": "Nothing on the page speaks of later practice; the sentence adds a claim the page does not make.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"},
+      "problem": "The page says nothing about doubts or stringency; the sugya is about counting direction of chambers.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite, P7",
+      "quote": "the tanna of Tamid also disagrees to this",
+      "hebrew": {"src": "r", "lines": [32], "quote": "ומודי בה תנא דתמיד"},
+      "problem": "Modi means agrees: the tanna of Tamid agrees that the chamber was more toward the southwest, only he counts from south to north.",
+      "fix": "the tanna of Tamid also agrees to this"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en", "rashi[10].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged), P7",
+      "quote": "the whole altar stands to the south, and all of it is opposite",
+      "hebrew": {"src": "r", "lines": [3], "quote": "וכל חצי חלל הפתח מגולה ואי קשיא היכי"},
+      "problem": "The English of Rashi 3 and Rashi 10 are exchanged: line 3 speaks of the half of the entrance being exposed and opens 'if it is asked how', line 10 says the whole altar stands south and all of it opposite.",
+      "fix": "Rashi 3: 'the altar stands to the south, and the whole half of the entrance's open space is exposed. And if it should be asked: how'; Rashi 10: 'the whole altar stands to the south, and all of it is opposite'."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged), P7",
+      "quote": "explicitly, that he goes and counts from south to east, and from east to north, and from north to west",
+      "hebrew": {"src": "r", "lines": [6], "quote": "הכי מפרשי' הני עשרים וחמשה"},
+      "problem": "The English of Rashi 6 and Rashi 41 are exchanged: line 6 is 'this is how we must explain those twenty-five', line 41 is 'explicitly, that he goes and counts from south to east...'.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[9].en", "rashi[13].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged), P7",
+      "quote": "in dividing it into halves, and so you could increase",
+      "hebrew": {"src": "r", "lines": [9], "quote": "והכבש והמזבח ששים ושתים הרי"},
+      "problem": "The English of Rashi 9 and Rashi 13 are exchanged: line 9 is 'and the ramp and the altar sixty-two, so', line 13 is 'in dividing it into halves, and you may increase'.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en", "rashi[37].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged), P7",
+      "quote": "southwest, the chamber of the hearth in the southeast, the chamber of the showbread",
+      "hebrew": {"src": "r", "lines": [16], "quote": "באמצע עזרה כיצד תן עשרים ואחד"},
+      "problem": "The English of Rashi 16 and Rashi 37 are exchanged: line 16 is 'in the middle of the Courtyard - how? Allot twenty-one', line 37 lists the southwest, hearth chamber southeast and showbread chamber.",
+      "fix": "Swap the two English lines back."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[0].visualizableElements[1].item"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S1 wrong number (filed lower in doubt because the field may not be shown to learners)",
+      "quote": "The five chambers listed clockwise and counterclockwise",
+      "hebrew": {"src": "r", "lines": [36, 37], "quote": "לשכת הטלאים בצפונית מערבית לשכת החותמות במערבית דרומית לשכת בית המוקד בדרומית מזרחית לשכת לחם הפנים"},
+      "problem": "The chambers listed and counted around the corners on this page (Rashi 34 to 39) are four, one per corner, not five.",
+      "fix": "The four chambers listed clockwise and counterclockwise"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[26].en"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "P7 added wording that changes Rashi's textual remark",
+      "quote": "we do not read the phrase 'rather, must you not conclude from this that it is Rabbi Eliezer's view' as a fresh question",
+      "hebrew": {"src": "r", "lines": [26], "quote": "ולא גרסינן אלא לאו שמע מינה"},
+      "problem": "Lo garsinan is a text-reading remark: in Rashi's alternate explanation the words are not in the text at all. The unbracketed addition 'as a fresh question' makes it sound as if the words are kept and only reinterpreted.",
+      "fix": "And we do not have the reading 'rather, must you not conclude from this that it is Rabbi Eliezer's view'; rather its meaning is: conclude from"
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].text"],
+      "severity": "S3",
+      "rule": "S2 wrong layer, filed S3 (Rashi supplies the identification)",
+      "quote": "Middot explicitly counts the chambers by way of the right",
+      "problem": "The Gemara says only 'one Master counts right, one Master counts left'; that Middot is the rightward one and counts explicitly comes from Rashi 40 to 43. Minor attribution point.",
+      "fix": "As Rashi explains, Middot counts the chambers by way of the right"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 34, "rashiLinesChecked": 45, "segmentsChecked": 5},
+  "notChecked": ["Rashi 22 to 23 helper English is loose ('meaning that they dispute') but I could not show it wrong from the line alone.", "Segment l01 English has a doubled 'that that' (Sefaria owner layer, cosmetic)."]
+}

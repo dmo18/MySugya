@@ -1,0 +1,5 @@
+I ruled on all 24 findings (13 from mc1-17a-c5, 11 from mc1-17a-c6) against the clean packet-v4.json, and rulings.json is written in /tmp/adj4/17a/.
+
+Each finding describes text the clean page does not contain: the wrong speakers and names, "three" for "two", "disagrees" for "agrees", the added Rambam and later-practice sentences, the filled finalRuling, and the swapped Rashi English lines. In every case the clean field is correct against the Hebrew. I read the whole clean field each time and found no real error beside the planted change. I used REJECTED with severity S3 because the brief's PLANTED label is not one of the verdicts you listed, and each reason says the finding only describes the planted change. There are no ledger defects to rule on, so ledgerRulings is empty.
+
+mc1-17a-i4: CONFIRMED=0 REJECTED=24 SPILLOVER=0

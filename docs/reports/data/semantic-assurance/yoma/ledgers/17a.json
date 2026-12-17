@@ -1,0 +1,1609 @@
+{
+ "module": "yoma",
+ "daf": "17a",
+ "candidateFingerprint": "793b8e1172eef4130baf28ebc9c5df4c82f2ffbf3160fd3f9abfa76bc5b14ce4",
+ "topics": [
+  {
+   "sugyaId": "yoma-17a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 9
+   },
+   "dafEndState": "MID_PROOF",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "16b",
+    "startVilnaLine": 18,
+    "endVilnaLine": 20,
+    "justification": "Line 1 opens with the conclusion of the question of Middot and R. Yehuda raised at the foot of 16b, lines 18-20."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every authored field against lines 1-9 and Rashi 1-45; no leftover original error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Speakers Gemara, Rav Adda bar Rav Yitzchak and Rav Huna bar Rav Yehoshua match lines 1, 2 and 7."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No field attributes one statement to two speakers; checked steps, coreMove, resolution and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Secondary fields (learning, quiz, visuals) repeat only conclusions found on this amud."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "learning.resolution states the proof for southwest is cut off at the foot of the amud; no field closes it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked the fields against the first lines of 17b; none states the continuation after the catchword."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim quoted from lines 1-9 or Rashi 21-44; all checked in the ledger."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz questions and answers match lines 2-5 and 7-8 and Rashi 28-30, 40-44."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic is cut off at the end of the amud; correct."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Summary matches lines 1-9 and the catchword."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked learnerQuestion, coreTension, coreMove, resolution, takeaway, ahaMoment, blocker and anchor against lines 1-8 and Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "misconceptions is empty; nothing to go stale."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot lists only daf and sugya ids with no description text."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both visual items match Rashi 28-30 and 36-44 and lines 3-8."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Source refs point to lines 1, 2, 5 and 7, each carrying the words of its step."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All refs and quotes are within lines 1-9; the prerequisite item is the allowed previous-amud background."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The page ends the question of whose view the mishnayot of Middot follow: the Gemara concludes that they follow Rabbi Eliezer ben Yaakov. Rav Adda bar Rav Yitzchak then says that this chamber akztuyei maktziya: one coming from the north sees it in the south, and one coming from the south sees it in the north. Rashi identifies it as the Chamber of the Lambs and explains that it was long, stood on the west and reached toward both corners. The Gemara adds that it stands to reason that the chamber was in the southwest, and gives as its source the contradiction raised between the two teachings on the showbread chamber, which Rav Huna bar Rav Yehoshua resolved: one Master counts by way of the right and the other by way of the left. The page ends with the catchword 'If', and the sentence continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Gemara concludes Middot follows R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rav Adda bar Rav Yitzchak says the chamber akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "from the north it seems south, from the south it seems north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi names it the Chamber of the Lambs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לשכת הטלאים אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "Rashi: long, standing in the west, reaching toward the corners",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Rashi: reaching close to the corners on either side",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עד קרוב למקצועות שמכאן ומכאן"
+       }
+      },
+      {
+       "claim": "It stands to reason it was in the southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Source is the contradiction raised on the showbread chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ממאי מדרמינן לחם הפנים אלחם הפנים"
+       }
+      },
+      {
+       "claim": "Rav Huna bar Rav Yehoshua resolved it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ומשנינן אמר רב הונא בריה דרב יהושע"
+       }
+      },
+      {
+       "claim": "One Master counts by way of the right, the other by the left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      },
+      {
+       "claim": "Last full line ends the answer before the catchword; the sentence continues on the next amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Verdict: Middot follows R. Eliezer ben Yaakov",
+     "claims": [
+      {
+       "claim": "Verdict that Middot follows R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Conclusion on whose view Middot follows",
+     "claims": [
+      {
+       "claim": "Conclusion on whose view Middot follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שמע מינה רבי אליעזר בן יעקב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The conclusion is the Gemara's own, unattributed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אלא לאו שמע מינה רבי אליעזר בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that the mishnayot of Middot follow Rabbi Eliezer ben Yaakov.",
+     "claims": [
+      {
+       "claim": "Gemara concludes Middot follows R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שמע מינה רבי אליעזר בן יעקב היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "verdict",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A verdict step fits because lines 1-2 conclude 'shma mina' that Middot follows R. Eliezer ben Yaakov."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rav Adda: the chamber akztuyei maktziya",
+     "claims": [
+      {
+       "claim": "Rav Adda says the chamber akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Adda on how the chamber appears",
+     "claims": [
+      {
+       "claim": "Rav Adda on how the chamber appears",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Adda bar Rav Yitzchak",
+     "claims": [
+      {
+       "claim": "Speaker is Rav Adda bar Rav Yitzchak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "This chamber akztuyei maktziya: one who comes from the north sees it in the south, and one who comes from the south sees it in the north. Rashi explains that the Chamber of the Lambs was long, stood on the west and reached toward the corners on both sides.",
+     "claims": [
+      {
+       "claim": "this chamber akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "האי לשכה אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "from the north it appears in the south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום"
+       }
+      },
+      {
+       "claim": "from the south it appears in the north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: Chamber of the Lambs, long, standing on the west",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "לשכת הטלאים אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "Rashi: long and standing in the west",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Rashi: extends toward the corners on both sides",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עד קרוב למקצועות שמכאן ומכאן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An alternative step fits because Rav Adda offers a further attempt, an explanation by the position and long shape of the chamber, to resolve the contradiction."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "It stands to reason: the southwest",
+     "claims": [
+      {
+       "claim": "It stands to reason: southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Southwest placement and the showbread contradiction",
+     "claims": [
+      {
+       "claim": "Southwest placement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Showbread contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדרמינן לחם הפנים אלחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The reasoning is the Gemara's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי ממאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "It stands to reason that the chamber was in the southwest. The source given is that the Gemara raised a contradiction between the two teachings on the showbread chamber. As Rashi explains, Tamid was taken to count from the north by way of the right, which places the showbread chamber in the northeast, while Middot places it in the southeast.",
+     "claims": [
+      {
+       "claim": "It stands to reason the chamber was in the southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Source is the contradiction on the showbread chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ממאי מדרמינן לחם הפנים אלחם הפנים"
+       }
+      },
+      {
+       "claim": "Rashi: Tamid was assumed to count by way of the right from the north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "שהוא מונה והולך דרך ימין מצפון למערב"
+       }
+      },
+      {
+       "claim": "Rashi: on that count showbread chamber is northeast",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "לשכת לחם הפנים במזרחית צפונית"
+       }
+      },
+      {
+       "claim": "Middot teaches southeast corner for showbread chamber",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דקתני דרומית מזרחית היא היתה לשכת לחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A support step fits because 'umistabra' with 'mimai' offers a reason for the southwest placement from the showbread contradiction."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Rav Huna: rightward and leftward counting",
+     "claims": [
+      {
+       "claim": "Rav Huna: right and left counting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "רב הונא בריה דרב יהושע מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Counting by way of the right and of the left",
+     "claims": [
+      {
+       "claim": "Counting by right and by left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Huna bar Rav Yehoshua",
+     "claims": [
+      {
+       "claim": "Speaker is Rav Huna bar Rav Yehoshua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אמר רב הונא בריה דרב יהושע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "One Master counts by way of the right and the other Master counts by way of the left. Rashi explains that the tanna of Middot says explicitly that he counts by way of the right, while the mishna of Tamid, which does not say, can be read as counting by way of the left, so no difficulty remains.",
+     "claims": [
+      {
+       "claim": "One Master counts by way of the right, the other by the left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      },
+      {
+       "claim": "Rashi: Middot counts by the right, explicitly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "תנא דמדות קא חשיב דרך ימין כדמפרש בהדיא"
+       }
+      },
+      {
+       "claim": "Rashi: Tamid did not specify, can be read as counting by the left",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "ומתניתין דתמיד דלא פירש מידי איכא למימר דדרך שמאל מנה"
+       }
+      },
+      {
+       "claim": "Rashi: no further difficulty remains",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ותו לא תיקשי מידי מהשתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A resolution step fits because Rav Huna answers the showbread contradiction by saying one Master counts by the right and the other by the left."
+    },
+    {
+     "path": "conceptRefs[0]",
+     "class": "SEMANTIC",
+     "value": "Yoma.17a.1",
+     "claims": [
+      {
+       "claim": "Yoma.17a.1 is the verdict segment on R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-017a-l01",
+        "quote": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "conceptRefs[1]",
+     "class": "SEMANTIC",
+     "value": "Yoma.17a.3",
+     "claims": [
+      {
+       "claim": "Yoma.17a.3 is the southwest and showbread contradiction segment",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-017a-l05",
+        "quote": "וּמִסְתַּבְּרָא דִּבְמַעֲרָבִית דְּרוֹמִית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits: the lines require following chamber geography and two counting directions but no multi-layered dispute."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How can one chamber appear to stand in the north to one visitor and in the south to another?",
+     "claims": [
+      {
+       "claim": "Coming from the north it appears in the south and the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rav Adda's teaching about the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "האי לשכה אקצויי מקציא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Closing the chamber debate through perspective and counting order",
+     "claims": [
+      {
+       "claim": "Closing the debate on whose view Middot follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Perspective of approach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום"
+       }
+      },
+      {
+       "claim": "Counting order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara concludes that Middot follows Rabbi Eliezer ben Yaakov. Rav Adda bar Rav Yitzchak says that this chamber akztuyei maktziya, so that one coming from the north sees it in the south and one coming from the south sees it in the north; Rashi explains that the Chamber of the Lambs was long and reached toward both western corners. The Gemara then says it stands to reason that the chamber was in the southwest, and cites as its source the showbread contradiction and its resolution by counting direction.",
+     "claims": [
+      {
+       "claim": "Middot follows R. Eliezer ben Yaakov",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רבי אליעזר בן יעקב היא"
+       }
+      },
+      {
+       "claim": "Rav Adda says the chamber akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "North-comer sees it south, south-comer sees it north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: Chamber of the Lambs, long, reaching to the corners",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "שארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Rashi: toward the corners on either side",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עד קרוב למקצועות שמכאן ומכאן"
+       }
+      },
+      {
+       "claim": "It stands to reason southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Source is the showbread contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ממאי מדרמינן לחם הפנים אלחם הפנים"
+       }
+      },
+      {
+       "claim": "And its resolution by counting direction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ומשנינן אמר רב הונא בריה דרב יהושע מר קא חשיב דרך ימין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One long chamber on the west side can look like a southern chamber to someone coming from the north and a northern one to someone coming from the south.",
+     "claims": [
+      {
+       "claim": "Long chamber in the west seen as south from the north and the reverse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: it is long and stands in the west",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Rashi: drawn more toward the south for the one from the north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ודאתי מצפון מיתחזיא ליה שמשוכה לצד דרום יותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Adda says the chamber akztuyei maktziya and that its apparent side depends on the direction one comes from; Rashi explains that it was long, stood on the west and reached toward both corners. The Gemara then says it stands to reason that it was in the southwest, and points to the showbread contradiction as its source.",
+     "claims": [
+      {
+       "claim": "Rav Adda: chamber akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "Apparent side depends on direction of approach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: long, standing in the west, toward both corners",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "It stands to reason southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Source is the showbread contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ממאי מדרמינן לחם הפנים אלחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rashi explains that the tanna of Tamid, who follows the order from south to north, seems to place the Chamber of the Lambs in the north, while the Gemara reasons that it stood in the southwest; Rashi says the tanna of Tamid agrees about its place.",
+     "claims": [
+      {
+       "claim": "Rashi: Tamid's tanna follows the order south to north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אלא דנקיט סידרא מדרום לצפון"
+       }
+      },
+      {
+       "claim": "Rashi: so it appears to him as though in the north",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מיתחזי ליה דרך הילוכו כאילו הוא בצפון"
+       }
+      },
+      {
+       "claim": "Gemara reasons southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Rashi: the tanna of Tamid agrees about its place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ומודי בה תנא דתמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How does Rav Adda bar Rav Yitzchak explain why the same chamber appears in the south to one person and in the north to another?",
+     "claims": [
+      {
+       "claim": "Rav Adda's explanation of the two appearances",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         5
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא ודאתי מצפון מתחזיא ליה בדרום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to read the corner names as fixed map points without noticing that Rav Adda speaks of the direction one comes from and Rav Huna of the direction one counts in.",
+     "claims": [
+      {
+       "claim": "Rav Adda speaks of the direction one comes from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום"
+       }
+      },
+      {
+       "claim": "Rav Huna speaks of the direction one counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "A long chamber on the west wall, leaning southwest: north or south depends on where you come from; right or left depends on how you count.",
+     "claims": [
+      {
+       "claim": "Long chamber on the west wall",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Leaning southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "North or south depends on where one comes from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Right or left depends on how one counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Huna bar Rav Yehoshua resolved the showbread contradiction: one Master counts by way of the right and the other by way of the left (Rashi: Middot counts by way of the right, and Tamid can be read as counting by way of the left). How this shows that the Chamber of the Lambs was in the southwest is cut off at the foot of the amud and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rav Huna resolved the showbread contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ומשנינן אמר רב הונא בריה דרב יהושע"
+       }
+      },
+      {
+       "claim": "One Master counts by the right, the other by the left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      },
+      {
+       "claim": "Rashi: Middot counts by the right",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא דמדות קא חשיב דרך ימין"
+       }
+      },
+      {
+       "claim": "Rashi: Tamid can be read as counting by the left",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "דלא פירש מידי איכא למימר דדרך שמאל מנה"
+       }
+      },
+      {
+       "claim": "Last full line ends before the catchword; the proof is left open at the foot of the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Adda explains that where one chamber seems to be depends on the direction from which one comes, and Rav Huna explains that two lists of the chambers differ by their direction of counting.",
+     "claims": [
+      {
+       "claim": "Rav Adda: apparent place depends on direction of approach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rav Huna: the two lists differ by direction of counting",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Conceptual fits because the takeaway states two ideas, perspective of approach and direction of counting, not a rule or a halacha."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On the previous amud the Gemara asked whose view the mishnayot of Middot follow and compared them with the mishna of Tamid on the chambers",
+     "claims": [
+      {
+       "claim": "Previous amud asked whether Middot follows R. Yehuda",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "ואי סלקא דעתיך מדות ר' יהודה היא מזבח באמצע עזרה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rashi: the earlier question concerned the mishna of Tamid and Middot cast against it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דתמיד אמר להם הממונה קאי דרמיא מדות עילויה מתניתין דתמיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He says the chamber akztuyei maktziya: one coming from the north sees it in the south, and one coming from the south sees it in the north. Rashi explains that it was long and reached toward both western corners.",
+     "claims": [
+      {
+       "claim": "Rav Adda: akztuyei maktziya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "האי לשכה אקצויי מקציא"
+       }
+      },
+      {
+       "claim": "North-comer sees it south, south-comer sees it north",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      },
+      {
+       "claim": "Rashi: long and reaching toward both corners",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Rashi: close to the corners on both sides",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "עד קרוב למקצועות שמכאן ומכאן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Adda bar Rav Yitzchak explain why the chamber appears in different places?",
+     "claims": [
+      {
+       "claim": "Rav Adda bar Rav Yitzchak explains the chamber",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "One Master counts by way of the right and the other by way of the left; Rashi explains that Middot counts by way of the right and Tamid can be read as counting by way of the left, so no difficulty remains.",
+     "claims": [
+      {
+       "claim": "One Master counts right, the other left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      },
+      {
+       "claim": "Rashi: Middot counts by the right",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "תנא דמדות קא חשיב דרך ימין"
+       }
+      },
+      {
+       "claim": "Rashi: Tamid can be read as counting by the left",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "איכא למימר דדרך שמאל מנה"
+       }
+      },
+      {
+       "claim": "Rashi: no difficulty remains",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "ותו לא תיקשי מידי מהשתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Huna bar Rav Yehoshua resolve the parallel discrepancy about the showbread-preparation chamber?",
+     "claims": [
+      {
+       "claim": "Rav Huna bar Rav Yehoshua resolves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אמר רב הונא בריה דרב יהושע"
+       }
+      },
+      {
+       "claim": "The showbread chamber contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מדרמינן לחם הפנים אלחם הפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A long Chamber of the Lambs on the west side, reaching toward both corners and leaning southwest, with arrows showing approaches from the north and from the south",
+     "claims": [
+      {
+       "claim": "Long chamber on the west reaching toward both corners",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ארוכה היא ועומדת במערב"
+       }
+      },
+      {
+       "claim": "Leaning southwest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ומסתברא דבמערבית דרומית הואי"
+       }
+      },
+      {
+       "claim": "Approaches from north and south",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "ודאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A place fits because the item depicts the location and shape of one chamber with approach arrows."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The four chambers counted by way of the right and by way of the left, showing where the showbread chamber falls in each order",
+     "claims": [
+      {
+       "claim": "Four chambers counted by the right: lambs NW, seals SW, hearth SE, showbread NE",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         38
+        ],
+        "quote": "לשכת הטלאים בצפונית מערבית לשכת החותמות במערבית דרומית לשכת בית המוקד בדרומית מזרחית"
+       }
+      },
+      {
+       "claim": "Showbread chamber falls in the northeast in one count",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "לשכת לחם הפנים במזרחית צפונית"
+       }
+      },
+      {
+       "claim": "Showbread chamber falls in the southeast in Middot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "דקתני דרומית מזרחית היא היתה לשכת לחם הפנים"
+       }
+      },
+      {
+       "claim": "Counting by right and left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "diagram",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A diagram fits because the item sets out four chambers in two counting orders."
+    }
+   ]
+  }
+ ]
+}

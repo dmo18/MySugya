@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-17a-c2",
+ "daf": "17a",
+ "pageReading": "L1: Gemara: rather, must we not conclude that Middot is R. Eliezer ben Yaakov? Yes, conclude. L2-5: Rav Adda son of Rav Yitzchak: this chamber (of the Lambs) akztuyei maktziya; one coming from the north sees it in the south, from the south sees it in the north. L5-7: It is reasonable it was southwest; from what? From the fact that we raise a contradiction between showbread chamber in Tamid and in Middot. L7-8: we resolve: Rav Huna son of Rav Yehoshua: one Master (Middot) counts by the right, the other (Tamid) by the left. L9: catchword 'Ee' (if); the sentence continues on 17b. Rashi 1-26 on line 1, 27-31 Rav Adda, 32-39 southwest/Tamid agrees, 40-44 Rav Huna.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Rav Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "Step 1 is the Gemara's conclusion on line 1; Rav Adda bar Rav Yitzchak only begins speaking on line 2.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב אדא בריה דרב יצחק אמר"
+   },
+   "problem": "Step 2 is Rav Adda bar Rav Yitzchak on line 2; Rav Huna bar Rav Yehoshua speaks only on line 7 (step 4).",
+   "fix": "Rav Adda bar Rav Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings on the showbread chamber",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מדרמינן לחם הפנים אלחם הפנים"
+   },
+   "problem": "The contradiction is between two teachings (Tamid and Middot), as the summary, the finalRuling and Rashi say; 'three' is wrong in step 3 and 'three lists' in the takeaway.",
+   "fix": "two teachings; two lists"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "yet Rashi says the tanna of Tamid disagrees about its place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומודי בה תנא דתמיד"
+   },
+   "problem": "Rashi 32 says the tanna of Tamid agrees (ומודי), not disagrees.",
+   "fix": "yet Rashi says the tanna of Tamid agrees about its place"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "corner - that was the chamber of the showbread. 'And we answer: Rav Huna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מזבח בדרום קאי וכל חצי חלל הפתח מגולה"
+   },
+   "problem": "The English of Rashi 3 translates the Hebrew of Rashi 39 and the English of Rashi 39 translates Rashi 3 (altar stands to the south, half the entrance open).",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "more. 'And one coming from the south, it appears to him' - drawn toward the north. 'It stands to reason",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "המזבח כולו בדרום קאי"
+   },
+   "problem": "The English of Rashi 10 translates the Hebrew of Rashi 31 and the reverse (whole altar stands to the south and all opposite the middle).",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the tanna of Tamid also disagrees to this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומודי בה תנא דתמיד"
+   },
+   "problem": "ומודי means agrees; English says disagrees, the opposite.",
+   "fix": "and the tanna of Tamid also agrees to this"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "The page states no ruling; finalRuling must be empty (a narrative/analytical topic), and the text only repeats the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "האי לשכה אקצויי מקציא"
+   },
+   "problem": "No line on the page speaks of doubt or a stringency rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it was long and reached toward both western corners.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "בשתי המקצועות נראית שארוכה"
+   },
+   "problem": "That the chamber was long and reached toward the corners is Rashi's explanation (Rashi 28-29); the Gemara says only akztuyei maktziya, and the shown English reads it as 'removed' from the corner.",
+   "fix": "Rashi explains that it was long and reached toward both corners."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "P1",
+   "quote": "the explanation of how this shows the southwest placement continues on the next amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אי"
+   },
+   "problem": "Names the continuation as an explanation of how the showbread resolution shows the southwest; the page ends only with the catchword.",
+   "fix": "say only that the sentence continues on the next amud",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "prerequisiteKnowledge claim about the previous amud beyond the five context lines",
+  "relatedSugyot ids",
+  "Sefaria English segments (owner layer)"
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-17a-c4",
+ "daf": "17a",
+ "pageReading": "Line 1: Gemara concludes 'rather, conclude from it that Middot is R. Eliezer ben Yaakov' (shma mina). Lines 2-5: Rav Adda bar Rav Yitzchak: the Chamber of the Lambs akztuyei maktziya; one coming from north sees it south and vice versa. Lines 5-6: Gemara: it stands to reason it was southwest; source: we raise a contradiction between the showbread chamber in Tamid and Middot. Lines 7-8: and we resolve, Rav Huna bar Rav Yehoshua: this Master counts by right, that Master by left. Line 9: catchword 'ee', sentence continues on 17b. Rashi 1-27 on the Middot/R. Eliezer ben Yaakov question and altar dimensions, 28-44 on Rav Adda and Rav Huna.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שמע מינה רבי אליעזר בן יעקב"
+   },
+   "problem": "Line 1 is the Gemara's conclusion; Rav Huna speaks only on line 7.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Rav Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע"
+   },
+   "problem": "The counting-direction resolution is said by Rav Huna bar Rav Yehoshua (step label also says Rav Huna).",
+   "fix": "Rav Huna bar Rav Yehoshua"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three teachings on the showbread chamber",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מדרמינן לחם הפנים אלחם הפנים"
+   },
+   "problem": "The contradiction is between two teachings (Tamid and Middot). Takeaway also says 'three lists of the chambers', and finalRuling says 'two lists', so the screen contradicts itself.",
+   "fix": "two teachings; two lists"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lists of the chambers differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מדרמינן לחם הפנים אלחם הפנים"
+   },
+   "problem": "Two teachings (Tamid, Middot) are compared, not three lists.",
+   "fix": "two lists"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of Hebrew",
+   "quote": "and the tanna of Tamid also disagrees to this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומודי בה תנא דתמיד"
+   },
+   "problem": "מודי means he agrees (concedes); English says disagrees.",
+   "fix": "and the tanna of Tamid also agrees to this"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 contradicts Rashi",
+   "quote": "yet Rashi says the tanna of Tamid disagrees about its place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומודי בה תנא דתמיד"
+   },
+   "problem": "Rashi says the tanna of Tamid agrees about its place, so the stated tension is reversed.",
+   "fix": "yet Rashi says the tanna of Tamid agrees about its place"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "'the appointed one said to them' - [Rav Adda's question] stands on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "וא\"ת אם כן שלא דקדק"
+   },
+   "problem": "English belongs to Rashi 22; Hebrew of 12 is about the tanna not being precise in dividing.",
+   "fix": "Translate: And if you say: if so, that the tanna was not precise"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "the nanasin. And if you say: if so, that the tanna was not precise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אמר להם הממונה קאי דרמיא מדות עילויה"
+   },
+   "problem": "English belongs to Rashi 12; Hebrew of 22 speaks of 'the appointed one said to them' and Middot cast against the Tamid mishna.",
+   "fix": "Translate: 'the appointed one said to them' - [Rav Adda's question] stands on it..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "and a half of them between the ramp and the wall, and the ramp thirty, and half the altar sixteen -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "התנא לחלקו לחצאין ויש לך להרבות"
+   },
+   "problem": "English belongs to Rashi 17; Hebrew of 13 is about dividing into halves and increasing.",
+   "fix": "in dividing it into halves, and you may increase"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "in dividing it into halves, and so you could increase",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ומחצה מהם בין כבש לכותל והכבש שלשים וחצי המזבח ששה עשר"
+   },
+   "problem": "English belongs to Rashi 13; Hebrew of 17 is the numbers (half between ramp and wall, ramp thirty, half altar sixteen).",
+   "fix": "and a half of them between the ramp and the wall, the ramp thirty and half the altar sixteen"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שמע מינה רבי אליעזר בן יעקב"
+   },
+   "problem": "No ruling is stated on the lines; the topic's resolution is cut off, so finalRuling must be empty.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שמע מינה רבי אליעזר בן יעקב"
+   },
+   "problem": "Nothing on the page or Rashi mentions the Rambam.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the tanna of Middot says explicitly that he counts by way of the right",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "תנא דמדות קא חשיב דרך ימין כדמפרש"
+   },
+   "problem": "This is Rashi's explanation, not the Gemara's statement.",
+   "fix": "Rashi explains that the tanna of Middot says explicitly..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "relatedSugyot ids (17b s02) not verifiable from packet",
+  "segment English is Sefaria's (owner layer); 'that that' in l01 noted not as finding"
+ ]
+}
