@@ -1,0 +1,18 @@
+I wrote /tmp/adj4/8b/rulings.json with 19 finding rulings and 1 ledger ruling. I ruled each finding against the clean packet-final.json and read the whole clean field at every path.
+
+**Reviewer findings (mc1-8b-c3 F1-F10, mc1-8b-c4 F1-F9):** every one describes only text that exists in the reviewer's planted copy. The clean text is correct in each field, so I ruled all 19 PLANTED. I found no real error in the same fields.
+- **Speakers:** the clean page says R. Meir or R. Yosei on line 3, and Rava on line 14.
+- **Rava's days:** the clean page says two days of void sprinkling, matching Rashi 23 (שני ימים).
+- **Numbers:** two priests (not three), two items (not three).
+- **Terms:** lenient (הקילו) in the s03 summary, and stringent (החמירו) in Rashi 4.
+- **Rashi 11:** the English says impure (נטמא).
+- **Rashi swaps:** Rashi 16/46, 4/32 and 20/25 are each correct on the clean page.
+- **Empty bottom lines:** finalRuling is empty on s02 and s03.
+- **Layer credit:** the baraita is credited with the name, and the Mishnah only names the chamber.
+- **Invented sentences:** the "general rule that a doubt is always treated stringently" sentence appears in neither s03 whats nor s02 ahaMoment on the clean page.
+
+I kept each planted finding's own severity in its ruling (S1 or S2). I did not mark any as ownerLayer, because none touches segment English.
+
+**Ledger defect (mc1-8b-l1, `yoma-008b-s02|learning.learnerQuestion`):** I ruled it REJECTED, not a defect. The shown English of l21 says "The High Priest is removed from his house to the Chamber of Parhedrin" for ללשכת פרהדרין, so "the high priest's chamber" is supported on this screen and is true. I recorded severity S3 on the ruling. It is S3 either way, so it cannot fail the page.
+
+mc1-8b-i1: PLANTED 19, CONFIRMED 0, REJECTED 1 (ledger), SPILLOVER 0

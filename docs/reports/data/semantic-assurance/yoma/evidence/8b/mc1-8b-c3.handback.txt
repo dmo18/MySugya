@@ -1,0 +1,16 @@
+I reviewed Yoma 8b and found 10 errors: 7 at S1, 3 at S2 and none at S3. Findings are in /tmp/rev/mc1-8b-c3/findings.json and `reviewer_selfcheck.py` reports "OK: form checks pass".
+
+1. **Wrong speakers (topic 1).** The identification "Rava or R. Yosei" should be "R. Meir or R. Yosei" (line 3). The ruling on when each priest is separated belongs to Rava ("אמר רבא הלכך", line 14) but is credited to R. Meir across 13 fields, including the step's speaker and the bottom line. That is S1 in F1 and F2. The page summary, source notes and topic tag name the right speakers.
+2. **Topic 3 errors.**
+   - The short summary says the Sages were "stringent" where Rashi says lenient (הקילו). S1.
+   - "Which three items" should be two items, terumat maaser and challah, in the hint and a quiz question. S1.
+   - The "what's happening" field adds a general rule that a doubt is always treated stringently, which nothing on the page says. S2.
+   - The bottom line is filled in although the topic is cut off and unresolved, which breaks P3. S2.
+3. **Topic 2.** The reasoning-pattern note says the chamber's name is "used in the baraita". It is the Mishnah's wording. S2.
+4. **Rashi helper English.**
+   - Rashi 4 says "lenient" for החמירו (stringent). S1.
+   - Rashi 11 says "became pure" for נטמא (became impure). S1.
+   - The English of Rashi 16 and Rashi 46 is swapped between the two lines. S1.
+5. **What was not checked.** No Rashi line on this amud quotes or explains a verse, so the step 4 verse-grammar check had nothing to apply to. I checked the Rashi links, line ranges and source links and found no S1 or S2 problems there. I did not check the Demai source of the bakers' Mishnah or the 9a continuation beyond the context lines given.
+
+Review id: mc1-8b-c3. Findings: S1 7, S2 3, S3 0.

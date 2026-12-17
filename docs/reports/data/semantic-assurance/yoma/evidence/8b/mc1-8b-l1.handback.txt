@@ -1,0 +1,17 @@
+Ledger audit of Yoma 8b, review id mc1-8b-l1. The checker still fails. The only open problem is one S3 defect I recorded, and it needs a lead ruling or a repair.
+
+Checker result: `ledger-check --daf 8b` printed "ledger check: FAIL". Its only PROBLEM line, printed twice, is yoma-008b-s02 learning.learnerQuestion: "ledger records a defect ... it needs a repair, or a lead ruling of S3 or NONE with its reason". No quote problems remain. I wrote no leadRuling.
+
+Summary:
+1. Entries filled: all 3 topics (s01 lines 1-21, s02 lines 21-28, s03 lines 29-32). There are 422 claims across the SEMANTIC entries, and every METADATA entry has a specific one-sentence note. I checked every quote against the packet text with my own script before running the checker.
+2. dafEndState: s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE. The amud ends after the Gemara's "בשלמא תרומה גדולה לא דתניא" and the catchword "לפי".
+3. Stale-content sweep: all 16 categories are `found: false` for all three topics, each with a note naming what I checked. The one caveat is in s02's `claim_unsupported_by_physical_daf` note, which mentions the S3 below.
+4. Defects recorded: one S3 and no S1 or S2. The entry is yoma-008b-s02 `learning.learnerQuestion`, "Why does the Mishnah call the high priest's chamber the Chamber of Parhedrin?". Nothing on 8b's Hebrew or Rashi says it is the high priest's chamber. The Mishnah that says it is on the previous amud. The rest of the question is supported by lines 21-22 and 28.
+5. Things I had to do beyond the plain template:
+   - I filled s01 `continuity` myself (`continuesFromPreviousAmud` true, previousAmud 8a, lines 15-41, with a justification). The checker required it for the s01 prerequisiteKnowledge[0] and relatedSugyot[0] quotes from the previous amud (`src` p, lines 15, 18 and 40).
+   - Line 32 is only the word "לפי", which is too short to quote alone. I used lines [31,32] with the quote "דתניא לפי" for the cut-off-citation claims in s03. That quote appears 18 times in s03. If the lead sees that as a stock answer, those claims could be split across other quotes.
+   - Some related-sugya reasons that name the neighbouring topic (s01 relatedSugyot[1], s02 relatedSugyot[0], s03 relatedSugyot[1]) are quoted from the nearest line inside their own range, because the checker rejects lines outside it. The s03 one is Rashi entry 43, "לשכת פרהדרין: הנחתומין".
+
+Notes for the owner's layers: I found no problem in the Sefaria English or the Hebrew layout.
+
+Ledger file: /tmp/rev/mc1-8b-l1/ledger.json
