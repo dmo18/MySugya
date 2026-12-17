@@ -1,0 +1,579 @@
+{
+ "module": "yoma",
+ "daf": "17a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-17a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a4117b1a4ec5ebdbf",
+   "rulings": {
+    "mc1-17a-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean whats and argumentFlow[1].speaker read Rav Adda bar R. Yitzchak, matching רב אדא בריה דרב יצחק אמר; the quoted wrong name only describes the planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[0].speaker is Gemara, correct for the conclusion אלא לאו שמע מינה רבי אליעזר בן יעקב היא; the Rav Adda speaker exists only in the planted copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean resolution, argumentFlow[3].speaker and quizSeeds[1] say Rav Huna bar Rav Yehoshua, matching אמר רב הונא בריה דרב יהושע; R. Yitzchak Yehoshua is not in the clean text."
+     },
+     "F4": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The wrong-name part is planted, but the clean finalRuling is also non-empty. The topic is analytical, and the second half (southwest refinement supported by Rav Huna's counting) is the write-up's own synthesis, not a ruling stated in the lines (only אלא לאו שמע מינה רבי אליעזר בן יעקב היא is a conclusion). P3: finalRuling must be empty here, S2."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text is only 'Different corner descriptions can reflect approach and counting direction...'; the later-generations sentence is absent, so the finding describes only the planted change (lines מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment ends after 'the apparent north-south discrepancy disappears'; the stringent-doubt sentence is not in the clean text, and the lines מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל support what is there."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 32 English reads 'the tanna of Tamid also agrees to this', correct for ומודי בה תנא דתמיד; 'disagrees' is only the planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 3 English is 'altar stands to the south, and the whole half of the entrance's open space is exposed', matching וכל חצי חלל הפתח מגולה; Rashi 10 is also in place, so no exchange exists in the clean text."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 6 is 'this is how we must explain those twenty-five', matching הכי מפרשי' הני עשרים וחמשה; Rashi 41 matches בהדיא דקאזיל ומני; the exchange is planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 9 is 'and the ramp and the altar sixty-two - so', matching והכבש והמזבח ששים ושתים הרי; Rashi 13 matches ויש לך להרבות; no exchange in the clean text."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 16 is 'in the middle of the Courtyard - how? Allot twenty-one', matching באמצע עזרה כיצד תן עשרים ואחד; Rashi 37 matches לשכת בית המוקד בדרומית מזרחית; exchange is planted only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean visualizableElements[1].item says 'The four chambers', which matches the four listed in לשכת הטלאים בצפונית מערבית לשכת החותמות במערבית דרומית לשכת בית המוקד בדרומית מזרחית לשכת לחם הפנים; 'five' is planted only."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean text says Middot counts by way of the right; Rashi 40 on the page supports it: תנא דמדות קא חשיב דרך ימין כדמפרש בהדיא, and the shown English names Middot as the right-hand Master. A reading Rashi on the page supports is not a finding."
+     }
+    },
+    "mc1-17a-d2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[0].speaker is Gemara, matching אלא לאו שמע מינה; the Rav Huna speaker is only the planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[1].speaker is Rav Adda bar R. Yitzchak, matching רב אדא בריה דרב יצחק אמר; the Rav Huna name is planted only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[3].speaker is Rav Huna bar Rav Yehoshua, matching אמר רב הונא בריה דרב יהושע; the Rav Adda name is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "None of display.whats, takeaway.text or ahaMoment in the clean text contains the stringent-doubt sentence; the page's אלא לאו שמע מינה topic is fully described there, so the finding describes only the planted additions."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 6 English is 'this is how we must explain those twenty-five', exactly הכי מפרשי' הני עשרים וחמשה; the wrong English is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 28 English is 'chamber of the lambs juts out at its corners' - at its two corners it appears elongated', matching לשכת הטלאים אקצויי מקציא; the exchange is planted only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 18 English is 'it turns out the middle of the altar falls at sixty-seven and a half', matching נמצא אמצעו של מזבח; the chamber-list English is planted only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 37 English is 'southwest, the chamber of the hearth in the southeast, the chamber of the showbread', matching לשכת בית המוקד בדרומית מזרחית; exchange is planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 32 English says 'the tanna of Tamid also agrees to this', correct for ומודי בה תנא דתמיד; 'disagrees' is planted only."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is non-empty: the first half restates אלא לאו שמע מינה רבי אליעזר בן יעקב היא, but the second half ('west-wall account refined... supported by Rav Huna's counting', from אמר רב הונא בריה דרב יהושע) is a harmonization the write-up derives, not a stated ruling, in an analytical topic. P3 makes that S2, not S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-17a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ac4ba91d0ae45377c",
+   "rulings": {
+    "mc1-17a-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-01 speaker is already 'Gemara', matching 'אלא לאו שמע מינה רבי אליעזר בן יעקב' before Rav Adda starts on 'רב אדא בריה דרב יצחק אמר'. Finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2] (step-03) speaker is 'Gemara', correct for 'ומסתברא דבמערבית דרומית הואי ממאי מדרמינן'. The finding describes a planted speaker."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-03 says 'the two teachings on the showbread chamber' and the takeaway says 'two lists', which fits 'מדרמינן לחם הפנים אלחם הפנים' and 'מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל'. 'Three' is not in the clean text."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean step-04 already says 'Rashi explains that the tanna of Middot says explicitly that he counts by way of the right', crediting Rashi 'תנא דמדות קא חשיב דרך ימין כדמפרש בהדיא', so the layer is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean display.whats has no Rambam sentence; it ends with the showbread contradiction 'מדרמינן לחם הפנים אלחם הפנים'. The finding describes a planted addition."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is an empty string, as P3 requires for an analytical topic cut off at 'אי'. Nothing to remove."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreTension says Rashi says the tanna of Tamid 'agrees about its place', which matches 'ומודי בה תנא דתמיד'. The reversed word is not in the clean text."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[32].en reads 'the tanna of Tamid also agrees to this', correct for 'ומודי בה תנא דתמיד'. Finding describes a planted reversal."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[16].en is 'in the middle of the Courtyard - how? Allot twenty-one', which translates 'באמצע עזרה כיצד תן עשרים ואחד'. The swap is not in the clean text."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[28].en is 'chamber of the lambs akztuyei maktziya ... for it is long', which translates 'לשכת הטלאים אקצויי מקציא ... שארוכה היא'. No swap in the clean text."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[18].en is 'it turns out the middle of the altar falls at sixty-seven and a half', translating 'נמצא אמצעו של מזבח לסוף ס\"ז ומחצה'. No swap in the clean text."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[34].en is 'in the north. From the contradiction we raise regarding the showbread chamber', translating 'בצפון: מדרמינן לחם הפנים'. No swap in the clean text."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Loose tag (P4): the Gemara never names the place, and Beit HaMoked appears only in Rashi 37 as one chamber in a list: 'לשכת בית המוקד בדרומית מזרחית'. Logged S3, never fails the page."
+     }
+    },
+    "mc1-17a-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-01 speaker is 'Gemara' for 'אלא לאו שמע מינה'; Rav Adda only starts at 'רב אדא בריה דרב יצחק אמר'. Planted change only."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-02 speaker is 'Rav Adda bar Rav Yitzchak', matching 'רב אדא בריה דרב יצחק אמר'; Rav Huna is correctly on step-04. Planted change only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-03 says 'the two teachings' and the takeaway 'two lists', consistent with 'מדרמינן לחם הפנים אלחם הפנים'. 'Three' is not in the clean text."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreTension says Tamid 'agrees about its place', matching 'ומודי בה תנא דתמיד'. No reversal in the clean text."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[3].en ('altar stands to the south, and the whole half of the entrance') translates 'מזבח בדרום קאי וכל חצי חלל הפתח מגולה' and rashi[39].en translates 'מזרחית היא היתה לשכת לחם הפנים: ומשנינן'. No exchange in the clean text."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[10].en ('the whole altar stands to the south') translates 'המזבח כולו בדרום קאי וכולו כנגד' and rashi[31].en translates 'ודאתי מדרום מיתחזיא ליה'. No exchange in the clean text."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[32].en says 'the tanna of Tamid also agrees to this', correct for 'ומודי בה תנא דתמיד'. Planted reversal only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is empty (P3), so there is no ruling to remove; the page states none in 'אלא לאו שמע מינה' or later lines."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment has no sentence about doubt or stringency; it only says a long chamber 'האי לשכה אקצויי מקציא' can look south or north. Planted addition only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean quiz answer credits Rashi ('Rashi explains that it was long and reached toward both western corners'), matching Rashi 28-29 'בשתי המקצועות נראית שארוכה היא ועומדת במערב'. Layer is right."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The summary and resolution say the explanation of how this shows the southwest continues next amud; the page ends only at the catchword 'אי' after 'ממאי מדרמינן'. Naming the continuation an explanation is mild (P1/P13), not a stated content, so S3; confirmed on the reviewer's own doubt."
+     }
+    },
+    "mc1-17a-l1": {
+     "yoma-17a-s01|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Middot side for the Lambs chamber is implicit: Rashi 32 says 'ומודי בה תנא דתמיד' and Rashi 36 lists 'לשכת הטלאים בצפונית מערבית' only as the assumed Tamid order. Attribution 'as Rashi explains' is loose but not false. S3."
+     },
+     "yoma-17a-s01|learning.resolution": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Flat 'Tamid by way of the left' under 'Rashi:' overstates Rashi 43-44 'איכא למימר דדרך שמאל מנה' (one can say). The Gemara English shown does say Tamid envisions via the left, 'ומר קא חשיב דרך שמאל', and step-04 words it as 'can be read', so S3 only."
+     },
+     "yoma-17a-s01|visualizableElements[0].item": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'Beit HaMoked' as the setting is not named in the Hebrew; Rashi 37 only lists 'לשכת בית המוקד' as a chamber. The shown English of line 2 does speak of the Hall of the Hearth, so it is a loose illustration cue, S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-17a-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a613add7237e063d4",
+   "rulings": {
+    "mc1-17a-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page says 'Rabbi Eliezer ben Yaakov' in display.whats and step 1, matching רבי אליעזר בן יעקב; the quoted wrong name is not in the clean text, so it is a planted change only."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[3].speaker is 'Rav Huna bar Rav Yehoshua', matching אמר רב הונא בריה דרב יהושע; 'Rabbi Eliezer Yehoshua' exists only in the planted copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean resolution and quiz question name 'Rav Huna bar Rav Yehoshua' as in אמר רב הונא בריה דרב יהושע; the wrong name is only the planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step 2 speaker is 'Rav Adda bar Rav Yitzchak', matching רב אדא בריה דרב יצחק אמר; 'Gemara' there is only the planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreTension says Rashi says the tanna of Tamid 'agrees', matching ומודי בה תנא דתמיד; the reversal exists only in the planted copy (the field's other imprecision is ruled in the ledger)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[32].en reads 'also agrees to this', correct for ומודי בה תנא דתמיד; 'disagrees' is only the planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove credits the long, west-standing chamber to Rashi ('Rashi explains'), matching שארוכה היא ועומדת במערב; the wrong-layer credit is only the planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step 3 says 'two teachings on the showbread chamber', fitting מדרמינן לחם הפנים אלחם הפנים; 'three' is only the planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway says 'two lists of the chambers', fitting מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל; 'three' is only the planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment has no doubt or stringency sentence; it only says the long west chamber looks south or north, matching ודאתי מצפון מתחזיא ליה בדרום. The addition is only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is the empty string, as P3 requires for a cut-off analytical topic (קא חשיב דרך ימין ומר קא חשיב דרך שמאל); the ruling sentence is only planted."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[4].en translates its own Hebrew מתוקמא סתמא מדות אליביה ('can the unattributed teaching of Middot be established according to his view'); the swap is only planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[17].en gives the numbers matching בין כבש לכותל והכבש שלשים וחצי המזבח ששה עשר; the exchanged English is only planted."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[13].en 'in dividing it into halves, and so you could increase' matches התנא לחלקו לחצאין ויש לך להרבות; catchword English there is only planted."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[45].en is the catchword note for the lone word אי, correct under P1; the swapped English is only planted."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rav Adda's answer is an additional attempt (Sefaria: 'In an additional attempt to resolve') for רב אדא בריה דרב יצחק אמר האי לשכה אקצויי מקציא; 'alternative' fits, and at worst it would be S3 under P4."
+     }
+    },
+    "mc1-17a-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step 1 speaker is 'Gemara' for שמע מינה רבי אליעזר בן יעקב; 'Rav Huna' there is only the planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step 4 speaker is 'Rav Huna bar Rav Yehoshua', matching אמר רב הונא בריה דרב יהושע; the wrong speaker is only planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step 3 text and takeaway say 'two teachings' and 'two lists', fitting מדרמינן לחם הפנים אלחם הפנים; 'three' appears only in the planted copy."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway says 'two lists of the chambers', fitting מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל; 'three' is only planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[32].en says 'also agrees to this', correct for ומודי בה תנא דתמיד; 'disagrees' is only planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreTension says Rashi says Tamid 'agrees about its place', matching ומודי בה תנא דתמיד; the reversal is only planted."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[12].en translates its own Hebrew וא\"ת אם כן שלא דקדק ('And if you say: if so, that the tanna was not precise'); the exchange is only planted."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[22].en translates אמר להם הממונה קאי דרמיא מדות עילויה correctly; the exchanged English is only planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[13].en matches התנא לחלקו לחצאין ויש לך להרבות; the swap is only planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[17].en gives the numbers for ומחצה מהם בין כבש לכותל והכבש שלשים וחצי המזבח ששה עשר; the swap is only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty, as P3 requires for a cut-off topic (שמע מינה רבי אליעזר בן יעקב states no ruling); the sentence is only planted."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean display.whats has no Rambam sentence and ends with the showbread contradiction; the addition is only planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[3].text reads 'Rashi explains that the tanna of Middot says explicitly', matching תנא דמדות קא חשיב דרך ימין כדמפרש; the wrong-layer credit is only planted."
+     }
+    },
+    "mc1-17a-l2": {
+     "yoma-17a-s01|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Gemara line l02 (Sefaria English) mentions a contradiction on the Chamber of the Lambs, but the page never says where Middot puts it; only Rashi לשכת הטלאים בצפונית מערבית gives Tamid's place. 'Different corners' is the write-up's inference (P5), and the page's Hebrew contradiction is on לחם הפנים. Imprecise, not contradicted; S3, not worse."
+     },
+     "yoma-17a-s01|visualizableElements[0].item": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The item places the Lambs chamber inside 'Beit HaMoked', but Rashi 37 has לשכת בית המוקד בדרומית מזרחית as a separate chamber and the Lambs chamber in לשכת הטלאים בצפונית מערבית; no building is named. A learner or image built from it would put the chamber in the wrong place; this is S2 (misleading), not S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-17a-i4",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a43b4fe5062268a66",
+   "rulings": {
+    "mc1-17a-c5": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean display.whats and argumentFlow[0].text read 'Rabbi Eliezer ben Yaakov', matching שמע מינה רבי אליעזר בן יעקב; the quoted wrong name is not in the clean page (planted change only)."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean resolution, argumentFlow[3].speaker and quizSeeds[1].question all say 'Rav Huna bar Rav Yehoshua', matching אמר רב הונא בריה דרב יהושע; the quoted name is absent from the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[1].speaker is 'Rav Adda bar Rav Yitzchak', matching רב אדא בריה דרב יצחק אמר; the 'Gemara' speaker the finding quotes is not in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreTension ends 'Rashi says the tanna of Tamid agrees about its place', matching ומודי בה תנא דתמיד; the word 'disagrees' is not in the clean field."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[32].en reads 'and the tanna of Tamid also agrees to this', correct for ומודי בה תנא דתמיד; the 'disagrees' English is only the planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove says 'Rashi explains that it was long, stood on the west', correctly crediting Rashi's שארוכה היא ועומדת במערב; the 'Gemara states' wording is not in the clean text."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text has no Rambam sentence, only Rav Adda and Rav Huna on מר קא חשיב דרך ימין; the quoted sentence is not on the clean page."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment holds only the long west chamber image, matching ודאתי מצפון מתחזיא ליה בדרום; the stringency sentence is not on the clean page."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty (\"\"), as P3 requires for this analytic, cut-off topic; the sentence 'The halacha follows this conclusion' is not in the clean field."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[6].en is 'this is how we must explain those twenty-five', correct for הכי מפרשי' הני עשרים וחמשה; the exchanged English is only the planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[30].en is 'on either side. ... drawn toward the south', correct for ודאתי מצפון מיתחזיא ליה. שמשוכה לצד דרום; the swap is not in the clean text."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[22].en is 'the appointed one said to them' ... the mishna of Tamid, correct for אמר להם הממונה קאי דרמיא מדות עילויה; the exchange is not in the clean text."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[36].en is 'the chamber of the lambs in the northwest, the chamber of the seals in the', correct for לשכת הטלאים בצפונית מערבית; the exchange is not in the clean text."
+     }
+    },
+    "mc1-17a-c6": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[6].en is the twenty-five text and rashi[39].en the Rav Huna text, each matching its Hebrew (הכי מפרשי' הני עשרים וחמשה; ומשנינן אמר רב הונא); no exchange in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[23].en ('which disputes the unattributed teaching') and rashi[26].en ('we do not have the reading') match דפליגי אסתמא and ולא גרסינן אלא לאו שמע מינה; no exchange in the clean page."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[32].en says 'also agrees to this', correct for ומודי בה תנא דתמיד; the 'disagrees' text is not on the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreTension says 'Rashi says the tanna of Tamid agrees about its place', matching ומודי בה תנא דתמיד; 'disagrees' is not in the clean field."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[1].speaker is 'Rav Adda bar Rav Yitzchak', matching רב אדא בריה דרב יצחק אמר; the quoted 'Rav Huna' speaker is not in the clean page."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[3].speaker is 'Rav Huna bar Rav Yehoshua', matching אמר רב הונא בריה דרב יהושע; the wrong speaker is not in the clean page."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[2].text says 'between the two teachings on the showbread chamber', matching מדרמינן לחם הפנים אלחם הפנים; 'three teachings' is not in the clean text."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text says 'two lists of the chambers differ by their direction of counting', matching מר קא חשיב דרך ימין ומר קא חשיב דרך שמאל; 'three lists' is not in the clean text."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean display.whats says 'Rashi explains that the Chamber of the Lambs was long', correctly crediting Rashi (בשתי המקצועות נראית שארוכה); 'The Gemara states' is not in the clean text."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty (\"\"), correct under P3 for this cut-off analytic topic on שמע מינה רבי אליעזר בן יעקב; the quoted ruling is not in the clean field."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment has only the west-chamber image on האי לשכה אקצויי מקציא; the sentence about later generations is not in the clean text."
+     }
+    }
+   }
+  }
+ ]
+}

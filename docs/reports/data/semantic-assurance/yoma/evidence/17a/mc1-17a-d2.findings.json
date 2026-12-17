@@ -1,0 +1,208 @@
+{
+ "reviewId": "mc1-17a-d2",
+ "daf": "17a",
+ "pageReading": "Line 1: Gemara concludes (שמע מינה) that Middot follows R. Eliezer ben Yaakov. Lines 2-5: Rav Adda son of Rav Yitzchak says the Chamber of the Lambs is set back (אקצויי מקציא), appearing south to one coming from the north and north to one coming from the south; Gemara comments it is reasonable it was southwest, proved from the Tamid/Middot showbread chamber contradiction (lines 5-7). Lines 7-8: Rav Huna son of Rav Yehoshua resolves: one Master counts by the right, the other by the left. Line 9: catchword אי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "Step 1 is the Gemara's conclusion (שמע מינה) on line 1; Rav Huna bar Rav Yehoshua speaks only at lines 7-8.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב אדא בריה דרב יצחק אמר"
+   },
+   "problem": "Line 2 attributes the west-wall explanation to Rav Adda son of Rav Yitzchak; the label of the step itself also says Rav Adda.",
+   "fix": "Rav Adda bar R. Yitzchak"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar R. Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע"
+   },
+   "problem": "Lines 7-8 attribute the right/left counting resolution to Rav Huna son of Rav Yehoshua, not Rav Adda; the step label says Rav Huna.",
+   "fix": "Rav Huna bar Rav Yehoshua"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S2 beyond the page / P5 (claims a halachic rule the page never states)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא לאו שמע מינה"
+   },
+   "problem": "The page is about the location of chambers and Middot's authorship; nothing on it concerns a rule that a doubt is treated stringently. Added to three fields.",
+   "fix": "Delete the sentence from all three fields."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts/does not match Hebrew",
+   "quote": "chamber of the lambs juts out at its corners' - at its two corners it appears elongated,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "הכי מפרשי' הני עשרים וחמשה"
+   },
+   "problem": "English of Rashi 6 belongs to the comment on לשכת הטלאים אקצויי מקציא (Rashi 28); the Hebrew of entry 6 is 'this is how we explain these twenty-five (cubits)'.",
+   "fix": "this is how we must explain those twenty-five"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts/does not match Hebrew",
+   "quote": "this is how we must explain those twenty-five",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לשכת הטלאים אקצויי מקציא"
+   },
+   "problem": "English of Rashi 28 is that of entry 6; the Hebrew is the lemma 'chamber of the lambs juts out' and its explanation that it appears elongated at two corners.",
+   "fix": "chamber of the lambs juts out at its corners' - at its two corners it appears elongated,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts/does not match Hebrew",
+   "quote": "southwest, the chamber of the hearth in the southeast, the chamber of the showbread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "נמצא אמצעו של מזבח"
+   },
+   "problem": "Hebrew of entry 18 says the middle of the altar falls at 67 and a half, the middle of the Courtyard; the English is the continuation of the chamber list (entry 37).",
+   "fix": "it turns out the middle of the altar falls at sixty-seven and a half, which is the middle of the Courtyard! But this"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English contradicts/does not match Hebrew",
+   "quote": "it turns out the middle of the altar falls at sixty-seven and a half, which is the middle of the Courtyard! But this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לשכת בית המוקד בדרומית מזרחית"
+   },
+   "problem": "Hebrew of entry 37 lists the chamber of Beit HaMoked in the southeast and showbread chamber; English is that of entry 18.",
+   "fix": "southwest, the chamber of the hearth in the southeast, the chamber of the showbread"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says opposite of Hebrew",
+   "quote": "the tanna of Tamid also disagrees to this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומודי בה תנא דתמיד"
+   },
+   "problem": "ומודי בה means the tanna of Tamid also agrees with this (as the following 'except that' shows), not disagrees.",
+   "fix": "the tanna of Tamid also agrees to this"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Rav Adda's west-wall account is refined toward the southwest and supported by Rav Huna bar Rav Yehoshua's right-versus-left counting resolution.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע"
+   },
+   "problem": "The second half of finalRuling presents an explanatory harmonization as a bottom line; only 'conclude from it' on line 1 is stated as a conclusion, and the sugya is analytical.",
+   "fix": "Keep only the line 1 conclusion or leave empty.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 30,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Sefaria English accuracy (owner layer)"
+ ]
+}
