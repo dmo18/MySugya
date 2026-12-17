@@ -1,0 +1,29 @@
+mc1-12b-i5
+
+Rulings are in /tmp/adj10/12b/rulings.json. It covers all 11 findings of mc1-12b-c7, all 10 of mc1-12b-c8 and all 9 ledger defects of mc1-12b-l4. It follows the requested shape, and I added "precedent" to the ledger entries.
+
+Counts:
+- Reviewer findings: 21 REJECTED, 0 CONFIRMED, 0 SPILLOVER.
+- Ledger defects: 4 CONFIRMED (all S3), 5 REJECTED, 0 SPILLOVER.
+
+Reviewer findings (all REJECTED):
+- c7 F1 to F10 and c8 F1 to F10 each describe a planted change that the clean page does not have. In each case I quoted the clean text and the matching Hebrew in the reason.
+  - Speakers: the clean page has Rav Dimi reporting (line 4 "כי אתא רב דימי"), Rav Nachman bar Yitzchak citing the baraita (line 19), and "Gemara" at step-02 (line 6 "תסתיים דרבי הוא").
+  - Meir and Yosei: the clean page gives Meir the "all the commandments" view and Yosei "fit neither" (line 33).
+  - Other write-up fields: "eight garments", "A baraita:" and "impure for relatives" are all correct in the clean text. No Rambam sentence appears anywhere, and both finalRuling fields are empty.
+  - Rashi English: the entries for 1, 11, 17, 32, 38, 41, 48, 51, 55 and 57 are not exchanged or reversed on the clean page.
+  - c8 F7 (coreMove, "The Gemara states that the first is linen..."): the clean text attributes this to Rashi, and Rashi 44 to 46 support it.
+- c7 F11 (S3, Rashi 57 to 61 links) is REJECTED under P14. These comments explain 13a words and sit under l41, the last Gemara line before the l42 catchword. Rashi 57 also keeps its own links to l33 and l35.
+
+Ledger defects:
+- CONFIRMED S3 (P9), 4 items: yoma-12b-s01 at dafLevel.summary, argumentFlow[step-01].text, display.oneLine and display.whats. Each states that the answer "began on 12a". That is true, since the 12a context ends "ורב פפא אמר עבודתו" and line 1 reads "עבודתו מחנכתו". But P9 allows previous-amud background only as prerequisiteKnowledge. I logged it as S3 because it is not misleading.
+- REJECTED (P14), 5 items: yoma-12b-s03 at rashi[57].links through rashi[61].links. The placement under l41 is the owner-decided convention, so these are not findings. The ledger auditor had rated them S2.
+
+Not checked:
+- Sefaria English beyond the packet.
+- Layout.
+- Anything outside packet-final.json.
+- Whether l42 "הלכה" is itself the Gemara catchword. I treated l41 as the last real line before the catchword, as the page does.
+- I read only the write-up fields the findings cite, plus the Rashi entries and segments around them. The rest of the write-up and all 62 Rashi entries were not read line by line.
+
+Verdict counts: 21 REJECTED, 4 CONFIRMED, 0 SPILLOVER in the reviewer-and-ledger total of 30 rulings (reviewer findings 21 REJECTED; ledger 4 CONFIRMED, 5 REJECTED).

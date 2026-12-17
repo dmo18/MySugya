@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-12b-c2",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: end of Rav Pappa's answer from 12a: his service initiates him, proved from vessels after Moses (baraita). Lines 4-6: Rav Dimi, Rabbi vs Rabbi Elazar b. Rabbi Shimon on common priest's belt (kilayim vs bUtz). 6-12: attempted proof from baraita (only difference is belt), 'when?', rest of year no (8 vs 4), so Yom Kippur; rejected: rest of year in shared garments. 13-19: Ravin: HP belt YK linen, year kilayim, dispute only on common priest; Rabbi kilayim, R. Elazar linen. 19-28: Rav Nachman bar Yitzchak, baraita on 'on his flesh': R. Yehuda turban and belt; R. Dosa HP YK garments fit for common priest; Rabbi two replies, shachakin. 29-31: R. Dosa follows his reasoning on 'and he shall leave them there'. 31-40: baraita: replacement HP; R. Meir all commandments; R. Yosei neither HP nor common; incident Yosef ben Elem; reasons eivah and maalin bakodesh. 41-42: Rabba bar bar Chana citing R. Yochanan: 'halakha', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "wrong number vs previous amud context",
+   "quote": "he puts on the nine garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "משמש בשמונה והדיוט"
+   },
+   "problem": "Abaye says he puts on eight garments, not nine (12a last lines).",
+   "fix": "he puts on the eight garments"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English says opposite",
+   "quote": "which is invalid only through a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינה כשירה אלא בכהן"
+   },
+   "problem": "Rashi says the service is valid only through a High Priest (not valid except by one); English reverses it.",
+   "fix": "which is valid only through a High Priest"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between two lines",
+   "quote": "difference between Yom Kippur and the rest of the year. 'when is this' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "אבנטו של כהן הדיוט רבי ור' אליעזר"
+   },
+   "problem": "English of entries 6 and 9 are swapped: entry 6 (the belt of the common priest, Rabbi and Rabbi Elazar) shows the English of entry 9 (no difference between Yom Kippur and other days; when is this).",
+   "fix": "Exchange the English of rashi[6] and rashi[9]"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged between two lines",
+   "quote": "are fit for the service. And I have heard: to include",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     48
+    ],
+    "quote": "כשרים לעבודה ואני שמעתי להביא"
+   },
+   "problem": "English of entries 16 and 48 are swapped: 16 (and the same for the common priest all the days of the year) carries 'fit for the service, I have heard'; 48 carries 'and the same applies to the common priest'.",
+   "fix": "Exchange the English of rashi[16] and rashi[48]"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "later practice added, beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רבי דוסא אומר שלא"
+   },
+   "problem": "Nothing on the page says any view became accepted practice; the page leaves the matter open.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אומר של כלאים ורבי"
+   },
+   "problem": "No Rambam or ruling appears on the page, and the sentence contradicts that the dispute is undecided.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled where unresolved",
+   "quote": "The halacha follows this conclusion: The dispute itself is not decided on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אומר של כלאים ורבי"
+   },
+   "problem": "finalRuling is filled with a ruling although the topic's own takeaway says the dispute is undecided; no ruling is stated in so many words.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ת\"ר אירע בו פסול"
+   },
+   "problem": "The baraita (Tosefta) on lines 31-34 is taught by the Sages (תנו רבנן), not said by Rabba bar bar Chana, whose statement begins only on line 41 (step-03).",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "becoming pure for relatives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ולא לכהן הדיוט"
+   },
+   "problem": "The High Priest may not become impure for relatives (Rashi 56: ואינו מטמא לקרובים); 'pure' reverses it.",
+   "fix": "becoming impure for relatives",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference put in Gemara's mouth",
+   "quote": "The Gemara states that on this reading the High Priest's belt is kilayim and the baraita teaches the common priest's is linen.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דכהן גדול בשל כלאים"
+   },
+   "problem": "The Hebrew Gemara states only the rest-of-year reading; the belt materials come from Rashi (and the English gloss).",
+   "fix": "Attribute to Rashi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "added detail",
+   "quote": "raised for a day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מעשה ביוסף בן אלם"
+   },
+   "problem": "'for a day' is not on the page.",
+   "fix": "Yosef ben Elem of Tzippori: appointed in his place, then fit for neither office."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "Sefaria English beyond comparing with Hebrew",
+  "Rashi 59-61 placement under l35 (they comment on 13a text)"
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-12b-c7",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: end of Rav Pappa's answer begun at foot of 12a: 'his service initiates him'; Gemara proves from a baraita that Moses's vessels were consecrated by anointing, later vessels by their use; so too here. Lines 4-6: Rav Dimi reports Rabbi and R. Elazar b. R. Shimon dispute the common priest's belt, kilayim vs butz, unattributed. Lines 6-11: Gemara (tistayem) tries to prove Rabbi says kilayim from a baraita (only difference HP/common priest is the belt, Rabbi; R. Elazar: not even the belt): when? not rest of year (8 vs 4 garments), so Yom Kippur. Lines 12-13: rejected: rest of year, in the shared garments. Lines 13-19: Ravin: HP belt on YK all agree butz, rest of year all agree kilayim; dispute only on common priest's belt all year, Rabbi kilayim, R. Elazar butz. Lines 19-28: Rav Nachman bar Yitzchak: we too learned it: 'yilbash' on terumat hadeshen: R. Yehuda: includes turban and belt; R. Dosa: includes HP's YK garments, fit for common priest; Rabbi: two objections (HP YK belt is not common priest's belt; garments of severe sanctity cannot serve light sanctity); rather it includes worn garments. Lines 29-31: R. Dosa consistent: baraita 'vehinicham sham' requires genizah; R. Dosa: only not to be used on another YK. Lines 31-41: baraita (tanu rabbanan): disqualified HP replaced; first returns; R. Meir: all HP mitzvot on second; R. Yosei: second fit for neither; R. Yosei cites Yosef ben Elem of Tzippori, Sages said same; HP due to eivah, common priest due to maalin bakodesh. Lines 41-42: Rabba bar bar Chana citing R. Yochanan: 'halakha', cut off, continues on 13a. Rashi: 1-4 on avodato mechanakhto and vessels; 5-9 girsa (no 'on YK'); 10-23 the attempted proof and rejection; 23-28 Ravin vs Rav Dimi same except attribution; 29-37 the verse and turban/belt; 38-46 R. Dosa and Rabbi's first objection; 47-54 shechakin and Rashi's dissent from heard explanation; 54-56 R. Dosa lit'ameih and R. Meir's list; 57-62 on 13a text.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names (two amoraim exchanged through the topic)",
+   "quote": "Rav Nachman bar Yitzchak reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     19
+    ],
+    "quote": "כי אתא רב דימי אמר אבנטו של כהן הדיוט"
+   },
+   "problem": "Throughout this topic Rav Dimi and Rav Nachman bar Yitzchak are exchanged. Line 4 has Rav Dimi report the dispute without naming who holds which; line 19 has Rav Nachman bar Yitzchak say 'we too have learned it' and cite the baraita. The topic credits the report to Rav Nachman bar Yitzchak and the supporting baraita to Rav Dimi (also in the hint, coreTension, coreMove, takeaway, memoryAnchor, steps 1 and 6, and misconception 2). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Dimi reports the dispute (step 1, speaker Rav Dimi); Rav Nachman bar Yitzchak cites the baraita in support (step 6, speaker Rav Nachman bar Yitzchak); correct every listed field accordingly."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תסתיים דרבי הוא"
+   },
+   "problem": "The attempted proof 'tistayem' (line 6) is the anonymous Gemara, as the step's own text says ('The Gemara suggests'). No amora speaks here; Rav Dimi only reported the dispute on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הכא נמי עבודתו מחנכתו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any codified ruling; lines 1-3 only state that his service initiates him, with a baraita as support.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (contradicts the previous amud's context lines)",
+   "quote": "he puts on the nine garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עבודתו מחנכתו"
+   },
+   "problem": "The context line of 12a reads 'אמר אביי לובש שמונה ומהפך בצינורא': Abaye says he puts on the eight garments, not nine. (Hebrew cited from this amud line 1 for form; the contradicting words are on 12a line 42 of the context.)",
+   "fix": "he puts on the eight garments",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ת\"ר אירע בו פסול"
+   },
+   "problem": "The teaching is introduced with 'tanu rabbanan' (line 31): it is a baraita, not a Mishnah. The topic's own whats and step 1 call it a baraita.",
+   "fix": "A baraita:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure), against Rashi",
+   "quote": "does not become pure for relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואינו מטמא לקרובים"
+   },
+   "problem": "Rashi says he does not become impure (contract corpse impurity) for relatives. 'Pure' reverses the restriction.",
+   "fix": "does not become impure for relatives"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "א\"ר יוחנן הלכה"
+   },
+   "problem": "The topic's dispute between Rabbi Meir and Rabbi Yosei is undecided on this amud; Rabbi Yochanan's halakha statement is cut off after 'halakha' at line 42, and the topic's takeaway is open_question. finalRuling must be empty; its text is also just the takeaway copied after 'The halacha follows this conclusion'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew",
+   "quote": "which is invalid only through a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינה כשירה אלא בכהן"
+   },
+   "problem": "Rashi says the Yom Kippur service is valid only with a High Priest ('einah kesheirah ela'). 'Invalid only through' reverses it.",
+   "fix": "which is valid only with a"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Dosa follows his reasoning, as it was taught: and he shall leave them there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לעולם בשאר ימות השנה"
+   },
+   "problem": "The helper English of Rashi 17 and 55 is exchanged. Rashi 17 reads 'השנה: לעולם בשאר ימות השנה.' (end of the previous comment and the heading 'actually, during the rest of the year') but shows the translation of 55 about Rabbi Dosa and 'and he shall leave them there'; Rashi 55 (דוסא לטעמיה דתניא והניחם שם... כל) shows 'of the year. actually, during the rest of the year'.",
+   "fix": "rashi[17].en: \"of the year. 'actually, during the rest of the year' -\"; rashi[55].en: \"Dosa follows his reasoning, as it was taught: and he shall leave them there, etc.' Regarding the Yom Kippur garments it is written: ... and leave them there.' 'all\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "But this does not seem right to me, for granted, regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "ר' דוסא אומר להביא"
+   },
+   "problem": "The helper English of Rashi 38 and 51 is exchanged. Rashi 38 reads 'כלים: ר' דוסא אומר להביא. ארבעה' but shows 'But this does not seem right to me...', which translates 51 'ואין נראה בעיני דבשלמא גבי'; Rashi 51 shows 'garments. Rabbi Dosa says: to include - the four', which translates 38.",
+   "fix": "rashi[38].en: \"garments. 'Rabbi Dosa says: to include' - the four\"; rashi[51].en: \"But this does not seem right to me, for granted, regarding\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[57].links",
+    "rashi[58].links",
+    "rashi[59].links",
+    "rashi[60].links",
+    "rashi[61].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 placement (Rashi on next-amud words shown under the last line)",
+   "doubt": true,
+   "quote": "",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "מהו דתימא"
+   },
+   "problem": "From the middle of Rashi 57 on, Rashi explains words of 13a (שאם עבר ועבד, פשיטא, מהו דתימא, טומאה שכיחא). They are shown under line 41 (Rabba bar bar Chana's opening), whose words they do not explain. There is no line on this amud they could attach to, so this is likely a layout convention; logged only.",
+   "fix": "No change needed if this is the convention for page-end Rashi; otherwise note in the helper English that these comments refer to the next amud."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot targets (12a, 7b, 13a ids) cannot be checked from the packet",
+  "Hebrew letters against a printed Vilna",
+  "Segment English (owner layer) read for consistency only; no segment English finding filed",
+  "F4 rests on a context line of 12a (line 42 'לובש שמונה'), which the selfcheck cannot cite; Hebrew field cites this amud only for form"
+ ]
+}

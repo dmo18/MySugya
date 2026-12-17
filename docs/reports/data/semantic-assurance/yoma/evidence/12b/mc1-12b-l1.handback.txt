@@ -1,0 +1,17 @@
+Ledger audit of Yoma 12b, review id mc1-12b-l1. Filled ledger: /tmp/rev/mc1-12b-l1/ledger.json.
+
+1. Entries filled: 193, across the three topics (s01 lines 1-3, s02 lines 4-30, s03 lines 31-42). Every SEMANTIC entry has quoted claims, and every METADATA entry has a specific note.
+2. Claims quoted: 448. The quotes come from Vilna Gemara lines and from Rashi entries, and from the 12a foot for the s01 background item.
+3. Defects recorded: S1=0, S2=1, S3=2. I wrote no leadRuling.
+   - S2, s03 learning.memoryAnchor: "raised for a day" adds a detail the Hebrew does not give. Lines 36-37 say only that Yosef ben Elem was appointed in the High Priest's place, with no duration.
+   - S3, s03 learning.coreTension: it states as a general "cannot" what Rabbi Yosei and the Sages say. Rabbi Meir's view on whether the replacement serves is not stated on the page.
+   - S3, s03 prerequisiteKnowledge[0]: "before Yom Kippur" is not in the baraita on lines 31-32.
+4. Other things filled:
+   - dafEndState is COMPLETE for s01 and s02, and MID_SENTENCE for s03 (the amud ends on "הלכה", cut off).
+   - The 16-category staleContentSweep is filled for each topic with specific notes.
+   - I filled the s01 `continuity` block (previous amud 12a, lines 35-45), because the checker required it for the Rav Pappa speaker and the background item.
+   - I removed previous-amud quotes from fields that may not rest on 12a. Those are step-01.text, oneLine and whats on s01, which now cite line 1 of this amud instead.
+   - I did not flag P11 for the last words of Rabbi Dosa's statement at the head of line 31. Segment 12b.10 begins on line 29, inside s02's range, so the ruling on 3b covers it.
+5. Checker result: ledger-check reports FAIL. The only problems left are the three recorded defects, which need a repair or a lead ruling. It reports no quote or structure problems.
+
+mc1-12b-l1: defects S1=0 S2=1 S3=2

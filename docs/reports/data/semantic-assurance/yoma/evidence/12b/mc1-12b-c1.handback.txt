@@ -1,0 +1,8 @@
+I read the Hebrew of Yoma 12b first (Vilna lines 1-42 and the pointed segments), then all 62 Rashi lines. After that I checked every write-up field in the 3 topics, the summary and the glossary, along with the Rashi links, source links and line ranges. Findings are in /tmp/rev/mc1-12b-c1/findings.json and pass reviewer_selfcheck.py.
+- Reversed words: Rashi 1 and the topic 0 summary (`whats`) say "invalid" for Rashi's "valid only through a High Priest". The topic 1 summary says the Gemara "accepts" the proof where it rejects it.
+- Wrong numbers in topic 1: "three objections" (the Hebrew is שתי תשובות, two), "three priests", "the High Priest's three belts" and "three names, three views".
+- Wrong speaker: topic 2 step 1 names Rabba bar bar Chana for the baraita.
+- Beyond the page: topic 1 calls the baraita a Mishnah, its `finalRuling` is filled in for an undecided dispute, and topic 2 adds a line about the Rambam.
+- Rashi English exchanged between entries 12 and 60, and between 17 and 57.
+- Logged S3s: "raised for a day" in a memory anchor is not on the page. Rashi 59-61 comment on Gemara printed on 13a but are linked to lines on this page (marked as doubtful).
+mc1-12b-c1: S1=10 S2=3 S3=2

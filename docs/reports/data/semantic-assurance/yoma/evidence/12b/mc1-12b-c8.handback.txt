@@ -1,0 +1,39 @@
+mc1-12b-c8
+
+Findings are in /tmp/rev/mc1-12b-c8/findings.json. reviewer_selfcheck.py reports "OK: form checks pass". There are 10 findings: 8 S1, 2 S2, 0 S3.
+
+**Writeup layer**
+- F1 and F2 (S1): Rabbi Meir and Rabbi Yosei are exchanged through the whole of sugyot[2]. The Hebrew gives Meir "all the commandments of the High Priesthood are upon the second". It gives Yosei "fit neither as High Priest nor as common priest", and Yosei tells the Yosef ben Elem incident. The sugyot[2] write-up says the opposite in these places:
+  - the oneLine, whats and hint
+  - coreTension, coreMove, learningBlocker and ahaMoment
+  - argumentFlow[0].text and argumentFlow[1] (speaker, text, label)
+  - misconceptions[0] and [1]
+  - quizSeeds[0] and visualizableElements[0]
+
+  The page summary has it right. F2 is the argumentFlow[0].text part, filed separately.
+- F3 (S1): sugyot[0].prerequisiteKnowledge[0] says Abaye "puts on the nine garments". The previous-amud context lines say eight (לובש שמונה). I cited line 11 of this page (the eight against four contrast), since the 12a line is outside this page's lines.
+- F4 (S2, P3): sugyot[0].finalRuling holds "The halacha follows this conclusion...". The Gemara makes no ruling there, so it should be empty.
+- F5 (S1): sugyot[1].argumentFlow[1].speaker is "Rabbi". The proposal "conclude that it is Rabbi who holds kilayim" is the Gemara's. The step's own text says "The Gemara suggests".
+- F6 (S2): sugyot[1].learning.ahaMoment adds "The Rambam rules in accordance with this view." Nothing on the page supports it.
+- F7 (S2, flagged doubtful): sugyot[1].learning.coreMove says "The Gemara states that the first is linen and the common priest's is kilayim." The Gemara says only that the two belts are not the same. Linen against kilayim is Rashi's reading.
+
+**Rashi English layer**
+- F8 (S1): the English of rashi[11] and rashi[32] is exchanged.
+- F9 (S1): the English of rashi[41] and rashi[48] is exchanged.
+- F10 (S1): rashi[57].en says "his service is invalid". The Hebrew says עבודתו כשירה, "valid", and the next line confirms he is a valid High Priest.
+
+**Checked with no finding:**
+- All 62 Rashi links.
+- The line ranges, including the P11 shared line 31.
+- The source refs: lines and segment ids matched everywhere I checked.
+- The Rav Pappa speaker in sugyot[0]. 12a's last line gives Rav Pappa as the one whose answer begins "עבודתו".
+- The glossary and the page summary.
+- The Sefaria English shown beside the Gemara segments, read through once. I found no disagreement with the Hebrew.
+
+**Not checked:**
+- Whether the relatedSugyot targets on other amudim exist.
+- Whether the topic tags fit the content.
+- Layout and printed geometry.
+- Anything that rests on other editions or commentaries.
+
+mc1-12b-c8: S1=8 S2=2 S3=0

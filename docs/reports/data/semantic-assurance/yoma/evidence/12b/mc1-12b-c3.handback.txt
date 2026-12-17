@@ -1,0 +1,18 @@
+I read all 42 Vilna lines and the pointed segments of 12b first. Then I checked all 62 Rashi lines, both their helper English and which Gemara segment each is shown under. After that I checked every write-up field of the 3 topics, the summary and the glossary, along with line ranges and source links. The 15 segment English texts were compared against the write-up.
+
+Findings:
+- **Wrong speaker:**
+  - Rav Dimi's report is credited to Rabbi Yehuda throughout topic 1.
+  - The ash-removal reading is credited to Rav Dimi when it is Rabbi Yehuda's.
+  - The Yosef ben Elem step in topic 2 names Rabba bar bar Chana as speaker; it is Rabbi Yosei.
+- **Wrong layer and beyond the page in topic 0:** a Rashi point is put in the Gemara's mouth, and a sentence about later practice is added.
+- **Topic 2:**
+  - Its bottom line (`finalRuling`) is filled in although the dispute is undecided and Rabbi Yochanan's statement is cut off.
+  - A quiz question asks for "three reasons" where the page gives two.
+  - The summary says the replacement does not become "pure" for relatives; Rashi says "impure".
+- **Rashi helper English:** entry 1 is reversed (it says "invalid" where Rashi says "valid"). The English of entries 16/53 and of entries 52/56 is swapped.
+- **Logged at S3:** Rashi entries 58-60 explain words on 13a but are shown under the Yosef ben Elem line (l35). This is probably unavoidable, since a Rashi entry cannot be linked to the next amud.
+
+Not checked: the related-topic targets on 7b, 12a and 13a, and Rashi's citations of Shevuot 15a and Tamid 4a. The form check (`reviewer_selfcheck.py`) passes. Findings file: /tmp/rev/mc1-12b-c3/findings.json
+
+mc1-12b-c3: S1=9 S2=3 S3=1

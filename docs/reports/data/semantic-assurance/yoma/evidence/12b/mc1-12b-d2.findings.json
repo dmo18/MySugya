@@ -1,0 +1,471 @@
+{
+ "reviewId": "mc1-12b-d2",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: Rav Pappa (end of 12a) 'his service initiates him', supported by baraita on Moshe's vessels. 4-30: Rav Dimi (4-6) reports Rabbi and R. Elazar b'R. Shimon dispute the common priest's belt; Gemara tries a baraita proof (6-11), rejects (12); Ravin clarifies (13-18); Rav Nachman bar Yitzchak's baraita on 'al besaro' with R. Yehuda (19-21), R. Dosa (22-23), Rabbi's two answers (24-28), R. Dosa's consistency (29-31). 31-42: baraita, R. Meir vs R. Yosei on the replacement KG (31-34), R. Yosei's Yosef ben Elem case (35-40), Rabba bar bar Hana in R. Yohanan's name 'halakha' cut off (41-42).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (added later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "עבודתו מחנכתו מי לא תניא"
+   },
+   "problem": "The Rambam's ruling appears nowhere on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "Moshe's spoon vs. Solomon's spoon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "עבודתן מחנכתן הכא נמי"
+   },
+   "problem": "Solomon and a spoon are not on the page; the page speaks of vessels after Moshe.",
+   "fix": "Use vessels made after Moshe."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Shimon b'R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ורבי אלעזר בר' שמעון"
+   },
+   "problem": "The Hebrew names Rabbi Elazar son of Rabbi Shimon; the write-up reverses the name into Rabbi Shimon son of R. Elazar, a different sage.",
+   "fix": "Rabbi Elazar b'Rabbi Shimon."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Elazar b'R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ורבי אלעזר בר' שמעון"
+   },
+   "problem": "The sage is Rabbi Elazar son of Rabbi Shimon, not son of R. Elazar.",
+   "fix": "Rabbi Elazar b'Rabbi Shimon."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Shimon b'R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ורבי אלעזר בר' שמעון"
+   },
+   "problem": "Names a nonexistent sage; the linen view is Rabbi Elazar son of Rabbi Shimon.",
+   "fix": "Rabbi Elazar b'Rabbi Shimon."
+  },
+  {
+   "id": "F6",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs[0].lineId"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "l06",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   },
+   "problem": "Step 2 is Rav Dimi's report, which stands on lines 4-6 in segment l04. The link names l06 / line 6, the Gemara's baraita proof, outside Rav Dimi's words.",
+   "fix": "Link yoma-012b-l04, line 4."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Baraita / R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "רבי אומר שתי תשובות בדבר"
+   },
+   "problem": "The two rebuttals are spoken by Rabbi (Yehuda HaNasi), as the step's own text says, not R. Yehuda, who is the speaker of lines 19-21.",
+   "fix": "Rabbi (in a baraita)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "on the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "נמי תנינא על בשרו"
+   },
+   "problem": "Al besaro is a verse (Lev. 6:3) on which a baraita is taught, not a Mishnah.",
+   "fix": "a baraita on the verse 'al besaro'.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page / two parts disagree",
+   "quote": "is a separate halachic discussion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אף אנן נמי תנינא"
+   },
+   "problem": "Rav Nachman's 'we too have learned' brings the baraita as support for the kilayim tradition (Rashi 28: Rabbi is the one who says kilayim). Calling it a separate discussion that does not corroborate Rabbi's position contradicts this.",
+   "fix": "Say Rav Nachman cites the baraita as support that Rabbi holds kilayim.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "לא נחלקו אלא באבנטו"
+   },
+   "problem": "finalRuling states a halachic conclusion for what is a tannaitic dispute (Rabbi vs Rabbi Elazar b'Rabbi Shimon) that its own text calls open; no ruling is stated on the lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong direction",
+   "quote": "may not be reused at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מלמד שטעונין גניזה רבי דוסא אומר שלא"
+   },
+   "problem": "Genizah is the first baraita's view; R. Dosa disagrees and says only that the garments may not be used on another Yom Kippur, which is why a common priest may use them. The correction gives R. Dosa the opposite, no reuse at all.",
+   "fix": "R. Dosa holds only that the High Priest may not use them on another Yom Kippur."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text",
+    "summary",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "R. Dosa holds this means he may not reuse them even on a later Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מלמד שטעונין גניזה רבי דוסא אומר שלא"
+   },
+   "problem": "The step presents the genizah teaching as R. Dosa's consistency; it is the other view, and R. Dosa says only not on another Yom Kippur.",
+   "fix": " 'Leave them there' teaches genizah (anonymous); R. Dosa says only that he may not use them on another Yom Kippur."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P1/P3",
+   "quote": "13a continues",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   },
+   "problem": "States what the continuation on 13a says, and fills finalRuling for an unresolved topic.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "cannot become pure for relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואינו מטמא לקרובים ומוזהר על האלמנה"
+   },
+   "problem": "The High Priest may not become impure for relatives; 'pure' reverses it.",
+   "fix": "cannot become impure for relatives.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ר' יוסי מעשה"
+   },
+   "problem": "The Yosef ben Elem case is told by Rabbi Yosei as proof, not by the Gemara.",
+   "fix": "R. Yosei."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "the obligations of the High Priesthood are upon him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כדאמרינן במסכת שבועות"
+   },
+   "problem": "The English of entries 4 and 56 is exchanged: entry 4 (Shevuot, anointing) shows the 'all the mitzvot of the High Priesthood' English, and entry 56 shows the Shevuot English.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged Rashi English",
+   "quote": "he does not serve in the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הכפורים דהא בכהן הדיוט אין"
+   },
+   "problem": "The English of entries 8 and 57 is exchanged.",
+   "fix": "Swap them back."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "which are invalid for the common priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שכשרים להדיוט כל"
+   },
+   "problem": "Hebrew says the garments are fit (כשרים) for the common priest; English says invalid.",
+   "fix": "which are valid for the common priest."
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added or wrong content",
+   "quote": "wave-offering fork",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "התזת צנורא מפי עם הארץ"
+   },
+   "problem": "Nothing about a wave-offering fork is in the Hebrew; it is a splash (spray) from the am ha'aretz's mouth.",
+   "fix": "a spray from the mouth of an am ha'aretz.",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S3",
+   "rule": "P7",
+   "quote": "an alternate view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ואני שמעתי להביא"
+   },
+   "problem": "Hebrew says only 'and I heard'.",
+   "fix": "but I have heard (that it comes) to include"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "the common priest's belt differs from the KG's belt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אבנטו של כהן הדיוט"
+   },
+   "problem": "States as fact what the Gemara treats as the very question.",
+   "fix": "Drop the assertion."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "conflicting traditions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "כי אתא רבין אמר"
+   },
+   "problem": "Ravin clarifies Rav Dimi rather than conflicting.",
+   "fix": "complementary traditions"
+  },
+  {
+   "id": "F23",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[5].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "l22",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ועוד"
+   },
+   "problem": "The step also covers the second rebuttal and worn garments in l26 (lines 26-28), linked only to l22.",
+   "fix": "Add l26."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot ids and conceptRefs (outside the packet)",
+  "Rashi 59-61 comment on 13a words and are shown under l35/l41; treated as boundary convention",
+  "Hebrew letters against print"
+ ]
+}

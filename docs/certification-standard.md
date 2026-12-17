@@ -204,6 +204,14 @@ added here in the same pull request, and applies to all later pages.
   (ruled on 5a, 2026-12-16, after two blind rechecks rated the 5a note S2
   and four earlier reviewers rated it S3).
 
+- **P14 Rashi on the next amud's Gemara.** Cross-daf links are prohibited,
+  so a printed Rashi line that explains Gemara words standing on the next
+  amud shows under this amud's last Gemara line before the catchword. A
+  printed line that ends a comment on this amud and begins such a comment
+  keeps its own link and adds that last line. Placed that way, it is not a
+  finding; placed anywhere else, it is S2 (owner decision on 12b,
+  2026-12-17).
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing

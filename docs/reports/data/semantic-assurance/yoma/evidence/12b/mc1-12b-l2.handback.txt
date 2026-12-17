@@ -1,0 +1,11 @@
+Ledger for 12b is filled at /tmp/rev/mc1-12b-l2/ledger.json (review id mc1-12b-l2).
+
+1. Entries filled: 193 (s01 58, s02 84, s03 51). METADATA entries carry a specific note. Each topic has dafEndState and a staleContentSweep note per category. dafEndState is COMPLETE for s01 and s02 and MID_SENTENCE for s03 (line 42 "הלכה" is cut off).
+2. Claims quoted: 437 (s01 135, s02 192, s03 110). Quotes come from Vilna Gemara lines, Rashi entries and, for the end of segment l29 (Rabbi Dosa "not used on another Yom Kippur", which stands on line 31, outside s02's range), the pointed segment.
+3. Previous-amud use: only s01 argumentFlow[step-01].speaker (Rav Pappa) and prerequisiteKnowledge[0], marked previousAmudContext. The checker required a continuity declaration for s01, so I added one covering 12a lines 35 to 45.
+4. Defects recorded: S1=0, S2=0, S3=0. I found nothing the Hebrew or Rashi contradicts or fails to support. Two points I judged not to be findings:
+   - s03 attributes the enmity and "one raises in holiness" reasons to Rabbi Yosei and the Sages, though the Hebrew gives them without a named speaker. The screen English and Rashi entry 58 support the attribution.
+   - Several fields say "the answer begun on 12a". I quoted only line 1 for those and the 12a lines for the speaker and background.
+5. Checker: ledger-check --daf 12b returned "ledger check: PASS".
+
+mc1-12b-l2: defects S1=0 S2=0 S3=0

@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-12b-c8",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: answer begun on 12a (Rav Pappa): his service initiates him, baraita on Moses's vessels. 4-6: Rav Dimi, Rabbi vs R. Elazar b. R. Shimon on common priest's belt. 6-12: attempted proof from baraita (only difference is belt), when? Yom Kippur; rejected: rest of year, shared garments. 13-19: Ravin specifies; 19-28: Rav Nachman bar Yitzchak baraita, R. Yehuda, R. Dosa, Rabbi's two replies. 29-31: R. Dosa follows his reasoning (genizah). 31-41: baraita, replaced High Priest: R. Meir all commandments on second; R. Yosei fit for neither, incident of Yosef ben Elem; reasons eivah and maalin. 41-42: Rabba bar bar Chana citing R. Yochanan: halakha (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through topic)",
+   "quote": "Rabbi Yosei says all the commandments of the High Priesthood are upon the second (Rashi: he does not let his hair grow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "כל מצות כהונה גדולה עליו דברי ר' מאיר ר'"
+   },
+   "problem": "The baraita gives Rabbi Meir the view that all High Priesthood commandments are upon the second, and Rabbi Yosei the view that he is fit for neither office, and Yosei tells the Yosef ben Elem incident (line 35 'אמר ר' יוסי מעשה'). The topic exchanges Meir and Yosei throughout (the page summary has it right).",
+   "fix": "Swap Rabbi Meir and Rabbi Yosei in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei: all the commandments of the High Priesthood are upon the second. Rabbi Meir: the second is fit neither",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר' יוסי אומר ראשון חוזר לעבודתו שני אינו ראוי"
+   },
+   "problem": "Same exchange in the dispute step.",
+   "fix": "Rabbi Meir: all commandments upon the second; Rabbi Yosei: fit neither."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (contradicts context)",
+   "quote": "he puts on the nine garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "משמש בשמונה והדיוט בארבעה"
+   },
+   "problem": "Previous amud (12a last lines) says Abaye: he puts on eight garments, not nine.",
+   "fix": "he puts on the eight garments"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עבודתו מחנכתו מי לא תניא"
+   },
+   "problem": "finalRuling states a halakhic ruling the Gemara does not make; it is merely the topic's takeaway reworded, and the Gemara here is a discussion that does not rule.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "\"speaker\": \"Rabbi\" (step-02)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תסתיים דרבי הוא"
+   },
+   "problem": "The proposal 'conclude that it is Rabbi who holds kilayim' is the Gemara's, not Rabbi's; the step's own text says 'The Gemara suggests'. Rabbi is only quoted inside the baraita.",
+   "fix": "speaker: Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "later practice / beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "דאמר של כלאים דתניא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "P5 inference put in the Gemara's mouth",
+   "quote": "The Gemara states that the first is linen and the common priest's is kilayim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "לא זה הוא אבנטו של"
+   },
+   "problem": "The Gemara only says the two belts are not the same; that the first is linen and the other kilayim is Rashi's reading (and the sentence is garbled after a semicolon).",
+   "fix": "Rashi reads it as: the High Priest's Yom Kippur belt is linen, the common priest's is kilayim.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than Hebrew (exchanged lines)",
+   "quote": "his flesh, etc' - and it should have written 'and linen trousers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "גדול משמש בשל כלאים וקאמר"
+   },
+   "problem": "English of 11 belongs to Rashi 32 (על בשרו... ומכנסי בד) and English of 32 belongs to 11 ('the High Priest serves in kilayim, and [the Gemara] says'). Each line's English is exchanged.",
+   "fix": "Exchange the English of 11 and 32."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other than Hebrew (exchanged lines)",
+   "quote": "are fit for the service. And I have heard: to include",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ימות השנה שלא תאמר והניחם שם"
+   },
+   "problem": "English of 41 translates the Hebrew of 48 and vice versa.",
+   "fix": "Exchange the English of 41 and 48."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed Rashi",
+   "quote": "his service is invalid,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "עבודתו כשירה"
+   },
+   "problem": "Hebrew says his service is valid (כשירה); next line explains he is a valid High Priest.",
+   "fix": "his service is valid,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim",
+  "topicTags fit",
+  "Sefaria English beyond a read-through",
+  "printed layout"
+ ]
+}

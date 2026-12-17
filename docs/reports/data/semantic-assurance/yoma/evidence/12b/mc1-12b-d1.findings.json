@@ -1,0 +1,475 @@
+{
+ "reviewId": "mc1-12b-d1",
+ "daf": "12b",
+ "pageReading": "L1-3: end of a statement begun on 12a: 'his service initiates him'; proof from a baraita: the vessels Moshe made were consecrated by anointing, later ones by their service; so too here. L4-6: Rav Dimi: the common priest's belt is disputed by Rabbi and R. Elazar b'R. Shimon, one says kilayim, one says linen (no attribution). L6-13: Gemara tries to show Rabbi says kilayim from the baraita 'the only difference between HG and common priest is the belt' (Rabbi) vs R. Elazar b'R. Shimon 'not even the belt'; if the rest of the year there are many differences (8 vs 4 garments), so it must be Yom Kippur; rejected (amri): rest of the year, regarding the shared garments (Rashi: then Rabbi would hold the common belt linen). L13-19: Ravin: HG belt on YK all agree linen; rest of the year all agree kilayim; dispute only on the common priest's belt (all year incl. YK): Rabbi kilayim, R. Elazar b'R. Shimon linen (Rashi: no real difference from Rav Dimi, only specification). L19-29: Rav Nachman bar Yitzchak supports from a baraita: 'al besaro ... yilbash' (Lev 6): R. Yehuda: to include mitznefet and avnet for terumat hadeshen; R. Dosa: the HG's YK garments are fit for a common priest; Rabbi: two refutations: the HG's YK belt is not the common priest's belt (so Rabbi holds common belt kilayim), and garments of greater sanctity are not used for lesser; rather 'yilbash' includes worn-out garments. L29-31: R. Dosa is consistent: baraita 'and he shall leave them there' teaches genizah (first view); R. Dosa: only that he not use them on another YK. L31-41: baraita: disqualified HG replaced; R. Meir: first returns, second has all HG mitzvot; R. Yosei: first returns, second fit for neither; R. Yosei's incident of Yosef ben Elem of Tzippori, Sages ruled likewise; HG due to enmity, common priest because one raises in holiness and does not lower. L41-42: Rabba bar bar Chana citing R. Yochanan: 'halacha' - catchword, continues on 13a. Rashi 57-62 comment on 13a's text.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "which is invalid only through a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינה כשירה אלא בכהן"
+   },
+   "problem": "Rashi says the Yom Kippur service is VALID only through a High Priest (שאינה כשירה אלא בכהן); the English says 'invalid only', reversing it.",
+   "fix": "the Yom Kippur service itself, which is valid only through a"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7, exchanged line)",
+   "quote": "since he is indeed a valid High Priest, only the Sages said he should not serve that way because of rivalry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "וימשחם ויקדש אותם מכאן ואילך"
+   },
+   "problem": "Entry 3 is the verse citation (Numbers 7) 'and he anointed them and sanctified them; from then on new vessels were not anointed'. The English given belongs to entry 58 (rivalry, four garments).",
+   "fix": "(Numbers 7): 'and he anointed them and sanctified them' - from this point on, new vessels were not anointed"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7, exchanged line)",
+   "quote": "and he anointed them and sanctified them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לא לישתמש משום איבה"
+   },
+   "problem": "Entry 58 says he is a valid High Priest and the Sages barred him only because of rivalry, but in four garments his service is invalid since he lacks garments; 'that the second returns to his service'. The English given is entry 3's verse about anointing vessels.",
+   "fix": "since he is indeed a valid High Priest, only the Sages said he should not serve because of rivalry; but in four garments it is certainly invalid, since he is missing garments. 'that the second returns to his service' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7, exchanged line)",
+   "quote": "a pot for his master, he should not pour a cup for his master in them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ומצנפת ואבנט אין ביניהם אלא"
+   },
+   "problem": "Entry 22 reads 'and the turban and the belt; there is nothing between them except'. The English given is entry 50's line about cooking a pot for one's master.",
+   "fix": "and the turban and the belt; there is nothing between them except"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7, exchanged line)",
+   "quote": "and the turban, there is nothing between them except",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "קדרה לרבו לא ימזוג בהן כוס לרבו"
+   },
+   "problem": "Entry 50 reads '(garments in which one cooked) a pot for his master, he should not pour a cup for his master in them'. The English given is entry 22's line about the four shared garments.",
+   "fix": "a pot for his master, he should not pour a cup for his master in them."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added wrong content in Rashi helper English",
+   "quote": "a splash from the wave-offering fork from an am ha'aretz's mouth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "התזת צנורא מפי עם הארץ"
+   },
+   "problem": "צנורא here is a drop of spittle sprayed from the am ha'aretz's mouth (מפי עם הארץ); a fork does not come from a mouth, and 'wave-offering' is not in the line at all.",
+   "fix": "through a seminal emission or through a spray of spittle from the mouth of an am ha'aretz",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en",
+    "rashi[54].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the removal of the ashes we say further on",
+   "problem": "Entry 52 is הוצאת הדשן (taking the ash pile out) and entry 54 is תרומת הדשן (the daily shovelful); both are rendered 'the removal of the ashes', so Rashi's contrast reads as self-contradictory.",
+   "fix": "entry 52: 'the taking out of the ashes (hotza'at hadeshen)'; entry 54 keep 'the removal (terumat hadeshen)'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[58].links",
+    "rashi[59].links",
+    "rashi[60].links",
+    "rashi[61].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 test (Rashi under a line it does not explain), downgraded: no target on this amud",
+   "problem": "Entries 57 (second half) to 61 comment on 13a's text (שאם עבר ועבד, פשיטא, מהו דתימא, טומאה שכיחא, נימרו אינהו) but are shown under 12b l35 and l41, which they do not explain. Cross-daf links are not available, so flagged for the lead.",
+   "fix": "lead to decide; perhaps treat as boundary entries",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   },
+   "problem": "Step 1 rests on line 4, where Rav Dimi reports the dispute (the Gemara frames it). Rabbi does not speak there; he is only one of the disputants named.",
+   "fix": "Gemara (Rav Dimi's report)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "R. Dosa b'Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ורבי אלעזר בר' שמעון"
+   },
+   "problem": "The disputant opposite Rabbi in Rav Dimi's and Ravin's reports is Rabbi Elazar son of Rabbi Shimon (lines 5, 18). There is no 'R. Dosa b'Rabbi Shimon'; R. Dosa appears only in the baraita on line 22. Other fields of the same topic (hint, finalRuling, quiz) correctly say R. Elazar b'Rabbi Shimon.",
+   "fix": "R. Elazar b'Rabbi Shimon (step-03 label: 'Ravin: Rabbi says kilayim, R. Elazar b'R. Shimon says linen')"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[2].misconception",
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi rebuts Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רבי דוסא אומר להביא"
+   },
+   "problem": "In the baraita the reading that the Yom Kippur garments are fit for a common priest is Rabbi Dosa's (line 22), and Rabbi's two refutations answer Rabbi Dosa. 'Rabbi Elazar' is credited with R. Dosa's view in these fields.",
+   "fix": "Replace 'Rabbi Elazar' with 'R. Dosa' in each of these fields."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong name (P8)",
+   "quote": "Rabbi Elazar: the YK garments become usable by an ordinary priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ואזדא ר' דוסא לטעמיה"
+   },
+   "problem": "Steps 5 to 7 credit Rabbi Elazar with R. Dosa's reading (line 22), Rabbi's rebuttal of it (line 24) and the consistency note (line 29: ואזדא ר' דוסא לטעמיה). The step notes themselves still say R. Dosa.",
+   "fix": "step-05 speaker 'R. Dosa'; replace 'Rabbi Elazar' with 'R. Dosa' in step-05 label/text, step-06 label, step-07 label/text."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / wrong speaker",
+   "quote": "teaches the YK garments require genizah, so R. Dosa holds they may not be reused even on a later Yom Kippur",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מלמד שטעונין גניזה רבי דוסא אומר שלא"
+   },
+   "problem": "In the baraita on lines 29-31 the genizah reading is the anonymous first view; R. Dosa disagrees and reads 'leave them there' only as 'not to be used on another Yom Kippur', which is why he can let a common priest use them (his consistency). The write-up makes genizah R. Dosa's view, and misconceptions[2].correction even says his 'own genizah teaching holds these garments may not be reused at all'.",
+   "fix": "The baraita's first view: 'and he shall leave them there' teaches they require genizah. R. Dosa says it only means the High Priest may not use them on another Yom Kippur, so they need no genizah and a common priest may use them, consistent with his reading of 'yilbash'."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a baraita on the Mishnah 'al besaro yilbash'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "על בשרו מה תלמוד לומר ילבש"
+   },
+   "problem": "'Al besaro ... yilbash' is a verse (Leviticus 6:3), expounded by a baraita (תנינא); no Mishnah is involved.",
+   "fix": "a baraita expounding the verse 'al besaro yilbash'"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / misleading (reverses the Gemara's use of the baraita)",
+   "quote": "rather than using the baraita to prove or corroborate it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב נחמן בר יצחק אף אנן"
+   },
+   "problem": "Rav Nachman bar Yitzchak cites the baraita with 'we too have learned' (אף אנן נמי תנינא) as support for Ravin: Rabbi's first refutation (line 24-26: the High Priest's YK belt is not the common priest's belt) shows Rabbi is the one who holds kilayim (Rashi entries 28-29). The write-up calls it a separate discussion that does not prove or corroborate the attribution, and never mentions Rav Nachman bar Yitzchak's point.",
+   "fix": "Rav Nachman bar Yitzchak supports Ravin's attribution from a baraita: Rabbi's rebuttal of R. Dosa (the Yom Kippur belt is not the common priest's belt) shows that Rabbi holds the common priest's belt is kilayim."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "לא נחלקו אלא באבנטו"
+   },
+   "problem": "The topic decides no halacha; the dispute between Rabbi and R. Elazar b'R. Shimon is left open (the field itself says so). finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicted by Rashi on the lines (Rashi 24)",
+   "quote": "Rav Dimi and Ravin bring conflicting traditions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לרב דימי ליכא מידי"
+   },
+   "problem": "Rashi on line 13 says there is no difference between Ravin and Rav Dimi except that Rav Dimi did not specify who held which view. The reports do not conflict or 'disagree on attribution'; Ravin specifies what Rav Dimi left open.",
+   "fix": "Rav Dimi reports the dispute without saying who holds which view; Ravin specifies that Rabbi holds kilayim and R. Elazar b'R. Shimon linen.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 (line 6 carries the end of Rav Dimi's words; link names the later segment)",
+   "problem": "Rav Dimi's report is segment yoma-012b-l04 starting on line 4; the link names yoma-012b-l06 (the attempted proof 'tistayem') at line 6.",
+   "fix": "lineId yoma-012b-l04, vilnaLine 4",
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "yet permitted to step down",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "משום מעלין בקודש ולא"
+   },
+   "problem": "Per R. Yosei the replacement may NOT serve as a common priest, because one raises in holiness and does not lower (lines 34-35, 39-41).",
+   "fix": "fully consecrated for KG but blocked from exercising it, and not permitted to step down"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואמרו חכמים"
+   },
+   "problem": "The page reports only the one incident and the Sages' ruling in it; nothing about later generations' practice is on the page (the takeaway itself says 12b does not decide the halacha).",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ר' יוסי מעשה"
+   },
+   "problem": "The Yosef ben Elem incident is told by R. Yosei inside the baraita as proof for his view (line 35); the step's own note says 'R. Yosei's proof'.",
+   "fix": "R. Yosei (baraita)"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P1 content of the next amud stated; P3",
+   "quote": "13a continues 'halacha k'Rabbi Yosei.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   },
+   "problem": "Line 41-42 end with 'Rabba bar bar Chana said R. Yochanan: halacha' (the catchword). Saying whose view the halacha follows is the content of 13a and may not be stated here; finalRuling should simply be empty for a topic cut off on this amud.",
+   "fix": "(empty); at most the resolution may say the statement of R. Yochanan is cut off at the end of the amud."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicted by Rashi on the line (Rashi 56)",
+   "quote": "not that he continues serving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ומשמש בשמונה בגדים"
+   },
+   "problem": "Rashi explains R. Meir's 'all the mitzvot of the High Priesthood are on him' to include that he serves in eight garments, and the English shown beside line 31 says the same. The write-up says R. Meir's replacement keeps only the personal prohibitions and is not actively serving, which the page does not say.",
+   "fix": "R. Meir: the replacement is bound by all High Priest laws (personal prohibitions, and when he serves he serves in eight garments).",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 (statement on the lines, not named as its source's)",
+   "quote": "The replacement KG's Yom Kippur service itself initiates him",
+   "problem": "The topic is an amora's answer to a question, not a halachic ruling; if kept it should be named as that answer (Rav Pappa's, whose name stands on 12a) rather than as an unattributed bottom line.",
+   "fix": "Empty, or 'Rav Pappa: his service itself initiates him.'",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot targets (7b, 12a, 13a ids) cannot be checked from the packet",
+  "Whether 'Rav Pappa' as speaker of lines 1-3 is acceptable rests on 12a context line 44; treated as allowed continuation",
+  "Segment English (owner layer) read; no finding filed. Sefaria English on l12 lists the turban among the shared garments, which Rashi 22 supports.",
+  "Hebrew letters against a printed Vilna were not checked"
+ ]
+}
