@@ -212,6 +212,17 @@ added here in the same pull request, and applies to all later pages.
   finding; placed anywhere else, it is S2 (owner decision on 12b,
   2026-12-17).
 
+- **P15 Speaker of a continued statement.** When an amud opens inside a
+  statement whose speaker is named on the previous amud (no new speaker
+  formula such as אמר, תנא or איתיביה stands between), the first step's
+  speaker names that speaker, marked as continued (for example "Abaye
+  (continued from 17b)"), and the background item says the same (P9).
+  Labelling such a step "Gemara" is S3 when nothing else on the screen names
+  the speaker, and S2 when another field of the topic says the words are
+  that speaker's, because the screen then contradicts itself (ruled on 18a,
+  2026-12-17, by independent adjudicator mc1-18a-i3; the next amud's reply
+  to that speaker, such as Rava's on 18a line 7, confirms the reading).
+
 ## The process for one amud
 
 1. **Mechanical checks first.** `npm run lint:content:yoma` and all existing
@@ -331,7 +342,9 @@ convention.
 Short pages have fewer places to plant. The seeder then plants more than one
 error of a kind and fills from whichever layer has room; `seed` fails when it
 cannot plant eight, and the lead tries another `--rng` value. Every Yoma amud
-can take at least eight for some value.
+can take at least eight for some value. `seed --avoid-path <regex>` re-rolls in the same way
+until no plant touches a field the reviewer cannot judge from this amud
+(16a to 20b, 2026-12-17).
 
 Planted errors are cruder than real ones, so the catch rate is an upper
 estimate of how well reviewers catch real errors. Two further measurements

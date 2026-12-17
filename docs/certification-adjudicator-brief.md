@@ -20,7 +20,11 @@ paths, and rule from the page:
 Some findings touch a path where an error was planted in that reviewer's
 copy. You get the clean page, so judge only the clean text: if the clean text
 has the error the finding describes, rule CONFIRMED; if the finding only
-describes the planted change, rule PLANTED (or REJECTED) and say so. You also rule every
+describes the planted change, rule REJECTED and say in the reason that it
+describes only a planted change. (You cannot see the seed key, so you cannot
+tell a finding the scorer counts as the catch from the other half of the same
+plant; the lead's PLANTED ruling with your REJECTED is accepted, while your
+PLANTED on a finding the lead rules REJECTED is not. Since 2026-12-17.) You also rule every
 reviewer S3 that is not a planted catch, and set its severity from the
 standard: an S3 that is really an S1 or S2 (for example a wrong actor in a
 quoted verse) must be raised. Since

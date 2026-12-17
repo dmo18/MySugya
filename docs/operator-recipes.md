@@ -62,6 +62,35 @@ which also lists the defects that are still open.
    regenerates the Rashi audit doc, which an offline gate compares.
 9. Run `npm ci` before `npm run lint`. Lint is the first required CI check.
 
+## Turning a measured page into its pull requests
+
+After the last version of an amud is measured (two clean confirmation
+reviews on two models, a passing ledger, every S1/S2 ruled and every lead
+rejection, PLANTED ruling and logged S3 ruled independently), each amud
+lands as two PRs, merged one after the other, then the next amud
+(`measured_cert.py validate` fails CI when two pages carry mc1
+certificates without a record). Rashi helper English changes land first,
+for the whole batch, in one `rashi-translation-review` PR with the
+inventory updated by hand and a `rashi-step6-batch-measured-<range>-report.md`.
+
+`python3 scripts/measured_pr.py content|record --work WORK/<daf> --branch <b>`
+builds both branches from one work folder (layout and plan format in the
+script's docstring): the write-up PR records the first pass on the page as
+found, applies the candidate and rebuilds, records `repaired`, `second` and
+`final-audit` from the checked ledger, and bumps VERSION; the record PR
+stores every reviewed packet, copies the evidence, assembles the record and
+refuses to finish unless the page validates as MEASURED and `ci-check` and
+`history-check` pass. Batch of 16a to 20b (2026-12-17): plan the order so
+each PR is opened from a fresh main right after the previous merge, because
+main requires an up-to-date branch and every PR bumps VERSION.
+
+Plants in a previous-amud background field (a topic's first
+`prerequisiteKnowledge` item, the speaker of a step continued from the
+previous amud) test the previous amud, not this one: seed with
+`measured_cert.py seed --avoid-path '^sugyot\[0\]\.(prerequisiteKnowledge\[0\]|argumentFlow\[0\]\.speaker)$'`,
+which steps the rng seed until no plant touches those fields (a re-roll, as
+the standard allows; the key keeps the seed it used, so it recomputes).
+
 ## Landing a PR while other sessions are landing theirs
 
 Main requires the `build` check and an up-to-date branch, and every PR

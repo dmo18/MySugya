@@ -70,6 +70,7 @@ MySugya/
     semantic_self_heal.py       Live semantic state and next-action queue
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
+    measured_pr.py              Builds a measured page's write-up PR and record PR branches from one work folder
     content_lints.py            Regression lints for defect classes found on certified pages
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
