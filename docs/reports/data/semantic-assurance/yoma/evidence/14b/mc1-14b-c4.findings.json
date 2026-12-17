@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-14b-c4",
+ "daf": "14b",
+ "pageReading": "Lines 1-3: Abaye, even by R. Akiva, the priest serves all day, is sprinkled toward evening, immerses, waits for sunset. 3-7: Yoma mishna burns incense then tends lamps; Tamid lists candelabrum before incense. 7-14: Rav Huna: tanna of Tamid is R. Shimon Ish HaMitzpa; but Tamid mishna and a teaching show he changes Tamid (west then south at SW corner). 14-16: R. Yochanan: tanna of the order of Yoma is R. Shimon Ish HaMitzpa. 16-20: Yoma vs Yoma, second lottery lists candelabrum before third lottery for incense. 20-22: Abaye: two lamps here, five lamps there. 22-28: challenge from Abaye's traditional order (blood between); answer: Abba Shaul vs Rabbis in a baraita. 28-31: Abba Shaul's verse; Rabbis cut off at catchword be'idan.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.oneLine",
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[1].text",
+    "sugyot[1].authored.argumentFlow[2].text",
+    "sugyot[1].authored.quizSeeds[1].question",
+    "sugyot[1].authored.quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rav Huna: who taught Tamid? R. Yochanan Ish HaMitzpa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבי שמעון איש המצפה"
+   },
+   "problem": "The tanna is named R. Shimon Ish HaMitzpa in the Hebrew (Rav Huna, and R. Yochanan on Yoma). The write-up of this topic calls him R. Yochanan Ish HaMitzpa throughout, so Rav Huna and the teaching are credited to the wrong sage.",
+   "fix": "R. Shimon Ish HaMitzpa in every place in this topic (Rav Huna: who taught Tamid? R. Shimon Ish HaMitzpa).",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[3].text",
+    "sugyot[1].authored.argumentFlow[3].label",
+    "sugyot[1].authored.display.oneLine",
+    "sugyot[1].authored.quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rather, R. Shimon says: who taught the order of Yoma? R. Yochanan Ish HaMitzpa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר ר' יוחנן מאן תנא סדר יומא"
+   },
+   "problem": "It is R. Yochanan who says the tanna of the order of Yoma is R. Shimon Ish HaMitzpa. The text makes R. Shimon the speaker (and the step speaker field says Rabbi Yochanan, so the step contradicts itself). The quiz asks \"According to R. Shimon\".",
+   "fix": "Rather, R. Yochanan says: who taught the order of Yoma? R. Shimon Ish HaMitzpa. Quiz: According to R. Yochanan.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "it shows that he agrees with Tamid's mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי שמעון איש המצפה משנה בתמיד"
+   },
+   "problem": "The teaching says R. Shimon Ish HaMitzpa changes the Tamid, so he disagrees with Tamid's mishna. The correction says he agrees, which also contradicts the same topic's other fields.",
+   "fix": "it shows that he disagrees with Tamid's mishna.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Blood of a burnt offering is put on three opposite corners of the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שתי מתנות שהן ארבע בשתי קרנות"
+   },
+   "problem": "Rashi says a burnt offering takes two sprinklings that are four, on two corners. Three corners is wrong.",
+   "fix": "Blood of a burnt offering is put on two opposite corners of the altar, in four sprinklings.",
+   "id": "F4"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English opposite of Hebrew",
+   "quote": "that we hear that he agrees with the unattributed mishna of tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דפליג אסתמיה דמסכת"
+   },
+   "problem": "Rashi says R. Shimon disagrees (dpliga) with the unattributed mishna of Tamid; the English says he agrees, and the next line says Tamid cannot be established like him.",
+   "fix": "that we hear that he disagrees with the unattributed mishna of tractate",
+   "id": "F5"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "'The second lottery' - in our chapter further ahead (25a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "דבר פלוגתייהו הוא"
+   },
+   "problem": "The English of Rashi 12 and Rashi 41 are exchanged. Rashi 12 (Tamid corners, \"we hear the opposite of him ... a matter of their dispute\") shows the English of the second lottery comment, and Rashi 41 (הפייס השני) shows \"we hear from him - it is a matter they dispute\".",
+   "fix": "Rashi 12 en: \"we hear him the opposite. It is a matter of their dispute\"; Rashi 41 en: \"The second lottery - in our chapter further ahead (25a) ...\"",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "the blood on the four sides of the altar, corresponding to the four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ושונה מי שזכה בקטורת ומפרש"
+   },
+   "problem": "The English of Rashi 7 and Rashi 24 are exchanged: Rashi 7 (the one who merited the incense, and explains) shows English about blood on four sides, and Rashi 24 shows \"and repeats: the one who merited the incense\".",
+   "fix": "Swap the two English lines back.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אביי אמר אפילו תימא"
+   },
+   "problem": "Abaye answers a difficulty; nothing on the lines states a halachic ruling, and the field just repeats the takeaway as \"the halacha\".",
+   "fix": "Leave finalRuling empty.",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "עביד עבודה כוליה יומא"
+   },
+   "problem": "Nothing on the page mentions a general rule about doubt being treated stringently; it is an added later-law claim.",
+   "fix": "Delete that sentence.",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ורמי סדר יומא אסדר יומא"
+   },
+   "problem": "The contradiction of Yoma against Yoma is raised by the Gemara; Abaye speaks only afterwards (\"Abaye said: not difficult\"). Step 1 makes Abaye the one raising it.",
+   "fix": "speaker: Gemara",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah's first view, burn and then tend, is the Rabbis'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דתניא לא ייטיב"
+   },
+   "problem": "The view burn and then tend is the first view of the baraita (דתניא), not of the Mishnah.",
+   "fix": "The baraita's first view, burn and then tend, is the Rabbis'.",
+   "id": "F11"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose type",
+   "quote": "derivation_principle",
+   "problem": "The step identifies the tanna by attribution, not a derivation principle; fits loosely.",
+   "fix": "attribution-type takeaway",
+   "id": "F12"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Sefaria English and layout (owner layers) only skimmed"
+ ]
+}

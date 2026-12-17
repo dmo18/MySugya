@@ -1,0 +1,12 @@
+Ledger audit of 14b, review id mc1-14b-l2. The filled ledger is /tmp/rev/mc1-14b-l2/ledger.json.
+
+1. Entries filled: 171 of 171 (s01 46, s02 54, s03 71). Every entry has claims or a specific METADATA note. dafEndState is COMPLETE for s01 and s02, and MID_SENTENCE for s03 (the last line is the single word בעידן). All 16 staleContentSweep categories are set found=false on all three topics, each with a note naming what I checked. The s01 continuity block is filled for the background-only 14a prerequisite.
+2. Claims quoted: 355. Each claim has Hebrew from Vilna lines (g), Rashi entries (r), pointed segments (s) or 14a lines (p). The 14a lines 18-20 and 45 are marked previousAmudContext.
+3. Defects recorded: S1=0, S2=0, S3=1. The S3 is on yoma-14b-s01 display.whats. The closing phrase "all before the next day's service" is not in the Hebrew of lines 1-3. Only the on-screen Sefaria English says he is then ready to serve the next day. I quoted וטביל ועביד הערב השמש.
+4. Not recorded as defects:
+   - The glossary vocalisation הַמִּצְפֶּה against the printed הַמִּצְפָּה is spelling style.
+   - The s03 reference to Yoma's earlier mishna is quoted from Rashi 54, which is shown under lines 20 and 22, inside the range.
+   - The s03 statement that the Rabbis' reading begins with be'idan and continues next amud follows P1 and I did not rate it.
+5. Checker result: every quote verifies. The only remaining problem is the recorded S3, which fails until the lead repairs it or adds a leadRuling. I wrote no leadRuling.
+
+mc1-14b-l2: defects S1=0 S2=0 S3=1

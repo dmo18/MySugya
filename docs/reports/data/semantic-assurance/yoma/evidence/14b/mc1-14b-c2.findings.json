@@ -1,0 +1,364 @@
+{
+ "reviewId": "mc1-14b-c2",
+ "daf": "14b",
+ "pageReading": "Lines 1-3: Abaye answers from R. Akiva: service all day, sprinkled toward evening, immerses, sunset. 3-7: Yoma mishna incense then lamps; Tamid lists candelabrum first. 7-14: Rav Huna says Tamid is R. Shimon Ish HaMitzpa; objection from Tamid corners and teaching; 14-16: R. Yochanan says the order of Yoma is R. Shimon. 16-20: Yoma on Yoma, second lottery vs third; 20-22 Abaye: two vs five lamps; 22-28 objection from Abaye's own order, answer Abba Shaul vs Rabbis, baraita; 28-31 Abba Shaul's verse, Rabbis question cut off, catchword be'idan.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan says Tamid is R. Shimon Ish HaMitzpa, but a teaching shows R. Shimon departing from Tamid's mishna, so Rav Huna says the order of Yoma is his.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   },
+   "problem": "Speakers swapped: Rav Huna says Tamid is R. Shimon Ish HaMitzpa; R. Yochanan says the order of Yoma is his.",
+   "fix": "Rav Huna says Tamid is R. Shimon ... so R. Yochanan says the order of Yoma is his."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan on Tamid, Rav Huna on Yoma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   },
+   "problem": "Names swapped across the topic (title, whats, coreTension, coreMove, takeaway, memoryAnchor, steps 02 and 04, misconception, quiz).",
+   "fix": "Rav Huna on Tamid, R. Yochanan on Yoma"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   },
+   "problem": "Step-02 (Tamid is R. Shimon) is Rav Huna's statement, not R. Yochanan's.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ר' יוחנן מאן תנא סדר יומא"
+   },
+   "problem": "Step-04 text says Rav Huna, speaker says Rabbi Yochanan; the Hebrew gives the Yoma attribution to R. Yochanan, so the text is wrong.",
+   "fix": "Text: Rather, R. Yochanan says: who taught the order of Yoma? R. Shimon Ish HaMitzpa; label likewise."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rather, Rav Huna says: who taught the order of Yoma?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ר' יוחנן מאן תנא סדר יומא"
+   },
+   "problem": "The order of Yoma attribution is R. Yochanan's.",
+   "fix": "Rather, R. Yochanan says: ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rav Huna, who is the tanna of the order of Yoma?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ר' יוחנן מאן תנא סדר יומא"
+   },
+   "problem": "Order of Yoma is R. Yochanan's statement; Rav Huna spoke of Tamid.",
+   "fix": "According to R. Yochanan, ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan: who taught Tamid? R. Shimon Ish HaMitzpa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   },
+   "problem": "Rav Huna said this.",
+   "fix": "Rav Huna: who taught Tamid?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Blood of a burnt offering is put on three opposite corners of the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שתי מתנות שהן ארבע בשתי קרנות"
+   },
+   "problem": "Rashi: four sprinklings on two corners, not three.",
+   "fix": "Blood ... is put on two opposite corners of the altar (four sides)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and is impure again at sunset",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וטביל ועביד הערב השמש"
+   },
+   "problem": "Hebrew: he immerses and serves after sunset, so he is pure; he is not impure again at sunset.",
+   "fix": "immerses, and waits for sunset"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Abaye keeps the mishna in line even with R. Akiva by timing: service all day, sprinkling toward evening, then immersion and sunset.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אביי אמר אפילו תימא ר\"ע"
+   },
+   "problem": "A halachic ruling is stated; the page gives only Abaye's resolution of a difficulty, no ruling.",
+   "fix": "Empty finalRuling"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מאי טעמא דאבא שאול דכתיב"
+   },
+   "problem": "The question and verse are the Gemara's, not Abaye's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מאי טעמא דאבא שאול דכתיב"
+   },
+   "problem": "No Rambam on the page; later halachic ruling added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "their reading of the Mishnah begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   },
+   "problem": "The Rabbis are reading the verse, not the Mishnah.",
+   "fix": "their reading of the verse"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "is he, for we hear him in a baraita that deals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומפרש מעשה הטבת נרות וחוזר"
+   },
+   "problem": "Rashi 6 English belongs to entry 10; entry 6 says he explains the act of tending the lamps and goes back.",
+   "fix": "and explains the act of tending the lamps, and goes back"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "and explains the act of tending the lamps, and then goes back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דשמעינן ליה בברייתא דאיירי"
+   },
+   "problem": "English belongs to entry 6; this line says: it is he, for we hear him in a baraita that deals.",
+   "fix": "is he, for we hear him in a baraita that deals"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "that we hear that he agrees with the unattributed mishna of tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דפליג אסתמיה דמסכת"
+   },
+   "problem": "Hebrew says he disagrees (דפליג).",
+   "fix": "that we hear that he disagrees with the unattributed mishna of tractate"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "of his approach, since he circles around and comes from the west",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "הדם בארבע רוחות המזבח כארבע"
+   },
+   "problem": "English belongs to entry 33; entry 24 says the blood on the four sides of the altar, corresponding to four.",
+   "fix": "of the blood on the four sides of the altar, corresponding to the four"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exchanged English",
+   "quote": "the blood on the four sides of the altar, corresponding to the four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ביאתו שהוא מקיף ובא מן המערב"
+   },
+   "problem": "English belongs to entry 24; this line says: of his approach, since he circles and comes from the west.",
+   "fix": "of his approach, since he circles around and comes from the west"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew letters against printed Vilna",
+  "Sefaria English fidelity beyond comparing to Hebrew"
+ ]
+}

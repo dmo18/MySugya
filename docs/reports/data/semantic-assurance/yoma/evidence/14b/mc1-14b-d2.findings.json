@@ -1,0 +1,539 @@
+{
+ "reviewId": "mc1-14b-d2",
+ "daf": "14b",
+ "pageReading": "L1-3 Abaye (on R. Akiva): the KG serves all day, is sprinkled toward evening, immerses and waits for sunset. L3-5 mishna: burns incense then cleans lamps, so incense first; contradiction from Tamid (lamps before incense). L7-9 Rav Huna: the tanna of Tamid is R. Shimon ish HaMitzpa; objection from Tamid mishna sprinkling and the Tosefta (L11-13) that R. Shimon changes the order. L14-16 R. Yochanan: the tanna of Seder Yoma is R. Shimon ish HaMitzpa. L16-20 contradiction within Yoma (second lottery has lamps before the incense lottery). L20-22 Abaye: two lamps here, five lamps there. L22-28 does incense interpose? Abaye's tradition says the blood of the tamid; answer: that is Abba Shaul, this is the Rabbanan; baraita: not clean then burn, burn then clean; Abba Shaul: clean then burn. L28-31 Abba Shaul's verse (Ex 30); Rabbanan's reply cut off at the catchword be'idan.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/name (P8)",
+   "quote": "Rav Huna ish HaMitzpah",
+   "problem": "The tanna is R. Shimon ish HaMitzpah; Rav Huna is the amora who asks who taught Tamid. The two names are exchanged through the whole topic (summary has them right).",
+   "fix": "Rav Huna asks who is the tanna of Tamid: R. Shimon ish HaMitzpah. Replace 'Rav Huna ish HaMitzpah' with 'R. Shimon ish HaMitzpah' and 'R. Shimon' as proposer with 'Rav Huna' throughout the topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "problem": "The contradiction from Tamid is raised by the Gemara (ורמינהו), not by Rabbi Yochanan.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ורמינהו מי שזכה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Shimon",
+   "problem": "The speaker is Rav Huna, not R. Shimon.",
+   "fix": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא מאן תנא תמיד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Tamid's order (incense first) vs. Yoma's order (lamps first)",
+   "problem": "Reversed: the mishna here (seder yoma) has incense first, Tamid has lamps first. Also says 'three Mishnaic tractates' whereas two sources are contrasted (doubtful extra error).",
+   "fix": "Tamid's order (lamps first) vs. Yoma's order (incense first)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "קטורת ברישא והדר נרות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three anonymous rulings",
+   "problem": "Two anonymous rulings (this mishna and Tamid) contradict each other, not three.",
+   "fix": "The two anonymous rulings contradict each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "את הקטורת ומטיב את הנרות"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of Hebrew",
+   "quote": "he agrees with the unattributed mishna",
+   "problem": "פליג means disagrees; English says agrees.",
+   "fix": "that we hear that he disagrees with the unattributed mishna of tractate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דפליג אסתמיה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "sprinklings, and further ahead (15b) it explains what is different about",
+   "problem": "English is that of line 25; line 10 says 'it is, for we hear him in a baraita that deals'.",
+   "fix": "is. For we hear him in a baraita that deals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דשמעינן ליה בברייתא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "is he, for we hear him in a baraita that deals",
+   "problem": "English is that of line 10; line 25 says 'sprinklings, and further ahead (15b) it explains what is different about'.",
+   "fix": "sprinklings, and further ahead (15b) it explains what is different about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מפרש מאי שנא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "to the south, and when he reaches the corner he gives two",
+   "problem": "English is that of line 34 and does not translate this line.",
+   "fix": "to the diagonal of that one, so that there will be from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "כנגד אלכסונה של זו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "opposite the diagonal of that one, so that there will be from",
+   "problem": "English is that of line 23.",
+   "fix": "to the south, and when he reaches the corner he gives two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וכשמגיע לקרן נותן שתי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "incense is burned before all lamp-cleaning (incense, then five lamps, then two lamps)",
+   "problem": "Reversed: Abba Shaul says one cleans the lamps and then burns incense; the pattern incense in the middle is the Rabbanan's.",
+   "fix": "Abba Shaul: lamps are cleaned (all) and then the incense is burned.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אבא שאול אומר מטיב"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].finalRuling",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The Hebrew has five lamps and two lamps (שתי נרות, חמש נרות), seven in all; the write-up says three lamps and three sessions throughout the topic (five plus three is eight).",
+   "fix": "Replace 'three' lamps/sessions with 'two' (two sessions, five then two lamps).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בהטבת שתי נרות"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The resolution of five versus two lamps is stated by Abaye.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר אביי לא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation beyond page",
+   "quote": "different verse",
+   "problem": "The Rabbanan's verse is cut off at the foot of the amud (בעידן); only Abba Shaul's verse is on the page. Saying the Rabbanan derive from a different verse states the continuation.",
+   "fix": "Say only that Abba Shaul derives his view from a verse; the Rabbanan's reply is cut off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation beyond page",
+   "quote": "Both trace their view to scriptural derivation.",
+   "problem": "Only Abba Shaul's verse is on the page.",
+   "fix": "Abba Shaul traces his view to a verse; the Rabbanan's answer is cut off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation beyond page",
+   "quote": "competing scriptural derivations",
+   "problem": "Competing derivations from both sides are not on the page.",
+   "fix": "from a baraita and Abba Shaul's verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "halacha is determined elsewhere",
+   "problem": "The page does not say the halacha is determined elsewhere; the discussion is cut off here. P3: finalRuling must be empty when unresolved or cut off.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P1/S2 added claim",
+   "quote": "decided elsewhere rather than on this daf",
+   "problem": "Nothing on the page says the dispute is decided elsewhere; the Gemara's discussion is cut off at the end of the amud.",
+   "fix": "remains open on this amud, where the discussion breaks off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P10 same-screen contradiction",
+   "quote": "an earlier section (the lottery) lists five lamps cleaned before incense, while a later section lists only three lamps",
+   "problem": "Neither mishna gives a lamp count (as step-01 itself says), and the lottery mishna is the later one, not the earlier.",
+   "fix": "the lottery mishna has lamp-cleaning before the incense lottery, while the mishna here has incense first; Abaye then distinguishes five lamps from two.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ומי מדשן את המנורה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong",
+   "quote": "service while impure",
+   "problem": "The KG serves all day while pure and is sprinkled toward evening.",
+   "fix": "Day timeline: morning-afternoon (service while pure) - dusk (sprinkling)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "דעביד עבודה כוליה יומא"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Not on this page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ולפניא מדו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The mishna's seven-day sprinkling is compatible with R. Akiva",
+   "problem": "finalRuling holds Abaye's resolution of a difficulty, not a ruling in so many words, and is not named as Abaye's.",
+   "fix": "Leave empty, or name it Abaye's resolution.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אביי אמר אפילו תימא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The Gemara identifies",
+   "problem": "Analytical topic; the identification is Rabbi Yochanan's, and the 'does not straightforwardly match' gloss is the write-up's.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מאן תנא סדר יומא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference",
+   "quote": "His documented position matches seder yoma's service order.",
+   "problem": "The page shows the Tosefta on blood sprinkling, not a match with the Yoma order.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מאן תנא סדר יומא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose",
+   "quote": "authorship of tractate Yoma",
+   "problem": "Topic 1 itself says man tana is not about authoring a tractate.",
+   "fix": "identified as the tanna of the order of Yoma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "מאן תנא סדר יומא"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 beyond page",
+   "quote": "then re-lighting",
+   "problem": "No re-lighting on the page.",
+   "fix": "Delete 're-lighting'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ומטיב את הנרות"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Hebrew letters against print",
+  "Rashi 59 catchword helper wording not an issue",
+  "relatedSugyot ids and conceptRefs of other amudim"
+ ]
+}

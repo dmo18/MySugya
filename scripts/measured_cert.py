@@ -620,9 +620,23 @@ def quotes_plant(finding: Dict[str, Any], seed: Dict[str, Any]) -> bool:
     pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
     for x in (x for x in pieces if len(x) >= 3):
         for e in seed.get("edits") or []:
-            if x in str(e.get("after") or "") and x not in str(e.get("before") or ""):
+            after, before = str(e.get("after") or ""), str(e.get("before") or "")
+            if _has_phrase(after, x):
+                # A quote of whole words is looked for as whole words.
+                if not _has_phrase(before, x):
+                    return True
+            elif x in after and x not in before:
+                # A quote cut mid-word is compared as it was cut.
                 return True
     return False
+
+
+def _has_phrase(text: str, phrase: str) -> bool:
+    """The phrase stands in the text as whole words. A bare substring test
+    read the quote "agrees with the mishnayot" as already in the clean text
+    "disagrees with the mishnayot", so a reviewer who caught that planted
+    polarity flip was scored as missing it (Yoma 14b d1 F4, 2026-12-17)."""
+    return re.search(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", text) is not None
 
 
 def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any], quote_required: bool = False) -> Dict[str, Any]:
