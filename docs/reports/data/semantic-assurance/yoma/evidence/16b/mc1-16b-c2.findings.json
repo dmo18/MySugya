@@ -1,0 +1,332 @@
+{
+ "reviewId": "mc1-16b-c2",
+ "daf": "16b",
+ "pageReading": "Line 1-2: end of R. Yehuda's baraita (begun on 16a): ten of the altar's cubits stood opposite the Sanctuary entrance, eleven north and eleven south, so the altar is aligned with the Sanctuary and its walls. Lines 3-11: Gemara: if Middot is R. Yehuda's, is the altar found in the middle of the courtyard? Citing Middot (והתנן): courtyard 187 by 135; east to west 187: Israelites 11, priests 11, altar 32, 22 between Hall and altar, Sanctuary 100, 11 behind the Ark Cover house. Lines 12-17: south to north 135: ramp and altar 62, altar to rings 8, rings 24, to tables 4, to nanasin 4, to wall 8, remainder between ramp and wall and the place of the nanasin. Lines 18-20: Gemara repeats the question; most of the altar stands in the south. Line 21: catchword 'Rather'; the sentence continues on 17a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים ושתים"
+   },
+   "problem": "The altar is 32 cubits in Middot's count, not 33.",
+   "fix": "the altar thirty-two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים ושתים"
+   },
+   "problem": "The baraita says the altar had 32 cubits (16a: ושלשים ושתים אמות היו לו); 33 is wrong.",
+   "fix": "had thirty-two cubits"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "עשרים ושתים"
+   },
+   "problem": "Between the Entrance Hall and the altar Middot gives 22 cubits.",
+   "fix": "twenty-two between the Entrance Hall and the altar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "The ramp and the altar together are 62 cubits in Middot, as the page summary glossary and the shown English say; 63 is wrong.",
+   "fix": "sixty-two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מן הדרום לצפון"
+   },
+   "problem": "The south-to-north count is Middot's mishna, quoted by the Gemara (והתנן), not R. Yehuda's baraita; R. Yehuda is quoted only for the altar in the middle.",
+   "fix": "Gemara, citing Middot"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נמצא מזבח מכוון"
+   },
+   "problem": "The text is the end of R. Yehuda's baraita (stated by the page summary), not the Gemara speaking.",
+   "fix": "R. Yehuda (baraita)",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "R. Yehuda's Mishnah ends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נמצא מזבח מכוון"
+   },
+   "problem": "It is a baraita (the summary says so), not a Mishnah; the Mishnah here is Middot.",
+   "fix": "R. Yehuda's baraita ends"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "No ruling by the Rambam or anyone appears on these lines; added claim, and the topic is unresolved at the amud's end.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "Claim about later practice not on the page.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "The topic is cut off and unresolved (learning.resolution), no ruling appears; finalRuling must be empty.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "that makes fifty-two; and the space of the nanasin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הכבש והמזבח"
+   },
+   "problem": "English belongs to the Hebrew of entry 42; entry 22 says only 'the wall of the Courtyard (cell) ... the ramp and the altar'.",
+   "fix": "the English of the line: 'of the side-chamber and the wall of the Courtyard. 'The ramp and the altar'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "of the side-chamber and the wall of the Courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מקום הננסין י' אמות ומחצה"
+   },
+   "problem": "English belongs to entry 22; entry 42 says 'that makes fifty-two; and the space of the nanasin, ten and a half cubits...'.",
+   "fix": "that makes fifty-two; and the space of the nanasin, ten and a half cubits, which is half of the remainder left over"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "that makes twenty; and the space of the rings, twenty-four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שלחנות. שעליהן מדיחים"
+   },
+   "problem": "English belongs to entry 41; entry 30 says 'offerings of the most sacred order, whose slaughter is in the north. Tables - on which they rinse the innards of'.",
+   "fix": "offerings of the most sacred order, whose slaughter is in the north. 'Tables' - on which they rinse the innards of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "offerings of the most sacred order, whose slaughter is in the north",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ומקום הטבעות כ\"ד"
+   },
+   "problem": "English belongs to entry 30; entry 41 says 'that makes twenty; and the space of the rings, twenty-four, that makes forty-four; and from the rings to the altar, eight'.",
+   "fix": "that makes twenty; and the space of the rings, twenty-four, that makes forty-four; and from the rings to the altar, eight -"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "through the lower entrance. And if you should say the six-cubit height",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "עמודים נמוכין התקועין בקרקע"
+   },
+   "problem": "English belongs to entry 50; entry 31 says 'Nanasin - low pillars fixed in the ground, and iron hooks fixed in them'.",
+   "fix": "'Nanasin' - low pillars fixed in the ground, and iron"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "Rashi English exchanged",
+   "quote": "sacred offerings. 'Nanasin' - low pillars fixed in the ground",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "פתח התחתון ואם תאמר"
+   },
+   "problem": "English belongs to entry 31; entry 50 says 'through the lower entrance. And if you should say the six-cubit height... blocks the lower entrance - that is not so, for the floor of the Courtyard'.",
+   "fix": "through the lower entrance. And if you should say the six-cubit height by which the altar rises to the ledge's intrusion blocks the lower entrance - that is not so, for the floor of the Courtyard"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Sefaria English of the Gemara beyond comparing with Hebrew numbers",
+  "Middot or Shekalim text beyond the page"
+ ]
+}

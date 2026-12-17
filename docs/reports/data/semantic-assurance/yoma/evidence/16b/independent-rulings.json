@@ -1,0 +1,451 @@
+{
+ "module": "yoma",
+ "daf": "16b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-16b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a9812489b2be419ab",
+   "rulings": {
+    "mc1-16b-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean step-02 speaker is already Gemara, matching the challenge ואי סלקא דעתך מדות ר' יהודה היא מזבח באמצע עזרה מי משכחת ליה; no error in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean step-03 speaker is Gemara, which fits והתנן כל העזרה היתה אורך מאה ושמונים ושבע; the clean field does not credit R. Yehuda."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Planted change only: the clean step-01 speaker is R. Yehuda, which is right for the baraita ending נמצא מזבח מכוון כנגד היכל וכותליו (begun on 16a with דתניא רבי יהודה אומר); no Gemara credit in the clean text."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean quizSeeds[1].answer says sixty-two cubits, matching הכבש והמזבח ששים ושתים; 'sixty-three' is not in the clean text."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Planted change only: the clean whats and takeaway.text contain no Rambam sentence; they stay with הא רובא דמזבח בדרום קאי and nothing beyond the page."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Planted change only: the clean ahaMoment has no sentence about later practice; it is grounded in רובא דמזבח בדרום קאי."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: in the clean text Rashi 16 en translates וחלל בית קדשי הקדשים ועובי כותל and Rashi 21 en translates פנוי אחורי בית הכפורת בין כותל; they are not exchanged."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: clean Rashi 37 en translates וכשתתן מהם מכותל צפונית לננסין שמונה and Rashi 50 en translates דרך פתח התחתון ואם תאמר גובה שש אמות; not exchanged."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: clean Rashi 44 en translates נשארו ממאה ושלשים וחמשה של רוחב העזרה כ\"ה and Rashi 48 en translates ונמצא צפונו של מזבח כלה לסוף צפוני של חלל הפתח; not exchanged."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real in the clean text: display.hint is a descriptive statement that gives the conclusion ('The measurements leave no room for centering') about מזבח באמצע עזרה, and the hint contract says it should be a question. Wording only, S3."
+     }
+    },
+    "mc1-16b-d2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean step-02 speaker is Gemara, correct for מזבח באמצע עזרה מי משכחת ליה; R. Yehuda is not credited in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean step-03 speaker is Gemara, citing the mishna after והתנן כל העזרה היתה אורך; R. Yehuda is not credited in the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: the clean quizSeeds[1].answer says sixty-two cubits, matching הכבש והמזבח ששים ושתים; 'sixty-three' is not in the clean text."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Planted change only: none of display.whats, takeaway.text or ahaMoment in the clean text mentions the Rambam; they rest on מדות רבי יהודה היא and הא רובא דמזבח בדרום קאי."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: clean Rashi 5 en is 'And if it should enter your mind that Middot follows Rabbi Yehuda's' for ואי סלקא דעתך מדות רבי יהודה, and Rashi 24 en translates שבין כבש לכותל דרומי של עזרה; not swapped."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: clean Rashi 11 en translates היקף העזרה הגדולה אורך קפ\"ז and Rashi 38 en translates לשולחנות ד' הרי י\"ב ומקום ד' שולחנות; not swapped."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Planted change only: clean Rashi 28 en 'in the slaughterhouse area, which is north of the altar' translates בבית המטבחים שבצפון המזבח, and Rashi 55 en translates ומחצה ולא נתגלה מחלל הפתח; not swapped."
+     },
+     "F9": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Real in the clean text, and worse than S3: title, whats, resolution, ahaMoment and finalRuling ('Established') say Middot's count rules out R. Yehuda's own centered-altar view, but the Gemara only asks ואי סלקא דעתך מדות רבי יהודה היא ... מי משכחת ליה, i.e. Middot cannot be R. Yehuda's, and the page breaks off at אלא. An undecided matter is presented as decided (S2). Doubt resolved against the page."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real in the clean text: the last segment is the catchword אלא, which begins on Vilna line 21, but lineRange ends at 20; under P11 the range counts the lines its segments begin on. A coordinate point, S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-16b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ac5c0fc6eadb03315",
+   "rulings": {
+    "mc1-16b-c1": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מזבח שלשים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'בין האולם ולמזבח עשרים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הכבש והמזבח ששים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'ושלשים ושתים אמות היו לו' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'רבי יהודה היא דתניא רבי יהודה אומר' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'ואי סלקא דעתך מדות ר' יהודה היא מזבח באמצע עזרה מי משכחת ליה והתנן' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'והתנן כל העזרה' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הא רובא דמזבח בדרום קאי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הא רובא דמזבח בדרום קאי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'בדרום קאי אלא' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'נמצא רוחבו של מזבח מצומצם כנגד היכל וכותליו' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'ואם תאמר גובה שש אמות' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מערבי והחצר והמזבח במזרחו' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'שמא עם מקום הננסין הוא כלול' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'וכשתתן מהם מכותל צפונית לננסין שמונה' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'נמצא כ\"ז אמות מן דרומית של מזבח כלין בחצי דרומי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     }
+    },
+    "mc1-16b-c2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מזבח שלשים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מזבח שלשים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'עשרים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הכבש והמזבח ששים ושתים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מן הדרום לצפון' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'נמצא מזבח מכוון' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'נמצא מזבח מכוון' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הא רובא דמזבח בדרום קאי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הא רובא דמזבח בדרום קאי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הא רובא דמזבח בדרום קאי' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'הכבש והמזבח' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'מקום הננסין י' אמות ומחצה' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'שלחנות. שעליהן מדיחים' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'ומקום הטבעות כ\"ד' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'עמודים נמוכין התקועין בקרקע' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean field is right and the error exists only in the planted copy. The clean text agrees with the Hebrew 'פתח התחתון ואם תאמר' (clean has thirty-two, twenty-two, sixty-two, speakers Gemara or R. Yehuda (baraita) as the Hebrew shows, empty finalRuling, no added sentences, and Rashi English matching its own printed line). Read whole clean field: nothing else wrong."
+     }
+    },
+    "mc1-16b-l1": {
+     "yoma-16b-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening lines 'עשר אמות כנגד פתחו של היכל' continue R. Yehuda's baraita from the foot of 16a ('המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'), and line 3 to 4 'מדות ר' יהודה היא מזבח באמצע עזרה' confirms it; attribution is true, only shown by the previous amud, so S3 not S2."
+     },
+     "yoma-16b-s01|argumentFlow[step-01].label": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening lines 'עשר אמות כנגד פתחו של היכל' continue R. Yehuda's baraita from the foot of 16a ('המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'), and line 3 to 4 'מדות ר' יהודה היא מזבח באמצע עזרה' confirms it; attribution is true, only shown by the previous amud, so S3 not S2."
+     },
+     "yoma-16b-s01|argumentFlow[step-01].speaker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Content matches 16a lines 33 to 34 'דתניא רבי יהודה אומר המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'; only the continuity declaration is missing, a tooling gap. P9 allows this background and the topic starts at line 1, so S3."
+     },
+     "yoma-16b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening lines 'עשר אמות כנגד פתחו של היכל' continue R. Yehuda's baraita from the foot of 16a ('המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'), and line 3 to 4 'מדות ר' יהודה היא מזבח באמצע עזרה' confirms it; attribution is true, only shown by the previous amud, so S3 not S2."
+     },
+     "yoma-16b-s01|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The opening lines 'עשר אמות כנגד פתחו של היכל' continue R. Yehuda's baraita from the foot of 16a ('המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'), and line 3 to 4 'מדות ר' יהודה היא מזבח באמצע עזרה' confirms it; attribution is true, only shown by the previous amud, so S3 not S2."
+     },
+     "yoma-16b-s01|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Content matches 16a lines 33 to 34 'דתניא רבי יהודה אומר המזבח ממוצע ועומד באמצע עזרה ושלשים ושתים אמות היו לו'; only the continuity declaration is missing, a tooling gap. P9 allows this background and the topic starts at line 1, so S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-16b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a678daadd2c403099",
+   "rulings": {
+    "mc1-16b-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean text already has thirty-two: coreMove 'the altar thirty-two' and prerequisite 'thirty-two cubits', matching מזבח שלשים ושתים; the finding only describes a planted change, not in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove and step-02 say 'twenty-two between the Entrance Hall and the altar', matching בין האולם ולמזבח עשרים ושתים; 'twenty-three' is only the planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean fields all say sixty-two (glossary, quiz answers, visualizableElements, coreMove), matching הכבש והמזבח ששים ושתים; 'sixty-three' is only the planted change, planted catch."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step-02 speaker is 'Gemara', which fits the challenge ואי סלקא דעתך מדות; 'Continued from 16a' is the planted change and is not in the clean page."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step-01 speaker is 'Continued from 16a', which already says the page opens mid-sentence on the baraita's end נמצא מזבח מכוון; 'Gemara' is only the planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean display.whats has no sentence about doubts or stringency; it ends with the word 'Rather' matching אלא, so the quoted sentence is only a planted addition."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text has no Rambam sentence; it says the question stays open, consistent with הא רובא דמזבח בדרום קאי followed by אלא. Planted addition only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment has no Rambam sentence; it only says the Gemara tests Middot against R. Yehuda's position (הא רובא דמזבח בדרום קאי). Planted addition only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty, as P3 requires for a topic that ends at אלא; 'The halacha follows this conclusion' is only the planted fill."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 23 is 'etc.' - and it did not yet specify the empty space' matching ולא פירש עכשיו מקום פנוי, and Rashi 43 matches מהנותר שלא מנה במשנה; the exchange is only planted."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 29 reads 'into which they place the necks of the animals' matching שנותנים בהן צוארי בהמות, and Rashi 34 matches הוצרך לפרש שרחבו מפורש בספר יחזקאל; exchange is only planted."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 30 reads 'offerings of the most sacred order, whose slaughter is in the north' matching ששחיטתן בצפון, and Rashi 53 matches שמא עם מקום הננסין; exchange is only planted."
+     }
+    },
+    "mc1-16b-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreMove and step-02 say 'the altar thirty-two', matching מזבח שלשים ושתים; 'thirty-three' is only the planted change, not in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean prerequisiteKnowledge[0] says 'thirty-two cubits', matching מזבח שלשים ושתים and 16a's ושלשים ושתים אמות; 'thirty-three' is only planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean text says twenty-two between the Entrance Hall and the altar, matching בין האולם ולמזבח עשרים ושתים; 'twenty-three' is only the planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean fields all say sixty-two, matching הכבש והמזבח ששים ושתים; 'sixty-three' is only the planted change across those fields."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty, as P3 requires for a topic that ends at אלא after מזבח באמצע עזרה מי משכחת; the filled bottom line is only planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text has no Rambam sentence and says the question stays open on this amud (רובא דמזבח בדרום קאי then אלא); planted addition only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean ahaMoment has no sentence about accepted practice in later generations; it only tests Middot against R. Yehuda's position (הא רובא דמזבח בדרום). Planted only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step-01 speaker is 'Continued from 16a', which already marks the end of the baraita (נמצא מזבח מכוון); 'Gemara' is only the planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step-03 speaker is 'Gemara', fitting the Gemara's quotation of Middot (והתנן ... הכבש והמזבח ששים ושתים); 'Continued from 16a' is only the planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean step-04 speaker is 'Gemara', matching the Gemara's repeated question ואי סלקא דעתיך מדות ר' יהודה היא; 'Continued from 16a' is only the planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 5 reads 'And if it should enter your mind that Middot follows Rabbi Yehuda's' matching ואי סלקא דעתך מדות רבי יהודה; Rashi 53 matches שמא עם מקום הננסין; exchange only planted."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 34 speaks of Ezekiel matching הוצרך לפרש שרחבו מפורש בספר יחזקאל, and Rashi 54 gives 'twelve and a half ... sixty-two' matching הכבש והמזבח ס\"ב; exchange only planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 41 reads 'that makes twenty ... forty-four' matching הרי כ' ומקום הטבעות כ\"ד הרי מ\"ד, and Rashi 48 matches ונמצא צפונו של מזבח כלה; exchange only planted."
+     }
+    }
+   }
+  }
+ ]
+}

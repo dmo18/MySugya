@@ -1,0 +1,6 @@
+mc1-16b-d2 review of Yoma 16b is done. Findings are in /tmp/rev/mc1-16b-d2/findings.json, and reviewer_selfcheck.py passes the form checks.
+S1: wrong speakers on argumentFlow steps 2 and 3 (R. Yehuda, where the Gemara and the mishna of Middot speak), "sixty-three cubits" in quizSeeds[1] (the Hebrew says sixty-two), and three Rashi helper-English swaps (rashi 5 and 24, 11 and 38, 28 and 55).
+S2: an unsupported "The Rambam rules in accordance with this view." sentence in whats, takeaway.text and ahaMoment, and a finalRuling that states "Established" when the page only asks the question and ends on the catchword אלא (P3).
+S3: the title, whats, resolution and ahaMoment say R. Yehuda's view itself is ruled out (doubtful), step 1's speaker should say it is a cited baraita (doubtful), and lineRange ends at line 20 while the catchword segment begins on line 21.
+Not checked: the Sefaria English shown on the segments (an owner-only layer) and any Middot content not on the page.
+mc1-16b-d2: S1=6 S2=2 S3=3
