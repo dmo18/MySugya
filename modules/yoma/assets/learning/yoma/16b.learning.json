@@ -1,7 +1,7 @@
 {
  "daf": "16b",
  "canonicalRef": "Yoma 16b",
- "summary": "The page tests whether tractate Middot can follow Rabbi Yehuda's view of an altar centered in the courtyard. Rabbi Yehuda describes the altar's 32 cubits as 10 opposite the Sanctuary entrance, 11 to the north, and 11 to the south. The Gemara then works through Middot's courtyard measurements and concludes that most of the altar stood to the south, refuting the centered-altar reading.",
+ "summary": "The page opens mid-sentence, continuing from the previous amud: of the altar's cubits, ten stood opposite the Sanctuary entrance, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls. The Gemara then asks how tractate Middot could be Rabbi Yehuda's, since Rabbi Yehuda puts the altar in the middle of the courtyard. It cites Middot's courtyard measurements, 187 cubits east to west and 135 south to north, item by item, and states that by this count most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
  "review": {
   "content": "ai_generated",
   "sourceRefs": "ai_generated"
@@ -12,7 +12,7 @@
    "id": "yoma-16b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 20
+    "endVilnaLine": 21
    },
    "lines": [
     {
@@ -44,91 +44,126 @@
     "Yoma.16b.5"
    ],
    "display": {
-    "title": "The cubit count rules out R. Yehuda: the altar was not centered",
-    "whats": "The dispute over whether Middot follows R. Yehuda is addressed here: he holds the altar was centered in the courtyard, but the Temple's cubit counts show it sat mostly to the south, ruling that view out. The Gemara then works through the precise measurements: the altar's dimensions, the ramp, and how the surrounding structures fit within the courtyard's width.",
-    "hint": "The key is whether the altar was centered in the court (R. Yehuda) or positioned mostly to the south (Middot's implicit description). The measurements leave no room for centering, ruling out R. Yehuda as Middot's author."
+    "title": "Can Middot be R. Yehuda's? The Gemara tests it against Middot's courtyard count",
+    "whats": "The page opens mid-sentence, continuing from 16a: of the altar's cubits, ten stood opposite the Sanctuary entrance, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls. The Gemara challenges the claim that Middot follows R. Yehuda, who places the altar in the middle of the courtyard. It cites Middot's measurements of the courtyard, east to west and south to north, and states that by Middot's count most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
+    "hint": "If Middot's south-to-north count is laid out, where does the altar stand relative to the middle of the courtyard?"
    },
    "learning": {
-    "learnerQuestion": "Could Tractate Middot actually follow R. Yehuda, who holds the altar stood at the exact center of the courtyard?",
-    "coreTension": "R. Yehuda's centered-altar position is a real, named tannaitic view. The Gemara therefore tests that view against Middot's detailed cubit count rather than dismissing it by assertion.",
-    "coreMove": "The Gemara runs the actual cubit count: the 32-cubit ramp and altar overlap by 2 cubits, totaling 62 cubits. North of the altar, the measured spaces total 48 cubits; the remaining 25 cubits are divided between the gap near the ramp and the area occupied by the pillars. These figures place most of the altar south of the courtyard's midpoint, so a perfectly centered altar is not geometrically possible.",
-    "resolution": "Middot's own measurements rule out R. Yehuda's centered-altar view, since the ramp and altar together put most of the altar south of center.",
+    "learnerQuestion": "Can the Middot mishna be R. Yehuda's, when R. Yehuda places the altar in the middle of the courtyard?",
+    "coreTension": "The Gemara's question states R. Yehuda's position: the altar stands in the middle of the courtyard. If Middot is R. Yehuda's, Middot's own measurements of the courtyard should leave the altar there.",
+    "coreMove": "The Gemara quotes Middot's count. East to west, 187 cubits: eleven for the Israelites' area, eleven for the priests' area, the altar thirty-two, twenty-two between the Entrance Hall and the altar, the Sanctuary one hundred, and eleven behind the House of the Ark Cover. South to north, 135 cubits: the ramp and the altar sixty-two, eight from the altar to the rings, the rings twenty-four, four to the tables, four to the pillars (nanasin), eight to the courtyard wall, and the remainder between the ramp and the wall and the place of the pillars. Only after the full list does it state its conclusion about where the altar stands.",
+    "resolution": "On this amud the question how Middot could be R. Yehuda's stands unanswered. The amud ends with the word 'Rather', and the Gemara's next step is on the next amud.",
     "takeaway": {
-     "type": "logical_principle",
-     "text": "A halakhic position can be eliminated by showing that an opponent's stated numbers are geometrically incompatible with it, not just by preferring one tradition over another."
+     "type": "open_question",
+     "text": "The Gemara sets R. Yehuda's altar in the middle of the courtyard against Middot's south-to-north count, and on this amud it leaves open how Middot could be R. Yehuda's."
     },
-    "ahaMoment": "Geometry resolves a talmudic dispute: there is not enough space north of center to accommodate R. Yehuda's centered-altar view. The numbers simply don't work.",
-    "learningBlocker": "The detailed cubit count is the proof itself: the Gemara calculates that most of the altar stood to the south rather than merely asserting that R. Yehuda's centered reading is wrong.",
-    "memoryAnchor": "R. Yehuda: altar centered. Reality: altar plus ramp puts most of the altar south of center. No room left for centering. Middot is NOT R. Yehuda's."
+    "ahaMoment": "The Gemara does not dispute R. Yehuda's position itself. It tests the claim that Middot is R. Yehuda's by reading Middot's own numbers against that position.",
+    "learningBlocker": "The Gemara lists Middot's numbers and states the result without doing the arithmetic. Rashi works it out: half the courtyard's width is sixty-seven and a half cubits, and by his count twenty-seven of the altar's cubits fall in the southern half.",
+    "memoryAnchor": "R. Yehuda: altar in the middle. Middot, south to north: ramp and altar 62, then 8, 24, 4, 4, 8, and the remainder. Where does the middle fall?"
    },
    "argumentFlow": [
     {
      "id": "step-01",
-     "type": "premise",
-     "label": "R. Yehuda: altar centered in the courtyard",
-     "speaker": "R. Yehuda",
-     "text": "R. Yehuda describes the altar's 32 cubits as 10 cubits opposite the Sanctuary entrance, 11 cubits to the north, and 11 cubits to the south, aligning it with the Sanctuary and its walls.",
+     "type": "case",
+     "label": "The page opens mid-sentence: the altar aligned with the Sanctuary",
+     "speaker": "Continued from 16a",
+     "text": "Ten of the altar's cubits stood opposite the entrance of the Sanctuary, eleven to the north and eleven to the south, so the altar was aligned opposite the Sanctuary and its walls.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016b-l01",
        "vilnaLine": 1,
-       "note": "R. Yehuda's centered-altar position"
+       "note": "Ten cubits opposite the Sanctuary entrance, eleven north, eleven south"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l01",
+       "vilnaLine": 2,
+       "note": "The altar aligned opposite the Sanctuary and its walls"
       }
      ]
     },
     {
      "id": "step-02",
-     "type": "refutation",
-     "label": "Measurements prove altar is mostly to the south",
+     "type": "challenge",
+     "label": "If Middot is R. Yehuda's, is the altar in the middle?",
      "speaker": "Gemara",
-     "text": "Across the courtyard's 135-cubit width, the altar and ramp are each 32 cubits; because 2 cubits overlap at the base and ledge, they total 62 cubits. The remaining measurements leave most of the altar south of center.",
+     "text": "If Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? The Gemara quotes Middot: the courtyard was 187 cubits long by 135 wide, and from east to west the count was eleven for the Israelites, eleven for the priests, the altar thirty-two, twenty-two between the Entrance Hall and the altar, the Sanctuary one hundred, and eleven behind the House of the Ark Cover.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016b-l03",
        "vilnaLine": 3,
-       "note": "Measurement refutation"
+       "note": "And if it enters your mind that Middot is R. Yehuda's"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l03",
+       "vilnaLine": 5,
+       "note": "Middot: the courtyard 187 by 135"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l03",
+       "vilnaLine": 7,
+       "note": "The east-to-west count"
       }
      ]
     },
     {
      "id": "step-03",
-     "type": "elaboration",
-     "label": "The cubit-by-cubit breakdown",
+     "type": "proof",
+     "label": "Middot's south-to-north count",
      "speaker": "Gemara",
-     "text": "From the altar northward to the courtyard's north wall are 8 cubits to the rings, 24 cubits of rings, 4 cubits to the tables, 4 cubits to the nanasin, and 8 cubits to the wall, totaling 48 cubits. The ramp and altar are each 32 cubits long but overlap by 2 cubits, totaling 62; the remaining 25 cubits are divided between the space south of the ramp and the pillars' area. The sugya concludes that most of the altar stands south of center.",
+     "text": "From south to north, 135 cubits: the ramp and the altar sixty-two, eight from the altar to the rings, the rings twenty-four, four from the rings to the tables, four from the tables to the pillars (nanasin), eight from the pillars to the courtyard wall, and the remainder between the ramp and the wall and the place of the pillars.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016b-l12",
        "vilnaLine": 12,
-       "note": "Detailed cubit breakdown"
+       "note": "From south to north, 135"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l12",
+       "vilnaLine": 13,
+       "note": "The ramp and the altar sixty-two"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l12",
+       "vilnaLine": 17,
+       "note": "The remainder between the ramp and the wall"
       }
      ]
     },
     {
      "id": "step-04",
-     "type": "conclusion",
-     "label": "Conclusion: Middot cannot be R. Yehuda's tractate",
+     "type": "challenge",
+     "label": "Most of the altar stands in the south",
      "speaker": "Gemara",
-     "text": "This sugya's cubit count shows that most of the altar stood to the south, ruling out R. Yehuda's centered-altar reading of Middot; it does not by itself identify Middot's author.",
+     "text": "The Gemara repeats the question: if Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? Most of the altar stands in the south. The amud ends with the word 'Rather', which continues on the next amud.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-016b-l18",
        "vilnaLine": 18,
-       "note": "Conclusion: Middot's measurements rule out R. Yehuda's centered-altar reading"
+       "note": "And if it enters your mind that Middot is R. Yehuda's"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-016b-l18",
+       "vilnaLine": 20,
+       "note": "Most of the altar stands in the south"
       }
      ]
     }
    ],
    "topicTags": [
-    "altar placement",
-    "Temple measurements",
-    "R. Yehuda",
-    "Tractate Middot",
-    "courtyard geometry"
+    "altar-placement",
+    "temple-courtyard-measurements",
+    "rabbi-yehuda",
+    "tractate-middot"
    ],
    "conceptRefs": [
     "Yoma.16b.1",
@@ -138,8 +173,12 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "R. Yehuda's centered-altar view is a minor position the Gemara dismisses out of hand.",
-     "correction": "The Gemara takes it seriously and refutes it with a precise cubit-by-cubit measurement count, not a bare assertion."
+     "misconception": "On this page the Gemara refutes R. Yehuda's view that the altar stood in the middle of the courtyard.",
+     "correction": "The Gemara does not dispute R. Yehuda's position. It asks whether Middot can be R. Yehuda's, setting his position against Middot's own count."
+    },
+    {
+     "misconception": "The Mishnah in Middot states in so many words that most of the altar stands in the south.",
+     "correction": "Middot only lists the measurements. The Gemara draws the conclusion from them: most of the altar stands in the south."
     }
    ],
    "relatedSugyot": [
@@ -154,37 +193,37 @@
    ],
    "visualizableElements": [
     {
-     "item": "Courtyard floor plan across its 135-cubit width: 48 cubits north of the altar; the altar and its ramp together spanning 62 cubits; and 25 more cubits divided between the gap south of the ramp and the pillars' area. Shows most of the altar is south of center.",
+     "item": "Courtyard plan across its 135-cubit south-to-north width, as Middot counts it: the ramp and the altar sixty-two cubits; north of the altar eight to the rings, the rings twenty-four, four to the tables, four to the pillars, eight to the wall; the remainder between the ramp and the wall and at the pillars. Most of the altar falls south of the midline.",
      "type": "place"
     },
     {
-     "item": "R. Yehuda's centered altar vs actual Middot layout with altar offset south - both drawn to scale showing why centering is impossible",
+     "item": "Two plans side by side: the altar in the middle of the courtyard, as the Gemara's question says R. Yehuda holds, and the altar where Middot's south-to-north count places it.",
      "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Why can't Tractate Middot reflect R. Yehuda's position about the altar?",
-     "answer": "R. Yehuda says the altar was centered in the courtyard, but Middot's measurements put 48 cubits between the altar and the north wall, while the ramp and altar together span 62 cubits along the south, with 25 cubits remaining. The Gemara concludes that most of the altar stands south of center."
+     "question": "What does the Gemara bring against the claim that Middot follows R. Yehuda?",
+     "answer": "R. Yehuda places the altar in the middle of the courtyard. Middot's south-to-north count (the ramp and the altar sixty-two cubits, then eight, twenty-four, four, four and eight cubits to the north wall, and the remainder at the ramp and the pillars) leaves most of the altar in the south."
     },
     {
-     "question": "What is the kevesh, and how does its length fit into the courtyard's cubit count?",
-     "answer": "The kevesh was the sloped walkway up to the altar, running alongside it and together with the altar totaling sixty-two cubits in length."
+     "question": "Where does the ramp (kevesh) appear in Middot's courtyard count, and with what number?",
+     "answer": "It is the first item of the south-to-north count of the 135-cubit width: the ramp and the altar together, sixty-two cubits."
     }
    ],
-   "finalRuling": "Established: Tractate Middot's measurements rule out R. Yehuda's view that the altar stood in the center of the courtyard; it was positioned mostly to the south.",
+   "finalRuling": "",
    "difficulty": "advanced",
    "alternateAngles": [],
    "glossary": [
     {
      "he": "כֶּבֶשׁ",
      "translit": "kevesh",
-     "en": "The sloped ramp to the altar's top. It was 32 cubits long; together with the 32-cubit altar it spanned 62 cubits because 2 cubits overlapped at the altar's base and ledge."
+     "en": "The ramp of the altar. In Middot's south-to-north count of the courtyard, the ramp and the altar together take sixty-two cubits."
     },
     {
      "he": "עֲזָרָה",
      "translit": "Azara",
-     "en": "The Temple's main courtyard as a whole, including areas used by Israelites and priests. It measured 187 cubits east-west (length) by 135 cubits north-south (width)."
+     "en": "The Temple courtyard. Middot gives it 187 cubits from east to west (its length) and 135 cubits from south to north (its width), and its east-west count includes the areas where the Israelites and the priests walked."
     }
    ],
    "review": {
@@ -192,9 +231,8 @@
     "sourceRefs": "ai_generated"
    },
    "prerequisiteKnowledge": [
-    "R. Yehuda's centered-altar position",
-    "Basic Temple courtyard dimensions from Tractate Middot",
-    "The attribution debate from 16a"
+    "Background from 16a: Rav Adda bar Ahava says the Middot teaching discussed there (the low eastern wall, through which the priest on the Mount of Anointing sees the Sanctuary entrance) follows R. Yehuda, citing R. Yehuda's baraita that the altar stood in the middle of the courtyard and had thirty-two cubits.",
+    "Tractate Middot gives the measurements of the Temple and its courtyard."
    ]
   }
  ],
@@ -202,12 +240,12 @@
   {
    "he": "כֶּבֶשׁ",
    "translit": "kevesh",
-   "en": "The sloped ramp to the altar's top. It was 32 cubits long; together with the 32-cubit altar it spanned 62 cubits because 2 cubits overlapped at the altar's base and ledge."
+   "en": "The ramp of the altar. In Middot's south-to-north count of the courtyard, the ramp and the altar together take sixty-two cubits."
   },
   {
    "he": "עֲזָרָה",
    "translit": "Azara",
-   "en": "The Temple's main courtyard as a whole, including areas used by Israelites and priests. It measured 187 cubits east-west (length) by 135 cubits north-south (width)."
+   "en": "The Temple courtyard. Middot gives it 187 cubits from east to west (its length) and 135 cubits from south to north (its width), and its east-west count includes the areas where the Israelites and the priests walked."
   }
  ],
  "rashiTranslations": [
