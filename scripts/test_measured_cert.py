@@ -1246,6 +1246,9 @@ def test_ledger_waiver() -> None:
     if "roundLimitWaiver" in rec:
         r = copy.deepcopy(rec)
         r.pop("roundLimitWaiver")
+        # Test the waiver, not the withdrawal: a withdrawn record reads as
+        # WITHDRAWN before any count is checked.
+        r.pop("withdrawn", None)
         check(any("ledger audits of one version" in x for x in mc.validate_record("yoma", r, live=False)[1]),
               "the 15b record needs its waiver")
 
