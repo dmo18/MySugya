@@ -29100,7 +29100,8 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "yoma-012b-l33",
-          "yoma-012b-l35"
+          "yoma-012b-l35",
+          "yoma-012b-l41"
         ]
       },
       {
@@ -29114,7 +29115,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-012b-l35"
+          "yoma-012b-l41"
         ]
       },
       {
@@ -29128,7 +29129,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-012b-l35"
+          "yoma-012b-l41"
         ]
       },
       {
@@ -29142,7 +29143,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-012b-l35"
+          "yoma-012b-l41"
         ]
       },
       {
@@ -29156,7 +29157,6 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-012b-l35",
           "yoma-012b-l41"
         ]
       },
