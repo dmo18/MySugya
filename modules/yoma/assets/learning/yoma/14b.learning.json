@@ -1,7 +1,7 @@
 {
  "daf": "14b",
  "canonicalRef": "Yoma 14b",
- "summary": "Abaye resolves the R. Akiva problem: the sprinkling happens at the end of the day, so the KG serves all day while pure, is sprinkled in the evening, immerses, and waits for nightfall - emerging fully pure for the next day. The Gemara then examines a contradiction between tractate Tamid's order and seder yoma's order about whether incense or lamp-cleaning comes first, asking whose Tannaitic view the anonymous ruling in each follows. Rav Huna identifies Tamid's order with R. Shimon ish HaMitzpah's view, but a related teaching shows his documented position departs from Tamid's order. Rabbi Yochanan instead identifies seder yoma's order with R. Shimon's view. An internal Yoma contradiction between two lamp-cleaning descriptions is then resolved through analysis of which service order (incense first or lamps first) follows which scriptural authority, culminating in a dispute between Abba Shaul and the Rabbanan over where incense falls relative to the two lamp-cleaning sessions.",
+ "summary": "Abaye answers the difficulty from R. Akiva's view: even by R. Akiva, the priest does the service all day, is sprinkled toward evening, immerses and waits for sunset. The Gemara then sets Yoma's mishna (burn the incense, then tend the lamps) against the mishna in Tamid, which lists the candelabrum before the incense. Rav Huna says Tamid is R. Shimon Ish HaMitzpa, but a teaching shows R. Shimon departing from Tamid's mishna on how the blood is put on the corners of the altar, so R. Yochanan says instead that the order of Yoma is R. Shimon Ish HaMitzpa's. A second contradiction sets Yoma against Yoma: the lottery mishna has the candelabrum before the third lottery, for the incense. Abaye answers that one source speaks of tending two lamps and the other of five. The Gemara objects that in Abaye's own traditional order the blood of the daily offering, not the incense, comes between the lamps, and answers that the two orders follow Abba Shaul and the Rabbis, who dispute in a baraita whether the lamps are tended before or after the incense. Abba Shaul's verse is cited, and the Rabbis' reading of it begins at the foot of the amud and continues on the next amud.",
  "review": {
   "content": "ai_generated",
   "sourceRefs": "ai_generated"
@@ -12,7 +12,7 @@
    "id": "yoma-14b-s01",
    "lineRange": {
     "startVilnaLine": 1,
-    "endVilnaLine": 1
+    "endVilnaLine": 3
    },
    "lines": [
     {
@@ -24,46 +24,52 @@
     "Yoma.14b.1"
    ],
    "display": {
-    "title": "Service first, sprinkling last: Abaye's schedule saves R. Akiva's ruling",
-    "oneLine": "The KG serves all day while pure and is sprinkled only at dusk, so R. Akiva's para aduma paradox never touches the day's service.",
-    "whats": "Abaye resolves the R. Akiva problem from 14a: the KG serves the entire day while pure. Only toward the evening (lefanya) is he sprinkled with the purification water. The sprinkling happens after the day's service is already complete, so it never interferes with the service itself.",
-    "hint": "The scheduling solution is elegant: service first, sprinkling last. As long as the sprinkling happens after the service is complete (in the evening), R. Akiva's rule about the water making the pure person impure does not affect the day's service at all."
+    "title": "Service first, sprinkling last: Abaye's answer even by R. Akiva",
+    "oneLine": "Abaye: even by R. Akiva, the priest serves all day, is sprinkled toward evening, then immerses and waits for sunset.",
+    "whats": "Abaye answers the difficulty raised from R. Akiva's view (see Before you start): even if the mishna follows R. Akiva, the priest does the service the whole day, and only toward evening (ulefanya) is he sprinkled. He then immerses and waits for sunset (ha'arev shemesh), all before the next day's service.",
+    "hint": "Why does Abaye place the sprinkling toward evening rather than before the day's service?"
    },
    "learning": {
-    "learnerQuestion": "How can the KG be sprinkled with para aduma water, which R. Akiva says renders a pure person impure, during the very week he must stay pure to serve?",
-    "coreTension": "R. Akiva's ruling that the water impurifies a pure person seems to clash with a mishna that has the KG sprinkled daily during his seven-day sequestration while still serving.",
-    "coreMove": "Abaye reschedules: the KG performs all of that day's service first while pure, and the sprinkling is pushed to the very end of the day, after service is over, so the temporary impurity it causes never overlaps with active duty.",
-    "learningBlocker": "It is tempting to assume the sprinkling must happen at the start of the day to purify the KG for that day's service. Abaye's solution depends on the opposite: the sprinkling fits at the end, since the KG is already pure for service before it happens.",
+    "learnerQuestion": "How can the priest be sprinkled during his days of preparation and still serve, even according to R. Akiva?",
+    "coreTension": "Abaye has to show how the priest can be sprinkled during those days and still serve, even if the mishna follows R. Akiva, whose view raised the difficulty (see Before you start).",
+    "coreMove": "Abaye places the service and the sprinkling at different times: the priest serves all day, is sprinkled toward evening, immerses, and waits for sunset.",
+    "learningBlocker": "It is tempting to think the sprinkling has to come before the day's service. In Abaye's answer it comes at the end of the day, after the service is done, followed by immersion and sunset.",
     "takeaway": {
      "type": "logical_principle",
-     "text": "A seeming contradiction between two rulings can be dissolved by separating them in time: if the disputed effect (here, temporary impurity from the water) is scheduled after the protected activity (service) is already complete, both rulings hold without conflict."
+     "text": "Abaye keeps the mishna in line even with R. Akiva by timing: service all day, sprinkling toward evening, then immersion and sunset."
     },
-    "ahaMoment": "The time of the sprinkling is the key: 'lefanya' (toward the evening) means the impurity from R. Akiva's rule is temporary and contained within the evening, not affecting the day's service.",
-    "memoryAnchor": "Serve all day, sprinkle at dusk. The sprinkling comes after service is already done."
+    "ahaMoment": "The word ulefanya, toward evening, carries the answer: the sprinkling comes after the service, and immersion with sunset follows it.",
+    "memoryAnchor": "Serve all day, sprinkle at dusk, immerse, wait for sunset."
    },
    "argumentFlow": [
     {
      "id": "step-01",
      "type": "resolution",
-     "label": "Abaye: sprinkle at dusk, not during service",
+     "label": "Abaye: serve all day, sprinkle toward evening",
      "speaker": "Abaye",
-     "text": "Even according to R. Akiva: the KG performs service the entire day while pure. Only toward the evening is he sprinkled with the purification water. The sprinkling never conflicts with the service.",
+     "text": "Even if the mishna follows R. Akiva: the priest does the service the whole day; toward evening he is sprinkled, then he immerses and waits for sunset.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l01",
        "vilnaLine": 1,
-       "note": "Abaye's scheduling solution"
+       "note": "Abaye: even R. Akiva"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l01",
+       "vilnaLine": 2,
+       "note": "Service all day, sprinkled toward evening, immerses"
       }
      ]
     }
    ],
    "topicTags": [
-    "para aduma",
-    "purity",
-    "KG preparation",
-    "scheduling",
-    "R. Akiva"
+    "purification-water",
+    "sprinkling",
+    "kohen-gadol-preparation",
+    "rabbi-akiva",
+    "abaye"
    ],
    "conceptRefs": [
     "Yoma.14b.1"
@@ -71,8 +77,8 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The sprinkling must happen in the morning to purify the KG for that day's service.",
-     "correction": "Abaye shows it happens in the evening, after service is complete, which is what makes it compatible with R. Akiva's ruling.",
+     "misconception": "In Abaye's answer the priest is sprinkled in the morning, before the day's service.",
+     "correction": "Abaye says he serves the whole day and is sprinkled toward evening (ulefanya), then immerses and waits for sunset.",
      "correctedByStepId": "step-01"
     }
    ],
@@ -84,41 +90,41 @@
    ],
    "visualizableElements": [
     {
-     "item": "Day timeline: morning-noon (service while pure) - dusk (sprinkling)",
+     "item": "Day timeline: service all day, sprinkling toward evening, immersion, sunset",
      "type": "timeline"
     },
     {
-     "item": "Abaye's resolution as a two-step process: serve, then sprinkle",
+     "item": "Abaye's answer as a sequence: serve, be sprinkled, immerse, wait for sunset",
      "type": "sequence"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does Abaye resolve the conflict between R. Akiva's para aduma ruling and the seven-day sprinkling mishna?",
-     "answer": "The KG serves the entire day while pure; the sprinkling only happens toward evening, after service is done.",
+     "question": "How does Abaye answer the difficulty raised from R. Akiva's view?",
+     "answer": "Even by R. Akiva, the priest serves all day, is sprinkled toward evening, then immerses and waits for sunset.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l01",
-       "vilnaLine": 1,
-       "note": "Abaye's scheduling solution"
+       "vilnaLine": 2,
+       "note": "Abaye's answer"
       }
      ]
     },
     {
-     "question": "Place in order: (A) evening sprinkling, (B) service all day.",
-     "answer": "B, A - serve first, then sprinkle at dusk.",
+     "question": "Place in order: (A) immersion, (B) service all day, (C) sprinkling toward evening.",
+     "answer": "B, C, A: he serves, is sprinkled toward evening, then immerses (and waits for sunset).",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l01",
-       "vilnaLine": 1,
-       "note": "Service order"
+       "vilnaLine": 2,
+       "note": "Order in Abaye's answer"
       }
      ]
     }
    ],
-   "finalRuling": "The mishna's seven-day sprinkling is compatible with R. Akiva: sprinklings happen at day's end, after service.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "review": {
@@ -127,7 +133,9 @@
     "argumentFlow": "ai_generated",
     "sourceRefs": "ai_generated"
    },
-   "prerequisiteKnowledge": []
+   "prerequisiteKnowledge": [
+    "From 14a: Rav Hisda said the mishna is not R. Akiva's, because R. Akiva holds that a pure person on whom sprinkling falls becomes impure, so how could the priest serve; the Gemara then discussed how much water the vessel must hold."
+   ]
   },
   {
    "sugyaNumber": 2,
@@ -161,45 +169,51 @@
     "Yoma.14b.5"
    ],
    "display": {
-    "title": "Whose view is this? Tracing an anonymous ruling to R. Shimon ish HaMitzpah",
-    "oneLine": "Rav Huna proposes that Tamid's anonymous service-order ruling follows R. Shimon ish HaMitzpah, but a Tosefta shows his known position does not match it, so Rabbi Yochanan instead ties seder yoma's ruling to him.",
-    "whats": "A contradiction between the order described in seder yoma, the sequence of the day's service as laid out in Yoma's own Mishnayot (incense before lamp-cleaning), and the order described in tractate Tamid (lamp-cleaning before incense). The Gemara asks: man tana, whose Tannaitic view does the anonymous Tamid ruling follow? Rav Huna: R. Shimon ish HaMitzpah, since a related teaching discusses his position on the Tamid service order. But that same teaching shows R. Shimon actually departs from Tamid's order on the blood-dashing sequence, so his known view does not simply match it. Rabbi Yochanan instead identifies R. Shimon ish HaMitzpah as the Tanna behind seder yoma's ruling, whose order his position does match.",
-    "hint": "Isn't 'man tana' asking who literarily composed an entire tractate? No - it asks whose Tannaitic position an anonymous ruling follows; the method is to find a named sage with a documented position and test it against each anonymous ruling?"
+    "title": "Whose order is it? Rav Huna on Tamid, R. Yochanan on Yoma",
+    "oneLine": "Rav Huna says Tamid is R. Shimon Ish HaMitzpa, but a teaching shows R. Shimon departing from Tamid's mishna, so R. Yochanan says the order of Yoma is his.",
+    "whats": "Yoma's mishna has the incense burned and then the lamps tended, while the mishna in Tamid lists the one who won the candelabrum before the one who won the incense. Rav Huna: the tanna of Tamid is R. Shimon Ish HaMitzpa. The Gemara objects that we hear the opposite of him: Tamid's mishna has one gift at the southwest corner, west-south, and a teaching on that mishna says R. Shimon Ish HaMitzpa changes the Tamid: there he gives west and then south. So Tamid's mishna is not his. Rather, R. Yochanan says: the tanna of the order of Yoma is R. Shimon Ish HaMitzpa. Rashi explains: Yoma disagrees with Tamid, and R. Shimon is known to disagree with Tamid's anonymous mishna.",
+    "hint": "If Tamid's anonymous mishna cannot be R. Shimon Ish HaMitzpa's, why does that make him a candidate for the order of Yoma?"
    },
    "learning": {
-    "learnerQuestion": "Tamid's order and seder yoma's order of the daily service contradict each other. Whose Tannaitic view does each anonymous ruling follow, and how can the Gemara find out?",
-    "coreTension": "Two anonymous rulings contradict each other on whether incense or lamp-cleaning comes first, and an anonymous ruling gives no direct way to identify whose position it encodes.",
-    "coreMove": "The Gemara tests a named sage's documented position against each anonymous ruling: Rav Huna's candidate (R. Shimon ish HaMitzpah for Tamid's order) does not hold up once a related teaching shows his own position departs from Tamid's order on the blood-dashing sequence, so Rabbi Yochanan instead identifies him as the Tanna behind seder yoma's ruling, which his position does match.",
-    "learningBlocker": "It is easy to read 'man tana X' as asking who wrote the entire tractate X. It asks only whose Tannaitic view a specific anonymous ruling follows; the same sage can match one ruling's view while his documented position elsewhere departs from another.",
+    "learnerQuestion": "Yoma and Tamid give different orders for incense and lamps. Which tanna stands behind each?",
+    "coreTension": "Rav Huna's identification of Tamid with R. Shimon Ish HaMitzpa runs into a teaching where R. Shimon departs from Tamid's own mishna.",
+    "coreMove": "Since R. Shimon disagrees with Tamid's anonymous mishna on the blood, the Gemara drops Rav Huna's identification, and R. Yochanan assigns the order of Yoma, which also departs from Tamid, to R. Shimon (as Rashi explains).",
+    "learningBlocker": "The teaching about the blood at the corners seems to have nothing to do with incense and lamps. Its role is only to show that R. Shimon disagrees with Tamid's anonymous mishna, so Tamid cannot be his.",
     "takeaway": {
      "type": "derivation_principle",
-     "text": "An anonymous ruling's underlying view can be identified by finding a named sage whose recorded position in a related teaching matches it; a mismatch on even one point disqualifies the candidate for that ruling."
+     "text": "A teaching shows R. Shimon Ish HaMitzpa disagreeing with Tamid's anonymous mishna, so Rav Huna's attribution of Tamid to him falls, and R. Yochanan attributes the order of Yoma to him instead."
     },
-    "ahaMoment": "'Man tana' identifies whose view underlies a specific anonymous ruling, not who composed a tractate. Here, R. Shimon's documented position matches seder yoma's order but departs from Tamid's order.",
-    "memoryAnchor": "Man tana seder yoma? R. Shimon ish HaMitzpah - his position matches that order, not Tamid's."
+    "ahaMoment": "The proof is about blood, not incense: one disagreement with Tamid's mishna is enough to show Tamid is not R. Shimon's.",
+    "memoryAnchor": "Rav Huna: Tamid is R. Shimon. Refuted by the corners. R. Yochanan: Yoma is R. Shimon."
    },
    "argumentFlow": [
     {
      "id": "step-01",
      "type": "contradiction",
-     "label": "Contradiction: seder yoma's order has incense first; Tamid's has lamps first",
+     "label": "Yoma has incense first; Tamid lists the candelabrum first",
      "speaker": "Gemara",
-     "text": "The ruling for seder yoma, the order of the day's service as laid out in Yoma's own Mishnayot, records: incense, then lamp-cleaning. Tractate Tamid's anonymous ruling records: lamp-cleaning, then incense. The two anonymous rulings contradict each other on the order of these daily Temple services.",
+     "text": "Yoma's mishna says he burns the incense and tends the lamps, so incense comes first. The mishna in Tamid lists the one who won the removal of ashes from the inner altar, then the one who won the candelabrum, then the one who won the incense.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l03",
-       "vilnaLine": 3,
-       "note": "The Tamid-Yoma contradiction"
+       "vilnaLine": 4,
+       "note": "Incense first, then lamps"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l03",
+       "vilnaLine": 5,
+       "note": "Tamid's list"
       }
      ]
     },
     {
      "id": "step-02",
-     "type": "identification",
-     "label": "Rav Huna: man tana Tamid? R. Shimon ish HaMitzpah",
+     "type": "proposal",
+     "label": "Rav Huna: the tanna of Tamid is R. Shimon Ish HaMitzpa",
      "speaker": "Rav Huna",
-     "text": "Whose Tannaitic view does Tamid's anonymous ruling follow? Rav Huna says R. Shimon ish HaMitzpah, who is discussed in a related teaching about the Tamid service order.",
+     "text": "Rav Huna: who taught Tamid? R. Shimon Ish HaMitzpa.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
@@ -211,31 +225,37 @@
     },
     {
      "id": "step-03",
-     "type": "refutation",
-     "label": "But the teaching shows R. Shimon departs from Tamid's order",
+     "type": "objection",
+     "label": "But R. Shimon departs from Tamid's mishna",
      "speaker": "Gemara",
-     "text": "The related teaching explicitly records R. Shimon ish HaMitzpah holding a different position on the blood-application order from Tamid's anonymous ruling. His documented view therefore does not simply match Tamid's order.",
+     "text": "We hear the opposite of him: Tamid's mishna has the priest give east-north at the northeast corner and west-south at the southwest corner, and a teaching on it says R. Shimon Ish HaMitzpa changes the Tamid: at the southwest corner he gives west and then south.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
+       "lineId": "yoma-014b-l07",
+       "vilnaLine": 8,
+       "note": "We hear the opposite of him"
+      },
+      {
+       "sourceType": "gemara",
        "lineId": "yoma-014b-l11",
-       "vilnaLine": 11,
-       "note": "Refutation via Tosefta"
+       "vilnaLine": 12,
+       "note": "R. Shimon Ish HaMitzpa changes the Tamid"
       }
      ]
     },
     {
      "id": "step-04",
-     "type": "identification",
-     "label": "Rabbi Yochanan: man tana seder yoma? R. Shimon ish HaMitzpah",
+     "type": "resolution",
+     "label": "R. Yochanan: the tanna of the order of Yoma is R. Shimon Ish HaMitzpa",
      "speaker": "Rabbi Yochanan",
-     "text": "Rabbi Yochanan instead identifies R. Shimon ish HaMitzpah as the Tanna behind seder yoma's ruling (not Tamid's). His documented position matches seder yoma's service order.",
+     "text": "Rather, R. Yochanan says: who taught the order of Yoma? R. Shimon Ish HaMitzpa.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l14",
-       "vilnaLine": 14,
-       "note": "Rabbi Yochanan's attribution"
+       "vilnaLine": 15,
+       "note": "R. Yochanan's attribution"
       }
      ]
     }
@@ -255,13 +275,13 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "'Man tana X' asks who literarily composed the entire tractate X.",
-     "correction": "It asks only whose Tannaitic view a specific anonymous ruling follows; a sage's documented position can match one ruling while departing from another.",
+     "misconception": "The teaching about R. Shimon Ish HaMitzpa shows his view on incense and lamps.",
+     "correction": "It speaks only of the blood at the southwest corner (west and then south); it shows that he disagrees with Tamid's mishna.",
      "correctedByStepId": "step-03"
     },
     {
-     "misconception": "Rav Huna's identification of R. Shimon ish HaMitzpah with Tamid's order stands as the final answer.",
-     "correction": "The related teaching shows his position departs from Tamid's order; the Gemara's final answer (Rabbi Yochanan) ties him instead to seder yoma's ruling.",
+     "misconception": "Rav Huna's identification of Tamid with R. Shimon Ish HaMitzpa stands.",
+     "correction": "The Gemara objects to it, and R. Yochanan says instead that the order of Yoma is R. Shimon Ish HaMitzpa's.",
      "correctedByStepId": "step-04"
     }
    ],
@@ -273,41 +293,47 @@
    ],
    "visualizableElements": [
     {
-     "item": "Tamid's order (incense first) vs. Yoma's order (lamps first) - the same daily service described in a different sequence by two Mishnaic tractates",
+     "item": "Tamid's order (candelabrum, then incense) vs. Yoma's mishna (incense, then lamps)",
      "type": "contrast"
     },
     {
-     "item": "R. Shimon ish HaMitzpah - the Tanna whose documented position matches seder yoma's ruling, not Tamid's",
-     "type": "people"
+     "item": "Southwest corner of the altar: Tamid's mishna, one gift west-south; R. Shimon Ish HaMitzpa, west and then south",
+     "type": "contrast"
     }
    ],
    "quizSeeds": [
     {
-     "question": "Whose Tannaitic view does Rabbi Yochanan say seder yoma's ruling follows?",
-     "answer": "R. Shimon ish HaMitzpah's, not tractate Tamid's.",
+     "question": "According to R. Yochanan, who is the tanna of the order of Yoma?",
+     "answer": "R. Shimon Ish HaMitzpa.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l14",
-       "vilnaLine": 14,
-       "note": "Rabbi Yochanan's identification"
+       "vilnaLine": 15,
+       "note": "R. Yochanan's attribution"
       }
      ]
     },
     {
-     "question": "How does the Talmud refute Rav Huna's identification of Tamid's ruling with R. Shimon ish HaMitzpah?",
-     "answer": "A related teaching shows R. Shimon holds a different position from Tamid's anonymous ruling on the blood-application order, so his view does not match Tamid's order.",
+     "question": "What does the Gemara cite against Rav Huna's view that Tamid is R. Shimon Ish HaMitzpa's?",
+     "answer": "Tamid's mishna has one gift at the southwest corner, west-south, but a teaching says R. Shimon Ish HaMitzpa gives there west and then south, so he disagrees with Tamid's mishna.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
+       "lineId": "yoma-014b-l07",
+       "vilnaLine": 9,
+       "note": "Tamid's mishna on the corners"
+      },
+      {
+       "sourceType": "gemara",
        "lineId": "yoma-014b-l11",
-       "vilnaLine": 11,
-       "note": "Refutation via the related teaching"
+       "vilnaLine": 12,
+       "note": "R. Shimon's change"
       }
      ]
     }
    ],
-   "finalRuling": "The Gemara identifies R. Shimon ish HaMitzpah's view as the one underlying seder yoma's lamp/incense sequence, while noting his documented position on Tamid's blood-order ruling does not straightforwardly match the simple reading there.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "review": {
@@ -318,7 +344,7 @@
    },
    "prerequisiteKnowledge": [
     "The daily Temple service order (Tamid)",
-    "How the Talmud attributes anonymous mishnayot to named authors"
+    "Blood of a burnt offering is put on two opposite corners of the altar"
    ]
   },
   {
@@ -358,78 +384,147 @@
     "Yoma.14b.10"
    ],
    "display": {
-    "title": "Five lamps or two? Splitting the lamp-cleaning resolves Yoma's own contradiction, then where does incense fall?",
-    "oneLine": "Lamp-cleaning happens in two sessions, five then two, and where incense fits relative to them is what Abba Shaul and the Rabbanan dispute.",
-    "whats": "An internal contradiction within tractate Yoma: an earlier section (the lottery) lists five lamps cleaned before incense, while a later section lists only two lamps. The Gemara resolves: these describe different moments - five lamps in the morning before incense; the remaining two lamps after incense. A second Yoma contradiction: one lottery says incense comes after lamp-cleaning; the other implies the reverse. These are resolved by explaining that lamp-cleaning is split into two sessions. The Rabbanan's position (five lamps, then incense, then the remaining two lamps) is contrasted with Abba Shaul (both lamp sessions completed, then incense last). Both trace their view to scriptural derivation.",
-    "hint": "Where does the incense fit between the two lamp-cleaning sessions? For the Rabbanan it falls between them (clean five, burn incense, clean the remaining two); Abba Shaul instead holds it comes last, after both sessions are finished - so where does your reading place it?"
+    "title": "Five lamps or two? Abaye's answer, and Abba Shaul against the Rabbis on the incense",
+    "oneLine": "Abaye: one source speaks of tending two lamps, the other of five. Challenged from his own order, the Gemara assigns the two orders to Abba Shaul and the Rabbis.",
+    "whats": "The Gemara sets Yoma against Yoma: the lottery mishna lists who removes the ashes from the candelabrum in the second lottery, and only then calls the new priests to the third lottery, for the incense. Abaye: the mishna with incense first speaks of tending two lamps, the lottery mishna of tending five. The Gemara asks: so the incense comes between the lamps? But in Abaye's traditional order of the service, the blood of the daily offering comes between them. Answer: that order is Abba Shaul's and this one the Rabbis'. A baraita: one should not tend the lamps and then burn, but burn and then tend; Abba Shaul says he tends and then burns. Rashi: for the Rabbis he burns the incense in the middle and then finishes the two lamps; for Abba Shaul he tends all the lamps before the incense, with the blood as the pause. Abba Shaul's verse: 'in the morning, when he tends the lamps', and then 'he shall burn it'. The Rabbis' reading begins at the foot of the amud and continues on the next amud.",
+    "hint": "If one source has the incense before the lamps and another has the lamps before the incense, could each be speaking of a different part of the lamp tending?"
    },
    "learning": {
-    "learnerQuestion": "The lottery mishna in Yoma has the candelabrum cleaned before the incense lottery, but Yoma's own earlier mishna (14b-2) has incense burned before lamp-cleaning. How can both be right?",
-    "coreTension": "The lottery mishna implies candelabrum-cleaning precedes the incense lottery, directly contradicting Yoma's own earlier mishna, which has incense burned first, before lamp-cleaning.",
-    "coreMove": "The Gemara resolves the count discrepancy by splitting lamp-cleaning into two sessions, five lamps then two; this then opens a second question of exactly where incense falls relative to the two sessions, which Abba Shaul and the Rabbanan answer differently from competing scriptural derivations.",
-    "learningBlocker": "It is easy to read the five-lamp and two-lamp counts as a scribal error or as two unrelated lamp sets. The resolution treats them as two stages of the same process, which is what makes the Rabbanan's and Abba Shaul's dispute about incense placement possible in the first place.",
+    "learnerQuestion": "Yoma's mishna has the incense before the lamps, but Yoma's lottery mishna has the candelabrum before the incense lottery. How can both stand?",
+    "coreTension": "The lottery mishna places the tending of the candelabrum before the incense, against Yoma's earlier mishna, which has the incense first.",
+    "coreMove": "Abaye splits the tending into two lamps and five lamps. When his own traditional order puts the blood, not the incense, between them, the Gemara assigns that order to Abba Shaul and the mishna's order to the Rabbis, citing their baraita.",
+    "learningBlocker": "It is easy to think the five and two lamps are counted in the mishnayot themselves. Neither mishna gives a count; Abaye brings the numbers in to answer the contradiction.",
     "takeaway": {
      "type": "open_question",
-     "text": "Both the five-versus-two lamp count and the order of the two lamp-cleaning sessions are settled, but whether incense falls between the two lamp sessions or only after both are complete remains an open dispute between the Rabbanan and Abba Shaul, decided elsewhere rather than on this daf."
+     "text": "The page leaves the dispute between Abba Shaul and the Rabbis undecided: Abba Shaul's verse is given, and the Rabbis' reading of it is cut off at the foot of the amud."
     },
-    "ahaMoment": "The lamp-cleaning is split in two - not a contradiction but a two-part process. The real dispute (Rabbanan vs. Abba Shaul) is about whether incense falls between the two lamp sessions or only after both are finished.",
-    "memoryAnchor": "Five lamps, then incense, then two lamps - that's the Rabbanan. Abba Shaul: both lamp sessions first, incense last."
+    "ahaMoment": "Abaye's own traditional order turns out to be Abba Shaul's: the blood, not the incense, comes between the five lamps and the two (as Rashi explains).",
+    "memoryAnchor": "Rabbis: five lamps, incense, two lamps. Abba Shaul: five lamps, blood, two lamps, then incense (per Rashi)."
    },
    "argumentFlow": [
     {
      "id": "step-01",
      "type": "contradiction",
-     "label": "Internal Yoma contradiction: does lamp-cleaning or incense come first?",
+     "label": "Yoma against Yoma: the lottery mishna has the candelabrum before the incense",
      "speaker": "Gemara",
-     "text": "Yoma's lottery mishna has the candelabrum cleaned before the incense lottery is called, but Yoma's own earlier mishna (14b-2) states incense is burned first, before the lamps are cleaned. No lamp count appears in either mishna at this stage - only an order.",
+     "text": "In the second lottery the priests draw for the removal of ashes from the candelabrum, and only in the third lottery are the new priests called for the incense. Yoma's earlier mishna, quoted above on this amud, has the incense burned and then the lamps tended.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l16",
        "vilnaLine": 16,
-       "note": "Internal Yoma contradiction"
+       "note": "Yoma against Yoma"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l16",
+       "vilnaLine": 18,
+       "note": "Who removes the ashes from the candelabrum"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l16",
+       "vilnaLine": 19,
+       "note": "Third lottery, for the incense"
       }
      ]
     },
     {
      "id": "step-02",
-     "type": "resolution",
-     "label": "Lamp-cleaning is split into two sessions",
-     "speaker": "Gemara",
-     "text": "Five lamps are cleaned in the first session (morning); two more are cleaned in a second session later. Both can be true - they describe different moments in the same daily service.",
+     "type": "distinction",
+     "label": "Abaye: two lamps here, five lamps there",
+     "speaker": "Abaye",
+     "text": "Not difficult: here it speaks of tending two lamps, there of tending five lamps.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l20",
-       "vilnaLine": 20,
-       "note": "Two-session resolution"
+       "vilnaLine": 21,
+       "note": "Two lamps, five lamps"
       }
      ]
     },
     {
      "id": "step-03",
-     "type": "dispute",
-     "label": "Abba Shaul vs. Rabbanan: when is incense?",
-     "speaker": "Abba Shaul / Rabbanan",
-     "text": "Rabbanan: five lamps first, then incense, then the two remaining lamps. Abba Shaul: both lamp sessions are completed first (five, then the remaining two), and incense is burned last, after all lamp-cleaning. Each derives from a different verse.",
+     "type": "challenge",
+     "label": "Does the incense come between the lamps? Abaye's order has the blood there",
+     "speaker": "Gemara",
+     "text": "Is that to say the incense comes between the lamps? But Abaye, setting out the order of the service in the name of tradition, has the blood of the daily offering come between them.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l22",
        "vilnaLine": 22,
-       "note": "The core dispute"
+       "note": "Is the incense the break"
       },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l22",
+       "vilnaLine": 23,
+       "note": "Abaye's traditional order: the blood"
+      }
+     ]
+    },
+    {
+     "id": "step-04",
+     "type": "answer",
+     "label": "That is Abba Shaul, this is the Rabbis",
+     "speaker": "Gemara",
+     "text": "They say: that order follows Abba Shaul and this one the Rabbis. A baraita: one should not tend the lamps and then burn the incense, but burn and then tend; Abba Shaul says he tends and then burns.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l22",
+       "vilnaLine": 25,
+       "note": "Abba Shaul and the Rabbis; the baraita"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l22",
+       "vilnaLine": 27,
+       "note": "Abba Shaul: tends and then burns"
+      }
+     ]
+    },
+    {
+     "id": "step-05",
+     "type": "proof",
+     "label": "Abba Shaul's verse",
+     "speaker": "Gemara",
+     "text": "Abba Shaul's reason: it is written 'in the morning, in the morning, when he tends the lamps', and then 'he shall burn it'.",
+     "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l28",
        "vilnaLine": 28,
-       "note": "Scriptural derivations"
+       "note": "Abba Shaul's reason"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l28",
+       "vilnaLine": 29,
+       "note": "The verse"
+      }
+     ]
+    },
+    {
+     "id": "step-06",
+     "type": "question",
+     "label": "And the Rabbis? Their reading is cut off",
+     "speaker": "Gemara",
+     "text": "And the Rabbis? What is the Merciful One saying: their reading of the verse begins with the word 'at the time' (be'idan) and continues on the next amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l28",
+       "vilnaLine": 30,
+       "note": "And the Rabbis"
       },
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l31",
        "vilnaLine": 31,
-       "note": "Analysis of derivations"
+       "note": "The first word of the continuation"
       }
      ]
     }
@@ -439,6 +534,7 @@
     "ketoret",
     "service-order",
     "abba-shaul",
+    "abaye",
     "drasha",
     "temple-service"
    ],
@@ -449,14 +545,14 @@
    "requiresUnderstanding": [],
    "misconceptions": [
     {
-     "misconception": "The lottery mishna and the earlier mishna both specify lamp counts (five vs. two) that conflict.",
-     "correction": "Neither mishna mentions a lamp count; the original contradiction is only about order (candelabrum-cleaning before incense vs. incense before lamp-cleaning). The five-versus-two split is Abaye's resolution, introduced only afterward, not a feature of the original contradiction.",
+     "misconception": "The mishnayot that contradict each other give lamp counts of five and two.",
+     "correction": "Neither mishna gives a count; the contradiction is only about order. The five and two lamps are Abaye's answer.",
      "correctedByStepId": "step-02"
     },
     {
-     "misconception": "Abba Shaul holds that incense precedes all lamp-cleaning.",
-     "correction": "Abba Shaul holds the opposite: both lamp sessions are completed first, and incense is burned last, after all lamp-cleaning is finished. He derives his position from a verse, just as the Rabbanan derive theirs from a different verse; the dispute is a genuine disagreement over scriptural reading, not an unsupported opinion.",
-     "correctedByStepId": "step-03"
+     "misconception": "Abba Shaul holds that the incense is burned before the lamps are tended.",
+     "correction": "Abba Shaul says he tends and then burns; Rashi explains that he tends all the lamps first, with the blood of the daily offering between the five and the two. The baraita's first view, burn and then tend, is the Rabbis'.",
+     "correctedByStepId": "step-04"
     }
    ],
    "relatedSugyot": [
@@ -467,45 +563,51 @@
    ],
    "visualizableElements": [
     {
-     "item": "Rabbanan's order: 5 lamps - incense - 2 lamps. Abba Shaul's order: 5 lamps - 2 lamps - incense. A timeline showing the difference in incense placement.",
+     "item": "As Rashi explains: the Rabbis, five lamps, incense, two lamps; Abba Shaul, five lamps, blood of the daily offering, two lamps, incense",
      "type": "sequence"
     },
     {
-     "item": "The seven-branched menorah with five lamps cleaned in the first session and two in the second",
+     "item": "The candelabrum with five lamps tended first and two later",
      "type": "objects"
     },
     {
-     "item": "The scriptural verses each side cites to justify their service order",
+     "item": "Abba Shaul's verse: 'in the morning, in the morning, when he tends the lamps', then 'he shall burn it'",
      "type": "text"
     }
    ],
    "quizSeeds": [
     {
-     "question": "How does the Gemara resolve the internal Yoma contradiction between five lamps and two lamps?",
-     "answer": "Lamp-cleaning is split into two sessions: five lamps in the morning, then incense, then the remaining two lamps.",
+     "question": "How does Abaye answer the contradiction between the two mishnayot of Yoma?",
+     "answer": "Here (incense first) it speaks of tending two lamps; there (the lottery mishna) of tending five.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l20",
-       "vilnaLine": 20,
-       "note": "Two-session resolution"
+       "vilnaLine": 21,
+       "note": "Abaye's answer"
       }
      ]
     },
     {
-     "question": "What is the difference between Abba Shaul's service order and the Rabbanan's?",
-     "answer": "Rabbanan: five lamps first, then incense, then two lamps. Abba Shaul: both lamp sessions first (five, then two), then incense last. The dispute is about whether incense falls between the two lamp sessions or only after both are finished.",
+     "question": "In the baraita, what do the Rabbis and Abba Shaul say about incense and lamps?",
+     "answer": "The Rabbis: not tend and then burn, but burn and then tend. Abba Shaul: he tends and then burns. Rashi explains that for the Rabbis the incense comes between the five lamps and the two, and for Abba Shaul all the lamps come before it.",
      "sourceRefs": [
       {
        "sourceType": "gemara",
        "lineId": "yoma-014b-l22",
-       "vilnaLine": 22,
-       "note": "The core dispute"
+       "vilnaLine": 25,
+       "note": "The baraita"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "yoma-014b-l22",
+       "vilnaLine": 27,
+       "note": "Abba Shaul"
       }
      ]
     }
    ],
-   "finalRuling": "The internal Yoma contradiction is resolved: five and two refer to two lamp sessions. The Rabbanan hold incense falls between the two lamp sessions; Abba Shaul holds incense comes last, after both lamp sessions are finished. The dispute remains open here; halacha is determined elsewhere.",
+   "finalRuling": "",
    "difficulty": "intermediate",
    "alternateAngles": [],
    "review": {
@@ -516,8 +618,8 @@
    },
    "prerequisiteKnowledge": [
     "The daily Temple service order (Tamid)",
-    "The seven-lamp menorah and how it was cleaned",
-    "The four lottery system of Yoma"
+    "The seven-lamp menorah and how its lamps were tended",
+    "The lotteries that assigned the daily services"
    ]
   }
  ],
@@ -525,22 +627,22 @@
   {
    "he": "רַבִּי שִׁמְעוֹן אִישׁ הַמִּצְפֶּה",
    "translit": "R. Shimon ish HaMitzpah",
-   "en": "A Tanna attributed by Rabbi Yochanan with authorship of tractate Yoma. His positions in Tosefta match Yoma's service order and diverge from Tamid's, which is how the attribution is established."
+   "en": "A Tanna. Rav Huna names him as the tanna of Tamid, but a teaching shows him departing from Tamid's mishna on the blood; R. Yochanan names him as the tanna of the order of Yoma."
   },
   {
    "he": "הֲטָבַת הַנֵּרוֹת",
    "translit": "hatavat ha-nerot",
-   "en": "Tending/cleaning the menorah lamps - removing used wicks and ash, then re-lighting. Performed in two sessions daily (five lamps first, two later), with incense placement between the sessions disputed by Abba Shaul and the Rabbanan."
+   "en": "Tending the menorah lamps, clearing them of ashes. On this page Abaye speaks of tending five lamps and tending two, and the incense's place relative to the tending is disputed by Abba Shaul and the Rabbis."
   },
   {
    "he": "קְטֹרֶת",
    "translit": "ketoret",
-   "en": "The incense offering burned twice daily on the golden altar in the Temple. Its placement relative to lamp-cleaning is the central service-order dispute on this daf."
+   "en": "The incense offering. Its place in the morning order relative to the tending of the lamps is the question of this page."
   },
   {
    "he": "אַבָּא שָׁאוּל",
    "translit": "Abba Shaul",
-   "en": "A Tanna who holds that incense is burned before all lamp-cleaning (incense, then five lamps, then two lamps), in contrast to the Rabbanan who place incense between the two lamp sessions."
+   "en": "A Tanna who says the priest tends the lamps and then burns the incense; Rashi explains that he tends all of them first, with the blood of the daily offering between the five and the two. The Rabbis say burn and then tend."
   }
  ],
  "rashiTranslations": [
