@@ -158,7 +158,9 @@ def evidence(root: Path, catch: dict | None = None, rulings: dict | None = None)
 def test_record() -> None:
     import tempfile
 
-    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check)
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.STANDARD_VERSION, mc.legacy_pinned)
+    mc.STANDARD_VERSION = "1.1"  # the 1.1 rules, which pinned records assembled before 2026-12-17 keep
+    mc.legacy_pinned = lambda module, rec: True  # type: ignore[assignment]
     try:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -173,7 +175,7 @@ def test_record() -> None:
             check(rec["reviews"][1]["seeds"] == {"planted": 10, "caught": 9}, "seed counts come from the key and the findings")
             nums = mc.measured_numbers(rec)
             check(nums["seedsPlanted"] == 30 and nums["cleanReviewsOfFinalCandidate"] == 2, "published numbers count plants and valid clean reviews")
-            check(0 < nums["chancePlantedStyleErrorSurvivesAllCleanReviews"] < 0.2, "published survival bound is computed")
+            check("chancePlantedStyleErrorSurvivesAllCleanReviews" not in nums, "no survival probability is published (outside audit 2026-12-16)")
 
             r = copy.deepcopy(rec)
             r["reviews"][1]["seeds"]["caught"] = 10
@@ -247,7 +249,7 @@ def test_record() -> None:
             r["withdrawn"] = {"date": "2026-12-11", "reason": "short"}
             check(state(r) == "INVALID", "a withdrawal needs a real reason")
     finally:
-        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check = saved
+        mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.STANDARD_VERSION, mc.legacy_pinned = saved
 
 
 def test_stock_ledger() -> None:
@@ -315,7 +317,14 @@ def test_review_bound_to_page() -> None:
         check(old["candidateFingerprint"] == rec["candidateFingerprint"], "the withdrawn 8b record describes the same page as the current one")
         have = {r["reviewId"] for r in rec["reviews"]}
         rec["reviews"] = rec["reviews"] + [r for r in old["reviews"] if r["reviewId"] == "mc1-8b-c1" and r["reviewId"] not in have]
-    state, problems = mc.validate_record("yoma", rec)
+    state0, _ = mc.validate_record("yoma", rec)
+    check(state0 == "INVALID", "an edited pinned 1.1 record is refused")
+    saved = mc.legacy_pinned
+    mc.legacy_pinned = lambda module, r: True  # type: ignore[assignment]
+    try:
+        state, problems = mc.validate_record("yoma", rec)
+    finally:
+        mc.legacy_pinned = saved
     check(state == "INVALID" and any("different page" in x for x in problems),
           "a review whose packet was built from another version of the page is refused")
 
@@ -355,7 +364,9 @@ def test_escalation() -> None:
     and past ESCALATION_MAX_CANDIDATES it is held for the owner."""
     import tempfile
 
-    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES)
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES, mc.STANDARD_VERSION, mc.legacy_pinned)
+    mc.STANDARD_VERSION = "1.1"
+    mc.legacy_pinned = lambda module, rec: True  # type: ignore[assignment]
     try:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -398,7 +409,7 @@ def test_escalation() -> None:
                                       roundLimitWaiver="The owner approved another round on the decision card of 2026-12-16."))
             check(state(rec8)[0] == "MEASURED", "the owner's written go-ahead still lifts the hard cap")
     finally:
-        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES) = saved
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.ESCALATION_MAX_CANDIDATES, mc.STANDARD_VERSION, mc.legacy_pinned) = saved
 
 
 def test_plant_rules() -> None:
@@ -446,9 +457,534 @@ def test_selfcheck_paths() -> None:
     check(mc.score_seeds(key, found)["caught"] == 1, "a catch written with the packet's own nesting is scored")
 
 
+HANDBACK = "I reviewed the page from the Hebrew, line by line, and wrote my findings file. " * 4
+
+
+def _changed(seed: dict) -> str:
+    """What a reviewer quotes: the planted words with a little context."""
+    e = seed["edits"][0]
+    a, b = str(e["after"]), str(e["before"] or "")
+    pre = 0
+    while pre < min(len(a), len(b)) and a[pre] == b[pre]:
+        pre += 1
+    suf = 0
+    while suf < min(len(a), len(b)) - pre and a[-1 - suf] == b[-1 - suf]:
+        suf += 1
+    return a[max(0, pre - 10): len(a) - suf + 10]
+
+
+def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus", "sonnet"), extra: dict | None = None) -> dict:
+    """Standard 1.2 evidence: harness agent ids, models, verbatim hand-backs,
+    a ruling on every S1 or S2 finding, the lead's model named."""
+    mc.assurance_dir = lambda module: root / module  # type: ignore[assignment]
+    mc.layer_fingerprints = lambda module, daf: {"writeup": "a", "rashiEn": "b"}  # type: ignore[assignment]
+    mc.ledger_check = lambda module, daf, ledger: []  # type: ignore[assignment]
+    ev = mc.evidence_dir("demo", "2a")
+    if ev.exists():
+        import shutil
+        shutil.rmtree(ev)
+    ev.mkdir(parents=True)
+    adj: dict = {"leadModel": "opus", "reviews": {}}
+    mc.store_packet("demo", "2a", packet())
+    for rid, rng in (("mc1-2a-c1", 2), ("mc1-2a-c2", 3)):
+        _, key = mc.seed_packet(packet(), rng)
+        fs = [{"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted",
+               "quote": _changed(seed)} for i, seed in enumerate(key["seeds"])]
+        fs += copy.deepcopy((extra or {}).get(rid, []))
+        for f in fs:
+            # the findings form every 1.2 review is checked against
+            f.setdefault("layer", "writeup")
+            f.setdefault("rule", "S1")
+            f.setdefault("hebrew", {"src": "g", "lines": 1, "quote": "רב נחמן"})
+        mc._dump(key, str(ev / f"{rid}.key.json"))
+        mc._dump({"reviewId": rid, "pageReading": "x", "findings": fs}, str(ev / f"{rid}.findings.json"))
+        planted = set(mc.score_seeds(key, {"findings": fs})["seedFindingIds"])
+        adj["reviews"][rid] = {f["id"]: {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}
+                               for f in fs if f["id"] in planted and f["id"].startswith("F")}
+    for rid, rows in (rulings or {}).items():
+        adj["reviews"].setdefault(rid, {}).update(rows)
+    mc._dump(adj, str(ev / "adjudication.json"))
+    mc._dump({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "claims": [{"claim": "c"}]}]}]}, str(mc.ledger_path("demo", "2a")))
+    (ev / "mc1-2a-l1.ledger.json").write_bytes(mc.ledger_path("demo", "2a").read_bytes())
+    for rid in ("mc1-2a-c1", "mc1-2a-c2", "mc1-2a-l1"):
+        (ev / f"{rid}.handback.txt").write_text(f"{rid}: {HANDBACK}", encoding="utf-8")
+    return {"reviews": [
+        {"reviewId": "mc1-2a-c1", "agentId": "a" + "1" * 16, "reviewerModel": models[0], "role": "confirmation"},
+        {"reviewId": "mc1-2a-c2", "agentId": "a" + "2" * 16, "reviewerModel": models[1], "role": "confirmation"},
+        {"reviewId": "mc1-2a-l1", "agentId": "a" + "3" * 16, "reviewerModel": "sonnet", "role": "ledger"},
+    ], "limitations": []}
+
+
+def test_v12() -> None:
+    """Standard 1.2 (outside audit 2026-12-16 and the 11a to 15b real-error benchmark)."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            meta = evidence_v12(root)
+            ev = mc.evidence_dir("demo", "2a")
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "MEASURED", f"1.2 sanity: a complete record measures {problems} {st(rec)}")
+            check(rec["standardVersion"] == "1.2" and rec["reviews"][0]["contextId"] == "a" + "1" * 16, "1.2 records bind the context to the agent id")
+
+            # provenance
+            (ev / "mc1-2a-c1.handback.txt").unlink()
+            check(mc.build_record("demo", "2a", meta)[1], "a review without its verbatim hand-back is refused")
+            (ev / "mc1-2a-c1.handback.txt").write_text(f"mc1-2a-c1: {HANDBACK}", encoding="utf-8")
+            m = copy.deepcopy(meta)
+            m["reviews"][1]["agentId"] = m["reviews"][0]["agentId"]
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "two reviews from one session are refused")
+            m = copy.deepcopy(meta)
+            m["reviews"][0]["agentId"] = "isolated-folder-c1"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a made-up context label is not an agent id")
+            r = copy.deepcopy(rec)
+            del r["reviews"][0]["reviewerModel"]
+            check(st(r)[0] == "INVALID", "every review names its model")
+            rec2, _ = mc.build_record("demo", "2a", evidence_v12(root, models=("opus", "opus")))
+            st2 = st(rec2)
+            check(st2[0] == "INCOMPLETE" and any("two different models" in x for x in st2[1]), "two clean reviews on one model are not enough")
+
+            # every committed review is in the record
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc._dump({"reviewId": "mc1-2a-c9", "findings": []}, str(ev / "mc1-2a-c9.findings.json"))
+            check(st(rec)[0] == "INVALID", "a committed review left out of the record is refused")
+            (ev / "mc1-2a-c9.findings.json").unlink()
+
+            # a version cannot drop out of the count
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            mc._dump(dict(key, cleanPacketDigest="an-earlier-version"), str(ev / "mc1-2a-c1.key.json"))
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc.MAX_CANDIDATES = 1
+            check(st(rec)[0] != "MEASURED", "versions are counted from every committed key, not only the record's candidates")
+            mc.MAX_CANDIDATES = saved[3]
+
+            # reviewers are not replaced without limit
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 1
+            check(st(rec)[0] == "INCOMPLETE", "more confirmation reviews of one version than the limit hold the page")
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = saved[4]
+
+            # waiver
+            r = copy.deepcopy(rec)
+            r["roundLimitWaiver"] = "The owner approved another round on the decision card of 2026-12-16."
+            check(st(r)[0] == "INCOMPLETE", "a 1.2 waiver must name the owner's decision")
+            r["roundLimitWaiver"] = {"ownerDecision": "cmsg_01ABCDEFGHIJKLMN", "date": "2026-12-17", "reason": "Owner chose one more round on the decision card."}
+            check(st(r)[0] == "MEASURED", "a waiver naming the owner's decision is accepted")
+
+            # every S1 or S2 finding gets a ruling, planted match or not
+            meta = evidence_v12(root)
+            adj = mc._load(str(ev / "adjudication.json"))
+            adj["reviews"]["mc1-2a-c1"].pop("F0")
+            mc._dump(adj, str(ev / "adjudication.json"))
+            check(any("matches a planted error and has no lead ruling" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a planted-match S1 finding needs a ruling")
+            # a finding about clean text cannot be dismissed as PLANTED alone
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            path0 = key["seeds"][0]["paths"][0]
+            real = [{"id": "R1", "severity": "S1", "paths": [path0], "problem": "The speaker is wrong",
+                     "quote": str(key["seeds"][0]["edits"][0]["before"])}]
+            meta = evidence_v12(root, extra={"mc1-2a-c1": real},
+                                rulings={"mc1-2a-c1": {"R1": {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}}})
+            check(any("independent adjudicator" in x or "only for a finding" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a finding quoting only clean text cannot be called PLANTED by the lead")
+            meta = evidence_v12(root, extra={"mc1-2a-c1": real},
+                                rulings={"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED", "severity": "S1", "reason": "The clean page has this error too."}}})
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "INCOMPLETE", "a real error reported through a planted path blocks the page")
+
+            # the lead cannot take an S1 or S2 off the page alone
+            real = [{"id": "R2", "severity": "S2", "paths": ["sugyot[0].learning.ahaMoment"], "problem": "Layer wrong", "quote": "quoted by"}]
+            for verdict, sev in (("REJECTED", None), ("SPILLOVER", None), ("CONFIRMED", "S3")):
+                ruling = {"verdict": verdict, "reason": "The Hebrew on line 2 supports the write-up here."}
+                if sev:
+                    ruling["severity"] = sev
+                meta = evidence_v12(root, extra={"mc1-2a-c2": real}, rulings={"mc1-2a-c2": {"R2": ruling}})
+                check(any("independent adjudicator" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                      f"the lead's {verdict} {sev or ''} of a reviewer S2 needs an independent ruling")
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "Line 2 does say the Mishnah is quoted."}}}}]}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "MEASURED", "an independent rejection on another model clears the finding")
+            ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"] = {"verdict": "CONFIRMED", "severity": "S2", "reason": "The layer is wrong, Rashi says this."}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec, problems = mc.build_record("demo", "2a", meta)
+            check(problems == [] and st(rec)[0] == "INCOMPLETE", "the independent ruling, not the lead's, decides")
+            ind["adjudications"][0]["adjudicatorModel"] = "opus"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            check(any("differ from the lead" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "an independent adjudicator on the lead's model is refused")
+            ind["adjudications"][0]["adjudicatorModel"] = "sonnet"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec, _ = mc.build_record("demo", "2a", meta)
+            ind["adjudications"][0]["rulings"]["mc1-2a-c2"]["R2"]["verdict"] = "REJECTED"
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            check(st(rec)[0] == "INVALID", "independent rulings changed after the record was assembled are refused")
+    finally:
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
+
+
+def test_v12_redteam() -> None:
+    """Loopholes a blind red-team on another model found in the first 1.2 code (2026-12-17)."""
+    import tempfile
+
+    saved = (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def st(rec):
+                return mc.validate_record("demo", rec, live=False)
+
+            meta = evidence_v12(root)
+            ev = mc.evidence_dir("demo", "2a")
+            rec, _ = mc.build_record("demo", "2a", meta)
+            check(st(rec)[0] == "MEASURED", "red-team sanity")
+
+            # G1: standardVersion cannot be lowered to escape the 1.2 rules
+            for v in ("1.1", "1.x", "1"):
+                r = copy.deepcopy(rec)
+                r["standardVersion"] = v
+                check(st(r)[0] == "INVALID", f"standardVersion {v!r} on an unpinned record is refused")
+
+            # G2: reviews of one packet cannot carry different version labels
+            m = copy.deepcopy(meta)
+            m["reviews"][1]["candidateFingerprint"] = "fake-label"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a review of the final packet relabelled as another version is refused")
+
+            # G4: severity spellings
+            for sev in ("S1 ", "s1", None):
+                extra = {"mc1-2a-c2": [{"id": "R7", "severity": sev, "paths": ["sugyot[0].display.title"], "quote": "Rav Nachman"}]}
+                check(mc.build_record("demo", "2a", evidence_v12(root, extra=extra))[1] != [], f"severity {sev!r} is refused, not counted as S3")
+            dup = {"mc1-2a-c2": [{"id": "F0", "severity": "S3", "paths": ["sugyot[0].display.title"]}]}
+            check(any("twice" in x for x in mc.build_record("demo", "2a", evidence_v12(root, extra=dup))[1]), "a finding id used twice is refused")
+
+            # G5: model aliases are one model; an adjudicator is not a reviewer
+            rec2, _ = mc.build_record("demo", "2a", evidence_v12(root, models=("opus", "claude-opus-4-1")))
+            check(st(rec2)[0] == "INCOMPLETE", "two spellings of one model are one model")
+            rec2, _ = mc.build_record("demo", "2a", evidence_v12(root, models=("opus", "opus\\u200b")))
+            check(st(rec2)[0] == "INCOMPLETE", "a hidden character does not make a second model")
+            real = [{"id": "R2", "severity": "S2", "paths": ["sugyot[0].learning.ahaMoment"], "problem": "Layer wrong", "quote": "quoted by"}]
+            meta = evidence_v12(root, extra={"mc1-2a-c2": real},
+                                rulings={"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "The Hebrew on line 2 supports the write-up."}}})
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "claude-opus-4", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c2": {"R2": {"verdict": "REJECTED", "reason": "Line 2 does say the Mishnah is quoted."}}}}]}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK}", encoding="utf-8")
+            check(mc.build_record("demo", "2a", meta)[1] != [], "an adjudicator on another spelling of the lead's model is refused")
+            ind["adjudications"][0].update(adjudicatorModel="sonnet", agentId="a" + "2" * 16)
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            rec3, probs = mc.build_record("demo", "2a", meta)
+            check(st(rec3)[0] == "INVALID", "an adjudicator that shares a reviewer's session is refused")
+
+            # G6: one independent ruling per finding
+            ind["adjudications"][0]["agentId"] = "a" + "4" * 16
+            ind["adjudications"].append({"adjudicatorId": "mc1-2a-i2", "adjudicatorModel": "haiku", "agentId": "a" + "5" * 16,
+                                         "rulings": {"mc1-2a-c2": {"R2": {"verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says otherwise."}}}})
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i2.handback.txt").write_text(f"mc1-2a-i2: {HANDBACK}", encoding="utf-8")
+            check(any("already ruled" in x for x in mc.build_record("demo", "2a", meta)[1]), "a second independent ruling cannot override the first")
+
+            # G7: a finding that quotes a plant and clean text cannot be ruled PLANTED alone
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            seed = key["seeds"][0]
+            combo = {"id": "R3", "severity": "S1", "paths": [seed["paths"][0], "summary"],
+                     "quote": str(seed["edits"][0]["after"]) + " ... the summary is wrong too"}
+            check(not mc.reports_plant(combo, key), "a finding that also names an unplanted path is not only about the plant")
+            combo2 = dict(combo, paths=[seed["paths"][0]], quote=str(seed["edits"][0]["after"]) + " ... It is overridden")
+            check(not mc.reports_plant(combo2, key), "a finding that also quotes clean text is not only about the plant")
+            check(mc.reports_plant(dict(combo, paths=[seed["paths"][0]], quote=str(seed["edits"][0]["after"])), key),
+                  "a finding quoting only planted text is about the plant")
+
+            # G10: hand-backs are each session's own text
+            meta = evidence_v12(root)
+            (ev / "mc1-2a-c2.handback.txt").write_text((ev / "mc1-2a-c1.handback.txt").read_text(encoding="utf-8") + " mc1-2a-c2", encoding="utf-8")
+            rec4, _ = mc.build_record("demo", "2a", meta)
+            check(st(rec4)[0] == "MEASURED", "different hand-backs pass")
+            (ev / "mc1-2a-c2.handback.txt").write_text((ev / "mc1-2a-c1.handback.txt").read_text(encoding="utf-8"), encoding="utf-8")
+            check(mc.build_record("demo", "2a", meta)[1] != [] or st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID",
+                  "a hand-back copied from another review is refused")
+
+            # G3: escalation under 1.2 needs a real session, takes models from
+            # the reviews, and rules on exactly the open findings of its version
+            meta = evidence_v12(root)
+            old_packet = packet()
+            old_packet["writeup"]["summary"] = "an earlier summary"
+            mc.store_packet("demo", "2a", old_packet)
+            _, k_old = mc.seed_packet(old_packet, 5)
+            mc._dump(k_old, str(ev / "mc1-2a-d1.key.json"))
+            mc._dump({"reviewId": "mc1-2a-d1", "pageReading": "x", "findings": [
+                {"id": "R2", "severity": "S2", "paths": ["sugyot[0].display.title"], "problem": "Title wrong", "quote": "Rav Nachman",
+                 "layer": "writeup", "rule": "S2", "hebrew": {"src": "g", "lines": 1, "quote": "רב נחמן"}}]},
+                str(ev / "mc1-2a-d1.findings.json"))
+            (ev / "mc1-2a-d1.handback.txt").write_text(f"mc1-2a-d1: {HANDBACK} old version", encoding="utf-8")
+            adj = mc._load(str(ev / "adjudication.json"))
+            adj["reviews"]["mc1-2a-d1"] = {"R2": {"verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says the layer is wrong."}}
+            mc._dump(adj, str(ev / "adjudication.json"))
+            meta["reviews"].insert(0, {"reviewId": "mc1-2a-d1", "agentId": "a" + "7" * 16, "reviewerModel": "haiku",
+                                       "role": "discovery", "candidateFingerprint": "v-old"})
+            rec, probs = mc.build_record("demo", "2a", meta)
+            check(probs == [] and st(rec)[0] == "MEASURED", f"escalation sanity {probs} {st(rec)}")
+            m2 = copy.deepcopy(meta)
+            m2["reviews"][0] = {"reviewId": "mc1-2a-d1", "role": "discovery", "candidateFingerprint": "v-old",
+                                "provenance": "not-recorded", "provenanceNote": "Discovery review made before standard 1.2 kept agent ids."}
+            (ev / "mc1-2a-d1.handback.txt").unlink()
+            r_np, probs = mc.build_record("demo", "2a", m2)
+            check(probs == [] and st(r_np)[0] == "MEASURED", f"an earlier-version discovery review may lack recorded provenance {st(r_np)}")
+            m3 = copy.deepcopy(meta)
+            m3["reviews"][1] = dict(m3["reviews"][1], provenance="not-recorded", provenanceNote="x" * 40)
+            check(st(mc.build_record("demo", "2a", m3)[0])[0] != "MEASURED", "a final-page review must have recorded provenance")
+            (ev / "mc1-2a-d1.handback.txt").write_text(f"mc1-2a-d1: {HANDBACK} old version", encoding="utf-8")
+            mc.MAX_CANDIDATES = 1
+            esc_doc = {"candidateFingerprint": "v-old", "rulings": [
+                {"finding": "mc1-2a-d1/R2", "verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says the layer is wrong."}]}
+            mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
+            esc = {"adjudicatorId": "mc1-2a-x1", "adjudicatorModel": "fable", "reviewerModels": ["none"], "file": "mc1-2a-x1.json"}
+            r5, _ = mc.build_record("demo", "2a", dict(meta, escalation=esc))
+            check(st(r5)[0] != "MEASURED", "an escalation with no agent id or hand-back does not count")
+            (ev / "mc1-2a-x1.handback.txt").write_text(f"mc1-2a-x1: {HANDBACK} escalation", encoding="utf-8")
+            r6, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
+            check(st(r6)[0] == "MEASURED", f"a real escalation on a model no reviewer used lets the page past the limit {st(r6)}")
+            r7, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16, adjudicatorModel="Sonnet-4")))
+            check(st(r7)[0] != "MEASURED", "the reviewers' models come from the reviews, not from a typed list")
+            mc._dump(dict(esc_doc, rulings=[dict(esc_doc["rulings"][0], finding="mc1-2a-d1/R99")]), str(ev / "mc1-2a-x1.json"))
+            r8, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
+            check(st(r8)[0] != "MEASURED", "an escalation that rules on a made-up finding and skips the open one does not count")
+            mc.MAX_CANDIDATES = saved[3]
+            mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
+
+            # second red-team, 2026-12-17
+            meta = evidence_v12(root)
+            (ev / "mc1-2a-i5.findings.json").write_text('{"reviewId": "mc1-2a-i5", "findings": []}', encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "a review hidden under an adjudicator id is refused")
+            (ev / "mc1-2a-i5.findings.json").unlink()
+            (ev / "record-withdrawn-2026-12-17.json").write_text("{}", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "a new file under an archive name is refused")
+            (ev / "record-withdrawn-2026-12-17.json").unlink()
+            m = copy.deepcopy(meta)
+            m["reviews"].append({"reviewId": "mc1-2a-b1", "agentId": "a" + "8" * 16, "reviewerModel": "haiku",
+                                 "role": "blind-recheck", "candidateFingerprint": "older-version"})
+            mc._dump({"reviewId": "mc1-2a-b1", "findings": []}, str(ev / "mc1-2a-b1.findings.json"))
+            (ev / "mc1-2a-b1.handback.txt").write_text(f"mc1-2a-b1: {HANDBACK} recheck", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a review with no key cannot be labelled as an older version")
+            (ev / "mc1-2a-b1.findings.json").unlink()
+            (ev / "mc1-2a-b1.handback.txt").unlink()
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            for sd in key["seeds"][:3]:
+                sd["void"] = True
+                sd["voidReason"] = "The plant did not produce a real error here."
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("voided" in x for x in mc.build_record("demo", "2a", meta)[1]), "more than two voided plants are refused")
+            key["seeds"][0].pop("void")
+            key["seeds"][1].pop("voidReason")
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("voided" in x for x in mc.build_record("demo", "2a", meta)[1]), "no plant may be voided under 1.2")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key.pop("cleanPacketDigest", None)
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("cleanPacketDigest" in x for x in mc.build_record("demo", "2a", meta)[1]), "a key without its packet digest is refused")
+            meta = evidence_v12(root)
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 1
+            m = copy.deepcopy(meta)
+            m["reviews"][1]["role"] = "blind-recheck"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] != "MEASURED", "relabelling a review's role does not escape the per-version cap")
+            mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 4
+            # third red-team, 2026-12-17
+            meta = evidence_v12(root)
+            m = copy.deepcopy(meta)
+            m["reviews"].append({"reviewId": "mc1-2a-c3", "agentId": "a" + "9" * 16, "reviewerModel": "haiku", "role": "ledger"})
+            mc._dump({"reviewId": "mc1-2a-c3", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-c3.findings.json"))
+            (ev / "mc1-2a-c3.handback.txt").write_text(f"mc1-2a-c3: {HANDBACK} third", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a reviewer listed as a ledger audit cannot hide its findings")
+            (ev / "mc1-2a-c3.findings.json").unlink()
+            (ev / "mc1-2a-c3.handback.txt").unlink()
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key["seeds"] = key["seeds"][:4] + key["seeds"][:4]
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("seed_packet" in x for x in mc.build_record("demo", "2a", meta)[1]), "a hand-made key (plants listed twice) is refused")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key["cleanPacketDigest"] = "0" * 63 + "1"
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("not stored" in x for x in mc.build_record("demo", "2a", meta)[1]), "a key whose packet is not stored is refused")
+
+            # fourth red-team, 2026-12-17
+            meta = evidence_v12(root)
+            mc._dump({"reviewId": "mc1-2a-c9", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-c9.findings.json"))
+            (ev / "mc1-2a-c9.handback.txt").write_text(f"mc1-2a-c9: {HANDBACK} hidden", encoding="utf-8")
+            bogus = {"adjudicatorId": "mc1-2a-c9", "agentId": "a" + "9" * 16, "adjudicatorModel": "haiku", "file": "mc1-2a-c9.findings.json"}
+            check(st(mc.build_record("demo", "2a", dict(meta, escalation=bogus))[0])[0] != "MEASURED",
+                  "an escalation block cannot be used to hide a review's files")
+            (ev / "mc1-2a-c9.findings.json").unlink()
+            (ev / "mc1-2a-c9.handback.txt").unlink()
+            meta = evidence_v12(root)
+            led = mc._load(str(ev / "mc1-2a-l1.ledger.json"))
+            led["topics"][0]["entries"][0]["defect"] = "The write-up states the opposite of the Hebrew."
+            led["topics"][0]["entries"][0]["leadRuling"] = {"severity": "NONE", "ruling": "The lead thinks this is fine as written."}
+            mc._dump(led, str(ev / "mc1-2a-l1.ledger.json"))
+            mc._dump(led, str(mc.ledger_path("demo", "2a")))
+            check(any("ledger defect" in x for x in mc.build_record("demo", "2a", meta)[1]),
+                  "a ledger defect the lead leaves on the page needs an independent ruling")
+            meta = evidence_v12(root)
+            rec, _ = mc.build_record("demo", "2a", meta)
+            mc._dump({"topics": []}, str(mc.ledger_path("demo", "2a")))
+            check(st(rec)[0] == "INVALID", "the page's ledger must be the final audit's committed copy")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            junk = {"findings": [{"id": f"J{i}", "severity": "S2", "paths": [sd["paths"][0]], "quote": "something is off here"}
+                                 for i, sd in enumerate(key["seeds"])]}
+            check(mc.score_seeds(key, junk, quote_required=True)["caught"] == 0 and mc.score_seeds(key, junk)["caught"] > 0,
+                  "under 1.2 a finding at a planted path catches it only if it quotes the planted text")
+            saved_pins = mc.pinned_evidence
+            mc.pinned_evidence = lambda module, daf: {"mc1-2a-o9.findings.json", "mc1-2a-o9.key.json"}  # type: ignore[assignment]
+            try:
+                mc._dump({"reviewId": "mc1-2a-o9", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-o9.findings.json"))
+                check(st(mc.build_record("demo", "2a", meta)[0])[0] == "INVALID", "an old 1.1 review must still be listed in a 1.2 record")
+                (ev / "mc1-2a-o9.findings.json").unlink()
+            finally:
+                mc.pinned_evidence = saved_pins
+
+            # fifth red-team, 2026-12-17
+            saved_rows = mc._topic_rows
+            mc._topic_rows = lambda module, daf: [("t1", {}, {})]  # type: ignore[assignment]
+            try:
+                ok = {"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title"}]}]}
+                check(mc.ledger_shape_problems("demo", "2a", ok) == [], "a plain ledger has no shape problems")
+                for bad, what in (
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "lineRange", "defect": "ends early",
+                                                                 "leadRuling": {"severity": "S2", "ruling": "Confirmed by the lead, left as is."}}]}]},
+                     "a defect on a structural path with a blocking ruling"),
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "sourceRefs", "defect": "wrong line"}]}]}, "a defect with no ruling"),
+                    ({"topics": [{"sugyaId": "t1", "entries": [{"path": "display.title", "defect": "wrong speaker"}, {"path": "display.title"}]}]},
+                     "a defect shadowed by a duplicate path"),
+                    ({"topics": [{"sugyaId": "t1", "entries": []}, {"sugyaId": "t1x", "entries": [{"path": "display.title", "defect": "x"}]}]},
+                     "a defect under an unknown topic"),
+                ):
+                    check(mc.ledger_shape_problems("demo", "2a", bad) != [], f"ledger: {what} is seen")
+            finally:
+                mc._topic_rows = saved_rows
+            key = mc._load(str(ev / "mc1-2a-c1.key.json")) if (ev / "mc1-2a-c1.key.json").exists() else None
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            sd = key["seeds"][0]
+            container = sd["paths"][0].rsplit(".", 1)[0] if "." in sd["paths"][0] else sd["paths"][0]
+            check(not mc.reports_plant({"paths": [container], "quote": _changed(sd)}, key) or container == sd["paths"][0],
+                  "a container path is not an exact planted path")
+            fdoc = mc._load(str(ev / "mc1-2a-c2.findings.json"))
+            mc._dump({"reviewId": "mc1-2a-c2", "Findings": fdoc["findings"]}, str(ev / "mc1-2a-c2.findings.json"))
+            check(any("findings list" in x for x in mc.build_record("demo", "2a", meta)[1]), "a misspelled findings key is refused, not read as clean")
+
+            # sixth red-team, 2026-12-17
+            meta = evidence_v12(root)
+            m = copy.deepcopy(meta)
+            m["reviews"][0]["reviewId"] = "../../ledgers/mc1-2a-c1"
+            check(st(mc.build_record("demo", "2a", m)[0])[0] != "MEASURED", "a review id with a path in it is refused")
+            spray = [{"id": f"N{i}", "severity": "S2", "paths": ["summary"], "quote": "s", "problem": "guessed"} for i in range(6)]
+            meta = evidence_v12(root, extra={"mc1-2a-c2": spray},
+                                rulings={"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}})
+            ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
+                                      "rulings": {"mc1-2a-c2": {f"N{i}": {"verdict": "REJECTED", "reason": "Not an error: the Hebrew says this."} for i in range(6)}}}]}
+            mc._dump(ind, str(mc.independent_rulings_path("demo", "2a")))
+            (ev / "mc1-2a-i1.handback.txt").write_text(f"mc1-2a-i1: {HANDBACK} spray", encoding="utf-8")
+            rec, probs = mc.build_record("demo", "2a", meta)
+            check(probs == [] and st(rec)[0] == "INCOMPLETE", "a reviewer with more than five rejected S1/S2 findings is not a clean review")
+
+            for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
+                check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
+            check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")
+    finally:
+        (mc.assurance_dir, mc.layer_fingerprints, mc.ledger_check, mc.MAX_CANDIDATES, mc.MAX_CONFIRMATIONS_PER_CANDIDATE) = saved
+
+
+def test_history_check() -> None:
+    """The measured history only grows against the base branch."""
+    import json
+    import subprocess
+    import tempfile
+
+    saved = (mc.REPO, mc.assurance_dir)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            mc.REPO = root  # type: ignore[assignment]
+            mc.assurance_dir = lambda module: root / "a" / module  # type: ignore[assignment]
+
+            def git(*a):
+                subprocess.run(["git", *a], cwd=root, check=True, capture_output=True)
+
+            git("init", "-q")
+            git("config", "user.email", "t@example.com")
+            git("config", "user.name", "t")
+            ev = mc.evidence_dir("demo", "2a")
+            ev.mkdir(parents=True)
+            rec = {"daf": "2a", "standardVersion": "1.2", "reviews": [{"reviewId": "mc1-2a-c1", "candidateFingerprint": "v1"}]}
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": []}')
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED"}}}}))
+            git("add", "-A")
+            git("commit", "-qm", "base")
+            check(mc.history_problems("demo", "HEAD") == [], "unchanged history passes")
+            rec2 = {"daf": "2a", "standardVersion": "1.2", "reviews": [{"reviewId": "mc1-2a-c2", "candidateFingerprint": "v2"}]}
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec2))
+            probs = mc.history_problems("demo", "HEAD")
+            check(any("dropped" in x for x in probs), "a review or version dropped from a record is refused")
+            relabel = copy.deepcopy(rec)
+            relabel["reviews"][0]["candidateFingerprint"] = "older"
+            relabel["reviews"].append({"reviewId": "mc1-2a-c9", "candidateFingerprint": "v1"})
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(relabel))
+            check(any("changed after it was committed" in x for x in mc.history_problems("demo", "HEAD")),
+                  "the version label of a committed review cannot be rewritten")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": [1]}')
+            check(any("evidence changed" in x for x in mc.history_problems("demo", "HEAD")), "changed review evidence is refused")
+            (ev / "mc1-2a-c1.findings.json").write_text('{"findings": []}')
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "REJECTED"}}}}))
+            check(any("ruling" in x for x in mc.history_problems("demo", "HEAD")), "a committed lead ruling cannot be changed")
+            (ev / "adjudication.json").write_text(json.dumps({"leadModel": "opus", "reviews": {"mc1-2a-c1": {"R1": {"verdict": "CONFIRMED"}}}}))
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_x"})))
+            check(any("authorization" in x for x in mc.history_problems("demo", "HEAD")), "a new waiver needs the owner's authorization")
+            (root / ".worker-manifest.json").write_text(json.dumps({"authorizations": [mc.WAIVER_AUTH]}))
+            check(mc.history_problems("demo", "HEAD") == [], "with the authorization the waiver passes")
+            git("add", "-A")
+            git("commit", "-qm", "authorized waiver")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_y"})))
+            check(any("authorization" in x for x in mc.history_problems("demo", "HEAD")),
+                  "a merged authorization is not reused by a later pull request")
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, roundLimitWaiver={"ownerDecision": "cmsg_x"})))
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(dict(rec, standardVersion="1.1")))
+            check(any("standardVersion" in x for x in mc.history_problems("demo", "HEAD")), "a record cannot be moved back to an older standard")
+            (root / "a" / "demo" / "2b.json").write_text(json.dumps({"daf": "2b", "standardVersion": "1.1", "reviews": []}))
+            check(any("new record" in x for x in mc.history_problems("demo", "HEAD")), "a new record must use the current standard")
+            (root / "a" / "demo" / "2b.json").unlink()
+            (root / "a" / "demo" / "2a.json").write_text(json.dumps(rec))
+            (ev / "mc1-2a-x1.json").write_text("{}")
+            (ev / "packet-0123456789abcdef.json.gz").write_bytes(__import__("gzip").compress(b"{}", mtime=0))
+            git("add", "-A")
+            git("commit", "-qm", "escalation")
+            check(mc.history_problems("demo", "HEAD") == [], "a stored gzip packet does not break history-check")
+            (ev / "mc1-2a-x1.json").write_text('{"rulings": []}')
+            check(any("evidence changed" in x for x in mc.history_problems("demo", "HEAD")), "an escalation file cannot be edited after commit")
+            (ev / "mc1-2a-x1.json").write_text("{}")
+            (root / "a" / "demo" / "2a.json").unlink()
+            check(any("deleted" in x for x in mc.history_problems("demo", "HEAD")), "a record cannot be deleted")
+    finally:
+        mc.REPO, mc.assurance_dir = saved
+
+
 if __name__ == "__main__":
     for fn in (test_hebrew, test_seeds, test_findings_format, test_record, test_stock_ledger, test_lints, test_live_smoke,
                test_stale_record_fails_validate, test_review_bound_to_page, test_escalation, test_plant_rules,
-               test_selfcheck_paths):
+               test_selfcheck_paths, test_v12, test_v12_redteam, test_history_check):
         fn()
     print(f"measured certification tests: {PASSED} checks passed")

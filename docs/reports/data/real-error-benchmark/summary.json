@@ -1,0 +1,36 @@
+{
+ "description": "Real S1/S2 errors in the AI write-ups of Yoma 11a to 15b as first written, and how many each blind discovery reviewer reported. Built 2026-12-17 from the reviewers' findings, the leads' rulings and repairs, checked against the Hebrew by a separate agent. See docs/reports/pipeline-hardening-2026-12-17.md.",
+ "pages": [
+  "11a",
+  "11b",
+  "12a",
+  "12b",
+  "13a",
+  "13b",
+  "14a",
+  "14b",
+  "15a",
+  "15b"
+ ],
+ "distinctRealErrors": 108,
+ "perReviewerChances": 216,
+ "perReviewerCaught": 152,
+ "perReviewerRecall": 0.704,
+ "perReviewerRecallLower95": 0.65,
+ "perReviewerCaughtStrict": 117,
+ "perReviewerRecallStrict": 0.542,
+ "eitherOfTwoCaught": 95,
+ "eitherOfTwoRecall": 0.88,
+ "eitherOfTwoRecallLower95": 0.819,
+ "s1": {
+  "distinct": 30,
+  "perReviewerCaught": 43,
+  "eitherOfTwoCaught": 27
+ },
+ "caveats": [
+  "Strict counts only findings that reached the lead; before standard 1.2 a finding touching a planted path was filed as a planted catch and never ruled on.",
+  "Plants were sometimes placed in fields that held real errors, which hid the original wording from that reviewer.",
+  "Severity of lead-found errors and the merging of duplicates are judgment calls; 7 lead claims judged doubtful are excluded.",
+  "Errors found by neither reviewer nor the lead are not counted, so every recall here is an upper estimate."
+ ]
+}

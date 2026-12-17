@@ -1,7 +1,8 @@
 # Certification standard (measured certification)
 
-Standard version: 1.1 (1.0 plus the stop rule, the S3 rule and evidence-backed
-records). Owner request, 2026-12-10: "Every time you certify and
+Standard version: 1.2 (1.1 plus provenance, independent rulings, an
+append-only history and real-error recall; section "Standard 1.2" below).
+Records assembled under 1.1 keep the meaning they were validated with. Owner request, 2026-12-10: "Every time you certify and
 then I ask you to check again, you find more errors. Find the cause and fix it
 permanently."
 
@@ -256,7 +257,8 @@ added here in the same pull request, and applies to all later pages.
   quoted in the record (`roundLimitWaiver`). This is the only round limit;
   older ones in plans and status notes no longer apply. A reviewer who fails the planted-error test
   is replaced by a fresh reviewer on the same candidate and does not use up a
-  version.
+  version, but under 1.2 one version takes at most four confirmation reviews
+  in all, and every one of them stays in the record.
 - **S3 findings wait for the next real change.** Fixing an S3 changes the page,
   and a changed page needs the full measurement again. So a logged S3 on a
   measured page is not fixed alone. It is fixed when the page is opened for
@@ -312,22 +314,158 @@ updated as pages are measured.
 Each record publishes, and every status message to the owner quotes:
 
 - planted errors caught and planted, for this page and pooled for the module,
-- the number of clean valid reviews of the final page,
-- the chance that an error of the planted kinds survived all of them
-  (`(1 - r)^k`, with `r` the one-sided 95% lower bound of the pooled catch
-  rate and `k` the clean reviews), with the caveat that real errors can be
-  subtler,
+- the number of clean valid reviews of the final page, and their models,
+- real-error recall, separately: how many of the real errors on pages as
+  first written one blind reviewer reports, and how many either of two
+  reports (`docs/reports/data/real-error-benchmark/summary.json`). Planted
+  recall is a ceiling and is never quoted alone,
 - confirmed S3 findings left open, and findings flagged for the owner in the
   protected layers,
 - what was not checked.
+
+No probability that a page is error free, or that an error survived, is
+published (amended 2026-12-17). Planted errors are cruder than real ones and
+reviewers' misses are not independent, so the old `(1 - r)^k` figure
+overstated what the reviews show.
+
+## Standard 1.2 (2026-12-17)
+
+An outside audit of the pipeline by another vendor's model (2026-12-16) and a
+real-error benchmark on Yoma 11a to 15b found these gaps. Each rule below is
+checked by `measured_cert.py validate` for records that declare standard 1.2,
+or by `measured_cert.py history-check` on every pull request.
+
+- **Who reviewed.** Every review names the harness agent id of the session
+  that did it (`agentId`, also its `contextId`) and its model
+  (`reviewerModel`). No two reviews share a session. The reviewer's final
+  report, exactly as the harness delivered it, is kept beside its findings
+  (`evidence/<daf>/<reviewId>.handback.txt`). The two clean reviews of the
+  final page come from two different models.
+- **Every S1 or S2 finding gets a ruling.** That includes findings matched to
+  a planted error: the lead rules PLANTED (it reports only the planted
+  error) or CONFIRMED (it also reports a real error in the clean text). In
+  the benchmark, 28 real errors had been reported only by a finding the
+  scorer filed as a planted catch, so the lead never saw them. The
+  adjudication template now lists them.
+- **The lead cannot take a reviewer's S1 or S2 off the page alone.** A
+  REJECTED or SPILLOVER ruling, a lowering to S3, or a PLANTED ruling on a
+  finding that quotes no planted text needs a ruling by an independent blind
+  adjudicator on a different model than the lead (`leadModel` in
+  `adjudication.json`), kept in `evidence/<daf>/independent-rulings.json`
+  with its own agent id and hand-back. Its ruling, not the lead's, counts.
+  This covers subjective downgrades under any precedent (P5, P11 and the
+  rest).
+- **The history only grows.** Every review whose evidence is committed must
+  be in the record, and every committed seed key counts as a version, so a
+  version cannot fall out of the count. On every pull request, against the
+  base branch: no record is deleted, no review or version a record listed is
+  dropped, no committed findings, key or hand-back file changes, and no
+  committed lead or independent ruling changes.
+- **Reviewers are not replaced without limit.** One version takes at most four
+  confirmation reviews; past that the page is held.
+- **Waivers name the owner's decision.** `roundLimitWaiver` is
+  `{ownerDecision: <the owner's message or decision card id>, date, reason}`,
+  and a new or changed waiver fails the pull request unless its manifest
+  carries `ownerApprovedRoundLimitWaiver`.
+
+- **No way back to 1.1.** A record below 1.2 is accepted only while it is
+  exactly a record frozen in `scripts/baselines/measured_v11_pins.json`;
+  any new or rewritten record declares 1.2, and pins may only be removed.
+- **Version labels are bound to packets.** Reviews built from one packet
+  carry one version label and one label covers one packet, so reviews of the
+  final page cannot be relabelled as other versions. Model names are compared
+  by family (`claude-opus-4-1` is opus). Agent ids are unique across
+  reviewers, independent adjudicators and the escalation adjudicator, every
+  hand-back names its own id and no two are the same text, a severity other
+  than exactly S1, S2 or S3 is refused, a finding id is used once, and one
+  finding gets at most one independent ruling. Under 1.2 the escalation
+  adjudicator also has an agent id and hand-back, and its model is checked
+  against the models the reviews actually record. Every committed evidence
+  file except `adjudication.json` and `independent-rulings.json` (both
+  append-only) is immutable.
+
+- **Second red-team, same day.** Every evidence file must be exactly the
+  findings, key or hand-back of a listed review, the hand-back of a listed
+  adjudicator, or the escalation file; a review with no seed key is counted
+  on the final page; the per-version limit counts every review but the
+  ledger, whatever its role label; a seed key must carry its packet digest,
+  hold at most 12 planted errors and void at most 2, each with a written
+  reason; model names must be plain ASCII and name exactly one known family;
+  the lead may rule PLANTED alone only when every quoted piece is planted
+  text within 60 characters of the change; an escalation rules on exactly
+  the open S1/S2 findings of the version it escalates; and the role, version
+  label, agent id and model of a committed review never change.
+
+- **Third red-team, same day.** The clean packet of every reviewed version
+  is stored in the evidence (`measured_cert.py store-packet`), and every seed
+  key must be exactly what `seed_packet` makes from that packet and the key's
+  rng seed, so plants cannot be hand-picked, duplicated or voided (a plant
+  that is not a real error is re-rolled before the packet goes out). A
+  review listed as a ledger audit may have no findings or key, at most two
+  ledger audits per version count, and on the live page a review whose
+  packet is the final page cannot carry another version's label.
+
+- **Fourth red-team, same day.** A finding catches a planted error only if
+  it also quotes the planted text (on 11a to 15b this kept 182 of 185
+  catches and every review valid). Each ledger audit keeps its own immutable
+  copy (`<reviewId>.ledger.json`), the page's ledger must equal the final
+  audit's copy, and a ledger defect the lead leaves on the page needs an
+  independent ruling. An escalation block is allowed only past the version
+  limit, is always validated, and its file is `<adjudicatorId>.json`. Reviews
+  frozen with the 1.1 records must still be listed and still count in a 1.2
+  record of their page; they never count as clean final reviews.
+
+- **Fifth red-team, same day.** Every defect anywhere in a ledger is seen:
+  each topic id must be a topic of the page, each path appears once per
+  topic, and any recorded defect needs a repair or a lead ruling of S3 or
+  NONE (then an independent ruling under 1.2), whatever the path. The lead
+  may rule PLANTED alone only on exact planted paths, not a container. A
+  findings file must hold a findings list and passes the findings rules
+  against its stored packet. A waiver authorization counts only on a
+  manifest the pull request itself wrote.
+
+- **Sixth red-team, same day.** Review ids must be `mc1-<daf>-<letters><digits>`
+  (no path characters), a reviewer with more than five S1/S2 findings
+  rejected (by the independent adjudicator) is not a clean review, and the
+  ledger's previous-amud flag is honoured only on background and
+  related-topic fields.
+
+- **Reviews made before 1.2 kept session ids.** A discovery review of an
+  earlier version whose agent id and hand-back were not kept may be listed
+  with `provenance: "not-recorded"` and a `provenanceNote`. It still counts
+  as a version, its findings are still ruled on, and it can never be a clean
+  final review. Every review of the final page needs full provenance.
+
+What 1.2 still cannot do: every evidence file is written by the lead's own
+session, so no check in this repository can prove that a review took place or
+that a hand-back is genuine. These rules make a missing or invented review
+something that must be forged consistently in several places, and they let an
+outside auditor test it. Proof of independence comes only from outside: a
+blind recheck or audit by a party the lead does not control, such as the
+owner's own check with another vendor's model. Owner authorizations on a pull
+request manifest (a waiver, like the known-findings authorization) are
+written by the session that opens the pull request, so they record the
+owner's decision rather than prove it. Likewise a lead could store a forged
+"earlier version" of a page and label reviews of the final page with it;
+that forged version stays in the committed history, where an outside
+auditor can compare it with the final page. Planted errors land only in the write-up and
+the Rashi helper English; Rashi placement, source links and line ranges are
+covered by the claim ledger and the structure gates, not by the
+planted-error test. A lead who does not read can also fill a claim ledger
+by script (each quote is checked to be on its cited line, not to support the
+claim), and a real error in the same sentence as a plant can still be ruled
+PLANTED by the lead alone when the reviewer quotes only the planted words.
+These are the same class as "no check proves a review took place": they are
+answered by outside audits, not by the code.
 
 ## What this standard does not do
 
 - It does not check the Hebrew letters against a printed Vilna. That is the
   job of `scripts/external_source_check.py` and the owner-approved source
   correction types.
-- It does not prove reviewer independence. All reviewers are the same model
-  family and can share a blind spot. Planted errors and the pointed text
-  reduce that risk and do not remove it.
+- It does not prove reviewer independence or that a review took place (see
+  "Standard 1.2"). Reviewers on two models of one family can still share a
+  blind spot. Planted errors, the pointed text, two models and outside
+  audits reduce that risk and do not remove it.
 - It does not certify the pages measured before it. A page is `MEASURED`
   only when it has its own assurance record.

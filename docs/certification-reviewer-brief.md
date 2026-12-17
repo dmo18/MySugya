@@ -109,6 +109,14 @@ Rules for the file:
   Hebrew that is not on the cited lines). It checks form only; it never
   tells you whether a finding is right. A file with form problems can void
   your review.
+- Quote the words you object to in `quote`, exactly as they stand at your
+  paths. If a path also holds an error you think was planted, still report
+  any real error you see there as its own finding with its own quote: every
+  S1 or S2 finding is ruled on, and a finding that quotes only text the
+  clean page has cannot be dismissed as a planted catch by the lead alone.
+- Your final message is kept word for word beside your findings file as
+  evidence that the review ran. End it with your review id and the number of
+  findings at each severity.
 
 - `paths` uses the packet's own paths, exactly: `summary`, `glossary[2].en`,
   `sugyot[1].display.oneLine`, `sugyot[0].argumentFlow[3].text` (these

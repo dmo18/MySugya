@@ -1,0 +1,176 @@
+{
+ "daf": "11a",
+ "errors": [
+  {
+   "id": "11a-E1",
+   "description": "Nicanor Gate had a mezuza because caretakers (gabba'im) lived in its chambers; the page gives only that the Parhedrin chamber was inside it",
+   "severity": "S2",
+   "hebrew": "l.2-3 שלפנים ממנו לשכת פרהדרין",
+   "source": "lead",
+   "caughtByD1": true,
+   "caughtByD2": true,
+   "note": "d1 F8 and d2 F9 reported it; the pipeline filed both as planted catches because they share a planted path (shortSummary), but the clean text carries the error",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": true,
+    "d2": true
+   }
+  },
+  {
+   "id": "11a-E2",
+   "description": "'All Temple gates' lacked a mezuza; Rashi (and the English shown) restrict it to the eastern gates of the courtyard",
+   "severity": "S2",
+   "hebrew": "Rashi 1 כל השערים. שערי מזרח עזרה",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E3",
+   "description": "Rule on gates of houses, courtyards, provinces, towns credited to the Gemara instead of a baraita",
+   "severity": "S2",
+   "hebrew": "l.6 ת\"ר בשעריך",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": false,
+   "note": "d1 F11",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E4",
+   "description": "Question on the Machoza gates credited to the anonymous Gemara; it is Abaye's",
+   "severity": "S1",
+   "hebrew": "l.10-11 א\"ל אביי לרב ספרא",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": false,
+   "note": "d1 F12",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E5",
+   "description": "Answer 'because of danger' credited to the Gemara; it is Abaye's",
+   "severity": "S1",
+   "hebrew": "l.17 אלא אמר אביי משום סכנה",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": false,
+   "note": "d1 F13",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E6",
+   "description": "Artavin incident told by the amora Rav Yehuda; the Hebrew has Rabbi Yehuda",
+   "severity": "S1",
+   "hebrew": "l.19 וְאָמַר רַבִּי יְהוּדָה",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": false,
+   "note": "d1 F10; d2's copy had a planted swap in the same fields, so d2 could not see the original wording",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E7",
+   "description": "1000 zuz taken because a defective mezuza was found; the page gives no such reason",
+   "severity": "S2",
+   "hebrew": "l.21-22 ונטל ממנו אלף זוז",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": true,
+   "note": "d1 F15, d2 F4",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E8",
+   "description": "Added distinction: mitzva-agent protection covers unexpected/supernatural danger but not predictable human-imposed fines (quiz answer, takeaway, coreMove, glossary, visual)",
+   "severity": "S2",
+   "hebrew": "l.22-23 שלוחי מצוה אין ניזוקין היכא דקביע היזקא שאני; Rashi 19-20 עלילות המושל מזומנות תמיד",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E9",
+   "description": "The adorn reading (ne'otot = mitkashtot) credited to Rav Kahana / the Gemara and Rav Kahana said to concede; it is Rav Yehuda's, and Rav Kahana objects to it",
+   "severity": "S1",
+   "hebrew": "l.30-34 א\"ל רב יהודה ... אלא מאי נאותות מתקשטות ... א\"ל רב כהנא",
+   "source": "reviewer",
+   "caughtByD1": false,
+   "caughtByD2": true,
+   "note": "d2 F6; d1 F16 described a planted swap of the two sages in d1's copy and judged the clean summary right",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E10",
+   "description": "Says the difficulty is resolved on 11b (says what the cut-off continuation is), P1",
+   "severity": "S2",
+   "hebrew": "l.50 יכול שאני מרבה אף / catchword בית",
+   "source": "reviewer",
+   "caughtByD1": true,
+   "caughtByD2": true,
+   "note": "d2 F7; d1 F22 (S3, filed as planted) names the clean summary sentence",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": true,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E11",
+   "description": "Rav Kahana's reading: the bathroom/tannery/bathhouse/immersion group is exempt because women bathe there; the Hebrew lists 'where women bathe' as a separate item and Rashi applies it to the hay, cattle and wood houses",
+   "severity": "S1",
+   "hebrew": "l.43 ובית הטבילה ושהנשים נאותות בהן ומאי נאותות רוחצות; Rashi 38-39 כלומר בית התבן ובית הבקר ובית העצים ושהנשים רוחצות בהן",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "note": "both copies had a planted error in the same field (argumentFlow[4].text)",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  },
+  {
+   "id": "11a-E12",
+   "description": "Takeaway turns the single case into a general rule (decrees on connected structures count as one; the ban applies only to distinct independent decrees)",
+   "severity": "S2",
+   "hebrew": "l.6 כולה חדא גזירה היא",
+   "source": "lead",
+   "caughtByD1": false,
+   "caughtByD2": false,
+   "note": "generalization; field was a planted path in both copies",
+   "catchRestsOnlyOnFindingFiledAsPlanted": {
+    "d1": false,
+    "d2": false
+   }
+  }
+ ],
+ "doubtful": [],
+ "notCountedS3OrOwnerLayer": [
+  "F25 (d1, S1): Sefaria English 'Rabbi Yehuda' for רַב יְהוּדָה at l26 is owner-only segment English, not the authored write-up; not counted",
+  "Lead S3s not counted: P2 link F9, 'public gates' F24, 'every version' F23, step types, 'major Jewish city', 'built into the city wall', 'a further baraita' vs same baraita, Rashi 37 bracket, Rashi 43 catchword wording, learningBlocker background on gezeira ligzeira, coreTension motive"
+ ]
+}

@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import gzip
 import hashlib
 import json
 import math
@@ -50,7 +51,13 @@ from semantic_certification import (
     raw_dir,
 )
 
-STANDARD_VERSION = "1.1"
+STANDARD_VERSION = "1.2"
+# Rules added in standard 1.2 (2026-12-17, after an outside audit by another
+# vendor's model and a real-error benchmark on 11a to 15b) apply to records
+# that declare standardVersion 1.2 or later; records assembled under 1.1 keep
+# the meaning they were validated with.
+V12 = (1, 2)
+PACKET_FORMAT = "1.1"
 RECORD_SCHEMA = "1.1"
 SEVERITIES = ("S1", "S2", "S3")
 BLOCKING = ("S1", "S2")
@@ -77,10 +84,72 @@ MAX_CANDIDATES = 4
 # about the bar or the measurement changes.
 ESCALATION_MAX_CANDIDATES = 6
 VERDICTS = ("CONFIRMED", "REJECTED", "SPILLOVER")
+# 1.2: a finding matched to a planted error still gets a lead ruling. PLANTED
+# says it reports only the planted error. The 11a to 15b benchmark found 28
+# real errors whose only report was a finding the scorer had filed as a
+# planted catch, so the lead never saw them.
+VERDICTS_V12 = VERDICTS + ("PLANTED",)
+# 1.2: at most this many confirmation reviews of one version of a page. A
+# lead cannot keep replacing reviewers until two come back clean.
+MAX_CONFIRMATIONS_PER_CANDIDATE = 4
+AGENT_ID = re.compile(r"a[0-9a-f]{16}")
 # Certificates land in a content pull request and the record follows in the
 # next docs pull request, so one page may be in flight. More than that fails.
 MAX_PENDING_RECORDS = 1
 MEASURED_ID_PREFIX = "mc1"
+
+
+KNOWN_STANDARD_VERSIONS = ("1.1", "1.2")
+V11_PINS = Path(__file__).resolve().parent / "baselines" / "measured_v11_pins.json"
+
+
+def is_v12(rec: Dict[str, Any]) -> bool:
+    return str(rec.get("standardVersion")) == "1.2"
+
+
+def _pins(module: str) -> Dict[str, Any]:
+    if not V11_PINS.exists():
+        return {}
+    return json.loads(V11_PINS.read_text(encoding="utf-8")).get(module) or {}
+
+
+def legacy_pinned(module: str, rec: Dict[str, Any]) -> bool:
+    """A record keeps the 1.1 rules only while it is exactly the record that
+    was frozen when standard 1.2 came in (red-team 2026-12-17: setting
+    standardVersion back to 1.1 switched every 1.2 rule off)."""
+    pin = (_pins(module).get("records") or {}).get(str(rec.get("daf")))
+    return bool(pin) and pin == digest(rec)
+
+
+def pinned_evidence(module: str, daf: str) -> set:
+    return {Path(k).name for k in (_pins(module).get("evidence") or {}) if k.startswith(f"evidence/{daf}/")}
+
+
+MODEL_FAMILIES = ("opus", "sonnet", "haiku", "fable", "gpt", "gemini", "llama", "mistral", "grok", "deepseek")
+
+
+def legacy_review(module: str, daf: str, rid: str) -> bool:
+    """A review whose evidence was frozen with the 1.1 records. Under 1.2 it
+    must still be listed and still counts (versions, findings, limits), but
+    it is judged by the 1.1 rules it was made under and never counts as one
+    of the clean final reviews (fourth red-team 2026-12-17: pinned names were
+    exempt from listing and counting)."""
+    pinned = pinned_evidence(module, daf)
+    return f"{rid}.findings.json" in pinned or f"{rid}.key.json" in pinned
+
+
+def model_family(name: Any) -> str:
+    """Canonical model family, so "opus", "Claude-Opus-4-1" and "opus" with a
+    hidden character are one model (red-team 2026-12-17). A name that is not
+    plain ASCII or names no known family returns "", which every 1.2 check
+    treats as missing (second red-team: a Cyrillic letter or an unknown name
+    made a second "family")."""
+    raw = str(name or "")
+    if not raw.isascii():
+        return ""
+    flat = re.sub(r"[^a-z0-9]", "", raw.lower())
+    found = [fam for fam in MODEL_FAMILIES if fam in flat]
+    return found[0] if len(found) == 1 else ""
 
 
 def assurance_dir(module: str) -> Path:
@@ -172,7 +241,9 @@ def build_packet(module: str, daf: str) -> Dict[str, Any]:
     prev_daf, next_daf = neighbour(module, daf, -1), neighbour(module, daf, 1)
     packet = {
         "packetKind": "measured-certification",
-        "standardVersion": STANDARD_VERSION,
+        # The packet format, not the standard in force: it is part of the
+        # packet digest every review is bound to, so it stays fixed.
+        "standardVersion": PACKET_FORMAT,
         "module": module,
         "daf": daf,
         "vilnaLines": [{"n": i + 1, "he": t} for i, t in enumerate(raw.get("lines") or [])],
@@ -543,7 +614,21 @@ def _touches(seed_paths: set, fpaths: set) -> bool:
         fp.startswith(sp) or sp.startswith(fp) for sp in seed_paths for fp in fpaths if len(fp) > 12)
 
 
-def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, Any]:
+def quotes_plant(finding: Dict[str, Any], seed: Dict[str, Any]) -> bool:
+    """The finding's quote holds text the plant put in and the clean page
+    does not have."""
+    pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
+    for x in (x for x in pieces if len(x) >= 3):
+        for e in seed.get("edits") or []:
+            if x in str(e.get("after") or "") and x not in str(e.get("before") or ""):
+                return True
+    return False
+
+
+def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any], quote_required: bool = False) -> Dict[str, Any]:
+    """Under standard 1.2 (quote_required) a finding catches a planted error
+    only if it also quotes the planted text: one finding per path with junk
+    text no longer passes the test (fourth red-team 2026-12-17)."""
     live = [seed for seed in key["seeds"] if not seed.get("void")]
     # The lead may void a plant (with a written reason) that did not produce a
     # real error. It counts for nobody.
@@ -553,6 +638,9 @@ def score_seeds(key: Dict[str, Any], findings_doc: Dict[str, Any]) -> Dict[str, 
     for f in findings_doc.get("findings") or []:
         fpaths = {_norm_path(p) for p in f.get("paths") or []}
         touched = [sid for sid, sp in seed_paths.items() if _touches(sp, fpaths)]
+        if quote_required:
+            by_id = {seed["id"]: seed for seed in live}
+            touched = [sid for sid in touched if quotes_plant(f, by_id[sid])]
         if len(touched) > MAX_SEEDS_PER_FINDING:
             # One finding spread over many planted errors found none of them in particular.
             catch_all.append(f.get("id"))
@@ -669,6 +757,42 @@ def _rashi_start_lines(packet: Dict[str, Any], n_first: int, n_last: int) -> Lis
     return lines
 
 
+def ledger_shape_problems(module: str, daf: str, ledger: Dict[str, Any]) -> List[str]:
+    """Every defect anywhere in the ledger is seen (fifth red-team
+    2026-12-17: defects on structural paths, under a duplicate path entry or
+    under an unknown topic id were never read). Each topic id must be a topic
+    of the page, each path appears once per topic, and every recorded defect
+    needs a repair or a lead ruling of S3 or NONE with its reason."""
+    probs: List[str] = []
+    known = {sid for sid, _, _ in _topic_rows(module, daf)}
+    seen_topics = set()
+    for t in ledger.get("topics") or []:
+        if not isinstance(t, dict):
+            probs.append("ledger topics must be objects")
+            continue
+        sid = t.get("sugyaId")
+        if sid not in known:
+            probs.append(f"ledger topic {sid!r} is not a topic of this page")
+        if sid in seen_topics:
+            probs.append(f"ledger topic {sid!r} appears twice")
+        seen_topics.add(sid)
+        paths = set()
+        for e in t.get("entries") or []:
+            if not isinstance(e, dict):
+                probs.append(f"{sid}: ledger entries must be objects")
+                continue
+            if e.get("path") in paths:
+                probs.append(f"{sid} {e.get('path')}: path appears twice in the ledger")
+            paths.add(e.get("path"))
+            if e.get("defect"):
+                ruling = e.get("leadRuling")
+                if not (isinstance(ruling, dict) and ruling.get("severity") in ("S3", "NONE")
+                        and isinstance(ruling.get("ruling"), str) and len(ruling["ruling"].strip()) >= 20):
+                    probs.append(f"{sid} {e.get('path')}: ledger records a defect ({e['defect']}); it needs a repair, "
+                                 "or a lead ruling of S3 or NONE with its reason")
+    return probs
+
+
 def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
     """Every SEMANTIC path needs at least one claim whose Hebrew quote is
     really on the cited lines, inside the topic's own range."""
@@ -678,6 +802,7 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
         return ["ledger must be an object with a topics array"]
     if ledger.get("candidateFingerprint") != candidate_fingerprint(module, daf):
         problems.append("ledger.candidateFingerprint differs from the live page (the page changed after the ledger was written)")
+    problems.extend(ledger_shape_problems(module, daf, ledger))
     by_id = {t.get("sugyaId"): t for t in ledger["topics"] if isinstance(t, dict)}
     for sid, doc, sugya in _topic_rows(module, daf):
         topic = by_id.get(sid)
@@ -744,7 +869,9 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                     continue
                 if hb["src"] == "g":
                     a, b = _span(hb["lines"])
-                    if not (lo <= a and b <= hi) and not c.get("previousAmudContext"):
+                    # The context flag is for background and related-topic
+                    # fields only (sixth red-team 2026-12-17).
+                    if not (lo <= a and b <= hi) and not (c.get("previousAmudContext") and PREVIOUS_AMUD_PATH.search(path)):
                         problems.append(f"{where} claim {i}: Gemara lines {a}-{b} are outside the topic's range {lo}-{hi}")
                 else:
                     a, b = _span(hb["lines"])
@@ -909,34 +1036,137 @@ def _read_packet_value(packet: Dict[str, Any], path: str) -> Any:
     return _get(packet["writeup"]["sugyot"][int(m.group(1))]["authored"], m.group(2))
 
 
-def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | None, rulings: Any) -> Tuple[Dict[str, int], List[str]]:
+# Measured on the 180 planted-error catches of the 11a to 15b discovery
+# reviews: 169 quote within 60 characters of the change (171 with no limit).
+PLANT_CONTEXT = 60
+_QUOTE_SPLIT = re.compile(r"\.\.\.|\u2026|[\"\u201c\u201d]")
+_PIECE_SPLIT = re.compile(r"\.\.\.|\u2026|[\"\u201c\u201d\u2018\u2019'()\n]|\s-\s")
+
+
+def reports_plant(finding: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
+    """True when the finding is only about a planted error: every path it
+    names touches a planted error, and every piece of its quote stands in the
+    planted text, at least one of them where the clean page differs. A
+    finding that also quotes clean text, or names a path no plant touched, may
+    report a real error too, so the lead cannot call it PLANTED alone
+    (red-team 2026-12-17: a combined finding hid a real error)."""
+    if not key:
+        return False
+    seeds = [s for s in key.get("seeds") or [] if not s.get("void")]
+    fpaths = {_norm_path(p) for p in finding.get("paths") or []}
+    if not fpaths:
+        return False
+    touched = [s for s in seeds if _touches({_norm_path(p) for p in s.get("paths") or []}, fpaths)]
+    for fp in fpaths:
+        # Exact planted paths only: a container path also covers fields the
+        # plant did not touch (fifth red-team 2026-12-17).
+        if not any(fp in {_norm_path(p) for p in s.get("paths") or []} for s in touched):
+            return False
+    pieces = [x.strip(" .,;:") for x in _QUOTE_SPLIT.split(str(finding.get("quote") or ""))]
+    pieces = [x for x in pieces if len(x) >= 4]
+    if not pieces:
+        return False
+    afters = [(str(e.get("after") or ""), str(e.get("before") or "")) for s in touched for e in s.get("edits") or []]
+    # Every quoted piece must stand in the planted text within PLANT_CONTEXT
+    # characters of what the plant changed, and one piece must not be on the
+    # clean page at all (second red-team 2026-12-17: a quote of the field's
+    # unchanged remainder let a real error elsewhere in the field pass as a
+    # plant). A real error right beside a plant can still hide this way; the
+    # brief tells reviewers to file it separately.
+    def near(x: str, a: str, b: str) -> bool:
+        i = a.find(x)
+        if i < 0:
+            return False
+        pre = 0
+        while pre < min(len(a), len(b)) and a[pre] == b[pre]:
+            pre += 1
+        suf = 0
+        while suf < min(len(a), len(b)) - pre and a[-1 - suf] == b[-1 - suf]:
+            suf += 1
+        lo, hi = pre - PLANT_CONTEXT, len(a) - suf + PLANT_CONTEXT
+        return i >= lo and i + len(x) <= hi
+    if not all(any(near(x, a, b) for a, b in afters) for x in pieces):
+        return False
+    return any(x in a and x not in b for x in pieces for a, b in afters)
+
+
+def needs_independent_ruling(finding: Dict[str, Any], ruling: Dict[str, Any], key: Dict[str, Any] | None) -> bool:
+    """1.2: the lead may not on its own take a reviewer's S1 or S2 off the
+    page. Rejecting it, calling it spillover, lowering it to S3, or calling a
+    finding about clean text a planted catch needs a ruling by an independent
+    blind adjudicator on a different model (outside audit 2026-12-16)."""
+    if finding.get("severity") not in BLOCKING:
+        return False
+    v = ruling.get("verdict")
+    if v in ("REJECTED", "SPILLOVER"):
+        return True
+    if v == "CONFIRMED":
+        return ruling.get("severity", finding.get("severity")) not in BLOCKING
+    if v == "PLANTED":
+        return not reports_plant(finding, key)
+    return False
+
+
+def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | None, rulings: Any,
+                       v12: bool = False, key: Dict[str, Any] | None = None,
+                       independent: Any = None) -> Tuple[Dict[str, int], List[str]]:
     """Count the confirmed real findings of one review from the reviewer's own
     file and the lead's written rulings. A finding matched to a planted error
     is not a real finding. A reviewer S1 or S2 that is not a planted error
-    always needs a written ruling; an S3 with no ruling counts as logged."""
+    always needs a written ruling; an S3 with no ruling counts as logged.
+
+    Under standard 1.2 every S1 or S2 finding needs a ruling, planted match or
+    not, and a ruling that takes an S1 or S2 off the page is replaced by the
+    independent adjudicator's ruling, which must exist."""
     problems: List[str] = []
     counts = {sev: 0 for sev in SEVERITIES}
     rulings = rulings if isinstance(rulings, dict) else {}
+    independent = independent if isinstance(independent, dict) else {}
     planted = set((score or {}).get("seedFindingIds") or [])
+    verdicts = VERDICTS_V12 if v12 else VERDICTS
     ids = set()
     for f in findings_doc.get("findings") or []:
         fid = f.get("id")
+        if v12 and fid in ids:
+            problems.append(f"finding id {fid!r} is used twice in one findings file")
         ids.add(fid)
-        if fid in planted:
+        if v12 and f.get("severity") not in SEVERITIES:
+            # "S1 ", "s1" or a missing severity would otherwise count as S3
+            # (red-team 2026-12-17).
+            problems.append(f"finding {fid}: severity {f.get('severity')!r} is not one of {', '.join(SEVERITIES)}")
             continue
         ruling = rulings.get(fid)
+        if fid in planted and (not v12 or (ruling is None and f.get("severity") not in BLOCKING)):
+            continue
         if ruling is None:
             if f.get("severity") in BLOCKING:
-                problems.append(f"finding {fid} ({f.get('severity')}) is not a planted error and has no lead ruling")
+                what = "matches a planted error" if fid in planted else "is not a planted error"
+                problems.append(f"finding {fid} ({f.get('severity')}) {what} and has no lead ruling")
             else:
                 counts["S3"] += 1
             continue
-        if not (isinstance(ruling, dict) and ruling.get("verdict") in VERDICTS
+        if not (isinstance(ruling, dict) and ruling.get("verdict") in verdicts
                 and isinstance(ruling.get("reason"), str) and len(ruling["reason"].strip()) >= 20):
-            problems.append(f"finding {fid}: a ruling needs a verdict ({', '.join(VERDICTS)}) and a reason of at least 20 characters")
+            problems.append(f"finding {fid}: a ruling needs a verdict ({', '.join(verdicts)}) and a reason of at least 20 characters")
             continue
+        if ruling["verdict"] == "PLANTED" and fid not in planted:
+            problems.append(f"finding {fid}: PLANTED is only for a finding that touches a planted error")
+            continue
+        if v12 and needs_independent_ruling(f, ruling, key):
+            ind = independent.get(fid)
+            if not (isinstance(ind, dict) and ind.get("verdict") in VERDICTS
+                    and len(str(ind.get("reason") or "").strip()) >= 20):
+                problems.append(f"finding {fid}: the lead's {ruling['verdict']} "
+                                f"{ruling.get('severity', '')} takes a reviewer {f.get('severity')} off the page "
+                                "and needs an independent adjudicator's ruling")
+                continue
+            ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
+        if v12 and ruling["verdict"] == "REJECTED" and f.get("severity") in BLOCKING:
+            counts["rejectedBlocking"] = counts.get("rejectedBlocking", 0) + 1
         if ruling["verdict"] == "CONFIRMED":
             sev = ruling.get("severity", f.get("severity"))
+            if v12 and "severity" in ruling and ruling["severity"] not in SEVERITIES:
+                sev = None
             if sev not in SEVERITIES:
                 problems.append(f"finding {fid}: confirmed ruling needs a severity")
                 continue
@@ -946,14 +1176,76 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
     return counts, problems
 
 
-def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: Dict[str, Any]) -> Tuple[Dict[str, Any], List[str]]:
+def independent_rulings_path(module: str, daf: str) -> Path:
+    return evidence_dir(module, daf) / "independent-rulings.json"
+
+
+def load_independent(module: str, daf: str, adjudication: Dict[str, Any]) -> Tuple[Dict[str, Dict[str, Any]], List[str]]:
+    """1.2: rulings by independent blind adjudicators, merged by review id.
+
+    Each adjudication names its id (mc1-<daf>-i<n>), its model (never the
+    lead's model, which adjudication.json declares as leadModel), the agent
+    id the harness gave it, and its verbatim hand-back file."""
+    path = independent_rulings_path(module, daf)
+    if not path.exists():
+        return {}, []
+    probs: List[str] = []
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    lead_model = model_family(adjudication.get("leadModel"))
+    merged: Dict[str, Dict[str, Any]] = {}
+    ids_seen = set()
+    for a in doc.get("adjudications") or []:
+        aid = str(a.get("adjudicatorId") or "")
+        if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-i\d+", aid):
+            probs.append(f"independent adjudication {aid!r}: id must be {MEASURED_ID_PREFIX}-{daf}-i<n>")
+        if aid in ids_seen:
+            probs.append(f"{aid}: adjudicator id used twice")
+        ids_seen.add(aid)
+        model = model_family(a.get("adjudicatorModel"))
+        if not model or not lead_model or model == lead_model:
+            probs.append(f"{aid}: adjudicatorModel must be named and differ from the lead's model (leadModel in adjudication.json)")
+        if not AGENT_ID.fullmatch(str(a.get("agentId") or "")):
+            probs.append(f"{aid}: agentId must be the harness agent id")
+        hb = evidence_dir(module, daf) / f"{aid}.handback.txt"
+        if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200 or aid not in hb.read_text(encoding="utf-8"):
+            probs.append(f"{aid}: verbatim hand-back {_rel(hb)} is missing, too short or does not name its id")
+        for rid, rows in (a.get("rulings") or {}).items():
+            for fid, ruling in (rows or {}).items():
+                if fid in merged.setdefault(rid, {}):
+                    # One independent ruling per finding: a later adjudicator
+                    # may not override an earlier one (red-team 2026-12-17).
+                    probs.append(f"{aid}: {rid}/{fid} was already ruled by another independent adjudicator")
+                    continue
+                merged[rid][fid] = ruling
+    return merged, probs
+
+
+def _no_provenance(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
+    """A discovery review of an earlier version whose session id and
+    hand-back were not kept (reviews made before standard 1.2). It still
+    counts as a version, is listed and ruled on, and can never be a clean
+    final review, so its missing provenance cannot help a page pass."""
+    return (r.get("provenance") == "not-recorded" and r.get("role") == "discovery"
+            and r.get("candidateFingerprint") != rec.get("candidateFingerprint"))
+
+
+def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: Dict[str, Any],
+                     v12: bool = False, no_provenance: bool = False) -> Tuple[Dict[str, Any], List[str]]:
     """Recompute everything a review entry states from its evidence files."""
     problems: List[str] = []
     ev = evidence_dir(module, daf)
+    if v12 and legacy_review(module, daf, rid):
+        v12 = False
     out: Dict[str, Any] = {"seeds": {"planted": 0, "caught": 0}, "confirmed": {sev: 0 for sev in SEVERITIES}, "evidence": {}}
     rulings = (adjudication.get("reviews") or {}).get(rid)
     if role == "ledger":
         lp = ledger_path(module, daf)
+        if v12:
+            # 1.2: each ledger audit keeps its own immutable copy, and a
+            # defect the lead leaves on the page needs an independent ruling
+            # (fourth red-team 2026-12-17: the shared ledger file could be
+            # rewritten and defects dismissed by the lead alone).
+            lp = ev / f"{rid}.ledger.json"
         if not lp.exists():
             return out, [f"{rid}: ledger file {_rel(lp)} is missing"]
         ledger = json.loads(lp.read_text(encoding="utf-8"))
@@ -961,27 +1253,148 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
         out["ledgerEntries"] = sum(len(t.get("entries") or []) for t in ledger.get("topics") or [])
         out["ledgerClaims"] = sum(len(e.get("claims") or []) for t in ledger.get("topics") or [] for e in t.get("entries") or [])
         out["confirmed"]["S3"] = sum(1 for r in ledger_rulings(ledger) if (r.get("leadRuling") or {}).get("severity") == "S3")
+        if v12:
+            _handback(ev, rid, out, problems)
+            merged, iprobs = load_independent(module, daf, adjudication)
+            problems.extend(iprobs)
+            ind = merged.get(rid) or {}
+            counts = {sev: 0 for sev in SEVERITIES}
+            for d in ledger_rulings(ledger):
+                lead_sev = (d.get("leadRuling") or {}).get("severity")
+                if lead_sev not in ("S3", "NONE"):
+                    continue  # repaired, so the ledger check of the live page decides
+                fid = f"{d.get('sugyaId')}|{d.get('path')}"
+                r = ind.get(fid)
+                if not (isinstance(r, dict) and r.get("verdict") in VERDICTS and len(str(r.get("reason") or "").strip()) >= 20):
+                    problems.append(f"{rid}: ledger defect {fid} left on the page needs an independent adjudicator's ruling")
+                    continue
+                if r["verdict"] == "CONFIRMED":
+                    sev = r.get("severity")
+                    if sev not in SEVERITIES:
+                        problems.append(f"{rid}: independent ruling on {fid} needs a severity")
+                        continue
+                    counts[sev] += 1
+            out["confirmed"] = counts
         return out, problems
     fpath = ev / f"{rid}.findings.json"
     kpath = ev / f"{rid}.key.json"
     if not fpath.exists():
         return out, [f"{rid}: findings file {_rel(fpath)} is missing"]
     findings = json.loads(fpath.read_text(encoding="utf-8"))
+    if v12 and not (isinstance(findings, dict) and isinstance(findings.get("findings"), list)
+                    and all(isinstance(f, dict) for f in findings["findings"])):
+        # Fifth red-team 2026-12-17: a misspelled "findings" key read as no findings.
+        return out, [f"{rid}: findings file must hold a findings list of objects"]
     if findings.get("reviewId") != rid:
         problems.append(f"{rid}: findings file names review {findings.get('reviewId')!r}")
     out["evidence"]["findings"] = file_sha256(fpath)
     score = None
+    key = None
+    if v12 and not no_provenance:
+        _handback(ev, rid, out, problems)
     if kpath.exists():
         key = json.loads(kpath.read_text(encoding="utf-8"))
         if key.get("daf") != daf or key.get("module") != module:
             problems.append(f"{rid}: seed key belongs to another page")
-        score = score_seeds(key, findings)
+        if v12:
+            problems.extend(f"{rid}: {x}" for x in key_problems(key))
+            problems.extend(f"{rid}: {x}" for x in recompute_key_problems(module, daf, key))
+        score = score_seeds(key, findings, quote_required=v12)
+        if v12:
+            stored = load_stored_packet(module, daf, str(key.get("cleanPacketDigest") or ""))
+            if stored is not None:
+                problems.extend(f"{rid}: {x}" for x in check_findings(stored, findings))
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
         out["evidence"]["key"] = file_sha256(kpath)
-    counts, probs = adjudicated_counts(findings, score, rulings)
+    independent = {}
+    if v12:
+        merged, iprobs = load_independent(module, daf, adjudication)
+        problems.extend(iprobs)
+        independent = merged.get(rid) or {}
+    counts, probs = adjudicated_counts(findings, score, rulings, v12=v12, key=key, independent=independent)
     out["confirmed"] = counts
     problems.extend(f"{rid}: {x}" for x in probs)
     return out, problems
+
+
+MAX_VOID_SEEDS = 2
+MAX_SEEDS_PER_KEY = 12
+
+
+def key_problems(key: Dict[str, Any]) -> List[str]:
+    """1.2 checks on a seed key (second red-team 2026-12-17: voids were
+    unlimited and needed no reason, and a key with no packet digest added no
+    version to the count)."""
+    probs: List[str] = []
+    if not re.fullmatch(r"[0-9a-f]{64}", str(key.get("cleanPacketDigest") or "")):
+        probs.append("seed key has no cleanPacketDigest")
+    seeds = key.get("seeds") or []
+    if len(seeds) > MAX_SEEDS_PER_KEY:
+        probs.append(f"{len(seeds)} planted errors in one packet (at most {MAX_SEEDS_PER_KEY})")
+    if any(x.get("void") for x in seeds):
+        # Third red-team 2026-12-17: voids decided after the review lowered
+        # the bar. Under 1.2 a plant that is not a real error is re-rolled
+        # (another --rng) before the packet goes out, never voided after.
+        probs.append("planted errors may not be voided under standard 1.2; re-roll the packet instead")
+    return probs
+
+
+def packet_path(module: str, daf: str, packet_digest: str) -> Path:
+    return evidence_dir(module, daf) / f"packet-{packet_digest[:16]}.json.gz"
+
+
+def store_packet(module: str, daf: str, packet: Dict[str, Any]) -> Path:
+    """Keep the clean packet of a reviewed version beside its evidence, so its
+    seed key can be recomputed and the version is on record (third red-team
+    2026-12-17: a key's planted errors and packet digest were trusted as
+    typed). Key order is kept: seeding walks the packet in order, so the
+    stored packet must be the exact file the key was planted from."""
+    path = packet_path(module, daf, digest(packet))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(gzip.compress(json.dumps(packet, ensure_ascii=False).encode("utf-8"), 9, mtime=0))
+    return path
+
+
+def load_stored_packet(module: str, daf: str, packet_digest: str) -> Dict[str, Any] | None:
+    path = packet_path(module, daf, packet_digest)
+    if not path.exists():
+        return None
+    return json.loads(gzip.decompress(path.read_bytes()).decode("utf-8"))
+
+
+def recompute_key_problems(module: str, daf: str, key: Dict[str, Any]) -> List[str]:
+    """1.2: the key must be exactly what seed_packet makes from the stored
+    clean packet with the key's own rng seed."""
+    dg = str(key.get("cleanPacketDigest") or "")
+    packet = load_stored_packet(module, daf, dg)
+    if packet is None:
+        return [f"the clean packet {dg[:16]} this key was planted in is not stored in the evidence"]
+    if digest(packet) != dg:
+        return [f"stored packet {dg[:16]} does not match its digest"]
+    if packet.get("daf") != daf or packet.get("module") != module:
+        return [f"stored packet {dg[:16]} belongs to another page"]
+    try:
+        _, again = seed_packet(packet, int(key.get("rngSeed")))
+    except (TypeError, ValueError):
+        return ["seed key has no usable rngSeed"]
+    if digest(again) != digest(key):
+        return ["seed key is not what seed_packet makes from its packet and rng seed"]
+    return []
+
+
+def _handback(ev: Path, rid: str, out: Dict[str, Any], problems: List[str]) -> None:
+    """1.2: the reviewer's verbatim final report, as the harness delivered it,
+    is kept beside its findings. It cannot prove the review took place (no
+    file written by the lead's session can), but it makes a review that never
+    ran something a person has to forge in prose, and an outside auditor can
+    read it against the findings."""
+    hb = ev / f"{rid}.handback.txt"
+    if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200:
+        problems.append(f"{rid}: verbatim hand-back {_rel(hb)} is missing or too short")
+    elif rid not in hb.read_text(encoding="utf-8"):
+        problems.append(f"{rid}: hand-back does not name its review id")
+    else:
+        out["evidence"]["handback"] = file_sha256(hb)
 
 
 def _load_adjudication(module: str, daf: str) -> Tuple[Dict[str, Any], Path]:
@@ -999,16 +1412,21 @@ def adjudication_template(module: str, daf: str, review_ids: List[str]) -> Dict[
         if not fpath.exists():
             continue
         findings = json.loads(fpath.read_text(encoding="utf-8"))
-        score = score_seeds(json.loads(kpath.read_text(encoding="utf-8")), findings) if kpath.exists() else None
+        score = score_seeds(json.loads(kpath.read_text(encoding="utf-8")), findings,
+                            quote_required=STANDARD_VERSION == "1.2") if kpath.exists() else None
         planted = set((score or {}).get("seedFindingIds") or [])
         have = (adjudication.get("reviews") or {}).get(rid) or {}
         rows = {}
         for f in findings.get("findings") or []:
-            if f["id"] in planted:
+            # 1.2: findings matched to a planted error are listed too, marked,
+            # so a real error reported at a planted path reaches the lead.
+            if f["id"] in planted and f.get("severity") not in BLOCKING:
                 continue
             rows[f["id"]] = have.get(f["id"]) or {
                 "verdict": "", "severity": f.get("severity"), "reason": "",
-                "_reviewer": {"severity": f.get("severity"), "paths": f.get("paths"), "problem": f.get("problem")},
+                "_reviewer": {"severity": f.get("severity"), "paths": f.get("paths"), "problem": f.get("problem"),
+                              "quote": f.get("quote"), "plantMatch": f["id"] in planted,
+                              "quotesPlantedText": reports_plant(f, json.loads(kpath.read_text(encoding="utf-8"))) if kpath.exists() else False},
             }
         out["reviews"][rid] = rows
     return out
@@ -1028,6 +1446,17 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
     probs: List[str] = []
     model = str(esc.get("adjudicatorModel") or "").strip().lower()
     reviewers = [str(m).strip().lower() for m in esc.get("reviewerModels") or [] if str(m).strip()]
+    if is_v12(rec):
+        # 1.2: the models are taken from the reviews themselves, not from a
+        # list the lead types, and the adjudicator is a real session with
+        # its own hand-back (red-team 2026-12-17).
+        model = model_family(esc.get("adjudicatorModel"))
+        reviewers = sorted({model_family(r.get("reviewerModel")) for r in rec.get("reviews") or []} - {""})
+        if not AGENT_ID.fullmatch(str(esc.get("agentId") or "")):
+            probs.append("agentId must be the harness agent id of the adjudicator's session")
+        hb = evidence_dir(module, daf) / f"{esc.get('adjudicatorId')}.handback.txt"
+        if not hb.exists() or len(hb.read_text(encoding="utf-8").strip()) < 200 or str(esc.get("adjudicatorId")) not in hb.read_text(encoding="utf-8"):
+            probs.append("the adjudicator's verbatim hand-back is missing, too short or does not name its id")
     if not model:
         probs.append("adjudicatorModel missing")
     if not reviewers:
@@ -1057,6 +1486,32 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
             if not isinstance(r, dict) or r.get("verdict") not in VERDICTS or len(str(r.get("reason") or "").strip()) < 20 \
                     or not str(r.get("finding") or "").strip():
                 probs.append(f"escalation ruling {r.get('finding') if isinstance(r, dict) else r!r} needs finding, verdict and reason")
+    if is_v12(rec):
+        # The escalation must rule on every S1 or S2 finding that is not a
+        # planted catch on the version it escalates, and on nothing else
+        # (second red-team 2026-12-17: a ruling on a made-up finding passed).
+        if not model:
+            probs.append("adjudicatorModel must name one known model family")
+        ev = evidence_dir(module, daf)
+        need = set()
+        for r in rec.get("reviews") or []:
+            if r.get("candidateFingerprint") != doc.get("candidateFingerprint"):
+                continue
+            fp = ev / f"{r.get('reviewId')}.findings.json"
+            kp = ev / f"{r.get('reviewId')}.key.json"
+            if not fp.exists():
+                continue
+            fdoc = json.loads(fp.read_text(encoding="utf-8"))
+            planted = set(score_seeds(json.loads(kp.read_text(encoding="utf-8")), fdoc, quote_required=True)["seedFindingIds"]) if kp.exists() else set()
+            need |= {f"{r.get('reviewId')}/{f.get('id')}" for f in fdoc.get("findings") or []
+                     if f.get("severity") in BLOCKING and f.get("id") not in planted}
+        got = {str(r.get("finding")) for r in rulings or [] if isinstance(r, dict)}
+        if not need:
+            probs.append("the escalated version has no open S1 or S2 finding to rule on")
+        if need - got:
+            probs.append(f"escalation leaves findings unruled: {', '.join(sorted(need - got))}")
+        if got - need:
+            probs.append(f"escalation rules on findings that are not open on that version: {', '.join(sorted(got - need))}")
     return probs
 
 
@@ -1071,17 +1526,28 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
         "schemaVersion": RECORD_SCHEMA, "standardVersion": STANDARD_VERSION, "module": module, "daf": daf,
         "candidateFingerprint": digest(layers), "layerFingerprints": layers, "reviews": [],
     }
+    v12 = is_v12(rec)
     for r in meta.get("reviews") or []:
-        computed, probs = _review_evidence(module, daf, r["reviewId"], r["role"], adjudication)
+        row_nf = {"provenance": r.get("provenance"), "role": r.get("role"),
+                  "candidateFingerprint": r.get("candidateFingerprint") or rec["candidateFingerprint"]}
+        computed, probs = _review_evidence(module, daf, r["reviewId"], r["role"], adjudication, v12=v12,
+                                           no_provenance=_no_provenance(rec, row_nf))
         problems.extend(probs)
-        row = {"reviewId": r["reviewId"], "contextId": r["contextId"], "role": r["role"],
+        ctx = r.get("contextId") or r.get("agentId") or (f"not-recorded:{r['reviewId']}" if r.get("provenance") == "not-recorded" else None)
+        row = {"reviewId": r["reviewId"], "contextId": ctx, "role": r["role"],
                "candidateFingerprint": r.get("candidateFingerprint") or rec["candidateFingerprint"]}
+        for k in ("reviewerModel", "agentId", "provenance", "provenanceNote"):
+            if k in r:
+                row[k] = r[k]
         row.update(computed)
         if r["role"] == "ledger" and row["candidateFingerprint"] == rec["candidateFingerprint"]:
             row["ledgerCheck"] = "FAIL" if ledger_check(module, daf, _load(str(ledger_path(module, daf)))) else "PASS"
         rec["reviews"].append(row)
     if apath.exists():
         rec["adjudicationSha256"] = file_sha256(apath)
+    ipath = independent_rulings_path(module, daf)
+    if v12 and ipath.exists():
+        rec["independentRulingsSha256"] = file_sha256(ipath)
     final = [r for r in rec["reviews"] if r["candidateFingerprint"] == rec["candidateFingerprint"]]
     rec["openFindings"] = {sev: max((r["confirmed"][sev] for r in final), default=0) if sev in BLOCKING
                            else sum(r["confirmed"][sev] for r in final) for sev in SEVERITIES}
@@ -1099,11 +1565,169 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
     return rec, problems
 
 
+MAX_REJECTED_BLOCKING = 5
+
+
 def _valid_clean(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
     s = r["seeds"]
+    # 1.2: a reviewer whose S1/S2 findings were rejected more than
+    # MAX_REJECTED_BLOCKING times is guessing, not reading (sixth red-team
+    # 2026-12-17: a spray of planted-vocabulary findings passed the test).
     return (r.get("candidateFingerprint") == rec["candidateFingerprint"] and r["role"] == "confirmation"
             and r["confirmed"]["S1"] == 0 and r["confirmed"]["S2"] == 0
+            and r["confirmed"].get("rejectedBlocking", 0) <= MAX_REJECTED_BLOCKING
             and s["planted"] >= MIN_SEEDS and s["caught"] / s["planted"] >= MIN_SEED_RECALL)
+
+
+def committed_packet_digests(module: str, daf: str) -> set:
+    out = set()
+    for kp in sorted(evidence_dir(module, daf).glob("*.key.json")):
+        try:
+            out.add(json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest"))
+        except ValueError:
+            out.add(kp.name)
+    out.discard(None)
+    return out
+
+
+def waiver_problems(w: Any) -> List[str]:
+    """1.2: a waiver names the owner's decision (the message or decision card
+    id where the owner said go ahead), its date and the reason. The repository
+    cannot authenticate the owner; history-check additionally refuses a new or
+    changed waiver unless the pull request's manifest carries the owner's
+    authorization."""
+    if not (isinstance(w, dict) and re.fullmatch(r"cmsg_[0-9A-Za-z]{10,}", str(w.get("ownerDecision") or ""))
+            and str(w.get("date") or "").strip() and len(str(w.get("reason") or "").strip()) >= 30):
+        return ["roundLimitWaiver must be {ownerDecision: <the owner's message id>, date, reason of at least 30 characters}"]
+    return []
+
+
+def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication: Dict[str, Any]) -> List[str]:
+    """1.2 checks of who did what. They make a missing or invented review
+    something that has to be forged in several consistent places; they do not
+    prove a review took place (see the standard)."""
+    probs: List[str] = []
+    seen: Dict[str, str] = {}
+    ev = evidence_dir(module, daf)
+    # Agent ids are unique across reviewers, independent adjudicators and the
+    # escalation adjudicator: nobody rules on a page they also reviewed.
+    others: List[Tuple[str, str]] = []
+    ipath = independent_rulings_path(module, daf)
+    if ipath.exists():
+        for a in json.loads(ipath.read_text(encoding="utf-8")).get("adjudications") or []:
+            others.append((str(a.get("adjudicatorId")), str(a.get("agentId") or "")))
+    esc = rec.get("escalation") if isinstance(rec.get("escalation"), dict) else {}
+    if esc:
+        others.append((str(esc.get("adjudicatorId")), str(esc.get("agentId") or "")))
+    for oid, aid in others:
+        if aid in seen:
+            probs.append(f"{oid}: agentId {aid} also ran {seen[aid]}")
+        elif aid:
+            seen[aid] = oid
+    hb_digests: Dict[str, str] = {}
+    for hb in sorted(ev.glob("*.handback.txt")):
+        if hb.name in pinned_evidence(module, daf):
+            continue
+        d = file_sha256(hb)
+        if d in hb_digests:
+            probs.append(f"{hb.name}: same text as {hb_digests[d]}; every hand-back is its own session's report")
+        hb_digests[d] = hb.name
+    for r in rec["reviews"]:
+        rid = r.get("reviewId")
+        if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-[a-z]+\d*[a-z0-9]*", str(rid or "")):
+            # Sixth red-team 2026-12-17: "../" in a review id moved its files
+            # out of the immutable evidence folder.
+            probs.append(f"{rid!r}: review id must be {MEASURED_ID_PREFIX}-{daf}-<letters><digits>")
+            continue
+        if legacy_review(module, daf, str(rid)):
+            continue
+        if r.get("provenance") == "not-recorded":
+            if not _no_provenance(rec, r) or len(str(r.get("provenanceNote") or "").strip()) < 30:
+                probs.append(f"{rid}: provenance not-recorded is only for a discovery review of an earlier version, with a provenanceNote")
+            continue
+        aid = str(r.get("agentId") or "")
+        if not AGENT_ID.fullmatch(aid):
+            probs.append(f"{rid}: agentId must be the id the harness gave the reviewer's own session")
+        elif aid in seen:
+            probs.append(f"{rid}: agentId {aid} also ran {seen[aid]}; every review needs its own session")
+        else:
+            seen[aid] = rid
+        if r.get("contextId") != aid:
+            probs.append(f"{rid}: contextId must equal agentId")
+        if not model_family(r.get("reviewerModel")):
+            probs.append(f"{rid}: reviewerModel must name one known model family ({', '.join(MODEL_FAMILIES)})")
+    if not model_family(adjudication.get("leadModel")):
+        probs.append("adjudication.json must name leadModel as a known model family")
+    if ipath.exists() and rec.get("independentRulingsSha256") != file_sha256(ipath):
+        probs.append("independent rulings file changed since the record was assembled")
+    # Every review whose evidence is committed must be in the record, so a
+    # review that found something cannot be left out.
+    listed = {r.get("reviewId") for r in rec["reviews"]}
+    esc_id = esc.get("adjudicatorId")
+    esc_file = esc.get("file")
+    pinned = pinned_evidence(module, daf)
+    ind_ids = {oid for oid, _ in others if oid != esc_id}
+    allowed = {"adjudication.json", "independent-rulings.json"}
+    for r in rec["reviews"]:
+        rid = r.get("reviewId")
+        if r.get("role") == "ledger":
+            # A ledger entry's findings would never be read (third red-team
+            # 2026-12-17: a reviewer listed as "ledger" hid a confirmed S1).
+            allowed |= {f"{rid}.handback.txt", f"{rid}.ledger.json"}
+            copy_p = ev / f"{rid}.ledger.json"
+            lp = ledger_path(module, daf)
+            if r.get("candidateFingerprint") == rec.get("candidateFingerprint") and copy_p.exists() and lp.exists() \
+                    and copy_p.read_bytes() != lp.read_bytes():
+                probs.append(f"{rid}: the page's ledger is not this audit's committed copy")
+            continue
+        allowed |= {f"{rid}.findings.json", f"{rid}.key.json", f"{rid}.handback.txt"}
+        kp = ev / f"{rid}.key.json"
+        if kp.exists() and kp.name not in pinned:
+            dg = str(json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest") or "")
+            if dg:
+                allowed.add(packet_path(module, daf, dg).name)
+    for oid in ind_ids:
+        allowed.add(f"{oid}.handback.txt")
+    if esc_id:
+        # The escalation file is always <adjudicatorId>.json and the block is
+        # validated whenever present (fourth red-team 2026-12-17: an
+        # unvalidated block named a hidden review's files).
+        if esc_file != f"{esc_id}.json":
+            probs.append(f"escalation file must be named {esc_id}.json")
+        allowed |= {f"{esc_id}.handback.txt", f"{esc_id}.json"}
+    for f in sorted(ev.iterdir()) if ev.exists() else []:
+        # Exact names only (second red-team: a review hidden under an
+        # adjudicator id or an archive name was never read).
+        if f.name not in allowed and not (f.name in pinned and re.fullmatch(r"(adjudication|record)-withdrawn-[0-9a-z-]+\.json", f.name)):
+            probs.append(f"{f.name}: evidence file not tied to any review, adjudicator or escalation in the record")
+    # A review's version label is bound to the packet its key was built from:
+    # one packet, one label, and one label, one packet (red-team 2026-12-17:
+    # relabelling reviews of the final page as other versions hid them).
+    by_digest: Dict[str, set] = {}
+    by_fp: Dict[str, set] = {}
+    for r in rec["reviews"]:
+        kp = ev / f"{r.get('reviewId')}.key.json"
+        if not kp.exists() and legacy_review(module, daf, str(r.get("reviewId"))):
+            continue
+        if not kp.exists():
+            # A review with no seed key cannot be bound to a packet, so it is
+            # counted on the final page (second red-team: a keyless S1 review
+            # labelled as an older version never blocked).
+            if r.get("candidateFingerprint") != rec.get("candidateFingerprint"):
+                probs.append(f"{r.get('reviewId')}: a review with no seed key must be labelled with the final version")
+            if r.get("role") in ("discovery", "confirmation"):
+                probs.append(f"{r.get('reviewId')}: a {r.get('role')} review needs its seed key")
+            continue
+        dg = json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest")
+        by_digest.setdefault(str(dg), set()).add(r.get("candidateFingerprint"))
+        by_fp.setdefault(str(r.get("candidateFingerprint")), set()).add(str(dg))
+    for dg, fps in by_digest.items():
+        if len(fps) > 1:
+            probs.append(f"reviews of one packet ({dg[:12]}) carry different version labels")
+    for fp, dgs in by_fp.items():
+        if len(dgs) > 1:
+            probs.append(f"version {fp[:12]} is labelled on reviews of different packets")
+    return probs
 
 
 def registry_problems(module: str, daf: str) -> List[str]:
@@ -1141,6 +1765,11 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         return "INVALID", problems
     if rec["schemaVersion"] != RECORD_SCHEMA or rec["module"] != module:
         return "INVALID", ["schemaVersion or module mismatch"]
+    if str(rec.get("standardVersion")) not in KNOWN_STANDARD_VERSIONS:
+        return "INVALID", [f"standardVersion must be one of {', '.join(KNOWN_STANDARD_VERSIONS)}"]
+    if not is_v12(rec) and not legacy_pinned(module, rec):
+        # Only the records frozen when 1.2 came in keep the 1.1 rules.
+        return "INVALID", ["a record below standard 1.2 must be exactly a record pinned in scripts/baselines/measured_v11_pins.json"]
     wd = rec.get("withdrawn")
     if wd is not None:
         # The record is kept as history but no longer measures the page; the
@@ -1161,12 +1790,16 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     adjudication, apath = _load_adjudication(module, daf)
     if apath.exists() and rec.get("adjudicationSha256") != file_sha256(apath):
         problems.append("adjudication file changed since the record was assembled")
+    v12 = is_v12(rec)
+    if v12:
+        problems.extend(provenance_problems(module, daf, rec, adjudication))
     for r in reviews:
         rid = r.get("reviewId")
         if r.get("role") not in ROLES or not isinstance(rid, str):
             problems.append(f"{rid}: unknown role or missing id")
             continue
-        computed, probs = _review_evidence(module, daf, rid, r["role"], adjudication)
+        computed, probs = _review_evidence(module, daf, rid, r["role"], adjudication, v12=v12,
+                                           no_provenance=_no_provenance(rec, r))
         problems.extend(probs)
         for k in ("seeds", "confirmed", "evidence"):
             if r.get(k) != computed[k]:
@@ -1177,14 +1810,51 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     clean = [r for r in reviews if _valid_clean(rec, r)]
     incomplete: List[str] = []
     candidates = {r["candidateFingerprint"] for r in reviews}
-    if len(candidates) > MAX_CANDIDATES and len(str(rec.get("roundLimitWaiver", "")).strip()) < 30:
-        if len(candidates) > ESCALATION_MAX_CANDIDATES:
-            incomplete.append(f"{len(candidates)} versions of this page were reviewed (hard cap {ESCALATION_MAX_CANDIDATES} "
+    versions = len(candidates)
+    waived = len(str(rec.get("roundLimitWaiver", "")).strip()) >= 30
+    if v12:
+        # Every key committed for this page is a version some reviewer saw, so
+        # a version cannot drop out of the count by leaving its review out of
+        # the record (outside audit 2026-12-16).
+        versions = max(versions, len(committed_packet_digests(module, daf)))
+        waived = not waiver_problems(rec.get("roundLimitWaiver")) if "roundLimitWaiver" in rec else False
+        if "roundLimitWaiver" in rec and not waived:
+            incomplete.extend(waiver_problems(rec.get("roundLimitWaiver")))
+        per: Dict[str, int] = {}
+        ledgers: Dict[str, int] = {}
+        for r in reviews:
+            # Every review but the ledger counts, whatever its role label
+            # (second red-team: extra reviewers relabelled as rechecks).
+            if r["role"] != "ledger":
+                per[r["candidateFingerprint"]] = per.get(r["candidateFingerprint"], 0) + 1
+            else:
+                ledgers[r["candidateFingerprint"]] = ledgers.get(r["candidateFingerprint"], 0) + 1
+        for fp, n in ledgers.items():
+            if n > 2:
+                incomplete.append(f"{n} ledger audits of one version (limit 2)")
+        for fp, n in per.items():
+            if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
+                incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
+                                  "reviewers are not replaced until two come back clean, the page is held for the owner")
+        clean = [r for r in clean if not legacy_review(module, daf, str(r.get("reviewId")))]
+        models = {model_family(r.get("reviewerModel")) for r in clean}
+        if len(clean) < REQUIRED_CLEAN_REVIEWS:
+            incomplete.append("the clean reviews of the final page must be reviews made under standard 1.2")
+        if "escalation" in rec:
+            if versions <= MAX_CANDIDATES:
+                incomplete.append("an escalation block on a page within the version limit is not allowed")
+            else:
+                incomplete.extend("escalation: " + x for x in escalation_problems(module, daf, rec, candidates))
+        if len(clean) >= REQUIRED_CLEAN_REVIEWS and len(models) < 2:
+            incomplete.append("the clean reviews of the final page must come from at least two different models")
+    if versions > MAX_CANDIDATES and not waived:
+        if versions > ESCALATION_MAX_CANDIDATES:
+            incomplete.append(f"{versions} versions of this page were reviewed (hard cap {ESCALATION_MAX_CANDIDATES} "
                               "with escalation); the page is held for the owner and needs roundLimitWaiver citing the owner's go-ahead")
         else:
             esc_probs = escalation_problems(module, daf, rec, candidates)
             if esc_probs:
-                incomplete.append(f"{len(candidates)} versions of this page were reviewed (limit {MAX_CANDIDATES}); "
+                incomplete.append(f"{versions} versions of this page were reviewed (limit {MAX_CANDIDATES}); "
                                   "versions past the limit need a valid blind escalation adjudication: " + "; ".join(esc_probs))
     if len(clean) < REQUIRED_CLEAN_REVIEWS:
         incomplete.append(f"{len(clean)} of {REQUIRED_CLEAN_REVIEWS} required clean, valid reviews of the final candidate")
@@ -1206,6 +1876,12 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             return "STALE", [f"layers changed since measurement: {', '.join(changed)}"]
         # The page is the measured one, so the evidence can be bound to it.
         packet = build_packet(module, daf)
+        if is_v12(rec):
+            for r in reviews:
+                kp = evidence_dir(module, daf) / f"{r['reviewId']}.key.json"
+                if r.get("candidateFingerprint") != rec["candidateFingerprint"] and kp.exists() \
+                        and _load(str(kp)).get("cleanPacketDigest") == digest(packet):
+                    return "INVALID", [f"{r['reviewId']}: a review of the final page is labelled as another version"]
         for r in reviews:
             if r.get("candidateFingerprint") != rec["candidateFingerprint"] or "key" not in r["evidence"]:
                 continue
@@ -1245,8 +1921,16 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
     return "MEASURED", []
 
 
+REAL_ERROR_BENCHMARK = REPO / "docs" / "reports" / "data" / "real-error-benchmark" / "summary.json"
+
+
 def measured_numbers(rec: Dict[str, Any], pooled: Tuple[int, int] | None = None) -> Dict[str, Any]:
-    """The numbers a certificate publishes instead of the word 'perfect'."""
+    """The numbers a certificate publishes instead of the word 'perfect'.
+
+    Planted-error recall and real-error recall are published separately. No
+    survival probability is published: planted errors are cruder than real
+    ones and reviewers' misses are not independent, so any such figure
+    overstates what the reviews show (outside audit 2026-12-16)."""
     final = [r for r in rec["reviews"] if r.get("candidateFingerprint") == rec["candidateFingerprint"] and r["role"] in ("confirmation", "ledger")]
     planted = sum(r["seeds"]["planted"] for r in rec["reviews"])
     caught = sum(r["seeds"]["caught"] for r in rec["reviews"])
@@ -1254,14 +1938,19 @@ def measured_numbers(rec: Dict[str, Any], pooled: Tuple[int, int] | None = None)
     low = wilson_lower(pk, pn)
     # Only reviews that passed their own planted-error test count here.
     k = sum(1 for r in final if _valid_clean(rec, r))
+    real = None
+    if REAL_ERROR_BENCHMARK.exists():
+        b = json.loads(REAL_ERROR_BENCHMARK.read_text(encoding="utf-8"))
+        real = {x: b.get(x) for x in ("pages", "distinctRealErrors", "perReviewerCaught", "perReviewerChances", "perReviewerRecallLower95", "eitherOfTwoCaught")}
     return {
         "seedsPlanted": planted, "seedsCaught": caught,
         "seedRecall": round(caught / planted, 3) if planted else None,
         "pooledSeedRecall": round(pk / pn, 3) if pn else None,
         "pooledSeedRecallLower95": round(low, 3),
         "cleanReviewsOfFinalCandidate": k,
-        "chancePlantedStyleErrorSurvivesAllCleanReviews": round((1 - low) ** k, 4) if k else None,
-        "note": "Upper bound for errors of the kinds we plant, assuming reviewers miss independently. Real errors can be subtler than planted ones, so the true figure can be higher.",
+        "realErrorBenchmark": real,
+        "note": "Planted-error recall measures reviewers on crude, known errors and is a ceiling. Real-error recall comes from "
+                "the benchmark of real errors found on pages as first written. Neither is a probability that this page is error free.",
     }
 
 
@@ -1273,6 +1962,121 @@ def pooled_seed_counts(module: str) -> Tuple[int, int]:
             k += r["seeds"]["caught"]
             n += r["seeds"]["planted"]
     return k, n
+
+
+WAIVER_AUTH = "ownerApprovedRoundLimitWaiver"
+
+
+def _git(*args: str) -> str:
+    return subprocess.run(["git", *args], cwd=REPO, check=True, capture_output=True, text=True).stdout
+
+
+def history_problems(module: str, base: str) -> List[str]:
+    """Pull-request check that the measured history only grows (outside audit
+    2026-12-16: earlier versions could be left out of the version count).
+
+    Against the base branch: no assurance record disappears; every review and
+    every version a base record lists is still listed (a withdrawn record is
+    kept whole); every committed findings, key and hand-back file is
+    unchanged; no lead ruling or independent ruling already committed is
+    changed; and a new or changed roundLimitWaiver needs the owner's
+    authorization on the pull request's manifest."""
+    probs: List[str] = []
+    root = assurance_dir(module).relative_to(REPO).as_posix()
+    try:
+        base_files = [x for x in _git("ls-tree", "-r", "--name-only", base, "--", root).splitlines() if x]
+    except subprocess.CalledProcessError as e:
+        return [f"cannot read {base}: {e.stderr.strip()}"]
+    for bf in base_files:
+        hp = REPO / bf
+        if not hp.exists():
+            probs.append(f"{bf}: deleted (measured history only grows; withdraw a record instead)")
+            continue
+        name = Path(bf).name
+        old_text = "" if bf.endswith(".gz") else _git("show", f"{base}:{bf}")
+        if "/evidence/" in bf and name not in ("adjudication.json", "independent-rulings.json"):
+            # Every evidence file except the two append-only ruling files is
+            # immutable once committed (red-team 2026-12-17: an escalation
+            # file could be edited after commit).
+            old_bytes = subprocess.run(["git", "show", f"{base}:{bf}"], cwd=REPO, check=True, capture_output=True).stdout
+            if hp.read_bytes() != old_bytes:
+                probs.append(f"{bf}: committed evidence changed")
+            continue
+        if not bf.endswith(".json"):
+            continue
+        old, new = json.loads(old_text), json.loads(hp.read_text(encoding="utf-8"))
+        if name == "adjudication.json":
+            for rid, rows in (old.get("reviews") or {}).items():
+                for fid, ruling in (rows or {}).items():
+                    if ((new.get("reviews") or {}).get(rid) or {}).get(fid) != ruling:
+                        probs.append(f"{bf}: lead ruling {rid}/{fid} changed after it was committed")
+            if old.get("leadModel") and new.get("leadModel") != old.get("leadModel"):
+                probs.append(f"{bf}: leadModel changed")
+        elif name == "independent-rulings.json":
+            have = {json.dumps(a, sort_keys=True) for a in new.get("adjudications") or []}
+            for a in old.get("adjudications") or []:
+                if json.dumps(a, sort_keys=True) not in have:
+                    probs.append(f"{bf}: independent adjudication {a.get('adjudicatorId')} changed or removed")
+        elif "reviews" in old and "/evidence/" not in bf and "/ledgers/" not in bf:
+            if new != old and new.get("standardVersion") != STANDARD_VERSION \
+                    and {k: v for k, v in new.items() if k != "withdrawn"} != {k: v for k, v in old.items() if k != "withdrawn"}:
+                # A record written or rewritten in a pull request is under the
+                # standard in force; only a withdrawal may touch an old one
+                # (red-team 2026-12-17: standardVersion could be lowered).
+                probs.append(f"{bf}: a new or rewritten record must declare standardVersion {STANDARD_VERSION}")
+            if old.get("withdrawn") is not None:
+                # A withdrawn record may be replaced by a new measurement. Its
+                # evidence files stay (checked above), and under 1.2 every
+                # committed key counts as a version.
+                continue
+            new_rids = {r.get("reviewId") for r in new.get("reviews") or []}
+            new_fps = {r.get("candidateFingerprint") for r in new.get("reviews") or []}
+            new_rows = {r.get("reviewId"): r for r in new.get("reviews") or []}
+            for r in old.get("reviews") or []:
+                if r.get("reviewId") not in new_rids:
+                    probs.append(f"{bf}: review {r.get('reviewId')} dropped from the record")
+                    continue
+                for k in ("role", "candidateFingerprint", "agentId", "reviewerModel", "contextId"):
+                    if k in r and new_rows[r.get("reviewId")].get(k) != r.get(k):
+                        # Second red-team 2026-12-17: roles and version labels
+                        # of listed reviews could be rewritten.
+                        probs.append(f"{bf}: {k} of review {r.get('reviewId')} changed after it was committed")
+                if r.get("candidateFingerprint") not in new_fps:
+                    probs.append(f"{bf}: reviewed version {str(r.get('candidateFingerprint'))[:12]} dropped from the record")
+    for hp in sorted(assurance_dir(module).glob("*.json")):
+        rel = hp.relative_to(REPO).as_posix()
+        if rel not in base_files and json.loads(hp.read_text(encoding="utf-8")).get("standardVersion") != STANDARD_VERSION:
+            probs.append(f"{rel}: a new record must declare standardVersion {STANDARD_VERSION}")
+    pins_rel = V11_PINS.relative_to(REPO).as_posix() if V11_PINS.is_relative_to(REPO) else None
+    if pins_rel:
+        try:
+            old_pins = json.loads(_git("show", f"{base}:{pins_rel}")).get(module) or {}
+        except subprocess.CalledProcessError:
+            old_pins = None
+        if old_pins is not None:
+            new_pins = _pins(module)
+            for part in ("records", "evidence"):
+                for k, v in (new_pins.get(part) or {}).items():
+                    if (old_pins.get(part) or {}).get(k) != v:
+                        probs.append(f"{pins_rel}: {part} pin {k} is new or changed; pins may only be removed")
+    manifest = REPO / ".worker-manifest.json"
+    auths = set()
+    if manifest.exists():
+        try:
+            base_manifest = _git("show", f"{base}:.worker-manifest.json")
+        except subprocess.CalledProcessError:
+            base_manifest = None
+        # As in ci-check, a manifest counts only when this pull request wrote
+        # it (fifth red-team 2026-12-17: a merged authorization was reused).
+        if manifest.read_text(encoding="utf-8") != base_manifest:
+            auths = set(json.loads(manifest.read_text(encoding="utf-8")).get("authorizations") or [])
+    for hp in sorted(assurance_dir(module).glob("*.json")):
+        rel = hp.relative_to(REPO).as_posix()
+        new_w = json.loads(hp.read_text(encoding="utf-8")).get("roundLimitWaiver")
+        old_w = json.loads(_git("show", f"{base}:{rel}")).get("roundLimitWaiver") if rel in base_files else None
+        if new_w is not None and new_w != old_w and WAIVER_AUTH not in auths:
+            probs.append(f"{rel}: a new or changed roundLimitWaiver needs the {WAIVER_AUTH} authorization on the manifest")
+    return probs
 
 
 # ---------------------------------------------------------------------- cli
@@ -1317,8 +2121,23 @@ def main() -> int:
     p.add_argument("--strict", action="store_true", help="also fail on any record that is not MEASURED and on any measured-id page with no MEASURED record (STALE always fails)")
     add("status")
     add("list-checked")
+    add("history-check", "--base")
+    add("store-packet", "--daf", "--packet")
     args = ap.parse_args()
 
+    if args.cmd == "store-packet":
+        pk = _load(args.packet)
+        if pk.get("daf") != args.daf:
+            print("packet is for another page", file=sys.stderr)
+            return 1
+        print(store_packet(args.module, args.daf, pk))
+        return 0
+    if args.cmd == "history-check":
+        problems = history_problems(args.module, args.base)
+        for x in problems:
+            print("PROBLEM:", x)
+        print("measured history:", "FAIL" if problems else "only grows")
+        return 1 if problems else 0
     if args.cmd == "list-checked":
         # The app's "checked" label (owner decision 2026-12-11): a topic counts as
         # checked only when the registry computes it CERTIFIED (trusted) AND its
@@ -1359,7 +2178,7 @@ def main() -> int:
             print("PROBLEM:", x)
         return 1 if problems else 0
     elif args.cmd == "score":
-        _dump(score_seeds(_load(args.key), _load(args.findings)), None)
+        _dump(score_seeds(_load(args.key), _load(args.findings), quote_required=STANDARD_VERSION == "1.2"), None)
     elif args.cmd == "fingerprint":
         _dump({"candidateFingerprint": candidate_fingerprint(args.module, args.daf), "layers": layer_fingerprints(args.module, args.daf)}, None)
     elif args.cmd == "ledger-template":
