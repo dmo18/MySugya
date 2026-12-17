@@ -1,0 +1,19 @@
+I filled the ledger at /tmp/rev/mc1-11a-l2/ledger.json and the checker passes.
+
+I recorded no defects. I read the Hebrew lines and Rashi first, then checked every field against them. I found no wrong speaker, direction or number, no unsupported claim, and no content that only 11b shows. Specific points I considered and did not log:
+- The "twice in seven years" reading of the Hebrew "בשבוע" matches the English the app shows. I did not log it.
+- I attributed Rav Kahana's reply in s03 step-03 ("for me too the plain case is a tannaitic dispute") on the strength of "לדידי נמי". This matches the shown English.
+- I attributed the "adorn" reading to Rav Yehuda because Rav Kahana answers him next ("א"ל רב כהנא").
+
+Choices you may want to check:
+- **Previous-amud claims:** s01's prerequisiteKnowledge[1] cites 10b lines 15, 16 and 18, so I added a `continuity` block to s01 (previous amud 10b, lines 14 to 18). The checker requires it for a `p` quote. The block says the claim is background only.
+- **Line 26 verse words:** the words "לזבוח לה' באתי" stand on line 26, outside s02's range. I cited them as segment `yoma-011a-l19` with `src: s` (P11).
+- **dafEndState:** s01 and s02 are COMPLETE. s03 is MID_SENTENCE, because the amud ends on "יכול שאני מרבה אף" with the catchword "בית".
+- **Stale-content sweep:** all 16 categories are set to found=false for each topic, each with a note naming what I looked at.
+
+Summary:
+- Entries filled: 169 (49 in s01, 54 in s02, 66 in s03). METADATA entries carry a note and no quote.
+- Claims quoted: 504.
+- Defects: S1=0, S2=0, S3=0.
+- Checker: PASS.
+- mc1-11a-l2: 169 entries, 504 claims, defects S1=0 S2=0 S3=0, checker PASS

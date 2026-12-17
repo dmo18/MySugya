@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-11a-d2",
+ "daf": "11a",
+ "pageReading": "Lines 1-6: baraita (Temple gates lack mezuza except Nicanor, before which is Lishkat Parhedrin); Gemara: rabbanan or R. Yehuda (gezeira ligzeira) - one decree. 6-10: baraita on 'bishearekha', all gate types obligated. 10-17: Abaye asks Rav Safra about Machoza gates (akra of Kuvei, prison-guard residence), Abaye: danger. 17-26: baraita checking mezuza individual twice per seven years, public twice per jubilee; R. Yehuda: Artavan fined 1000 zuz at Tzippori; R. Elazar: mitzva agents not harmed; fixed danger differs, Samuel proof. 26-51: Rav Kahana taught before Rav Yehuda: storehouses exempt as women ne'otot (bathe); Rav Yehuda objects; Rav Yehuda: ne'otot adorn; Rav Kahana objects; Rav Kahana: tannaitic dispute, standard also disputed; be'emet amru baraita, each amora resolves per own reasoning; Rav Yehuda challenged from baraita on gates obligating barn etc.; cut off at 'af' with catchword bayit.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "R. Elazar relates that a certain Artavan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "וא\"ר יהודה מעשה בארטבין"
+   },
+   "problem": "The Artavan incident is told by Rabbi Yehuda; the principle that agents of a mitzva are not harmed is Rabbi Elazar's. The write-up says R. Elazar relates the incident and (step 4, shortSummary) asks 'didn't Rav Yehuda say' the principle.",
+   "fix": "R. Yehuda relates the Artavan incident; the objection is 'didn't R. Elazar say agents of a mitzva are not harmed'.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "היכא דקביע היזקא"
+   },
+   "problem": "finalRuling states a derived principle as halacha; no ruling is stated in so many words on these lines.",
+   "fix": "Empty (null).",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "היכא דקביע היזקא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "if a defective mezuza was found",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ונטל ממנו אלף"
+   },
+   "problem": "The page says an official took 1000 zuz from the examiner; it does not say a defective mezuza was found or that this was the ground of the fine.",
+   "fix": "risked a 1000-zuz fine from an official, as happened to the examiner in Tzippori.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (exempt/liable reversed)",
+   "quote": "storehouses are liable only in the standard case, with some who obligate the standard case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "שפטורים מן המזוזה בסתם"
+   },
+   "problem": "Rav Kahana reads the baraita as exempting the storehouses in the standard case, with some who obligate in the standard case. The write-up says liable only in the standard case, reversing it (and contradicting the English shown beside l41).",
+   "fix": "storehouses are exempt in the standard case, with some who obligate the standard case.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana's revised reading is itself contradicted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רב כהנא ושהנשים מתקשטות בהן פטורין"
+   },
+   "problem": "The reinterpretation of ne'otot as adorning is not Rav Kahana's: Rav Kahana objects to it ('Rav Kahana said to him ... but wasn't it taught'). Step 2 attributes the revised reading to Rav Kahana and a speaker 'Gemara'; shortSummary says 'Rav Kahana reinterprets ne'otot as adorning'; reasoningPattern.notes says Rav Kahana proposes each new reading and Rav Yehuda refutes.",
+   "fix": "Rav Yehuda proposes the adorning reading; Rav Kahana challenges it from the baraita on a barn where women adorn themselves.",
+   "doubt": true,
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation named",
+   "quote": "the resolution continues on 11b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "יכול שאני מרבה אף"
+   },
+   "problem": "The page cuts off mid-sentence; saying that a resolution exists and comes on 11b (summary: 'a difficulty resolved only on 11b'; resolution: 'ends before stating its resolution') says what the continuation is, which only the next amud shows. Step 6 also says it cuts off 'mid-word', but it is mid-sentence.",
+   "fix": "The daf cuts off mid-sentence and the sentence continues on 11b.",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches all Temple gates",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כל השערים שהיו שם"
+   },
+   "problem": "The text is a baraita (lines 3 'baraita' in the shown English; the summary and other fields call it a baraita), not a Mishnah.",
+   "fix": "A baraita teaches all Temple gates lacked a mezuza except Nicanor Gate.",
+   "doubt": true,
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "because caretakers resided in its chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שלפנים ממנו לשכת"
+   },
+   "problem": "The page gives only that inside the Nicanor Gate is the Parhedrin chamber; it never says caretakers (gabba'im) lived in chambers there.",
+   "fix": "because the Parhedrin chamber lay just inside it.",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "not three separate ones layered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "היא גופה גזירה ואנן ניקום"
+   },
+   "problem": "The page has two levels: the chamber decree itself and a decree to guard it (gezeira ligzeira). The write-up says three decrees stacked (shortSummary, coreMove, takeaway, reasoningPattern, memoryAnchor, quiz).",
+   "fix": "two decrees (the chamber's and the gate's) treated as a single decree",
+   "doubt": true,
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "storehouses' - of wine, of oil, and of grain, and no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שהוא של רבים אין להטריח עליו"
+   },
+   "problem": "The English of entries 14 and 22 is exchanged: 14 (Hebrew about public matters not being burdened) carries the storehouses English and 22 (storehouses of wine, oil, grain) carries the burden English.",
+   "fix": "Swap the two English lines.",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "pretexts are ever ready. 'how can I go' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "המושל מזומנות תמיד"
+   },
+   "problem": "English of entries 20 and 25 exchanged: 20 (the ruler's pretexts are ever ready; 'how can I go') shows 'disgrace, where they stand there naked' and 25 shows the pretexts line.",
+   "fix": "Swap the two English lines.",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "all obligated. 'and in which the women make use' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דכולי עלמא פטור"
+   },
+   "problem": "Rashi says the plain case is exempt according to everyone; the English says all obligated.",
+   "fix": "the plain case all exempt.",
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against print; Sefaria English accuracy (owner layer)"
+ ]
+}

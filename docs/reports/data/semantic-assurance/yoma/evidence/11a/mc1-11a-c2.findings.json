@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-11a-c2",
+ "daf": "11a",
+ "pageReading": "Lines 1-6: baraita, only Nicanor Gate had a mezuza; Gemara asks if it is the Rabbis not R. Yehuda (decree on a decree); answer: all one decree. 6-9: baraita on 'your gates'. 10-17: Abaye and Rav Safra on the gates of Machoza, akra of Kuvei, synagogue with attendant's dwelling; Abaye: because of danger, baraita on checking mezuzot. 19-26: R. Yehuda's report of the examiner in Tzippori, 1000 zuz; R. Elazar: agents of a mitzva are not harmed; fixed harm differs, Samuel verse. 26-35: Rav Kahana before Rav Yehuda: storehouses exempt as women ne'otot (bathe); Rav Yehuda objects from baraita on cattle barn; adorn reading; Rav Kahana objects. 36-40: Rav Kahana: for me too plain is a tannaitic dispute, baraita on 'your house'; each amora reads it by his own view (41-48), public and private bathhouse. 48-51: baraita on 'your gates' against Rav Yehuda, cut off at 'yakhol she'ani merabeh af' with catchword 'bayit'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.shortSummary",
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Elazar's report",
+   "problem": "The report of the examiner in Tzippori is stated by Rabbi Yehuda (line 19), not R. Elazar. R. Elazar is the one quoted for the rule that agents of a mitzva are not harmed (line 22).",
+   "fix": "Rabbi Yehuda's report",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "וא\"ר יהודה מעשה בארטבין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.oneLine",
+    "sugyot[1].authored.display.hint",
+    "sugyot[1].authored.learning.coreMove",
+    "sugyot[1].authored.learning.resolution",
+    "sugyot[1].authored.learning.takeaway.text",
+    "sugyot[1].authored.learning.memoryAnchor",
+    "sugyot[1].authored.argumentFlow[3].label",
+    "sugyot[1].authored.visualizableElements[1].item",
+    "sugyot[1].authored.visualizableElements[2].item",
+    "sugyot[1].authored.quizSeeds[1].question",
+    "sugyot[1].authored.prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda's rule",
+   "problem": "The rule that agents of a mitzva are not harmed is stated by R. Elazar (line 22), not Rabbi Yehuda. The name is swapped through the whole topic.",
+   "fix": "R. Elazar's rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.shortSummary",
+    "sugyot[1].authored.argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "did not Rabbi Yehuda say",
+   "problem": "The Gemara's objection cites R. Elazar, not Rabbi Yehuda.",
+   "fix": "did not R. Elazar say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "והאמר ר' אלעזר שלוחי מצוה אין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "which are obligated from mezuza",
+   "problem": "The baraita on 'your house' excludes these structures and says they are exempt, not obligated.",
+   "fix": "which are exempt from mezuza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שפטורין מן המזוזה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "a Mishnah teaches that a cattle barn is exempt",
+   "problem": "The source is a baraita (והתניא), as the topic's own summary says, not a Mishnah.",
+   "fix": "a baraita teaches that a cattle barn is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והתניא רפת בקר פטורה מן המזוזה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "Step 5 gives the amoraim's readings and the Gemara's question and answer about the bathhouse (lines 44-45); the speaker is the Gemara (with Rav Kahana and Rav Yehuda), not a baraita.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אי הכי היינו מרחץ"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No ruling is stated on the lines; the field restates the takeaway as a halacha. The Gemara's answer is a reading of the baraita, not a ruling.",
+   "fix": "empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כולה חדא גזירה היא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or Rashi mentions the Rambam; added outside material.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כולה חדא גזירה היא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "the women adorn themselves' - there, with perfumes,",
+   "problem": "Helper English of entries 11 and 27 is exchanged: 11 (Hebrew: 'is checked, lest it rotted or was stolen') shows the English about women adorning with perfumes, and 27 shows the English about being checked.",
+   "fix": "11: \"'is checked' - whether it rotted or was stolen.\" 27: \"'the women adorn themselves' - there, with perfumes,\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "נבדקת. שמא נרקבה או נגנבה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "where they adorn themselves, all obligate; and Rav Yehuda",
+   "problem": "Helper English of entries 21 and 35 is exchanged: 21 (Hebrew: to anoint David at God's word) shows the English about adorning and Rav Yehuda, and 35 shows the English about anointing David.",
+   "fix": "exchange the two English lines",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "למשוח את דוד ע\"פ הדיבור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reversed",
+   "quote": "all [agree it is] obligated",
+   "problem": "Hebrew says all agree the plain case is exempt (פטור).",
+   "fix": "all [agree it is] exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דכולי עלמא פטור"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English wording ('Rabbi Yehuda' for Rav Yehuda at l26) is owner-only and not reported",
+  "s02 lineRange ends line 25 while the verse words end on line 26 (P11, S3, not filed)"
+ ]
+}
