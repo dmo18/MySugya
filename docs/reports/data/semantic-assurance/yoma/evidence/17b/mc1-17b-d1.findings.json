@@ -1,0 +1,320 @@
+{
+ "reviewId": "mc1-17b-d1",
+ "daf": "17b",
+ "pageReading": "17b lines 1-8 (s01): continuation from 17a. Gemara: if the Chamber of the Lambs was in the southwest, Rav Huna son of Rav Yehoshua's answer to the showbread-against-showbread contradiction (one counts right, one left) works; if northwest, what answer is there for the showbread (l1-5)? Conclude it was southwest; so concluded (l5-6). Objection: the Master said all turns must be only to the right toward the east (l6-7). Answer: that applies to service; here it is mere counting (l7-8). Lines 8-24 (s02): Mishnah quote, the High Priest offers a portion first and takes a portion first (l9-10). Baraita (תנו רבנן, l10-15): offering first = he says 'this olah I offer, this mincha I offer'; taking first = 'this chatat I eat, this asham I eat', and he takes one loaf of the two (Shavuot) loaves and four or five of the showbread. Rabbi says always five, from Lev 24:9 'to Aaron and his sons': half to Aaron, half to his sons (l15-17). Gemara (l17-22): the baraita is self-contradictory: one of two loaves = Rabbi who says he takes half; middle four or five = the Rabbis who say he does not take half; end = Rabbi. First and last Rabbi, middle Rabbis? Abaye (l23-24): first and middle are the Rabbis, and the Rabbis concede regarding a piece, since it is not proper to give the High Priest a broken piece. Line 25 catchword ומאי; when four and when five is left for 18a. Rashi: 1-16 explain the tanna of Tamid writing by appearance and the left-hand order of chambers (lambs SW, seals NW, hearth NE, showbread SE); 17-18 'further on 58b', two loaves of Atzeret; 19-25 four or five each Shabbat, explained later, verse about showbread, two loaves not divided; 26-32 Rabbis do not take half, if half he would not take less than five; Abaye: Rabbis concede no broken piece; 33 catchword.",
+ "findings": [
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "disagrees that it was more toward the southwest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מודי הוא דלצד מערבית דרומית הואי טפי"
+   },
+   "problem": "מודי means he concedes/agrees. Rashi says the tanna of Tamid agrees the chamber was more toward the southwest and only phrased it by appearance; the English reverses this to 'disagrees'.",
+   "fix": "concedes that it was more toward the southwest, but",
+   "id": "F1"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its own line (P7, exchanged lines)",
+   "quote": "east; the chamber of the showbread in the south-",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "בדרומית מערבית לשכת החותמות"
+   },
+   "problem": "The English of Rashi 8 and Rashi 11 are exchanged. Rashi 8 says 'in the southwest; the chamber of the seals'; Rashi 11 (מזרחית לשכת לחם הפנים במזרחית) says 'east; the chamber of the showbread in the south-'. As shown, the chamber of the seals is put in the southwest of line 11 and the showbread chamber in line 8, scrambling the order of chambers.",
+   "fix": "rashi[8].en: 'in the southwest, the chamber of the seals'; rashi[11].en: 'east; the chamber of the showbread in the south-'",
+   "id": "F2"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its own line (P7, exchanged lines)",
+   "quote": "the loaf of the two-loaves offering, which he takes whole,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כי מני דרך שמאל הוה לשכת"
+   },
+   "problem": "The English of Rashi 15 and Rashi 30 are exchanged. Rashi 15 is about counting by way of the left (chamber of the showbread); Rashi 30 (חלה דשתי לחם דשקיל לה כולה) is about the loaf of the two loaves taken whole. Each line shows the other's translation, under unrelated Gemara.",
+   "fix": "rashi[15].en: 'chamber? For when he counts by way of the left, the chamber'; rashi[30].en: 'the loaf of the two-loaves offering, which he takes whole,'",
+   "id": "F3"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+   "quote": "he would take less than five, which he does not take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "פלגא בציר מחמש לא שקיל"
+   },
+   "problem": "Rashi says that if he took half he would not take less than five (half of the ten distributed loaves is five). The English says he would take less than five, reversing the logic.",
+   "fix": "a half, he would not take less than five. 'The first clause",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא הוא"
+   },
+   "problem": "The page gives only the Gemara's distinction; nothing on the page says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא הוא"
+   },
+   "problem": "Nothing on the page speaks of later practice; added claim about history.",
+   "fix": "Delete the sentence.",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different things 'turning right' could mean",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא הוא"
+   },
+   "problem": "The Gemara distinguishes two categories (service versus mere reckoning), and the field itself then lists only two. 'Three' is wrong.",
+   "fix": "two different things 'turning right' could mean",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Chamber of the Lambs = SW corner. 'All turns right' applies to service movement only.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שמע מינה במערבית דרומית הואי"
+   },
+   "problem": "The topic is analytical (locating a chamber and resolving a contradiction between texts); a location conclusion is not a halachic bottom line and is not named as a source's ruling. Under P3 the field should be empty.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true,
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three Shavuot loaves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ונוטל חלה משתי חלות"
+   },
+   "problem": "The Shavuot offering is two loaves (שתי חלות), and the High Priest takes one of the two. The topic repeatedly says three loaves (also 'One of three Shavuot loaves', 'the three Shavuot loaves', 'The three loaves offered on the festival of Shavuot').",
+   "fix": "Replace 'three' with 'two' in every listed field.",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda HaNasi / Rabbanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שכהן גדול מקריב חלק בראש ונוטל חלק"
+   },
+   "problem": "Step 1 (its label says 'Mishna') rests on the Mishnah quoted on line 9 and the anonymous baraita (תנו רבנן) on lines 10 to 13. Rabbi and the Rabbis do not dispute here; their dispute is only about the loaves.",
+   "fix": "Mishna (expounded by a baraita)",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     14
+    ],
+    "quote": "תנו רבנן כיצד מקריב חלק בראש"
+   },
+   "problem": "'Four or five of the shewbread' is in the baraita introduced by תנו רבנן (lines 10 to 15), not in the Mishnah.",
+   "fix": "Baraita",
+   "id": "F11"
+  },
+  {
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[3].sourceRefs[0]"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line / segment",
+   "quote": "Shavuot loaves in distribution",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הא גופה קשיא אמרת"
+   },
+   "problem": "Step 4 describes the Gemara's question (is the first and last clause Rabbi and the middle the Rabbis?), which is on lines 17 to 22 in segment yoma-017b-l17. The link points to yoma-017b-l23, line 23, which is Abaye's answer.",
+   "fix": "lineId yoma-017b-l17, vilnaLine 17",
+   "doubt": true,
+   "id": "F12"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S2",
+   "rule": "S2 reversed term (communal/individual)",
+   "quote": "The Shavuot individual loaves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "משתי חלות. של עצרת:"
+   },
+   "problem": "The two loaves of Shavuot (Atzeret) on the page are the communal two-loaves offering, not individual loaves; 'individual' misdescribes them.",
+   "fix": "The two communal Shavuot loaves (shtei halechem)",
+   "doubt": true,
+   "id": "F13"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Disputed: Rabbi Yehuda HaNasi says the KG always takes five Shewbread loaves",
+   "problem": "The resolution says the dispute remains; under P3 finalRuling should be empty. It does present both sides, so nothing is presented as decided.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true,
+   "id": "F14"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "How are the three Shavuot loaves handled?",
+   "problem": "argumentFlow has no step for Abaye's answer (lines 23 and 24), the resolution of the topic, though it is in the other fields.",
+   "fix": "Add a step: Abaye: first and middle clauses are the Rabbis, who concede a piece is not given to the High Priest.",
+   "id": "F15"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].topicTags"
+   ],
+   "severity": "S3",
+   "rule": "P4 tag fits loosely",
+   "quote": "r-yehuda",
+   "problem": "The sage on the page is Rabbi (Yehuda HaNasi); 'r-yehuda' reads as Rabbi Yehuda (bar Ilai), a different tanna.",
+   "fix": "rabbi-yehuda-hanasi",
+   "id": "F16"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 62,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Segment English (Sefaria) read against Hebrew; no error found but it is the owner layer.",
+  "Rashi 22 English adds 'itself' after 'it is written regarding the showbread'; harmless, not filed.",
+  "Step sourceRefs on shared lines (for example sugyot[1].argumentFlow[1] at line 12 for words on line 14) are within their segment, P2 S3, not filed."
+ ]
+}

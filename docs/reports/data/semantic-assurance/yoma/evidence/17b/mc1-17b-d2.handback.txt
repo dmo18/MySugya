@@ -1,0 +1,6 @@
+Review mc1-17b-d2 on Yoma 17b is done. The findings file is /tmp/rev/mc1-17b-d2/findings.json and reviewer_selfcheck.py passes.
+Rashi helper English has three errors: Rashi 2 says "disagrees" where the Hebrew has מודי (agrees), and the English of Rashi 11 and 20 and of Rashi 29 and 32 is exchanged between each pair. Rashi 27 garbles the argument about taking a half (S2, doubtful).
+The write-up has invented claims in sugyot[1]: the "doubt is always treated stringently" sentence in display.whats and "The Rambam rules in accordance with this view" in the takeaway. Quiz seed 1 calls the baraita's inconsistency "the Mishnah's own wording". Sugyot[0] says "three different things" where only two are listed (S2, doubtful).
+Step 4 of sugyot[1] has a doubtful S2 speaker error (Baraita, where the Gemara asks) and a doubtful S2 source link to l23 instead of l17. Two S3s are logged: the bottom line on sugyot[0] and the Mishnah credit on step 1 of sugyot[1].
+Unchecked: Sefaria English accuracy, which is the owner layer. The line ranges, the other Rashi links and the other Rashi English lines were checked and are clean.
+mc1-17b-d2: S1=3 S2=7 S3=2

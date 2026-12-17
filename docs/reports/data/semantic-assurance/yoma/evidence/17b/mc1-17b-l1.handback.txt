@@ -1,0 +1,6 @@
+Ledger audit of Yoma 17b is done. All 99 entries (45 in s01, 54 in s02) are filled in /tmp/rev/mc1-17b-l1/ledger.json, with 231 quoted claims. Metadata entries carry a specific note instead of a quote.
+I recorded no defects (S1=0, S2=0, S3=0). Every authored field matched the Hebrew or Rashi on its topic's lines.
+Both topics have dafEndState COMPLETE, since line 25 is only the catchword ומאי. All 16 staleContentSweep categories per topic are found=false, each with a specific note. No field imports a next-amud conclusion. s01 has a continuity declaration for 17a line 5, which the checker required for its one previous-amud prerequisite quote.
+Owner-layer observations: I saw no problem in the Sefaria English shown, the Hebrew layout or the Rashi helper English.
+Checker result: ledger-check --daf 17b PASS.
+mc1-17b-l1: entries=99 claims=231 defects S1=0 S2=0 S3=0

@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-17b-c2",
+ "daf": "17b",
+ "pageReading": "Lines 1-8: continuing 17a, the Gemara says: granted if the Chamber of the Lambs was southwest, that answers shewbread (mishna) against shewbread (mishna); if northwest, what is the answer; so conclude southwest. Lines 6-8: the Gemara objects from the Master (all turns only right, to the east); answered: that is in the service, here only a reckoning. Lines 9-25: Mishnah quoted (High Priest sacrifices first and takes first); baraita (10-16): he says this burnt-offering/meal-offering I sacrifice, this sin-offering/guilt-offering I eat, takes one loaf of two loaves, four or five of shewbread; Rabbi says always five, verse half to Aaron half to his sons. Gemara 17-22: the baraita is itself difficult: first clause is Rabbi (half), middle is the Rabbis, last Rabbi. Abaye 23-24: first and middle are the Rabbis, who concede about a piece, not proper to give the High Priest. Line 25 catchword 'ומאי'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three sources on the shewbread chamber",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "היינו דמתרץ לחם הפנים אלחם הפנים"
+   },
+   "problem": "The Hebrew sets one shewbread source against another shewbread source (two mishnayot); there is no third source. The summary says two.",
+   "fix": "between the two sources on the shewbread chamber"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הני מילי בעבודה אבל הכא חושבנא בעלמא הוא"
+   },
+   "problem": "finalRuling is filled on an analytical topic about a Temple chamber layout and a reckoning; no source states a halachic ruling in so many words.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "הא גופה קשיא אמרת"
+   },
+   "problem": "The question that the baraita is itself difficult is the Gemara's (line 17); Abaye speaks only at line 23.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah (quoted by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר אביי רישא ומציעתא רבנן"
+   },
+   "problem": "The step is Abaye's answer (line 23); it is not the Mishnah.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ומודו רבנן בפרוסה"
+   },
+   "problem": "Nothing on this amud or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "שנאמר והיתה לאהרן ולבניו מחצה לאהרן ומחצה לבניו"
+   },
+   "problem": "Rabbi derives half to Aaron and half to his sons from the verse (שנאמר), not from the Mishnah.",
+   "fix": "deriving half to Aaron and half to his sons from the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "disagrees that it was more toward the southwest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מודי הוא דלצד מערבית דרומית הואי"
+   },
+   "problem": "מודי הוא means he concedes/agrees that it was more toward the southwest, not that he disagrees.",
+   "fix": "concedes that it was more toward the southwest"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "five. 'And it shall be for Aaron and his sons' - regarding the showbread",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לפי מראית עינו שנה משנתו"
+   },
+   "problem": "English belongs to Rashi 21 (the verse comment); this Hebrew says he phrased his mishna according to how it appeared to his eye.",
+   "fix": "he phrased his mishna according to how it appeared to his eye, and to one coming from the south it appears to be in the north"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he phrased his mishna according to how it appeared to his eye: 'and to one coming from the south it appears [to be] in the north';",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "והיתה לאהרן ולבניו. בלחם"
+   },
+   "problem": "English belongs to Rashi 3; this Hebrew is the start of the comment on the verse 'and it shall be for Aaron and his sons' regarding the showbread.",
+   "fix": "five. 'And it shall be for Aaron and his sons' - regarding the showbread"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to break it and give a broken piece to the High Priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "הפנים כי מני דרך שמאל הוה לשכת"
+   },
+   "problem": "English belongs to Rashi 32; this Hebrew says that when counting by way of the left the chamber of the showbread would be... (chamber location).",
+   "fix": "the showbread, for when he counts by way of the left, the chamber"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "chamber? For when he counts by way of the left, the chamber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "למיפרסיה ולמיתב פרוסה לכ\"ג"
+   },
+   "problem": "English belongs to Rashi 15; this Hebrew says to break it and give a piece to the High Priest.",
+   "fix": "to break it and give a broken piece to the High Priest."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 60,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond comparison with write-up (owner layer)"
+ ]
+}
