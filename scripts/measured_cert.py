@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import gzip
 import hashlib
 import json
 import math
@@ -1186,6 +1187,7 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
             problems.append(f"{rid}: seed key belongs to another page")
         if v12:
             problems.extend(f"{rid}: {x}" for x in key_problems(key))
+            problems.extend(f"{rid}: {x}" for x in recompute_key_problems(module, daf, key))
         score = score_seeds(key, findings)
         out["seeds"] = {"planted": score["planted"], "caught": score["caught"]}
         out["evidence"]["key"] = file_sha256(kpath)
@@ -1214,13 +1216,55 @@ def key_problems(key: Dict[str, Any]) -> List[str]:
     seeds = key.get("seeds") or []
     if len(seeds) > MAX_SEEDS_PER_KEY:
         probs.append(f"{len(seeds)} planted errors in one packet (at most {MAX_SEEDS_PER_KEY})")
-    voids = [x for x in seeds if x.get("void")]
-    if len(voids) > MAX_VOID_SEEDS:
-        probs.append(f"{len(voids)} planted errors voided (at most {MAX_VOID_SEEDS})")
-    for x in voids:
-        if len(str(x.get("voidReason") or "").strip()) < 20:
-            probs.append(f"voided planted error {x.get('id')} needs voidReason of at least 20 characters")
+    if any(x.get("void") for x in seeds):
+        # Third red-team 2026-12-17: voids decided after the review lowered
+        # the bar. Under 1.2 a plant that is not a real error is re-rolled
+        # (another --rng) before the packet goes out, never voided after.
+        probs.append("planted errors may not be voided under standard 1.2; re-roll the packet instead")
     return probs
+
+
+def packet_path(module: str, daf: str, packet_digest: str) -> Path:
+    return evidence_dir(module, daf) / f"packet-{packet_digest[:16]}.json.gz"
+
+
+def store_packet(module: str, daf: str, packet: Dict[str, Any]) -> Path:
+    """Keep the clean packet of a reviewed version beside its evidence, so its
+    seed key can be recomputed and the version is on record (third red-team
+    2026-12-17: a key's planted errors and packet digest were trusted as
+    typed). Key order is kept: seeding walks the packet in order, so the
+    stored packet must be the exact file the key was planted from."""
+    path = packet_path(module, daf, digest(packet))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(gzip.compress(json.dumps(packet, ensure_ascii=False).encode("utf-8"), 9, mtime=0))
+    return path
+
+
+def load_stored_packet(module: str, daf: str, packet_digest: str) -> Dict[str, Any] | None:
+    path = packet_path(module, daf, packet_digest)
+    if not path.exists():
+        return None
+    return json.loads(gzip.decompress(path.read_bytes()).decode("utf-8"))
+
+
+def recompute_key_problems(module: str, daf: str, key: Dict[str, Any]) -> List[str]:
+    """1.2: the key must be exactly what seed_packet makes from the stored
+    clean packet with the key's own rng seed."""
+    dg = str(key.get("cleanPacketDigest") or "")
+    packet = load_stored_packet(module, daf, dg)
+    if packet is None:
+        return [f"the clean packet {dg[:16]} this key was planted in is not stored in the evidence"]
+    if digest(packet) != dg:
+        return [f"stored packet {dg[:16]} does not match its digest"]
+    if packet.get("daf") != daf or packet.get("module") != module:
+        return [f"stored packet {dg[:16]} belongs to another page"]
+    try:
+        _, again = seed_packet(packet, int(key.get("rngSeed")))
+    except (TypeError, ValueError):
+        return ["seed key has no usable rngSeed"]
+    if digest(again) != digest(key):
+        return ["seed key is not what seed_packet makes from its packet and rng seed"]
+    return []
 
 
 def _handback(ev: Path, rid: str, out: Dict[str, Any], problems: List[str]) -> None:
@@ -1489,8 +1533,19 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
     pinned = pinned_evidence(module, daf)
     ind_ids = {oid for oid, _ in others if oid != esc_id}
     allowed = {"adjudication.json", "independent-rulings.json"}
-    for rid in listed:
+    for r in rec["reviews"]:
+        rid = r.get("reviewId")
+        if r.get("role") == "ledger":
+            # A ledger entry's findings would never be read (third red-team
+            # 2026-12-17: a reviewer listed as "ledger" hid a confirmed S1).
+            allowed.add(f"{rid}.handback.txt")
+            continue
         allowed |= {f"{rid}.findings.json", f"{rid}.key.json", f"{rid}.handback.txt"}
+        kp = ev / f"{rid}.key.json"
+        if kp.exists() and kp.name not in pinned:
+            dg = str(json.loads(kp.read_text(encoding="utf-8")).get("cleanPacketDigest") or "")
+            if dg:
+                allowed.add(packet_path(module, daf, dg).name)
     for oid in ind_ids:
         allowed.add(f"{oid}.handback.txt")
     if esc_id:
@@ -1620,11 +1675,17 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         if "roundLimitWaiver" in rec and not waived:
             incomplete.extend(waiver_problems(rec.get("roundLimitWaiver")))
         per: Dict[str, int] = {}
+        ledgers: Dict[str, int] = {}
         for r in reviews:
             # Every review but the ledger counts, whatever its role label
             # (second red-team: extra reviewers relabelled as rechecks).
             if r["role"] != "ledger":
                 per[r["candidateFingerprint"]] = per.get(r["candidateFingerprint"], 0) + 1
+            else:
+                ledgers[r["candidateFingerprint"]] = ledgers.get(r["candidateFingerprint"], 0) + 1
+        for fp, n in ledgers.items():
+            if n > 2:
+                incomplete.append(f"{n} ledger audits of one version (limit 2)")
         for fp, n in per.items():
             if n > MAX_CONFIRMATIONS_PER_CANDIDATE:
                 incomplete.append(f"{n} reviews of one version (limit {MAX_CONFIRMATIONS_PER_CANDIDATE}); "
@@ -1661,6 +1722,12 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
             return "STALE", [f"layers changed since measurement: {', '.join(changed)}"]
         # The page is the measured one, so the evidence can be bound to it.
         packet = build_packet(module, daf)
+        if is_v12(rec):
+            for r in reviews:
+                kp = evidence_dir(module, daf) / f"{r['reviewId']}.key.json"
+                if r.get("candidateFingerprint") != rec["candidateFingerprint"] and kp.exists() \
+                        and _load(str(kp)).get("cleanPacketDigest") == digest(packet):
+                    return "INVALID", [f"{r['reviewId']}: a review of the final page is labelled as another version"]
         for r in reviews:
             if r.get("candidateFingerprint") != rec["candidateFingerprint"] or "key" not in r["evidence"]:
                 continue
@@ -1893,8 +1960,16 @@ def main() -> int:
     add("status")
     add("list-checked")
     add("history-check", "--base")
+    add("store-packet", "--daf", "--packet")
     args = ap.parse_args()
 
+    if args.cmd == "store-packet":
+        pk = _load(args.packet)
+        if pk.get("daf") != args.daf:
+            print("packet is for another page", file=sys.stderr)
+            return 1
+        print(store_packet(args.module, args.daf, pk))
+        return 0
     if args.cmd == "history-check":
         problems = history_problems(args.module, args.base)
         for x in problems:

@@ -10,7 +10,7 @@ day: a real-error benchmark on Yoma 11a to 15b.
 
 Standard version after this change: 1.2 (`docs/certification-standard.md`,
 section "Standard 1.2"). Code: `scripts/measured_cert.py`. Tests:
-`scripts/test_measured_cert.py` (301 checks).
+`scripts/test_measured_cert.py` (304 checks).
 
 ## Point by point
 
@@ -98,6 +98,19 @@ request with tests (`test_v12_redteam`, `test_history_check`; 301 checks):
 | H7 | A quote of the field's unchanged remainder let a real error pass as a plant | Every quoted piece must be planted text within 60 characters of the change (169 of the 180 real planted catches on 11a to 15b meet this; the other 11 go to the independent adjudicator) |
 | H8 | An escalation could rule on a made-up finding | It must rule on exactly the open S1/S2 findings of its version |
 | H9 | history-check let a committed review's role or version label be rewritten | Role, version label, agent id and model of a committed review are frozen |
+
+## Third blind red-team
+
+A third fresh agent found four more, all closed with tests (304 checks):
+
+| # | Loophole | Fix |
+|---|---|---|
+| J1 | A reviewer listed as a "ledger" audit had its findings ignored | Ledger entries may have no findings or key; at most two per version |
+| J2 | A hand-made key could list four plants twice and count as eight | The clean packet of every version is stored and each key must be exactly what `seed_packet` makes from it; all 20 keys of 11a to 15b recompute |
+| J3 | Reviews of the final page could be labelled with an invented earlier version | On the live page a key built from the final page cannot carry another label; a forged earlier version would now have to be stored as a full packet in the permanent history (recorded as a limit) |
+| J4 | Voiding two missed plants after the review lowered the bar | No voids under 1.2; a bad plant is re-rolled before the packet goes out |
+
+Each round found fewer and narrower loopholes: ten, nine, four.
 
 ## What is still not proven
 

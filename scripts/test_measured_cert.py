@@ -485,6 +485,7 @@ def evidence_v12(root: Path, rulings: dict | None = None, models: tuple = ("opus
         shutil.rmtree(ev)
     ev.mkdir(parents=True)
     adj: dict = {"leadModel": "opus", "reviews": {}}
+    mc.store_packet("demo", "2a", packet())
     for rid, rng in (("mc1-2a-c1", 2), ("mc1-2a-c2", 3)):
         _, key = mc.seed_packet(packet(), rng)
         fs = [{"id": f"F{i}", "severity": "S1", "paths": [seed["paths"][0]], "problem": "planted",
@@ -711,8 +712,10 @@ def test_v12_redteam() -> None:
             # G3: escalation under 1.2 needs a real session, takes models from
             # the reviews, and rules on exactly the open findings of its version
             meta = evidence_v12(root)
-            _, k_old = mc.seed_packet(packet(), 5)
-            k_old["cleanPacketDigest"] = "f" * 64
+            old_packet = packet()
+            old_packet["writeup"]["summary"] = "an earlier summary"
+            mc.store_packet("demo", "2a", old_packet)
+            _, k_old = mc.seed_packet(old_packet, 5)
             mc._dump(k_old, str(ev / "mc1-2a-d1.key.json"))
             mc._dump({"reviewId": "mc1-2a-d1", "pageReading": "x", "findings": [
                 {"id": "R2", "severity": "S2", "paths": ["sugyot[0].display.title"], "problem": "Title wrong", "quote": "Rav Nachman"}]},
@@ -768,7 +771,7 @@ def test_v12_redteam() -> None:
             key["seeds"][0].pop("void")
             key["seeds"][1].pop("voidReason")
             mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
-            check(any("voidReason" in x for x in mc.build_record("demo", "2a", meta)[1]), "a voided plant needs a reason")
+            check(any("voided" in x for x in mc.build_record("demo", "2a", meta)[1]), "no plant may be voided under 1.2")
             meta = evidence_v12(root)
             key = mc._load(str(ev / "mc1-2a-c1.key.json"))
             key.pop("cleanPacketDigest", None)
@@ -780,6 +783,25 @@ def test_v12_redteam() -> None:
             m["reviews"][1]["role"] = "blind-recheck"
             check(st(mc.build_record("demo", "2a", m)[0])[0] != "MEASURED", "relabelling a review's role does not escape the per-version cap")
             mc.MAX_CONFIRMATIONS_PER_CANDIDATE = 4
+            # third red-team, 2026-12-17
+            meta = evidence_v12(root)
+            m = copy.deepcopy(meta)
+            m["reviews"].append({"reviewId": "mc1-2a-c3", "agentId": "a" + "9" * 16, "reviewerModel": "haiku", "role": "ledger"})
+            mc._dump({"reviewId": "mc1-2a-c3", "findings": [{"id": "R1", "severity": "S1", "paths": ["summary"]}]}, str(ev / "mc1-2a-c3.findings.json"))
+            (ev / "mc1-2a-c3.handback.txt").write_text(f"mc1-2a-c3: {HANDBACK} third", encoding="utf-8")
+            check(st(mc.build_record("demo", "2a", m)[0])[0] == "INVALID", "a reviewer listed as a ledger audit cannot hide its findings")
+            (ev / "mc1-2a-c3.findings.json").unlink()
+            (ev / "mc1-2a-c3.handback.txt").unlink()
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key["seeds"] = key["seeds"][:4] + key["seeds"][:4]
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("seed_packet" in x for x in mc.build_record("demo", "2a", meta)[1]), "a hand-made key (plants listed twice) is refused")
+            meta = evidence_v12(root)
+            key = mc._load(str(ev / "mc1-2a-c1.key.json"))
+            key["cleanPacketDigest"] = "0" * 63 + "1"
+            mc._dump(key, str(ev / "mc1-2a-c1.key.json"))
+            check(any("not stored" in x for x in mc.build_record("demo", "2a", meta)[1]), "a key whose packet is not stored is refused")
+
             for name in ("\u043epus", "claude-5-5", "opus-sonnet"):
                 check(mc.model_family(name) == "", f"model name {name!r} is not a known family")
             check(mc.model_family("Claude-Opus-4-1") == "opus" and mc.model_family("sonnet") == "sonnet", "known names map to their family")

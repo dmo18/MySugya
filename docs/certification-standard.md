@@ -396,6 +396,15 @@ or by `measured_cert.py history-check` on every pull request.
   the open S1/S2 findings of the version it escalates; and the role, version
   label, agent id and model of a committed review never change.
 
+- **Third red-team, same day.** The clean packet of every reviewed version
+  is stored in the evidence (`measured_cert.py store-packet`), and every seed
+  key must be exactly what `seed_packet` makes from that packet and the key's
+  rng seed, so plants cannot be hand-picked, duplicated or voided (a plant
+  that is not a real error is re-rolled before the packet goes out). A
+  review listed as a ledger audit may have no findings or key, at most two
+  ledger audits per version count, and on the live page a review whose
+  packet is the final page cannot carry another version's label.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review
@@ -405,7 +414,10 @@ blind recheck or audit by a party the lead does not control, such as the
 owner's own check with another vendor's model. Owner authorizations on a pull
 request manifest (a waiver, like the known-findings authorization) are
 written by the session that opens the pull request, so they record the
-owner's decision rather than prove it.
+owner's decision rather than prove it. Likewise a lead could store a forged
+"earlier version" of a page and label reviews of the final page with it;
+that forged version stays in the committed history, where an outside
+auditor can compare it with the final page.
 
 ## What this standard does not do
 
