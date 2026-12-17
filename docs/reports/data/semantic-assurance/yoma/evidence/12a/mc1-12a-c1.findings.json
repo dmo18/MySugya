@@ -1,0 +1,153 @@
+{
+  "reviewId": "mc1-12a-c1",
+  "daf": "12a",
+  "pageReading": "Lines 1: answer completed from 11b, one baraita speaks of city synagogues, the other of village synagogues. Lines 1-6: Gemara challenges the city half: baraita 'achuzatchem' excludes Jerusalem from tzaraat; Rabbi Yehuda says he heard only the place of the Mikdash, implying synagogues and study halls become impure although in a city. Lines 6-8: emend Rabbi Yehuda to 'makom mekudash'. Lines 8-10: dispute is whether Jerusalem was divided among the tribes (first tanna no, Rabbi Yehuda yes). Lines 10-19: matches a dispute of tannaim; baraita (dtanya) assigns Temple Mount, chambers, courtyards to Judah, Ulam, Heikhal, Holy of Holies to Benjamin, altar on a strip of Judah entering Benjamin; Benjamin pained daily to swallow it (chofef), therefore host to the Almighty. Lines 19-26: this tanna holds not divided: baraita no renting houses in Jerusalem, Rabbi Elazar bar Tzadok not even beds, therefore hosts take hides by force; Abaye: proper conduct to leave jug and hide to host. Lines 26-32: Gemara challenges village half with the 'laachuza' baraita and 'asher lo habayit'; rather it is clear as answered at the outset (Gemara). Lines 33-36: Mishnah quote, replacement priest; before morning tamid obvious, after it with what is he initiated. Lines 36-41: Rav Adda bar Ahava: by the belt; Gemara: fine for the view the belts are the same, what of the other view. Lines 42-44: Abaye: dons eight and turns with a fork, per Rav Huna (non-priest who turns with fork liable to death). Line 44-45: Rav Pappa said, cut off, catchword avodato.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.shortSummary", "sugyot[0].learning.coreTension", "sugyot[0].learning.coreMove", "sugyot[0].argumentFlow[1].label", "sugyot[0].argumentFlow[1].text", "sugyot[0].argumentFlow[2].text", "sugyot[0].argumentFlow[3].text", "sugyot[0].quizSeeds[1].question", "sugyot[0].quizSeeds[1].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Abaye said: I heard this only of the site of the Temple",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "אמר ר' יהודה אני לא שמעתי"},
+      "problem": "The statement 'I heard only the place of the Mikdash', its emendation and the view that Jerusalem was divided belong to Rabbi Yehuda, not Abaye. Throughout the topic Rabbi Yehuda is replaced by Abaye.",
+      "fix": "Rabbi Yehuda said: I heard this only of the site of the Temple (and Rabbi Yehuda in every listed field)."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.shortSummary", "sugyot[0].argumentFlow[7].label", "sugyot[0].argumentFlow[7].speaker", "sugyot[0].argumentFlow[7].text", "sugyot[0].quizSeeds[4].question"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (P8)",
+      "quote": "Rabbi Yehuda",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "אמר אביי שמע מינה אורח ארעא"},
+      "problem": "The lesson about leaving a jug and hide to one's host is said by Abaye, not Rabbi Yehuda.",
+      "fix": "Abaye said: learn from this that it is proper conduct..."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice/ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [18, 19], "quote": "לפיכך זכה בנימין הצדיק ונעשה אושפיזכן"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling on this dispute; the page leaves the tannaitic dispute undecided.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[4].label"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "A Mishnah assigns the Temple to Judah and Benjamin",
+      "hebrew": {"src": "g", "lines": [11], "quote": "דהני תנאי דתניא"},
+      "problem": "The source is introduced with dtanya, a baraita, not a Mishnah; the step's own speaker and text say baraita.",
+      "fix": "A baraita assigns the Temple to Judah and Benjamin"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[9].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Baraita",
+      "hebrew": {"src": "g", "lines": [32], "quote": "אלא מחוורתא כדשנין מעיקרא"},
+      "problem": "'Rather, it is clear as we answered at the outset' is the Gemara's own conclusion, not a baraita.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.coreMove"],
+      "severity": "S1",
+      "rule": "S1 reversed term (liable/exempt)",
+      "quote": "a non-priest who does it is exempt to death",
+      "hebrew": {"src": "g", "lines": [43, 44], "quote": "זר שהפך בצינורא חייב מיתה"},
+      "problem": "Rav Huna says the non-priest is liable to death; 'exempt' reverses it and destroys the proof that turning is service.",
+      "fix": "a non-priest who does it is liable to death"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [44], "quote": "ורב פפא אמר"},
+      "problem": "No line states a halachic ruling; the topic is cut off with Rav Pappa's statement continuing on the next amud and the resolution says the page does not show it. finalRuling must be empty.",
+      "fix": "Empty finalRuling (null)."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.shortSummary", "sugyot[1].argumentFlow[3].text", "sugyot[1].quizSeeds[2].answer"],
+      "severity": "S2",
+      "rule": "S2 wrong number not supported by the page",
+      "quote": "three",
+      "hebrew": {"src": "r", "lines": [60, 61], "quote": "נמצאו אבנטיהם שוין ביום הכפורים"},
+      "problem": "Rashi says 'their belts', those of the High Priest and the common priest, turn out alike on Yom Kippur; nothing counts three belts.",
+      "fix": "the two belts are alike / the two are alike",
+      "doubt": true
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (P7)",
+      "quote": "'and Jerusalem does not become pure",
+      "hebrew": {"src": "r", "lines": [3], "quote": "ואין ירושלים מטמאה"},
+      "problem": "mitamea means becomes impure; 'pure' reverses the lemma.",
+      "fix": "'and Jerusalem does not become impure"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[4].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged)",
+      "quote": "and this one, until now, was accustomed to serve in one of",
+      "hebrew": {"src": "r", "lines": [4], "quote": "שאין אחוזה להם קסבר לא נתחלקה"},
+      "problem": "Entry 4 is about Jerusalem not being a possession (not divided to Judah and Benjamin); the English belongs to entry 52.",
+      "fix": "with plagues' - for they have no holding in it; he holds it was not divided to the tribe of Judah and Benjamin;"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[52].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged)",
+      "quote": "with plagues' - for they have no holding in it; he holds it was not divided to the tribe of Judah and Benjamin;",
+      "hebrew": {"src": "r", "lines": [52], "quote": "וזה עד עכשיו היה רגיל לעבוד"},
+      "problem": "Entry 52 says this priest until now served in a belt of mixed kinds; the English belongs to entry 4.",
+      "fix": "and this one until now was accustomed to serve in one of"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[15].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged)",
+      "quote": "'Chofef' - like a person who scratches himself because",
+      "hebrew": {"src": "r", "lines": [15], "quote": "של מקום רגלי דריסת הכהנים"},
+      "problem": "Entry 15 is about the place where the priests' feet tread; the English belongs to entry 21.",
+      "fix": "of the place where the priests' feet tread,"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English not of its line (exchanged)",
+      "quote": "of the place where the priests' feet tread,",
+      "hebrew": {"src": "r", "lines": [21], "quote": "חופף. כאדם המתחכך מחמת"},
+      "problem": "Entry 21 explains chofef; the English belongs to entry 15.",
+      "fix": "'Chofef' - like a person who scratches himself because"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 66, "segmentsChecked": 12},
+  "notChecked": ["Hebrew letters against a printed Vilna scan (not in packet).", "Rashi citation of Sifrei and Zevachim 116b (entry 10) cannot be verified from the page."]
+}

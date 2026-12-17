@@ -1,0 +1,131 @@
+{
+ "reviewId": "mc1-12a-c2",
+ "daf": "12a",
+ "pageReading": "Lines 1-2: completes the city/village answer from 11b (baraita saying synagogue not impure speaks of cities, the other of villages); Gemara challenges: do city synagogues not become impure? baraita 'achuzatchem' excludes Jerusalem; R. Yehuda 'only the Temple site' implies synagogues in Jerusalem impure; emended to 'mekudash'. Lines 8-10: dispute is whether Jerusalem was divided among tribes (first tanna no, R. Yehuda yes), matched to baraita lines 11-19: Judah got Temple Mount, chambers, courtyards; Benjamin got Ulam, Heikhal, Holy of Holies; a strip of Judah entered Benjamin's with the altar; Benjamin pained daily, hence host to the Almighty. Lines 19-26: other tanna, Jerusalem not divided: no renting houses, R. Elazar bar Tzadok even beds, hosts take hides by force; Abaye: custom to leave jug and hide for host. Lines 26-32: and villages? baraita 'la'achuza' until conquered, divided to tribes, to fathers' houses, each recognizing his own; 'asher lo habayit' designated; rather as answered at the outset. Line 33 on: Mishnah 'and they prepare another priest'; obvious if disqualified before morning tamid; after it, with what? Rav Adda bar Ahava: the belt; works for one who says High Priest's belt is the common priest's; otherwise what? Abaye: dons eight garments and turns with a fork, like Rav Huna; Rav Pappa said: cut off, catchword 'avodato'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": ["rashi[1].en", "rashi[30].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi line whose English does not translate its Hebrew (exchanged English)",
+   "quote": "that he slaughters and eats in the host's house.",
+   "hebrew": {"src": "r", "lines": [1], "quote": "שהוא מקום שווקים ומתקבצים"},
+   "problem": "The English of Rashi entries 1 and 30 is exchanged: entry 1 (דכרכים, a place of markets) carries the translation of entry 30 (the hide of an animal he slaughters and eats in the host's house), and entry 30 carries the start of entry 1's comment.",
+   "fix": "rashi[1].en: \"'Of cities' - for it is a place of markets, and people gather there from many places, and it\"; rashi[30].en: \"that he slaughters and eats in the host's house.\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[23].en", "rashi[39].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi line whose English does not translate its Hebrew (exchanged English)",
+   "quote": "the one who serves in his place - 'with the morning tamid,'",
+   "hebrew": {"src": "r", "lines": [39], "quote": "לזה המשמש תחתיו בתמיד של שחר"},
+   "problem": "The English of Rashi entries 23 and 39 is exchanged: entry 23 (end of the Nazir citation, then אושפיזכן, the Ark in his portion) shows the translation of entry 39, and entry 39 shows the Nazir citation and the word 'ushpizchan'.",
+   "fix": "rashi[23].en: \"rub his head') (Nazir 42a). 'Ushpizkhan' -\"; rashi[39].en: \"that is, the one who serves in his place, with the morning tamid\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": ["sugyot[0].argumentFlow[1].label"],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "Do city synagogues not become pure?",
+   "hebrew": {"src": "g", "lines": [1], "quote": "ודכרכים אין מטמא"},
+   "problem": "The Gemara asks whether city synagogues do not become impure; the label says 'pure', reversing the term.",
+   "fix": "Do city synagogues not become impure? Rabbi Yehuda on Jerusalem"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[0].display.whats"],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later halacha added (P5 put as a claim about the source)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {"src": "g", "lines": [30, 31], "quote": "ובא אשר לו הבית"},
+   "problem": "Nothing on the page states or concerns a rule that a doubt is treated stringently; the claim is added from outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.ahaMoment"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita splits the Temple between three tribes",
+   "hebrew": {"src": "g", "lines": [11, 13], "quote": "מה היה בחלקו של יהודה"},
+   "problem": "The baraita divides the Temple between two tribes, Judah and Benjamin, not three.",
+   "fix": "The baraita splits the Temple between two tribes"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreMove"],
+   "severity": "S2",
+   "rule": "S2 wrong number of sources (page and summary speak of two baraitot)",
+   "quote": "between three other baraitot",
+   "hebrew": {"src": "g", "lines": [10, 11], "quote": "ובפלוגתא דהני תנאי"},
+   "problem": "The dispute is matched to two baraitot (Judah and Benjamin portions; no renting in Jerusalem), as the summary says; 'three other baraitot' is wrong.",
+   "fix": "between two other baraitot"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.coreTension"],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 count loosely stated",
+   "quote": "meets three baraitot",
+   "hebrew": {"src": "g", "lines": [2, 3], "quote": "אחוזתכם מטמאה בנגעים"},
+   "problem": "The challenges come from two baraitot (the 'achuzatchem' baraita with Rabbi Yehuda's statement, and the baraita on 'la'achuza'); 'three' is not supported unless Rabbi Yehuda's statement is counted separately.",
+   "fix": "meets two baraitot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.whats"],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {"src": "g", "lines": [42, 43], "quote": "לובש שמונה ומהפך בצינורא"},
+   "problem": "No ruling of the Rambam appears on the page; the sentence is outside material, and the page leaves the discussion open.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": ["sugyot[1].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an unresolved topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {"src": "g", "lines": [42, 44], "quote": "ורב פפא אמר"},
+   "problem": "The page states no halachic ruling; Rav Pappa's statement is cut off and the topic's own resolution says it is left open. The field only copies the takeaway with a ruling frame.",
+   "fix": "null"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[5].speaker"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {"src": "g", "lines": [44], "quote": "ורב פפא אמר"},
+   "problem": "The words 'And Rav Pappa said' are the Gemara introducing Rav Pappa, not Abaye; Abaye's statement ended before them.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": ["sugyot[1].display.shortSummary"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah as baraita)",
+   "quote": "The Gemara takes up the baraita's words 'and they prepare another priest for him'.",
+   "hebrew": {"src": "g", "lines": [33], "quote": "ומתקינין לו כהן אחר"},
+   "problem": "These are the Mishnah's words, as the step-01 text and the shown English say, not a baraita's.",
+   "fix": "The Gemara takes up the Mishnah's words"
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 70, "rashiLinesChecked": 66, "segmentsChecked": 12},
+ "notChecked": ["Sefaria English wording (owner-only layer) only skimmed for agreement with the write-up", "Letter-level accuracy of Hebrew against a printed Vilna", "Rashi entry 34 helper English 'among the communal men' for לגברים reads loosely; not rated"]
+}

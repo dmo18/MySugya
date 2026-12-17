@@ -1,0 +1,363 @@
+{
+ "reviewId": "mc1-12a-d2",
+ "daf": "12a",
+ "pageReading": "Lines 1-32 (topic 1): the Gemara answers the contradiction between baraitot on synagogues becoming impure with 'this is about cities, that about villages' (1). It asks: do synagogues in cities not become impure? A baraita: 'achuzatchem' impure, Jerusalem not; R. Yehuda: I heard only the Temple place (1-4); synagogues in Jerusalem would be impure, so the text is emended to 'a sanctified place' (5-8). The dispute: Tanna Kama holds Jerusalem was not divided to the tribes, R. Yehuda that it was (8-10), parallel to a baraita on tribal portions: Judah - Temple Mount, chambers, courtyards; Benjamin - Ulam, Heikhal, Holy of Holies; a strip from Judah into Benjamin carried the altar; Benjamin the righteous longed to swallow it daily ('chofef alav'), so merited to host the Almighty ('u-vein ketefav shachen') (10-19). The other tanna holds Jerusalem undivided: houses are not rented there, R. Elazar bar Tzadok: not even beds, hides of consecrated animals are taken by force by hosts; Abaye: guests leave jug and hide (19-26). Villages: the baraita on 'la'achuza' (conquered, divided to tribes, to families, each recognizing his own) and 'ובא אשר לו הבית' excluding those not designated (26-32); 'it is clear as we answered at the outset' (32). Lines 33-45 (topic 2): Mishnah 'they prepare another priest'; Gemara: obvious if disqualified before the morning tamid he is initiated with the tamid; if after, with what? Rav Adda bar Ahava: with the belt; difficulty on both views of the High Priest's everyday belt (36-41). Abaye: he dons eight garments and turns over with a fork, per Rav Huna (a non-priest who turns is liable to death) (42-44). Rav Pappa's statement breaks off at the foot ('עבודתו' catchword, 45).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not matching its Hebrew (exchanged between two lines)",
+   "quote": "that he perform the morning tamid in the eight",
+   "problem": "The helper English of entries 21 and 40 is exchanged: entry 21 (Hebrew: chofef, like a person who scratches himself because...) carries the English of entry 40 (that he perform the morning tamid in the eight garments), and entry 40 carries the 'Chofef - like a person who scratches himself' English.",
+   "fix": "Entry 21 en: \"'Chofef' - like a person who scratches himself because\"; entry 40 en: \"that he perform the morning tamid in the eight\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "כאדם המתחכך מחמת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not matching its Hebrew (exchanged between two lines)",
+   "quote": "and this one, until now, was accustomed to serve in one of",
+   "problem": "Entries 45 and 52 carry each other's English. Entry 45 (Hebrew: garments, and by what is he recognized that he is) shows 'and this one, until now, was accustomed to serve in one of'; entry 52 (Hebrew: and this one, until now, was accustomed to serve in those of) shows 'garments; and by what is he recognized as'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "וזה עד עכשיו היה רגיל לעבוד בשל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (baraita called Mishnah)",
+   "quote": "A Mishnah elaborates on this",
+   "problem": "The Judah/Benjamin portions passage is a baraita introduced by 'דתניא', not a Mishnah. The write-up elsewhere (step-02, oneLine) correctly says baraita.",
+   "fix": "Say 'A baraita elaborates on this'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "דתניא מה היה בחלקו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (ruling of a later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling; the topic's Hebrew states the tannaitic dispute and baraita only, and the sentence also says 'this view' without a clear referent.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "הר הבית הלשכות והעזרות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the passage about Benjamin is part of the baraita)",
+   "quote": "Gemara",
+   "problem": "Step-03 (Benjamin's longing, 'chofef alav', 'u-vein ketefav shachen', 'therefore Benjamin merited') is the continuation of the baraita that begins 'דתניא: מה היה בחלקו של יהודה'. It is not the Gemara speaking. Steps 02 and 03b name the speaker Baraita.",
+   "fix": "speaker: Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לפיכך זכה בנימין הצדיק"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[3].answer",
+    "sugyot[0].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: claim of entitlement against 'taken by force'",
+   "quote": "by right",
+   "problem": "The Hebrew says the hosts take the hides 'בזרוע' (by force) and the English shown says the hosts 'were not really entitled to them'. The write-up says they take them 'by right' / 'as their due' in place of payment/rent, which presents a legal entitlement and a rent-substitute reason the page does not state.",
+   "fix": "Say the hosts take the hides by force, because the guests have no claim in a city not divided among the tribes; drop 'by right', 'as their due' and 'in place of rent'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "נוטלין אותן בזרוע"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided/wrong result: the baraita excludes these cases",
+   "quote": "the status is unclear",
+   "problem": "The baraita asks 'מניין' (whence) for the three cases (conquered not divided, divided not to families, no one recognizes his own) and answers from 'ובא אשר לו הבית' that a house not designated to its owner is excluded. The cases are excluded from tzaraat, not 'unclear'.",
+   "fix": "State that in those cases the house does not become impure, derived from 'u-va asher lo ha-bayit'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "יצא אלו שאין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs[1].lineId",
+    "sugyot[1].argumentFlow[1].sourceRefs[0].lineId"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link on a shared line",
+   "quote": "",
+   "problem": "Step-03 cites yoma-012a-l19 for Benjamin's merit, but the words 'ובין כתפיו שכן' are in segment l17 (they stand at the head of Vilna line 19 before l19 begins). Step-02 of the second topic cites l36 for the question 'במה מחנכין אותו', which stands in segment l33 on Vilna line 36.",
+   "fix": "Link l17 and l33 respectively."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rav Pappa",
+   "problem": "The one who says the replacement is initiated with the belt is Rav Adda bar Ahava ('אמר רב אדא בר אהבה: באבנט'), as the step's own label says. Rav Pappa is the amora cited at the end of the page ('ורב פפא אמר').",
+   "fix": "speaker: Rav Adda; question: 'What does Rav Adda say is sufficient...'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב אדא בר אהבה באבנט"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged (belt proposer, and whose statement is cut off)",
+   "quote": "Rav Pappa proposes: just invest him with the priestly belt",
+   "problem": "shortSummary says Rav Pappa proposes the belt (it is Rav Adda bar Ahava, line 36-37) and says Rav Adda bar Ahavah's answer begins at the end of the daf and continues on 12b; resolution says the same. The statement that breaks off at the foot of the page and continues on 12b is Rav Pappa's ('ורב פפא אמר: עבודתו').",
+   "fix": "Rav Adda proposes the belt; Rav Pappa's statement begins at the end of the daf and continues on 12b.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ורב פפא אמר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable / exempt)",
+   "quote": "exempt to death",
+   "problem": "Rav Huna says a non-priest who turns over the limb with the fork is 'חייב מיתה', liable to death. The step says 'exempt to death', which also contradicts coreMove and Rashi 65.",
+   "fix": "'is liable to death'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "חייב מיתה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three models",
+   "problem": "The sentence names two models (one garment suffices, or the complete set is required), and finalRuling and the surrounding text say 'two'. Page has two positions (belt, or eight garments with fork).",
+   "fix": "'two models'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     42
+    ],
+    "quote": "לובש שמונה ומהפך בצינורא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in where nothing is ruled",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling states 'The halacha follows this conclusion' and restates the write-up's own takeaway. No ruling is stated on these lines, the dispute is open and breaks off at the foot of the amud (Rav Pappa's statement follows on 12b), and the topic's resolution field says it continues. It must be empty.",
+   "fix": "finalRuling: null",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ורב פפא אמר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara's 'obvious' attributed to the Mishnah)",
+   "quote": "Mishna",
+   "problem": "The Mishnah (line 33) says only 'ומתקינין לו כהן אחר'. That a disqualification before the morning tamid is initiated by the tamid in the eight garments is the Gemara's own 'פשיטא'. Step-01 names the Mishna as speaker and shortSummary says 'The mishna returns: ...performs it in eight garments'.",
+   "fix": "speaker: Gemara (on the Mishnah's 'they prepare another priest'); shortSummary: say the Gemara calls it obvious.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "פשיטא אירע בו פסול קודם תמיד של שחר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "glossary[0].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 term and claims not on the page (doubt S2)",
+   "quote": "Sanhedrin's seat in the Temple complex, located in Judah's tribal portion",
+   "problem": "Lishkat HaGazit does not occur on this amud; the page says only 'הלשכות' (the chambers) in Judah's portion. The Sanhedrin claim and the location are not from the page.",
+   "fix": "Delete the entry or replace it with a term from this page.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 background not on the page",
+   "quote": "normally a formal weeklong process",
+   "problem": "The seven-day investiture is not on this amud (nor on the context lines). It is stated as fact in coreTension and in a visualizable element.",
+   "fix": "Say only that the question is what makes the replacement High Priest after the tamid.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 speculative added reason",
+   "quote": "perhaps as an additional sign of emergency-appointment status",
+   "problem": "Per Abaye and Rashi 63-65 the fork is the act of service that initiates him, not a sign of emergency status.",
+   "fix": "Delete the speculation."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 clarifying word added",
+   "quote": "communal",
+   "problem": "Rashi 35 Hebrew לגברים is 'among the men'; 'communal' is an addition.",
+   "fix": "'among the men'"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "mid-ceremony",
+   "problem": "The question in the Hebrew is about a disqualification after the morning tamid ('אירע בו פסול אחר תמיד של שחר'), not an undefined 'mid-ceremony' point.",
+   "fix": "Say 'after the morning tamid'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna; Sefaria English (owner layer) only read for agreement with the Hebrew and the write-up",
+  "Rashi 21/40 and 45/52 are each judged as one exchanged pair"
+ ]
+}
