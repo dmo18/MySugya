@@ -52,8 +52,11 @@ Under standard 1.2 the tool enforces this for the Gemara English shown
 (2026-12-17): a confirmed S1 or S2 is counted as owner-flagged, not as S1 or
 S2, only when its layer is `segmentEn`, every path is `segments[<id>].en` of a
 segment on the reviewed packet whose English is Sefaria's own (not a project
-correction), its Hebrew is quoted from that segment, and an independent
-adjudicator on another model confirmed it. The record lists it under
+correction), the English it quotes is in that segment's shown English and
+nowhere in the write-up or the Rashi English, its Hebrew is quoted from that
+segment, the reviewer filed it as S1 or S2 (a lead cannot raise an S3 into
+this class), and an independent adjudicator on another model confirmed it
+with `"ownerLayer": true`. The record lists it under
 `ownerFlaggedFindings` and stays incomplete until `ownerLayerFlags` has an
 entry that opens with `<reviewId> <findingId>`. Layout findings still count
 in full, because the layout fingerprint also carries topic placement, which

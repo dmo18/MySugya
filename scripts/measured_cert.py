@@ -1111,6 +1111,22 @@ OWNER_LAYERS = ("segmentEn",)
 _OWNER_PATH = re.compile(r"segments\[([A-Za-z0-9._-]+)\]\.en")
 
 
+def _plain_en(text: Any) -> str:
+    text = re.sub(r"<[^>]+>", "", str(text or ""))
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def _strings(node: Any):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for v in node.values():
+            yield from _strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _strings(v)
+
+
 def owner_layer_finding(f: Dict[str, Any], packet: Dict[str, Any] | None) -> bool:
     """A finding is about the owner-only Gemara English when it says so, every
     path is the shown English of a segment that exists on the reviewed packet
@@ -1130,6 +1146,16 @@ def owner_layer_finding(f: Dict[str, Any], packet: Dict[str, Any] | None) -> boo
         if not m or m.group(1) not in segs or segs[m.group(1)].get("enIsProjectCorrection"):
             return False
         ids.append(m.group(1))
+    # The English the finding quotes must be in a cited segment's shown
+    # English and nowhere in the write-up or the Rashi English, so a write-up
+    # or Rashi error cannot be filed under a segment path (second red-team of
+    # PR 859, 2026-12-17).
+    quote = _plain_en(f.get("quote"))
+    if len(quote) < 8 or not any(quote in _plain_en(segs[i].get("enShown")) for i in ids):
+        return False
+    if any(quote in _plain_en(t) for t in _strings(packet.get("writeup"))) or any(
+            quote in _plain_en(r.get("en")) for r in packet.get("rashi") or [] if isinstance(r, dict)):
+        return False
     heb = f.get("hebrew")
     if not isinstance(heb, dict):
         return False
@@ -1205,6 +1231,8 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
                                 + ("as an owner-layer flag " if owner else "")
                                 + "and needs an independent adjudicator's ruling")
                 continue
+            if owner and not (ind.get("verdict") == "CONFIRMED" and ind.get("ownerLayer") is True):
+                owner = False  # the adjudicator did not confirm it is Sefaria's English, so it counts in full
             ruling = dict(ind, severity=ind.get("severity", f.get("severity")))
         if v12 and ruling["verdict"] == "REJECTED" and f.get("severity") in BLOCKING:
             counts["rejectedBlocking"] = counts.get("rejectedBlocking", 0) + 1
@@ -1215,7 +1243,7 @@ def adjudicated_counts(findings_doc: Dict[str, Any], score: Dict[str, Any] | Non
             if sev not in SEVERITIES:
                 problems.append(f"finding {fid}: confirmed ruling needs a severity")
                 continue
-            if v12 and sev in BLOCKING and owner_layer_finding(f, packet):
+            if v12 and owner and sev in BLOCKING:
                 # Standard: findings in the two owner-only layers (the Gemara
                 # English shown and the Hebrew layout) are flagged for the
                 # owner and never block a page. They are counted apart and

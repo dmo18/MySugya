@@ -36,3 +36,12 @@ Write every file inside your own folder only. End your final message with
 the number of rulings of each verdict. The lead copies your rulings into
 `evidence/<daf>/independent-rulings.json` with your agent id and model, and
 keeps your final message word for word as `evidence/<daf>/<adjudicatorId>.handback.txt`.
+
+## Findings on the Gemara English shown
+
+A finding on `segments[<id>].en` is about Sefaria's English, which only the
+owner may change. If you confirm it, also decide whether the error is really
+in that English and not in the write-up or the Rashi English that repeats it.
+Add `"ownerLayer": true` to your ruling only when the quoted words are
+Sefaria's English shown on that segment and the error is in them. Without it,
+the finding counts in full against the page.

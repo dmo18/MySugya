@@ -29,7 +29,7 @@ def packet() -> dict:
     return {
         "module": "demo", "daf": "2a",
         "vilnaLines": [{"n": 1, "he": 'אמר רב נחמן הותרה היא בציבור'}, {"n": 2, "he": 'ורב ששת אמר דחויה היא'}, {"n": 3, "he": "דכל"}],
-        "segments": [{"id": "demo-002a-l01", "startVilnaLine": 1, "topic": "t1", "he": "אָמַר רַב נַחְמָן: הוּתְּרָה הִיא בְּצִיבּוּר", "enShown": "x"}],
+        "segments": [{"id": "demo-002a-l01", "startVilnaLine": 1, "topic": "t1", "he": "אָמַר רַב נַחְמָן: הוּתְּרָה הִיא בְּצִיבּוּר", "enShown": "Rav Nachman said: it is <b>permitted</b> in public."}],
         "rashi": [
             {"n": 1, "he": "הותרה. אין צריך לחזר:", "en": "Permitted - there is no need to seek out pure priests at all.", "linkedGemaraLineIds": ["demo-002a-l01"]},
             {"n": 2, "he": "דחויה. בקושי:", "en": "Overridden - only with difficulty is the impurity set aside here.", "linkedGemaraLineIds": ["demo-002a-l01"]},
@@ -999,12 +999,12 @@ def test_owner_layer() -> None:
                 return mc.validate_record("demo", rec, live=False)
 
             seg = {"id": "O1", "severity": "S2", "layer": "segmentEn", "paths": ["segments[demo-002a-l01].en"],
-                   "problem": "The shown English names the wrong speaker.", "quote": "x",
+                   "problem": "The shown English names the wrong speaker.", "quote": "it is permitted in public",
                    "hebrew": {"src": "g", "lines": 1, "quote": "רב נחמן"}}
             confirmed = {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
                                               "reason": "Real error in the Sefaria English shown; owner layer."}}}
             ind = {"adjudications": [{"adjudicatorId": "mc1-2a-i1", "adjudicatorModel": "sonnet", "agentId": "a" + "4" * 16,
-                                      "rulings": {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2",
+                                      "rulings": {"mc1-2a-c1": {"O1": {"verdict": "CONFIRMED", "severity": "S2", "ownerLayer": True,
                                                                        "reason": "The English shown names the wrong speaker."}}}}]}
 
             def build(f, flags=None, independent=True):
@@ -1030,11 +1030,21 @@ def test_owner_layer() -> None:
                 check(st(rec)[0] != "MEASURED", f"loose flag text {flags} does not list the finding")
             rec, _ = build(seg, ["mc1-2a-c1 O1: the shown English names the wrong speaker (Sefaria layer)."])
             check(st(rec)[0] == "MEASURED", "a listed owner-layer finding does not block the page")
+            plain = copy.deepcopy(ind)
+            del plain["adjudications"][0]["rulings"]["mc1-2a-c1"]["O1"]["ownerLayer"]
+            saved_ind = ind
+            ind = plain
+            rec, _ = build(seg, ["mc1-2a-c1 O1: listed."])
+            check(rec["reviews"][0]["confirmed"]["S2"] == 1 and st(rec)[0] != "MEASURED",
+                  "without the adjudicator's ownerLayer confirmation the finding counts in full")
+            ind = saved_ind
             for bad in ({"layer": "writeup"}, {"layer": "layout", "paths": ["segments[demo-002a-l01].layout"]},
                         {"paths": ["segments[demo-002a-l01]"]}, {"paths": ["segments[demo-002a-l99].en"]},
                         {"paths": ["segments[sugyot[0].en"]},
                         {"hebrew": {"src": "g", "lines": 2, "quote": "רב נחמן"}},
-                        {"paths": ["segments[demo-002a-l01].en", "sugyot[0].display.title"]}):
+                        {"paths": ["segments[demo-002a-l01].en", "sugyot[0].display.title"]},
+                        {"quote": "It is permitted."}, {"quote": "not on the page anywhere"},
+                        {"severity": "S3"}):
                 f = dict(seg, **bad)
                 rec, _ = build(f, ["mc1-2a-c1 O1: listed."])
                 check(rec["reviews"][0]["confirmed"].get("ownerFlagged", 0) == 0 and st(rec)[0] != "MEASURED",
