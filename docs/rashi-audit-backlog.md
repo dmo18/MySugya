@@ -24,7 +24,7 @@ from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
 - Current VERSION: 15.820
-- Generated from commit: bf125cc (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Generated from commit: 1e41ca6 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | bf125cc |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | bf125cc |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | bf125cc |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | bf125cc |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | bf125cc |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | bf125cc |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | bf125cc |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | bf125cc |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 1e41ca6 |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 1e41ca6 |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 1e41ca6 |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 1e41ca6 |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 1e41ca6 |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 1e41ca6 |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 1e41ca6 |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in
