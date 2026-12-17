@@ -1220,8 +1220,17 @@ def load_independent(module: str, daf: str, adjudication: Dict[str, Any]) -> Tup
     return merged, probs
 
 
+def _no_provenance(rec: Dict[str, Any], r: Dict[str, Any]) -> bool:
+    """A discovery review of an earlier version whose session id and
+    hand-back were not kept (reviews made before standard 1.2). It still
+    counts as a version, is listed and ruled on, and can never be a clean
+    final review, so its missing provenance cannot help a page pass."""
+    return (r.get("provenance") == "not-recorded" and r.get("role") == "discovery"
+            and r.get("candidateFingerprint") != rec.get("candidateFingerprint"))
+
+
 def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: Dict[str, Any],
-                     v12: bool = False) -> Tuple[Dict[str, Any], List[str]]:
+                     v12: bool = False, no_provenance: bool = False) -> Tuple[Dict[str, Any], List[str]]:
     """Recompute everything a review entry states from its evidence files."""
     problems: List[str] = []
     ev = evidence_dir(module, daf)
@@ -1281,7 +1290,7 @@ def _review_evidence(module: str, daf: str, rid: str, role: str, adjudication: D
     out["evidence"]["findings"] = file_sha256(fpath)
     score = None
     key = None
-    if v12:
+    if v12 and not no_provenance:
         _handback(ev, rid, out, problems)
     if kpath.exists():
         key = json.loads(kpath.read_text(encoding="utf-8"))
@@ -1519,11 +1528,15 @@ def build_record(module: str, daf: str, meta: Dict[str, Any]) -> Tuple[Dict[str,
     }
     v12 = is_v12(rec)
     for r in meta.get("reviews") or []:
-        computed, probs = _review_evidence(module, daf, r["reviewId"], r["role"], adjudication, v12=v12)
+        row_nf = {"provenance": r.get("provenance"), "role": r.get("role"),
+                  "candidateFingerprint": r.get("candidateFingerprint") or rec["candidateFingerprint"]}
+        computed, probs = _review_evidence(module, daf, r["reviewId"], r["role"], adjudication, v12=v12,
+                                           no_provenance=_no_provenance(rec, row_nf))
         problems.extend(probs)
-        row = {"reviewId": r["reviewId"], "contextId": r.get("contextId") or r.get("agentId"), "role": r["role"],
+        ctx = r.get("contextId") or r.get("agentId") or (f"not-recorded:{r['reviewId']}" if r.get("provenance") == "not-recorded" else None)
+        row = {"reviewId": r["reviewId"], "contextId": ctx, "role": r["role"],
                "candidateFingerprint": r.get("candidateFingerprint") or rec["candidateFingerprint"]}
-        for k in ("reviewerModel", "agentId"):
+        for k in ("reviewerModel", "agentId", "provenance", "provenanceNote"):
             if k in r:
                 row[k] = r[k]
         row.update(computed)
@@ -1627,6 +1640,10 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
             probs.append(f"{rid!r}: review id must be {MEASURED_ID_PREFIX}-{daf}-<letters><digits>")
             continue
         if legacy_review(module, daf, str(rid)):
+            continue
+        if r.get("provenance") == "not-recorded":
+            if not _no_provenance(rec, r) or len(str(r.get("provenanceNote") or "").strip()) < 30:
+                probs.append(f"{rid}: provenance not-recorded is only for a discovery review of an earlier version, with a provenanceNote")
             continue
         aid = str(r.get("agentId") or "")
         if not AGENT_ID.fullmatch(aid):
@@ -1781,7 +1798,8 @@ def validate_record(module: str, rec: Any, live: bool = True) -> Tuple[str, List
         if r.get("role") not in ROLES or not isinstance(rid, str):
             problems.append(f"{rid}: unknown role or missing id")
             continue
-        computed, probs = _review_evidence(module, daf, rid, r["role"], adjudication, v12=v12)
+        computed, probs = _review_evidence(module, daf, rid, r["role"], adjudication, v12=v12,
+                                           no_provenance=_no_provenance(rec, r))
         problems.extend(probs)
         for k in ("seeds", "confirmed", "evidence"):
             if r.get(k) != computed[k]:

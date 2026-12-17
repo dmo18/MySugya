@@ -430,6 +430,12 @@ or by `measured_cert.py history-check` on every pull request.
   ledger's previous-amud flag is honoured only on background and
   related-topic fields.
 
+- **Reviews made before 1.2 kept session ids.** A discovery review of an
+  earlier version whose agent id and hand-back were not kept may be listed
+  with `provenance: "not-recorded"` and a `provenanceNote`. It still counts
+  as a version, its findings are still ruled on, and it can never be a clean
+  final review. Every review of the final page needs full provenance.
+
 What 1.2 still cannot do: every evidence file is written by the lead's own
 session, so no check in this repository can prove that a review took place or
 that a hand-back is genuine. These rules make a missing or invented review

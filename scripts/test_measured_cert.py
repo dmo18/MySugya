@@ -735,6 +735,16 @@ def test_v12_redteam() -> None:
                                        "role": "discovery", "candidateFingerprint": "v-old"})
             rec, probs = mc.build_record("demo", "2a", meta)
             check(probs == [] and st(rec)[0] == "MEASURED", f"escalation sanity {probs} {st(rec)}")
+            m2 = copy.deepcopy(meta)
+            m2["reviews"][0] = {"reviewId": "mc1-2a-d1", "role": "discovery", "candidateFingerprint": "v-old",
+                                "provenance": "not-recorded", "provenanceNote": "Discovery review made before standard 1.2 kept agent ids."}
+            (ev / "mc1-2a-d1.handback.txt").unlink()
+            r_np, probs = mc.build_record("demo", "2a", m2)
+            check(probs == [] and st(r_np)[0] == "MEASURED", f"an earlier-version discovery review may lack recorded provenance {st(r_np)}")
+            m3 = copy.deepcopy(meta)
+            m3["reviews"][1] = dict(m3["reviews"][1], provenance="not-recorded", provenanceNote="x" * 40)
+            check(st(mc.build_record("demo", "2a", m3)[0])[0] != "MEASURED", "a final-page review must have recorded provenance")
+            (ev / "mc1-2a-d1.handback.txt").write_text(f"mc1-2a-d1: {HANDBACK} old version", encoding="utf-8")
             mc.MAX_CANDIDATES = 1
             esc_doc = {"candidateFingerprint": "v-old", "rulings": [
                 {"finding": "mc1-2a-d1/R2", "verdict": "CONFIRMED", "severity": "S2", "reason": "Rashi on line 2 says the layer is wrong."}]}
