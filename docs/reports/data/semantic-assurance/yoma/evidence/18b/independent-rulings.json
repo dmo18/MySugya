@@ -1,0 +1,441 @@
+{
+ "module": "yoma",
+ "daf": "18b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-18b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "af9d1f4b898524d4f",
+   "rulings": {
+    "mc1-18b-d1": {
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says the conditions 'the sugya says make it permitted', matching 'אמרי רבנן קלא אית להו'. The forbidden wording exists only in the planted copy."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean item reads 'woman accepts', matching 'תבעוה להנשא ונתפייסה'. 'Rejects' is only in the planted copy. The separate real error in this item (seven clean days placed after Rav departs) is ruled CONFIRMED under mc1-18b-d2 F11."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.ahaMoment has no Rambam sentence; it ends 'The visibility is exactly what removes the danger', next to 'רבנן קלא אית להו'. Only the planted copy has the Rambam claim."
+     },
+     "F8": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean question asks 'three factors', so the four vs three clash was planted. But the clean Q and A still present three factors including 'proper kiddushin was performed' as the Gemara's reason; the Hebrew gives two answers, 'רבנן אודועי הוו מודעו להו' and 'ואי בעית אימא יחודי הוו מיחדי להו' (seclusion only), and 'קלא אית להו' answers the baraita. No kiddushin or three-factor list is on the page, so it misleads: S2."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean takeaway.text of sugyot[1] ends 'only as needed'; there is no doubt-stringency sentence. The Hebrew 'חכם דורש ואם לאו' gives no such rule. Only the planted copy has it."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.ahaMoment ends 'not pageantry' and has no later-practice sentence; the Hebrew 'מסרוהו זקני בית דין' has none either. Only the planted copy has it."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean prerequisiteKnowledge[1] reads 'The KG's seven-day preparation period', which agrees with 'כל שבעת הימים' on 18a. 'Eight-day' is only in the planted copy."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi English is in place: n=12 'clean days' - from the day she agreed' for 'נקיים. מיום שנתרצית', n=26 'in the Gemara (below, 19b)... My lord' for 'בגמרא (לקמן דף יט:): אישי. אדוני'. The exchange is only in the planted copy."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi English matches: n=18 'to teach him the scooping of the incense' for 'ללמדו חפינת הקטורת'; n=25 'who would prepare it outside and bring it in' for 'לתקן מבחוץ ולהכניס בפנים'. The exchange is only in the planted copy."
+     },
+     "F19": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi English matches: n=24 'to ensure he was not a Sadducee' for 'והשביעוהו. שלא יהא צדוקי'; n=31 'does not know how to expound, they expound before him' for 'ואינו יודע לדרוש דורשין לפניו'. Exchange only in the planted copy."
+     },
+     "F22": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean alternateAngles[0].desc says 'Some later authorities are uncomfortable with the traveling-marriage reports and read them as non-literal'. No later authority is on the page; the Hebrew 'רב כי מקלע לדרשיש מכריז' reports the practice plainly. A learner would believe an outside scholarly view is part of the page, a claim beyond the page and not mere wording: raised from S3 to S2."
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[1].text says 'Darshish (or similar places)' and gives Rav Nachman no place, while 'רב נחמן כד מקלע לשכנציב' names Shekhantziv. Vague and an omitted detail, no change of meaning: S3."
+     },
+     "F24": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[0] says eyes 'can be rubbed on them', speaker Gemara. Hebrew 'מעבירו על גבי עיניו' is passing over the eyes, said by Rav Huna, so 'rubbed' and the speaker label fit loosely only: S3 under P4/P5."
+     }
+    },
+    "mc1-18b-d2": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=2 English is 'growing on the border, around which there is no other seed' for 'הגדל על המיצר שאין סביבותיו זרע אחר'. Swap only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=32 English is 'From Job and Ezra, etc.' - since these are matters that draw' for 'באיוב ובעזרא וכו' שהן דברים ממשיכין'. Swap only in the planted copy."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=4 English is 'of the host' - which he covers himself with by day' for 'של בעל הבית. שהוא מתכסה בה ביום'. Swap only in the planted copy."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=11 English is 'is called after their children' for 'קרוי על בניהם'. Swap only in the planted copy."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=21 English is 'etc., and it is a difficult service' for 'וגו' ועבודה קשה היא כדלקמן'. Swap only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi n=31 English is 'law, but does not know how to expound, they expound before him' for 'ואינו יודע לדרוש דורשין לפניו'. Swap only in the planted copy."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Planted 'rejects' is not in the clean item, but the clean item has a real error the finding also describes: 'Rav departs - woman counts seven clean days - she can remarry' puts the seven days after the stay, and 'they live together'. The Hebrew 'תבעוה להנשא ונתפייסה צריכה לישב שבעה נקיים' (Rashi 'מיום שנתרצית') has her sit seven clean days from agreeing, before marriage, and the second answer 'יחודי הוו מיחדי להו' says no marriage took place. Contradicted by the Hebrew: S1."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean question asks 'three factors', so 'four' was planted. The same real fault as D1 F8 stays: the clean Q and A give three factors including kiddushin that the page does not state; the Hebrew answers are 'רבנן אודועי הוו מודעו להו' and 'ואי בעית אימא יחודי הוו מיחדי להו'. S2, beyond the page."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats has no general doubt rule; it ends 'The Gemara explains this controversial practice and its legal basis', next to 'והשחלים וחלגלוגות'. Only the planted copy has it."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].label reads 'Why this is permitted: open announcement + proper kiddushin', consistent with 'קלא אית להו'. 'Forbidden' is only in the planted copy."
+     },
+     "F21": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean misconceptions[0].correction says the emission 'would render the KG ritually impure', matching 'שלא יישן ויראה קרי'. 'Pure' is only in the planted copy."
+     },
+     "F23": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.ahaMoment has no Rambam sentence; Hebrew 'חכם דורש ואם לאו' has none. Only the planted copy has it."
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].display.whats says the KG 'is formally handed to the Beit Avtinas family'. The Mishna says 'מסרוהו זקני בית דין לזקני כהונה והעלוהו בית אבטינס': he is handed to the Elders of the priesthood and taken up to the house of Avtinas. The clean step-01 on the same screen says the priestly elders escort him, so whats and step-01 disagree (P10): S2, not S3. The same field also lists dancing, music and finger-snapping, none in lines 23-28."
+     },
+     "F28": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[1].text says 'If he is not a scholar but is able to learn, others learn before him'. The Hebrew 'ואם לאו תלמידי חכמים דורשים לפניו' has no 'able to learn' condition (that belongs to 'ואם רגיל לקרות'). A small added clause: S3. The same step's finger-snapping sentence is not in the Hebrew of lines 23-31 and is a separate beyond-the-page matter the lead should check."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-18b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ab8dd227b92f8dad7",
+   "rulings": {
+    "mc1-18b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean text reads Rav Nachman: 'רב נחמן כד מקלע לשכנציב' and the write-up says 'Rav and Rav Nachman' in title, whats, hint, learnerQuestion and step-05."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean whats says '(Rav Huna)' and step-03 speaker is 'Rav Huna; Rav Pappa', matching 'אמר רב הונא המוציא גרגיר'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[0].finalRuling is the empty string, right for a narrative topic ('אמרי רבנן קלא אית להו')."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1].finalRuling is the empty string; the Mishnah 'משביעין אנו עליך' states a procedure, no ruling is claimed."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1] takeaway text ends after 'whether the High Priest can expound or read himself' with no later-generations sentence ('ואם לאו קורין לפניו')."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean coreTension says 'as Rashi explains, he does not sleep', correctly crediting Rashi 29 'שלא יישן ויראה קרי'."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean prerequisiteKnowledge[1] says 'ritually impure', correct for 'שלא יישן ויראה קרי'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1].argumentFlow[3].speaker is 'Zekharya ben Kevutal', which is what 'זכריה בן קבוטל אומר' needs."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 4 English reads 'of the host' - for he [the host] covers himself with it by day' matching 'שהוא מתכסה בה ביום', and Rashi 22 English '(47b). The house of Avtinas' matches 'בית אבטינס'; no exchange on the clean page."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 6 English is 'Who will be [mine] for the day' matching 'מאן הויא ליומא', and Rashi 19 English 'incumbent upon him on Yom Kippur' matches 'המוטלת עליו ביום הכפורים'; no exchange on the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 21 English 'etc., and it is a difficult service' matches 'ועבודה קשה היא כדלקמן' and Rashi 26 'in the Gemara (below, 19b). My lord' matches 'בגמרא (לקמן דף יט:): אישי'; no exchange on the clean page."
+     }
+    },
+    "mc1-18b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1].argumentFlow[0].speaker is 'Mishnah', as 'מסרוהו זקני בית דין לזקני כהונה' is Mishnah narration."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean prerequisiteKnowledge[1] says 'ritually impure', matching Rashi 'שלא יישן ויראה קרי'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1].finalRuling is empty, right for the Mishnah procedure 'מסרוהו זקני בית דין לזקני כהונה'."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[1].display.whats ends with the Zekharya ben Kevutal sentence and has no rule about doubt ('חכם דורש ואם לאו')."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean coreTension says 'as Rashi explains', crediting Rashi 'שלא יישן ויראה קרי' correctly."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean sugyot[0] takeaway text has no 'accepted practice in later generations' sentence; it ends at 'a mere seclusion' ('והאמר רבא תבעוה להנשא ונתפייסה')."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean hint, coreTension, visualizableElements and quizSeeds[0] all say 'two lands', matching 'במדינה זו ... במדינה אחרת'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean whats and memoryAnchor say 'two challenges', matching 'והתניא ר' אליעזר' and 'והאמר רבא'."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean packet does not contain the described error (it describes the planted change in the reviewer's copy); clean coreMove, resolution and quizSeeds[1] say 'two' answers, matching 'רבנן אודועי הוו מודעו' and 'יחודי הוו מיחדי'."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 6 English 'Who will be [mine] for the day' matches 'מאן הויא ליומא' and Rashi 22 English '(47b). The house of Avtinas' matches 'בית אבטינס'; no exchange on the clean page."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 8 English 'This one alongside that one - a son' matches 'זה אצל זה בן שיוליד' and Rashi 32 'From Job and Ezra' matches 'באיוב ובעזרא'; no exchange on the clean page."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 11 English 'is called upon their children ... sit seven' matches 'קרוי על בניהם: צריכה לישב שבעה' and Rashi 25 'prepare it outside and bring it in' matches 'לתקן מבחוץ ולהכניס בפנים'; no exchange on the clean page."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real and S3 under P2: step-07 link names line 16 but 'אמרי רבנן קלא אית להו' stands on printed line 17 ('אמרי רבנן קלא אית להו והאמר רבא'), the shared last line of segment l11, so the learner still lands on the right segment."
+     }
+    },
+    "mc1-18b-l1": {
+     "yoma-18b-s01|argumentFlow[step-01].speaker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The list 'והשחלים וחלגלוגות והביצים והגרגיר' is the tail of a baraita from 18a while the label is plain 'Gemara' (step-06 says 'Gemara, citing a baraita'); a loose speaker label, S3 under P4/P8 style precedents, not a wrong person."
+     },
+     "yoma-18b-s01|prerequisiteKnowledge[0]": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Topic starts at line 1 so P9 allows a background item from the previous amud, and the context shows 18a ends 'דת\"ר חמשה דברים מביאים את האדם לידי טומאה ואלו הן השום והשחלים', so the item is accurate and background only."
+     },
+     "yoma-18b-s01|quizSeeds[1].answer": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'so the women had already counted' is the write-up's own inference from 'אודועי הוו מודעו להו, מקדם הוו קדמי ומשדרי שלוחא'; the shown Sefaria English supports it (the woman waits seven clean days), so P5 entailed inference worded as the write-up's, S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-18b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a7064ca350d3caec2",
+   "rulings": {
+    "mc1-18b-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats reads 'it is the orot of the verse (in Rabbi Meir's name)', matching ללקט אורות; 'of the Mishnah' is not in the clean text."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text has no sentence about later generations; the finding quotes only the planted addition, the topic's מכריז מאן הויא ליומא is reported correctly."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].argumentFlow[4].speaker is 'Gemara' for the report רב כי מקלע לדרשיש מכריז; the 'Continuation of the list' speaker belongs to step-01 only, so this is the planted change."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[9].speaker is 'Gemara', correct for ואי בעית אימא יחודי הוו מיחדי להו; the quoted 'Rav Huna; Rav Pappa' is not in the clean text."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].display.whats ends with Zekharya ben Kevutal's Daniel reading (זכריה בן קבוטל אומר פעמים הרבה קריתי לפניו בדניאל) and has no later-generations sentence."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, as P3 requires for a descriptive Mishnah (מסרוהו זקני בית דין לזקני כהונה); the quoted ruling text exists only in the planted copy."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].prerequisiteKnowledge[1] says a seminal emission makes a person ritually impure, consistent with Rashi שלא יישן ויראה קרי; 'pure' is only the planted reversal."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 3 English is 'eggs' - since they bring [him] to a seminal emission', matching ביצים. שמביאין לידי קרי ומתגנה על בני הבית; the swap is not in the clean text."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi 28 English is 'If he was a Sage, he expounds' - on a matter of law', matching אם היה חכם דורש. בדבר הלכה כל; the eggs English is not there.",
+      "verdictAsWritten": "PLANTED"
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 4 English is 'of the host' - for he [the host] covers himself with it by day', matching שהוא מתכסה בה ביום שלא ימצא עליה קרי; no swap in the clean page."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi 14 English is 'and they would not have relations with them; rather, one who is married to a woman', matching ואין נזקקין להן אלא שהנשוי אשה.",
+      "verdictAsWritten": "PLANTED"
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 10 English is 'another province. The Sages have publicity - and their name', matching אחרת: רבנן קלא אית להו. ושמם; the swap is only in the planted copy."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi 21 English is 'etc., and it is a difficult service, as explained further on', matching וגו' ועבודה קשה היא כדלקמן; the swap is not in the clean page.",
+      "verdictAsWritten": "PLANTED"
+     }
+    },
+    "mc1-18b-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[9].speaker is 'Gemara' for יחודי הוו מיחדי להו; 'Continuation of the list from the previous amud' stands only on step-01 and is right there."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is 'Mishnah', correct for מתני' מסרוהו זקני בית דין; Zekharya ben Kevutal is only on step-04 (line 31)."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[1] says ritually impure, matching Rashi שלא יישן ויראה קרי; 'pure' is the planted reversal only."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean display.whats says 'it is the orot of the verse (in Rabbi Meir's name)', fitting ללקט אורות; the Mishnah attribution is not in the clean text."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0] takeaway ends with 'or a mere seclusion' and has no later-practice sentence; the answers יחודי הוו מיחדי להו are reported correctly."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty ('') as P3 requires for an analytical topic with two answers (והאמר רבא ... ואי בעית אימא); the quoted ruling is the planted fill."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1] takeaway begins 'The Mishnah pairs a formal oath', correct for מתני' מסרוהו זקני בית דין; 'baraita' is only the planted wrong layer."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 4 English covers the cloak (שהוא מתכסה בה ביום) and rashi 22 English opens '(47b). The house of Avtinas', matching בית אבטינס; no swap in the clean page."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 5 English is 'he happened to come to Darshish' and rashi 8 is 'This one alongside that one', matching מיקלע לדרשיש and זה אצל זה; the swap is planted only."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi 10 English is 'The Sages have publicity' and rashi 32 is 'From Job and Ezra', matching רבנן קלא אית להו and באיוב ובעזרא; no swap in the clean page."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean step-07 sourceRef gives vilnaLine 16 while its note says the answer stands at the head of line 17 (אמרי רבנן קלא אית להו); the segment l11 is right and line 17 is its shared last line, so P2 applies and it is S3."
+     }
+    },
+    "mc1-18b-l2": {
+     "yoma-18b-s01|argumentFlow[step-07].sourceRefs[0].note": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The note says the answer אמרי רבנן קלא אית להו stands on line 17 while the link names line 16 of the right segment l11; line 17 is its shared last line, which P2 (7b ruling) rates S3, not S2, since the app shows segment l11."
+     }
+    }
+   }
+  }
+ ]
+}

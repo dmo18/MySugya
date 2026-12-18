@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-18b-c2",
+ "daf": "18b",
+ "pageReading": "Lines 1-6: end of the list (cress, purslane, eggs, arugula); verse about orot, Rabbi Meir's tradition that it is arugula, Rabbi Yochanan on the name, Rav Huna (eat it or pass it over the eyes), Rav Pappa (border arugula). Lines 7-10: Rav Giddel for Rav, a guest does not eat eggs or sleep in the host's cloak; Rav in Darshish and Rav Nachman in Shekhantziv announce 'Who will be for the day'. Lines 11-17: the Gemara challenges from baraita of Rabbi Eliezer ben Yaakov (two states, mamzerim, 'the land became full of lewdness'); answer: the Sages have publicity. Lines 17-19: second challenge from Rava, seven clean days; answer: they sent messengers ahead. Lines 20-22: or only seclusion, bread in basket. Lines 23-28: Mishnah, court elders hand the High Priest to priestly elders, House of Avtinas, oath, both weep. Lines 28-31: if scholar expounds, if reads reads, Job, Ezra, Chronicles; Zekharya ben Kevutal read Daniel. Line 32: catchword of the Gemara.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Zekharya ben Kevutal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מסרוהו זקני בית דין לזקני כהונה"
+   },
+   "problem": "The handover step is the Mishnah's narration; Zekharya ben Kevutal speaks only at line 31 (step 4).",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "That a seminal emission makes a person ritually pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   },
+   "problem": "A seminal emission makes a person ritually impure, not pure.",
+   "fix": "That a seminal emission makes a person ritually impure"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מסרוהו זקני בית דין לזקני כהונה"
+   },
+   "problem": "The topic is a Mishnah procedure with no stated halachic ruling; finalRuling must be empty and here repeats the takeaway as a ruling.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "חכם דורש ואם לאו"
+   },
+   "problem": "Nothing on these lines mentions a rule about doubt; a general rule is added that the page does not state.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states, he does not sleep",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   },
+   "problem": "The reason that the night is filled so he does not sleep and have an emission is Rashi's (on 'if he was a scholar'), not the Gemara's; the Mishnah gives no reason.",
+   "fix": "as Rashi explains"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "והאמר רבא תבעוה להנשא ונתפייסה"
+   },
+   "problem": "Nothing on the page says the practice of Rav and Rav Nachman became accepted practice; the Gemara only defends it.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "wives in three lands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "במדינה זו וילך וישא אשה במדינה אחרת"
+   },
+   "problem": "The baraita speaks of two states (one state and another), not three lands.",
+   "fix": "wives in two lands"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three challenges",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "והתניא ר' אליעזר"
+   },
+   "problem": "The page has two challenges (the baraita, and Rava's seven clean days); the summary itself says twice.",
+   "fix": "two challenges"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מקדם הוו מקדמי ומשדרי שלוחא"
+   },
+   "problem": "Rava's rule gets two answers (word sent ahead, or mere seclusion), not three; the lists given contain two.",
+   "fix": "two"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "(47b). 'The house of Avtinas' - they would make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מאן הויא ליומא יש אשה שתנשא"
+   },
+   "problem": "English of entries 6 and 22 are exchanged: 6 (Who will be for the day) shows the House of Avtinas text and 22 (House of Avtinas) shows 'Who will be [mine] for the day'.",
+   "fix": "Exchange the English of entries 6 and 22"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "'From Job and Ezra, etc.' - since these are matters that draw",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "זה אצל זה בן שיוליד"
+   },
+   "problem": "English of entries 8 and 32 are exchanged: 8 (this one next to that one, a son he would father) shows the Job and Ezra comment and 32 shows the 'this one alongside that one' text.",
+   "fix": "Exchange the English of entries 8 and 32"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged",
+   "quote": "who would prepare it outside and bring it in, as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "קרוי על בניהם צריכה לישב שבעה"
+   },
+   "problem": "English of entries 11 and 25 are exchanged: 11 (their name is called on their children; she must sit seven) shows the Sadducee incense comment and 25 shows the publicity/seven days text.",
+   "fix": "Exchange the English of entries 11 and 25"
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[6].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "The answer stands at the head of line 17, the shared last line of this segment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמרי רבנן קלא אית להו"
+   },
+   "problem": "Link names line 16 while the quoted words stand on line 17, inside the same segment.",
+   "fix": "Line 17 if the checker allows"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Sefaria English segments were compared to Hebrew only for gross errors; no owner-layer finding made."
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "yoma",
+ "daf": "18b",
+ "candidateFingerprint": "e2b45e8ece55579597e31df6315610eeacaa46bdffa346d6222b7aa613730492",
+ "layerFingerprints": {
+  "writeup": "cb81bc0a2247f3bde81faa064e1baaa913900c985fdb53ab81d7af415a9eb643",
+  "rashiEn": "c8bf6056c8912322e8e622b9ad00398c8eed1b8956452230d0abfa9a8f41436f",
+  "rashiLink": "5bdf70926fa535bc5efc4671016aa192f02ec337cb0de5625fc10ca6ea0e1093",
+  "segmentEn": "eca1417aae68a2a71dcb21921df343956ace6ec5b6bcc6a88ad783b3c463831c",
+  "layout": "a7a081893840887000714b9b689a0d306c1a78cbd34172d6048fb4085d211927",
+  "rashiHe": "54c91f99065a761e6dac22b02028634e108a675cac85636a0b316519281bad07"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-18b-d1",
+   "contextId": "a885c8a43845b4345",
+   "role": "discovery",
+   "candidateFingerprint": "c04cec1d31a7c212a742bcefb43cbde4847292b93a36e2ffe66b6a6c4e2ff510",
+   "reviewerModel": "opus",
+   "agentId": "a885c8a43845b4345",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 4,
+    "S2": 9,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "b1ad81f368ed619c760684f9f2020b3680649a163c05892a4094d928b1b27271",
+    "handback": "15ba74e3d3a20328e75358ace39e56c8b7ac5cd43a8f804e05918db8ff11ece8",
+    "key": "eb9533e26add2a609f431f72ea55599fdef5791e472233fefad3de4ea0eec018"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-d2",
+   "contextId": "a86af67a6a0984faf",
+   "role": "discovery",
+   "candidateFingerprint": "c04cec1d31a7c212a742bcefb43cbde4847292b93a36e2ffe66b6a6c4e2ff510",
+   "reviewerModel": "sonnet",
+   "agentId": "a86af67a6a0984faf",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 5,
+    "S2": 11,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "739b7559b2ccae0fc671c67380bdf0dc459a34d1a0e1c4152113e299e9e05509",
+    "handback": "0a23d7ea97e5263ff291157c0ef096240ebe0a81c03d470fd12626936be5d2dc",
+    "key": "738efba3bfc77558eddc2b5fe731b96e6ab738c1bd83bdd57847ad471a019c88"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-c1",
+   "contextId": "a2b19b232198e7e42",
+   "role": "discovery",
+   "candidateFingerprint": "1c0237a103dcf1837398151053cbf4238662a96896c007ad5b6d4cdf3b3c8170",
+   "reviewerModel": "opus",
+   "agentId": "a2b19b232198e7e42",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "1c5e41a4cc9211b9eeb778d4492a59ecd8f658348b733b0983c4767edfb3cf8e",
+    "handback": "fa2cd970241d0d3ce33547abc4e534f597b78fc946f8b8ff68f07dfbb7ebb319",
+    "key": "257670ab07af73bdac2904af1d5d5be9b5467c199f3ce45e1ee23f7d63dfb68d"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-c2",
+   "contextId": "ac1bf68a08e567d9b",
+   "role": "discovery",
+   "candidateFingerprint": "1c0237a103dcf1837398151053cbf4238662a96896c007ad5b6d4cdf3b3c8170",
+   "reviewerModel": "sonnet",
+   "agentId": "ac1bf68a08e567d9b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "aed3ef3d54a1a355373476ef4f2fc6456ccf7fbe38b08266d5cd5d4e3814b8a5",
+    "handback": "7352b17e3fe030929b216f8eb0394d5428e87a5046e2d9fb966d7c256d03c2a3",
+    "key": "952f3f6146ffee7885f86e4e60dd7fc06b6c71fd1814a2d383510692df22bd6f"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-c3",
+   "contextId": "aabe1cc6645be7b12",
+   "role": "confirmation",
+   "candidateFingerprint": "e2b45e8ece55579597e31df6315610eeacaa46bdffa346d6222b7aa613730492",
+   "reviewerModel": "opus",
+   "agentId": "aabe1cc6645be7b12",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 3
+   },
+   "evidence": {
+    "findings": "bd3dc7099af9b60c61d841c91dc91217035dedcf270de1cbde13c235f94c0501",
+    "handback": "ad057227b284b8242fb5e2637e6016706ac8e147171d24d46b7a0662b0ca6cf6",
+    "key": "68f1fca95371a39612fe607f83df8ddc8abefd5f8f5d4dcfd9d7f430e99d21da"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-c4",
+   "contextId": "a01f3ef148bb063c3",
+   "role": "confirmation",
+   "candidateFingerprint": "e2b45e8ece55579597e31df6315610eeacaa46bdffa346d6222b7aa613730492",
+   "reviewerModel": "sonnet",
+   "agentId": "a01f3ef148bb063c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "4f7f236017e9e7e902ba336701f824de5184851ae3f7813c7489dd1c9c25516b",
+    "handback": "0b91bef008f15945b4af0d7eebca9df52b75fc53b2ce453b70a5dd76e174e7b8",
+    "key": "513d7a1dfe174f3bdd97305cd61b00e6077785273d07384bfd29721e6e9f42db"
+   }
+  },
+  {
+   "reviewId": "mc1-18b-l2",
+   "contextId": "a294afcd684d6e8f1",
+   "role": "ledger",
+   "candidateFingerprint": "e2b45e8ece55579597e31df6315610eeacaa46bdffa346d6222b7aa613730492",
+   "reviewerModel": "sonnet",
+   "agentId": "a294afcd684d6e8f1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "1f355bb92f85e2d2b205fcf0b6b2066adc3b5dc7e944483c490d5223c9a9b600",
+    "handback": "fda33c9000c0d0a3b0fbfa08017932cec1263e33de358afaefbb058fce8e4a67"
+   },
+   "ledgerEntries": 149,
+   "ledgerClaims": 285,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "a7ec8866b29d79b3b39f27726ec1e7f8314130bf425904d8319659d12ca7a5a6",
+ "independentRulingsSha256": "0b8daf13f1b3820e90dbffde5c8c2458bbd939d888fd41c05d4ca78353ed5187",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "segments[yoma-018b-l11].en: the verse \"And the land became filled with lewdness\" is cited as Leviticus 19:29; the Hebrew ומלאה הארץ זמה matches that verse's ending, fine. The English adds \"or a father marrying his daughter\" for the parenthesized (ואב נושא בתו) in the Hebrew, which is bracketed in the print; no change.",
+  "segments[yoma-018b-l17].en: adds \"The woman who agreed would in fact wait seven clean days before marrying him\", an explanatory gloss beyond the Hebrew answer (אודועי הוו מודעו להו); not wrong but expansive.",
+  "segments[yoma-018b-l20].en: says \"they proposed so that they could be in seclusion ... without consummating\"; Hebrew יחודי הוו מיחדי להו says only seclusion, Rashi 14 supports no relations. Matches Rashi.",
+  "segments[yoma-018b-l23].en: \"or any other service that you will perform when alone\" is Sefaria's gloss, not in the Hebrew.",
+  "Vilna line 32 גמ' is the catchword with no segment; Rashi 34 גמ' links to l28 (P1/P14), not a finding."
+ ],
+ "limitations": [
+  "The Hebrew letters were not compared with a photographed Vilna page.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against those topics.",
+  "S3 (minor) findings are logged here and were not repaired; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English.",
+  "Ledger audit mc1-18b-l1 on version 2 left no hand-back, so it is not counted here and its ledger is not used; version 3 was audited by mc1-18b-l2."
+ ]
+}

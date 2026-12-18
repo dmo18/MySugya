@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-18b-c4",
+ "daf": "18b",
+ "pageReading": "Lines 1-22 Gemara. L1-2 end of the list from 18a (cress, purslane, eggs, arugula) then verse II Kings 4:39 orot, taught in R. Meir's name to be arugula. L3-4 R. Yochanan: orot because they light the eyes. L4-6 Rav Huna: eat arugula or pass it over the eyes. L6-7 Rav Pappa: border arugula. L7-9 Rav Giddel for Rav: a guest should not eat eggs or sleep in the host's cloak. L9-10 Rav in Darshish and Rav Nachman in Shekhantziv announce 'who will be for the day'. L11-17 challenge from baraita of R. Eliezer ben Yaakov (marrying in two provinces, mamzerim); answer at L17: the Sages have publicity. L17-20 challenge from Rava (seven clean days after consent); answer: they sent word ahead. L20-22 alternative: seclusion only; bread in the basket. L23-31 Mishnah: court elders hand the High Priest to priestly elders, up to Beit Avtinas, oath, both weep; L28-31 if scholar he expounds, else scholars expound; if used to reading he reads, else they read before him from Job, Ezra, Chronicles; Zekharya ben Kevutal says he read Daniel to him many times. L32 catchword of the Gemara on 19a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Continuation of the list from the previous amud",
+   "problem": "The second answer (and if you wish, say seclusion) is the Gemara's own answer, not a continuation of the previous amud's list.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יחודי הוו מיחדי להו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Zekharya ben Kevutal",
+   "problem": "The handover of the High Priest is the opening Mishnah, not Zekharya ben Kevutal, who speaks only on line 31.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "מתני' מסרוהו זקני בית דין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "reversing word (pure/impure)",
+   "quote": "That a seminal emission makes a person ritually pure",
+   "problem": "A seminal emission makes a person ritually impure; the whole night program exists to prevent it, so 'pure' reverses the meaning.",
+   "fix": "That a seminal emission makes a person ritually impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong source credited",
+   "quote": "it is the orot of the Mishnah (in Rabbi Meir's name)",
+   "problem": "Orot is a word in the verse (II Kings 4:39) quoted in the Gemara, not in a Mishnah; the tradition in Rabbi Meir's name explains the verse.",
+   "fix": "it is the orot of the verse (in Rabbi Meir's name)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ללקט אורות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says this became accepted practice later; the Gemara only answers the challenges for Rav and Rav Nachman.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יחודי הוו מיחדי להו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling restates the write-up's own takeaway as a halachic ruling; no line of the topic states a ruling in so many words in the Gemara's voice, and the topic is analytical with two alternative answers.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "והאמר רבא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The baraita pairs a formal oath",
+   "problem": "The oath and the night program are in a Mishnah, not a baraita.",
+   "fix": "The Mishnah pairs a formal oath",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "מתני' מסרוהו זקני בית דין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English says something else than the Hebrew line",
+   "quote": "(47b). 'The house of Avtinas' - they would make",
+   "problem": "Entry 4 Hebrew is the comment about the host's cloak, covered by day so no emission is found on it, but its English translates the Avtinas comment (and 22 has the cloak English). The English of entries 4 and 22 is swapped.",
+   "fix": "Entry 4: 'of the host' - for he covers himself with it by day, so that a seminal emission not be found on it. 'When he happened to come'. Entry 22: '(47b). The house of Avtinas - they would make'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שהוא מתכסה בה ביום"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English says something else than the Hebrew line",
+   "quote": "this. 'This one alongside that one' - a son that he would father",
+   "problem": "Entry 5 Hebrew is the comment on Darshish, but its English translates the zeh etzel zeh comment, and entry 8 Hebrew (zeh etzel zeh, a son he would father) carries the Darshish English. The two English lines are swapped.",
+   "fix": "Swap the English of entries 5 and 8.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מיקלע לדרשיש שם היה רגיל לילך"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English says something else than the Hebrew line",
+   "quote": "'From Job and Ezra, etc.' - since these are matters that draw",
+   "problem": "Entry 10 Hebrew is 'the Sages have publicity, and their name', but its English translates the Job and Ezra comment, and entry 32 Hebrew (Job and Ezra, matters that draw the heart) carries the publicity English. The two are swapped.",
+   "fix": "Swap the English of entries 10 and 32.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "רבנן קלא אית להו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[6].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "The answer stands at the head of line 17, the shared last line of this segment",
+   "problem": "The ref gives Vilna line 16 while its own note says the words stand on line 17.",
+   "fix": "Give line 17 if the checker allows it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמרי רבנן קלא אית להו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "relatedSugyot targets on 18a and 19a (outside the packet)",
+  "Sefaria English layer and layout, flagged for the owner"
+ ]
+}

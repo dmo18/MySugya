@@ -1,0 +1,6 @@
+Entries filled: 149 (97 in yoma-18b-s01 including the page-level summary and glossary, 52 in yoma-18b-s02), all in /tmp/rev/mc1-18b-l2/ledger.json.
+Claims quoted: 285 (186 + 99). Quotes come from the Gemara lines, the Rashi entries, and 18a lines 40-41 for the speaker of step-01 and prerequisiteKnowledge[0] (previousAmudContext true, continuity declared for yoma-18b-s01).
+Defects: one S3 on yoma-18b-s01 argumentFlow[step-07].sourceRefs[0].note. The link gives Vilna line 16, but the answer "אמרי רבנן קלא אית להו" stands on line 17, the shared last line of segment l11 (precedent P2, tooling debt). No S1 or S2. dafEndState is COMPLETE for both topics, and the stale-content sweep is all false with specific notes.
+Checker: before the S3 was recorded it printed "ledger check: PASS". With the S3 recorded it prints "ledger check: FAIL". The only problem it reports is that this S3 needs a lead ruling or a repair, so no quote problems remain.
+Nothing flagged in the owner layers.
+mc1-18b-l2: entries=149 claims=285 defects S1=0 S2=0 S3=1
