@@ -67,6 +67,14 @@ errors on the owner's to-do list.
 3. Measure the page again (blind reviews of the corrected page) and record
    it in its own pull request. Fix any write-up the correction exposes
    through the one-daf semantic repair path first.
+4. A fresh review of the corrected page can find another English error
+   (Yoma 18a l10, 2026-12-18). Check it the same way (outside sources, two
+   blind outside checkers), add it to the same daf's correction pull request
+   if that is still open, and measure again. Each corrected version counts
+   toward the page's version limit; past four, use the standard's blind
+   escalation adjudicator on a model that did not review the page, which
+   needs no owner decision. To save versions, check every flag on a page
+   before correcting any of it.
 
 ## The print wording is different
 
