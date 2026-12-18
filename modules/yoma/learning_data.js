@@ -261,9 +261,6 @@ TRACTATE_META.enCorrections = {
   }
 };  // owner-approved, see assets/en_corrections.json
 TRACTATE_META.rulingHolds = [
-  "yoma-020b-s01",
-  "yoma-020b-s02",
-  "yoma-020b-s03",
   "yoma-021a-s01",
   "yoma-021a-s02",
   "yoma-021b-s01",
@@ -48141,7 +48138,7 @@ const DAF_CONTENT = {
   "20b": {
     canonicalRef: "Yoma 20b",
     daf: "20b",
-    summary: "R. Yochanan resolves Rav Kahana's objection: midnight is not a Torah-fixed time but a practical upper boundary; each day type's ash removal time reflects real-world need (KG's weakness on Yom Kippur, Festival crowd size). A debate over whether 'keriat hagever' means a human announcer or a rooster leads to a famous story: Rav served as disseminator for R. Sheila and interpreted it as 'the man's call,' leading to an exchange of proverbs. Baraitot support both views. Gevini the Crier's voice carried three parasangs; King Agrippa was so impressed he sent him gifts. Yet the High Priest's call for purification was heard as far as Jericho (ten parasangs). R. Levi explains: sound travels farther at night because the sun's daily roar masks it.",
+    summary: "The objection from the mishna concludes: if midnight divided the night by Torah law, how could the ash be removed before it? R. Yochanan reads 'all the night... until morning' as 'give a morning to the morning of the night'; Rashi explains that the whole night is valid for removing the ash and that the extra morning is midnight, the point after which the limbs need not be burned. So every day the ash is removed at keriat hagever or close to it, on Yom Kippur from midnight because of the High Priest's weakness, and on the Festivals from the first watch because the people and the offerings are many. Rav reads keriat hagever as 'the man called' and R. Sheila as 'the rooster called'; Rav, serving unrecognized as R. Sheila's amora, holds to his reading and does not step down. A baraita is said to accord with each view; the one for Rav tells of Gevini the crier, heard three parasangs away, to whom King Agrippa sent gifts. The High Priest was superior: his 'Ana Hashem' was heard in Jericho, ten parasangs away, though he was weak and it was day, and R. Levi explains that the sound of the sun's sphere keeps a voice from being heard by day as at night. Baraitot on the sun, the tumult of Rome and three sounds that cross the world close the amud, where a further 'some say' begins.",
     sugyot: [
       {
         id: "yoma-020b-s01",
@@ -48155,22 +48152,22 @@ const DAF_CONTENT = {
           endVilnaLine: 10
         },
         display: {
-          title: "Solving Rav Kahana's objection: midnight was never the fixed point, practical need was",
-          whats: "Rav Kahana asked: if midnight is fixed by Torah, how can the mishna say Festivals start earlier and ordinary days start later? R. Yochanan answers: midnight is not Torah-fixed. The verse's redundant 'until morning' signals flexibility - add a second morning to the night, meaning start before dawn as needed. Ordinary day: keriat hagever suffices. Yom Kippur: midnight (KG needs extra time). Festivals: first watch (crowds already there).",
-          hint: "R. Yochanan reads the redundant 'until morning' as meaning 'create a morning for the night' - i.e., the night has its own internal dawn that can shift based on practical need. This allows the single verse to accommodate three different timing regimes."
+          title: "Why the ash may be removed before midnight: R. Yochanan's 'morning of the night'",
+          whats: "The objection from the mishna concludes: if midnight divided the night by Torah law, how could the ash be removed earlier, as on the Festivals from the first watch? Rashi reads only 'how do we advance', since the second half of the night is fit for removal in any case. R. Yochanan answers from the verse: 'all the night' already means until morning, so the added 'until morning' teaches 'give a morning to the morning of the night'. Rashi: the whole night is valid for removing the ash, and the extra morning is midnight, after which the limbs need not be burned. Therefore every day the ash is removed at keriat hagever or close to it, before or after; on Yom Kippur, because of the High Priest's weakness, from midnight; on the Festivals, because the people and the offerings are many, from the first watch.",
+          hint: "If midnight divided the night by Torah law into burning and removal, how could the mishna start the ash removal in the first watch on the Festivals?"
         },
         learning: {
-          learnerQuestion: "Rav derived midnight as a Torah-fixed boundary on 20a, so how can the same mishna let Festivals start ash removal before midnight and ordinary days start after it?",
-          coreTension: "If midnight is genuinely fixed by the Torah text, the mishna's three different start times for the same task look like a direct contradiction of that derivation.",
-          coreMove: "R. Yochanan reopens the verse itself: the words 'all night... until morning' already tell you it lasts until morning, so the added phrase 'until morning' must be teaching something extra, namely that the deadline can be pushed to whatever point before dawn each day's circumstances require. Midnight was never the fixed point; it was only Rav's reading of where the two activities split. R. Yochanan replaces a fixed boundary with a needs-based ceiling, then explains each of the mishna's three times by the practical pressure driving it: an ordinary day needs nothing extra, so keriat hagever is enough; the KG's fast-day exhaustion needs a head start, so midnight; a Festival's crowd size needs the most lead time, so the first watch.",
-          resolution: "Midnight was Rav's own reading on 20a of where the two Leviticus verses divide, not a Torah-fixed deadline. R. Yochanan's reading of the redundant 'until morning' shows the real deadline is dawn, with the actual start time set by each day's practical need, fully resolving Rav Kahana's objection.",
+          learnerQuestion: "How can the mishna let the ash removal begin as early as the first watch on the Festivals, before midnight?",
+          coreTension: "If midnight divided the night by Torah law into a half for burning and a half for removal, removing the ash before midnight would be invalid, yet the mishna has it begin from the first watch on the Festivals.",
+          coreMove: "R. Yochanan reads the verse differently: 'all the night' already implies until morning, so the added 'until morning' means 'give a morning to the morning of the night'. Rashi explains that the verse makes the whole night valid both for burning limbs not yet consumed and for removing ash that is consumed; the morning of the night is dawn, and the extra morning within the night, having no other fixed time, is midnight, after which the limbs need not be burned. Since the whole night is fit for removal, each day's start follows its need: an ordinary day at keriat hagever or close to it, Yom Kippur from midnight because of the High Priest's weakness, the Festivals from the first watch because the people and the offerings are many.",
+          resolution: "The objection is answered: on R. Yochanan's reading the whole night is fit for removing the ash, so it may begin before midnight. The page then gives each day its time by its need, citing the mishna's reason that keriat hagever did not arrive before the courtyard was full of Israel.",
           takeaway: {
             type: "derivation_principle",
-            text: "A textual redundancy can be read as license for flexibility rather than as emphasis. Reopening an earlier derivation, rather than defending it against an objection, can dissolve a contradiction that a fixed reading cannot escape."
+            text: "R. Yochanan reads the added words 'until morning' after 'all the night' as a second morning inside the night. Rashi identifies it as midnight, and with the whole night valid for removal, the mishna's three start times follow from each day's need."
           },
-          ahaMoment: "The solution to Rav Kahana's objection is elegant: if midnight were Torah-fixed, the mishna's flexible timing would be impossible. R. Yochanan turns the verse's apparent redundancy into a feature, flexibility itself is encoded in the Torah.",
-          learningBlocker: "Learners assume R. Yochanan is patching Rav's midnight derivation to survive the objection, missing that he actually discards midnight as the fixed point entirely and replaces it with a sliding deadline, which is why three different start times can coexist without contradiction.",
-          memoryAnchor: "R. Yochanan: not midnight the fixed point, 'before dawn, when needed.' Three different needs, three different times."
+          ahaMoment: "On Rashi's reading midnight still matters, but for the burning of the limbs, not for the removal of the ash, which is valid all night. That is why the Festivals can start in the first watch.",
+          learningBlocker: "Learners think R. Yochanan does away with midnight altogether. On Rashi's reading he still derives midnight from the verse, as the point after which the limbs need not be burned; what changes is that removing the ash is valid the whole night.",
+          memoryAnchor: "'Give a morning to the morning of the night': the whole night for removal; ordinary day at the call, Yom Kippur at midnight, Festivals at the first watch."
         },
         lines: [
           { id: "yoma-020b-l01", kind: "gemara", he: "וְאִי סָלְקָא דַעְתָּךְ מֵחֲצוֹת דְּאוֹרָיְיתָא הִיא, הֵיכִי\nמַקְדְּמִינַן (וְהֵיכִי מְאַחֲרִינַן)?",
@@ -48187,28 +48184,55 @@ const DAF_CONTENT = {
           {
             id: "yoma-020b-l01",
             type: "objection",
-            label: "Rav Kahana's challenge",
-            text: "If midnight is Torah-fixed for ash removal, how can the mishna allow it earlier (Festivals) or later (ordinary days)?",
+            label: "The objection from the mishna concludes",
+            text: "If midnight is the dividing point by Torah law, how can the ash be removed earlier? Rashi: only 'how do we advance' is read, since removal in the second half of the night is valid in any case.",
             sourceRefs: [
-              "Yoma.20b.1"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l01",
+                vilnaLine: 1
+              }
             ]
           },
           {
             id: "yoma-020b-l02",
-            type: "resolution",
-            label: "R. Yochanan: midnight is not Torah-fixed",
-            text: "The verse says 'all night... until morning.' The redundant 'until morning' means: add a morning to the night. Remove ashes before dawn, flexibly, based on need.",
+            type: "answer",
+            label: "R. Yochanan: give a morning to the morning of the night",
+            text: "'All the night' already implies until morning; the added 'until morning' means: give a morning to the morning of the night. Rashi: the whole night is valid for removal, and the extra morning is midnight, after which the limbs need not be burned.",
             sourceRefs: [
-              "Yoma.20b.2"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l02",
+                vilnaLine: 2
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l02",
+                vilnaLine: 4
+              }
             ]
           },
           {
             id: "yoma-020b-l05",
             type: "application",
-            label: "Three timing rules explained by practical need",
-            text: "Ordinary day: keriat hagever suffices. Yom Kippur: midnight, because of the KG's weakness. Festivals: first watch, because of the crowd size.",
+            label: "Each day's start follows its need",
+            text: "Therefore, every day removing the ash at keriat hagever or close to it, before or after, suffices; on Yom Kippur, because of the High Priest's weakness, from midnight; on the Festivals, because the people and the offerings are many, from the first watch, as the mishna's reason says: keriat hagever did not arrive before the courtyard was full of Israel.",
             sourceRefs: [
-              "Yoma.20b.3"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l05",
+                vilnaLine: 5
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l05",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l05",
+                vilnaLine: 9
+              }
             ]
           }
         ],
@@ -48216,14 +48240,17 @@ const DAF_CONTENT = {
         requiresUnderstanding: [
           "yoma-020a-s03"
         ],
+        prerequisiteKnowledge: [
+          "On 20a Rav divided the night, half for burning the limbs and half for removing the ash, and Rav Kahana objected from the mishna, which has the removal begin on the Festivals from the first watch."
+        ],
         misconceptions: [
           {
-            misconception: "R. Yochanan abandons midnight entirely as meaningless.",
-            correction: "Midnight remains relevant as the conventional boundary between burning and ash removal established elsewhere (Zevachim). What R. Yochanan rejects is treating it as the Torah-fixed deadline for when ash removal must start; the actual service timing is flexible, but the boundary concept itself is not erased."
+            misconception: "R. Yochanan does away with midnight altogether.",
+            correction: "On Rashi's reading R. Yochanan still derives midnight from 'until morning', as the point after which the limbs need not be burned. What he denies is that removing the ash must wait until midnight; it is valid all night."
           },
           {
-            misconception: "R. Yochanan's reading of the redundant 'until morning' is an ad hoc fix invented just to dodge Rav Kahana's objection.",
-            correction: "Talmudic exegesis treats biblical redundancies as deliberate teachings in general, not only when convenient. Reading the repeated phrase as license for flexibility follows the same interpretive method used throughout the Gemara, it is not special pleading for this one case."
+            misconception: "On an ordinary day the ash must be removed exactly at keriat hagever.",
+            correction: "The Gemara says at keriat hagever or close to it, whether before or after it, suffices (בין מלפניו בין מלאחריו סגיא)."
           }
         ],
         relatedSugyot: [
@@ -48234,34 +48261,53 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two interpretations of the verse: Rav (midnight fixed) vs. R. Yochanan (flexible, before dawn)",
+            item: "Two readings of the night: split at midnight into a burning half and a removal half (the objection's premise), and the whole night valid for removal (R. Yochanan, per Rashi)",
             type: "contrast"
           },
           {
-            item: "Three timing tiers: first watch (Festivals) - midnight (Yom Kippur) - keriat hagever (ordinary), all resolved by R. Yochanan's reading",
+            item: "Three start times for removing the ash: first watch on the Festivals, midnight on Yom Kippur, keriat hagever on an ordinary day",
             type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "Rav derived midnight as a Torah-fixed boundary on 20a. How does R. Yochanan resolve Rav Kahana's objection without simply contradicting Rav?",
-            answer: "R. Yochanan reads the redundant 'until morning' as teaching flexibility rather than fixing a deadline: midnight was Rav's reading of where the two verses split, not itself a Torah-mandated start time. The real deadline is dawn, and ash removal can start at whatever point before dawn each day's practical needs require."
+            question: "Which time does the objection on line 1 find hard if midnight divides the night by Torah law, and why does Rashi drop 'how do we delay'?",
+            answer: "Starting before midnight, as on the Festivals from the first watch ('how do we advance'). Rashi reads only that question, because the whole second half of the night is fit for removal, so a later start is no problem.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l01",
+                vilnaLine: 1
+              }
+            ]
           },
           {
-            question: "Why does Yom Kippur use midnight as the ash removal start time while an ordinary day waits until keriat hagever?",
-            answer: "The two times reflect different practical pressures, not different legal rules. The High Priest is weak from fasting all day and has a very long service ahead, so Yom Kippur needs an earlier start to finish everything before dawn; an ordinary day has no such pressure, so the later, default signal suffices."
+            question: "What reasons does the Gemara give for removing the ash from midnight on Yom Kippur and from the first watch on the Festivals?",
+            answer: "Yom Kippur: the weakness of the High Priest (Rashi: the whole service rests on him alone, so he must rise earlier). Festivals: the people and the offerings are many, as the mishna's reason says that keriat hagever did not arrive before the courtyard was full of Israel.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l05",
+                vilnaLine: 7
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l05",
+                vilnaLine: 8
+              }
+            ]
           }
         ],
-        finalRuling: "The ash removal schedule is flexible, not Torah-fixed at midnight. Each day type follows practical need.",
+        finalRuling: "The page's ruling, introduced by 'therefore' (הלכך, lines 5 to 9): every day the altar ash is removed at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch.",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "ash removal",
+          "terumat-hadeshen",
+          "ash-removal",
           "midnight",
-          "R. Yochanan",
-          "biblical interpretation",
-          "Temple schedule",
-          "redundancy-as-teaching"
+          "keriat-hagever",
+          "yom-kippur",
+          "festivals"
         ],
         review: "reviewed"
       },
@@ -48277,21 +48323,21 @@ const DAF_CONTENT = {
           endVilnaLine: 27
         },
         display: {
-          title: "Man or rooster? Rav's dispute with R. Sheila over keriat hagever, and how he handled being challenged as a guest",
-          whats: "What is 'keriat hagever'? Rav: a man's call (gever=man); an appointed Temple crier announced the start of service. R. Sheila: a rooster's call (gever=rooster). When Rav visited R. Sheila's town and served as his disseminator, he interpreted it as 'man's call'; R. Sheila challenged him; Rav responded with a proverb about a flute being appreciated only by sophisticated listeners. Rav later cited his precedent with R. Chiyya. R. Sheila replied with two options: 'you hired yourself out, now comb the wool' or 'we elevate in holiness and do not descend.'",
-          hint: "The debate over the meaning of gever (man vs. rooster) is classic - the same word has both meanings in Hebrew. The anecdote shows Rav's pride in his interpretation being validated by R. Chiyya but also his willingness to continue serving as disseminator despite the tension."
+          title: "Man or rooster: Rav and R. Sheila on keriat hagever",
+          whats: "What is keriat hagever? Rav: 'the man called'; R. Sheila: 'the rooster called'. Rav came to R. Sheila's place, where R. Sheila had no amora (Rashi: a translator who renders the sage's Hebrew for the public), and stood in that role; he rendered keriat hagever as 'the man called'. R. Sheila told him to say 'the rooster called'. Rav answered with a proverb, a flute is music to nobles but weavers do not accept it, and said that when he gave this rendering before R. Chiyya, R. Chiyya said nothing. R. Sheila asked, 'Is the master Rav? Let the master rest.' Rav answered with a saying, 'If you hired yourself to him, comb his wool'; some say he answered, 'One raises in holiness and does not lower.' A baraita is said to accord with each view; the one for Rav tells of Gevini the crier, who called the priests, Levites and Israelites to their posts and was heard three parasangs away.",
+          hint: "Is keriat hagever a man's call or a rooster's, and how does the baraita about Gevini the crier bear on Rav's reading?"
         },
         learning: {
-          learnerQuestion: "The mishna says ash removal can begin at 'keriat hagever,' but gever means both 'man' and 'rooster' in Hebrew, so which call actually triggers the start of service?",
-          coreTension: "A single ambiguous word in the mishna supports two completely different pictures of how the Temple day began: an appointed human crier on a schedule, or nature's own rooster announcing dawn. Nothing in the mishna's wording forces one reading over the other.",
-          coreMove: "Rav and R. Sheila split on the word itself, each defending a literal sense of gever. The debate then plays out through Rav's own experience as a guest disseminator in R. Sheila's town: Rav stated the 'man's call' reading aloud, was challenged on the spot, and defended it by citing that R. Chiyya had already accepted the same interpretation from him, using a proverb about a flute's value being recognized only by sophisticated listeners. When R. Sheila, realizing who Rav was, offered to relieve him of the task, Rav declined, citing the principle that one does not step down from a level of honor once undertaken. A supporting baraita then surfaces for each side: Rav's view is reinforced by the documented existence of Gevini the Crier, a real human announcer whose voice carried three parasangs.",
+          learnerQuestion: "Does keriat hagever in the mishna mean a man calling or a rooster crowing?",
+          coreTension: "The mishna's phrase keriat hagever can be read as 'the man called' or as 'the rooster called', and Rav and R. Sheila each take one reading.",
+          coreMove: "The dispute is stated (Rav: the man called; R. Sheila: the rooster called) and then played out: Rav, unrecognized in R. Sheila's place, serves as his amora and renders the phrase his own way. Challenged, he answers with the flute proverb and notes that R. Chiyya never objected to the same rendering. When R. Sheila recognizes him and offers to release him, Rav stays on, saying either that a hired man combs the wool or that one raises in holiness and does not lower. The Gemara then says a baraita accords with each view and cites the one for Rav: Gevini the crier called 'Arise, priests, to your service' and was heard three parasangs away.",
           takeaway: {
             type: "conceptual",
-            text: "A single word can carry two equally literal meanings, and the Gemara does not always force a resolution between them. When baraitot support both readings, the dispute can remain genuinely open rather than being artificially settled."
+            text: "On this page keriat hagever has two readings, a man's call (Rav) and a rooster's call (R. Sheila), and the Gemara announces a baraita for each; the one for Rav is Gevini the crier's call to the priests."
           },
-          ahaMoment: "The same word gever carries both meanings in Hebrew. This linguistic ambiguity embedded in the mishna is exactly the kind of thing the Gemara loves to unpack, it is not sloppy language but intentional use of a term that needs clarification.",
-          learningBlocker: "Learners expect the Gemara to declare a winner once baraitot are cited, missing that here the baraitot support opposite sides and the dispute is left standing, with the narrative interlude about Rav and R. Sheila's manners carrying as much weight as the textual argument itself.",
-          memoryAnchor: "Gever = man or rooster? Rav says man (the Temple crier); R. Sheila says rooster. Rav as guest disseminator: challenged, defended by precedent, declined to stand down."
+          ahaMoment: "The baraita for Rav is a real man's call: Gevini the crier summoning priests, Levites and Israelites, loud enough to be heard three parasangs away.",
+          learningBlocker: "Learners take R. Sheila's 'let the master rest' as a rebuke. Rashi explains it as R. Sheila saying he is not worthy to have Rav as his translator.",
+          memoryAnchor: "Rav: the man called (Gevini the crier). R. Sheila: the rooster called. A flute for nobles, not for weavers."
         },
         lines: [
           { id: "yoma-020b-l11", kind: "gemara", he: "מַאי: ״קְרִיאַת הַגֶּבֶר״? רַב\nאָמַר: קְרָא גַּבְרָא. רַבִּי שֵׁילָא אָמַר: קְרָא תַּרְנְגוֹלָא.",
@@ -48311,37 +48357,78 @@ const DAF_CONTENT = {
           {
             id: "yoma-020b-l11",
             type: "dispute",
-            label: "Rav vs. R. Sheila on keriat hagever",
-            text: "Rav: gever=man; an appointed Temple crier called the priests to service. R. Sheila: gever=rooster; the natural rooster's crow signaled dawn.",
+            label: "Rav and R. Sheila on keriat hagever",
+            text: "What is keriat hagever? Rav: 'the man called'. R. Sheila: 'the rooster called'. Rashi on Rav's view: the official in charge of the proclamation announces 'Arise, priests, to your service', as the baraita in this passage teaches.",
             sourceRefs: [
-              "Yoma.20b.4"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l11",
+                vilnaLine: 11
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l11",
+                vilnaLine: 12
+              }
             ]
           },
           {
             id: "yoma-020b-l13",
             type: "narrative",
-            label: "Rav serves as Sheila's disseminator",
-            text: "Rav visited R. Sheila's town; no disseminator was available; Rav stood before him and interpreted 'gever' as 'man's call.' R. Sheila challenged: 'why not say rooster?' Rav: 'a flute played for noblemen is music; weavers cannot appreciate it' - meaning R. Chiyya already accepted his interpretation.",
+            label: "Rav as R. Sheila's amora",
+            text: "Rav came to R. Sheila's place; R. Sheila had no amora, so Rav stood before him and rendered keriat hagever as 'the man called'. R. Sheila: let the master say 'the rooster called'. Rav: 'A flute to nobles is music; to weavers it is not accepted.' Rashi: a rendering given many times before great men without protest was not accepted by one less great.",
             sourceRefs: [
-              "Yoma.20b.5"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l13",
+                vilnaLine: 13
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l13",
+                vilnaLine: 17
+              }
             ]
           },
           {
             id: "yoma-020b-l18",
             type: "narrative",
-            label: "Rav's precedent with R. Chiyya",
-            text: "Rav: when I stood before R. Chiyya and interpreted it as 'man's call,' he did not object. Once R. Sheila realized this was Rav, he offered to let him rest; Rav replied 'a hired man must complete his wool-combing' or 'we elevate in holiness, not descend.'",
+            label: "R. Chiyya's silence and Rav's reply",
+            text: "Rav: when I stood before R. Chiyya and rendered it 'the man called', he said nothing to me, and you tell me to say 'the rooster called'. R. Sheila: 'Is the master Rav? Let the master rest.' Rav: 'People say: if you hired yourself to him, comb his wool.' Some say he said: 'One raises in holiness and does not lower.'",
             sourceRefs: [
-              "Yoma.20b.6"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l18",
+                vilnaLine: 18
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l18",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l18",
+                vilnaLine: 23
+              }
             ]
           },
           {
             id: "yoma-020b-l24",
             type: "proof",
-            label: "Baraitot support both opinions; Gevini the Crier",
-            text: "A baraita supports Rav: Gevini the Temple Crier proclaimed 'Arise, priests to your service!' His voice was heard three parasangs away. This confirms a human crier existed.",
+            label: "A baraita for each view; Gevini the crier",
+            text: "A baraita accords with Rav and a baraita accords with R. Sheila. The one for Rav: Gevini the crier said 'Arise, priests, to your service, Levites to your platform, and Israelites to your maamad', and his voice was heard three parasangs away. The baraita for R. Sheila is not given on this amud.",
             sourceRefs: [
-              "Yoma.20b.7"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l24",
+                vilnaLine: 24
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l24",
+                vilnaLine: 25
+              }
             ]
           }
         ],
@@ -48351,12 +48438,12 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The man vs. rooster debate is purely philological, with no practical stakes.",
-            correction: "The choice has real implications for when service could begin in practice: a rooster's crow is natural and variable across seasons and locations, while a human crier could be scheduled with precision, so the two readings imply different degrees of control over the Temple's start time."
+            misconception: "The baraita about Gevini the crier supports R. Sheila.",
+            correction: "Line 25 says the Gevini baraita accords with Rav (תניא כותיה דרב): Gevini's call to the priests is a man's call."
           },
           {
-            misconception: "R. Sheila offering to let Rav rest was simple hospitality, and Rav's refusal was just politeness.",
-            correction: "The exchange invokes the specific principle 'we elevate in holiness, not descend': once a person of stature is performing a sacred task, replacing him with someone of lesser stature would itself be a demotion of the task, so Rav's refusal reflects a substantive halachic norm, not mere etiquette."
+            misconception: "R. Sheila's 'let the master rest' rebukes Rav for overstepping.",
+            correction: "Rashi explains it as respect: 'go and sit in your honor, for I am not worthy that you be my translator'."
           }
         ],
         relatedSugyot: [
@@ -48367,35 +48454,52 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two interpretations of 'gever': a rooster crowing at dawn vs. a human Temple announcer calling out to the priests",
+            item: "Two readings of keriat hagever: a man calling (Rav) and a rooster calling (R. Sheila)",
             type: "contrast"
           },
           {
-            item: "Gevini the Crier standing in the Temple courtyard; his voice carries three parasangs (roughly 8 miles)",
+            item: "Gevini the crier calling priests, Levites and Israelites to their posts; his voice heard three parasangs away",
             type: "person"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does the gever dispute remain unresolved instead of being settled by baraita, when baraitot are usually cited to decide such debates?",
-            answer: "Because baraitot exist supporting both readings: one matches Rav's 'man's call' and the existence of Gevini the human crier, while another matches R. Sheila's 'rooster's call.' With textual support on both sides, the Gemara leaves the dispute open rather than declaring a winner."
+            question: "Which view does the baraita about Gevini the crier support, and why?",
+            answer: "Rav's: the Gemara says it accords with Rav. Gevini, a man, proclaimed 'Arise, priests, to your service', a man's call.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l24",
+                vilnaLine: 25
+              }
+            ]
           },
           {
-            question: "Why did Rav decline R. Sheila's offer to let him rest once R. Sheila recognized him, instead of accepting the courtesy?",
-            answer: "Rav invoked the principle 'we elevate in holiness, not descend': having already taken on the role of disseminator at that level of honor, stepping down for a replacement would itself be treated as a demotion, so he completed the task rather than accept the offer."
+            question: "What two versions of Rav's answer does the Gemara record when R. Sheila offers to release him?",
+            answer: "'If you hired yourself to him, comb his wool' (Rashi: having begun your tasks, I will finish them); and, some say, 'One raises in holiness and does not lower' (Rashi: it would shame the lecture for me to step down and one lesser than me finish it).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l18",
+                vilnaLine: 22
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l18",
+                vilnaLine: 23
+              }
+            ]
           }
         ],
-        finalRuling: "Dispute unresolved; both Rav (man's call) and R. Sheila (rooster's call) have baraita support.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "keriat hagever",
-          "Temple crier",
-          "Rav",
-          "R. Sheila",
-          "linguistic analysis",
-          "disseminator",
-          "Gevini"
+          "keriat-hagever",
+          "rav",
+          "rabbi-sheila",
+          "amora",
+          "gevini-the-crier"
         ],
         review: "reviewed"
       },
@@ -48408,25 +48512,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-020b-l28",
           endLineId: "yoma-020b-l40",
           startVilnaLine: 28,
-          endVilnaLine: 49
+          endVilnaLine: 44
         },
         display: {
-          title: "Three parasangs, then ten: why R. Levi says the sun itself is what muffles daytime sound",
-          whats: "King Agrippa was so impressed by Gevini's voice that he sent him gifts; yet the voice of the KG announcing purification to the mikveh was heard in Jericho (ten parasangs). Other Temple sounds also reached Jericho. R. Levi explains why sounds carry farther at night: the sun's sphere produces a constant roar all day; at night the sun passes through the celestial roof and the roar continues upward, leaving the lower world quieter. Rome's din and the sun's noise cancel each other.",
-          hint: "The escalating distances - Gevini's 3 parasangs, the KG's purification call at 10 parasangs, other sounds reaching Jericho - serve a rhetorical function: each example elevates the reader's sense of the Temple's power and the significance of its sounds."
+          title: "Gevini's three parasangs and the High Priest's ten: why a voice carries less by day",
+          whats: "King Agrippa, on the road, heard Gevini's voice three parasangs away and sent him gifts when he came home. Even so, the High Priest was superior: once he said 'Ana Hashem' (Rashi: in his confession over his bull on Yom Kippur) and was heard in Jericho, ten parasangs from Jerusalem according to Rabba bar bar Chana citing R. Yochanan. And for the High Priest there was weakness (Rashi: from the fast) and it was day, while for Gevini there was no weakness and it was night. R. Levi explains why a voice is not heard by day as at night: the sphere of the sun saws through the sky like a carpenter sawing cedars. The next sentence, with no speaker named, says the dust seen by day is called La, as in Nebuchadnezzar's words. Two baraitot follow: the sun's sphere and the tumult of Rome each keep the other from being heard; and three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth. The amud ends as a further 'some say' begins.",
+          hint: "Beyond the distance, what makes the High Priest's voice greater than Gevini's, and what does R. Levi say makes the day harder for a voice?"
         },
         learning: {
-          learnerQuestion: "Gevini's voice carrying three parasangs already impressed a king, so why does the Gemara then report Temple sounds reaching Jericho, more than three times farther, without treating that as an even bigger miracle?",
-          coreTension: "If a human crier three parasangs away already seemed remarkable enough for royal gifts, sounds reaching ten parasangs at Jericho should be the more extraordinary claim, yet the Gemara treats the greater distance as ordinary and explainable rather than as the climax of the wonder.",
-          coreMove: "The Gemara resolves the apparent escalation by noting that the Jericho-range sounds happened specifically before dawn, when the KG immersed, while Gevini's call happened in normal daylight hours. R. Levi explains the gap with a cosmological model: the sun's sphere produces a constant roar as it crosses the sky, and that ambient roar masks distant sounds during the day. At night the sun passes behind the firmament, where its roar mingles with the noise of Rome on the far side, leaving the world below quieter and allowing sound to travel farther. The distance difference is not a bigger miracle, it is the predictable result of nighttime quiet versus daytime noise.",
-          resolution: "Sounds carry farther at night because the sun's daytime roar, which normally masks distant noise, shifts behind the firmament after dark and combines with Rome's din there, leaving the lower world quiet enough for sound to travel much farther than during the day.",
+          learnerQuestion: "Gevini's voice impressed a king at three parasangs; how does the Gemara show that the High Priest's voice was greater still?",
+          coreTension: "Gevini's voice, heard three parasangs away, earned a king's gifts, yet the Gemara says the High Priest was superior to him.",
+          coreMove: "The Gemara compares the two calls. The High Priest's 'Ana Hashem' was heard in Jericho, ten parasangs away, against Gevini's three; and his conditions were harder: he was weak (Rashi: from the fast) and it was day, while Gevini was not weak and called at night. R. Levi's teaching backs the point about day: a voice is not heard by day as at night because of the sound of the sun's sphere sawing through the sky. Two baraitot on sounds follow, one on the sun and the tumult of Rome, one on three sounds that travel across the world.",
+          resolution: "The High Priest's voice is shown to be greater than Gevini's: it was heard farther, though he was weak and it was day. R. Levi's teaching explains why daytime made it harder.",
           takeaway: {
             type: "conceptual",
-            text: "An apparent escalation in scale can have an ordinary explanation once a hidden variable, here, time of day, is accounted for. Ancient cosmological models could function as physical explanations for observed phenomena, not just as homiletical flourish."
+            text: "The Gemara measures the High Priest's voice against Gevini's by distance (ten parasangs against three) and by conditions (weakness and daytime against neither), and R. Levi's teaching on the sun's sphere explains why daytime counts."
           },
-          ahaMoment: "R. Levi's cosmological explanation reveals ancient physics: the sun makes noise, and its passage overhead creates a constant ambient roar. At night, that roar moves to the other side of the firmament and cancels with Rome's din, so the quiet night carries sound farther.",
-          learningBlocker: "Learners read the Gevini-to-Jericho progression as one continuous miracle of increasing volume, missing that the Gemara is actually drawing a contrast between daytime and nighttime acoustics, with R. Levi's sun-roar explanation accounting for the difference rather than simply marveling at it.",
-          memoryAnchor: "Why sounds travel farther at night: the sun's roar masks them by day. The sun and Rome cancel each other on the other side of the firmament at night."
+          ahaMoment: "The comparison works twice over: the High Priest's voice went farther, and it went farther under harder conditions, by day and while weak.",
+          learningBlocker: "Learners assume both calls were made at the same time of day. The Gemara says the High Priest's was by day and Gevini's by night, and R. Levi explains why a voice carries less by day.",
+          memoryAnchor: "Gevini: three parasangs, at night, not weak. High Priest: ten parasangs to Jericho, by day, weak. The sun's sphere saws the sky."
         },
         lines: [
           { id: "yoma-020b-l28", kind: "gemara", he: "מַעֲשֶׂה בְּאַגְרִיפַּס הַמֶּלֶךְ שֶׁהָיָה בָּא\nבַּדֶּרֶךְ, וְשָׁמַע קוֹלוֹ בְּשָׁלֹשׁ פַּרְסָאוֹת, וּכְשֶׁבָּא\nלְבֵיתוֹ שִׁיגֵּר לוֹ מַתָּנוֹת. וְאַף עַל פִּי כֵן, כֹּהֵן גָּדוֹל מְשׁוּבָּח\nמִמֶּנּוּ. דְּאָמַר מָר: וּכְבָר אָמַר ״אָנָא הַשֵּׁם״\nוְנִשְׁמַע קוֹלוֹ בִּירִיחוֹ. וְאָמַר רַבָּה בַּר בַּר חָנָה\nאָמַר רַבִּי יוֹחָנָן: מִירוּשָׁלַיִם לִירִיחוֹ עֲשַׂר פַּרְסֵי.",
@@ -48446,37 +48550,78 @@ const DAF_CONTENT = {
           {
             id: "yoma-020b-l28",
             type: "narrative",
-            label: "King Agrippa's gifts to Gevini",
-            text: "King Agrippa was so impressed by Gevini's voice (heard 3 parasangs) that he sent him gifts. The rabbis asked him not to accept them, lest other priests become jealous.",
+            label: "King Agrippa and Gevini; the High Priest heard in Jericho",
+            text: "King Agrippa, on the road, heard Gevini's voice three parasangs away and sent him gifts when he came home. Even so, the High Priest was superior: once he said 'Ana Hashem' and was heard in Jericho; Rabba bar bar Chana citing R. Yochanan: from Jerusalem to Jericho is ten parasangs.",
             sourceRefs: [
-              "Yoma.20b.8"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l28",
+                vilnaLine: 28
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l28",
+                vilnaLine: 31
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l28",
+                vilnaLine: 32
+              }
             ]
           },
           {
             id: "yoma-020b-l33",
             type: "contrast",
-            label: "Temple sounds reached Jericho - 10 parasangs",
-            text: "The KG's voice announcing his purification before entering the mikveh was heard in Jericho (10 parasangs, about 27 miles). Other sounds - the Temple gates opening, the psalms - also reached Jericho.",
+            label: "Weakness and daytime for the High Priest",
+            text: "And although here there was weakness and there none, and here it was day and there night. Rashi: the weakness is from the fast, and by day a voice is not heard as at night.",
             sourceRefs: [
-              "Yoma.20b.9"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l33",
+                vilnaLine: 34
+              }
             ]
           },
           {
             id: "yoma-020b-l35",
-            type: "question",
-            label: "Why can sounds at night be heard farther?",
-            text: "If Temple sounds reached 10 parasangs at night (when the KG immersed before dawn), why cannot normal sounds travel that far?",
+            type: "explanation",
+            label: "R. Levi: the sun's sphere keeps a voice from being heard by day",
+            text: "R. Levi: why is a person's voice not heard by day as at night? Because of the sphere of the sun, which saws through the sky like a carpenter sawing cedars. The next sentence, with no speaker named, says the dust seen by day is called La, as Nebuchadnezzar said, 'all the inhabitants of the earth are counted as La'.",
             sourceRefs: [
-              "Yoma.20b.10"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l35",
+                vilnaLine: 35
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l35",
+                vilnaLine: 37
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l35",
+                vilnaLine: 38
+              }
             ]
           },
           {
             id: "yoma-020b-l40",
-            type: "explanation",
-            label: "R. Levi: the sun's roar masks daytime sound",
-            text: "R. Levi: the sun's sphere produces a constant roar as it traverses the sky. By day this roar drowns out distant sounds. At night the sun passes behind the firmament; its roar mingles with Rome's din on the other side, and the lower world becomes quieter - so sounds carry farther.",
+            type: "teaching",
+            label: "Baraitot: the sun and Rome; three sounds",
+            text: "The Sages taught: were it not for the sun's sphere, the tumult of Rome would be heard, and were it not for the tumult of Rome, the sun's sphere would be heard. They also taught: three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body; and some say also birth. The amud ends as another 'some say' begins.",
             sourceRefs: [
-              "Yoma.20b.11"
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l40",
+                vilnaLine: 40
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l40",
+                vilnaLine: 42
+              }
             ]
           }
         ],
@@ -48486,12 +48631,12 @@ const DAF_CONTENT = {
         ],
         misconceptions: [
           {
-            misconception: "The Jericho sounds (10 parasangs) being so much farther than Gevini's voice (3 parasangs) means the Gemara is presenting an escalating series of ever-greater miracles.",
-            correction: "The two figures are not on the same scale of wonder; the Jericho sounds occurred at night, when R. Levi's cosmology says sound naturally carries farther, while Gevini's call was a daytime feat. The distance gap is explained by time of day, not by a bigger miracle."
+            misconception: "The High Priest's voice reached Jericho at night, when a voice carries farther.",
+            correction: "The Gemara says the opposite: here (the High Priest) it was day and there (Gevini) it was night (והכא יממא והתם ליליא), which makes the High Priest's feat greater."
           },
           {
-            misconception: "R. Levi's claim that the sun makes noise is just a poetic or metaphorical flourish.",
-            correction: "It reflects a specific talmudic cosmological model in which the sun is treated as a physical entity moving through real space and producing a real, audible roar, offered as an actual causal explanation for why sound travels farther at night, not as decoration."
+            misconception: "The teaching about the sun and the tumult of Rome is R. Levi's.",
+            correction: "R. Levi speaks of the sun's sphere sawing through the sky (lines 35 to 40); the sun and Rome come in a baraita introduced by 'the Sages taught' (ת״ר) on line 40."
           }
         ],
         relatedSugyot: [
@@ -48506,39 +48651,52 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Map showing Temple Mount to Jericho (10 parasangs/27 miles) with labeled sounds reaching each distance",
+            item: "Jerusalem to Jericho, ten parasangs according to Rabba bar bar Chana citing R. Yochanan, against Gevini's three parasangs",
             type: "place"
           },
           {
-            item: "King Agrippa hearing Gevini's proclamation from three parasangs away and sending gifts to the Temple",
+            item: "King Agrippa on the road hearing Gevini's voice and later sending him gifts",
             type: "action"
           },
           {
-            item: "R. Levi's cosmological diagram: sun roaring across sky by day, passing behind firmament at night where its noise meets Rome's din",
+            item: "The sphere of the sun sawing through the sky like a carpenter sawing cedars (R. Levi)",
             type: "relationship"
           }
         ],
         quizSeeds: [
           {
-            question: "Gevini's voice carried three parasangs by day, but Temple sounds reached Jericho, ten parasangs, at night. Why isn't the Jericho distance treated as an even more impressive miracle?",
-            answer: "Because the difference is explained by time of day, not by greater wonder: the Jericho sounds occurred before dawn, when R. Levi says sound naturally carries farther due to nighttime quiet, while Gevini's call happened during the day when the sun's roar masks distant sound."
+            question: "Gevini was heard three parasangs away and the High Priest ten. What two further points make the High Priest's feat greater?",
+            answer: "The High Priest was weak (Rashi: from the fast) while Gevini was not, and the High Priest's call was by day while Gevini's was at night.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l33",
+                vilnaLine: 34
+              }
+            ]
           },
           {
-            question: "According to R. Levi, why do sounds travel farther at night?",
-            answer: "The sun's sphere produces a constant roar during the day that drowns out distant sounds. At night the sun travels behind the firmament, its noise mixes with Rome's din on the other side, and the world below becomes quieter, allowing sounds to carry farther."
+            question: "According to R. Levi, why is a person's voice not heard by day as it is at night?",
+            answer: "Because of the sphere of the sun, which saws through the sky like a carpenter sawing cedars.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "yoma-020b-l35",
+                vilnaLine: 37
+              }
+            ]
           }
         ],
-        finalRuling: "Aggadic: Temple sounds reached Jericho. Night is quieter than day because the sun's roar and Rome's din cancel each other on the far side of the firmament.",
+        finalRuling: "",
         difficulty: "intro",
         alternateAngles: [],
         topicTags: [
-          "Temple sounds",
-          "Jericho",
-          "King Agrippa",
-          "R. Levi",
-          "sun cosmology",
-          "sound physics",
-          "High Priest"
+          "gevini-the-crier",
+          "king-agrippa",
+          "high-priest",
+          "jericho",
+          "rabbi-levi",
+          "sound-by-day-and-night"
         ],
         review: "reviewed"
       }
@@ -48547,32 +48705,32 @@ const DAF_CONTENT = {
       {
         he: "קְרִיאַת הַגֶּבֶר",
         translit: "keriat hagever",
-        en: "Dawn signal in the Temple - disputed whether 'man's call' (Rav) or 'rooster's call' (R. Sheila)."
+        en: "The call that marks the time for removing the ash: Rav says 'the man called', R. Sheila says 'the rooster called'."
       },
       {
         he: "אָמוֹרָא",
         translit: "amora",
-        en: "Disseminator; repeated the rabbi's lecture to the audience."
+        en: "Here, the translator who stands before a lecturing sage and renders his words for the public (Rashi)."
       },
       {
         he: "גְּבִינִי כָּרוֹז",
         translit: "Gevini HaKaroze",
-        en: "Temple Crier whose voice reached three parasangs; gifts from King Agrippa."
+        en: "Gevini the crier; called the priests, Levites and Israelites to their posts, was heard three parasangs away, and received gifts from King Agrippa."
       },
       {
         he: "מַעֲלִין בַּקֹּדֶשׁ",
         translit: "ma'alin bakodesh",
-        en: "We elevate in holiness, not descend; once a high level is set, it must be maintained."
+        en: "One raises in holiness and does not lower; one version of Rav's answer when R. Sheila offered to release him."
       },
       {
         he: "פַּרְסָה",
         translit: "parsa",
-        en: "Parasang; approximately 2.7 miles. Three parasangs = Gevini; ten = Jericho sounds."
+        en: "Parasang, a measure of distance: Gevini was heard three parasangs away; from Jerusalem to Jericho is ten."
       },
       {
         he: "חוּלְשָׁא דְּכֹהֵן גָּדוֹל",
         translit: "chulsha dekohen gadol",
-        en: "Weakness of the High Priest from fasting; reason ash removal starts at midnight on Yom Kippur."
+        en: "The weakness of the High Priest: the reason for removing the ash from midnight on Yom Kippur (Rashi there: the whole service rests on him alone). Later on the page it is his weakness from the fast (Rashi) that makes his voice reaching Jericho greater."
       }
     ],
     rashiLines: [
