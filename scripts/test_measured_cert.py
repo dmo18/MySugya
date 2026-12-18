@@ -85,6 +85,18 @@ def test_seeds() -> None:
     sc = mc.score_seeds(k1, findings)
     check(sc["caught"] == sc["planted"] - 1, "score counts caught plants")
     check(sc["valid"] is False, "a review with fewer than the minimum plants is not valid")
+    # --avoid-path (16a to 20b, 2026-12-17): plants stay off the avoided paths,
+    # and the key it returns is exactly seed_packet's for the seed it records.
+    import re as _re
+    seen = [{pth for sd in mc.seed_packet(p, r)[1]["seeds"] for pth in sd["paths"]} for r in range(1, 60)]
+    first = next(x for x in sorted(seen[0]) if any(x not in q for q in seen))
+    avoid = "^" + _re.escape(first) + "$"
+    got = mc.seed_avoiding(p, 1, [avoid])
+    check(got is not None, "avoid-path finds a seed that keeps off one field")
+    sa, ka = got
+    check(first not in [pth for sd in ka["seeds"] for pth in sd["paths"]], "avoid-path keeps plants off the avoided field")
+    check(ka["rngSeed"] > 1 and mc.seed_packet(p, ka["rngSeed"]) == (sa, ka), "avoid-path records a seed that recomputes to the same key")
+    check(mc.seed_avoiding(p, 3, [r"."]) is None, "avoid-path gives up when every plant is avoided")
     # A page whose finalRuling is null (10b, 2026-12-16): the key must record
     # the field as it is, or the record rejects the review as "not planted".
     pn = packet()

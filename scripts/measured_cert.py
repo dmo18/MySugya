@@ -555,6 +555,20 @@ def seed_packet(packet: Dict[str, Any], rng_seed: int, writeup_count: int = 7, r
     return seeded, key
 
 
+def seed_avoiding(packet: Dict[str, Any], rng_seed: int, avoid: List[str], tries: int = 500):
+    """seed_packet with the rng stepped up until no plant touches a path that
+    matches one of the `avoid` regexes (16a to 20b, 2026-12-17: plants in a
+    previous-amud background item were re-rolled by hand). Re-rolling before
+    the packet goes out is the standard's own remedy; the key keeps the seed
+    it was made with, so recompute_key_problems still reproduces it."""
+    rxs = [re.compile(a) for a in avoid]
+    for r in range(rng_seed, rng_seed + tries):
+        seeded, key = seed_packet(packet, r)
+        if not any(rx.search(pth) for rx in rxs for sd in key["seeds"] for pth in sd["paths"]):
+            return seeded, key
+    return None
+
+
 # ----------------------------------------------------------------- findings
 
 def check_findings(packet: Dict[str, Any], findings_doc: Any) -> List[str]:
@@ -2288,6 +2302,10 @@ def main() -> int:
     add("packet", "--daf", "--out")
     p = add("seed", "--packet", "--out", "--key")
     p.add_argument("--rng", type=int, required=True)
+    p.add_argument("--avoid-path", action="append", default=[],
+                   help="regex over packet paths that no plant may touch (for example a previous-amud background "
+                        "field the reviewer cannot judge from this amud); the rng seed is stepped up until no plant "
+                        "touches one, and the key records the seed used, so it still recomputes")
     add("check-findings", "--packet", "--findings")
     add("score", "--key", "--findings")
     add("fingerprint", "--daf")
@@ -2337,7 +2355,14 @@ def main() -> int:
     if args.cmd == "packet":
         _dump(build_packet(args.module, args.daf), args.out)
     elif args.cmd == "seed":
-        seeded, key = seed_packet(_load(args.packet), args.rng)
+        got = seed_avoiding(_load(args.packet), args.rng, args.avoid_path)
+        if got is None:
+            print("no rng seed in 500 tries keeps the plants off --avoid-path", file=sys.stderr)
+            return 1
+        seeded, key = got
+        rng_seed = key["rngSeed"]
+        if rng_seed != args.rng:
+            print(f"rng {args.rng} touched an avoided path; used rng {rng_seed}", file=sys.stderr)
         _dump(seeded, args.out)
         _dump(key, args.key)
         print(f"planted {len(key['seeds'])} errors", file=sys.stderr)
