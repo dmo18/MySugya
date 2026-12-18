@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-19b-c2",
+ "daf": "19b",
+ "pageReading": "Lines 1-3: Gemara asks if the elders' agents can do what they cannot; answer: 'we adjure you by our understanding and the court's'. Lines 4-8: Mishna 'he turns aside and weeps, they turn aside and weep': he because suspected a Sadducee, they because R. Yehoshua b. Levi (one who suspects the innocent is struck in his body); oath so he not prepare incense outside as Sadducees do. Lines 9-22: baraita of the Sadducee who prepared outside, his father's warning, his answer from the verse 'for in a cloud I appear' (Lev 16:2); he died within days, worms from his nose; some say an angel struck him (R. Chiya), calf's foot between shoulders (Ezek 1:7). Lines 22-33: R. Zekharya ben Kevutal, Rav Chanan taught Chiyya bar Rav, Rav gestured Kevutal; why not say it, he was reciting Shema; objection from R. Yitzchak b. Shmuel b. Marta and R. Elazar Chisma; answer first paragraph versus second. Lines 34-40: baraita on ve-dibarta bam, R. Acha, Rava (positive commandment), Rav Acha b. Yaakov (negative). Lines 40-52: Mishna young priests snap tzerada; Gemara: Rav Yehuda, Rav Huna demonstrated; Rav Yitzchak 'something new' = kidda; tanna: by mouth, verse; notables of Jerusalem; Abba Shaul outlying towns sinned; Abaye / Rav Nachman bar Yitzchak: Nehardea, Elijah to Rav Yehuda; Rav Yehuda asks what the Holy One said; answer cut off, catchword 'lapetach'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "he answered with the Mishnah",
+   "problem": "The son answers with a verse (Leviticus 16:2), not with the Mishnah.",
+   "fix": "he answered with the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "בענן אראה על הכפורת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three accounts",
+   "problem": "The baraita gives two accounts of the end (died within days; some say struck as he came out), not three. The quiz answer itself lists two.",
+   "fix": "two accounts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמרו לא היו ימים מועטין עד שמת והוטל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "permits hinting with the eyes, lips or fingers during Shema",
+   "problem": "Rabbi Yitzchak bar Shmuel bar Marta forbids hinting during Shema; the write-up says he permits it.",
+   "fix": "forbids hinting with the eyes, lips or fingers during Shema",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לא ירמוז בעיניו ולא יקרוץ"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "he remains impure",
+   "problem": "Rashi says he is pure (טהור), the English says impure.",
+   "fix": "he remains pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מחוטמו טהור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "from your eyes: 'stand and refresh yourself once,' make sport for us",
+   "problem": "The English belongs to Rashi line 46; line 5 says to bring the incense in afterward to the (Holy of Holies).",
+   "fix": "fire in the Sanctuary and bringing it in afterward to the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ולהכניסה אחרי כן לבית"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "fire in the Sanctuary, and bringing it in afterward to the",
+   "problem": "The English belongs to Rashi line 5; line 46 says from your eyes, stand and refresh yourself once, make sport for us.",
+   "fix": "from your eyes: 'stand and refresh yourself once,' make sport for us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "עמוד והפג אחת שחוק לנו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "as it is said (I Samuel 1), 'and her voice was not heard.' So",
+   "problem": "The English belongs to Rashi line 39; line 29 says he made him a sign that it is Kevutal with a bet.",
+   "fix": "making a sign to him that it is Kevutal, with a bet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "עשה לו סימן שהוא קבוטל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "making a sign to him that it is Kevutal, with a bet",
+   "problem": "The English belongs to Rashi line 29; line 39 cites 'and her voice was not heard' before 'so I found in the She'iltot'.",
+   "fix": "as it is said (I Samuel 1), 'and her voice was not heard.' So",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "וקולה לא ישמע"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Abaye",
+   "problem": "The one who demonstrated the tzerada was Rav Huna; the step's own note and the English shown say Rav Huna.",
+   "fix": "Rav Huna demonstrated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מחוי רב הונא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Huna",
+   "problem": "The one who says to interpret it as Nehardea is Abaye (and some say Rav Nachman bar Yitzchak), not Rav Huna.",
+   "fix": "Abaye, or Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אמר אביי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling is filled with a derived summary on a topic that states no ruling and ends cut off; presented as halacha.",
+   "fix": "empty string",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "זכר למקדש אלא שהיו חוטאין"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page, P5",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says the practice became accepted later; Abba Shaul says they sinned.",
+   "fix": "delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אף בגבולין היו עושין כן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[0].sourceRefs[0]"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Rav showed with his hand: Kevutal; he was reciting Shema",
+   "problem": " The note quotes words on lines 25-26 but the link gives line 23 (inside the right segment).",
+   "fix": "use line 25"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English in segments (owner layer) was read only for agreement with the write-up",
+  "Parallel passages cited by Rashi (Shevuot 17b, Sukkah 53a, Exodus 4) not opened, only compared with the Hebrew on the page"
+ ]
+}

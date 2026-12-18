@@ -1,0 +1,9 @@
+Entries filled: all 207 in /tmp/rev/mc1-19b-l1/ledger.json (86 in yoma-19b-s01 including the dafLevel ones, 56 in s02, 65 in s03). Each has Hebrew quotes or a specific METADATA note. The dafEndState and the 16-category staleContentSweep are filled for all three topics, with every category found=false and a topic-specific note.
+Claims quoted: 536 (Vilna lines and Rashi entries, all inside each topic's range).
+Defects recorded: S1=0, S2=1, S3=4.
+- S2: s01 prerequisiteKnowledge[0] rests on 19a (Rav Huna son of Rav Yehoshua's view), but the topic has no continuity declaration, so the checker refuses a previous-amud quote.
+- S3: the wording "the rival of this one, the thumb" can be read as making the tzerada the thumb itself (dafLevel.glossary[4].en, s03 glossary[0].en, s03 quizSeeds[0].answer).
+- S3: s02 prerequisiteKnowledge[0] says the first paragraph begins "Hear, O Israel", which is not on the page.
+Checker result: ledger-check prints FAIL. The only PROBLEM lines are the five recorded defects, which need a lead repair or ruling. No quote problems remain.
+Other layers: I found nothing to report in the Rashi helper English or the Sefaria English.
+mc1-19b-l1: entries=207 claims=536 defects S1=0 S2=1 S3=4
