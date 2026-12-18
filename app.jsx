@@ -215,7 +215,7 @@ function Chrome({ daf, perek, hasPrev, hasNext, onPrev, onNext, isBookmarked, on
           <button className="chrome-daf" onClick={onJump} title="Pick a daf (⌘K)" aria-label="Open daf picker">
             <div className="chrome-daf-id">
               <span>{daf}</span>
-              <span className="chrome-daf-he" lang="he" dir="rtl">{gemaraId(daf)}</span>
+              <span className="chrome-daf-he" lang="he" translate="no" dir="rtl">{gemaraId(daf)}</span>
             </div>
             <span className="chrome-perek-name">Perek {perek.n} · {perek.name_en}</span>
           </button>
@@ -295,7 +295,7 @@ function DafHead({ daf, perek, summary, isBookmarked, onBookmark, isCompleted, o
           Tractate {TRACTATE_META.title} · Perek {perek.n} · {perek.name_en}
         </p>
         <div className="daf-title-row">
-          <h1 className="daf-title-he">{hebrewizeDaf(daf)}</h1>
+          <h1 className="daf-title-he" lang="he" translate="no">{hebrewizeDaf(daf)}</h1>
           <h2 className="daf-title-en">{TRACTATE_META.title} {daf}</h2>
         </div>
         {summary && (
@@ -872,10 +872,10 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
       <span className="line-marker" aria-hidden="true"/>
       <div className="line-tag">
         <span>{tag.en}</span>
-        <span className="tag-he">{tag.he}</span>
+        <span className="tag-he" lang="he" translate="no">{tag.he}</span>
       </div>
       {hasVilna ? (
-        <div className="line-he" lang="he" dir="rtl">
+        <div className="line-he" lang="he" translate="no" dir="rtl">
           {heRowRuns(line.he, showNekudot).map((runs, i) => {
             const pl = vilnaPlace ? vilnaPlace.get(line.id + ":" + i) : null;
             const sized = pl && pl.w != null;
@@ -890,7 +890,7 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
           })}
         </div>
       ) : (
-        <p className="line-he" lang="he" dir="rtl">{heText}</p>
+        <p className="line-he" lang="he" translate="no" dir="rtl">{heText}</p>
       )}
       {showEnglish !== false && (
         <p className="line-en">
@@ -1063,7 +1063,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
 
   return (
     <section className="vpage-wrap" data-amud={amudB ? "b" : "a"} data-testid="vilna-page">
-      <div className="vpage" lang="he" dir="rtl" data-shaped={geo && tosAll !== undefined && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
+      <div className="vpage" lang="he" translate="no" dir="rtl" data-shaped={geo && tosAll !== undefined && (!printWording || printLines) ? "1" : "0"} style={pageEm ? { "--vp-em": pageEm.toFixed(2) } : undefined}>
         <div className="vp-head">
           <span className="vp-head-daf">{hebrewNum(dafNum)}</span>
           <span className="vp-head-title">
@@ -1135,7 +1135,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
                     <p className="vpage-en-rashi-label">Rashi on this passage</p>
                     {selRashi.map(r => (
                       <div key={r.id} className="vpage-en-rashi-item">
-                        <p className="vpage-en-rashi-he" lang="he" dir="rtl">{r.he}</p>
+                        <p className="vpage-en-rashi-he" lang="he" translate="no" dir="rtl">{r.he}</p>
                         {r.en && <p className="vpage-en-rashi-en"><span dangerouslySetInnerHTML={{__html: enHtml(r.en)}}/></p>}
                       </div>
                     ))}
@@ -1848,7 +1848,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
             <ShareButton sugya={sugya} title={title} />
           </div>
           <h3 className={"sugya-title" + (titleIsFallback ? " sugya-title-fallback" : "")}>{title}</h3>
-          {sugya.title_he && <p className="sugya-title-he" dir="rtl">{sugya.title_he}</p>}
+          {sugya.title_he && <p className="sugya-title-he" lang="he" dir="rtl" translate="no">{sugya.title_he}</p>}
 
           {!isChecked && (
             <p className="sugya-unchecked" data-field="checkStatus" role="note">
@@ -1913,7 +1913,7 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
                         data-rashi-linked-line-id={line.id}
                         data-rashi-targets={JSON.stringify(r.linkedGemaraLineIds)}
                       >
-                        <p className="rashi-inline-he" lang="he" dir="rtl">{tweaks.nekudot ? r.he : stripNekudot(r.he)}</p>
+                        <p className="rashi-inline-he" lang="he" translate="no" dir="rtl">{tweaks.nekudot ? r.he : stripNekudot(r.he)}</p>
                         {r.en && tweaks.showEnglish && (
                           <p className="rashi-inline-en">
                             <span dangerouslySetInnerHTML={{__html: enHtml(r.en)}}/>
@@ -2006,12 +2006,12 @@ function Glossary({ items }) {
   return (
     <section className="glossary">
       <div className="glossary-head">
-        <h2><span className="he">מִלָּשׁוֹן</span> Glossary for this daf</h2>
+        <h2><span className="he" lang="he" translate="no">מִלָּשׁוֹן</span> Glossary for this daf</h2>
       </div>
       <div className="glossary-grid">
         {items.map((g, i) => (
           <div key={i} className="glossary-item">
-            <p className="gi-he" dir="rtl">{g.he}</p>
+            <p className="gi-he" lang="he" dir="rtl" translate="no">{g.he}</p>
             <p className="gi-translit">{g.translit}</p>
             <p className="gi-en">{stripHtml(g.en)}</p>
           </div>
@@ -2029,7 +2029,7 @@ function Glossary({ items }) {
 // =============================================================================
 function VilnaTitlePage() {
   return (
-    <div className="vilna-page" lang="he" dir="rtl">
+    <div className="vilna-page" lang="he" translate="no" dir="rtl">
       <div className="vilna-frame">
         <div className="vilna-frame-inner">
           <p className="vilna-top-band">תַּלְמוּד בַּבְלִי</p>
@@ -2065,7 +2065,7 @@ function VilnaChapterList() {
     n: HE_NUM[i] || String(p.n), he: p.name_he, en: p.name_en,
   }));
   return (
-    <div className="vilna-page" lang="he" dir="rtl">
+    <div className="vilna-page" lang="he" translate="no" dir="rtl">
       <div className="vilna-frame">
         <div className="vilna-frame-inner">
           <p className="vilna-top-band">פִּרְקֵי הַמַּסֶּכֶת</p>
@@ -2074,7 +2074,7 @@ function VilnaChapterList() {
             {chapters.map(c => (
               <div key={c.n} className="vilna-ch-row">
                 <span className="vilna-ch-n">{c.n}</span>
-                <span className="vilna-ch-he">{c.he}</span>
+                <span className="vilna-ch-he" lang="he" translate="no">{c.he}</span>
                 <span className="vilna-ch-en" dir="ltr">{c.en}</span>
               </div>
             ))}
@@ -2126,7 +2126,7 @@ function PlaceholderDaf({ daf, perek }) {
           <div className="ph-topic" key={t}>
             <span className="n">SUGYA · {String(i+1).padStart(2,"0")}</span>
             <span className="t">{t}</span>
-            <span className="he">{["מַתְנִיתִין","קוּשְׁיָא","רְאָיָה","תְּיוּבְתָּא","מַסְקָנָא","הֲלָכָה לְמַעֲשֶׂה"][i]}</span>
+            <span className="he" lang="he" translate="no">{["מַתְנִיתִין","קוּשְׁיָא","רְאָיָה","תְּיוּבְתָּא","מַסְקָנָא","הֲלָכָה לְמַעֲשֶׂה"][i]}</span>
           </div>
         ))}
       </div>
@@ -2146,12 +2146,12 @@ function FootNav({ daf, onSelect }) {
       <button className="footnav-btn" disabled={!prev} onClick={() => prev && onSelect(prev.id)}>
         <span className="dir"><Icons.Arrow dir="left"/> Previous</span>
         {prev && <span className="name">{TRACTATE_META.title} {prev.id}</span>}
-        {prev && <span className="name-he">{hebrewizeDaf(prev.id)}</span>}
+        {prev && <span className="name-he" lang="he" translate="no">{hebrewizeDaf(prev.id)}</span>}
       </button>
       <button className="footnav-btn next" disabled={!next} onClick={() => next && onSelect(next.id)}>
         <span className="dir">Next <Icons.Arrow dir="right"/></span>
         {next && <span className="name">{TRACTATE_META.title} {next.id}</span>}
-        {next && <span className="name-he">{hebrewizeDaf(next.id)}</span>}
+        {next && <span className="name-he" lang="he" translate="no">{hebrewizeDaf(next.id)}</span>}
       </button>
     </nav>
   );
@@ -2267,7 +2267,7 @@ function JumpModal({ open, onClose, currentDaf, bookmarks, completed, onSelect }
                       onClick={() => { onSelect(d.id); onClose(); }}
                       onMouseEnter={() => setFocusIdx(myRow)}
                     >
-                      <span className="n">{TRACTATE_META.title} {d.id} <span className="n-he" lang="he" dir="rtl">{gemaraId(d.id)}</span></span>
+                      <span className="n">{TRACTATE_META.title} {d.id} <span className="n-he" lang="he" translate="no" dir="rtl">{gemaraId(d.id)}</span></span>
                       <span className="t">{d.topic}</span>
                       <span className="badges">
                         {d.status === "rich" && <span className="badge rich">RICH</span>}
@@ -2530,7 +2530,7 @@ function App() {
 
       <footer className="app-footer">
         <span>Version {PLATFORM_VERSION}</span>
-        <span className="footer-dedication" lang="he" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
+        <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
       </footer>
       <MySugyaTweaksPanel tweaks={tweaks} setTweak={setTweak}/>
     </div>
@@ -2897,7 +2897,7 @@ function ArgumentFlowDemo({ steps, sugyaTitle }) {
                 aria-label={m.en}
               >
                 <span className="flow-sym" aria-hidden="true">{m.sym}</span>
-                {m.he ? <span className="flow-he" lang="he" dir="rtl">{m.he}</span> : null}
+                {m.he ? <span className="flow-he" lang="he" translate="no" dir="rtl">{m.he}</span> : null}
                 <span className="flow-en">{m.en}</span>
               </button>
               {i < flow.length - 1 && (
@@ -3002,15 +3002,15 @@ function LivingDaf({ featured, mod }) {
         <div className="ld-aura" aria-hidden="true" />
         <div className="ld-folio">
           <div className="ld-head">
-            <span className="ld-head-he" lang="he" dir="rtl">{titleHe}</span>
-            <span className="ld-head-ref" lang="he" dir="rtl">{refHe}</span>
+            <span className="ld-head-he" lang="he" translate="no" dir="rtl">{titleHe}</span>
+            <span className="ld-head-ref" lang="he" translate="no" dir="rtl">{refHe}</span>
           </div>
           <div className="ld-body">
             <div className="ld-col ld-col-side ld-col-rashi">
-              <span className="ld-col-tag" lang="he" dir="rtl">רש״י</span>
+              <span className="ld-col-tag" lang="he" translate="no" dir="rtl">רש״י</span>
               {rashiLines.length ? (
                 rashiLines.map((r, i) => (
-                  <span className="ld-microline" lang="he" dir="rtl" key={r.id || i}>{r.he}</span>
+                  <span className="ld-microline" lang="he" translate="no" dir="rtl" key={r.id || i}>{r.he}</span>
                 ))
               ) : (
                 ["92%","78%","85%","64%","80%","70%"].map((w, i) => (
@@ -3021,7 +3021,7 @@ function LivingDaf({ featured, mod }) {
             <div className="ld-col ld-col-core">
               {coreLines.length ? (
                 coreLines.map((l, i) => (
-                  <p className={"ld-line" + (i === hot ? " ld-line-hot" : "")} lang="he" dir="rtl" key={l.id || i}>{l.he}</p>
+                  <p className={"ld-line" + (i === hot ? " ld-line-hot" : "")} lang="he" translate="no" dir="rtl" key={l.id || i}>{l.he}</p>
                 ))
               ) : (
                 ["96%","88%","92%","72%"].map((w, i) => (
@@ -3029,11 +3029,11 @@ function LivingDaf({ featured, mod }) {
                 ))
               )}
               {stepMeta ? (
-                <span className="ld-core-tag" lang="he" dir="rtl">{stepMeta.he ? stepMeta.he + " · " : ""}{stepMeta.en}</span>
+                <span className="ld-core-tag" lang="he" translate="no" dir="rtl">{stepMeta.he ? stepMeta.he + " · " : ""}{stepMeta.en}</span>
               ) : null}
             </div>
             <div className="ld-col ld-col-side" aria-hidden="true">
-              <span className="ld-col-tag" lang="he" dir="rtl">תוס׳</span>
+              <span className="ld-col-tag" lang="he" translate="no" dir="rtl">תוס׳</span>
               {["80%","88%","66%","82%","74%","90%"].map((w, i) => (
                 <span className="ld-bar" style={{ width: w }} key={i} />
               ))}
@@ -3225,7 +3225,7 @@ function CommandBar({ open, onClose }) {
                 onMouseEnter={() => setSel(i)}
                 onClick={() => go(e)}
               >
-                <span className="cmd-item-he" lang="he" dir="rtl">{e.he}</span>
+                <span className="cmd-item-he" lang="he" translate="no" dir="rtl">{e.he}</span>
                 <span className="cmd-item-main">{e.mod.title} <strong>{e.daf}</strong></span>
                 <span className="cmd-item-go" aria-hidden="true">↵</span>
               </button>
@@ -3261,11 +3261,11 @@ function DafOfDay({ featured }) {
     <a className="dotd-card" href={url}>
       <div className="dotd-ribbon">
         <span className="dotd-kicker">Daf of the day</span>
-        <span className="dotd-ref">{meta.title} {dafId}<span className="dotd-ref-he" lang="he" dir="rtl">{hebrewizeDaf(dafId)}</span></span>
+        <span className="dotd-ref">{meta.title} {dafId}<span className="dotd-ref-he" lang="he" translate="no" dir="rtl">{hebrewizeDaf(dafId)}</span></span>
       </div>
       <div className="dotd-body">
         <h3 className="dotd-title">{title}</h3>
-        {teaserHe ? <p className="dotd-teaser" lang="he" dir="rtl">{teaserHe.he}</p> : null}
+        {teaserHe ? <p className="dotd-teaser" lang="he" translate="no" dir="rtl">{teaserHe.he}</p> : null}
         <p className="dotd-oneline">{oneLine}</p>
       </div>
       <div className="dotd-foot">
@@ -3321,7 +3321,7 @@ function PeekInside({ featured }) {
         <div className="peek-folio">
           {lines.length ? lines.map((l, i) => (
             <div className="peek-line" key={l.id || i}>
-              <p className="peek-he" lang="he" dir="rtl">{l.he}</p>
+              <p className="peek-he" lang="he" translate="no" dir="rtl">{l.he}</p>
               <p className="peek-en" data-on={stage >= 1 ? "1" : "0"}>{stripHtml(l.en)}</p>
             </div>
           )) : (
@@ -3329,8 +3329,8 @@ function PeekInside({ featured }) {
           )}
           {rashi ? (
             <div className="peek-rashi" data-on={stage >= 2 ? "1" : "0"}>
-              <span className="peek-tag" lang="he" dir="rtl">רש״י</span>
-              <p className="peek-rashi-he" lang="he" dir="rtl">{rashi.he}</p>
+              <span className="peek-tag" lang="he" translate="no" dir="rtl">רש״י</span>
+              <p className="peek-rashi-he" lang="he" translate="no" dir="rtl">{rashi.he}</p>
               {rashi.en ? <p className="peek-rashi-en">{stripHtml(rashi.en)}</p> : null}
             </div>
           ) : null}
@@ -3376,7 +3376,7 @@ function ContinueJourney() {
           <span className="journey-kicker">Welcome back</span>
           <span className="journey-title">Continue {mod.title}</span>
           <span className="journey-sub">
-            {last ? <>Last at daf {last}<span lang="he" dir="rtl"> · {hebrewizeDaf(last)}</span></> : null}
+            {last ? <>Last at daf {last}<span lang="he" translate="no" dir="rtl"> · {hebrewizeDaf(last)}</span></> : null}
             {completed ? " · " + completed + " complete" : ""}
           </span>
         </div>
@@ -3414,14 +3414,14 @@ function ShasMap() {
           <div className="shas-seder" key={s.seder}>
             <div className="shas-seder-head">
               <span className="shas-seder-en">{s.seder}</span>
-              <span className="shas-seder-he" lang="he" dir="rtl">{s.he}</span>
+              <span className="shas-seder-he" lang="he" translate="no" dir="rtl">{s.he}</span>
             </div>
             <div className="shas-cells">
               {s.masechtot.map(([name, slug]) => {
                 const live = liveById[slug];
                 return live ? (
                   <a className="shas-cell shas-cell-live" key={slug} href={"?module=" + slug} title={name}>
-                    <span className="shas-cell-he" lang="he" dir="rtl">{live.title_he}</span>
+                    <span className="shas-cell-he" lang="he" translate="no" dir="rtl">{live.title_he}</span>
                     <span className="shas-cell-en">{name}</span>
                   </a>
                 ) : (
@@ -3450,13 +3450,13 @@ function TractateCard({ mod }) {
     <a className="tractate-card" href={url} aria-label={"Study " + mod.title}>
       <div className="tc-header">
         <span className="tc-seder-badge">
-          <span lang="he" dir="rtl">{seder.he}</span>
+          <span lang="he" translate="no" dir="rtl">{seder.he}</span>
           {" · "}{mod.seder}
         </span>
         <span className="tc-live"><span className="tc-live-dot" aria-hidden="true" />Live</span>
       </div>
       <div className="tc-body">
-        <span className="tc-title-he" lang="he" dir="rtl">{mod.title_he}</span>
+        <span className="tc-title-he" lang="he" translate="no" dir="rtl">{mod.title_he}</span>
         <span className="tc-title-en">{mod.title}</span>
         <span className="tc-subtitle">
           Seder {mod.seder} · {seder.en}
@@ -3612,7 +3612,7 @@ function LandingPage() {
           <p className="landing-hero-eyebrow">Talmud, reimagined for how you actually learn</p>
           <h1 className="landing-hero-title">
             Understand the Gemara.
-            <span className="lht-he" lang="he" dir="rtl">הַגְּמָרָא</span>
+            <span className="lht-he" lang="he" translate="no" dir="rtl">הַגְּמָרָא</span>
           </h1>
           <p className="landing-hero-sub">
             Every daf, mapped sugya by sugya. Hebrew and English side by side,
@@ -3689,7 +3689,7 @@ function LandingPage() {
         <Reveal className="landing-section-inner">
           <h2 className="landing-section-title">
             Choose a Masechta
-            <span className="lst-he" lang="he" dir="rtl">בְּחַר מַסֶּכֶת</span>
+            <span className="lst-he" lang="he" translate="no" dir="rtl">בְּחַר מַסֶּכֶת</span>
           </h2>
           <p className="landing-section-sub">Pick a tractate and dive in. More are on the way.</p>
           <div className="tractate-grid">
@@ -3754,14 +3754,14 @@ function LandingPage() {
           <a className="lcta lcta-primary lcta-lg" href={startUrl}>
             Begin with {startName} <span aria-hidden="true">→</span>
           </a>
-          <p className="cta-band-quote" lang="he" dir="rtl">הֲפֹךְ בָּהּ וַהֲפֹךְ בָּהּ דְּכֹלָּא בָהּ</p>
+          <p className="cta-band-quote" lang="he" translate="no" dir="rtl">הֲפֹךְ בָּהּ וַהֲפֹךְ בָּהּ דְּכֹלָּא בָהּ</p>
           <p className="cta-band-quote-en">"Turn it over and over, for everything is in it." · Avot 5:22</p>
         </Reveal>
       </section>
 
       <footer className="landing-footer">
         <div className="landing-footer-inner">
-          <span className="footer-dedication" lang="he" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
+          <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
           <span className="lf-version">v{PLATFORM_VERSION}</span>
         </div>
       </footer>

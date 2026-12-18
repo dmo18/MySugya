@@ -22,6 +22,26 @@ function collectPageErrors(page) {
 }
 
 test.describe('Yoma daf smoke test', () => {
+
+  // A browser's page translator must not rewrite Hebrew: Chrome turned the
+  // heading "יח עמוד ב" into "Page 2" and the header "יח:" into "Unit:".
+  // Every element that holds Hebrew text is marked translate="no".
+  test('keeps Hebrew text out of the browser page translator', async ({ page }) => {
+    await page.goto(`/index.html?module=${MODULE_KEY}&daf=18b`);
+    await expect(page.locator('.line').first()).toBeVisible();
+    const exposed = await page.evaluate(() => {
+      const out = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+        if (!/[\u05D0-\u05EA]/.test(n.nodeValue)) continue;
+        const el = n.parentElement;
+        if (!el || el.closest('[translate="no"]')) continue;
+        out.push(el.className + ': ' + n.nodeValue.trim().slice(0, 40));
+      }
+      return out;
+    });
+    expect(exposed).toEqual([]);
+  });
   test('renders daf 2a content, Rashi, previous navigation, mobile layout, and dark mode', async ({ page }) => {
     const pageErrors = collectPageErrors(page);
 
