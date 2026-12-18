@@ -29365,7 +29365,7 @@ const DAF_CONTENT = {
   "13a": {
     canonicalRef: "Yoma 13a",
     daf: "13a",
-    summary: "The amud opens with two rulings that the halacha follows R. Yosei (the first was begun at the foot of 12b): R. Yosei concedes that if the second priest transgressed and served, his service is valid, and, in Rav Yehuda's report of Rav, that if the first dies the second returns to his service. The Gemara asks why Rav needed to say the second point and answers: lest you say he would be like a rival (tzarah) made during the first's lifetime. The Gemara then quotes R. Yehuda's view in the Mishnah that they even prepare another wife for the Kohen Gadol, and asks why the Rabbanan, who are concerned for impurity, are not concerned for his wife's death; for them it answers that impurity is common and death is not. The Mishnah's Sages told R. Yehuda that there would be no end to the matter; the Gemara says they spoke well, and explains that R. Yehuda is concerned for one death and not for two, while the Rabbanan, if there is cause for concern, are concerned even for two. Asked why the Rabbanan do not apply that to their own replacement priest, the Gemara answers for them that the Kohen Gadol is diligent, and that making a rival for him makes him more diligent still. Finally the Gemara asks how a prepared wife can be 'his house': she must be betrothed, then married, which gives him two houses, so he divorces her on a condition. Four conditions are tried (that she die, that she not die, that one of the two die, that her counterpart not die), each meets an objection, and Rava's rule on what counts as severance is cited against a get of this kind. The objection to the fourth condition is cut off at the foot of the amud and continues on 13b. Rashi remarks that the answers in this sugya cannot stand, and that it teaches 'if you say so, one can answer thus'.",
+    summary: "The amud opens with two rulings that the halacha follows R. Yosei: R. Yosei concedes that if the second priest transgressed and served, his service is valid, and, in Rav Yehuda's report of Rav, that if the first dies the second returns to his service. The Gemara asks why Rav needed to say the second point and answers: lest you say he would be like a rival (tzarah) made during the first's lifetime. The Gemara then quotes R. Yehuda's view in the Mishnah that they even prepare another wife for the Kohen Gadol, and asks why the Rabbanan, who are concerned for impurity, are not concerned for his wife's death; for them it answers that impurity is common and death is not. The Mishnah's Sages told R. Yehuda that there would be no end to the matter; the Gemara says they spoke well, and explains that R. Yehuda is concerned for one death and not for two, while the Rabbanan, if there is cause for concern, are concerned even for two. Asked why the Rabbanan do not apply that to their own replacement priest, the Gemara answers for them that the Kohen Gadol is diligent, and that making a rival for him makes him more diligent still. Finally the Gemara asks how a prepared wife can be 'his house': she must be betrothed, then married, which gives him two houses, so he divorces her on a condition. Four conditions are tried (that she die, that she not die, that one of the two die, that her counterpart not die), each meets an objection, and Rava's rule on what counts as severance is cited against a get of this kind. The objection to the fourth condition is cut off at the foot of the amud and continues on 13b. Rashi remarks that the answers in this sugya cannot stand, and that it teaches 'if you say so, one can answer thus'.",
     sugyot: [
       {
         id: "yoma-13a-s01",
@@ -29381,7 +29381,7 @@ const DAF_CONTENT = {
         display: {
           title: "Halacha like R. Yosei, and the second priest returns when the first dies",
           oneLine: "Two rulings follow R. Yosei: service done by the second priest in violation is valid, and Rav adds that if the first dies the second returns to his service.",
-          whats: "The amud opens in the middle of a ruling begun at the foot of 12b: the halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. Rav Yehuda then reports in Rav's name: the halacha follows R. Yosei, and R. Yosei concedes that if the first dies, the second returns to his service. The Gemara asks: that is obvious! It answers: lest you say that he would be like a rival (tzarah) made during the first's lifetime, Rav teaches us that he returns.",
+          whats: "The amud opens with a ruling: the halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. Rav Yehuda then reports in Rav's name: the halacha follows R. Yosei, and R. Yosei concedes that if the first dies, the second returns to his service. The Gemara asks: that is obvious! It answers: lest you say that he would be like a rival (tzarah) made during the first's lifetime, Rav teaches us that he returns.",
           hint: "If the second priest was barred while the first lived, why would anyone think he stays barred after the first dies?"
         },
         learning: {
@@ -29409,7 +29409,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "ruling",
             label: "Halacha like R. Yosei, said twice",
-            speaker: "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav",
+            speaker: "Unnamed on this amud (the first ruling); Rav Yehuda citing Rav",
             text: "The halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. Rav Yehuda says in Rav's name: the halacha follows R. Yosei, and R. Yosei concedes that if the first dies, the second returns to his service.",
             sourceRefs: [
               {
@@ -29687,7 +29687,7 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "That the Kohen Gadol needs a wife ('his house') on Yom Kippur; the verse is cited in the next topic on this amud.",
+          "That the Kohen Gadol needs a wife ('his house') on Yom Kippur, from the Mishnah's verse 'and he shall atone for himself and for his house' (Leviticus 16:6).",
           "That a replacement priest is prepared for the Kohen Gadol in case he cannot serve; on this amud the Gemara speaks of impurity."
         ],
         misconceptions: [
