@@ -1,0 +1,317 @@
+{
+ "reviewId": "mc1-14b-c6",
+ "daf": "14b",
+ "pageReading": "Lines 1-3 Abaye resolves R. Akiva: serves all day, sprinkled toward evening, immerses. Lines 3-15 incense before lamps vs Tamid; Rav Huna says Tamid is R. Shimon Ish HaMitzpa; refuted by baraita lines 11-14; R. Yochanan says Seder Yoma is his. Lines 16-31 Yoma vs Yoma lottery; Abaye: two lamps vs five; Gemara objects from Abaye's order (blood between); Abba Shaul vs Rabbis baraita; Abba Shaul's verse; Rabbis cut off at be'idan.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בהטבת שתי נרות"
+   },
+   "problem": "Abaye says two lamps (שתי נרות) and five, not three.",
+   "fix": "Use two lamps."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שתי נרות"
+   },
+   "problem": "Remaining lamps are two, not three; and five and three in misconception.",
+   "fix": "Say two."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three lamps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "שתי נרות"
+   },
+   "problem": "Same wrong number three for two.",
+   "fix": "Two lamps."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Five lamps or three?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "שתי נרות"
+   },
+   "problem": "Title gives three instead of two.",
+   "fix": "Five lamps or two?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three mishnayot of Yoma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "סדר יומא אסדר יומא"
+   },
+   "problem": "Only two mishnayot of Yoma contradict, not three.",
+   "fix": "Say the two mishnayot."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "the three orders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "לאבא שאול הא לרבנן"
+   },
+   "problem": "Two orders (Abba Shaul and the Rabbis), not three.",
+   "fix": "the two orders",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלמא קטורת ברישא"
+   },
+   "problem": "Step 1 is the Gemara's contradiction, Rabbi Yochanan speaks only later at line 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "R. Shimon agrees with Tamid's anonymous mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבי שמעון איש המצפה משנה בתמיד"
+   },
+   "problem": "The teaching shows R. Shimon disagrees with Tamid's mishna.",
+   "fix": "disagrees with"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 finalRuling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולפניא מדו עליה"
+   },
+   "problem": "Page gives Abaye's resolution, no stated halachic ruling; and it copies the takeaway.",
+   "fix": "Empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולפניא מדו עליה"
+   },
+   "problem": "Rambam is not on this page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "P1 continuation / wrong layer",
+   "quote": "their reading of the Mishnah begins with the word 'at the time' (be'idan) and continues on the next amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ורבנן מאי קאמר רחמנא"
+   },
+   "problem": "The Rabbis' reading is of the verse, not the Mishnah, and the page does not say their reading begins with be'idan; only that the sentence is cut off.",
+   "fix": "The sentence is cut off at the foot of the amud and continues on the next amud."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "northeastward, one sprinkling like the letter gamma",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שיטביל ראשי גבעולין ויזה"
+   },
+   "problem": "English of Rashi 1 and 18 are exchanged; 1 gives the gamma sprinkling for a line on dipping the hyssop.",
+   "fix": "Swap the English."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "sound in the courtyard, as it says (Psalms 55)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "בבית אלהים נהלך ברגש"
+   },
+   "problem": "English of Rashi 28 and 49 are exchanged.",
+   "fix": "Swap the English."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong direction",
+   "quote": "he agrees with the unattributed mishna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דפליג אסתמיה דמסכת"
+   },
+   "problem": "פליג means disagrees.",
+   "fix": "disagrees with"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב הונא"
+   },
+   "problem": "Rav Huna speaks, speaker field says Gemara.",
+   "fix": "Rav Huna",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Hebrew grammar of Rashi verse quotes beyond those read"
+ ]
+}

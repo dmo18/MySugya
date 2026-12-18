@@ -1,0 +1,7 @@
+Ledger audit mc1-15b-l6 (Yoma 15b), filled in place at /tmp/mc/15b/l6/ledger.json.
+1. Entries filled: 176 across the four topics (s01 33, s02 66, s03 32, s04 45). METADATA entries carry a one-sentence note and no quote.
+2. Claims quoted: 326. Gemara quotes are by Vilna line, Rashi quotes by entry number, and conceptRefs by segment id. Previous-amud quotes (src p) are used only for the s01 speaker and its background item. For that I declared the s01 continuity as 15a lines 44 to 47.
+3. Defects recorded: 1 at S3 (S1=0, S2=0), on yoma-15b-s02 display.whats. It attributes the order of sprinkling to R. Shimon Ish HaMitzpah "as the English shown notes", and no Hebrew line of that topic names him. The name stands only in the Sefaria English shown beside the Hebrew. I did not write a leadRuling. In the staleContentSweep I put this under claim_unsupported_by_physical_daf as a note and left found false.
+4. Sweep and end state: all 16 staleContentSweep categories are found=false for every topic, each with a note naming what I looked at. dafEndState is COMPLETE for s01 to s03 and OTHER_OPEN_CONTINUATION for s04. The amud ends mid-list: line 30 gives the southwest chamber, and the catchword on line 31 begins the next amud. No finding in the owner layers (Sefaria English, layout).
+5. Checker result: every quote passes the ledger checker. The only remaining output is the S3 defect above, which the lead must repair or rule S3 or NONE. The checker still reports "ledger check: FAIL" because of that one entry.
+mc1-15b-l6: entries=176 claims=326 defects S1=0 S2=0 S3=1

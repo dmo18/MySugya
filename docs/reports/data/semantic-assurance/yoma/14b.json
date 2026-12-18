@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "14b",
- "candidateFingerprint": "3c4d4aab6ad32ddf690652bd95f30754a8044ecbe18ad513db4a13f1bcbbb27c",
+ "candidateFingerprint": "ce55a9db81a204b94ef02fd15edd8e09b08852301c9efd57a734bcf7650b25ba",
  "layerFingerprints": {
   "writeup": "fbf09769e1d6c31425af6c3243581e4d2f889828dfa08564278991829fe6781a",
   "rashiEn": "eb66996113e2367f3c062f269b8287b5a2e849b0586c0147f73b4bdf42511584",
   "rashiLink": "919b27297775c2342d73ac25e766e1569849a55035ec1a48346a600468e4118e",
-  "segmentEn": "332a12f23be6808a1b6349f2236c0f6153959d3f83f2ea6f6a7c730f21ae533e",
+  "segmentEn": "312a1e82cfe9f94ed756b6f9df876dc7cc9552e6a05d211ad093fedc24785da1",
   "layout": "8153ddf5e0bf4685f47097524e44fb5a1ea8b2432aa0f3bad9c6d3fa8e3f64ba",
   "rashiHe": "e95b82396cd4cbcd6d13bc91d6396eb218cc878f706a2ff1a36cf33be05b6618"
  },
@@ -188,12 +188,79 @@
     "handback": "af2b3c27e6390aa35ddeb985d9075460697e93ff239f1b26146f465ef4184a70"
    },
    "ledgerEntries": 171,
-   "ledgerClaims": 355,
+   "ledgerClaims": 355
+  },
+  {
+   "reviewId": "mc1-14b-c5",
+   "contextId": "a729d9916f8526b44",
+   "role": "confirmation",
+   "candidateFingerprint": "ce55a9db81a204b94ef02fd15edd8e09b08852301c9efd57a734bcf7650b25ba",
+   "reviewerModel": "opus",
+   "agentId": "a729d9916f8526b44",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "38d566d3b98566f429df7f5b8e343c48060dfcf3cb92c37736f3e567eb14cbfa",
+    "handback": "e7529080a3c154ec9c693e3833bd30d04ca1e530614bcd93aead78d912966ea0",
+    "key": "20a67e7b585c90f7a7feca6f017c94ee4bc011a298af6dfdf133634e92fe1240"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-c6",
+   "contextId": "aa3e5b0086ae3360d",
+   "role": "confirmation",
+   "candidateFingerprint": "ce55a9db81a204b94ef02fd15edd8e09b08852301c9efd57a734bcf7650b25ba",
+   "reviewerModel": "sonnet",
+   "agentId": "aa3e5b0086ae3360d",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "28d5bb755b27591f6dfb0f90475806432843e3a48ef8d868d9214008dbbe0b1c",
+    "handback": "e99cbb73c032b78d7d2428b66bc59b30aaff8492f21f636fddf6462c9751224e",
+    "key": "df187a5797970a779f6e78db5848c2a2f19e08e469cd5a7e65865c905d963119"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-l3",
+   "contextId": "a5f8b500d8a202096",
+   "role": "ledger",
+   "candidateFingerprint": "ce55a9db81a204b94ef02fd15edd8e09b08852301c9efd57a734bcf7650b25ba",
+   "reviewerModel": "sonnet",
+   "agentId": "a5f8b500d8a202096",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "4196aaefc5548b3d39ba725fb853d5cce04f791b61d4f98307ed7bf2cc014661",
+    "handback": "101650019d929a3484cb146b10343334c56efefd2396b9ef74450aa795c87bc3"
+   },
+   "ledgerEntries": 171,
+   "ledgerClaims": 403,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a4b272e3c0691820f7d7664c7ca8dca888e68ff03df37862ed9b56eba3277bf3",
- "independentRulingsSha256": "29f5894055626adc35ac07f1adc70e23ba0c92b96a2a7eac665cf38d6d9cec61",
+ "adjudicationSha256": "9ea1f73da56b72806f067ebaa0929993ff3fdbf6e6f3641bdc214e86211e8ad7",
+ "independentRulingsSha256": "c00a47d7f79dbb1cc4a76ce124158dc31d0bf1ad4cf45b39d1c20846f1978411",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -204,8 +271,7 @@
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
- "withdrawn": {
-  "date": "2026-12-17",
-  "reason": "Withdrawn so the shown Sefaria English can be corrected: Exodus 30:8 cited for words of Exodus 30:7 at l28. Five outside sources and two blind outside checkers confirmed the error (docs/reports/sefaria-english-outside-check-2026-12-17.md). The page is re-measured after the correction."
- }
+ "notes": [
+  "Measured again on 2026-12-17 after an owner-approved correction of the shown Sefaria English (docs/reports/sefaria-english-outside-check-2026-12-17.md). Only the shown English changed; the write-up, Rashi English and links are as in the previous measured version. Two fresh blind reviews (mc1-14b-c5, mc1-14b-c6, opus and sonnet), a new ledger audit (mc1-14b-l3) and an independent sonnet adjudicator ruled on the corrected page."
+ ]
 }

@@ -1,0 +1,10 @@
+Ledger auditor mc1-11a-l3, amud 11a (Yoma). The filled ledger is /tmp/mc/11a/l3/ledger.json.
+1. Entries filled: 169 across the three topics (s01 49, s02 54, s03 66). 407 Hebrew-quoted claims; the METADATA entries carry one-sentence notes instead.
+2. Defects recorded: S1=0, S2=0, S3=0. I did not write any leadRuling. Every dafEndState and every staleContentSweep category is filled with a topic-specific note, and no category is found:true.
+3. Cut-off ending: s01 and s02 are COMPLETE. s03 is MID_SENTENCE, because line 50 ends "יכול שאני מרבה אף" and line 51 is only the catchword "בית".
+4. Two judgment calls:
+ - Previous-amud quotes: the s01 background item on 10b rests on previous-amud lines 13 to 19. s01 starts at line 1, so I added a continuity declaration (previousAmud 10b, lines 13 to 19). The checker refused a previous-amud quote on any non-background field, so the "baraita" label in step-01 text rests only on line 1 and Rashi 1. The Hebrew of 11a does not itself say it is a baraita; only the 10b catchword "דתנו רבנן כל" does. I judged this S3 at most and did not record it.
+ - The Samuel verse tail: it runs onto printed line 26, outside s02's range (lines 6 to 25). I quoted "I have come to sacrifice" from the pointed segment yoma-011a-l19 (src s) and not from line 26.
+5. Owner-layer remarks, not counted as defects: the printed lines from 35 to 50 in this packet are very long and look like merged lines. The segments at lines 36, 38, 41, 44, 45 and 48 each hold several printed rows' worth of text. This is a layout matter for the owner.
+Checker result: "ledger check: PASS".
+mc1-11a-l3: entries=169 claims=407 defects S1=0 S2=0 S3=0

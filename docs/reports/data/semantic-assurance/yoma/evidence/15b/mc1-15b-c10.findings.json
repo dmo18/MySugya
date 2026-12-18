@@ -1,0 +1,207 @@
+{
+ "reviewId": "mc1-15b-c10",
+ "daf": "15b",
+ "pageReading": "Lines 1-2: end of Rabba bar Sheila's answer that tohoro is the body of the altar (Exodus 24:10). 2-14: three questions on the sprinkling order of R. Shimon Ish HaMitzpah (olah first; NE/SW because SE had no base; NE first since all turns go right, he meets it first). 14-19: perhaps chatat of New Moon takes olah procedure; rejected from 'upon the olat hatamid' (cast a matter of chatat upon olah). 19-31: Tamid mishna puts Chamber of Lambs NW with four chambers; Middot baraita raised against it: four chambers of Beit HaMoked, two sacred, two non-sacred, SW was the sacrificial lambs chamber; line 31 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in sacred ground and three in non-sacred ground",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-015b-l26",
+    "quote": "שְׁתַּיִם בַּקּוֹדֶשׁ"
+   },
+   "problem": "The source says two chambers in sacred ground and two in non-sacred ground, not three and three (which also exceeds four).",
+   "fix": "two in sacred ground and two in non-sacred ground"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "three sources",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-015b-l26",
+    "quote": "אַרְבַּע לְשָׁכוֹת הָיוּ"
+   },
+   "problem": "The page has two sources (the Tamid mishna and the one raised against it), not three.",
+   "fix": "two sources"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: on the altar's top",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "problem": "The Gemara says only the body of the altar itself; 'on its top' and the clearing of incense are Rashi's explanation.",
+   "fix": "Rashi explains: on the altar's top, called tohoro because ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אגופיה דמזבח"
+   },
+   "problem": "No ruling is stated in these topics; the field presents the write-up's own takeaway as halacha.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "על עולת"
+   },
+   "problem": "The page says nothing about a general rule of stringency in doubt.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Gemara reads the Mishnah as putting the chatat matter on the olah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דכתיב על עולת"
+   },
+   "problem": "The Gemara reads a verse (Numbers 28:15), not a Mishnah.",
+   "fix": "the Gemara reads the verse as putting the chatat matter on the olah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not translating its line",
+   "quote": "and gives him money according to the libations he needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אחת כשהצפון כלה למזרח"
+   },
+   "problem": "The English of entries 12 and 62 are exchanged: 12 is about the base ending toward the east, 62 about the seals and libations.",
+   "fix": "swap the English of 12 and 62"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not translating its line",
+   "quote": "this is from Rami bar Yechezkel's mishna,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "היתה אמה היסוד"
+   },
+   "problem": "The English of entries 16 and 21 are exchanged: 16 says the cubit of base of the whole east, 21 says it is from Rami bar Yechezkel's mishna.",
+   "fix": "swap the English of 16 and 21"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English not translating its line",
+   "quote": "taught the order of the day? It is Rabbi Shimon Ish HaMitzpah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בנתינת כבש המזבח"
+   },
+   "problem": "The English of entries 25 and 49 are exchanged: 25 speaks of placing the ramp to the south, 49 of which tanna taught the order of the day.",
+   "fix": "swap the English of 25 and 49"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Verse and cross-tractate citations in Rashi (Zevachim, Middot, Shekalim, Arachin) not verified outside the packet."
+ ]
+}
