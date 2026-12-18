@@ -28785,7 +28785,7 @@ const DAF_CONTENT = {
         daf: "12b",
         vilnaLine: 22,
         he: "ומצנפת ואבנט אין ביניהם אלא",
-        en: "and the turban, there is nothing between them except",
+        en: "and the turban and the belt; there is nothing between them except",
         enSource: "ai_helper_translation",
         source: "talmud.dev",
         confidence: "helper",
