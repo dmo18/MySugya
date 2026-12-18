@@ -1,0 +1,441 @@
+{
+ "module": "yoma",
+ "daf": "20b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-20b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "aeec404374016c03a",
+   "rulings": {
+    "mc1-20b-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean packet rashi[3].en reads 'even ash that is well consumed - but did you not say that half of it is for removal' and rashi[35].en reads 'priests, to your service' matching אפילו דשן המעוכל יפה and כהנים לעבודתכם; the swap exists only in the reviewer's planted copy."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[15].en is 'that there is no need to burn from that early hour onward' matching שאין צריך להקטיר מן השכמה ואילך, and rashi[39].en is the sage whispering, matching החכם לוחש לו; no swap in the clean text."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[45].en is 'A pipe for free men, it plays' matching אבוב לחרי זמר, and rashi[52].en is 'before you, who are not as great as them' matching לפניך שאינך גדול כמותם; no swap in the clean text."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean takeaway.text of sugyot[0] has no sentence about later generations; it ends after 'a contradiction that a fixed reading cannot escape', so the quoted sentence is only the planted insertion, not a defect of the clean page (הלכך בכל יום תורמין את המזבח)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].misconceptions[0].correction says 'What R. Yochanan rejects is treating it as the Torah-fixed deadline', which is right for אלא אמר ר' יוחנן ... תן בקר לבקרו של לילה; 'accepts' exists only in the planted copy."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].learning.ahaMoment says 'R. Yochanan turns the verse's apparent redundancy into a feature', correctly placing the redundancy in the verse (ומה ת\"ל עד הבקר); the 'Mishnah' wording is only the plant."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The fasting reason is on the page: Rashi on line 33 says ואיכא חולשא. דתעניתא ('from the fast') and Sefaria's English for line 33 says 'the weakness of the High Priest due to the fast'; Rashi 22 (שהרי עליו לבדו הוא מוטל) adds a second reason but does not exclude the fast, so the write-up is not wrong."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1] says 'two options' in display.whats, 'two completely different pictures' in coreTension, 'two equally literal meanings' in takeaway.text and 'the two readings' in the correction, matching רב אמר קרא גברא רבי שילא אמר קרא תרנגולא; 'three' is only in the planted copy."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].display.whats says 'R. Sheila replied with two options', but R. Sheila said 'Let the Master rest' and it was Rav who answered אמרי אינשי אי תגרת ליה פוץ עמריה / מעלין בקדש ולא מורידין (Sefaria: Rav 'said to him: People say'); the wrong speaker is in the clean text. Wrong speaker is S1."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].quizSeeds[0].question says 'instead of being settled by baraita', correct for תניא כותיה דרב תניא כותיה דרבי שילא; 'Mishnah' is only in the planted copy."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P3 says finalRuling must be empty for an unresolved dispute; clean sugyot[1].finalRuling is 'Dispute unresolved; both Rav ... and R. Sheila ... have baraita support' for תניא כותיה דרב תניא כותיה דרבי שילא, a status note and not a ruling the lines state. It takes no side, so S3."
+     },
+     "F21": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].display.whats ends 'Rome's din and the sun's noise cancel each other.' with no Rambam sentence; the quoted ruling exists only in the planted copy, and the passage מפני מה אין קולו של אדם נשמע ביום is the topic it describes."
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].lineRange ends at endVilnaLine 49 while the page has 45 printed lines (line 44 ends וקול נשמה בשעה שיוצאה מן הגוף וי\"א אף לידה and line 45 is the catchword ויש); a range running past the page is a coordinate error, S3 under P11."
+     },
+     "F27": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.coreMove never mentions the sawdust named la with Nebuchadnezzar's verse (והאי חירגא דיומא לא שמיה ... וכל דיירי ארעא כלא חשיבין) nor the baraita of three sounds (שלש קולות הולכין מסוף העולם ועד סופו); a secondary detail left out is S3."
+     }
+    },
+    "mc1-20b-d2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean text does not put R. Chiyya where R. Sheila belongs: the dispute (רבי שילא אמר קרא תרנגולא), the guest scene (רב איקלע לאתריה דרבי שילא) and 'Rav later cited his precedent with R. Chiyya' are correctly attributed, and the suggested fix would introduce an error; the swap is only the plant. The clean misreading of the proverb is ruled under F3 and F4."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].argumentFlow[2].text says 'when I stood before R. Chiyya ... he did not object. Once R. Sheila realized this was Rav, he offered to let him rest', which matches כי הוה קאימנא עליה דר' חייא and מר ניהו רב נינח מר; the exchange is only in the planted copy."
+     },
+     "F3": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[1].text glosses the proverb as 'meaning R. Chiyya already accepted his interpretation', but אבוב לחרי זמר לגרדאי לא מקבלוה מיניה says only that the flute pleases the free and the weavers do not accept it (Sefaria: 'accepted by Torah scholars greater than you'; Rashi 50: 'many great officers'). R. Chiyya is named only on the next line, as one who said nothing. A named person is put in Rav's mouth that the proverb does not name, S2 under P5; the reviewer's R. Sheila wording is the planted variant, but the same field is wrong in the clean text."
+     },
+     "F4": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.coreMove says Rav defended himself 'by citing that R. Chiyya had already accepted the same interpretation from him, using a proverb about a flute'; the proverb אבוב לחרי זמר לגרדאי לא מקבלוה מיניה names no one, and R. Chiyya's silence (ולא אמר לי ולא מידי) is a separate later statement, so the write-up misstates what Rav's proverb cites. S2 as in F3; the R. Sheila wording is only the plant."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].display.hint says Rav's pride 'being validated by R. Chiyya', not by R. Sheila, who held רבי שילא אמר קרא תרנגולא; the 'validated by R. Sheila' wording is only in the planted copy."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].argumentFlow[3].text says 'A baraita supports Rav', matching תניא כותיה דרב; 'Mishnah' is only the plant."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Neither clean sugyot[1].learning.ahaMoment nor sugyot[2].learning.takeaway.text contains a sentence about later generations; the quoted sentence exists only in the planted copy (מאי קריאת הגבר)."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].misconceptions[0].correction reads 'What R. Yochanan rejects is treating it as the Torah-fixed deadline', correct for אלא אמר ר' יוחנן; 'accepts' is only the plant."
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].lineRange ends at endVilnaLine 49 but the page has 45 printed lines (line 45 is the catchword ויש); the range overruns the page, a coordinate error, S3 under P11."
+     },
+     "F29": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[6].en is 'both for burning that which is not yet consumed and for removal', matching בין להקטרה שאין מעוכלין בין להרמה; the swap with entry 41 exists only in the planted copy."
+     },
+     "F30": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[41].en is 'that they understand. And he was explaining, keriat hagever', matching שהן שומעין: וקא מפרש קרות הגבר; the swap is only the plant."
+     },
+     "F31": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[8].en is 'consuming in the limbs once the fire has taken hold of them', matching עיכול באברים שמשלה בהן האור; the swap is only the plant."
+     },
+     "F32": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[49].en is 'in their eyes; and it is a proverb, meaning: this explanation', matching בעיניהם ומשל הוא כלומר פירוש זה; the swap is only the plant."
+     },
+     "F33": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[29].en is 'trodden in a winepress, for there they gathered the ash of the whole', matching הנדרך בגת ששם כנסו אפר של כל; the swap is only the plant."
+     },
+     "F34": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[52].en is 'before you, who are not as great as them, and', matching לפניך שאינך גדול כמותם ולא; the swap is only the plant."
+     },
+     "F35": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean rashi[53].en renders מר הוא רב as 'Is the master not Rav', adding a 'not' the Hebrew lacks (Sefaria: 'Is the Master Rav?'). The negated question still expresses recognition, so the sense survives and it is not a reversal; an added word that does not change the meaning is S3 under P7."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-20b-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a4cf0a1e52c459d9c",
+   "rulings": {
+    "mc1-20b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean coreTension says removal before midnight 'would be invalid', which matches the objection 'מחצות דאורייתא היא היכי מקדמינן'. Nothing in the clean text says valid."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean coreMove attributes the whole-night-valid reading to Rashi ('Rashi explains that the verse makes the whole night valid'), not to the Gemara, whose words on lines 2 to 5 are 'תן בקר לבקרו של לילה'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean takeaway.text says 'three start times', matching the Hebrew 'בקריאת הגבר... מחצות... מאשמורת הראשונה' (three times)."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[1] takeaway.text ends after the Gevini call and has no sentence about later practice; the Gemara 'תניא כותיה דרב תניא כותיה דרבי שילא' is reported as an open dispute."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[1].finalRuling is an empty string, which is correct for the undecided dispute 'רב אמר קרא גברא רבי שילא אמר קרא תרנגולא' (P3)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[2].finalRuling is an empty string, correct for a narrative topic 'מפני מה אין קולו של אדם נשמע ביום' (P3)."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. Every listed clean field credits R. Levi ('דאמר רבי לוי מפני מה אין קולו של אדם', line 35); the only 'Rabba' in the topic is 'Rabba bar bar Chana' for line 32."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean text says 'Rabba bar bar Chana citing R. Yochanan' in whats, argumentFlow[0], visualizableElements[0] and glossary[0], matching 'ואמר רבה בר בר חנה אמר רבי יוחנן'. No 'R. Levi bar bar Chana' occurs."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[30].en is 'festival period, and it was in the middle of the altar', which translates 'ימות החג והוא באמצע המזבח'."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[46].en is 'before the freeborn plays a pleasant, sweet tune', which translates 'לפני בני חורים זמר נאה וערב'."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[41].en is 'that they understand. And he was explaining, keriat hagever', which translates 'שהן שומעין: וקא מפרש קרות הגבר'."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[54].en is 'to rise and translate before Rabbi Chiyya, who is', which translates 'לקום ולתרגם לפני ר' חייא שהוא'."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[43].en is 'that which Rabbi Sheila had whispered to him, keriat hagever, in the', which translates 'שלחש לו ר' שילא קרות הגבר לשון'."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[59].en is 'to finish it. Gevini the crier - Gevini the proclaimer...', which translates 'לגומרה: גביני כרוז. גביני המכריז: דאמר מר'."
+     }
+    },
+    "mc1-20b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[1] fields say 'Rav came to R. Sheila's place', matching 'רב איקלע לאתריה דרבי שילא'; R. Chiyya appears only as the sage Rav stood before on line 18."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. Clean whats and argumentFlow[2] say Rav stood before R. Chiyya, who said nothing, and R. Sheila answered 'Is the master Rav? Let the master rest', matching 'עליה דרבי חייא... ולא אמר לי ולא מידי... מר ניהו רב'."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[1].finalRuling is an empty string, correct for the Rav and R. Sheila dispute 'מאי קריאת הגבר רב אמר קרא גברא' (P3)."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[2].finalRuling is an empty string, correct for the narrative 'מעשה באגריפס המלך' (P3)."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean sugyot[2] takeaway.text has no sentence about later generations; it ends with R. Levi's teaching on the sun's sphere ('אלמלא גלגל חמה' is not tied to practice)."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean coreTension says removal before midnight 'would be invalid', which fits 'היכי מקדמינן'."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean takeaway.text says 'three start times', matching 'בקריאת הגבר או סמוך לו... מחצות... מאשמורת הראשונה'."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted change only. The clean coreMove says 'R. Yochanan reads the verse differently', which fits 'ממשמע שנאמר כל הלילה אינו יודע שהוא עד הבקר'. It does not say he reads the Mishnah differently."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[19].en 'its time entirely according to the occasion: on an ordinary day' translates 'זמנה הכל לפי שעה בכל יום', and rashi[35].en 'priests, to your service' translates 'כהנים לעבודתכם כדקתני בברייתא'."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[20].en 'since the offerings are not numerous, and the day suffices' translates 'דלא נפישי קרבנות ורב להם היום', and rashi[41].en translates 'שהן שומעין: וקא מפרש קרות הגבר'."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Planted exchange only. Clean rashi[31].en 'and at times there was upon it about three hundred kor' translates 'ופעמים שהוא עליו כג' מאות כור', and rashi[57].en translates 'תגרת ליה פוץ עמריה. אם נשכרת אצל אדם'."
+     }
+    },
+    "mc1-20b-l1": {
+     "yoma-020b-s03|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The field says 'R. Levi explains why a voice is not heard by day... the dust seen by day is called La', crediting the La sentence to R. Levi, but line 35 has no speaker before 'והאי חירגא דיומא לא שמיה'. A named speaker is given words the Hebrew does not name (P5 S2). Not softened to S3."
+     },
+     "yoma-020b-s03|glossary[1].en": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The English says 'R. Levi says its name is La', but the Hebrew 'והאי חירגא דיומא לא שמיה' has no 'אמר רבי לוי' before it; the Gemara's own sentence is put in a named sage's mouth (P5 S2). If the page cannot decide, it is not cleared."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-20b-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "aa3845dde8913496f",
+   "rulings": {
+    "mc1-20b-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].learning.coreTension says removing the ash before midnight 'would be invalid', which matches היכי מקדמינן; the 'valid' wording exists only in the planted copy, so nothing in the clean text is wrong."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text has no sentence about later generations; it only gives the schedule of הלכך בכל יום תורמין את המזבח, so the finding describes planted text only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean takeaway says 'two readings' (Rav and R. Sheila: רב אמר קרא גברא רבי שילא אמר קרא תרנגולא) and quizSeeds[1] asks 'What two versions', matching the two answers; the 'three' is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, as P3 requires for the undecided dispute of תניא כותיה דרב תניא כותיה דרבי שילא; the filled-in bottom line is planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean misconceptions[1].correction reads 'Rashi explains it as respect', crediting Rashi (לך ושב בכבודך שאיני כדאי שתהא מתורגמני) correctly; 'The Gemara states it' is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] fields (whats, argumentFlow[0], visualizableElements[0], glossary[0]) all say Rabba bar bar Chana citing R. Yochanan, matching ואמר רבה בר בר חנה אמר רבי יוחנן; the exchanged names are planted only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove says 'compares the two calls' and quizSeeds[0] asks 'What two further points', matching דהכא איכא חולשא והכא ליכא חולשא and והכא יממא והתם לילא; 'three' is planted only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[12].en is 'give another early-morning to the morning of the night' for תן השכמה אחרת לבקרו של לילה and rashi[22].en is the weakness of the High Priest for דכ\"ג שהרי עליו לבדו; no exchange in the clean text, planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[29].en is 'trodden in a winepress, for there they gathered the ash' for הנדרך בגת and rashi[33].en is 'first watch. The man called' for קרא גברא מכריז; no exchange in the clean text, planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[56].en is 'for I am not worthy that you be my translator' for שאיני כדאי שתהא מתורגמני and rashi[60].en is the High Priest confessing over his bull, matching מתודה על פרו ביום הכפורים; no exchange, planted only."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].misconceptions[1].correction cites 'lines 35 to 40' for R. Levi, but his statement ends at מפני גלגל חמה שמנסר ברקיע כחרש המנסר בארזים (lines 35 to 37); the following 'La' sentence is unattributed. Loose coordinate, S3 under P2/P11."
+     }
+    },
+    "mc1-20b-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed clean field of sugyot[2] already names R. Levi, matching דאמר רבי לוי מפני מה אין קולו של אדם נשמע ביום; the R. Yochanan substitution is planted only."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats, argumentFlow[0], visualizableElements[0] and glossary[0] say 'citing R. Yochanan', matching אמר רבה בר בר חנה אמר רבי יוחנן מירושלים ליריחו עשר פרסי; 'R. Levi' there is planted only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats says 'R. Yochanan answers from the verse', matching ממשמע שנאמר כל הלילה; 'from the Mishnah' is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].visualizableElements[0].item says the whole night valid for removal (R. Yochanan, per Rashi), matching Rashi הכשר כל הלילה בין להקטרה בין להרמה; 'invalid' is planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].learning.takeaway.text ends after the mishna's three start times and has no sentence on a doubt treated stringently; nothing wrong beside הלכך בכל יום, the sentence is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].display.whats ends with the Gevini baraita (תניא כותיה דרב) and has no doubt-stringency sentence; the finding describes planted text only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].learning.takeaway.text says 'two readings, a man's call (Rav) and a rooster's call (R. Sheila)', matching אמר קרא גברא; 'three readings' is planted only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].quizSeeds[1].question reads 'What two versions of Rav's answer', matching איכא דאמרי and מעלין בקדש ולא מורידין; 'three' is planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, correct for a narrative topic (אלמלא גלגל חמה נשמע קול המונה של רומי); the 'halacha follows' sentence is planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[8].en is 'consuming in the limbs once the fire has taken hold of them' for עיכול באברים שמשלה בהן האור and rashi[34].en is the officer announcing 'stand up' for הממונה על הכרוז; no exchange, planted only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[16].en is 'and since it did not give a specific time within that morning' for וכיון שלא נתן זמן and rashi[59].en starts 'to finish it. Gevini the crier'; no exchange, planted only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[33].en is 'first watch. The man called' for הראשונה קרא גברא מכריז and rashi[54].en is 'to rise and translate before Rabbi Chiyya' for לקום ולתרגם לפני ר' חייא; no exchange, planted only."
+     }
+    }
+   }
+  }
+ ]
+}

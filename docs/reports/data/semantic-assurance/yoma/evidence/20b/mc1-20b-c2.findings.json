@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-20b-c2",
+ "daf": "20b",
+ "pageReading": "Lines 1-10: Gemara on the mishna (20a objection) asks how we advance/delay if midnight is Torah law; R. Yochanan: 'all the night... until morning' means give a morning to the morning of the night; therefore daily at keriat hagever or near it, Yom Kippur from midnight (High Priest weak), Festivals from first watch (many people and offerings, per the mishna's reason). Lines 11-27: what is keriat hagever? Rav: man called; R. Sheila: rooster called. Rav came to R. Sheila's place, no amora, Rav stood as amora and rendered 'man called'; Sheila: let the master say rooster; Rav: flute for nobles proverb. Rav: when I stood before R. Chiyya he said nothing. Sheila: Is the Master Rav? Let the Master rest. Rav: if you hired yourself comb his wool; some say: one raises in holiness and does not lower. A baraita for Rav and one for Sheila; the Rav one: Gevini the crier, heard three parasangs. Lines 28-44: Agrippa heard Gevini and sent gifts; the High Priest superior, 'Ana HaShem' heard in Jericho, ten parasangs per Rabba bar bar Hana citing R. Yochanan, though weak and by day versus Gevini not weak and by night; R. Levi: sun's sphere saws the sky; chirga la; Nebuchadnezzar; baraitot on sun and Rome, three sounds, some say also birth; line 45 catchword 'ויש'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav came to R. Chiyya's place",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רב איקלע לאתריה דרבי שילא"
+   },
+   "problem": "In topic 2 the sage who says 'the rooster called', in whose place Rav arrives and who has no amora, is R. Sheila, not R. Chiyya. The write-up names R. Chiyya for him (title, whats, tension, move, takeaway, steps, misconception, anchor, visualizable).",
+   "fix": "Replace R. Chiyya with R. Sheila in these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].glossary[2].en",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "when he gave this rendering before R. Sheila, R. Sheila said nothing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "עליה דר' חייא"
+   },
+   "problem": "Rav says he stood before R. Chiyya, who said nothing, and it is R. Sheila who answers 'Is the Master Rav? Let the Master rest.' The write-up reverses the two: R. Sheila is silent and R. Chiyya offers to release Rav (also in step label, step text, quiz question, blocker, glossary, coreMove).",
+   "fix": "Rav stood before R. Chiyya, who said nothing; R. Sheila said 'Is the master Rav? Let the master rest.'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this page keriat hagever has two readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מאי קריאת הגבר רב אמר קרא גברא"
+   },
+   "problem": "Bottom line filled in for a topic that is a dispute (Rav vs R. Sheila) with no ruling on this amud; the page states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara measures",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מעשה באגריפס המלך"
+   },
+   "problem": "Bottom line filled in for a narrative and comparison topic; no ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אלמלא גלגל חמה"
+   },
+   "problem": "Claims later practice; nothing on the page says anything about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "reversed term (valid/invalid)",
+   "quote": "removing the ash before midnight would be valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היכי מקדמינן"
+   },
+   "problem": "The objection is that if midnight is the Torah limit, advancing the removal before it should not be allowed ('how do we advance?'). The write-up says removal before midnight would be valid, which reverses the tension.",
+   "fix": "removing the ash before midnight would not be valid"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "the mishna's four start times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "בקריאת הגבר או סמוך לו"
+   },
+   "problem": "The page gives three start times (keriat hagever, midnight on Yom Kippur, first watch on the Festivals), as the same topic's visualizableElements say.",
+   "fix": "the mishna's three start times"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "R. Yochanan reads the Mishnah differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כל הלילה איני יודע"
+   },
+   "problem": "R. Yochanan expounds the verse 'all the night ... until morning', not the Mishnah.",
+   "fix": "R. Yochanan reads the verse differently.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "priests, to your service,' as is taught in the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "זמנה הכל לפי שעה בכל יום"
+   },
+   "problem": "The helper English of Rashi 19 and Rashi 35 are exchanged: each English line translates the other's Hebrew.",
+   "fix": "Swap the English of the two entries."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that they understand. 'And he was explaining, keriat hagever'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "דלא נפישי קרבנות ורב להם היום"
+   },
+   "problem": "The helper English of Rashi 20 and Rashi 41 are exchanged: each English line translates the other's Hebrew.",
+   "fix": "Swap the English of the two entries."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "you hired yourself to him, pick apart his wool' - if you hired yourself out to a man for a day's labor, whatever task he assigns you, even if it is demeaning, such as picking apart wool, which is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ופעמים שהוא עליו כג' מאות כור"
+   },
+   "problem": "The helper English of Rashi 31 and Rashi 57 are exchanged: each English line translates the other's Hebrew.",
+   "fix": "Swap the English of the two entries."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Segment English layer (Sefaria) only read for agreement, not judged as owner layer",
+  "Rashi quotes from the verse Daniel 4:32 and Tamid 28b not looked up"
+ ]
+}

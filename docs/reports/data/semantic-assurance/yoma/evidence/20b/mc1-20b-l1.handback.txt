@@ -1,0 +1,7 @@
+Ledger for Yoma 20b is filled in at /tmp/rev/mc1-20b-l1/ledger.json. The checker fails, and the only failures left are the two defects I recorded.
+- Entries: all 148 across the 3 topics, with 378 Hebrew claims quoted. The metadata entries carry specific notes.
+- Defects: S2 on s03 glossary[1].en, which credits the La sentence to R. Levi although line 38 names no speaker. S3 on s03 display.whats, which can be read the same way. Nothing else was rated S1 or S2. The sweep entry stale_speaker_or_attribution is marked found for s03. dafEndState is COMPLETE for s01 and s02, and OTHER_OPEN_CONTINUATION for s03.
+- The prerequisite item in s01 quotes the previous amud, and the checker required a continuity declaration. The template had none and the packet shows none, so I wrote one for s01 (continues from 20a lines 15 to 22). The lead should check it.
+- The amud-end claims in s03 are quoted from line 44, because the catchword on line 45 lies outside the topic's range. Rashi 62 is only the catchword and was too short to quote.
+- Checker result: FAIL. The only problems it reports are the two recorded defects above. Each needs a repair or a lead ruling of S3 or NONE.
+mc1-20b-l1: entries=148 claims=378 defects S1=0 S2=1 S3=1

@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-20b-c3",
+ "daf": "20b",
+ "pageReading": "L1-2: end of Rav Kahana's objection begun on 20a: if midnight (dividing burning from removal) is Torah law, how can removal be advanced (bracketed 'how delayed'; Rashi deletes it). L2-5: R. Yochanan: 'all the night' already implies until morning; 'until morning' means give a morning to the morning of the night (Rashi: whole night valid for removal; the extra morning is midnight, after which limbs need not be burned). L5-11: therefore every day removal at keriat hagever or near it, before or after, suffices; Yom Kippur from midnight due to the High Priest's weakness; Festivals from the first watch since Israel and offerings are many, as the mishna's reason says. L11-12: Rav: keriat hagever = the man called; R. Sheila: the rooster called. L13-23: Rav, unrecognized, serves as R. Sheila's amora, renders 'the man called'; R. Sheila: say 'rooster'; Rav: flute to nobles is music, weavers do not accept it; before R. Chiyya he said nothing; R. Sheila: is master Rav? let master rest; Rav: people say, if you hired yourself, comb his wool; some say: maalin bakodesh. L24: a baraita for Rav and one for R. Sheila. L25-28: for Rav: Gevini the crier's call to priests, Levites, Israel, heard three parasangs. L28-30: Agrippa heard him three parasangs away and sent gifts. L30-35: the High Priest superior: 'Ana Hashem' heard in Jericho; Rabba bar bar Chana citing R. Yochanan: Jerusalem to Jericho ten parasangs; and he was weak and it was day, Gevini not weak and at night. L35-38: R. Levi: voice not heard by day as at night because of the sun's sphere sawing the sky; L38-40 unattributed: the day's sawdust is called La, as Nebuchadnezzar said. L40-42 baraita: sun's sphere and Rome's tumult mask each other. L42-44 baraita: three sounds cross the world: sun's sphere, Rome's tumult, soul leaving the body; some say also birth. L45: catchword 'veyesh' (another 'some say' on 21a). The baraita for R. Sheila is on 21a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "removing the ash before midnight would be valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היכי מקדמינן"
+   },
+   "problem": "On the objection's premise (half the night for burning, half for removal) removal before midnight would be invalid; that is why the Gemara asks how it can be advanced. 'Valid' reverses the objection.",
+   "fix": "removing the ash before midnight would be invalid"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הלכך בכל יום תורמין את המזבח"
+   },
+   "problem": "Nothing on the page speaks of later generations' practice; the page only states the Temple-time schedule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "keriat hagever has three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+   },
+   "problem": "The page gives two readings of keriat hagever (Rav and R. Sheila), and two versions of Rav's answer (lines 22 to 23: the wool saying and, some say, 'maalin bakodesh'). The takeaway says three readings and the quiz asks for 'three versions' while its own answer lists two.",
+   "fix": "two readings; quiz: 'What two versions of Rav's answer does the Gemara record'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+   },
+   "problem": "The topic is an undecided dispute with a baraita for each side and a narrative; no ruling is stated in its lines. A finalRuling presenting the takeaway as the halacha violates P3.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states it as respect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "לך ושב בכבודך שאיני כדאי שתהא מתורגמני"
+   },
+   "problem": "The Gemara says only 'nineach mar'; the explanation 'go and sit in your honor, for I am not worthy that you be my translator' is Rashi's (entries 55 to 56).",
+   "fix": "Rashi explains it as respect: ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names exchanged",
+   "quote": "R. Yochanan bar bar Chana citing Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואמר רבה בר בר חנה א\"ר יוחנן"
+   },
+   "problem": "The Hebrew has Rabba bar bar Chana citing R. Yochanan. The write-up exchanges the two names, inventing 'R. Yochanan bar bar Chana' and making Rabba the source.",
+   "fix": "Rabba bar bar Chana citing R. Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara compares the three calls",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "דהכא איכא חולשא והכא ליכא חולשא"
+   },
+   "problem": "The Gemara compares two calls (the High Priest's and Gevini's) and gives two further points (weakness, day versus night). The quiz question asks for 'three further points' while its answer gives two.",
+   "fix": "compares the two calls; quiz: 'What two further points make the High Priest's feat greater?'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+   "quote": "'the weakness of the High Priest' - since it is upon him alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "תן השכמה אחרת לבקרו של לילה"
+   },
+   "problem": "The English of Rashi 12 and 22 is exchanged: Rashi 12 says 'give another early-morning to the morning of the night'; Rashi 22 says 'the weakness of the High Priest: for upon him alone'.",
+   "fix": "rashi[12].en: 'give another early-morning to the morning of the night.' rashi[22].en: ''the weakness of the High Priest' - since it is upon him alone'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+   "quote": "first watch. 'The man called' - the officer in charge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הנדרך בגת ששם כנסו אפר של כל"
+   },
+   "problem": "The English of Rashi 29 and 33 is exchanged: 29 is 'trodden in a winepress, for there they gathered the ash of the whole'; 33 is 'first watch. The man called: the officer in charge announces'.",
+   "fix": "rashi[29].en: 'trodden in a winepress, for there they gathered the ash of the whole'; rashi[33].en: 'first watch. 'The man called' - the officer in charge'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew (lines exchanged)",
+   "quote": "for I am not worthy that you be my translator. 'If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "מתודה על פרו ביום הכפורים"
+   },
+   "problem": "The English of Rashi 56 and 60 is exchanged: 56 is 'for I am not worthy that you be my translator. If'; 60 is the High Priest confessing over his bull, weakness from the fast, daytime.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 line coordinate loose",
+   "quote": "R. Levi speaks of the sun's sphere sawing through the sky (lines 35 to 40)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "מפני גלגל חמה שמנסר ברקיע"
+   },
+   "problem": "R. Levi's statement is lines 35 to 37; lines 38 to 40 hold the unattributed 'La' remark, which the topic itself says has no named speaker.",
+   "fix": "(lines 35 to 37)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids pointing to 20a and 21a topics: their content is not in the packet.",
+  "The 39b page reference in Rashi 59 is translated as printed; not checked against the cited page."
+ ]
+}

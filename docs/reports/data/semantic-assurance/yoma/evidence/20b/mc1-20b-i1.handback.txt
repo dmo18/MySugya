@@ -1,0 +1,16 @@
+Wrote /tmp/adj/20b/rulings.json (30 findings, no ledger defects). Most findings only describe planted changes, because the clean packet already has the right text. That covers every Rashi swap, the "rejects", "baraita", "two options" and "Mishnah" fields, and the added "later practice" and "Rambam" sentences.
+
+Real defects confirmed in the clean text:
+- d1 F12: sugyot[1].display.whats says "R. Sheila replied with two options", but Rav replied (S1).
+- d2 F3 and F4: the write-up glosses the flute proverb as "R. Chiyya already accepted his interpretation". The Hebrew has only "greater scholars", so I confirmed both at S2 on the clean text, and d2 F1 (the R. Chiyya/R. Sheila swap) is rejected as plant only.
+- Three S3 confirmations in d1: F14 (finalRuling on an unresolved dispute), F26 (lineRange runs to 49 on a 45-line page) and F27 (the sawdust "la" and the three-sounds baraita left out). d2 F16 repeats the lineRange point, and d2 F35 (Rashi 53 "not" added) is also S3.
+
+No ownerLayer flags were needed.
+
+Unfiled defects in the clean sugyot[2] write-up, which no reviewer reported (not ruled on, since they are outside the findings):
+- It says the High Priest's call was a "purification announcement" before the mikveh. The Gemara has it in his confession over his bull ("אנא השם").
+- It says the rabbis told Gevini not to accept the gifts.
+- It says "other sounds" (the gates, the psalms) reached Jericho.
+- It reverses day and night for the two voices: the High Priest's voice was heard by day, Gevini's at night (והכא יממא והתם ליליא).
+
+mc1-20b-i1: CONFIRMED=8 REJECTED=22 SPILLOVER=0

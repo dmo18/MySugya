@@ -1,0 +1,5754 @@
+{
+ "module": "yoma",
+ "daf": "20b",
+ "candidateFingerprint": "4e095af676c1a1e8cc96ac65ea23b47c1b17ea871a9966c243e0d92344f680b3",
+ "topics": [
+  {
+   "sugyaId": "yoma-020b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 10
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "20a",
+    "startVilnaLine": 15,
+    "endVilnaLine": 22,
+    "justification": "Line 1 opens 'and if it enters your mind that it is by Torah law, how do we advance', the continuation of Rav Kahana's objection from the mishna that ends 20a (lines 18 to 22)."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the title, the whats and the argumentFlow steps of the first topic with the Hebrew of lines 1 to 10; no carried-over wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked the sages named in the first topic (R. Yochanan, Rashi, Rav Kahana on the previous amud) against the Hebrew and Rashi lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared who is named in the argumentFlow, whats, glossary and quiz of the first topic; no speaker is exchanged; R. Yochanan is the only sage named."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read learning.resolution, takeaway, finalRuling and memoryAnchor of the first topic against the conclusion stated on lines 1 to 10; the resolution matches the Gemara's 'therefore' rule."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether the first topic claims a settled outcome the Hebrew does not give: it says the objection is answered and the rule follows, which line 5 states with 'therefore'."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for anything in the first topic that only 21a shows; nothing here goes beyond line 10 except the mishna's reason, which ends on line 11 inside the segment that begins on line 5."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every authored sentence of the first topic was given a quote on lines 1 to 10 in this ledger; all are supported."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz questions and answers of the first topic against lines 1 to 10: both match the Hebrew and Rashi."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling of the first topic: it names only the page's 'therefore' rule and quotes lines 5 to 9."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the daf summary and display.whats of the first topic with the Hebrew: they agree with the Hebrew and Rashi."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, learnerQuestion, learningBlocker of the first topic: all follow the Hebrew and Rashi readings."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions of the first topic with their corrections: each correction rests on Rashi 15 to 18 or on line 6 to 7."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No relatedSugyot text appears among the authored fields of the first topic in the ledger template, so none was checked beyond the prerequisite and glossary items."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizableElements of the first topic: the contrast and the three times match lines 1 to 9."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked that each argumentFlow step key of the first topic names a segment starting on a line its quoted words stand on: steps l01, l02 and l05 start on lines 1, 2 and 5."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every Gemara quote for the first topic lies inside lines 1 to 10; the courtyard words on line 11 are quoted through their segment l05, which begins on line 5."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The call that marks the time for removing the ash: Rav says 'the man called', R. Sheila says 'the rooster called'.",
+     "claims": [
+      {
+       "claim": "keriat hagever is the time at which the altar ash is removed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר"
+       }
+      },
+      {
+       "claim": "Rav says the man called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "R. Sheila says the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "קְרִיאַת הַגֶּבֶר",
+     "claims": [
+      {
+       "claim": "the term keriat hagever is the one the Gemara asks about",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי קריאת הגבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "keriat hagever",
+     "claims": [
+      {
+       "claim": "transliteration of the phrase keriat hagever as printed in the mishna's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "בקריאת הגבר או סמוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Here, the translator who stands before a lecturing sage and renders his words for the public (Rashi).",
+     "claims": [
+      {
+       "claim": "here the amora is the translator standing before the lecturing sage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "מתורגמן העומד לפני חכם הדרשן"
+       }
+      },
+      {
+       "claim": "he renders the sage's words for the public",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "והוא מתרגם לרבים"
+       }
+      },
+      {
+       "claim": "the Gemara's word amora appears where Rav serves R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לא הוה אמורא למיקם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אָמוֹרָא",
+     "claims": [
+      {
+       "claim": "the word amora as printed in the story of Rav and R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמורא למיקם עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "amora",
+     "claims": [
+      {
+       "claim": "Rashi opens his comment on the word amora",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "היה אמורא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Gevini the crier; called the priests, Levites and Israelites to their posts, was heard three parasangs away, and received gifts from King Agrippa.",
+     "claims": [
+      {
+       "claim": "Gevini the crier is the man the baraita names",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו אומר"
+       }
+      },
+      {
+       "claim": "he called priests, Levites and Israelites to their posts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "his voice was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "קולו נשמע בשלש פרסאות"
+       }
+      },
+      {
+       "claim": "King Agrippa sent him gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לביתו שיגר לו מתנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "גְּבִינִי כָּרוֹז",
+     "claims": [
+      {
+       "claim": "the name Gevini the crier as written in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Gevini HaKaroze",
+     "claims": [
+      {
+       "claim": "Rashi glosses the same name as the proclaimer",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גביני המכריז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "One raises in holiness and does not lower; one version of Rav's answer when R. Sheila offered to release him.",
+     "claims": [
+      {
+       "claim": "one raises in holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מעלין בקדש ולא מורידין"
+       }
+      },
+      {
+       "claim": "it is one version, introduced by 'some say', of Rav's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי"
+       }
+      },
+      {
+       "claim": "it follows R. Sheila's 'let the master rest'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מר ניהו רב נינח מר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "מַעֲלִין בַּקֹּדֶשׁ",
+     "claims": [
+      {
+       "claim": "the phrase in the Hebrew of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מעלין בקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "ma'alin bakodesh",
+     "claims": [
+      {
+       "claim": "the same phrase, with the negative clause that follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "בקדש ולא מורידין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Parasang, a measure of distance: Gevini was heard three parasangs away; from Jerusalem to Jericho is ten.",
+     "claims": [
+      {
+       "claim": "Gevini was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "from Jerusalem to Jericho is ten parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מירושלים ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "פַּרְסָה",
+     "claims": [
+      {
+       "claim": "the word for parasang as it is printed for the distance to Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "parsa",
+     "claims": [
+      {
+       "claim": "the same word in the baraita's three-parasang distance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "בשלש פרסאות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "The weakness of the High Priest: the reason for removing the ash from midnight on Yom Kippur (Rashi there: the whole service rests on him alone). Later on the page it is his weakness from the fast (Rashi) that makes his voice reaching Jericho greater.",
+     "claims": [
+      {
+       "claim": "the weakness of the High Priest is the Gemara's reason for removal from midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "Rashi: the whole service rests on him alone, so he must rise earlier",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עליו לבדו הוא מוטל צריך להשכים יותר"
+       }
+      },
+      {
+       "claim": "later the weakness from the fast makes the Jericho voice greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ואיכא חולשא. דתעניתא"
+       }
+      },
+      {
+       "claim": "the weakness is set against the voice heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "ונשמע קולו ביריחו"
+       }
+      },
+      {
+       "claim": "the later passage again names the weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "דהכא איכא חולשא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "חוּלְשָׁא דְּכֹהֵן גָּדוֹל",
+     "claims": [
+      {
+       "claim": "the phrase as printed in the Yom Kippur rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חולשא דכ\"ג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "chulsha dekohen gadol",
+     "claims": [
+      {
+       "claim": "Rashi repeats the phrase in explaining it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חולשא דכ\"ג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The objection from the mishna concludes: if midnight divided the night by Torah law, how could the ash be removed before it? R. Yochanan reads 'all the night... until morning' as 'give a morning to the morning of the night'; Rashi explains that the whole night is valid for removing the ash and that the extra morning is midnight, the point after which the limbs need not be burned. So every day the ash is removed at keriat hagever or close to it, on Yom Kippur from midnight because of the High Priest's weakness, and on the Festivals from the first watch because the people and the offerings are many. Rav reads keriat hagever as 'the man called' and R. Sheila as 'the rooster called'; Rav, serving unrecognized as R. Sheila's amora, holds to his reading and does not step down. A baraita is said to accord with each view; the one for Rav tells of Gevini the crier, heard three parasangs away, to whom King Agrippa sent gifts. The High Priest was superior: his 'Ana Hashem' was heard in Jericho, ten parasangs away, though he was weak and it was day, and R. Levi explains that the sound of the sun's sphere keeps a voice from being heard by day as at night. Baraitot on the sun, the tumult of Rome and three sounds that cross the world close the amud, where a further 'some say' begins.",
+     "claims": [
+      {
+       "claim": "the objection asks how the ash can be removed before midnight if midnight is by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "R. Yochanan: give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "R. Yochanan is the speaker of the derivation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר ר' יוחנן"
+       }
+      },
+      {
+       "claim": "Rashi: the whole night is valid for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "הכשר כל הלילה בין להקטרה"
+       }
+      },
+      {
+       "claim": "Rashi: the extra morning is midnight, after which the limbs need not be burned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שאין צריך להקטיר מן השכמה ואילך וכיון שלא נתן זמן באותו בקר על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "every day removal is at keriat hagever or close to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight because of the High Priest's weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch because the people and offerings are many",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "Rav says the man called, R. Sheila the rooster",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "Rav serves as R. Sheila's amora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "קם רב עליה וקא מפרש"
+       }
+      },
+      {
+       "claim": "Rav is not recognized there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ולא היו מכירין אותו"
+       }
+      },
+      {
+       "claim": "Rav holds to his reading (weavers do not accept the flute)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לגרדאי לא מקבלוה מיניה"
+       }
+      },
+      {
+       "claim": "Rav does not step down: comb his wool",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אי תגרת ליה פוץ עמריה"
+       }
+      },
+      {
+       "claim": "Rav does not step down: one does not lower",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "ולא מורידין. גנאי הדרשה"
+       }
+      },
+      {
+       "claim": "a baraita accords with each view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "the baraita for Rav tells of Gevini the crier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו אומר"
+       }
+      },
+      {
+       "claim": "Gevini heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "קולו נשמע בשלש פרסאות"
+       }
+      },
+      {
+       "claim": "King Agrippa sent Gevini gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לביתו שיגר לו מתנות"
+       }
+      },
+      {
+       "claim": "the High Priest was superior",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "כ\"ג משובח ממנו"
+       }
+      },
+      {
+       "claim": "his 'Ana Hashem' was heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אמר אנא השם ונשמע קולו ביריחו"
+       }
+      },
+      {
+       "claim": "Jericho is ten parasangs from Jerusalem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "he was weak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "דהכא איכא חולשא"
+       }
+      },
+      {
+       "claim": "it was day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi: the voice is not heard by day as at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום"
+       }
+      },
+      {
+       "claim": "because of the sun's sphere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מפני גלגל חמה שמנסר ברקיע"
+       }
+      },
+      {
+       "claim": "baraita: the sun and the tumult of Rome",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אלמלא גלגל חמה נשמע קול המונה של רומי"
+       }
+      },
+      {
+       "claim": "baraita: three sounds that cross the world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו"
+       }
+      },
+      {
+       "claim": "the amud closes as a further 'some say' begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אף לידה ויש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l01].label",
+     "class": "SEMANTIC",
+     "value": "The objection from the mishna concludes",
+     "claims": [
+      {
+       "claim": "the objection that continues from the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואי סלקא דעתך מחצות דאורייתא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l01].text",
+     "class": "SEMANTIC",
+     "value": "If midnight is the dividing point by Torah law, how can the ash be removed earlier? Rashi: only 'how do we advance' is read, since removal in the second half of the night is valid in any case.",
+     "claims": [
+      {
+       "claim": "if midnight is the Torah-law dividing point, how can the ash be removed earlier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "Rashi: only 'how do we advance' is read",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "גרסינן ולא גרסינן היכי מאחרינן"
+       }
+      },
+      {
+       "claim": "removal in the second half is valid in any case",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הלא כל חציו ראוי להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines open with 'if it enters your mind that it is by Torah law, how do we advance it', a challenge to a premise, which is an objection."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l02].label",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan: give a morning to the morning of the night",
+     "claims": [
+      {
+       "claim": "R. Yochanan is the one who answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלא אמר ר' יוחנן"
+       }
+      },
+      {
+       "claim": "give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l02].text",
+     "class": "SEMANTIC",
+     "value": "'All the night' already implies until morning; the added 'until morning' means: give a morning to the morning of the night. Rashi: the whole night is valid for removal, and the extra morning is midnight, after which the limbs need not be burned.",
+     "claims": [
+      {
+       "claim": "'all the night' already implies until morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כל הלילה איני יודע שהוא עד הבקר"
+       }
+      },
+      {
+       "claim": "the added 'until morning' means give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ומה ת\"ל עד הבקר תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "Rashi: the whole night is valid for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "הכשר כל הלילה בין להקטרה שאין מעוכלין בין להרמה"
+       }
+      },
+      {
+       "claim": "Rashi: the extra morning is midnight, after which limbs need not be burned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שאין צריך להקטיר מן השכמה ואילך וכיון שלא נתן זמן באותו בקר על כרחך הוא חצות לילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "After 'rather', R. Yochanan gives a verse derivation that replaces the premise the objection attacked, so the step answers it."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l05].label",
+     "class": "SEMANTIC",
+     "value": "Each day's start follows its need",
+     "claims": [
+      {
+       "claim": "Rashi: the Sages fixed the time according to the occasion each day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קבעו חכמים זמנה הכל לפי שעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l05].text",
+     "class": "SEMANTIC",
+     "value": "Therefore, every day removing the ash at keriat hagever or close to it, before or after, suffices; on Yom Kippur, because of the High Priest's weakness, from midnight; on the Festivals, because the people and the offerings are many, from the first watch, as the mishna's reason says: keriat hagever did not arrive before the courtyard was full of Israel.",
+     "claims": [
+      {
+       "claim": "every day, at keriat hagever or close to it, before or after, suffices",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו סגיא"
+       }
+      },
+      {
+       "claim": "on Yom Kippur, because of the High Priest's weakness, from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals, with many people and offerings, from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וברגלים דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "the mishna's reason is quoted by the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "כדקתני טעמא לא היתה קריאת הגבר מגעת"
+       }
+      },
+      {
+       "claim": "the courtyard full of Israel",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-020b-l05",
+        "quote": "עֲזָרָה מְלֵאָה מִיִּשְׂרָאֵל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l05].type",
+     "class": "METADATA",
+     "value": "application",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The 'therefore' lines apply the derived rule to three concrete days (ordinary, Yom Kippur, Festivals), which is an application."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic needs the objection, a verse derivation and Rashi's reading of midnight together, more than an introduction but with no layered proof, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If midnight divided the night by Torah law into burning and removal, how could the mishna start the ash removal in the first watch on the Festivals?",
+     "claims": [
+      {
+       "claim": "midnight is by Torah law and divides burning from removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "Rashi: half of the night is for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "והא אמרת חציו להרמה"
+       }
+      },
+      {
+       "claim": "the mishna starts the removal in the first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why the ash may be removed before midnight: R. Yochanan's 'morning of the night'",
+     "claims": [
+      {
+       "claim": "the objection about removing before midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "R. Yochanan's morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The objection from the mishna concludes: if midnight divided the night by Torah law, how could the ash be removed earlier, as on the Festivals from the first watch? Rashi reads only 'how do we advance', since the second half of the night is fit for removal in any case. R. Yochanan answers from the verse: 'all the night' already means until morning, so the added 'until morning' teaches 'give a morning to the morning of the night'. Rashi: the whole night is valid for removing the ash, and the extra morning is midnight, after which the limbs need not be burned. Therefore every day the ash is removed at keriat hagever or close to it, before or after; on Yom Kippur, because of the High Priest's weakness, from midnight; on the Festivals, because the people and the offerings are many, from the first watch.",
+     "claims": [
+      {
+       "claim": "the objection: if midnight is by Torah law, how can the ash be removed earlier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "on the Festivals removal is from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi reads only 'how do we advance'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "גרסינן ולא גרסינן היכי מאחרינן"
+       }
+      },
+      {
+       "claim": "the second half of the night is fit for removal in any case",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הלא כל חציו ראוי להרמה"
+       }
+      },
+      {
+       "claim": "R. Yochanan answers from the verse that 'all the night' already means until morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כל הלילה איני יודע שהוא עד הבקר"
+       }
+      },
+      {
+       "claim": "the added 'until morning' teaches give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "Rashi: the whole night is valid for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "הכשר כל הלילה בין להקטרה"
+       }
+      },
+      {
+       "claim": "Rashi: the extra morning is midnight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "every day at keriat hagever or close to it, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight because of the High Priest's weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch because the people and offerings are many",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דנפישי ישראל ונפישי קרבנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The page's ruling, introduced by 'therefore' (הלכך, lines 5 to 9): every day the altar ash is removed at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch.",
+     "claims": [
+      {
+       "claim": "the ruling is introduced by 'therefore'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הלכך בכל יום תורמין"
+       }
+      },
+      {
+       "claim": "every day removal at keriat hagever or close to it, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ביוה\"כ דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וברגלים דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The weakness of the High Priest; the Gemara's reason for removing the ash from midnight on Yom Kippur. Rashi: the whole service rests on him alone, so he must rise earlier.",
+     "claims": [
+      {
+       "claim": "the weakness of the High Priest is the Gemara's reason for midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "דאיכא חולשא דכ\"ג"
+       }
+      },
+      {
+       "claim": "Rashi: the whole service rests on him alone, so he must rise earlier",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "שהרי עליו לבדו הוא מוטל צריך להשכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "חוּלְשָׁא דְּכֹהֵן גָּדוֹל",
+     "claims": [
+      {
+       "claim": "the phrase in the Yom Kippur rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "חולשא דכ\"ג עבדינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chulsha dekohen gadol",
+     "claims": [
+      {
+       "claim": "Rashi's heading words for the phrase",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "חולשא דכ\"ג. שהרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "On Rashi's reading midnight still matters, but for the burning of the limbs, not for the removal of the ash, which is valid all night. That is why the Festivals can start in the first watch.",
+     "claims": [
+      {
+       "claim": "on Rashi's reading midnight still matters for the burning of the limbs",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "וחצות דעושה עיכול באברים"
+       }
+      },
+      {
+       "claim": "removal is valid all night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הואיל וכל הלילה כשר להרמה"
+       }
+      },
+      {
+       "claim": "so the Festivals can start in the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וברגלים דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan reads the verse differently: 'all the night' already implies until morning, so the added 'until morning' means 'give a morning to the morning of the night'. Rashi explains that the verse makes the whole night valid both for burning limbs not yet consumed and for removing ash that is consumed; the morning of the night is dawn, and the extra morning within the night, having no other fixed time, is midnight, after which the limbs need not be burned. Since the whole night is fit for removal, each day's start follows its need: an ordinary day at keriat hagever or close to it, Yom Kippur from midnight because of the High Priest's weakness, the Festivals from the first watch because the people and the offerings are many.",
+     "claims": [
+      {
+       "claim": "R. Yochanan reads 'all the night' as already implying until morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כל הלילה איני יודע שהוא עד הבקר"
+       }
+      },
+      {
+       "claim": "so the added 'until morning' means give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ומה ת\"ל עד הבקר תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "Rashi: the whole night is valid both for burning unconsumed limbs and removing consumed ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בין להקטרה שאין מעוכלין בין להרמה אם יש דשן מעוכל"
+       }
+      },
+      {
+       "claim": "the morning of the night is dawn",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "בוקרו של לילה הוא עלות השחר"
+       }
+      },
+      {
+       "claim": "the extra morning, with no fixed time, is midnight, after which limbs need not be burned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שאין צריך להקטיר מן השכמה ואילך וכיון שלא נתן זמן באותו בקר על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "since the whole night is fit for removal, each day's start follows its need",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "הואיל וכל הלילה כשר להרמה קבעו חכמים זמנה הכל לפי שעה"
+       }
+      },
+      {
+       "claim": "an ordinary day at keriat hagever or close to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בקריאת הגבר או סמוך לו"
+       }
+      },
+      {
+       "claim": "Yom Kippur from midnight because of the High Priest's weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "the Festivals from the first watch because the people and offerings are many",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "If midnight divided the night by Torah law into a half for burning and a half for removal, removing the ash before midnight would be invalid, yet the mishna has it begin from the first watch on the Festivals.",
+     "claims": [
+      {
+       "claim": "if midnight divided the night by Torah law the objection arises",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "Rashi: the objection is that the first half is then not fit for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אלמא אין חצי הראשון כשר לכך"
+       }
+      },
+      {
+       "claim": "the mishna has it begin from the first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "עבדינן מאשמורת הראשונה כדקתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How can the mishna let the ash removal begin as early as the first watch on the Festivals, before midnight?",
+     "claims": [
+      {
+       "claim": "the Festivals start in the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "that is before midnight, which is the objection's problem",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners think R. Yochanan does away with midnight altogether. On Rashi's reading he still derives midnight from the verse, as the point after which the limbs need not be burned; what changes is that removing the ash is valid the whole night.",
+     "claims": [
+      {
+       "claim": "the verse reading that learners may take as cancelling midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "on Rashi's reading he still derives midnight from the verse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "what changes is that removal is valid the whole night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הואיל וכל הלילה כשר להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "'Give a morning to the morning of the night': the whole night for removal; ordinary day at the call, Yom Kippur at midnight, Festivals at the first watch.",
+     "claims": [
+      {
+       "claim": "give a morning to the morning of the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "the whole night is valid for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל הלילה כשר להרמה"
+       }
+      },
+      {
+       "claim": "ordinary day at the call",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר"
+       }
+      },
+      {
+       "claim": "Yom Kippur at midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "עבדינן מחצות וברגלים"
+       }
+      },
+      {
+       "claim": "Festivals at the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The objection is answered: on R. Yochanan's reading the whole night is fit for removing the ash, so it may begin before midnight. The page then gives each day its time by its need, citing the mishna's reason that keriat hagever did not arrive before the courtyard was full of Israel.",
+     "claims": [
+      {
+       "claim": "on R. Yochanan's reading the whole night is fit for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הואיל וכל הלילה כשר להרמה"
+       }
+      },
+      {
+       "claim": "so it may begin before midnight, as the verse is read",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אלא אמר ר' יוחנן ממשמע שנא' כל הלילה איני יודע שהוא עד הבקר"
+       }
+      },
+      {
+       "claim": "each day gets its time by its need",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קבעו חכמים זמנה הכל לפי שעה"
+       }
+      },
+      {
+       "claim": "the mishna's reason that keriat hagever did not arrive before the courtyard was full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "כדקתני טעמא לא היתה קריאת הגבר מגעת"
+       }
+      },
+      {
+       "claim": "the courtyard full of Israel",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-020b-l05",
+        "quote": "עֲזָרָה מְלֵאָה מִיִּשְׂרָאֵל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan reads the added words 'until morning' after 'all the night' as a second morning inside the night. Rashi identifies it as midnight, and with the whole night valid for removal, the mishna's three start times follow from each day's need.",
+     "claims": [
+      {
+       "claim": "R. Yochanan reads 'until morning' after 'all the night' as a second morning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "עד הבקר ומה ת\"ל עד הבקר תן בקר לבקרו של לילה"
+       }
+      },
+      {
+       "claim": "the verse gives another morning inside the night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ונתן לך הכתוב בו בקר אחר"
+       }
+      },
+      {
+       "claim": "Rashi identifies it as midnight",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "with the whole night valid, the start times follow each day's need",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קבעו חכמים זמנה הכל לפי שעה"
+       }
+      },
+      {
+       "claim": "the mishna's three start times, Yom Kippur midnight and Festival first watch among them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "עבדינן מחצות וברגלים דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states how a verse's extra words yield a rule (a second morning means midnight), which is a derivation principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "On Rashi's reading R. Yochanan still derives midnight from 'until morning', as the point after which the limbs need not be burned. What he denies is that removing the ash must wait until midnight; it is valid all night.",
+     "claims": [
+      {
+       "claim": "on Rashi's reading R. Yochanan still derives midnight from 'until morning'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         17
+        ],
+        "quote": "שאין צריך להקטיר מן השכמה ואילך וכיון שלא נתן זמן באותו בקר על כרחך הוא חצות לילה"
+       }
+      },
+      {
+       "claim": "removal is valid all night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הואיל וכל הלילה כשר להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Yochanan does away with midnight altogether.",
+     "claims": [
+      {
+       "claim": "the false belief that midnight is abolished; Rashi shows midnight is derived from the verse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "על כרחך הוא חצות לילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says at keriat hagever or close to it, whether before or after it, suffices (בין מלפניו בין מלאחריו סגיא).",
+     "claims": [
+      {
+       "claim": "keriat hagever or close to it, before or after, suffices",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "בין מלפניו בין מלאחריו סגיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "On an ordinary day the ash must be removed exactly at keriat hagever.",
+     "claims": [
+      {
+       "claim": "the false belief that removal must be exactly at the call; the page says 'or close to it'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בקריאת הגבר או סמוך לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "On 20a Rav divided the night, half for burning the limbs and half for removing the ash, and Rav Kahana objected from the mishna, which has the removal begin on the Festivals from the first watch.",
+     "claims": [
+      {
+       "claim": "on 20a Rav divided the night, half for burning and half for removal",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חלקהו חציו להקטרה וחציו להרמה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav Kahana objected from the mishna",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "מתיב רב כהנא בכל יום תורמין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the mishna has removal begin on the Festivals from the first watch",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Starting before midnight, as on the Festivals from the first watch ('how do we advance'). Rashi reads only that question, because the whole second half of the night is fit for removal, so a later start is no problem.",
+     "claims": [
+      {
+       "claim": "starting before midnight, as on the Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "that is the 'how do we advance' question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "Rashi reads only that question",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "גרסינן ולא גרסינן היכי מאחרינן"
+       }
+      },
+      {
+       "claim": "the second half of the night is fit for removal, so a later start is no problem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הלא כל חציו ראוי להרמה ומה לנו אם יאחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which time does the objection on line 1 find hard if midnight divides the night by Torah law, and why does Rashi drop 'how do we delay'?",
+     "claims": [
+      {
+       "claim": "the objection on line 1 under midnight by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "מחצות דאורייתא היא היכי מקדמינן"
+       }
+      },
+      {
+       "claim": "why Rashi drops 'how do we delay'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ומה לנו אם יאחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Yom Kippur: the weakness of the High Priest (Rashi: the whole service rests on him alone, so he must rise earlier). Festivals: the people and the offerings are many, as the mishna's reason says that keriat hagever did not arrive before the courtyard was full of Israel.",
+     "claims": [
+      {
+       "claim": "Yom Kippur: the High Priest's weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "Rashi: the whole service rests on him alone",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "עליו לבדו הוא מוטל צריך להשכים"
+       }
+      },
+      {
+       "claim": "Festivals: the people and offerings are many",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דנפישי ישראל ונפישי קרבנות"
+       }
+      },
+      {
+       "claim": "the mishna's reason: keriat hagever did not arrive before the courtyard was full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא היתה קריאת הגבר מגעת"
+       }
+      },
+      {
+       "claim": "full of Israel",
+       "hebrew": {
+        "src": "s",
+        "lines": "yoma-020b-l05",
+        "quote": "עֲזָרָה מְלֵאָה מִיִּשְׂרָאֵל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What reasons does the Gemara give for removing the ash from midnight on Yom Kippur and from the first watch on the Festivals?",
+     "claims": [
+      {
+       "claim": "removal from midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "removal from the first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "וברגלים דנפישי ישראל ונפישי קרבנות עבדינן מאשמורת הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of the night: split at midnight into a burning half and a removal half (the objection's premise), and the whole night valid for removal (R. Yochanan, per Rashi)",
+     "claims": [
+      {
+       "claim": "the objection's premise: midnight splits burning and removal halves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "והא אמרת חציו להרמה"
+       }
+      },
+      {
+       "claim": "the premise rests on midnight being by Torah law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מחצות דאורייתא היא"
+       }
+      },
+      {
+       "claim": "R. Yochanan per Rashi: the whole night valid for removal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל הלילה כשר להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets two opposed readings of the night side by side (split at midnight against whole night valid), so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Three start times for removing the ash: first watch on the Festivals, midnight on Yom Kippur, keriat hagever on an ordinary day",
+     "claims": [
+      {
+       "claim": "first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "עבדינן מאשמורת הראשונה"
+       }
+      },
+      {
+       "claim": "midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "דאיכא חולשא דכ\"ג עבדינן מחצות"
+       }
+      },
+      {
+       "claim": "keriat hagever on an ordinary day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The three times (first watch, midnight, the rooster's call) run in order through the night, so sequence fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-020b-s02",
+   "lineRange": {
+    "startVilnaLine": 11,
+    "endVilnaLine": 27
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the title, the whats and the argumentFlow steps of the second topic with the Hebrew of lines 11 to 27; no carried-over wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked the sages named in the second topic (Rav, R. Sheila, R. Chiyya, Gevini) against the Hebrew and Rashi lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared who is named in the argumentFlow, whats, glossary and quiz of the second topic; Rav and R. Sheila keep the same roles across steps, and the baraita is tied to Rav in every field."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read learning.resolution, takeaway, finalRuling and memoryAnchor of the second topic against the conclusion stated on lines 11 to 27; takeaway and resolution state a baraita for each view and only the one for Rav is given here."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether the second topic claims a settled outcome the Hebrew does not give: the page says a baraita accords with each view and gives only Rav's; the fields say the same."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for anything in the second topic that only 21a shows; the write-up says the R. Sheila baraita is not given on this amud and says nothing of what 21a gives."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every authored sentence of the second topic was given a quote on lines 11 to 27 in this ledger; all are supported."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz questions and answers of the second topic against lines 11 to 27: both match line 21 to 23 and line 25."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling of the second topic: the field is empty in this topic as the template shows no value for it."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the daf summary and display.whats of the second topic with the Hebrew: they agree with the Hebrew and Rashi."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, learnerQuestion, learningBlocker of the second topic: all follow the Hebrew and Rashi 55 to 56."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions of the second topic with their corrections: the Gevini baraita ties to Rav on line 25; Rashi 55 to 56 gives the reading of 'let the master rest'."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No relatedSugyot text appears among the authored fields of the second topic in the ledger template, so none was checked beyond the prerequisite and glossary items."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizableElements of the second topic: both match lines 11 to 12 and 25 to 27."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked that each argumentFlow step key of the second topic names a segment starting on a line its quoted words stand on: steps l11, l13, l18 and l24 start on lines 11, 13, 18 and 24."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every Gemara quote for the second topic lies inside lines 11 to 27; the last words of the three-parasang phrase are on line 28 and belong to the segment that begins on line 24."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-020b-l11].label",
+     "class": "SEMANTIC",
+     "value": "Rav and R. Sheila on keriat hagever",
+     "claims": [
+      {
+       "claim": "Rav's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "R. Sheila's view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l11].text",
+     "class": "SEMANTIC",
+     "value": "What is keriat hagever? Rav: 'the man called'. R. Sheila: 'the rooster called'. Rashi on Rav's view: the official in charge of the proclamation announces 'Arise, priests, to your service', as the baraita in this passage teaches.",
+     "claims": [
+      {
+       "claim": "the question what keriat hagever is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי קריאת הגבר"
+       }
+      },
+      {
+       "claim": "Rav: the man called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "R. Sheila: the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "Rashi on Rav's view: the officer in charge of the proclamation announces",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מכריז הממונה על הכרוז ואומר עמדו"
+       }
+      },
+      {
+       "claim": "the announcement is 'Arise, priests, to your service'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "עמדו כהנים לעבודתכם"
+       }
+      },
+      {
+       "claim": "as the baraita in this passage teaches",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "כדקתני בברייתא בשמעתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l11].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two named sages give opposite meanings of the same phrase, which is a dispute."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l13].label",
+     "class": "SEMANTIC",
+     "value": "Rav as R. Sheila's amora",
+     "claims": [
+      {
+       "claim": "there was no amora before R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לא הוה אמורא למיקם עליה דרבי שילא"
+       }
+      },
+      {
+       "claim": "Rav stood in that role",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "קם רב עליה וקא מפרש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l13].text",
+     "class": "SEMANTIC",
+     "value": "Rav came to R. Sheila's place; R. Sheila had no amora, so Rav stood before him and rendered keriat hagever as 'the man called'. R. Sheila: let the master say 'the rooster called'. Rav: 'A flute to nobles is music; to weavers it is not accepted.' Rashi: a rendering given many times before great men without protest was not accepted by one less great.",
+     "claims": [
+      {
+       "claim": "Rav came to R. Sheila's place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "רב איקלע לאתריה דרבי שילא"
+       }
+      },
+      {
+       "claim": "R. Sheila had no amora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לא הוה אמורא למיקם עליה דרבי שילא"
+       }
+      },
+      {
+       "claim": "Rav stood before him and rendered keriat hagever as the man called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "קם רב עליה וקא מפרש מאי קריאת הגבר קרא"
+       }
+      },
+      {
+       "claim": "it was rendered 'gavra'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "קרא גברא"
+       }
+      },
+      {
+       "claim": "R. Sheila: let the master say the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ולימא מר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "Rav: a flute to nobles is music, to weavers not accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבוב לחרי זמר לגרדאי לא מקבלוה מיניה"
+       }
+      },
+      {
+       "claim": "Rashi: a rendering given many times before great men without protest",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         50,
+         51
+        ],
+        "quote": "שפירשתי לפני שרים רבים פעמים רבות ולא מיחו בידי"
+       }
+      },
+      {
+       "claim": "Rashi: it was not accepted by one less great",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         51,
+         52
+        ],
+        "quote": "עכשיו פירשתי לפניך שאינך גדול כמותם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l13].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines tell what happened to Rav in R. Sheila's town as a story with a punchline, so narrative fits."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l18].label",
+     "class": "SEMANTIC",
+     "value": "R. Chiyya's silence and Rav's reply",
+     "claims": [
+      {
+       "claim": "Rav recalls R. Chiyya's silence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "קאימנא עליה דר' חייא"
+       }
+      },
+      {
+       "claim": "Rav's reply to R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אי תגרת ליה פוץ עמריה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l18].text",
+     "class": "SEMANTIC",
+     "value": "Rav: when I stood before R. Chiyya and rendered it 'the man called', he said nothing to me, and you tell me to say 'the rooster called'. R. Sheila: 'Is the master Rav? Let the master rest.' Rav: 'People say: if you hired yourself to him, comb his wool.' Some say he said: 'One raises in holiness and does not lower.'",
+     "claims": [
+      {
+       "claim": "when Rav stood before R. Chiyya and rendered 'the man called' he said nothing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "כי הוה קאימנא עליה דר' חייא ומפרישנא מאי קריאת הגבר קרא גברא ולא אמר לי ולא מידי"
+       }
+      },
+      {
+       "claim": "and you tell me to say the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ואת אמרת לי אימא קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "R. Sheila: is the master Rav? let the master rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מר ניהו רב נינח מר"
+       }
+      },
+      {
+       "claim": "Rav: people say, if you hired yourself to him, comb his wool",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמרי אינשי אי תגרת ליה פוץ עמריה"
+       }
+      },
+      {
+       "claim": "some say: one raises in holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי א\"ל מעלין בקדש ולא מורידין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l18].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step reports an exchange between Rav and R. Sheila with quoted sayings, a continuing story, so narrative fits."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l24].label",
+     "class": "SEMANTIC",
+     "value": "A baraita for each view; Gevini the crier",
+     "claims": [
+      {
+       "claim": "a baraita for each view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "Gevini the crier in the baraita for Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l24].text",
+     "class": "SEMANTIC",
+     "value": "A baraita accords with Rav and a baraita accords with R. Sheila. The one for Rav: Gevini the crier said 'Arise, priests, to your service, Levites to your platform, and Israelites to your maamad', and his voice was heard three parasangs away. The baraita for R. Sheila is not given on this amud.",
+     "claims": [
+      {
+       "claim": "a baraita accords with Rav and a baraita with R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "the baraita for Rav: Gevini the crier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז מהו אומר"
+       }
+      },
+      {
+       "claim": "he said: arise, priests, to your service, Levites to your platform, Israelites to your maamad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "his voice was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קולו נשמע בשלש"
+       }
+      },
+      {
+       "claim": "the baraita for R. Sheila is only announced in line 24 and not given in the lines that follow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרבי שילא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l24].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step brings a baraita as support for Rav's reading, so proof fits; the baraita itself is cited in lines 25 to 27."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A dispute, a story with two sayings and a baraita, with no layered reasoning, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Is keriat hagever a man's call or a rooster's, and how does the baraita about Gevini the crier bear on Rav's reading?",
+     "claims": [
+      {
+       "claim": "the question whether keriat hagever is a man's or a rooster's call",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "the baraita about Gevini the crier is tied to Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Man or rooster: Rav and R. Sheila on keriat hagever",
+     "claims": [
+      {
+       "claim": "man or rooster, Rav and R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "What is keriat hagever? Rav: 'the man called'; R. Sheila: 'the rooster called'. Rav came to R. Sheila's place, where R. Sheila had no amora (Rashi: a translator who renders the sage's Hebrew for the public), and stood in that role; he rendered keriat hagever as 'the man called'. R. Sheila told him to say 'the rooster called'. Rav answered with a proverb, a flute is music to nobles but weavers do not accept it, and said that when he gave this rendering before R. Chiyya, R. Chiyya said nothing. R. Sheila asked, 'Is the master Rav? Let the master rest.' Rav answered with a saying, 'If you hired yourself to him, comb his wool'; some say he answered, 'One raises in holiness and does not lower.' A baraita is said to accord with each view; the one for Rav tells of Gevini the crier, who called the priests, Levites and Israelites to their posts and was heard three parasangs away.",
+     "claims": [
+      {
+       "claim": "what is keriat hagever, Rav: the man called, R. Sheila: the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מאי קריאת הגבר רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "Rav came to R. Sheila's place where R. Sheila had no amora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "רב איקלע לאתריה דרבי שילא לא הוה אמורא"
+       }
+      },
+      {
+       "claim": "Rashi: a translator who renders the sage's Hebrew for the public",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "מתורגמן העומד לפני חכם הדרשן והחכם לוחש לו לשון עברית והוא מתרגם לרבים"
+       }
+      },
+      {
+       "claim": "Rav stood in that role and rendered keriat hagever as the man called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "קם רב עליה וקא מפרש"
+       }
+      },
+      {
+       "claim": "R. Sheila told him to say the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ולימא מר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "Rav answered with a proverb about a flute and weavers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבוב לחרי זמר לגרדאי לא מקבלוה מיניה"
+       }
+      },
+      {
+       "claim": "before R. Chiyya the same rendering drew no word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "ולא אמר לי ולא מידי"
+       }
+      },
+      {
+       "claim": "R. Sheila asked: is the master Rav, let the master rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מר ניהו רב נינח מר"
+       }
+      },
+      {
+       "claim": "Rav answered: if you hired yourself to him, comb his wool",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אי תגרת ליה פוץ עמריה"
+       }
+      },
+      {
+       "claim": "some say he answered: one raises in holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי א\"ל מעלין בקדש ולא מורידין"
+       }
+      },
+      {
+       "claim": "a baraita is said to accord with each view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "the one for Rav: Gevini called priests, Levites and Israelites to their posts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "גביני כרוז מהו אומר עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "his voice was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והיה קולו נשמע בשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Here, the translator who stands before a lecturing sage; Rashi: the sage whispers to him in Hebrew and he renders it for the public in the language they understand.",
+     "claims": [
+      {
+       "claim": "the amora is the translator before a lecturing sage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לא הוה אמורא למיקם עליה"
+       }
+      },
+      {
+       "claim": "Rashi: the sage whispers to him in Hebrew and he renders it for the public in the language they understand",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         41
+        ],
+        "quote": "והחכם לוחש לו לשון עברית והוא מתרגם לרבים לשון שהן שומעין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "אָמוֹרָא",
+     "claims": [
+      {
+       "claim": "the word amora in Rashi's heading",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "לא היה אמורא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "amora",
+     "claims": [
+      {
+       "claim": "the word as printed on the Gemara line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמורא למיקם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Gevini the crier; a baraita says he called 'Arise, priests, to your service' and was heard three parasangs away.",
+     "claims": [
+      {
+       "claim": "Gevini the crier is named in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו אומר"
+       }
+      },
+      {
+       "claim": "he called 'Arise, priests, to your service'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עמדו כהנים לעבודתכם"
+       }
+      },
+      {
+       "claim": "he was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והיה קולו נשמע בשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "גְּבִינִי כָּרוֹז",
+     "claims": [
+      {
+       "claim": "the name and title as printed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Gevini HaKaroze",
+     "claims": [
+      {
+       "claim": "Rashi's gloss of the title",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         59,
+         59
+        ],
+        "quote": "גביני המכריז"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "One raises in matters of holiness and does not lower; one version of Rav's answer to R. Sheila. Rashi: it would shame the lecture for Rav to step down and a lesser man finish it.",
+     "claims": [
+      {
+       "claim": "one raises in matters of holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מעלין בקדש ולא מורידין"
+       }
+      },
+      {
+       "claim": "it is a version of Rav's answer introduced by 'some say'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי א\"ל"
+       }
+      },
+      {
+       "claim": "Rashi: it would shame the lecture for Rav to step down and a lesser man finish it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "גנאי הדרשה הוא שארד אני ויקום פחות ממני לגומרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מַעֲלִין בַּקֹּדֶשׁ",
+     "claims": [
+      {
+       "claim": "the phrase as printed on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מעלין בקדש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "ma'alin bakodesh",
+     "claims": [
+      {
+       "claim": "Rashi's comment on the negative half of the phrase",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "ולא מורידין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The baraita for Rav is a real man's call: Gevini the crier summoning priests, Levites and Israelites, loud enough to be heard three parasangs away.",
+     "claims": [
+      {
+       "claim": "the baraita for Rav has Gevini the crier summoning the priests, Levites and Israelites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "גביני כרוז מהו אומר עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "it accords with Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז"
+       }
+      },
+      {
+       "claim": "his voice was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "קולו נשמע בשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The dispute is stated (Rav: the man called; R. Sheila: the rooster called) and then played out: Rav, unrecognized in R. Sheila's place, serves as his amora and renders the phrase his own way. Challenged, he answers with the flute proverb and notes that R. Chiyya never objected to the same rendering. When R. Sheila recognizes him and offers to release him, Rav stays on, saying either that a hired man combs the wool or that one raises in holiness and does not lower. The Gemara then says a baraita accords with each view and cites the one for Rav: Gevini the crier called 'Arise, priests, to your service' and was heard three parasangs away.",
+     "claims": [
+      {
+       "claim": "the dispute is stated: Rav the man called, R. Sheila the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "Rav, unrecognized in R. Sheila's place, serves as his amora",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "רב איקלע לאתריה דר' שילא ולא היו מכירין אותו"
+       }
+      },
+      {
+       "claim": "he renders the phrase his own way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "קם רב עליה וקא מפרש"
+       }
+      },
+      {
+       "claim": "challenged, he answers with the flute proverb",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ולימא מר קרא תרנגולא א\"ל אבוב לחרי זמר"
+       }
+      },
+      {
+       "claim": "R. Chiyya never objected to the same rendering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "ולא אמר לי ולא מידי"
+       }
+      },
+      {
+       "claim": "R. Sheila offers to release him (Rashi: go and sit in your honor)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "לך ושב בכבודך שאיני כדאי שתהא מתורגמני"
+       }
+      },
+      {
+       "claim": "R. Sheila says is the master Rav, let the master rest",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מר ניהו רב נינח מר"
+       }
+      },
+      {
+       "claim": "Rav stays on: a hired man combs the wool",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אי תגרת ליה פוץ עמריה"
+       }
+      },
+      {
+       "claim": "or one raises in holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי א\"ל מעלין בקדש ולא מורידין"
+       }
+      },
+      {
+       "claim": "a baraita accords with each view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "the one for Rav is Gevini the crier calling priests, Levites and Israelites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "גביני כרוז מהו אומר עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והיה קולו נשמע בשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The mishna's phrase keriat hagever can be read as 'the man called' or as 'the rooster called', and Rav and R. Sheila each take one reading.",
+     "claims": [
+      {
+       "claim": "keriat hagever is read as the man called by Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי קריאת הגבר רב"
+       }
+      },
+      {
+       "claim": "and as the rooster called by R. Sheila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does keriat hagever in the mishna mean a man calling or a rooster crowing?",
+     "claims": [
+      {
+       "claim": "the Gemara's question on the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מאי קריאת הגבר"
+       }
+      },
+      {
+       "claim": "the man called or the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners take R. Sheila's 'let the master rest' as a rebuke. Rashi explains it as R. Sheila saying he is not worthy to have Rav as his translator.",
+     "claims": [
+      {
+       "claim": "R. Sheila's 'let the master rest'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניהו רב נינח מר"
+       }
+      },
+      {
+       "claim": "Rashi: go and sit in your honor, for I am not worthy that you be my translator",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "לך ושב בכבודך שאיני כדאי שתהא מתורגמני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Rav: the man called (Gevini the crier). R. Sheila: the rooster called. A flute for nobles, not for weavers.",
+     "claims": [
+      {
+       "claim": "Rav: the man called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "the baraita for Rav names Gevini the crier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז"
+       }
+      },
+      {
+       "claim": "R. Sheila: the rooster called",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "a flute for nobles, not for weavers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבוב לחרי זמר לגרדאי לא מקבלוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "On this page keriat hagever has two readings, a man's call (Rav) and a rooster's call (R. Sheila), and the Gemara announces a baraita for each; the one for Rav is Gevini the crier's call to the priests.",
+     "claims": [
+      {
+       "claim": "keriat hagever has two readings, a man's call (Rav) and a rooster's call (R. Sheila)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מאי קריאת הגבר רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+       }
+      },
+      {
+       "claim": "the Gemara announces a baraita for each",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+       }
+      },
+      {
+       "claim": "the one for Rav is Gevini the crier's call to the priests",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "גביני כרוז מהו אומר עמדו כהנים לעבודתכם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states what a term means on this page and the two readings of it, a concept to hold, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Line 25 says the Gevini baraita accords with Rav (תניא כותיה דרב): Gevini's call to the priests is a man's call.",
+     "claims": [
+      {
+       "claim": "the Gevini baraita accords with Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז מהו אומר"
+       }
+      },
+      {
+       "claim": "Gevini's call to the priests is a man's call",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מכריז הממונה על הכרוז ואומר עמדו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita about Gevini the crier supports R. Sheila.",
+     "claims": [
+      {
+       "claim": "the false belief that the baraita supports R. Sheila; line 25 ties it to Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi explains it as respect: 'go and sit in your honor, for I am not worthy that you be my translator'.",
+     "claims": [
+      {
+       "claim": "Rashi: go and sit in your honor, for I am not worthy that you be my translator",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         55,
+         56
+        ],
+        "quote": "לך ושב בכבודך שאיני כדאי שתהא מתורגמני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "R. Sheila's 'let the master rest' rebukes Rav for overstepping.",
+     "claims": [
+      {
+       "claim": "the false belief that it is a rebuke; the Hebrew words are a plain 'let the master rest'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "נינח מר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rav's: the Gemara says it accords with Rav. Gevini, a man, proclaimed 'Arise, priests, to your service', a man's call.",
+     "claims": [
+      {
+       "claim": "the Gemara says the baraita accords with Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "תניא כותיה דרב גביני כרוז"
+       }
+      },
+      {
+       "claim": "Gevini proclaimed 'Arise, priests, to your service'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "עמדו כהנים לעבודתכם ולוים לדוכנכם"
+       }
+      },
+      {
+       "claim": "Rashi: a man, the officer over the proclamation, announces it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "מכריז הממונה על הכרוז ואומר עמדו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which view does the baraita about Gevini the crier support, and why?",
+     "claims": [
+      {
+       "claim": "the baraita about Gevini the crier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "גביני כרוז מהו אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "'If you hired yourself to him, comb his wool' (Rashi: having begun your tasks, I will finish them); and, some say, 'One raises in holiness and does not lower' (Rashi: it would shame the lecture for me to step down and one lesser than me finish it).",
+     "claims": [
+      {
+       "claim": "if you hired yourself to him, comb his wool",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אי תגרת ליה פוץ עמריה"
+       }
+      },
+      {
+       "claim": "Rashi: having begun your tasks, I will finish them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         58
+        ],
+        "quote": "אף אני מאחר שהתחלתי בפעולותיך אגמור"
+       }
+      },
+      {
+       "claim": "some say: one raises in holiness and does not lower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "איכא דאמרי הכי א\"ל מעלין בקדש ולא מורידין"
+       }
+      },
+      {
+       "claim": "Rashi: it would shame the lecture for me to step down and one lesser finish it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         58,
+         59
+        ],
+        "quote": "גנאי הדרשה הוא שארד אני ויקום פחות ממני לגומרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What two versions of Rav's answer does the Gemara record when R. Sheila offers to release him?",
+     "claims": [
+      {
+       "claim": "R. Sheila offers to release him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מר ניהו רב נינח מר"
+       }
+      },
+      {
+       "claim": "two versions of the answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "אמרי אינשי אי תגרת ליה פוץ עמריה איכא דאמרי הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two readings of keriat hagever: a man calling (Rav) and a rooster calling (R. Sheila)",
+     "claims": [
+      {
+       "claim": "a man calling (Rav)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "רב אמר קרא גברא"
+       }
+      },
+      {
+       "claim": "a rooster calling (R. Sheila)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "רבי שילא אמר קרא תרנגולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two opposed readings of one phrase are shown against each other, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Gevini the crier calling priests, Levites and Israelites to their posts; his voice heard three parasangs away",
+     "claims": [
+      {
+       "claim": "Gevini the crier calling priests, Levites and Israelites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         27
+        ],
+        "quote": "גביני כרוז מהו אומר עמדו כהנים לעבודתכם ולוים לדוכנכם וישראל למעמדכם"
+       }
+      },
+      {
+       "claim": "his voice heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "והיה קולו נשמע בשלש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "person",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element is one named individual, Gevini the crier, in the act of calling, so person fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-020b-s03",
+   "lineRange": {
+    "startVilnaLine": 28,
+    "endVilnaLine": 44
+   },
+   "dafEndState": "OTHER_OPEN_CONTINUATION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the title, the whats and the argumentFlow steps of the third topic with the Hebrew of lines 28 to 44; no carried-over wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": true,
+     "note": "The glossary entry for chirga credits the La sentence to R. Levi, while line 38 gives it without a speaker; see the S2 recorded on glossary[1].en."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared who is named in the argumentFlow, whats, glossary and quiz of the third topic; one attribution is wrong: the glossary credits the La sentence to R. Levi."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read learning.resolution, takeaway, finalRuling and memoryAnchor of the third topic against the conclusion stated on lines 28 to 44; the resolution matches the Hebrew on lines 30 to 37."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked whether the third topic claims a settled outcome the Hebrew does not give: the fields say the amud ends as a further 'some say' begins, which the catchword on line 45 shows without saying what follows."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for anything in the third topic that only 21a shows; the write-up stops at the catchword and states nothing from 21a."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every authored sentence of the third topic was given a quote on lines 28 to 44 in this ledger; all are supported; one attribution is recorded as a defect."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both quiz questions and answers of the third topic against lines 28 to 44: both match the Hebrew."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Read finalRuling of the third topic: the field is empty in this topic as the template shows no value for it."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Compared the daf summary and display.whats of the third topic with the Hebrew: they agree with the Hebrew except for the R. Levi attribution of the La sentence."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read ahaMoment, coreMove, coreTension, learnerQuestion, learningBlocker of the third topic: all follow the Hebrew."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Read both misconceptions of the third topic with their corrections: both corrections rest on lines 35 and 40."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No relatedSugyot text appears among the authored fields of the third topic in the ledger template, so none was checked beyond the prerequisite and glossary items."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read visualizableElements of the third topic: all three match lines 28 to 38."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked that each argumentFlow step key of the third topic names a segment starting on a line its quoted words stand on: steps l28, l33, l35 and l40 start on lines 28, 33, 35 and 40."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every Gemara quote for the third topic lies inside lines 28 to 44; the catchword on line 45 lies outside the range and is quoted only in the summary-style fields."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-020b-l28].label",
+     "class": "SEMANTIC",
+     "value": "King Agrippa and Gevini; the High Priest heard in Jericho",
+     "claims": [
+      {
+       "claim": "King Agrippa and Gevini",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "באגריפס המלך שהיה בא בדרך"
+       }
+      },
+      {
+       "claim": "the High Priest heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אמר אנא השם ונשמע קולו ביריחו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l28].text",
+     "class": "SEMANTIC",
+     "value": "King Agrippa, on the road, heard Gevini's voice three parasangs away and sent him gifts when he came home. Even so, the High Priest was superior: once he said 'Ana Hashem' and was heard in Jericho; Rabba bar bar Chana citing R. Yochanan: from Jerusalem to Jericho is ten parasangs.",
+     "claims": [
+      {
+       "claim": "King Agrippa, on the road, heard the voice three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "באגריפס המלך שהיה בא בדרך ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "when he came home he sent him gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "וכשבא לביתו שיגר לו מתנות"
+       }
+      },
+      {
+       "claim": "even so the High Priest was superior",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ואעפ\"כ כ\"ג משובח ממנו"
+       }
+      },
+      {
+       "claim": "once he said Ana Hashem and was heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכבר אמר אנא השם ונשמע קולו ביריחו"
+       }
+      },
+      {
+       "claim": "Rabba bar bar Chana citing R. Yochanan: Jerusalem to Jericho is ten parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואמר רבה בר בר חנה א\"ר יוחנן מירושלים ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l28].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step recounts an incident with the king and a comparison, with no argument being tested, so narrative fits."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l33].label",
+     "class": "SEMANTIC",
+     "value": "Weakness and daytime for the High Priest",
+     "claims": [
+      {
+       "claim": "here weakness, there none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "דהכא איכא חולשא והכא ליכא חולשא"
+       }
+      },
+      {
+       "claim": "here day, there night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l33].text",
+     "class": "SEMANTIC",
+     "value": "And although here there was weakness and there none, and here it was day and there night. Rashi: the weakness is from the fast, and by day a voice is not heard as at night.",
+     "claims": [
+      {
+       "claim": "although here there is weakness and there is none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ואע\"ג דהכא איכא חולשא והכא ליכא חולשא"
+       }
+      },
+      {
+       "claim": "and here it was day and there night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "Rashi: the weakness is from the fast",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ואיכא חולשא. דתעניתא"
+       }
+      },
+      {
+       "claim": "Rashi: by day a voice is not heard as at night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         61
+        ],
+        "quote": "שאין הקול נשמע בו כבלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l33].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two sets of conditions (weakness against none, day against night) are set against each other, which is a contrast."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l35].label",
+     "class": "SEMANTIC",
+     "value": "R. Levi: the sun's sphere keeps a voice from being heard by day",
+     "claims": [
+      {
+       "claim": "R. Levi on why a voice is not heard by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום"
+       }
+      },
+      {
+       "claim": "the sun's sphere sawing the sky",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מפני גלגל חמה שמנסר ברקיע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l35].text",
+     "class": "SEMANTIC",
+     "value": "R. Levi: why is a person's voice not heard by day as at night? Because of the sphere of the sun, which saws through the sky like a carpenter sawing cedars. The dust seen by day is called La, as Nebuchadnezzar said, 'all the inhabitants of the earth are counted as La'.",
+     "claims": [
+      {
+       "claim": "R. Levi: why is a voice not heard by day as at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "דא\"ר לוי מפני מה אין קולו של אדם נשמע ביום כדרך שנשמע בלילה"
+       }
+      },
+      {
+       "claim": "because of the sun's sphere sawing through the sky like a carpenter sawing cedars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "מפני גלגל חמה שמנסר ברקיע כחרש המנסר בארזים"
+       }
+      },
+      {
+       "claim": "the dust seen by day is called La",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והאי חירגא דיומא לא שמיה"
+       }
+      },
+      {
+       "claim": "Rashi: the sawdust seen in the sunbeam",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "והוא נראה בעמוד של חמה"
+       }
+      },
+      {
+       "claim": "as Nebuchadnezzar said, all the inhabitants of the earth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והיינו דקאמר נבוכדנצר וכל דיירי ארעא"
+       }
+      },
+      {
+       "claim": "are counted as La",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "כלא חשיבין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l35].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "R. Levi gives a reason for the observation that voices carry less by day, which is an explanation."
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l40].label",
+     "class": "SEMANTIC",
+     "value": "Baraitot: the sun and Rome; three sounds",
+     "claims": [
+      {
+       "claim": "the sun and Rome",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אלמלא גלגל חמה נשמע קול המונה של רומי"
+       }
+      },
+      {
+       "claim": "three sounds",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l40].text",
+     "class": "SEMANTIC",
+     "value": "The Sages taught: were it not for the sun's sphere, the tumult of Rome would be heard, and were it not for the tumult of Rome, the sun's sphere would be heard. They also taught: three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body; and some say also birth. The amud ends as another 'some say' begins.",
+     "claims": [
+      {
+       "claim": "the Sages taught: were it not for the sun's sphere, the tumult of Rome would be heard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ת\"ר אלמלא גלגל חמה נשמע קול המונה של רומי"
+       }
+      },
+      {
+       "claim": "and were it not for the tumult of Rome, the sun's sphere would be heard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואלמלא קול המונה של רומי נשמע קול גלגל חמה"
+       }
+      },
+      {
+       "claim": "three sounds travel from one end of the world to the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו"
+       }
+      },
+      {
+       "claim": "the sun's sphere, the tumult of Rome and the soul leaving the body",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "קול גלגל חמה וקול המונה של רומי וקול נשמה בשעה שיוצאה מן הגוף"
+       }
+      },
+      {
+       "claim": "some say also birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וי\"א אף לידה"
+       }
+      },
+      {
+       "claim": "the amud ends on a 'some say' clause, after which the printed catchword shows another begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "וי\"א אף לידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020b-l40].type",
+     "class": "METADATA",
+     "value": "teaching",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines pass on two baraitot introduced by 'the Sages taught' without arguing them, so teaching fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Stories and baraitot with a simple comparison and no layered argument, so intro fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Beyond the distance, what makes the High Priest's voice greater than Gevini's, and what does R. Levi say makes the day harder for a voice?",
+     "claims": [
+      {
+       "claim": "the High Priest's voice against Gevini's, beyond distance, by weakness and by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "דהכא איכא חולשא והכא ליכא חולשא והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi on what makes the day harder for a voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Gevini's three parasangs and the High Priest's ten: why a voice carries less by day",
+     "claims": [
+      {
+       "claim": "Gevini's three parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "the High Priest's ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "why a voice carries less by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "King Agrippa, on the road, heard Gevini's voice three parasangs away and sent him gifts when he came home. Even so, the High Priest was superior: once he said 'Ana Hashem' (Rashi: in his confession over his bull on Yom Kippur) and was heard in Jericho, ten parasangs from Jerusalem according to Rabba bar bar Chana citing R. Yochanan. And for the High Priest there was weakness (Rashi: from the fast) and it was day, while for Gevini there was no weakness and it was night. R. Levi explains why a voice is not heard by day as at night: the sphere of the sun saws through the sky like a carpenter sawing cedars; the dust seen by day is called La, as in Nebuchadnezzar's words. Two baraitot follow: the sun's sphere and the tumult of Rome each keep the other from being heard; and three sounds travel from one end of the world to the other, the sun's sphere, the tumult of Rome and the soul leaving the body, and some say also birth. The amud ends as a further 'some say' begins.",
+     "claims": [
+      {
+       "claim": "King Agrippa, on the road, heard the voice three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "באגריפס המלך שהיה בא בדרך ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "he sent gifts when he came home",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לביתו שיגר לו מתנות"
+       }
+      },
+      {
+       "claim": "even so the High Priest was superior",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "כ\"ג משובח ממנו"
+       }
+      },
+      {
+       "claim": "once he said Ana Hashem and was heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "וכבר אמר אנא השם ונשמע קולו ביריחו"
+       }
+      },
+      {
+       "claim": "Rashi: in his confession over his bull on Yom Kippur",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "מתודה על פרו ביום הכפורים"
+       }
+      },
+      {
+       "claim": "ten parasangs per Rabba bar bar Chana citing R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואמר רבה בר בר חנה א\"ר יוחנן מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "for the High Priest weakness, Rashi: from the fast",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ואיכא חולשא. דתעניתא"
+       }
+      },
+      {
+       "claim": "for the High Priest it was day, for Gevini night, no weakness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכא ליכא חולשא והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi explains why a voice is not heard by day: the sun's sphere saws like a carpenter sawing cedars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         38
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה מפני גלגל חמה שמנסר ברקיע כחרש המנסר בארזים"
+       }
+      },
+      {
+       "claim": "the dust seen by day is called La, as in Nebuchadnezzar's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "והאי חירגא דיומא לא שמיה והיינו דקאמר נבוכדנצר"
+       }
+      },
+      {
+       "claim": "two baraitot: the sun and Rome each keep the other from being heard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         42
+        ],
+        "quote": "אלמלא גלגל חמה נשמע קול המונה של רומי ואלמלא קול המונה של רומי נשמע קול גלגל חמה"
+       }
+      },
+      {
+       "claim": "three sounds travel across the world, some say also birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         44
+        ],
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו ואלו הן קול גלגל חמה וקול המונה של רומי וקול נשמה בשעה שיוצאה מן הגוף וי\"א אף לידה"
+       }
+      },
+      {
+       "claim": "the amud ends as a further 'some say' begins (the catchword stands on line 45)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "בשעה שיוצאה מן הגוף וי\"א אף לידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S3: The sentence 'R. Levi explains ...; the dust seen by day is called La' can be read as crediting the La sentence to R. Levi, which line 38 gives without a speaker (same point as the S2 on glossary[1].en)."
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Parasang, a measure of distance. Gevini was heard three parasangs away; from Jerusalem to Jericho is ten (Rabba bar bar Chana citing R. Yochanan).",
+     "claims": [
+      {
+       "claim": "Gevini was heard three parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "from Jerusalem to Jericho is ten, Rabba bar bar Chana citing R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואמר רבה בר בר חנה א\"ר יוחנן מירושלים ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "פַּרְסָה",
+     "claims": [
+      {
+       "claim": "the word in the Jericho distance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "parsa",
+     "claims": [
+      {
+       "claim": "the same word in the three-parasang distance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "בג' פרסאות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The dust seen in the sunlight by day; R. Levi says its name is La (Rashi: the word for 'no').",
+     "claims": [
+      {
+       "claim": "the dust seen in the sunlight by day (Rashi: seen in the sunbeam)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "והוא נראה בעמוד של חמה"
+       }
+      },
+      {
+       "claim": "its name is La, a statement the Hebrew gives without naming a speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והאי חירגא דיומא לא שמיה"
+       }
+      },
+      {
+       "claim": "Rashi: La is the word for 'no'",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "כן שמו לשון אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: The English says R. Levi says the dust's name is La, but the Hebrew has no 'R. Levi said' before 've-hai chirga de-yoma la shmeih', so the Gemara's own sentence is credited to a named sage."
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "חִירְגָּא",
+     "claims": [
+      {
+       "claim": "the word chirga in the Gemara's sentence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "והאי חירגא דיומא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "chirga",
+     "claims": [
+      {
+       "claim": "Rashi repeats the same words",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         61,
+         61
+        ],
+        "quote": "והאי חירגא לא שמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The comparison works twice over: the High Priest's voice went farther, and it went farther under harder conditions, by day and while weak.",
+     "claims": [
+      {
+       "claim": "the High Priest's voice went farther (ten parasangs)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "under harder conditions: weak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "דהכא איכא חולשא והכא ליכא חולשא"
+       }
+      },
+      {
+       "claim": "by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara compares the two calls. The High Priest's 'Ana Hashem' was heard in Jericho, ten parasangs away, against Gevini's three; and his conditions were harder: he was weak (Rashi: from the fast) and it was day, while Gevini was not weak and called at night. R. Levi's teaching backs the point about day: a voice is not heard by day as at night because of the sound of the sun's sphere sawing through the sky. Two baraitot on sounds follow, one on the sun and the tumult of Rome, one on three sounds that travel across the world.",
+     "claims": [
+      {
+       "claim": "the High Priest's Ana Hashem was heard in Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אמר אנא השם ונשמע קולו ביריחו"
+       }
+      },
+      {
+       "claim": "ten parasangs away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "against Gevini's three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "the High Priest was weak (Rashi: from the fast)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ואיכא חולשא. דתעניתא"
+       }
+      },
+      {
+       "claim": "it was day while Gevini was not weak and called at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכא ליכא חולשא והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi: a voice is not heard by day as at night because of the sun's sphere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה מפני גלגל חמה"
+       }
+      },
+      {
+       "claim": "the sphere saws through the sky",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שמנסר ברקיע כחרש המנסר בארזים"
+       }
+      },
+      {
+       "claim": "two baraitot: the sun and the tumult of Rome",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "אלמלא גלגל חמה נשמע קול המונה של רומי"
+       }
+      },
+      {
+       "claim": "three sounds that travel across the world",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "שלש קולות הולכין מסוף העולם ועד סופו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Gevini's voice, heard three parasangs away, earned a king's gifts, yet the Gemara says the High Priest was superior to him.",
+     "claims": [
+      {
+       "claim": "Gevini's voice heard three parasangs away earned a king's gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ושמע קולו בג' פרסאות וכשבא לביתו שיגר לו מתנות"
+       }
+      },
+      {
+       "claim": "yet the High Priest was superior",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "כ\"ג משובח ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Gevini's voice impressed a king at three parasangs; how does the Gemara show that the High Priest's voice was greater still?",
+     "claims": [
+      {
+       "claim": "Gevini's voice moved a king to send gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "לביתו שיגר לו מתנות"
+       }
+      },
+      {
+       "claim": "the High Priest's voice reached Jericho, ten parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ונשמע קולו ביריחו ואמר רבה בר בר חנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners assume both calls were made at the same time of day. The Gemara says the High Priest's was by day and Gevini's by night, and R. Levi explains why a voice carries less by day.",
+     "claims": [
+      {
+       "claim": "the High Priest's call was by day and Gevini's by night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi explains why a voice carries less by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Gevini: three parasangs, at night, not weak. High Priest: ten parasangs to Jericho, by day, weak. The sun's sphere saws the sky.",
+     "claims": [
+      {
+       "claim": "Gevini: three parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "at night, not weak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכא ליכא חולשא והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "High Priest: ten parasangs to Jericho",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "weak, by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "דהכא איכא חולשא"
+       }
+      },
+      {
+       "claim": "the sun's sphere saws the sky",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "גלגל חמה שמנסר ברקיע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The High Priest's voice is shown to be greater than Gevini's: it was heard farther, though he was weak and it was day. R. Levi's teaching explains why daytime made it harder.",
+     "claims": [
+      {
+       "claim": "the High Priest's voice is greater: heard farther",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "כ\"ג משובח ממנו"
+       }
+      },
+      {
+       "claim": "in Jericho, ten parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ונשמע קולו ביריחו ואמר רבה בר בר חנה א\"ר יוחנן מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "though he was weak and it was day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         35
+        ],
+        "quote": "ואע\"ג דהכא איכא חולשא והכא ליכא חולשא והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "R. Levi's teaching explains why daytime made it harder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה מפני גלגל חמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara measures the High Priest's voice against Gevini's by distance (ten parasangs against three) and by conditions (weakness and daytime against neither), and R. Levi's teaching on the sun's sphere explains why daytime counts.",
+     "claims": [
+      {
+       "claim": "the High Priest's voice against Gevini's by distance, ten against three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "Gevini's three parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "בג' פרסאות"
+       }
+      },
+      {
+       "claim": "and by conditions: weakness and day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "דהכא איכא חולשא והכא ליכא חולשא והכא יממא"
+       }
+      },
+      {
+       "claim": "R. Levi on the sun's sphere explains why daytime counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נשמע ביום כדרך שנשמע בלילה מפני גלגל חמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states how the Gemara measures one voice against another and what daytime does to sound, an idea to hold, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says the opposite: here (the High Priest) it was day and there (Gevini) it was night (והכא יממא והתם ליליא), which makes the High Priest's feat greater.",
+     "claims": [
+      {
+       "claim": "here (the High Priest) it was day and there (Gevini) night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      },
+      {
+       "claim": "which makes the feat greater, because a voice carries less by day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "אין קולו של אדם נשמע ביום כדרך שנשמע בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The High Priest's voice reached Jericho at night, when a voice carries farther.",
+     "claims": [
+      {
+       "claim": "the false belief that the High Priest's voice reached Jericho at night; the page says day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "R. Levi speaks of the sun's sphere sawing through the sky (lines 35 to 40); the sun and Rome come in a baraita introduced by 'the Sages taught' (ת״ר) on line 40.",
+     "claims": [
+      {
+       "claim": "R. Levi speaks of the sun's sphere sawing through the sky",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "גלגל חמה שמנסר ברקיע כחרש המנסר בארזים"
+       }
+      },
+      {
+       "claim": "the sun and Rome come in a baraita introduced by 'the Sages taught' on line 40",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ת\"ר אלמלא גלגל חמה נשמע קול המונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The teaching about the sun and the tumult of Rome is R. Levi's.",
+     "claims": [
+      {
+       "claim": "the false belief that the sun and Rome teaching is R. Levi's; it is the Sages'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואלמלא קול המונה של רומי נשמע קול גלגל חמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The High Priest was weak (Rashi: from the fast) while Gevini was not, and the High Priest's call was by day while Gevini's was at night.",
+     "claims": [
+      {
+       "claim": "the High Priest was weak while Gevini was not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "דהכא איכא חולשא והכא ליכא חולשא"
+       }
+      },
+      {
+       "claim": "Rashi: the weakness is from the fast",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         60,
+         60
+        ],
+        "quote": "ואיכא חולשא. דתעניתא"
+       }
+      },
+      {
+       "claim": "the High Priest's call was by day, Gevini's at night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "והכא יממא והתם ליליא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Gevini was heard three parasangs away and the High Priest ten. What two further points make the High Priest's feat greater?",
+     "claims": [
+      {
+       "claim": "Gevini three parasangs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      },
+      {
+       "claim": "the High Priest ten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ליריחו י' פרסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Because of the sphere of the sun, which saws through the sky like a carpenter sawing cedars.",
+     "claims": [
+      {
+       "claim": "because of the sphere of the sun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "מפני גלגל חמה שמנסר ברקיע"
+       }
+      },
+      {
+       "claim": "which saws through the sky like a carpenter sawing cedars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "כחרש המנסר בארזים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to R. Levi, why is a person's voice not heard by day as it is at night?",
+     "claims": [
+      {
+       "claim": "R. Levi: why a person's voice is not heard by day as it is by night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "דא\"ר לוי מפני מה אין קולו של אדם נשמע ביום כדרך שנשמע בלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Jerusalem to Jericho, ten parasangs according to Rabba bar bar Chana citing R. Yochanan, against Gevini's three parasangs",
+     "claims": [
+      {
+       "claim": "Jerusalem to Jericho is ten parasangs, Rabba bar bar Chana citing R. Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואמר רבה בר בר חנה א\"ר יוחנן מירושלים ליריחו י' פרסי"
+       }
+      },
+      {
+       "claim": "against Gevini's three",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "ושמע קולו בג' פרסאות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item names two places, Jerusalem and Jericho, and the distance between them, so place fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "King Agrippa on the road hearing Gevini's voice and later sending him gifts",
+     "claims": [
+      {
+       "claim": "King Agrippa on the road hearing the voice",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "באגריפס המלך שהיה בא בדרך ושמע קולו"
+       }
+      },
+      {
+       "claim": "later sending gifts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "וכשבא לביתו שיגר לו מתנות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "action",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item is a deed (hearing a voice on the road, then sending gifts), so action fits."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "The sphere of the sun sawing through the sky like a carpenter sawing cedars (R. Levi)",
+     "claims": [
+      {
+       "claim": "the sphere of the sun sawing through the sky like a carpenter sawing cedars",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "גלגל חמה שמנסר ברקיע כחרש המנסר בארזים"
+       }
+      },
+      {
+       "claim": "R. Levi's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "דא\"ר לוי מפני מה אין קולו של אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "relationship",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element is an image of one thing (the sun) working on another (sound) through a simile, a relationship."
+    }
+   ]
+  }
+ ]
+}
