@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-19a-c3",
+ "daf": "19a",
+ "pageReading": "L1: Gemara, a tanna: to teach him chafinah (handful taking) in Beit Avtinas. L1-4: Rav Pappa: the High Priest had two chambers, Parhedrin and Beit Avtinas, one north, one south. L4-19: proof of the north from the mishna of six chambers (three south: Salt, Parva with the High Priest's Yom Kippur immersion house on its roof, Rinsers with a winding stair to the Parva roof; three north: Wood (R. Eliezer b. Yaakov forgot its use; Abba Shaul: High Priest's chamber behind the two, roof of the three level), Exile (well, wheel, water for the courtyard), Hewn Stone (Sanhedrin judges priests; disqualified wears black and leaves, fit wears white and serves)). L19-25: proof of the south from the mishna of seven gates (south: Kindling, Offering, Water; east: Nicanor with two chambers, Pinchas the dresser and griddle-cake makers; north: Nitzotz portico with upper story, priests above and Levites below, the chel inside; Offering; Beit HaMoked) and L25-27 a baraita: five immersions and ten sanctifications that day, all in the sacred area on the Parva roof except this one, in chol on the Water Gate, beside his chamber. L28-30: we do not know which was where; it stands to reason Parhedrin was in the south. L30-32: routine with Parhedrin south. L32-36: routine with Parhedrin north, extra walk back north; would we burden him so? L36-38: why not, we burden him more so that a Sadducee withdraws, or so that he not be haughty; otherwise build both together or one would do. L38-40: on the Mishnah 'and they said to him, my master High Priest', shall we say it refutes Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One, for if you say they are our agents... cut off; L41 catchword. Rashi: Parhedrin to sleep, Avtinas to learn chafinah; immersion locations; first immersion not for Yom Kippur; R. Akiva on sprinkling; Sadducees alter the service; practical difference: mudar hanaah may still have his sacrifices offered (Nedarim 35b).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the High Priest's three chambers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "Rav Pappa says the High Priest had two chambers (שתי לשכות), and names only two. These fields say three chambers (title, whats, coreTension, resolution 'which of the three chambers', step-01 label and text, topic glossary 'one of the High Priest's three chambers').",
+   "fix": "two chambers (in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the High Priest's chamber was behind the three of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "היתה אחורי שתיהן"
+   },
+   "problem": "Abba Shaul says the High Priest's chamber was behind the two of them (אחורי שתיהן), Rashi: the Chamber of the Exile and of Hewn Stone. Step-03 says 'behind the three of them'; coreMove calls the two chambers 'three of the northern chambers'; the quiz answer says 'behind the three northern chambers, the Chamber of the Exile and the Chamber of Hewn Stone'; the visual item says 'behind the last three'.",
+   "fix": "behind the two of them / two of the northern chambers / behind the last two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three chambers beside it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ושתי לשכות היו שם"
+   },
+   "problem": "The mishna says two chambers were at the Nicanor gate, one on its right and one on its left. The step and the visual item say three.",
+   "fix": "with two chambers beside it, one on its right and one on its left"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, P7",
+   "quote": "he does not know why the first three were so named",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שער הדלקה שער הקרבן"
+   },
+   "problem": "Rashi says he does not know why the Kindling Gate and the Offering Gate were so named; the Water Gate he does explain (Rashi 12-13). Saying 'the first three' contradicts Rashi.",
+   "fix": "he does not know why the first two (the Kindling Gate and the Gate of the Offering) were so named"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number of sources",
+   "quote": "from three mishnayot and a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "אחת בדרום דתנן"
+   },
+   "problem": "The Gemara cites two mishnayot (six chambers, line 4; seven gates, line 19) and one baraita (line 25), not three mishnayot.",
+   "fix": "from two mishnayot and a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording / count",
+   "quote": "for three details",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ובצד לשכתו היתה"
+   },
+   "problem": "learningBlocker says 'three details' but lists two (Abba Shaul's placement in the north and the Water Gate in the south); takeaway says 'rests on three sources' but lists only two (Abba Shaul and the baraita), omitting the gates mishna.",
+   "fix": "for two details / list all three sources including the gates mishna",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling; this is a claim about later codification resting on no line of the amud.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לשכת הגולה שם היה בור הגולה"
+   },
+   "problem": "The description of the Chamber of the Exile and the Chamber of Hewn Stone is the continuation of the cited mishna of the six chambers (lines 15-19), not Rav Pappa.",
+   "fix": "Gemara, citing a mishna"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא"
+   },
+   "problem": "The topic is an open question cut off at the foot of the amud (its own resolution and takeaway say so); finalRuling must be empty, and the text filled in is not a ruling at all.",
+   "fix": "empty"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a vow that permits a person benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "מודר הנאה ממנו מותר לו"
+   },
+   "problem": "Rashi's case is a vow forbidding benefit (מודר הנאה): even so, the priest may offer his sacrifices. 'Permits' reverses it and makes the point meaningless.",
+   "fix": "a vow that forbids a person benefit from a priest"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita refutes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "ואמרו לו אישי כהן גדול"
+   },
+   "problem": "The possible refutation comes from the Mishnah ('and they said to him: my master, High Priest'), as every other field says, not a baraita.",
+   "fix": "Whom does the Gemara suggest the Mishnah refutes"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the Mishnah teaches 'you are our agent'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "מתני' דקתני אתה שלוחנו"
+   },
+   "problem": "The Gemara only quotes the Mishnah's opening 'ואמרו לו אישי כהן גדול וכו'; it is Rashi who says the Mishnah's point is 'you are our agent', as the other fields of this topic mark with '(Rashi: ...)'.",
+   "fix": "Rashi explains that the Mishnah's point is its words 'you are our agent'."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line (exchanged)",
+   "quote": "to the south and immerses' - at the Water Gate, following Rabbi Akiva,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "חוץ מזו. טבילה ראשונה"
+   },
+   "problem": "Rashi 19 reads 'חוץ מזו. טבילה ראשונה שאינה באה' (Except this one: the first immersion, which does not come) but its English is that of Rashi 43; Rashi 43 reads 'לדרום וטבל. על שער המים כר\"ע' but its English is 'Except this one - the first immersion, which does not come'. The two English lines are exchanged.",
+   "fix": "rashi[19].en: 'Except this one' - the first immersion, which does not come; rashi[43].en: to the south and immerses' - at the Water Gate, following Rabbi Akiva,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English belongs to another line (exchanged)",
+   "quote": "and anyone who relieves himself requires immersion to enter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "שנינו בפ\"ג (דף ל:) אין אדם נכנס"
+   },
+   "problem": "Rashi 21 reads 'we learned in the third chapter (30b): a person may not enter' but carries Rashi 36's English; Rashi 36 reads 'וכל המיסך רגליו טעון טבילה ליכנס' but carries Rashi 21's English. Exchanged.",
+   "fix": "rashi[21].en: we learned in the third chapter (30b): a person may not enter; rashi[36].en: and anyone who relieves himself requires immersion to enter"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "even if impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "לעזרה אפילו טהור עד שיטבול"
+   },
+   "problem": "The Hebrew says אפילו טהור, even if pure. 'Impure' reverses the point (even a pure person needs immersion).",
+   "fix": "the Courtyard, even if pure, until he immerses; but"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Sefaria segment English checked for gross errors only; none found.",
+  "Page layout and line break placement not checked beyond topic ranges."
+ ]
+}

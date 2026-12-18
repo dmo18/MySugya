@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-19a-c4",
+ "daf": "19a",
+ "pageReading": "Lines 1-27: Rav Pappa says the High Priest had two chambers, Parhedrin and Beit Avtinas, one north, one south. North proven from the mishna of six chambers (lines 4-19; Abba Shaul lines 13-14 puts his chamber behind the Exile and Hewn Stone chambers); south from the mishna of seven gates (19-25) and the baraita of five immersions, the Water Gate immersion beside his chamber (25-27). Lines 28-38: not known which is which; it stands to reason Parhedrin south (28-32: routine); if north he would be burdened (32-36); answer: why not, a Sadducee will withdraw, or he won't grow haughty; otherwise both chambers adjacent or one (36-38). Lines 38-41: Gemara asks if the mishna 'my master High Priest' refutes Rav Huna son of Rav Yehoshua (priests are agents of the Merciful One); cut off at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לשכת הגולה שם היה בור הגולה"
+   },
+   "problem": "Step 4 restates the mishna's description of the Chamber of the Exile and Hewn Stone (segment l15, not Rav Pappa's statement).",
+   "fix": "Gemara, citing a mishna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P5/beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "A later ruling by the Rambam is not on the page.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "The Gemara speaks of two chambers of the High Priest (and two reasons for burdening him), not three.",
+   "fix": "two chambers; two reasons"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "P5 later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש"
+   },
+   "problem": "Later practice is not stated on the page.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דאי צדוקי הוא ליפרוש"
+   },
+   "problem": "finalRuling filled with a ruling the lines do not state; the topic is an analytical rejection of a reasoning.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Gemara suggests the baraita is a refutation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא תהוי תיובתא"
+   },
+   "problem": "The suggested refutation is the Mishnah's words, not a baraita.",
+   "fix": "The Gemara suggests the Mishnah is a refutation"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "a vow that permits a person benefit from a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מודר הנאה ממנו מותר"
+   },
+   "problem": "Rashi speaks of a person under a vow forbidding benefit from the priest, not permitting it.",
+   "fix": "a vow that forbids a person benefit from a priest"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal",
+   "quote": "even if impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אפילו טהור עד שיטבול"
+   },
+   "problem": "Hebrew says even if pure.",
+   "fix": "even if pure"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged",
+   "quote": "immersion chamber - you would burden him with all this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "כדאמרינן בריש פירקין"
+   },
+   "problem": "English of Rashi 42 and 49 exchanged: line 42 shows the burden text (belongs to 49) and 49 shows the 'as we said at the start of the chapter' text.",
+   "fix": "Swap the English back"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversal",
+   "quote": "a impure person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "טהור שנפל עליו הזאה"
+   },
+   "problem": "Hebrew says a pure person on whom sprinkling fell becomes impure.",
+   "fix": "a pure person"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Sefaria English accuracy beyond a read for contradictions with the Hebrew"
+ ]
+}

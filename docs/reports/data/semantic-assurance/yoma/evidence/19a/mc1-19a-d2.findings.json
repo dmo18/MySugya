@@ -1,0 +1,589 @@
+{
+ "reviewId": "mc1-19a-d2",
+ "daf": "19a",
+ "pageReading": "S0 reading: l1-27 baraita/mishna material: Rav Pappa says the High Priest had two chambers, Parhedrin and Avtinas, one north and one south; north proved from the mishna of six chambers (south Salt, Parva, Rinsers; north Wood, Exile, Hewn Stone; Rabbi Eliezer ben Yaakov forgot the use of Wood, Abba Shaul says the High Priest's chamber was behind), south proved from the mishna of seven gates and the baraita of five immersions and ten sanctifications (first immersion outside the sacred area on the Water Gate roof beside his chamber). l28-36: we do not know which is which, it stands to reason Parhedrin is south; reasoning of routine in both cases; l36 Why not, we impose more (Sadducee withdraws) or so he will not be haughty; otherwise both chambers adjacent or one enough. l38-41: the mishna 'you are our agent' as a refutation of Rav Huna son of Rav Yehoshua that priests are agents of God; cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong content",
+   "quote": "Three along the south wall: Chamber of Parhedrin (KG's separation chamber), Chamber of Parvah, and Chamber of Avtinas.",
+   "problem": "The six chambers of the mishna in the south are Salt, Parva and Rinsers; Parhedrin and Avtinas are the High Priest's two chambers, not among the six.",
+   "fix": "Three along the south wall: Chamber of the Salt, Chamber of the Parva, Chamber of the Rinsers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "לשכת הפרוה לשכת המדיחין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong names",
+   "quote": "the Great Gate, the Fuel Gate",
+   "problem": "The seven gates are listed with wrong names. Page: south Gate of Fire (Kindling), Offering, Water; east Nicanor; north Spark, Offering, Hearth.",
+   "fix": "Name the gates as the mishna: Kindling, Offering, Water, Nicanor, Spark, Offering, Hearth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "שבדרום שער הדלקה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[2].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[3].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[4].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[5].sourceRefs[0].vilnaLine",
+    "sugyot[0].argumentFlow[6].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "",
+   "problem": "Steps 02 to 07 link to lines that do not carry their words: gates stand on lines 19-24 (cited 5), Water Gate on 19-21 (cited 11), the five immersions on 25-27 (cited 15 and 19), the adjacency on 25-27 (cited 23), the daily routine on 30-32 (cited 25).",
+   "fix": "Link step 02 to l19/l23, 03 to l19, 04 and 05 to l25, 06 to l25, 07 to l30.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טבילות ועשרה קדושין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].prerequisiteKnowledge[1]",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "ten immersions on Yom Kippur",
+   "problem": "The baraita says five immersions and ten sanctifications (of hands and feet), not ten immersions.",
+   "fix": "Five immersions and ten sanctifications.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טבילות ועשרה קדושין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[0].glossary[1].en",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "used for five of the KG's Yom Kippur immersions",
+   "problem": "There are five immersions in all and one of them (the first) is outside the sanctified area, so four are on the roof of the Parva chamber, not five. Step 04 also says the rest are in a regular mikveh, but only one is.",
+   "fix": "used for four of the five immersions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "חוץ מזו שהיתה בחול"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "where the KG's three chambers were",
+   "problem": "Rav Pappa says the High Priest had two chambers.",
+   "fix": "locates where the KG's two chambers were.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לשכות היו לו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].display.title",
+    "sugyot[0].quizSeeds[1].answer",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "contradicts the page",
+   "quote": "established by inference from its adjacency to the southern immersion bath rather than by a direct textual statement",
+   "problem": "The write-up says the Gemara derives that Parhedrin is south from adjacency. The Gemara on l28 says we do not know which chamber is north or south and only says it stands to reason; the baraita shows only that he had a chamber in the south.",
+   "fix": "Say the baraita shows a chamber of his in the south, and the Gemara says it is not known which; it stands to reason Parhedrin is south.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ולא ידענא אי לשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "the Mishna in Tamid places the KG's immersion bath next to his Parhedrin chamber",
+   "problem": "Tamid is not on the page; the source is the baraita on l25 which says only that it was beside his chamber, not which chamber. Step 06 is a question type and also puts it in the Gemara's mouth.",
+   "fix": "Credit the baraita and say only 'his chamber'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ובצד לשכתו היתה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Parhedrin chamber = south side of the Azara, adjacent to the immersion facility.",
+   "problem": "The topic's lines state no ruling; the next topic says it stands to reason only. finalRuling must be empty.",
+   "fix": "Empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ומסתברא דלשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Parhedrin is in the south. The imposed difficulty is intentional",
+   "problem": "Undecided points presented as a ruling: the burden argument is rejected on l36 and the second reason is only an alternative (אי נמי).",
+   "fix": "Empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אלמה לא מטרחינן ליה טפי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "undecided presented as decided",
+   "quote": "This is the accepted conclusion.",
+   "problem": "The efficiency argument for south is answered by the Gemara with Why not? we impose more on him; it is not confirmed, and Sefaria's note says there is no proof. Parhedrin in the south is only 'it stands to reason'.",
+   "fix": "Say the Gemara raises the burden argument, rejects it, and gives two reasons for imposing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אלמה לא מטרחינן ליה טפי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].glossary[0].en",
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "undecided presented as decided",
+   "quote": "then resolves where the KG's two chambers were located",
+   "problem": "Presents the north/south location as resolved and fixed (glossary: 'located on the south side'); the Gemara only says it is reasonable.",
+   "fix": "Say it stands to reason that Parhedrin was in the south.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ולא ידענא אי לשכת פרהדרין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "contradicts the page",
+   "quote": "We established the immersion bath was in the south (adjacent to Parhedrin).",
+   "problem": "The Gemara has just said it does not know which chamber is where; nothing established that the bath was adjacent to Parhedrin.",
+   "fix": "Say the Gemara does not know which chamber was north and which south.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ולא ידענא אי לשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong place in the page",
+   "quote": "then can return north to Beit Avtinas",
+   "problem": "In the north scenario he goes south, immerses and learns the scooping there (Rashi 52: the House of Avtinas is there); the extra walk is the evening return north to rest.",
+   "fix": "If Parhedrin is north: he goes south, immerses, learns, serves, then must walk back north to rest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ואזיל לדרום וטביל וגמר חפינה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Claim about later practice is not on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שלא תזוח דעתו עליו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The Rambam is not on the page.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ומסתברא דלשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "added reason beyond the page",
+   "quote": "Each immersion corresponds to a service change requiring clean garments.",
+   "problem": "The page gives no such reason (and the correction's 'five garment changes (golden and white alternating)' is also not on the page).",
+   "fix": "Delete the reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "טבילות ועשרה קדושין"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "contradicts the page",
+   "quote": "is not counted among the KG's ten Yom Kippur immersions",
+   "problem": "The baraita counts the first immersion among the five and says it alone is in the non-sacred area; it is counted, but not tied to Yom Kippur.",
+   "fix": "The first immersion is one of the five but is done outside the sanctified area.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "חוץ מזו שהיתה בחול"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "outside range and wrong order",
+   "quote": "then at dusk goes south again for the purification sprinkling",
+   "problem": "The sprinkling comes first and then he goes south to immerse and rest. The routine rests on lines 30-32, outside the topic's range 1-25.",
+   "fix": "Move to s02 and fix the order.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מדו עליה והדר אזיל"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "Gemara",
+   "problem": "Steps 04 and 05 report the baraita (ותניא) but credit the Gemara.",
+   "fix": "speaker: baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ותניא חמש"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "layer",
+   "quote": "Gemara",
+   "problem": "Steps 01 to 03 report the mishna (דתנן) but credit the Gemara.",
+   "fix": "speaker: Mishna."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "P1 / P3",
+   "quote": "Question posed; answer given on 19b.",
+   "problem": "Says what the continuation is (an answer is given on 19b) and fills finalRuling for a topic cut off at the foot of the page.",
+   "fix": "finalRuling empty; say the sentence is cut off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דאי אמרת שלוחי דידן נינהו"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "reversed direction",
+   "quote": "a kohen who is forbidden from benefiting from a particular person",
+   "problem": "Rashi: the offerer is under a vow not to benefit from the kohen. The whats reverses it, and disagrees with learning.coreTension on the same screen.",
+   "fix": "if a person has vowed not to benefit from a kohen, the kohen may still bring his sacrifice.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אם הוא מודר הנאה ממנו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en",
+    "glossary[2].en"
+   ],
+   "severity": "S3",
+   "rule": "same-screen agreement",
+   "quote": "not for the communal offerer",
+   "problem": "One glossary entry says 'communal offerer', the other says 'individual offerer'.",
+   "fix": "Use one wording."
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversing word",
+   "quote": "impure person on whom sprinkling",
+   "problem": "Hebrew says a pure person (טהור) on whom sprinkling water fell becomes impure; English says an impure person.",
+   "fix": "that a pure person on whom sprinkling water fell becomes impure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "טהור שנפל עליו הזאה"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[51].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong text on the line",
+   "quote": "of all who rise early",
+   "problem": "English of entries 26 and 51 is swapped: 26 shows the words of 51 and 51 shows the words of 26.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "אלמא לשכה יש"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en",
+    "rashi[52].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong text on the line",
+   "quote": "of Water. 'And immerses and completes the scooping' - there,",
+   "problem": "English of entries 47 and 52 is swapped.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דאי אמרת לשכת פרהדרין"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "count",
+   "quote": "Given three possible layouts",
+   "problem": "The page offers two layouts, not three.",
+   "fix": "two possible layouts."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "omitted reason",
+   "quote": "The Gemara answers: to prevent his ego from becoming puffed up.",
+   "problem": "The Gemara first answers that a Sadducee would retire, then gives the humility reason as an alternative.",
+   "fix": "Add the first reason."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "The Gemara frames the question as a live dispute with practical stakes rather than settling it here",
+   "problem": "The page has Rav Huna's view and a challenge to it from the mishna; the stakes for the other side are the write-up's inference.",
+   "fix": "Say the Gemara challenges Rav Huna from the mishna."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "conceptRefs, relatedSugyot ids and the Tamid and Nedarim sources were not checkable from the packet",
+  "segment English shown is Sefaria's and was only read, not audited"
+ ]
+}

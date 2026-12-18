@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-19a-c2",
+ "daf": "19a",
+ "pageReading": "Lines 1-5: gemara on 'a tanna taught: to teach him chafinah'; Rav Pappa: two chambers, Parhedrin and Beit Avtinas, one north one south. North from the mishna of six chambers (3-4), southern three (5-11), northern three (11-14) with R. Eliezer ben Yaakov forgetting the Wood chamber use and Abba Shaul placing the High Priest's chamber behind the other two, Exile and Hewn Stone (15-19). South from the mishna of seven gates (19-23), northern gates (23-25), baraita of five immersions and ten sanctifications, all on the roof of the Parva chamber except one on the Water Gate beside his chamber (25-28). 28-30: Gemara does not know which is which; it stands to reason Parhedrin was south, with the routine (30-32). 32-36: if north, he would walk back north; would we burden him so? 36-38: why not, we burden him more so a Sadducee withdraws, or so he not become haughty; else both chambers adjacent or one. 38-41: 'and they said to him, my master High Priest': is this a refutation of Rav Huna son of Rav Yehoshua who said the priests are agents of the Merciful One, for if you say they are our agents, cut off; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite",
+   "quote": "it is forbidden for that other person to offer his sacrifices",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "מותר לו שיקריב עליו קרבנותיו"
+   },
+   "problem": "Rashi says it is permitted for the priest to offer his sacrifices for a person under a benefit vow; English says forbidden.",
+   "fix": "it is permitted for that other person to offer his sacrifices"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "by a channel from the spring of Eitam, as further on (28a),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ביוה\"כ ולקמן"
+   },
+   "problem": "Rashi 15 reads 'from the laver. On that day, on Yom Kippur, and further on'; the English shown is that of Rashi 35 (spring of Eitam, 28a).",
+   "fix": "from the laver: 'On that day' - on Yom Kippur, and further on"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "from the laver. 'On that day' - on Yom Kippur, and further on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "באמה מעין עיטם כדלקמן"
+   },
+   "problem": "Rashi 35 speaks of a spring drawn by a channel from the spring of Eitam, as further on (28a); the English shown is that of Rashi 15.",
+   "fix": "by a channel from the spring of Eitam, as further on (28a)"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "becomes impure. 'And rests' - he goes and lies down in the chamber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שהוא ישן שם בדרום הויא אצל בית"
+   },
+   "problem": "Rashi 28 says Parhedrin, where he sleeps, is in the south next to the weekday immersion house; the English shown is that of Rashi 45.",
+   "fix": "where he sleeps, is in the south, next to the"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between lines",
+   "quote": "where he sleeps, is in the south, next to the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "הולך ושוכב בלשכת"
+   },
+   "problem": "Rashi 45 says 'And rests: he goes and lies down in the chamber of Parhedrin'; the English shown is that of Rashi 28.",
+   "fix": "becomes impure. 'And rests' - he goes and lies down in the chamber"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "reversed term; contradicts page glossary and the Gemara",
+   "quote": "and then accepts that reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אלמה לא מטרחינן ליה טפי"
+   },
+   "problem": "The Gemara rejects the reason (why not burden him? we burden him even more); the glossary says it accepts it, contradicting the page glossary and the topic's own resolution.",
+   "fix": "and then rejects that reason"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "בצפון דתנן ו' לשכות היו"
+   },
+   "problem": "Step 2 is the Gemara citing the mishna ('as we learned'), the six chambers and the southern three; it is not Rav Pappa speaking. Other steps citing a mishna say 'Gemara, citing a mishna'.",
+   "fix": "Gemara, citing a mishna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ומסתברא דלשכת פרהדרין"
+   },
+   "problem": "No ruling of the Rambam appears on the page, and the view is not decided on this amud (the Gemara rejects the reason). Added claim beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שתי לשכות היו לו"
+   },
+   "problem": "The High Priest had two chambers (Parhedrin and Avtinas), and the Gemara says 'both of them side by side'. Write-up says 'three separate chambers', 'three chambers side by side', 'three chambers', and 'three reasons' where the answer lists two.",
+   "fix": "two chambers; two reasons"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "and gives the practical difference of Rav Huna's statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ונפקא מינה דאם הוא מודר הנאה ממנו"
+   },
+   "problem": "The practical difference (vow forbidding benefit) is stated by Rashi, not the Gemara; the Gemara on the page does not give it (the learning.coreMove correctly says Rashi adds it).",
+   "fix": "Rashi adds the practical difference of Rav Huna's statement"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שלוחי דידן נינהו"
+   },
+   "problem": "The topic is cut off and unresolved; finalRuling must be empty. It also pastes the takeaway as a ruling.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "reversed term",
+   "quote": "a person permitted by vow to benefit from another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אם הוא מודר הנאה ממנו"
+   },
+   "problem": "A mudar hanaah is forbidden by vow to benefit from another, as Rashi's case shows; the text says permitted.",
+   "fix": "a person forbidden by vow to benefit from another"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Sefaria English and layout of the segments (owner layers) were read only for agreement with the write-up",
+  "relatedSugyot targets on other amudim"
+ ]
+}

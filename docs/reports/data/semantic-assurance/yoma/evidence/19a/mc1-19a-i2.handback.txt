@@ -1,0 +1,18 @@
+Wrote /tmp/adj2/19a/rulings.json. I ruled on all 22 reviewer findings and the 4 ledger defects.
+
+- **Reviewer findings:** all 22 are REJECTED. Each one describes text that exists only in the planted copies. The clean page already has the correct text:
+  - the speakers are right;
+  - "two chambers" and "two reasons" are right;
+  - there is no Rambam sentence;
+  - the glossary says "rejects";
+  - `finalRuling` is empty;
+  - the Rashi English for lines 2, 21, 9, 48, 15, 35, 28, 45, 44 and 57 matches its own Hebrew;
+  - the Rashi attribution and the "forbidden by vow" wording are correct.
+- **Ledger defects:**
+  - `yoma-19a-s01|glossary[0].en` is CONFIRMED at S2. It states the north/south uncertainty and its rejection, which stand only on lines 28-36, outside that topic's range of 1-27.
+  - `yoma-19a-s01|prerequisiteKnowledge[0]` is REJECTED. P9 allows it, since it is a background item on a topic that starts at line 1.
+  - `yoma-19a-s02|prerequisiteKnowledge[0]` is CONFIRMED at S3. It credits Rav Pappa, whose words are on line 1, outside the topic's range of 28-38.
+  - `yoma-19a-s02|prerequisiteKnowledge[1]` is CONFIRMED at S3. "Purification water" is Sefaria's English, not the Hebrew.
+- I added no ownerLayer flags, and no SPILLOVER rulings.
+
+mc1-19a-i2: CONFIRMED=3 REJECTED=23 SPILLOVER=0

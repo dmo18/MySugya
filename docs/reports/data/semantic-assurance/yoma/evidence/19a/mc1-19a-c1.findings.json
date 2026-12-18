@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-19a-c1",
+  "daf": "19a",
+  "pageReading": "Lines 1-27 (topic 1): line 1 a tanna glosses the Mishnah's House of Avtinas: to teach him chafina. Lines 1-4 Rav Pappa: the High Priest had two chambers, Parhedrin and Beit Avtinas, one north and one south. Lines 4-19 proof for the north from the mishna (Middot) of six courtyard chambers: south = Salt, Parva (hides salted; on its roof the High Priest's Yom Kippur immersion house), Rinsers (innards rinsed; winding stair up to the Parva roof); north = Wood (R. Eliezer ben Yaakov forgot its use; Abba Shaul: the High Priest's chamber was behind the two, roof of all three level), Exile (well and wheel, water for the courtyard), Hewn Stone (Sanhedrin judges priests: unfit wear black and leave, fit wear white and serve). Lines 19-25 proof for the south from the mishna of seven gates: south Kindling, Offering, Water; east Nicanor with chambers of Pinchas the dresser and the griddle-cake makers; north Nitzotz (portico with upper story, priests guard above, Levites below, chel inside), Offering, Beit HaMoked. Lines 25-27 baraita: five immersions and ten sanctifications that day, all in the sacred area on the roof of the Parva except this one, in the non-sacred area on the Water Gate, beside his chamber (Rashi 26-27: so he has a chamber in the south). Lines 28-38 (topic 2): Gemara does not know which chamber is where; it stands to reason Parhedrin was in the south (line 29-30); routine with Parhedrin south (30-32); if north he would have to walk back north after the evening immersion, would we burden him so much (32-36); rejected: why not, we burden him more so a Sadducee withdraws, or so he not become haughty; otherwise both chambers would be side by side or one would suffice (36-38). Location left undecided. Lines 38-40 (topic 3): on the Mishnah 'and they said to him my master High Priest', shall we say this refutes Rav Huna son of Rav Yehoshua, who said these priests are agents of the Merciful One, for if you say they are our agents... breaks off; line 41 catchword מי. Rashi 56-57 gives 'you are our agent' and the vow-of-benefit difference (Nedarim 35b).",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Pappa",
+      "hebrew": {"src": "g", "lines": [11, 14], "quote": "אמר ר' אליעזר בן יעקב שכחתי"},
+      "problem": "Step 3 is the continuation of the cited mishna of the chambers, where Rabbi Eliezer ben Yaakov and Abba Shaul speak; Rav Pappa does not say it.",
+      "fix": "Gemara, citing a mishna"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later ruling not on the page)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [25, 27], "quote": "ובצד לשכתו היתה"},
+      "problem": "Nothing on the page mentions the Rambam or any ruling; the claim about later codification is beyond the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].glossary[0].en"],
+      "severity": "S1",
+      "rule": "S1 wrong direction of the argument (accepts/rejects reversed); also P10 same-screen disagreement with the page glossary",
+      "quote": "and then accepts that reason",
+      "hebrew": {"src": "g", "lines": [36, 36], "quote": "אלמה לא מטרחינן ליה טפי"},
+      "problem": "The Gemara rejects the reason for placing Parhedrin in the south (why not, we burden him more); the topic glossary says it accepts it, contradicting the page and the top-level glossary.",
+      "fix": "and then rejects that reason"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [36, 37], "quote": "דאי צדוקי הוא ליפרוש"},
+      "problem": "The page says nothing about later practice; the sentence adds a claim beyond the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment", "sugyot[1].learning.memoryAnchor", "sugyot[1].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "he has three separate chambers ... three chambers side by side, or one ... The High Priest's three chambers",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "שתי לשכות היו לו"},
+      "problem": "Rav Pappa says the High Priest had two chambers (Parhedrin and Avtinas), and the Gemara's argument is that both would be side by side; the topic says three.",
+      "fix": "two separate chambers; both chambers side by side, or one; The High Priest's two chambers"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "What three reasons does the Gemara give",
+      "hebrew": {"src": "g", "lines": [36, 37], "quote": "ליפרוש אי נמי שלא תזוח דעתו עליו"},
+      "problem": "The Gemara gives two reasons (a Sadducee will withdraw, or he not become haughty), and the quiz answer itself lists two.",
+      "fix": "What two reasons does the Gemara give"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [38, 39], "quote": "לימא תהוי תיובתא"},
+      "problem": "The topic is an open question that breaks off at the foot of the amud; finalRuling must be empty, and the text presents the open question as a halachic conclusion.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+      "quote": "The Gemara states that the Mishnah teaches 'you are our agent', and gives the practical difference of Rav Huna's statement",
+      "hebrew": {"src": "r", "lines": [56, 57], "quote": "מתני' דקתני אתה שלוחנו"},
+      "problem": "Both the identification of the Mishnah's words 'you are our agent' and the vow-of-benefit practical difference are Rashi's (entries 56-57), not the Gemara's; the Gemara on lines 38-40 states neither.",
+      "fix": "Rashi explains that the Mishnah teaches 'you are our agent', and gives the practical difference of Rav Huna's statement"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[2].en", "rashi[21].en"],
+      "severity": "S2",
+      "rule": "P7 (English does not translate its printed line; exchanged between lines)",
+      "quote": "we learned in the third chapter (30b): a person may not enter ... is kept. 'The chamber of Parhedrin' - to sleep there",
+      "hebrew": {"src": "r", "lines": [2, 2], "quote": "מצוי: לשכת פרהדרין. לישן שם"},
+      "problem": "The English of Rashi 2 and Rashi 21 are exchanged: Rashi 2 says 'is kept; Parhedrin chamber: to sleep there; Avtinas: to learn scooping; on its roof', while Rashi 21 says 'we learned in chapter 3 (30b) a person may not enter'.",
+      "fix": "rashi[2].en: is kept. 'The chamber of Parhedrin' - to sleep there. 'The chamber of Avtinas' - to learn the scooping. 'On its roof' - ; rashi[21].en: we learned in the third chapter (30b): a person may not enter"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[9].en", "rashi[48].en"],
+      "severity": "S2",
+      "rule": "P7 (English does not translate its printed line; exchanged between lines)",
+      "quote": "sleeps, is in the north, and far from the ... hewn stone. 'And the roof of all three was level' - one single covering",
+      "hebrew": {"src": "r", "lines": [9, 9], "quote": "הגזית: וגג שלשתן שוה. קירוי אחד"},
+      "problem": "The English of Rashi 9 and Rashi 48 are exchanged: Rashi 9 is 'hewn stone; and the roof of all three was level - one covering', Rashi 48 is 'sleeps, is in the north and far from the'. Shown under the Abba Shaul segment, Rashi 9's English wrongly says the chamber is in the north and far away.",
+      "fix": "rashi[9].en: hewn stone. 'And the roof of all three was level' - one single covering; rashi[48].en: sleeps, is in the north, and far from the"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[44].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite (pure/impure)",
+      "quote": "who says (ibid.) that a impure person on whom sprinkling water fell",
+      "hebrew": {"src": "r", "lines": [44, 44], "quote": "טהור שנפל עליו הזאה"},
+      "problem": "Rashi says a pure (טהור) person on whom sprinkling water fell becomes impure; the English says 'impure person', reversing it and making the statement meaningless.",
+      "fix": "who says (ibid.) that a pure person on whom sprinkling water fell"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 118, "rashiLinesChecked": 58, "segmentsChecked": 13},
+  "notChecked": ["Rashi's attribution to Rabbi Akiva (entry 43) and page references (Shekalim 9b, 28a, 32a, 14a, Nedarim 35b) were checked only against the printed Rashi, not against those pages.", "Segment English (Sefaria) was read for agreement with the write-up only; no segmentEn findings filed."]
+}

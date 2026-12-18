@@ -1,0 +1,9 @@
+Entries filled: 169 across the three topics (s01 84, s02 53, s03 32). METADATA entries carry specific notes, and all 48 staleContentSweep categories are filled with topic-specific notes (all found=false).
+Claims quoted: 395, all from the Hebrew page. dafEndState is COMPLETE for s01 and s02 and MID_SENTENCE for s03.
+Defects recorded: S1=0, S2=1, S3=3.
+- S2, s01 glossary[0].en: the topic-level glossary entry states the Gemara's "do not know", "stands to reason" and rejection, which are on lines 28-38, outside that topic's range 1-27.
+- S3, s01 prerequisiteKnowledge[0]: it rests on the previous amud's Mishnah, and the topic has no continuity declaration.
+- S3, s02 prerequisiteKnowledge[0]: it attributes the two-chamber statement to Rav Pappa on line 1, outside the topic's range 28-38.
+- S3, s02 prerequisiteKnowledge[1]: "purification water" is not on the page.
+Checker result: FAIL, with only the four recorded-defect lines left, each needing a repair or a lead ruling of S3 or NONE. There are no quote or range problems. Nothing outside the Gemara English layer was flagged.
+mc1-19a-l1: entries=169 claims=395 defects S1=0 S2=1 S3=3
