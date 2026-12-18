@@ -57,7 +57,12 @@ Rules of independence:
      invalid, communal / individual, accepts / rejects, before / after;
    - `prerequisiteKnowledge` items: what they say about this page must match
      the page, and what they say about the previous amud must not contradict
-     the context lines you have.
+     the context lines you have;
+   - any other field that mentions the previous amud ("the answer begun on
+     15a"): if it states a question, reason or speaker that only the previous
+     amud shows, file it (S2 under P16); if it only places the text, file it
+     as S3. A first step whose speaker is named on the previous amud is
+     labelled with that speaker, marked "continued from" (P15).
 4. Check every Rashi helper English line against its Hebrew line, and check
    that each Rashi line is shown under a Gemara segment whose words it
    explains. Rashi is printed without vowels, so a word can often be read
@@ -71,7 +76,15 @@ Rules of independence:
    acted on wrong changes the meaning (S1 under P7).
 5. Check each topic's line range and each source link.
 6. Compare the write-up with the English shown beside the same lines. If
-   they disagree, decide from the Hebrew which one is wrong.
+   they disagree, decide from the Hebrew which one is wrong. Check the shown
+   English itself against the Hebrew too, and file what is wrong with layer
+   `segmentEn`: a speaker the Hebrew does not name or names differently
+   (Rav and Rabbi are different people), bold words the Hebrew does not
+   have (bold marks the translated words), a verse cited by the wrong
+   chapter or verse number (look the verse up; a phrase can sit in the verse
+   before), and an added gloss that contradicts the Hebrew or Rashi. These
+   were all real errors in Sefaria's English (Yoma 11a to 15b,
+   `docs/sefaria-english-corrections.md`).
 7. Give every finding a severity from the standard (S1, S2, S3), using the
    test questions in order and the precedents. When in doubt between two
    levels, pick the lower one and add `"doubt": true`. The lead sets the

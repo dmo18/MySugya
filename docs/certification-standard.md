@@ -210,8 +210,17 @@ added here in the same pull request, and applies to all later pages.
   printed line that ends a comment on this amud and begins such a comment
   keeps its own link and adds that last line. Placed that way, it is not a
   finding; placed anywhere else, it is S2 (owner decision on 12b,
-  2026-12-17).
-
+  2026-12-17). The catchword row (the next amud's first word printed alone
+  at the foot of the page, such as הלכה at the foot of 12b) is not a Gemara
+  line for this rule: the last Gemara line is the one before it (on 12b,
+  l41, the line the owner chose). An independent ruling on 12b that read the
+  catchword row as the last line led to this clarification. P14 is about
+  comments. The Rashi catchword (the next amud's first Rashi word printed
+  alone at the foot of the page) is not a comment; it shows under the
+  Gemara catchword row, as on every measured page (2a l39, 3a l20, 8b l32,
+  16a l35), and that placement is not a finding. Two independent rulings
+  (11b, 13a) read P14 this way and one (12b, mc1-12b-i8) did not; this
+  sentence settles it for later reviews (2026-12-18).
 - **P15 Speaker of a continued statement.** When an amud opens inside a
   statement whose speaker is named on the previous amud (no new speaker
   formula such as אמר, תנא or איתיביה stands between), the first step's
@@ -222,6 +231,19 @@ added here in the same pull request, and applies to all later pages.
   that speaker's, because the screen then contradicts itself (ruled on 18a,
   2026-12-17, by independent adjudicator mc1-18a-i3; the next amud's reply
   to that speaker, such as Rava's on 18a line 7, confirms the reading).
+
+- **P16 The previous amud named outside background.** A field other than a
+  background-only `prerequisiteKnowledge` item, and other than the
+  continued-speaker label that P15 calls for, that mentions the previous
+  amud is always repaired when the page is next opened. It is S3 when it only
+  places the text ("the amud opens mid-ruling", "begun on 12a") and states
+  nothing that the Hebrew of this amud does not show. It is S2 when it states
+  content found only on the previous amud, such as a question, a reason or a
+  speaker given without P15's "continued from" mark (13a: a speaker named
+  only at the foot of 12b, given as if he spoke on 13a). Before this rule the
+  same kind of sentence was ruled S3 on 12b and S2 on 13a. The 13a repair
+  (2026-12-18) labelled that step "Unnamed on this amud"; under P15 that is
+  an S3, logged on 13a and fixed when the page is next opened.
 
 ## The process for one amud
 
@@ -570,3 +592,15 @@ page. The independent severity decides: an S3 the adjudicator rates S1 or S2
 blocks the page. `measured_cert.py` enforces this for every 1.2 record
 (tests: `test_s3_needs_independent`).
 
+## Sefaria English findings are ruled, not left to the owner (from 2026-12-17)
+
+A confirmed `segmentEn` finding still does not block its page (the layers
+table above). But it no longer waits on the owner: on 2026-12-17 the owner
+handed these calls to Claude. Every such finding, and every candidate from
+`scripts/sefaria_en_audit.py` (run over each batch before it is measured),
+goes through `docs/sefaria-english-corrections.md`: five outside sources, two
+blind outside checkers on two models, a written ruling, and an
+`english-correction` pull request for each confirmed error, with the page's
+record withdrawn before and the page measured again after. The first run
+(Yoma 11a to 15b) confirmed six errors: two wrong speakers, an added bold
+name, a wrong verse number and two glosses that contradicted Rashi.
