@@ -1,0 +1,4497 @@
+{
+ "module": "yoma",
+ "daf": "20a",
+ "candidateFingerprint": "0de00cc7520d4718b58f7f34a88511c4031d766af8f5eeab4f47a6bb991bd284",
+ "topics": [
+  {
+   "sugyaId": "yoma-020a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 6
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked every field against lines 1-6 and found no leftover wrong speaker or number from an earlier draft; the 364 count matches line 4."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Elijah on line 1 rests on previous amud line 50 and Rami bar Chama on line 3; both names match the Hebrew."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Looked at who answers whom in the whats, coreMove and quizSeeds; Elijah states the thesis and Rami bar Chama gives the gematria everywhere."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Read resolution, memoryAnchor and quizSeeds against line 6; none states a different conclusion from the main text."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The sugya really closes at line 6 with Yom Kippur having no license; nothing claims more than that."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing from 20b is stated in the s01 fields; the only outside material is the Elijah speaker from 19b, flagged as previous amud context."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim traced to lines 1-6 or the previous amud speaker; the letter values heh 5, sin 300, tet 9, nun 50 are arithmetic on the letters of השטן that total the 364 on line 4."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz pairs match the two questions on line 3 and line 4 as they now read."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the sugya is aggadic, so there is no ruling to go stale."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary matches all three sugyot as they stand, including the cut-off objection at line 21."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learnerQuestion, coreTension and ahaMoment all use the same 364 and Yom Kippur facts as lines 3-6."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Two misconceptions checked: the first is answered by the ממאי on line 3, the second by Yom Kippur on line 6."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot points to 2a only and carries no description text that could be stale."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The two visual items repeat the 364 count and Yom Kippur contrast of lines 4-6."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "The refs name lines 2 and 3 inside the range, and the claims match the words on those lines."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes sit on lines 1-6; only the Elijah speaker uses the previous amud, which is allowed for a topic starting at line 1."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The Satan, the accuser; by the gematria of HaSatan (364) he has license to accuse 364 days, but not on Yom Kippur.",
+     "claims": [
+      {
+       "claim": "the Satan has no license on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "gematria of HaSatan is 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הַשָּׂטָן",
+     "claims": [
+      {
+       "claim": "the word HaSatan stands in the gematria answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "HaSatan",
+     "claims": [
+      {
+       "claim": "HaSatan is the transliteration of השטן",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The number value of a word's letters; Rami bar Chama uses it for 'HaSatan'.",
+     "claims": [
+      {
+       "claim": "a word's letters are counted as a number",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין"
+       }
+      },
+      {
+       "claim": "Rami bar Chama gives the gematria",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "גִּמַטְרִיָּא",
+     "claims": [
+      {
+       "claim": "the word gematria stands on this line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בגמטריא תלת מאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "gematria",
+     "claims": [
+      {
+       "claim": "gematria transliterates גמטריא",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בגמטריא תלת מאה ושיתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Removing the ash from the altar; Rashi says it was the beginning of the morning service.",
+     "claims": [
+      {
+       "claim": "the ash removal is the mishna's subject",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "Rashi: the ash is scooped from the ashes once with a fire-pan",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חותה מן הדשן במחתה פעם אחת"
+       }
+      },
+      {
+       "claim": "Rashi: not less than a full handful, placed east of the ramp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שלא יפחות ממלא קומץ ונותנו במזרחו של כבש"
+       }
+      },
+      {
+       "claim": "Rashi: it began the morning service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "והיא היתה תחילת עבודת שחרית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "תְּרוּמַת הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "terumat hadeshen is the removal named by the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "terumat hadeshen",
+     "claims": [
+      {
+       "claim": "Rashi calls the removed matter the ash (hadeshen)",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "את המזבח. הדשן שהוא חותה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Night watch; Rashi says the night has three watches.",
+     "claims": [
+      {
+       "claim": "the first watch (ashmura)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi: the night has three watches",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ג' משמרות הוי הלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "אַשְׁמוּרָה",
+     "claims": [
+      {
+       "claim": "the word ashmura stands in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "ashmura",
+     "claims": [
+      {
+       "claim": "ashmura transliterates אשמורה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "The call of the gever, the time the mishna sets for removing the ash every day; the English shown renders it as the crow of the rooster.",
+     "claims": [
+      {
+       "claim": "the mishna sets keriat hagever or close to it for every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "קְרִיאַת הַגֶּבֶר",
+     "claims": [
+      {
+       "claim": "keriat hagever stands in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בקריאת הגבר או סמוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "keriat hagever",
+     "claims": [
+      {
+       "claim": "keriat hagever transliterates קריאת הגבר",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "קריאת הגבר מגעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Misuse of consecrated property; limbs that popped off the altar after midnight are not subject to it.",
+     "claims": [
+      {
+       "claim": "after midnight limbs are not returned and not subject to me'ila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לאחר חצות לא יחזיר ואין מועלין בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "מְעִילָה",
+     "claims": [
+      {
+       "claim": "me'ila stands in the Zevachim mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומועלין בהן לאחר חצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "me'ila",
+     "claims": [
+      {
+       "claim": "me'ila transliterates מועלין (misuse)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אין מועלין בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Elijah answers that the Satan has no license to accuse on Yom Kippur, and Rami bar Chama proves it: the letters of 'HaSatan' add up to 364, so he may accuse 364 days and not on Yom Kippur. A mishna then sets the time for removing ash from the altar: every day at keriat hagever or close to it, on Yom Kippur from midnight, on the Festivals from the first watch. The Gemara cites a mishna from Zevachim that midnight decides whether limbs that popped off the altar are returned, and Rav derives midnight by splitting 'all night' between burning and removal. Rav Kahana objects from our mishna; the objection is cut off at the foot of the page and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Elijah is the one answering about the Satan",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Satan has no license on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "Rami bar Chama: HaSatan is 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days he may accuse, not on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "mishna sets the ash removal at keriat hagever or close",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "Zevachim mishna: midnight decides whether limbs are returned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "Rav quotes the verse with all night and burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "Rav splits the night between burning and removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects from our mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "the page ends with the objection cut off at the foot of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Summary traced sentence by sentence; the catchword line 22 only shows the next amud begins.",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01].label",
+     "class": "SEMANTIC",
+     "value": "No license to accuse on Yom Kippur",
+     "claims": [
+      {
+       "claim": "no license to accuse on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01].text",
+     "class": "SEMANTIC",
+     "value": "Asked what the Satan said, Elijah answers: on Yom Kippur the Satan has no license to accuse.",
+     "claims": [
+      {
+       "claim": "asked what the Satan said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ושטן מאי אמר"
+       }
+      },
+      {
+       "claim": "Elijah is the speaker who answers",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "on Yom Kippur the Satan has no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A claim step fits: Elijah states the thesis that Satan has no license on Yom Kippur before any proof is offered on lines 2-3."
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01b].label",
+     "class": "SEMANTIC",
+     "value": "Gematria of HaSatan = 364",
+     "claims": [
+      {
+       "claim": "the label gives the gematria of HaSatan as 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01b].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks for the source. Rami bar Chama: 'HaSatan' in gematria is 364 (5+300+9+50). For 364 days he has license to accuse; on Yom Kippur he has no license.",
+     "claims": [
+      {
+       "claim": "the Gemara asks for the source and Rami bar Chama answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "HaSatan in gematria is 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "for 364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "on Yom Kippur he has no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l01b].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A proof step fits: Rami bar Chama's gematria on lines 3-6 is offered as the support for the thesis asked for with ממאי."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intro fits six short lines of one aggadic statement and a single gematria count with no layered argument."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How does the number value of the word 'HaSatan' show that he cannot accuse on Yom Kippur?",
+     "claims": [
+      {
+       "claim": "the number value of HaSatan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "he has no license on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "HaSatan = 364: no license to accuse on Yom Kippur",
+     "claims": [
+      {
+       "claim": "HaSatan = 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "no license to accuse on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Asked what the Satan said, Elijah answers that on Yom Kippur the Satan has no license to accuse. The Gemara asks for the source, and Rami bar Chama answers by gematria: the letters of 'HaSatan' add up to 364, so for 364 days he has license to accuse, and on Yom Kippur he has none.",
+     "claims": [
+      {
+       "claim": "asked what the Satan said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ושטן מאי אמר"
+       }
+      },
+      {
+       "claim": "Elijah answers",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "on Yom Kippur the Satan has no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "the Gemara asks for the source and Rami bar Chama answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "HaSatan adds up to 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "on Yom Kippur he has none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The Satan, the accuser; by Rami bar Chama's gematria he has license to accuse 364 days, but not on Yom Kippur.",
+     "claims": [
+      {
+       "claim": "Rami bar Chama's gematria of HaSatan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days license to accuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "not on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הַשָּׂטָן",
+     "claims": [
+      {
+       "claim": "HaSatan in the gematria",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "HaSatan",
+     "claims": [
+      {
+       "claim": "HaSatan transliterates השטן",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The number value of a word's letters; here heh + sin + tet + nun = 364.",
+     "claims": [
+      {
+       "claim": "heh sin tet nun add to 364 for HaSatan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "גִּמַטְרִיָּא",
+     "claims": [
+      {
+       "claim": "gematria stands on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בגמטריא תלת מאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "gematria",
+     "claims": [
+      {
+       "claim": "gematria transliterates גמטריא",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בגמטריא תלת מאה ושיתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The number is in his own name: 'HaSatan' is 364, and the days he may accuse are 364, so Yom Kippur is left without accusation.",
+     "claims": [
+      {
+       "claim": "HaSatan is 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "the days he may accuse are 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "Yom Kippur is without license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rami bar Chama counts the letters of 'HaSatan': heh (5) + sin (300) + tet (9) + nun (50) = 364. For 364 days the Satan has license to accuse; on Yom Kippur he has none.",
+     "claims": [
+      {
+       "claim": "Rami bar Chama counts HaSatan as 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "on Yom Kippur he has none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Elijah's statement is given without a source, so the Gemara asks 'from where?' (ממאי).",
+     "claims": [
+      {
+       "claim": "Elijah's statement",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the statement of no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "the Gemara asks from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Elijah says the Satan cannot accuse on Yom Kippur. When the Gemara asks for the source, what does Rami bar Chama point to?",
+     "claims": [
+      {
+       "claim": "Elijah says",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Satan cannot accuse on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "the Gemara asks for the source and Rami bar Chama answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may miss that the Gemara asks for a source (ממאי) for Elijah's statement, and that Rami bar Chama's gematria is given as the answer to that question.",
+     "claims": [
+      {
+       "claim": "the Gemara asks for a source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "the gematria is Rami bar Chama's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "HaSatan = 364 days of accusing. Yom Kippur: no license.",
+     "claims": [
+      {
+       "claim": "HaSatan is 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "Yom Kippur no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rami bar Chama's gematria answers the question: 364 days the Satan has license to accuse, and on Yom Kippur he has no license.",
+     "claims": [
+      {
+       "claim": "the gematria answers ממאי",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "on Yom Kippur no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Here the Gemara answers 'from where?' with a gematria: the value of 'HaSatan', 364, is read as the number of days he may accuse, leaving Yom Kippur outside.",
+     "claims": [
+      {
+       "claim": "the Gemara answers from where",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "the value 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "the number of days he may accuse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "Yom Kippur is left outside",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A derivation principle fits: Rami bar Chama derives Elijah's statement from the letter values of the word HaSatan on lines 3-4."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks 'from where?' (ממאי), and Rami bar Chama answers with the gematria of 'HaSatan', 364.",
+     "claims": [
+      {
+       "claim": "the Gemara asks ממאי",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "Rami bar Chama answers with HaSatan as 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Elijah's statement about the Satan stands on this page without any source.",
+     "claims": [
+      {
+       "claim": "Elijah's statement about the Satan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "the page does ask for a source, so the claim is the opposite of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The page names only Yom Kippur: 364 days he has license to accuse, and on Yom Kippur he has none.",
+     "claims": [
+      {
+       "claim": "364 days he has license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "on Yom Kippur he has none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Satan has no license to accuse on any festival day.",
+     "claims": [
+      {
+       "claim": "the page names Yom Kippur only, which the misconception wrongly widens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "364. For 364 days the Satan has license to accuse; on Yom Kippur he has no license.",
+     "claims": [
+      {
+       "claim": "364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "364 days license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "Yom Kippur no license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What is the gematria of 'HaSatan', and what does Rami bar Chama learn from it?",
+     "claims": [
+      {
+       "claim": "gematria of HaSatan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      },
+      {
+       "claim": "Rami bar Chama derives it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Rami bar Chama. It answers the Gemara's question 'from where?' (ממאי) on Elijah's statement that the Satan has no license to accuse on Yom Kippur.",
+     "claims": [
+      {
+       "claim": "Rami bar Chama answers the question ממאי",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      },
+      {
+       "claim": "Elijah's statement of no license on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שטן ביומא דכיפורי לית ליה רשותא"
+       }
+      },
+      {
+       "claim": "Elijah is the speaker",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         50,
+         50
+        ],
+        "quote": "דא\"ל אליהו לרב יהודה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "",
+     "defect": "S2: names Elijah as the speaker, but the Hebrew of this amud has only the unnamed אמר ליה on line 1; the name rests on the previous amud (line 50)."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Who gives the gematria proof, and what question does it answer?",
+     "claims": [
+      {
+       "claim": "who gives the proof and what it answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ממאי אמר רמי בר חמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Letters of HaSatan with their values: heh (5), sin (300), tet (9), nun (50), adding up to 364",
+     "claims": [
+      {
+       "claim": "letters of HaSatan adding up to 364",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "השטן בגמטריא תלת מאה ושיתין וארבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A text type fits a picture of four letters with their number values; nothing on lines 3-4 is a place, a sequence or a person."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A year with 364 days marked as days the Satan may accuse and Yom Kippur marked as the day he may not",
+     "claims": [
+      {
+       "claim": "364 days of license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "תלת מאה ושיתין וארבעה יומי אית ליה רשותא לאסטוני"
+       }
+      },
+      {
+       "claim": "Yom Kippur the day without license",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ביומא דכיפורי לית ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A timeline fits showing the days of the year with the single day of Yom Kippur marked off, as lines 5-6 count days against one day."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-020a-s02",
+   "lineRange": {
+    "startVilnaLine": 7,
+    "endVilnaLine": 11
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared each time, Yom Kippur midnight and Festivals first watch, with lines 9-10 and found no old wrong time."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "The mishna is credited as a mishna on line 7 (מתני'); Rashi is credited only for the handful, the watch and the courtyard remark."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "No named speaker appears in the topic's fields, so none can contradict."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "coreTension and learningBlocker say the mishna gives no reason on this page; the lines 8-11 give none."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic claims only that the mishna states times; it does not claim the reasons were settled."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Rashi's remark that the Gemara explains the reasons is quoted as Rashi's word; the explanations themselves from 20b are not stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim traced to lines 7-11 or Rashi entries 2-16; the festival-first-watch-earlier-than-midnight claim rests on Rashi's third of the night."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The quiz answers match lines 9-11 and Rashi 14-16 exactly."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling restates the mishna's three times and names it as the mishna's rule, as the bottom-line precedent requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary repeats the same three times as lines 8-10."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "ahaMoment, coreMove and resolution all give the same three times as lines 8-10."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The two misconceptions are answered by the loose time on line 8-9 and the order of midnight and first watch on lines 9-10."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot lists two 20b ids with no description text."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The timeline and courtyard items name only the three times and the full courtyard of lines 10-11."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "The one ref names mishna line 8 and the quoted times start there."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "No quote needs a line outside 7-11; the last word of line 12 (מישראל) ends the sentence of line 11 and sits just outside the range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-020a-l07].label",
+     "class": "SEMANTIC",
+     "value": "Three starting times for removing the ash",
+     "claims": [
+      {
+       "claim": "every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l07].text",
+     "class": "SEMANTIC",
+     "value": "Every day: at keriat hagever or close to it, before or after. Yom Kippur: from midnight. Festivals: from the first watch. On the Festivals keriat hagever did not arrive before the courtyard was full of Israelites.",
+     "claims": [
+      {
+       "claim": "every day at keriat hagever or close, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה ולא"
+       }
+      },
+      {
+       "claim": "on the Festivals keriat hagever did not arrive before the courtyard was full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l07].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A ruling step fits: the mishna on lines 8-11 states the times as a rule with no argument or objection."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intro fits a single short mishna that lists three times and one remark about the courtyard, without any dispute."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "From what time is the ash removed on an ordinary day, on Yom Kippur, and on the Festivals?",
+     "claims": [
+      {
+       "claim": "ordinary day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה ולא היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Removing the ash: every day, Yom Kippur, and the Festivals",
+     "claims": [
+      {
+       "claim": "every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A new mishna: every day the ash is removed from the altar at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch. On the Festivals, keriat hagever did not arrive before the Temple courtyard was full of Israelites.",
+     "claims": [
+      {
+       "claim": "every day at keriat hagever or close to it, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה"
+       }
+      },
+      {
+       "claim": "on the Festivals keriat hagever did not arrive before the courtyard was full of Israelites",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Mishna: every day the ash is removed at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch.",
+     "claims": [
+      {
+       "claim": "every day at keriat hagever or close, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "on Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "on the Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Removing the ash from the altar; Rashi: the priest scoops ash once with a fire-pan, at least a full handful, and puts it east of the ramp; it began the morning service.",
+     "claims": [
+      {
+       "claim": "the ash removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "Rashi: scoops ash once with a fire-pan",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חותה מן הדשן במחתה פעם אחת"
+       }
+      },
+      {
+       "claim": "Rashi: at least a full handful, placed east of the ramp",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שלא יפחות ממלא קומץ ונותנו במזרחו של כבש"
+       }
+      },
+      {
+       "claim": "Rashi: it began the morning service",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "והיא היתה תחילת עבודת שחרית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "תְּרוּמַת הַדֶּשֶׁן",
+     "claims": [
+      {
+       "claim": "terumat hadeshen is the removal named by the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "terumat hadeshen",
+     "claims": [
+      {
+       "claim": "Rashi names the removed matter hadeshen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "את המזבח. הדשן שהוא חותה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Night watch; Rashi says the night has three watches, and the first watch is a third of the night.",
+     "claims": [
+      {
+       "claim": "first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi: the first watch is a third of the night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שהיא בשלישית הלילה"
+       }
+      },
+      {
+       "claim": "Rashi: three watches",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ג' משמרות הוי הלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "אַשְׁמוּרָה",
+     "claims": [
+      {
+       "claim": "ashmura stands in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "ashmura",
+     "claims": [
+      {
+       "claim": "ashmura transliterates אשמורה",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The call of the gever, the time the mishna sets for removing the ash every day; the English shown renders it as the crow of the rooster.",
+     "claims": [
+      {
+       "claim": "keriat hagever for every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "קְרִיאַת הַגֶּבֶר",
+     "claims": [
+      {
+       "claim": "keriat hagever stands in the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "בקריאת הגבר או סמוך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "keriat hagever",
+     "claims": [
+      {
+       "claim": "keriat hagever transliterates קריאת הגבר",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "קריאת הגבר מגעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The ordinary day's time is loose (at keriat hagever or close to it, before or after), while Yom Kippur and the Festivals are given earlier starting points: midnight and the first watch.",
+     "claims": [
+      {
+       "claim": "the ordinary day's time is loose, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה ולא היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The mishna lists the times: every day at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch. It adds that on the Festivals keriat hagever did not arrive before the courtyard was full of Israelites, and Rashi explains they were bringing their offerings to be ready right after the daily offering.",
+     "claims": [
+      {
+       "claim": "every day at keriat hagever or close, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "keriat hagever did not arrive before the courtyard was full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      },
+      {
+       "claim": "Rashi: they were bringing offerings, to be ready",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "המביאין קרבנותיהן להיות מזומנים להקריבן אחר התמיד מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One daily service has three different starting times, and the mishna states them without giving reasons; Rashi says the Gemara explains the reason for all of them.",
+     "claims": [
+      {
+       "claim": "one daily service",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "three starting times",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה"
+       }
+      },
+      {
+       "claim": "Rashi: the Gemara explains the reason for all of them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ובגמרא מפרש טעמא דכולהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Removing the ash is the same service every day. Why would the mishna give three different times for it?",
+     "claims": [
+      {
+       "claim": "the ash removal every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "different time on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "different time on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may supply reasons for the Yom Kippur and Festival times; the mishna on this page states the times only, and Rashi says the Gemara explains the reasons.",
+     "claims": [
+      {
+       "claim": "the Yom Kippur time is stated without a reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "the Festival time is stated without a reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi: the Gemara explains the reasons",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ובגמרא מפרש טעמא דכולהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Every day = keriat hagever or close to it. Yom Kippur = midnight. Festivals = first watch.",
+     "claims": [
+      {
+       "claim": "every day keriat hagever",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "Yom Kippur midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The mishna sets the time as keriat hagever or close to it on an ordinary day, midnight on Yom Kippur, and the first watch on the Festivals; on this page it gives no reason for the times.",
+     "claims": [
+      {
+       "claim": "ordinary day at keriat hagever or close",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה ולא היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The mishna gives the ash removal three starting times: keriat hagever or close to it every day, midnight on Yom Kippur, and the first watch on the Festivals.",
+     "claims": [
+      {
+       "claim": "keriat hagever or close to it every day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      },
+      {
+       "claim": "midnight on Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "first watch on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A conceptual takeaway fits: the mishna on lines 8-10 only lists three times and does not derive them from a verse or a case."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The mishna allows it at keriat hagever or close to it, whether before or after.",
+     "claims": [
+      {
+       "claim": "keriat hagever or close to it, before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "On an ordinary day the ash had to be removed exactly at keriat hagever.",
+     "claims": [
+      {
+       "claim": "an ordinary day at keriat hagever",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "בכל יום תורמין את המזבח"
+       }
+      },
+      {
+       "claim": "the mishna allows or close to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Yom Kippur starts from midnight; the Festivals start from the first watch, which Rashi says is a third of the night, so earlier.",
+     "claims": [
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה"
+       }
+      },
+      {
+       "claim": "Rashi: the first watch is a third of the night",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שהיא בשלישית הלילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur the ash removal started earlier than on the Festivals.",
+     "claims": [
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "the Festivals start from the first watch, which is earlier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "On Yom Kippur from midnight; on the Festivals from the first watch. The mishna gives no reason for these times on this page.",
+     "claims": [
+      {
+       "claim": "Yom Kippur from midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals from the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "Rashi: the Gemara explains the reasons, not this page",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ובגמרא מפרש טעמא דכולהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "From when was the ash removed on Yom Kippur, and from when on the Festivals?",
+     "claims": [
+      {
+       "claim": "Yom Kippur",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "וברגלים מאשמורה הראשונה ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Keriat hagever did not arrive before the courtyard was full of Israelites; Rashi explains they were bringing their offerings, to offer them right after the daily offering.",
+     "claims": [
+      {
+       "claim": "keriat hagever did not arrive before the courtyard was full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      },
+      {
+       "claim": "Rashi: they were bringing offerings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "עד שהיתה העזרה מלאה מישראל המביאין קרבנותיהן"
+       }
+      },
+      {
+       "claim": "Rashi: to offer them right after the daily offering",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "להקריבן אחר התמיד מיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the mishna say about the courtyard on the Festivals?",
+     "claims": [
+      {
+       "claim": "the courtyard on the Festivals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Night timeline showing the end of the first watch, midnight and keriat hagever, each labeled with the day it starts the ash removal",
+     "claims": [
+      {
+       "claim": "end of the first watch",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מאשמורה הראשונה ולא היתה"
+       }
+      },
+      {
+       "claim": "midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "וביוה\"כ מחצות"
+       }
+      },
+      {
+       "claim": "keriat hagever",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "תורמין את המזבח בקריאת הגבר או סמוך לו בין לפניו בין לאחריו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A timeline fits a night scale with three marked points, since lines 8-10 give three times that follow one another through the night."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Temple courtyard full of Israelites on a Festival before keriat hagever",
+     "claims": [
+      {
+       "claim": "the courtyard full of Israelites before keriat hagever",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולא היתה קריאת הגבר מגעת עד שהיתה עזרה מלאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "place",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A place type fits the Temple courtyard on line 11, the only setting the mishna describes."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-020a-s03",
+   "lineRange": {
+    "startVilnaLine": 12,
+    "endVilnaLine": 21
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the Zevachim mishna and Rav's verses against lines 12-18; before and after midnight are in the right order."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav derives on line 15 and Rav Kahana objects on line 18; the Zevachim mishna is called a mishna (תנן התם), and the write-up names these the same way."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Rav and Rav Kahana are named in the whats, flow and quiz with the same roles each time."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "learningBlocker and misconceptions say the objection is unfinished; they do not state any answer to it."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The topic says Rav Kahana's quotation is cut off at line 21 and does not claim any continuation, answer or resolution."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field says what the objection continues with; the catchword on line 22 is not used as support."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim traced to lines 12-21 or Rashi 19, 21-22, 39-40; the Rashi explanation of first and second half is credited to Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The two quiz pairs match Rav's two verses on lines 15-17 and the mishna quoted from line 18."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty and the topic ends cut off on this amud, as the bottom-line precedent requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary's last two sentences match Rav's derivation and the cut-off objection."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "learnerQuestion, ahaMoment and memoryAnchor all keep the midnight split of lines 17-18."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions match lines 12-15 and the cut-off quotation of lines 18-21."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot lists one 20b id with no description text."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The night timeline and the two quotations repeat the wording of lines 15-18."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "The refs name lines 13, 15 and 18; the claims they carry begin on lines 12, 15 and 18, so they land on the right segments."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "No quote uses line 22; the catchword is outside the range 12-21 and unused."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[yoma-020a-l12].label",
+     "class": "SEMANTIC",
+     "value": "Zevachim mishna: limbs that popped off, before and after midnight",
+     "claims": [
+      {
+       "claim": "limbs that popped off the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "תנן התם אברים שפקעו מעל גבי המזבח"
+       }
+      },
+      {
+       "claim": "before midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "after midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומועלין בהן לאחר חצות לא יחזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l12].text",
+     "class": "SEMANTIC",
+     "value": "Limbs that popped off the altar before midnight: return them, and they are subject to me'ila. After midnight: do not return them, and they are not subject to me'ila.",
+     "claims": [
+      {
+       "claim": "before midnight return them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "subject to me'ila before midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "קודם חצות יחזיר ומועלין בהן"
+       }
+      },
+      {
+       "claim": "after midnight not returned and not subject to me'ila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לאחר חצות לא יחזיר ואין מועלין בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l12].type",
+     "class": "METADATA",
+     "value": "premise",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A premise fits: the Zevachim mishna on lines 12-15 is quoted as the given law whose source the Gemara then asks for."
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l15].label",
+     "class": "SEMANTIC",
+     "value": "Rav derives midnight from two verses",
+     "claims": [
+      {
+       "claim": "Rav answers the source question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "verse with all night and burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "verse with all night and remove",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l15].text",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks for the source. Rav: one verse says 'all night... and he shall burn', another says 'all night... and he shall remove'. How so? Divide it: half for burning, half for removal.",
+     "claims": [
+      {
+       "claim": "the Gemara asks for the source and Rav answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "one verse says all night and he shall burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "another says all night and he shall remove",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "how so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הא כיצד חלקהו חציו להקטרה"
+       }
+      },
+      {
+       "claim": "half for burning half for removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l15].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A proof fits: Rav's two verses and his division of the night on lines 15-18 are offered as the source for the midnight law of the mishna."
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l18].label",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana objects from our mishna",
+     "claims": [
+      {
+       "claim": "Rav Kahana objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "from our mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l18].text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana raises an objection, quoting our mishna: every day at keriat hagever or close to it, on Yom Kippur from midnight, on the Festivals from the first watch. The objection is cut off at the foot of the page and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rav Kahana raises an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "he quotes our mishna's times",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "the quotation is cut off at the foot of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-020a-l18].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "An objection fits: מתיב on line 18 is the Gemara's formula for raising a challenge from a taught source against Rav."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Intermediate fits a Zevachim mishna, a derivation from two verses and an objection from a second mishna, three layers on one amud."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How can one verse give the whole night to burning and another give it to removing the ash?",
+     "claims": [
+      {
+       "claim": "one verse gives all night to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "another gives it to removing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "the answer divides the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Splitting 'all night' in half: Rav derives midnight, and Rav Kahana objects",
+     "claims": [
+      {
+       "claim": "splitting the night in half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rav derives the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara cites a mishna from Zevachim: limbs that popped off the altar before midnight are returned and are subject to me'ila; after midnight they are not returned and are not subject to me'ila. Asked for the source, Rav quotes two verses, 'all night... and he shall burn' and 'all night... and he shall remove', and divides the night: half for burning, half for removal. Rav Kahana raises an objection from our mishna; it is cut off at the foot of the page and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the Gemara cites a mishna about limbs that popped off the altar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "תנן התם אברים שפקעו מעל גבי המזבח"
+       }
+      },
+      {
+       "claim": "before midnight returned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "after midnight not returned and not subject to me'ila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לאחר חצות לא יחזיר ואין מועלין בהן"
+       }
+      },
+      {
+       "claim": "Rashi: the mishna is in Zevachim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "והיא משנה במסכת זבחים"
+       }
+      },
+      {
+       "claim": "Rav is asked for the source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "two verses, burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "two verses, remove",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "half for burning half for removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rav Kahana raises an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "cut off at the foot of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Misuse of consecrated property; by the Zevachim mishna, limbs that popped off the altar after midnight are no longer subject to it.",
+     "claims": [
+      {
+       "claim": "after midnight limbs are not subject to me'ila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לאחר חצות לא יחזיר ואין מועלין בהן"
+       }
+      },
+      {
+       "claim": "Rashi: before midnight one is liable for misuse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ומועלין בהן. וקודם חצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מְעִילָה",
+     "claims": [
+      {
+       "claim": "me'ila stands in the Zevachim mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ומועלין בהן לאחר חצות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "me'ila",
+     "claims": [
+      {
+       "claim": "me'ila transliterates מועלין",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אין מועלין בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Both verses keep their 'all night': each takes half of it, and the point where the halves meet is midnight, the line the Zevachim mishna uses for limbs that popped off.",
+     "claims": [
+      {
+       "claim": "verse one keeps all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "verse two keeps all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "each takes half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rashi: from midnight onward it is called ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מחצות ולהלן קרוי דשן"
+       }
+      },
+      {
+       "claim": "midnight line for limbs that popped off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav divides the night: half of it for burning and half of it for removal. Rashi explains that in the first half a limb is not yet considered consumed and is returned if it popped off, and from midnight on it is called ash. This is the source the Gemara asked for the Zevachim mishna's midnight line. Rav Kahana then raises an objection, quoting our mishna's times; the page ends inside his objection.",
+     "claims": [
+      {
+       "claim": "Rav divides the night half for burning half for removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rashi: the first half is not yet consumed and is returned",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "שאינו עיכול ואם פקעו צריך להחזיר להקטיר"
+       }
+      },
+      {
+       "claim": "Rashi: from midnight on it is called ash",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מחצות ולהלן קרוי דשן"
+       }
+      },
+      {
+       "claim": "the source the Gemara asked for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "Rav Kahana raises an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "the page ends inside the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One verse joins 'all night' to burning and another joins 'all night' to removing the ash, so each seems to claim the whole night.",
+     "claims": [
+      {
+       "claim": "one verse joins all night to burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "another joins all night to removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "how so, each seems to claim the whole night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "הא כיצד חלקהו חציו להקטרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "If the Torah only ever says 'all night' for the altar service, where does the rabbis' specific midnight cutoff actually come from?",
+     "claims": [
+      {
+       "claim": "the verse says all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "the midnight cutoff",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "where it comes from",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Learners may treat Rav's derivation as settled; Rav Kahana raises an objection right after it, and the page ends before that objection is finished.",
+     "claims": [
+      {
+       "claim": "Rav's derivation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "Rav Kahana objects right after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "the page ends before the objection is finished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Two verses both say 'all night' - Rav splits the night at midnight to satisfy both.",
+     "claims": [
+      {
+       "claim": "two verses both say all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "both say all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "Rav splits the night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "midnight",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav reads the two verses that each say 'all night' as dividing the night between them: half for burning and half for removal, which gives the midnight line of the Zevachim mishna.",
+     "claims": [
+      {
+       "claim": "one verse says all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "the other verse says all night",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "half for burning half for removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      },
+      {
+       "claim": "the midnight line of the Zevachim mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A derivation principle fits: on lines 15-18 Rav derives a legal line from the wording of two verses and how they are reconciled."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It is about limbs that popped off the altar: before midnight they are returned and subject to me'ila, after midnight they are not. Rav's verses on burning and removal are given as its source.",
+     "claims": [
+      {
+       "claim": "before midnight limbs returned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      },
+      {
+       "claim": "after midnight not returned and not subject to me'ila",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לאחר חצות לא יחזיר ואין מועלין בהן"
+       }
+      },
+      {
+       "claim": "Rav's verse on burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "Rav's verse on removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Zevachim mishna is about the timing of removing the ash.",
+     "claims": [
+      {
+       "claim": "the mishna is about limbs that popped off the altar, not about timing of removing ash",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "תנן התם אברים שפקעו מעל גבי המזבח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The page ends while Rav Kahana is still quoting the mishna; the objection continues on the next amud.",
+     "claims": [
+      {
+       "claim": "Rav Kahana is quoting the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "the quotation is cut off at the foot of the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana's objection is answered on this amud.",
+     "claims": [
+      {
+       "claim": "Rav Kahana's objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "One verse says 'all night... and he shall burn' and another 'all night... and he shall remove'. Rav divides the night: half for burning and half for removal.",
+     "claims": [
+      {
+       "claim": "one verse burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "another verse remove",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "half for burning half for removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav derive that midnight is the line for limbs that popped off the altar?",
+     "claims": [
+      {
+       "claim": "source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מנה\"מ אמר רב"
+       }
+      },
+      {
+       "claim": "midnight for limbs that popped off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קודם חצות יחזיר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He quotes our mishna (every day at keriat hagever or close to it, Yom Kippur from midnight, Festivals from the first watch). The page ends inside the objection; it continues on the next amud.",
+     "claims": [
+      {
+       "claim": "he quotes our mishna's times",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      },
+      {
+       "claim": "the page ends inside the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "From what source does Rav Kahana object, and is the objection answered on this amud?",
+     "claims": [
+      {
+       "claim": "Rav Kahana objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "מתיב רב כהנא בכל יום"
+       }
+      },
+      {
+       "claim": "from a source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         21
+        ],
+        "quote": "בכל יום תורמין את המזבח בקריאת הגבר או סמוך לו בין מלפניו בין מלאחריו וביום הכפורים מחצות וברגלים מאשמורה הראשונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Night timeline split at midnight: first half labeled 'burning' (vehiktir), second half labeled 'removal' (veherim)",
+     "claims": [
+      {
+       "claim": "first half burning, vehiktir",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "second half removal, veherim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      },
+      {
+       "claim": "the night split in two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "חציו להקטרה וחציו להרמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A timeline fits a night divided at a midpoint into two labeled halves, as Rav divides it on line 17-18."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rav's two quotations side by side: 'all night... and he shall burn' and 'all night... and he shall remove'",
+     "claims": [
+      {
+       "claim": "quotation: all night and he shall burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כתוב אחד אומר כל הלילה והקטיר"
+       }
+      },
+      {
+       "claim": "quotation: all night and he shall remove",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "וכתוב אחד אומר כל הלילה והרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A text type fits placing the two quoted verse fragments of lines 15-17 side by side; no scene or sequence is drawn."
+    }
+   ]
+  }
+ ]
+}

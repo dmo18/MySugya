@@ -1,0 +1,506 @@
+{
+ "reviewId": "mc1-20a-d2",
+ "daf": "20a",
+ "pageReading": "Lines 1-6: Elijah answers (to God, per previous amud) what Satan says: on Yom Kippur he has no license; Rami bar Chama: HaSatan = 364 days. Lines 7-12: Mishna: ash removal every day at keriat hagever or near it; Yom Kippur from midnight; Festivals from the first watch; the crow would not arrive until the courtyard was full of Israel. Lines 12-14: Gemara cites the Zevachim mishna: limbs that popped off before midnight are returned and me'ila applies; after midnight not returned, no me'ila. Lines 15-17: whence? Rav: two verses (all night/and he shall burn; all night/and he shall remove): divide, half for burning, half for removal. Lines 18-22: Rav Kahana objects from our mishna (Festivals before midnight, ordinary days after); sentence continues on next amud (catchword ואי).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "exempt for me'ila",
+   "problem": "The Hebrew says that before midnight one returns the limbs and there is me'ila (מועלין בהן). The text says exempt.",
+   "fix": "Before midnight: return them; me'ila applies (one is liable).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ומועלין בהן לאחר חצות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three competing Leviticus verses",
+   "problem": "Rav cites two verses (והקטיר and והרים), not three; the page's own memoryAnchor says two.",
+   "fix": "Say two verses and two activities.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כתוב אחד אומר כל הלילה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "when three verses each claim",
+   "problem": "Rav cites two verses (והקטיר and והרים), not three; the page's own memoryAnchor says two.",
+   "fix": "Say two verses and two activities.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כתוב אחד אומר כל הלילה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When three verses each claim",
+   "problem": "Rav cites two verses (והקטיר and והרים), not three; the page's own memoryAnchor says two.",
+   "fix": "Say two verses and two activities.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כתוב אחד אומר כל הלילה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three sequential activities",
+   "problem": "Rav cites two verses (והקטיר and והרים), not three; the page's own memoryAnchor says two.",
+   "fix": "Say two verses and two activities.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כתוב אחד אומר כל הלילה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Leviticus verses",
+   "problem": "Rav cites two verses (והקטיר and והרים), not three; the page's own memoryAnchor says two.",
+   "fix": "Say two verses and two activities.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כתוב אחד אומר כל הלילה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker/addressee",
+   "quote": "Elijah tells Rav Yehuda",
+   "problem": "Elijah answers the question put to him (מאי אמר, א\"ל), which on the previous amud is asked by the Holy One, blessed be He, not Rav Yehuda.",
+   "fix": "Elijah answers God's question: on Yom Kippur Satan has no license to prosecute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שטן ביומא דכיפורי לית ליה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to the law of permitted use",
+   "problem": "מעילה is misuse of consecrated property, not 'permitted use'; the English reverses the sense.",
+   "fix": "to the law of me'ila (misuse of consecrated property) for one who derives benefit from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ביה מעילה לנהנין ממנו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding permitted use it is written",
+   "problem": "במעילה means regarding me'ila (misuse of sacred property), not permitted use.",
+   "fix": "and regarding me'ila (misuse) it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ובמעילה כתיב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[35].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "from which it follows that the burning of the limbs continues the entire night, even that which is on the fire, if",
+   "problem": "The English of entries 29 and 35 is shifted: 29 shows the translation of the start of entry 35, and 35 shows the translation of the end of 29 (even though it has substance, as derived below). Neither line is translated by its own English.",
+   "fix": "29: 'even though it has substance, as he derives it below.' 35: 'so all night is burning of limbs, even what is on the pyre if it popped off.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ואע\"פ שיש בו ממש כדיליף לה לקמיה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong range",
+   "quote": "49",
+   "problem": "The page has only 22 printed lines; the topic ends at line 22, not 49.",
+   "fix": "endVilnaLine 22",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "מחצות וברגלים מאשמורה הראשונה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on these lines says anything about doubt being treated stringently; it is an unrelated claim added to an unrelated topic.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "בכל יום תורמין את המזבח"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling of the Rambam appears on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רמי בר חמא השטן בגמטריא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רמי בר חמא השטן בגמטריא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "roughly 72 minutes before dawn",
+   "problem": "The page gives no number of minutes; keriat hagever is not defined by a time here.",
+   "fix": "at keriat hagever or close to it, before or after.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "בקריאת הגבר או סמוך"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "added reason / self-contradiction",
+   "quote": "the holier the day, the earlier the priests had to start",
+   "problem": "Festivals start earlier (first watch) than Yom Kippur (midnight), so the holier day is not earlier; the hint contradicts the mishna and the page gives no such hierarchy.",
+   "fix": "Delete the hierarchy claim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "וביוה\"כ מחצות וברגלים מאשמורה הראשונה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "added reason",
+   "quote": "Yom Kippur required extra time for the KG's lengthy fasting-day service",
+   "problem": "The mishna and Rashi give no reason for the Yom Kippur midnight start; the reason is added.",
+   "fix": "State only that Yom Kippur starts from midnight.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "וביוה\"כ מחצות"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "added reason",
+   "quote": "because the KG's day-long fast service needs the extra hours",
+   "problem": "Same added reason, put as the mishna's.",
+   "fix": "Delete the reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "וביוה\"כ מחצות"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "added reason",
+   "quote": "because the High Priest's lengthy Yom Kippur service needs the altar cleared",
+   "problem": "Same added reason, given as the answer.",
+   "fix": "Answer: from midnight, as the mishna states; the mishna gives no reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "וביוה\"כ מחצות"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "added reason",
+   "quote": "each tier set by that day's distinct logistical need",
+   "problem": "The page gives a reason only for the Festivals (courtyard full); a logistical reason for all three tiers is not stated.",
+   "fix": "Delete the general reason.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "וביוה\"כ מחצות וברגלים"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en",
+    "glossary[3].en"
+   ],
+   "severity": "S2",
+   "rule": "contradicts Rashi",
+   "quote": "First watch ends around midnight.",
+   "problem": "Rashi 9-11 says the first watch is at a third of the night and the night has three watches, so it does not end around midnight.",
+   "fix": "First watch is the first third of the night.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "בשלישית הלילה כדאמר"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Midnight divides the night: first half for burning",
+   "problem": "This is Rav's derivation, cut off by a pending objection on the page; the topic is unresolved so the ruling must be empty. The write-up also derives limb statuses itself.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "חלקהו חציו להקטרה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3",
+   "quote": "Aggadic teaching: Satan has no power to prosecute on Yom Kippur.",
+   "problem": "A narrative topic should leave finalRuling empty.",
+   "fix": "Empty.",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P1",
+   "quote": "will be resolved on the next page",
+   "problem": "Claims what the next amud does.",
+   "fix": "raising an objection that is left open at the foot of the page.",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S3",
+   "rule": "P1",
+   "quote": "an ambiguity the Gemara takes up directly on the next page",
+   "problem": "Claims what the next amud takes up; the context lines do not show it.",
+   "fix": "Delete the claim about the next page.",
+   "doubt": true
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "unsupported detail",
+   "quote": "The tamid offering's limbs continue burning all night.",
+   "problem": "The page speaks of offering limbs in general, not the tamid.",
+   "fix": "The limbs continue burning all night."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Sefaria English beyond comparison with write-up; layout; verse numbers beyond what Rashi cites"
+ ]
+}
