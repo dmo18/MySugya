@@ -1,0 +1,10 @@
+I wrote /tmp/adj5/16b/rulings.json with 30 rulings: 26 findings and the 4 ledger defects.
+
+- **Clean packet:** it already has sixty-two, thirty-two, twenty-two, an empty `finalRuling`, no Rambam or stringency sentences, and speaker labels "Gemara" at steps 2 to 4. Its Rashi English on lines 8, 11, 12, 20, 31, 38, 42, 46, 55 and 57 matches the Hebrew. I rejected every number, added-sentence, `finalRuling`, Gemara-speaker and Rashi-swap finding as describing only a planted change.
+- **Confirmed at S3:**
+  - mc1-16b-c5 F9 and mc1-16b-c6 F13: step-01 speaker "Continued from 16a" does not name R. Yehuda's baraita (P15).
+  - mc1-16b-c6 F14: "page opens mid-sentence" wording in the summary, `display.whats` and the step-01 label (P16).
+  - All 4 ledger defects at S3.
+- **No S1/S2:** I found nothing worse than S3 in the clean text, and I added no `ownerLayer` flags.
+
+mc1-16b-i4: CONFIRMED=7 REJECTED=23 SPILLOVER=0

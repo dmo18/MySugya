@@ -1,0 +1,7 @@
+Ledger auditor report for 16b, review id mc1-16b-l3.
+1. Entries filled: 69 in one topic (yoma-16b-s01). Also filled dafEndState (MID_SENTENCE), all 16 stale-content sweep notes (all found=false) and the continuity declaration for the previous-amud background item (16a lines 22-35).
+2. Claims quoted: 170, from Hebrew Gemara lines, Rashi 36 and 47, pointed segments, and 16a lines 22, 23, 33 and 34 (background item only, previousAmudContext true).
+3. Defects recorded: 4 entries, all S3, none S1 or S2. Three are under P16, where the field only places the text as mid-sentence or continued from 16a: dafLevel.summary, argumentFlow[step-01].label and display.whats. The fourth is argumentFlow[step-01].speaker (P15). It says "Continued from 16a" and does not name R. Yehuda's baraita as cited by Rav Adda bar Ahava.
+4. Checker result: the quote problems are fixed. The only output left is the "records a defect" problems for those four entries, so it prints FAIL until the lead repairs them or adds a leadRuling. I wrote no leadRuling.
+5. Layers outside the write-up: nothing to report on the Sefaria English or the Hebrew layout.
+mc1-16b-l3: entries=69 claims=170 defects S1=0 S2=0 S3=4

@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "18a",
- "candidateFingerprint": "8a61d16991a15b9d1acbe4f0722d1351a6d95056e0951902bf949dc213d1e0d8",
+ "candidateFingerprint": "44f1e24911a35e91f1b963c2ce5652efd85275dff16e25423f78737c8e9e288b",
  "layerFingerprints": {
   "writeup": "65aea5f67adc493881be71aec3f6109eb5149c34bda9f8c7ed03fbb7cf5529a1",
   "rashiEn": "3063829bc43c9bce852f949bc9b9aa25d07d7e7ce49f0c1caca75ae4f5e8ab8a",
   "rashiLink": "34904dc591bcc100caef312d7bf5bd3a2560184db9498ff98e3b0ea2afbbab40",
-  "segmentEn": "91e1dbb2cfb66bf52ad34dd3ea94efe432f8545fb2f1091afb87f5ac551f107c",
+  "segmentEn": "0744c4e5a9aab84cee8dfde38f1f766d3a7d93bb78874f8d7b7a82110a2035f7",
   "layout": "cf2c428128687f1a4c0c828d65b719232dfdc8a0da08d8763d865f6fb54c6068",
   "rashiHe": "8c812e29e06f8974c76df7cd9d6d23995932acc5f7c2ff65d5500b522e72c02f"
  },
@@ -260,23 +260,161 @@
     "handback": "1ed0c71ae80cacf1055337b83dd40954955fc83bcf54d03a2b0c4e5238e1f4aa"
    },
    "ledgerEntries": 194,
-   "ledgerClaims": 480,
+   "ledgerClaims": 480
+  },
+  {
+   "reviewId": "mc1-18a-c7",
+   "contextId": "a2b876f4126956d90",
+   "role": "discovery",
+   "candidateFingerprint": "6f80f54b1447cb5398e7f9530f1728006e66cdfce15fea42fb967bb028549920",
+   "reviewerModel": "opus",
+   "agentId": "a2b876f4126956d90",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 1,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 2
+   },
+   "evidence": {
+    "findings": "1e09d7196f44b2431a869970905c0ebfa65c06f1ad9f4e2dc98734aed31f3da5",
+    "handback": "c8e42e03dc1888eacaef35d0259966f3c74a3eade28dc3d596212464e32f4c6f",
+    "key": "c9608b883a30a5f917f3eecc7d14350e7b972e9ab294692dbba4145ebc7dda0d"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-c8",
+   "contextId": "ac3ec7b51910cce91",
+   "role": "discovery",
+   "candidateFingerprint": "6f80f54b1447cb5398e7f9530f1728006e66cdfce15fea42fb967bb028549920",
+   "reviewerModel": "sonnet",
+   "agentId": "ac3ec7b51910cce91",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "b69b47e7d23a9a32ddf2840b609ec8a811d0691ccadf884b5ea56fb7c9bd939b",
+    "handback": "7e4936236cdc3161a9fd27121ebe0dd9fcb7d9575b15af8a6efcdbdc3d7d30fc",
+    "key": "8ff163a936d4cd094f6d7a9dd2b42fbe815ed6a4fd3c8e846fcd36172e2cd5a1"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-l4",
+   "contextId": "ae96341fedf0880ac",
+   "role": "ledger",
+   "candidateFingerprint": "6f80f54b1447cb5398e7f9530f1728006e66cdfce15fea42fb967bb028549920",
+   "reviewerModel": "sonnet",
+   "agentId": "ae96341fedf0880ac",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "a3a949f001bddfacada4e46110e487b61487f92d7c4f9db194082a91bf65567e",
+    "handback": "e885eb904574b378bd2e78d7b6ba50aa45c8df323e37219392eb1504b0c94063"
+   },
+   "ledgerEntries": 194,
+   "ledgerClaims": 465
+  },
+  {
+   "reviewId": "mc1-18a-c9",
+   "contextId": "a6764f06324657404",
+   "role": "confirmation",
+   "candidateFingerprint": "44f1e24911a35e91f1b963c2ce5652efd85275dff16e25423f78737c8e9e288b",
+   "reviewerModel": "opus",
+   "agentId": "a6764f06324657404",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 4
+   },
+   "evidence": {
+    "findings": "147415ec3078e01b084802885d3ab44a08af90fa1d5c86f1a8e0347c429fd981",
+    "handback": "3ca06a5c553df4f6708b8c9b72f880532fdbd1f3c9e4f999552427061a199ac4",
+    "key": "055d001bfb290ccef3138ef6e8b661a0dc04672f2d1d117f0306e5c1686b1453"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-c10",
+   "contextId": "a43f15a561c96e0ff",
+   "role": "confirmation",
+   "candidateFingerprint": "44f1e24911a35e91f1b963c2ce5652efd85275dff16e25423f78737c8e9e288b",
+   "reviewerModel": "sonnet",
+   "agentId": "a43f15a561c96e0ff",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 4
+   },
+   "evidence": {
+    "findings": "13eb3e2c1a7f5174d8e9ba4dcbea0a66138d9f767dcd1e21763a972165e4e167",
+    "handback": "35f9d95ac6e09cd0663fc7df89f646476c2c7fd72de5b460d57b744583985fbc",
+    "key": "197a6de5efb1c08ae3af1a4dbe283d5e8732931af2ab3c404fdf8ac6893f0955"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-l5",
+   "contextId": "a637ba2f67a12328e",
+   "role": "ledger",
+   "candidateFingerprint": "44f1e24911a35e91f1b963c2ce5652efd85275dff16e25423f78737c8e9e288b",
+   "reviewerModel": "sonnet",
+   "agentId": "a637ba2f67a12328e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "19ec3cfa372a5832568da7c7cf96fa822a271c224a59f79630a32e55ef956c77",
+    "handback": "c60ba33c3e4e77525db839a833f4afca56c34dc037fa0ae454b98620c71b5910"
+   },
+   "ledgerEntries": 194,
+   "ledgerClaims": 557,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "81297be4b059b43d19da98046be9dbf9176983f4cf92229c12c7e95cef7b0508",
- "independentRulingsSha256": "b6e7cf899c1bc9a2aedd7c03ba57b5449728ad738f08a9b664df39e1572ca88b",
+ "adjudicationSha256": "034689ebdc9869484e12373eed75a79400bf3895bedd3d1ebc7983e362bcf34e",
+ "independentRulingsSha256": "c16cfff7962e065436c6d431b07bd8b9a867851a6d29d45054dee660b09d9b9b",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 3
  },
  "ownerLayerFlags": [
   "segments[yoma-018a-l09].en: Steinsaltz insertion says the Festival starts \"on a Sunday night\"; Rashi on the page (Rashi 12 and 30) says Monday (בשני בשבת). Also typo \"the shewbread in divided\".",
   "segments[yoma-018a-l18].en: adds \"Wealth is not a prerequisite\" and \"there is a consensus that wisdom is a prerequisite\"; the Hebrew of Acherim (lines 19 to 21) states neither.",
-  "segments[yoma-018a-l23].en: calls the tanna's teaching \"the Tosefta\"; the Hebrew says only תנא.",
+  "segments[yoma-018a-l23].en: calls the tanna's teaching \"the Tosefta\"; the Hebrew says only תנא. Corrected as an overlay on 2026-12-18 (\"taught in a <i>baraita</i>\"); the teaching is not in Tosefta Kippurim.",
   "segments[yoma-018a-l21].en: \"This is an example of the appointment of High Priests by means of bribery\" is editorial, not in the Hebrew.",
-  "segments[yoma-018a-l29].en: places ben Nekosa \"On Yom Kippur eve\"; that timing is Rashi's (Rashi 53), not in the Gemara line."
+  "segments[yoma-018a-l29].en: places ben Nekosa \"On Yom Kippur eve\"; that timing is Rashi's (Rashi 53), not in the Gemara line.",
+  "mc1-18a-c7 F13: segments[yoma-018a-l10].en gave the payment for closing the doors to the outgoing watch; Rabbi Yehuda's view, which Rava follows (lines 4 to 8, Rashi 3 to 4), gives it to the incoming watch. Confirmed S1 in the owner layer by the escalation adjudicator mc1-18a-x1 and corrected as an overlay on 2026-12-18."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -287,10 +425,17 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 16a to 20b (87 lines); every review of a repaired version read that English.",
-  "Version 3 went back for one more repair after the independent adjudicator mc1-18a-i3 raised a ledger defect to S2 (step 1 was labelled Gemara while the background item says it continues Abaye's words from 17b). Version 4 labels it Abaye, continued from 17b. Reviewer mc1-18a-c6 filed that label as a doubtful S2; the lead and the independent adjudicator mc1-18a-i4 rejected it: 17b ends inside Abaye's statement (אמר אביי ... ומאי) and Rava's reply on line 7 answers him."
+  "Version 3 went back for one more repair after the independent adjudicator mc1-18a-i3 raised a ledger defect to S2 (step 1 was labelled Gemara while the background item says it continues Abaye's words from 17b). Version 4 labels it Abaye, continued from 17b. Reviewer mc1-18a-c6 filed that label as a doubtful S2; the lead and the independent adjudicator mc1-18a-i4 rejected it: 17b ends inside Abaye's statement (אמר אביי ... ומאי) and Rava's reply on line 7 answers him.",
+  "Measured again on 2026-12-18 after owner-approved corrections of the shown Sefaria English (docs/reports/sefaria-english-outside-check-16a-20b-2026-12-18.md). Only the shown English changed; the write-up, Rashi English and links are as in the previous measured version. Version 5 corrected l23 (reviews mc1-18a-c7 opus, mc1-18a-c8 sonnet, ledger mc1-18a-l4, independent mc1-18a-i5); mc1-18a-c7 found a second English error at l10. Version 6 corrects both (reviews mc1-18a-c9 opus, mc1-18a-c10 sonnet, ledger mc1-18a-l5, independent mc1-18a-i6).",
+  "Version 6 is past the four-version limit. Chosen without the owner: the standard's blind escalation adjudicator (mc1-18a-x1 on fable, a model that reviewed none of the page) ruled on the open finding of version 5, in place of a round-limit waiver, because that route needs no owner decision. New S3 findings (P16 placements) are logged and not repaired."
  ],
- "withdrawn": {
+ "escalation": {
+  "adjudicatorId": "mc1-18a-x1",
+  "adjudicatorModel": "fable",
+  "agentId": "a95a0d1c03afb6787",
+  "file": "mc1-18a-x1.json",
   "date": "2026-12-18",
-  "reason": "Withdrawn so the shown Sefaria English can be corrected: at l23 it calls a baraita \"the Tosefta\", and at l10 it gives the payment for closing the doors to the outgoing watch where Rabbi Yehuda's view gives it to the incoming watch. Outside sources (six and nine) and two blind outside checkers on each line confirmed both errors (docs/reports/sefaria-english-outside-check-16a-20b-2026-12-18.md). The page is re-measured after the correction."
+  "reason": "Version 6 is past the four-version limit: version 5 (the first English correction) drew a new S1 on the shown Sefaria English at l10 from reviewer mc1-18a-c7. A blind adjudicator on a model that reviewed none of the page ruled on it.",
+  "sha256": "02c511ae49ce816d6e29a6363e6729afe5eba571ff84dc0a1263a4bd5fa4f3dc"
  }
 }
