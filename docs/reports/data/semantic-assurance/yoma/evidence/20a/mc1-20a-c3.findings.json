@@ -1,0 +1,156 @@
+{
+  "reviewId": "mc1-20a-c3",
+  "daf": "20a",
+  "pageReading": "Lines 1-7: end of the Nehardea aggada begun on 19b. Elijah quotes 'lapetach chatat rovetz' (line 1); asked what the Satan says, he answers that on Yom Kippur the Satan has no license to accuse (lines 1-3). The Gemara asks mimai (line 3); Rami bar Chama: HaSatan in gematria is 364, so 364 days he may accuse and on Yom Kippur not (lines 3-7, ending at the head of line 7). Lines 7-12: Mishna: every day the altar ash is removed at keriat hagever or close to it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch; and keriat hagever did not arrive before the courtyard was full of Israelites. Lines 12-15: Gemara cites a mishna 'there' (Rashi: Zevachim 86a): limbs that popped off the altar before midnight are returned and subject to me'ila, after midnight not returned and not subject to me'ila. Lines 15-18: source? Rav: one verse 'all night... vehiktir', one verse 'all night... veherim'; divide it, half for burning, half for removal (two verses). Lines 18-21: Rav Kahana objects, quoting our mishna (every day, Yom Kippur from midnight, Festivals from the first watch). Line 22: catchword 've'i'; the objection is left open and continues on 20b. Rashi: 1 lapetach (evil inclination); 1-16 mishna (terumat hadeshen procedure, close to it, Yom Kippur midnight, first watch = a third of the night, three watches per Berachot 3a, courtyard full of Israelites bringing offerings to offer right after the tamid); 17-32 the pek'u mishna (reading, Zevachim 86a, before midnight not consumed so returned and subject to me'ila; after midnight consumed, no me'ila per Pesachim 26a); 33-40 Rav's verses and the split; 41 catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something other than its Hebrew line (P7); English exchanged with another line",
+      "quote": "'upon its firewood all the night' - from which it follows that all night it is a mitzvah for it to be upon its firewood,",
+      "hebrew": {"src": "r", "lines": [13, 13], "quote": "היתה קריאת הגבר מגעת. ברגלים"},
+      "problem": "Rashi line 13 is the lemma 'and keriat hagever would not arrive' and 'on the Festivals'; the English shown is the translation of line 34 about the burnt offering on its firewood.",
+      "fix": "the rooster's crowing would arrive' - on the festivals,"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[34].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something other than its Hebrew line (P7); English exchanged with another line",
+      "quote": "the rooster's crowing would arrive' - on the festivals,",
+      "hebrew": {"src": "r", "lines": [34, 34], "quote": "על מוקדה כל הלילה אלמא כל הלילה מצוה"},
+      "problem": "Rashi line 34 explains 'upon its firewood all the night', so all night it is a mitzvah to be on the fire; the English shown belongs to line 13 about keriat hagever.",
+      "fix": "'upon its firewood all the night' - from which it follows that all night it is a mitzvah for it to be upon its firewood,"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[16].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something other than its Hebrew line (P7); English exchanged with another line",
+      "quote": "'And one is not liable for misuse of them' - as we hold (Pesachim",
+      "hebrew": {"src": "r", "lines": [16, 16], "quote": "להקריבן אחר התמיד מיד"},
+      "problem": "Rashi line 16 ends the mishna comment: to offer them right after the tamid. The English shown is line 30's lemma on me'ila.",
+      "fix": "to offer them immediately after the daily-offering"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[30].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something other than its Hebrew line (P7); English exchanged with another line",
+      "quote": "to offer them immediately after the daily-offering",
+      "hebrew": {"src": "r", "lines": [30, 30], "quote": "ואין מועלין בהן. כדקיי\"ל (פסחים דף"},
+      "problem": "Rashi line 30 is the lemma 'and one is not liable for misuse of them', as we hold (Pesachim; the English shown is line 16's text about offering after the tamid.",
+      "fix": "'And one is not liable for misuse of them' - as we hold (Pesachim"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 reversed term (liable/exempt), P7",
+      "quote": "'And one is exempt for misuse of them'",
+      "hebrew": {"src": "r", "lines": [21, 21], "quote": "ומועלין בהן"},
+      "problem": "The lemma ומועלין בהן (before midnight) means one IS liable for me'ila; 'exempt' reverses it and contradicts lines 22-26.",
+      "fix": "'And one is liable for misuse of them' -"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.learnerQuestion", "sugyot[1].learning.coreTension", "sugyot[1].learning.takeaway.text"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "four different",
+      "hebrew": {"src": "g", "lines": [9, 10], "quote": "וביוה\"כ מחצות וברגלים מאשמורה הראשונה"},
+      "problem": "The mishna gives three times (every day, Yom Kippur, Festivals); the takeaway itself lists only three. The argumentFlow label correctly says three.",
+      "fix": "three different times / three different starting times / three starting times"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[1].glossary[1].en"],
+      "severity": "S1",
+      "rule": "S1 wrong number (Rashi)",
+      "quote": "Rashi says the night has four watches",
+      "hebrew": {"src": "r", "lines": [11, 11], "quote": "ג' משמרות הוי הלילה"},
+      "problem": "Rashi says the night has three watches, consistent with the first watch being a third of the night; the page glossary also says three.",
+      "fix": "Night watch; Rashi says the night has three watches, and the first watch is a third of the night."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].argumentFlow[1].label", "sugyot[2].learning.takeaway.text", "sugyot[2].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three verses",
+      "hebrew": {"src": "g", "lines": [15, 17], "quote": "כתוב אחד אומר כל הלילה והקטיר וכתוב אחד אומר"},
+      "problem": "Rav cites two verses (one verse says... and one verse says); the fields themselves list only two quotations, and finalRuling says two.",
+      "fix": "two verses / Rav derives midnight from two verses / Rav's two quotations"
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi as Gemara)",
+      "quote": "The Gemara states that in the first half a limb is not yet considered consumed and is returned if it popped off, and from midnight on it is called ash.",
+      "hebrew": {"src": "r", "lines": [39, 40], "quote": "חציו להקטרה. שאינו עיכול"},
+      "problem": "The Gemara only says 'half for burning, half for removal'; the explanation about not yet consumed and being called ash after midnight is Rashi's.",
+      "fix": "Rashi explains that in the first half a limb is not yet considered consumed and is returned if it popped off, and from midnight on it is called ash."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later authority/ruling not on the page)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [17, 18], "quote": "חלקהו חציו להקטרה וחציו להרמה"},
+      "problem": "Nothing on the page mentions the Rambam or a ruling; the claim rests outside the page.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an analytical, unresolved topic",
+      "quote": "The halacha follows this conclusion: Rav reads the two verses",
+      "hebrew": {"src": "g", "lines": [18, 18], "quote": "מתיב רב כהנא"},
+      "problem": "Rav's derivation is a source derivation, not a stated ruling, and Rav Kahana's objection to it is left open at the foot of the page; finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on an aggadic topic",
+      "quote": "The halacha follows this conclusion: Here the Gemara answers 'from where?' with a gematria",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "אמר רמי בר חמא השטן בגמטריא"},
+      "problem": "The topic is aggada (Rami bar Chama's gematria); there is no halachic ruling, so finalRuling must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F13",
+      "layer": "writeup",
+      "paths": ["sugyot[0].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "רשותא לאסטוני ביומא דכיפורי לית ליה"},
+      "problem": "The page says nothing about later generations or practice; the added sentence rests outside the page.",
+      "fix": "Delete the sentence."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 78, "rashiLinesChecked": 41, "segmentsChecked": 5},
+  "notChecked": [
+    "requiresUnderstanding yoma-002a-s01 and relatedSugyot on 2a and 20b: those topics are not in the packet.",
+    "The segment English for yoma-020a-l12 names the source tractate as Zevachim; Rashi 19 supports Zevachim 86a, and I did not check other tractates.",
+    "sugyot[0].lineRange ends at line 6 while the segment's last words stand at the head of line 7 (P11, not filed)."
+  ]
+}

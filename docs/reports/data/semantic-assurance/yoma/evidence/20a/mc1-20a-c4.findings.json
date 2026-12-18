@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-20a-c4",
+ "daf": "20a",
+ "pageReading": "Lines 1-7: Gemara continues from 19b (Elijah answering God): 'Sin crouches at the door', and what did Satan say? He said: on Yom Kippur the Satan has no license to accuse; from where? Rami bar Chama: HaSatan in gematria is 364, so 364 days he has license, on Yom Kippur none (lines 1-7). Lines 7-12: Mishna: every day the altar is cleared of ash at the crow of the rooster or near it, before or after; on Yom Kippur from midnight; on the Festivals from the first watch; the rooster's call did not arrive before the courtyard was full of Israelites. Lines 12-15: Gemara cites the mishna in Zevachim: limbs that popped off before midnight are returned and misuse applies; after midnight not returned, no misuse. Lines 15-18: From where? Rav: one verse says all night and he shall burn, another all night and he shall remove; divide: half for burning, half for removal. Lines 18-21: Rav Kahana objects, quoting our mishna (every day ... first watch), cut off; line 22 is the catchword ואי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "'And one is not liable for misuse of them' - as we hold (Pesachim",
+   "problem": "The helper English of entries 2 and 30 is exchanged: entry 2 (the ash he scoops with a fire-pan) shows the English about misuse and Pesachim, and entry 30 (ואין מועלין בהן, כדקיי\"ל פסחים) shows the English about scooping ash.",
+   "fix": "Entry 2 should say: 'the altar' - the ash: he scoops from the ashes with a fire-pan, once, whether much or little...; entry 30 should say: 'And one is not liable for misuse of them' - as we hold (Pesachim 26a)...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הדשן שהוא חותה מן הדשן במחתה פעם אחת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "of the Lord.' 'From where do we derive this' - that midnight effects the consuming.",
+   "problem": "The helper English of entries 5 and 33 is exchanged: entry 5 (והרים ממנו בקומצו, the ash scoop; the start of the morning service) shows English about midnight and the verse 'all the night', and entry 33 (מנה\"מ, כל הלילה והקטיר) shows English about the handful.",
+   "fix": "Entry 5: 'further on from \"and he shall remove some of it with his handful,\" and this was...'; entry 33: 'of the Lord.' 'From where do we derive this'...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לקמן מוהרים ממנו בקומצו והיא היתה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "'And one is exempt for misuse of them'",
+   "problem": "Rashi's ומועלין בהן means one is liable for misuse before midnight; the English says exempt, the opposite (and it contradicts rashi 25-26 and the Mishna English).",
+   "fix": "'And one is liable for misuse of them'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "קודם חצות. לילה: ומועלין בהן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "problem": "Rav cites two verses (כתוב אחד ... וכתוב אחד), not three; the write-up elsewhere (finalRuling, memoryAnchor) says two.",
+   "fix": "Replace 'three verses' with 'two verses' in each place.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "כתוב אחד אומר כל הלילה והקטיר וכתוב אחד אומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "problem": "The mishna gives three times (every day, Yom Kippur, the Festivals); the write-up says four, and the takeaway lists only three after saying four. The argumentFlow label correctly says three.",
+   "fix": "Replace 'four' with 'three'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "בכל יום תורמין את המזבח בקריאת הגבר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi contradicted",
+   "quote": "Rashi says the night has four watches",
+   "problem": "Rashi (ברכות ג.) says the night has three watches (ג' משמרות), not four; the page glossary says three.",
+   "fix": "Rashi says the night has three watches, and the first watch is a third of the night.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ג' משמרות הוי הלילה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "Neither topic states a halachic ruling. S01 is aggadic/analytical, and S03 ends inside Rav Kahana's unanswered objection; the page does not say the halacha follows Rav's derivation. finalRuling is a derived restatement of the takeaway.",
+   "fix": "Leave finalRuling empty in both topics.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "הא כיצד חלקהו חציו להקטרה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on this page says anything became accepted practice later; it adds a claim about later generations, and for s03 the page ends in an unanswered objection.",
+   "fix": "Delete that sentence from both ahaMoment fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "חלקהו חציו להקטרה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that in the first half a limb is not yet considered consumed and is returned if it popped off, and from midnight on it is called ash.",
+   "problem": "The Gemara says only 'half for burning, half for removal'. That the first half is 'not yet consumed' and the second 'called ash' is Rashi's explanation, credited here to the Gemara.",
+   "fix": "Say 'Rashi explains that...' instead of 'The Gemara states that...'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "וחציו להרמה מחצות ולהלן קרוי דשן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[0].lineRange",
+    "sugyot[1].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edges",
+   "quote": "",
+   "problem": "S01 ends at line 6, but its last words (רשותא לאסטוני) are at the head of line 7; S02 ends at line 11 but its last word מישראל stands at the head of line 12 (where S03 starts).",
+   "fix": "Declare the shared lines or leave as a coordinate point.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding targets on other amudim (yoma-002a-s01, 20b ids): not in the packet",
+  "segment English is Sefaria's own; no error found"
+ ]
+}

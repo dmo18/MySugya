@@ -1,0 +1,145 @@
+{
+  "reviewId": "mc1-20a-c1",
+  "daf": "20a",
+  "pageReading": "L1-7: end of the Elijah story begun on 19b. Elijah quotes 'lapetach chatat rovetz' (Gen 4:7); asked what the Satan says, he answers that on Yom Kippur the Satan has no license to accuse. Gemara asks ממאי; Rami bar Chama: HaSatan in gematria is 364; 364 days he has license to accuse, on Yom Kippur none (ends L7 'רשותא לאסטוני:'). L7-12: Mishnah: every day terumat hadeshen at keriat hagever or close to it, before or after; Yom Kippur from midnight; Festivals from the first watch; keriat hagever did not arrive before the courtyard was full of Israel (ends L12 'מישראל:'). L12-15: Gemara cites a mishnah 'there' (Zevachim): limbs that popped off the altar before midnight are returned and subject to me'ilah; after midnight not returned and not subject. L15-18: מנה\"מ; Rav: one verse 'all night ... and burn', one verse 'all night ... and remove'; divide it: half for burning, half for removal (two verses). L18-21: Rav Kahana objects by quoting our mishnah; L22 'ואי' is the catchword; the objection's point is on 20b. Rashi: 1 yetzer hara; 2-6 terumat hadeshen procedure; 7-16 mishnah phrases (first watch is a third of the night; courtyard full of those bringing offerings to be offered right after the tamid); 17-20 text of the Gemara opening and Zevachim 86a; 21-32 before/after midnight and me'ilah; 33-40 Rav's two verses and the halves.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "rashiEn",
+      "paths": ["rashi[3].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not (English belongs to another line, P7)",
+      "quote": "to [the law of] misuse for one who derives benefit from it. 'After midnight' -",
+      "hebrew": {"src": "r", "lines": [3], "quote": "ובלבד שלא יפחות ממלא קומץ"},
+      "problem": "The Hebrew of line 3 says the scoop is at least a full handful and is placed east of the ramp where it is absorbed; the English is the translation of line 26 (me'ilah, after midnight).",
+      "fix": "or little, provided he takes not less than a full fistful, and places it on the east side of the ramp, where it is absorbed"
+    },
+    {
+      "id": "F2",
+      "layer": "rashiEn",
+      "paths": ["rashi[26].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not (English belongs to another line, P7)",
+      "quote": "or little, provided he takes not less than a full fistful, and places it on the east side of the ramp, where it is absorbed",
+      "hebrew": {"src": "r", "lines": [26], "quote": "ביה מעילה לנהנין ממנו"},
+      "problem": "Line 26 says it is subject to me'ilah for one who benefits from it, then opens 'After midnight'; the English is line 3's text about the ash scoop.",
+      "fix": "to [the law of] misuse for one who derives benefit from it. 'After midnight' -"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[14].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not (English belongs to another line, P7)",
+      "quote": "of the Lord.' 'From where do we derive this' - that midnight effects the consuming. 'All the night... and he shall cause to smoke' - this is the burnt-offering",
+      "hebrew": {"src": "r", "lines": [14], "quote": "עד שהיתה העזרה מלאה מישראל"},
+      "problem": "Line 14 says 'until the courtyard was full of Israel'; the English is line 33's text about Rav's derivation.",
+      "fix": "until the Courtyard would be full of Israelites"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says something the line does not (English belongs to another line, P7)",
+      "quote": "until the Courtyard would be full of Israelites",
+      "hebrew": {"src": "r", "lines": [33], "quote": "דחצות עושה עיכול"},
+      "problem": "Line 33 ends the Leviticus 5 quote and comments on מנה\"מ and 'all night... and he shall burn'; the English is line 14's text about the courtyard.",
+      "fix": "of the Lord.' 'From where do we derive this' - that midnight effects the consuming. 'All the night... and he shall cause to smoke' - this is the burnt-offering"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (liable/exempt reversed)",
+      "quote": "'And one is exempt for misuse of them' -",
+      "hebrew": {"src": "r", "lines": [21], "quote": "חצות. לילה: ומועלין בהן."},
+      "problem": "ומועלין בהן means one is liable for me'ilah (before midnight), as the Gemara line and Rashi 25-26 say; 'exempt' reverses it.",
+      "fix": "'And one is liable for misuse of them' -"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats", "sugyot[2].learning.takeaway.text", "sugyot[2].argumentFlow[1].label", "sugyot[2].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three verses",
+      "hebrew": {"src": "g", "lines": [15, 16], "quote": "כתוב אחד אומר כל הלילה והקטיר וכתוב אחד אומר"},
+      "problem": "Rav cites two verses ('one verse says ... and one verse says'), not three; the topic's own finalRuling, memoryAnchor and ahaMoment say two.",
+      "fix": "two verses (and 'Rav's two quotations side by side')"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "ביומא דכיפורי לית ליה"},
+      "problem": "The page says nothing about later practice; this is an aggadic statement with Rami bar Chama's gematria.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (sentence about later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [9, 10], "quote": "וביוה\"כ מחצות וברגלים מאשמורה הראשונה"},
+      "problem": "The mishnah states Temple times only; nothing on the page speaks of later generations' practice.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line on a narrative/aggadic topic",
+      "quote": "The halacha follows this conclusion: Here the Gemara answers 'from where?' with a gematria",
+      "hebrew": {"src": "g", "lines": [3, 4], "quote": "אמר רמי בר חמא השטן בגמטריא"},
+      "problem": "The topic is aggada (a gematria about the Satan); no ruling is stated and finalRuling must be empty. It also just copies the takeaway.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line where the discussion is cut off / analytical",
+      "quote": "The halacha follows this conclusion: Rav reads the two verses",
+      "hebrew": {"src": "g", "lines": [18], "quote": "מתיב רב כהנא"},
+      "problem": "Rav's derivation is a source analysis that Rav Kahana immediately challenges, and the page ends inside the objection; finalRuling must be empty, and 'the halacha follows' is not stated on the page.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[1].quizSeeds[1].answer"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi credited to the Gemara)",
+      "quote": "The Gemara states they were bringing their offerings",
+      "hebrew": {"src": "r", "lines": [15, 16], "quote": "להקריבן אחר התמיד מיד:"},
+      "problem": "The reason (they were bringing their offerings to be offered right after the tamid) is Rashi's explanation, not the Gemara's; the mishnah and Gemara on the page give no such reason, and coreMove correctly credits Rashi.",
+      "fix": "Rashi explains they were bringing their offerings, to offer them right after the daily offering."
+    },
+    {
+      "id": "F12",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi credited to the Gemara)",
+      "quote": "The Gemara states that in the first half a limb is not yet considered consumed",
+      "hebrew": {"src": "r", "lines": [39], "quote": "חציו להקטרה. שאינו עיכול"},
+      "problem": "Rav's statement on the page is only 'half for burning, half for removal'; that the first half is not yet consumption and from midnight it is called ash is Rashi 39-40.",
+      "fix": "Rashi explains that in the first half a limb is not yet considered consumed..."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 41, "segmentsChecked": 5},
+  "notChecked": [
+    "sugyot[0].requiresUnderstanding yoma-002a-s01 and relatedSugyot ids on 2a and 20b: the target topics are not in the packet.",
+    "sugyot[2].learning has no resolution field; noted, not judged as a content error.",
+    "The 20b continuation of Rav Kahana's objection is only known from the context lines and was not used as content."
+  ]
+}

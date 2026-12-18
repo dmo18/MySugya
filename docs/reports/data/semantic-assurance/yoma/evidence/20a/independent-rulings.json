@@ -1,0 +1,426 @@
+{
+ "module": "yoma",
+ "daf": "20a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-20a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a5530621858ce8d00",
+   "rulings": {
+    "mc1-20a-d1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 2 reads 'the altar - the ash, which he scoops from the ash-heap' for הדשן שהוא חותה מן הדשן במחתה, and Rashi 19 reads 'a mishnah in tractate Zevachim' for והיא משנה במסכת זבחים; the exchange exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 21 says 'forbidden use' for ומועלין בהן and clean Rashi 30 'may not take forbidden use' for ואין מועלין בהן; 'permitted use' is only in the planted copy (the clean wording is awkward but not reversed)."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].argumentFlow[0].text says 'liable for me'ila' before midnight and 'not liable' after, matching קודם חצות יחזיר ומועלין בהן; 'exempt' is the planted change."
+     },
+     "F4": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].glossary[1].en says 'First watch ends around midnight', but Rashi says אשמורה הראשונה שהיא בשלישית הלילה and ג' משמרות הוי הלילה, so the first watch ends a third into the night, not at midnight; a real error in the clean text (the 'four' wording was planted)."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The sentence 'accepted practice in later generations' is not in the clean sugyot[0].display.whats, sugyot[1].learning.ahaMoment or sugyot[2].display.whats; it is the planted addition, nothing to confirm against השטן בגמטריא תלת מאה ושיתין וארבעה."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The sentence about a doubt treated stringently is not in the clean sugyot[0].learning.takeaway.text, which stays within יומי אית ליה רשותא לאסטוני; planted addition only."
+     },
+     "F7": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling holds 'Aggadic teaching: Satan has no power to prosecute on Yom Kippur.' for a topic that is aggadic (Elijah and Rami bar Chama's gematria on לית ליה רשותא לאסטוני); P3 requires finalRuling empty for a narrative topic."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.ahaMoment says 'the verse is satisfied twice', but Rav's כתוב אחד אומר ... וכתוב אחד אומר names two verses, each satisfied once; the 'Mishnah' layer error was planted, only this loose singular wording is real."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].display.whats says keriat hagever is 'roughly 72 minutes before dawn'; the Mishnah's בקריאת הגבר או סמוך לו gives no clock time, so an added fact not on the page is S2 under P7/beyond-the-page, not S3."
+     }
+    },
+    "mc1-20a-d2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[0].text of s03 says liable for me'ila before midnight, matching קודם חצות יחזיר ומועלין בהן; 'exempt' is planted."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].display.whats says 'two competing Leviticus verses', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three' is planted."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].display.hint says 'when two verses each claim', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three' is planted."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.takeaway.text says 'two verses each claim a full time span', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three' is planted."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].learning.ahaMoment says 'between two sequential activities', matching חלקהו חציו להקטרה וחציו להרמה; 'three' is planted."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].argumentFlow[1].label says 'two Leviticus verses', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three' is planted."
+     },
+     "F7": {
+      "verdict": "CONFIRMED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].argumentFlow[0].text says 'Elijah tells Rav Yehuda', but the previous amud's last lines read אמר ליה הקב\"ה מאי אמר אמר ליה לפתח, so Elijah answers the Holy One, and the Gemara here is אמר ליה שטן ביומא דכיפורי לית ליה רשותא; wrong addressee in the clean text."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 26 says 'law of forbidden use for one who derives benefit from it' for ביה מעילה לנהנין ממנו; 'permitted use' is planted."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 32 says 'regarding forbidden use it is written' for ובמעילה כתיב; 'permitted use' is planted."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 29 reads 'even though it still has substance, as will be derived below' for ואע\"פ שיש בו ממש כדיליף לה לקמיה, and Rashi 35 translates its own Hebrew; the shift is planted."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The sentence about doubt treated stringently appears in none of the clean paths (s01 takeaway, s02 whats, s02 ahaMoment), which stay on בכל יום תורמין את המזבח; planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean sugyot[0].learning.ahaMoment has no sentence on the Rambam; the sentence is planted, nothing to confirm against רמי בר חמא השטן בגמטריא."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The clean sugyot[0].display.whats has no sentence about later generations; the sentence is planted, nothing to confirm against רמי בר חמא השטן בגמטריא."
+     },
+     "F23": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling holds 'Aggadic teaching: Satan has no power to prosecute on Yom Kippur.' for an aggadic topic (לית ליה רשותא לאסטוני); P3 says it must be empty for a narrative topic, so I set S2 not S3 so the page is not cleared on a doubt."
+     },
+     "F24": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean summary says Rav Kahana's objection 'will be resolved on the next page'; the page ends at the catchword ואי and P1 makes saying what the next amud does (an answer) S2, not S3."
+     },
+     "F25": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].misconceptions[1].correction says the ambiguity of keriat hagever (בקריאת הגבר) is one 'the Gemara takes up directly on the next page'; nothing on this amud shows it, and P1 makes a claim about the continuation S2."
+     },
+     "F26": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].misconceptions[0].correction says 'The tamid offering's limbs continue burning all night', but the page speaks of אברים and the burnt-offering generally (כל הלילה והקטיר), not the tamid; unsupported narrowing, S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-20a-i2",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a13417a48919d7029",
+   "rulings": {
+    "mc1-20a-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page already has the right English on this Rashi line; the finding only describes the planted exchange, which is not in the clean text. Rashi 3 clean reads 'full fistful ... east side of the ramp' for ובלבד שלא יפחות ממלא קומץ."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page already has the right English on this Rashi line; the finding only describes the planted exchange, which is not in the clean text. Rashi 26 clean reads 'misuse for one who derives benefit' for ביה מעילה לנהנין ממנו."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page already has the right English on this Rashi line; the finding only describes the planted exchange, which is not in the clean text. Rashi 14 clean reads 'until the Courtyard would be full of Israelites' for עד שהיתה העזרה מלאה מישראל."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page already has the right English on this Rashi line; the finding only describes the planted exchange, which is not in the clean text. Rashi 33 clean reads 'From where do we derive this ... All the night' for מנה\"מ. דחצות עושה עיכול."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean page already has the right English on this Rashi line; the finding only describes the planted exchange, which is not in the clean text. Rashi 21 clean reads 'And one is liable for misuse of them' for ומועלין בהן, which is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s03 whats, takeaway, argumentFlow[1].label and visualizableElements[1] all say two verses, matching כתוב אחד אומר ... וכתוב אחד אומר. Only the planted 'three' was wrong."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s01 display.whats has no later-practice sentence; it ends at 'on Yom Kippur he has none', matching ביומא דכיפורי לית ליה רשותא. Planted sentence only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s02 ahaMoment has no later-generations sentence and stays on the mishna's times (וביוה\"כ מחצות וברגלים מאשמורה הראשונה). Planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s01 finalRuling is empty, as P3 requires for aggada (אמר רמי בר חמא השטן בגמטריא). Planted fill only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s03 finalRuling is empty, right for a derivation cut off at מתיב רב כהנא. Planted fill only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s02 quizSeeds[1].answer says 'Rashi explains they were bringing their offerings', crediting Rashi correctly (המביאין קרבנותיהן להיות מזומנים). Planted layer change only."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s03 coreMove already says 'Rashi explains that in the first half a limb is not yet considered consumed', matching Rashi 39-40 חציו להקטרה. שאינו עיכול. Planted layer change only."
+     }
+    },
+    "mc1-20a-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s02 glossary[1].en says 'Rashi says the night has three watches', matching ג' משמרות הוי הלילה. 'Four' is not in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[30].en reads 'And one is not liable for misuse of them' for ואין מועלין בהן, which is correct; 'not exempt' is only the planted reversal."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 3 and 26 carry their own English (fistful for ובלבד שלא יפחות ממלא קומץ; misuse for ביה מעילה לנהנין ממנו). The swap is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean Rashi 17 reads 'On what does this stand - I do not know how to explain it' for גמ' אהיכא קיימי'. איני יודע לפרשה, and Rashi 24 reads 'be returned to the arrangement' for להחזירו למערכה. Swap planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s03 fields all say two verses, matching כתוב אחד אומר ... וכתוב אחד אומר. 'Three' is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s02 learnerQuestion, coreTension and takeaway say three times (תורמין ... בקריאת הגבר, וביוה\"כ מחצות, וברגלים מאשמורה הראשונה). 'Four' is planted only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s02 coreMove says 'Rashi explains they were bringing their offerings', crediting Rashi (המביאין קרבנותיהן להיות מזומנים). Planted layer change only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s01 display.whats has no Rambam sentence (שטן ביומא דכיפורי לית ליה רשותא). Planted sentence only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean s03 ahaMoment has no later-practice sentence; it speaks only of halves meeting at midnight (חציו להקטרה וחציו להרמה). Planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean finalRuling is empty in both s01 (אמר רמי בר חמא השטן בגמטריא, aggada) and s03 (מתיב רב כהנא, cut off). Planted fills only."
+     }
+    },
+    "mc1-20a-l1": {
+     "yoma-020a-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     },
+     "yoma-020a-s01|argumentFlow[yoma-020a-l01].text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     },
+     "yoma-020a-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     },
+     "yoma-020a-s01|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     },
+     "yoma-020a-s01|learning.learnerQuestion": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     },
+     "yoma-020a-s01|quizSeeds[1].answer": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real but minor. Line 1 has only the unnamed אמר ליה, so the Hebrew does not name Elijah. The English shown on this segment names him ('Elijah said to him') and the packet's previous-amud tail shows the dialogue (אמר ליה הקב\"ה מאי אמר). The page can decide the speaker, so it is not S1 or S2 under P5/P10 (entailed inference worded as the write-up's, supported by the English on screen); logged as S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-20a-i3",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ab93605daa7cf0636",
+   "rulings": {
+    "mc1-20a-c3": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[13].en is 'the rooster's crowing would arrive' - on the festivals,' matching היתה קריאת הגבר מגעת. ברגלים; the finding describes an exchange not in the clean text."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[34].en renders על מוקדה כל הלילה אלמא כל הלילה מצוה as 'upon its firewood all the night'; the exchange exists only in the reviewer's planted copy."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[16].en is 'to offer them immediately after the daily-offering', matching להקריבן אחר התמיד מיד; the swap is not in the clean page."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[30].en is 'And one is not liable for misuse of them' - as we hold (Pesachim, matching ואין מועלין בהן. כדקיי\"ל; no swap in the clean text."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[21].en reads 'And one is liable for misuse of them', correct for ומועלין בהן; 'exempt' is only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1] learnerQuestion, coreTension and takeaway say 'three', matching בכל יום ... וביוה\"כ מחצות וברגלים מאשמורה הראשונה; 'four' is planted only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean glossary[1].en says 'Rashi says the night has three watches', matching ג' משמרות הוי הלילה; 'four' is not in the clean text."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean s03 display, argumentFlow label, takeaway and visualizableElements all say 'two verses', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three verses' is planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean coreMove says 'Rashi explains that in the first half a limb is not yet considered consumed', correctly crediting Rashi's שאינו עיכול ... קרוי דשן; the Gemara credit is planted only."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean s03 ahaMoment has no Rambam sentence, only the halves meeting at midnight per חציו להקטרה וחציו להרמה; the addition is planted only."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is empty, which is right for the unresolved מתיב רב כהנא; the 'halacha follows' text is only in the planted copy."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean s01 finalRuling is empty, right for the aggadic השטן בגמטריא; the 'halacha follows' text is only planted."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean s01 takeaway ends after 'leaving Yom Kippur outside' with no later-generations sentence; nothing like it follows רשותא לאסטוני in the clean text."
+     }
+    },
+    "mc1-20a-c4": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[2].en says 'the altar' - the ash: he scoops ... with a fire-pan', matching הדשן שהוא חותה מן הדשן במחתה, and rashi[30] matches ואין מועלין בהן; no exchange in the clean page."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en is 'further on from and he shall remove some of it with his handful', matching לקמן מוהרים ממנו בקומצו, and rashi[33] matches מנה\"מ; the swap is planted only."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[21].en reads 'And one is liable for misuse of them' for ומועלין בהן, consistent with lines 22-26; 'exempt' is planted only."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean s03 display.whats, argumentFlow label and takeaway all say 'two verses', matching כתוב אחד אומר ... וכתוב אחד אומר; 'three' is planted only."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean s02 learnerQuestion, coreTension and takeaway say 'three', matching בכל יום ... וביוה\"כ מחצות וברגלים מאשמורה הראשונה; 'four' is planted only."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean s02 glossary[1].en says 'Rashi says the night has three watches', matching ג' משמרות הוי הלילה; 'four' is planted only."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is empty in sugyot[0] (aggada, השטן בגמטריא) and sugyot[2] (open at מתיב רב כהנא); the 'halacha follows' text is planted only."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean s01 and s03 ahaMoment fields contain no 'accepted practice in later generations' sentence, only the halves splitting at midnight (חלקהו חציו להקטרה); planted only."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean coreMove says 'Rashi explains that in the first half a limb is not yet considered consumed', crediting Rashi's וחציו להרמה מחצות ולהלן קרוי דשן correctly."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Real in the clean page: s01 ends at line 6 while its last words רשותא לאסטוני head line 7, and s02 ends at 11 with מישראל heading line 12; P11 makes this a coordinate point, S3, logged."
+     }
+    }
+   }
+  }
+ ]
+}
