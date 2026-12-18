@@ -622,9 +622,6 @@ TRACTATE_META.rulingHolds = [
   "yoma-087b-s03",
   "yoma-088a-s01",
   "yoma-088a-s02",
-  "yoma-19a-s01",
-  "yoma-19a-s02",
-  "yoma-19a-s03",
   "yoma-19b-s01",
   "yoma-19b-s02",
   "yoma-19b-s03"
@@ -44161,7 +44158,7 @@ const DAF_CONTENT = {
   "19a": {
     canonicalRef: "Yoma 19a",
     daf: "19a",
-    summary: "The Gemara maps the Temple courtyard: six chambers (three north, three south) and seven gates, then resolves where the KG's two chambers were located. The KG's immersion bath (ten immersions on Yom Kippur) was adjacent to the Parhedrin chamber; since the immersion facility was near the Water Gate in the south, the Parhedrin chamber is confirmed in the south. The Gemara then traces the KG's daily routine during the seven days: rise, relieve himself, south to immerse, north to Beit Avtinas for incense practice, full day of service, evening purification sprinkling, south again for immersion, rest in Parhedrin. The page ends with the agency question: are kohanim acting as God's agents or Israel's agents when offering sacrifices?",
+    summary: "A tanna explains the Mishnah's House of Avtinas: they brought the High Priest there to teach him the taking of handfuls. Rav Pappa says the High Priest had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The northern one is shown from the mishna of the six chambers of the courtyard, where Abba Shaul places the High Priest's chamber behind the Chamber of the Exile and the Chamber of Hewn Stone. The southern one is shown from the mishna of the seven gates, which puts the Water Gate in the south, and a baraita: of the High Priest's five immersions on that day, all were on the roof of the Parva chamber except one, which was on top of the Water Gate beside his chamber. The Gemara does not know which chamber stood where. It says it stands to reason that Parhedrin was in the south, to spare him walking, then answers: why not burden him? We burden him even more, so that a Sadducee will withdraw, or so that he not become haughty; otherwise both chambers would be side by side, or one would suffice. The page ends as the Gemara asks whether the Mishnah refutes Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One; the reasoning for his statement breaks off at the foot of the amud.",
     sugyot: [
       {
         id: "yoma-19a-s01",
@@ -44172,25 +44169,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-019a-l01",
           endLineId: "yoma-019a-l25",
           startVilnaLine: 1,
-          endVilnaLine: 25
+          endVilnaLine: 27
         },
         display: {
-          title: "Locating the Parhedrin chamber by adjacency, not by direct statement",
-          whats: "The Gemara maps the Temple's inner courtyard (Azara): six chambers (three along the north wall, three along the south wall) and seven gates. It then locates where the KG's two chambers were within this layout. The Parhedrin chamber (where the KG sleeps during his seven-day separation) is identified, and the question of whether it was on the north or south side of the Azara begins.",
-          hint: "The Temple's courtyard had a specific layout with named chambers and gates. The KG's location during his seven days matters because his immersions (10 total on Yom Kippur) need to be near the gate where the water is brought in. North or south placement affects the logistics of his preparation."
+          title: "Rav Pappa: the High Priest's two chambers, one in the north and one in the south",
+          whats: "A tanna explains that the High Priest was brought to the House of Avtinas to learn the taking of handfuls. Rav Pappa says he had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. The mishna of the six chambers of the courtyard shows the northern one: Abba Shaul says the High Priest's chamber was behind the Chamber of the Exile and the Chamber of Hewn Stone. The mishna of the seven gates and a baraita on his five immersions show the southern one: one immersion was on top of the Water Gate, a southern gate, beside his chamber.",
+          hint: "How does the Gemara show from two mishnayot and a baraita that the High Priest had one chamber in the north and one in the south?"
         },
         learning: {
-          learnerQuestion: "Was the Parhedrin chamber, where the KG sleeps during his seven-day separation, on the north or south side of the Azara?",
-          coreTension: "The Mishna never states the Parhedrin chamber's side directly, so the Gemara has to derive its location from an indirect fact: where the KG's immersion bath stood.",
-          coreMove: "The Gemara reasons from adjacency: the Mishna in Tamid places the KG's immersion bath next to his Parhedrin chamber, and the Water Gate, where the immersion bath sat, is independently known to be in the south. Since the bath is in the south and the chamber is adjacent to the bath, the chamber must also be in the south.",
-          resolution: "The Parhedrin chamber is located on the south side of the Azara, established by inference from its adjacency to the southern immersion bath rather than by a direct textual statement.",
+          learnerQuestion: "Where does the Gemara find that the High Priest had a chamber in the north and another in the south?",
+          coreTension: "Rav Pappa says the High Priest's two chambers stood one in the north and one in the south, and the Gemara has to show a source for each side.",
+          coreMove: "For the north the Gemara cites the mishna of the six chambers, where Abba Shaul says the High Priest's chamber was behind the Chamber of the Exile and the Chamber of Hewn Stone, two of the northern chambers. For the south it cites the mishna of the seven gates, which lists the Water Gate among the southern gates, and a baraita that one of his five immersions was on top of the Water Gate and that it was beside his chamber.",
+          resolution: "Both halves of Rav Pappa's statement are shown: a chamber in the north from Abba Shaul, and a chamber in the south from the baraita read with the gates mishna (Rashi: so he has a chamber in the south). Which of the two chambers stood on which side is not decided in this topic.",
           takeaway: {
             type: "derivation_principle",
-            text: "An unstated fact can be derived by chaining two known facts through a shared point of contact: if A is adjacent to B, and B's location is known, A's location follows even without a direct source stating it."
+            text: "Rav Pappa's statement that the High Priest had one chamber in the north and one in the south rests on two sources: Abba Shaul's words in the mishna of the chambers, and the baraita that places one immersion on the Water Gate beside his chamber."
           },
-          ahaMoment: "The Temple was a functioning institutional complex with specialized chambers. The KG's spatial location during preparation is not random; it determines his proximity to key service locations, and that proximity is itself the evidence the Gemara reasons from.",
-          learningBlocker: "Learners often look for a single verse or mishna that states the Parhedrin chamber's side outright and get stuck when they cannot find one, missing that the Gemara establishes the location entirely through an adjacency inference from the immersion bath.",
-          memoryAnchor: "Azara: six chambers (3N + 3S), 7 gates. Bath is south (Water Gate). Parhedrin is next to the bath, so Parhedrin is south too."
+          ahaMoment: "The southern chamber is never named outright: it comes from putting the gates mishna, which lists the Water Gate in the south, together with the baraita's remark that the immersion on top of the Water Gate was beside his chamber, as Rashi draws out.",
+          learningBlocker: "The long lists of chambers and gates can look like the point of the topic, but the Gemara cites them for two details: Abba Shaul's placement of the High Priest's chamber in the north, and the Water Gate in the south.",
+          memoryAnchor: "North: behind the Exile and Hewn Stone chambers (Abba Shaul). South: beside the Water Gate, where one of the five immersions took place."
         },
         lines: [
           { id: "yoma-019a-l01", kind: "gemara", he: "גְּמָ׳ תָּנָא: לְלַמְּדוֹ חֲפִינָה. אָמַר רַב פָּפָּא: שְׁתֵּי\nלְשָׁכוֹת הָיוּ לוֹ לְכֹהֵן גָּדוֹל, אַחַת לִשְׁכַּת פַּרְהֶדְרִין\nוְאַחַת לִשְׁכַּת בֵּית אַבְטִינָס. אַחַת בַּצָּפוֹן וְאַחַת\nבַּדָּרוֹם. אַחַת בַּצָּפוֹן, דִּתְנַן: שֵׁשׁ לְשָׁכוֹת הָיוּ\nבָּעֲזָרָה, שָׁלֹשׁ בַּצָּפוֹן וְשָׁלֹשׁ בַּדָּרוֹם,",
@@ -44218,106 +44215,136 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "description",
-            label: "Six Azara chambers: three north, three south",
-            speaker: "Gemara",
-            text: "The inner courtyard has three chambers along the north wall: Chamber of the Exile (Lishkat HaGolah), Chamber of the Hewn Stone (Lishkat HaGazit), and a third. Three along the south wall: Chamber of Parhedrin (KG's separation chamber), Chamber of Parvah, and Chamber of Avtinas.",
+            type: "statement",
+            label: "A tanna and Rav Pappa: two chambers, one north and one south",
+            speaker: "Rav Pappa",
+            text: "A tanna teaches that the High Priest was brought to the House of Avtinas to teach him the taking of handfuls. Rav Pappa says: the High Priest had two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south. (Rashi: he slept in the Parhedrin chamber and learned the taking of handfuls in the Avtinas chamber.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l01",
                 vilnaLine: 1,
-                note: "Six chambers of the Azara"
+                note: "Rav Pappa: two chambers, one north and one south"
               }
             ]
           },
           {
             id: "step-02",
-            type: "description",
-            label: "Seven gates of the Azara",
-            speaker: "Gemara",
-            text: "The Azara has seven gates: the Great Gate, the Fuel Gate (Sha'ar HaNitzotz), the Gate of the Firstborn (Sha'ar HaBchorot), the Water Gate (Sha'ar HaMayim), the Gate of the Singing (Sha'ar HaShir), the Gate of the Spark (Sha'ar HaNitzotz), and the Eastern Gate (Sha'ar HaMizrach).",
+            type: "proof",
+            label: "The north: the mishna of the six chambers; the southern three",
+            speaker: "Gemara, citing a mishna",
+            text: "For the chamber in the north the Gemara cites a mishna: six chambers were in the courtyard, three in the north and three in the south. In the south: the Chamber of the Salt, where salt was put for the offerings; the Chamber of the Parva, where consecrated hides were salted, with the High Priest's immersion house for Yom Kippur on its roof; and the Chamber of the Rinsers, where the innards of consecrated animals were rinsed, and from which a winding stair went up to the roof of the Parva chamber.",
             sourceRefs: [
               {
                 sourceType: "gemara",
+                lineId: "yoma-019a-l01",
+                vilnaLine: 4,
+                note: "Six chambers in the courtyard"
+              },
+              {
+                sourceType: "gemara",
                 lineId: "yoma-019a-l05",
-                vilnaLine: 5,
-                note: "Seven gates of the Azara"
+                vilnaLine: 9,
+                note: "Immersion house on the roof of the Parva chamber"
               }
             ]
           },
           {
             id: "step-03",
-            type: "detail",
-            label: "The Water Gate: where Sukkot water is brought",
-            speaker: "Gemara",
-            text: "The Water Gate is the gate through which the water for the Sukkot water-drawing (nisuch ha-mayim) was brought. It was located on the south side.",
+            type: "proof",
+            label: "The northern three; Abba Shaul places the High Priest's chamber",
+            speaker: "Gemara, citing a mishna",
+            text: "In the north: the Chamber of the Wood, the Chamber of the Exile and the Chamber of Hewn Stone. Of the Chamber of the Wood, Rabbi Eliezer ben Yaakov said: I forgot what it served for. Abba Shaul says: the High Priest's chamber was behind the two of them, and the roof of all three was level (Rashi: behind the Chamber of the Exile and the Chamber of Hewn Stone).",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l11",
-                vilnaLine: 11,
-                note: "Water Gate location and function"
+                vilnaLine: 13,
+                note: "Chamber of the Wood; Rabbi Eliezer ben Yaakov forgot its use"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l11",
+                vilnaLine: 14,
+                note: "Abba Shaul: the High Priest's chamber behind the two"
               }
             ]
           },
           {
             id: "step-04",
             type: "detail",
-            label: "Ten immersions: KG immerses on Yom Kippur",
-            speaker: "Gemara",
-            text: "The KG immerses ten times on Yom Kippur, five times in the sanctified immersion pool (on the roof of the Parvah chamber) and the rest in a regular mikveh. Each immersion corresponds to a service change requiring clean garments.",
+            label: "The Chamber of the Exile and the Chamber of Hewn Stone",
+            speaker: "Gemara, citing a mishna",
+            text: "In the Chamber of the Exile was the well of the exile with the wheel over it, and from there water was supplied for the whole courtyard. In the Chamber of Hewn Stone the Sanhedrin of Israel sat and judged the priests: one found disqualified would put on black, wrap himself in black and leave; one found fit would put on white, wrap himself in white, and enter and serve with his fellow priests.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l15",
                 vilnaLine: 15,
-                note: "Ten immersions on Yom Kippur"
+                note: "Well of the exile"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l15",
+                vilnaLine: 16,
+                note: "Sanhedrin judges the priests"
               }
             ]
           },
           {
             id: "step-05",
-            type: "detail",
-            label: "First immersion: not counted with the Yom Kippur immersions",
-            speaker: "Gemara",
-            text: "The first immersion (the one every person must do before entering the Azara) is not counted among the KG's ten Yom Kippur immersions. All the Yom Kippur immersions must occur in a sanctified place.",
+            type: "proof",
+            label: "The south: the mishna of the seven gates",
+            speaker: "Gemara, citing a mishna",
+            text: "For the chamber in the south the Gemara cites a mishna: seven gates were in the courtyard, three in the north, three in the south and one in the east. In the south: the Kindling Gate, second to it the Gate of the Offering, third to it the Water Gate. In the east: the Nicanor Gate, with two chambers beside it, the chamber of Pinchas the dresser and the chamber of the makers of the griddle-cakes. (Rashi: he does not know why the first two were so named; the water for the libation on the festival was brought in through the Water Gate.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l19",
                 vilnaLine: 19,
-                note: "First immersion not counted"
+                note: "Seven gates in the courtyard"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l19",
+                vilnaLine: 21,
+                note: "The Water Gate, third in the south"
               }
             ]
           },
           {
             id: "step-06",
-            type: "question",
-            label: "Where was the Parhedrin chamber: north or south?",
-            speaker: "Gemara",
-            text: "Based on the Mishna in Tamid, the KG's immersion bath was adjacent to his chamber (Parhedrin). Since the immersion bath was in the south (near the Water Gate), the Parhedrin chamber should also be in the south.",
+            type: "detail",
+            label: "The northern gates",
+            speaker: "Gemara, citing a mishna",
+            text: "In the north: the Gate of the Spark (Nitzotz), a portico with an upper story built on top of it, where priests kept watch above and Levites below, with the rampart (chel) inside it; second to it the Gate of the Offering; third to it the Gate of the House of the Hearth (Beit HaMoked).",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l23",
                 vilnaLine: 23,
-                note: "South placement of Parhedrin from immersion proximity"
+                note: "The northern gates"
               }
             ]
           },
           {
             id: "step-07",
-            type: "reasoning",
-            label: "The KG's daily routine during the seven days",
-            speaker: "Gemara",
-            text: "Each morning during the seven days, the KG rises, goes to relieve himself, immerses (in the south), goes north to his second chamber to practice the incense-scooping, returns to the Temple for the full-day service, then at dusk goes south again for the purification sprinkling.",
+            type: "proof",
+            label: "The baraita: one immersion on the Water Gate, beside his chamber",
+            speaker: "Gemara, citing a baraita",
+            text: "A baraita teaches: the High Priest immerses five times and sanctifies [his hands and feet] ten times on that day, all of them in the sacred area on the roof of the Parva chamber, except this one, which was in the non-sacred area, on top of the Water Gate, and it was beside his chamber. (Rashi: 'except this one' is the first immersion, which is not on account of Yom Kippur; and 'beside his chamber' shows that he has a chamber in the south.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l25",
                 vilnaLine: 25,
-                note: "KG's daily seven-day routine"
+                note: "Five immersions and ten sanctifications"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l25",
+                vilnaLine: 27,
+                note: "On top of the Water Gate, beside his chamber"
               }
             ]
           }
@@ -44329,14 +44356,13 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The Temple's three-court structure (outer, women's, inner/Azara)",
-          "The KG's ten immersions on Yom Kippur",
-          "The Sukkot water-drawing ceremony"
+          "The Mishnah on the previous amud: the elders of the priesthood brought the High Priest up to the House of Avtinas",
+          "The taking of handfuls (chafinah): the High Priest takes handfuls of incense on Yom Kippur"
         ],
         misconceptions: [
           {
-            misconception: "The KG immerses ten times on Yom Kippur because there are ten distinct services requiring it.",
-            correction: "There are only five garment changes (golden and white alternating); the ten count reflects the immersions tied to those five changes, not ten separate services."
+            misconception: "The High Priest immersed ten times on that day, all on the roof of the Parva chamber.",
+            correction: "The baraita counts five immersions and ten sanctifications (Rashi: of hands and feet). All were on the roof of the Parva chamber except one, which was in the non-sacred area on top of the Water Gate (Rashi: the first)."
           }
         ],
         relatedSugyot: [
@@ -44351,35 +44377,35 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Azara floor plan showing six named chambers (3N + 3S), seven gates with names, KG's Parhedrin chamber in south, Parvah chamber roof pool",
+            item: "The courtyard as the two mishnayot list it: southern chambers Salt, Parva (immersion house on its roof) and Rinsers; northern chambers Wood, Exile and Hewn Stone, with the High Priest's chamber behind the last two; southern gates Kindling, Offering and Water; eastern gate Nicanor with two chambers; northern gates Spark, Offering and House of the Hearth",
             type: "place"
           },
           {
-            item: "KG's daily seven-day routine: wake up, relieve self, south for immersion, north to Beit Avtinas for incense practice, full day of service, dusk purification",
+            item: "The High Priest's five immersions on that day: all on the roof of the Parva chamber except one, on top of the Water Gate beside his chamber",
             type: "sequence"
           }
         ],
         quizSeeds: [
           {
-            question: "How many chambers and gates did the Temple's inner courtyard (Azara) have?",
-            answer: "Six chambers, three along the north wall and three along the south wall, and seven gates."
+            question: "Which source does the Gemara use to show that the High Priest had a chamber in the north?",
+            answer: "The mishna of the six chambers of the courtyard: Abba Shaul says the High Priest's chamber was behind the two northern chambers, the Chamber of the Exile and the Chamber of Hewn Stone, and the roof of all three was level."
           },
           {
-            question: "The Mishna never states directly which side of the Azara the Parhedrin chamber was on. How does the Gemara establish that it was in the south?",
-            answer: "By adjacency inference: the Mishna in Tamid places the KG's immersion bath next to the Parhedrin chamber, and the immersion bath is independently known to be in the south, near the Water Gate. Since the chamber sits next to the bath, it must also be in the south."
+            question: "Of the High Priest's five immersions on that day, which one was not on the roof of the Parva chamber, and what does it show?",
+            answer: "One immersion (Rashi: the first) was in the non-sacred area on top of the Water Gate, beside his chamber. Since the Water Gate is one of the southern gates, it shows that he had a chamber in the south."
           }
         ],
-        finalRuling: "Parhedrin chamber = south side of the Azara, adjacent to the immersion facility.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Temple layout",
-          "Azara chambers",
-          "seven gates",
-          "Parhedrin chamber",
-          "immersions",
-          "KG routine",
-          "Water Gate"
+          "kohen-gadol",
+          "lishkat-parhedrin",
+          "beit-avtinas",
+          "temple-chambers",
+          "temple-gates",
+          "tevilah",
+          "water-gate"
         ],
         review: {
           content: "ai_generated",
@@ -44395,25 +44421,25 @@ const DAF_CONTENT = {
           startLineId: "yoma-019a-l28",
           endLineId: "yoma-019a-l36b",
           startVilnaLine: 28,
-          endVilnaLine: 36
+          endVilnaLine: 38
         },
         display: {
-          title: "Efficient placement, deliberate difficulty: south wins, but the walking stays",
-          whats: "The Gemara debates whether the Parhedrin chamber was on the north or south side of the Azara. The debate hinges on the KG's daily routine during the seven days: if Parhedrin is in the south, his morning routine is efficient (rise, relieve self, immerse at the nearby Water Gate, then walk north to Beit Avtinas). If in the north, his routine involves more walking. The Gemara concludes: south is more defensible. The difficulty of the all-day service imposed on the KG is also analyzed.",
-          hint: "The north-south debate about the Parhedrin chamber is really a debate about the KG's logistical convenience during his seven-day preparation. The Gemara's preferred answer puts Parhedrin in the south - closer to the Water Gate for morning immersion."
+          title: "Which chamber stood in the south? A reasoned guess, and its rejection",
+          whats: "The Gemara does not know whether the Parhedrin chamber was in the north and the Avtinas chamber in the south, or the reverse. It says it stands to reason that Parhedrin was in the south: then the High Priest immerses in the south in the morning, goes north to learn the taking of handfuls, serves all day, and in the evening, after they sprinkle on him, goes south, immerses and rests. Were Parhedrin in the north, after the evening immersion in the south he would have to walk back north to rest, and would we burden him that much? The Gemara answers: why not? We burden him even more, so that a Sadducee will withdraw, or so that he not become haughty; otherwise both chambers would be side by side, or one would suffice.",
+          hint: "If the High Priest's walking is deliberate, what is left of the reason for placing the Parhedrin chamber in the south?"
         },
         learning: {
-          learnerQuestion: "Given two possible layouts, why does the Gemara settle on south for the Parhedrin chamber, and why would the Sages design the KG's routine to involve repeated back-and-forth walking at all?",
-          coreTension: "A south placement makes the KG's morning efficient, but his daily routine still has him crossing the Azara repeatedly between immersion (south) and incense practice (north), which looks like avoidable inefficiency for someone the Temple should be accommodating.",
-          coreMove: "The Gemara first settles the chamber's side by comparing the two possible routines: south placement keeps the morning sequence efficient, while north placement would force a redundant double crossing, so south is preferred as the more economical reading. It then reframes the remaining daily back-and-forth itself: the Sages did not minimize the KG's exertion because they wanted him to feel the weight of the preparation, preventing his elevated role from inflating his ego.",
-          resolution: "Parhedrin is confirmed in the south based on routine efficiency, but the routine's residual difficulty is not a design flaw; it is intentional, meant to keep the KG humble despite his status.",
+          learnerQuestion: "Why does the Gemara think the Parhedrin chamber stood in the south, and how does it answer that reason?",
+          coreTension: "The reason given for a southern Parhedrin is that it spares the High Priest an extra walk, but the Gemara holds that he is burdened on purpose.",
+          coreMove: "The Gemara lays out both routines. With Parhedrin in the south, his evening immersion in the south ends where he rests. With Parhedrin in the north, he must walk back north after that immersion, and the Gemara asks whether we would burden him that much. It answers that we burden him even more: if he is a Sadducee he will withdraw, or alternatively so that he not become haughty. It shows the burden is deliberate: otherwise both his chambers would be side by side, or one would suffice.",
+          resolution: "The reason given for placing Parhedrin in the south is rejected, since the High Priest is burdened on purpose. This amud brings no other proof of which chamber stood where.",
           takeaway: {
             type: "conceptual",
-            text: "Not every apparent inefficiency in a religious procedure is an oversight to be optimized away; some friction is deliberately preserved because the difficulty itself serves a formative purpose."
+            text: "The Gemara rejects an argument from the High Priest's convenience, because the burden on him is deliberate: so that a Sadducee will withdraw, or so that he not become haughty."
           },
-          ahaMoment: "The physical difficulty of the KG's preparation is deliberate: the Sages could have arranged an easier sequence, but they chose the harder path on purpose to keep the KG humble.",
-          learningBlocker: "Learners who just resolved the north/south question by efficiency logic tend to assume the Gemara is optimizing the KG's routine throughout, then are surprised when it turns around and defends the remaining difficulty as intentional rather than something to streamline further.",
-          memoryAnchor: "Parhedrin in the south. Daily routine: south for morning needs, north for incense practice. The leftover difficulty is intentional, to prevent pride."
+          ahaMoment: "The fact that he has two separate chambers is itself the Gemara's evidence that the walking is intended: if the aim were to spare him, both chambers would be side by side or one would do.",
+          learningBlocker: "It is easy to stop at 'it stands to reason' and take the southern Parhedrin as the Gemara's conclusion, but the Gemara goes on to reject that reasoning.",
+          memoryAnchor: "Stands to reason: Parhedrin in the south, to spare him walking. Answer: why not burden him? A Sadducee will withdraw, or he will not grow haughty. Otherwise: two chambers side by side, or one."
         },
         lines: [
           { id: "yoma-019a-l28", kind: "gemara", he: "וְלָא יָדַעְנָא אִי לִשְׁכַּת פַּרְהֶדְרִין בַּצָּפוֹן וְלִשְׁכַּת בֵּית אַבְטִינָס בַּדָּרוֹם, אוֹ לִשְׁכַּת\nבֵּית אַבְטִינָס בַּצָּפוֹן וְלִשְׁכַּת פַּרְהֶדְרִין בַּדָּרוֹם. וּמִסְתַּבְּרָא דְּלִשְׁכַּת פַּרְהֶדְרִין\nבַּדָּרוֹם הֲוַאי.",
@@ -44435,76 +44461,94 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "question",
-            label: "Where is the Parhedrin: north or south?",
+            type: "proposal",
+            label: "Not known which is where; it stands to reason Parhedrin was in the south",
             speaker: "Gemara",
-            text: "We established the immersion bath was in the south (adjacent to Parhedrin). But is this Parhedrin chamber itself in the north or south? The logic from the immersion bath suggests south.",
+            text: "We do not know whether the Parhedrin chamber was in the north and the Chamber of the House of Avtinas in the south, or the Avtinas chamber in the north and Parhedrin in the south. It stands to reason that the Parhedrin chamber was in the south (Rashi: where he sleeps, next to the weekday immersion place).",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l28",
                 vilnaLine: 28,
-                note: "North-south debate opening"
+                note: "We do not know which chamber was where"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l28",
+                vilnaLine: 29,
+                note: "It stands to reason: Parhedrin in the south"
               }
             ]
           },
           {
             id: "step-02",
-            type: "argument",
-            label: "If south: efficient morning routine",
+            type: "reason",
+            label: "The routine if Parhedrin is in the south",
             speaker: "Gemara",
-            text: "If Parhedrin is in the south: the KG wakes up, relieves himself (needs immersion for entering the Azara), goes south to the Water Gate area, immerses, then walks north to Beit Avtinas for incense practice. This is an efficient path.",
+            text: "What is the reason? He rises early, relieves himself and immerses; goes to the north and learns the taking of handfuls; comes to the Temple and performs the service all day; toward evening they sprinkle on him, and then he goes to the south, immerses and rests.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l30",
                 vilnaLine: 30,
-                note: "Efficient south-placement routine"
+                note: "Routine with Parhedrin in the south"
               }
             ]
           },
           {
             id: "step-03",
             type: "argument",
-            label: "If north: roundabout routine",
+            label: "The routine if Parhedrin is in the north",
             speaker: "Gemara",
-            text: "If Parhedrin is in the north: the KG wakes up in the north, must go south to the Water Gate to immerse, then can return north to Beit Avtinas. This doubles his walking and is less efficient.",
+            text: "For if you say the Parhedrin chamber was in the north: he rises early and relieves himself, goes to the south, immerses and learns the taking of handfuls, comes to the Temple and serves all day; toward evening they sprinkle on him, he goes to the south and immerses, and then he has to go back to the north to rest. Would we burden him that much?",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l32",
                 vilnaLine: 32,
-                note: "Inefficient north-placement route"
+                note: "If Parhedrin were in the north"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l32",
+                vilnaLine: 35,
+                note: "He must walk back north; would we burden him so much?"
               }
             ]
           },
           {
             id: "step-04",
-            type: "conclusion",
-            label: "Parhedrin is in the south - confirmed",
+            type: "rejection",
+            label: "Why not? We burden him even more",
             speaker: "Gemara",
-            text: "The south placement is more logical given the routine. Parhedrin in the south means the KG's immersion bath is right there, making his morning routine streamlined. This is the accepted conclusion.",
+            text: "The Gemara answers: why not? We burden him even more, so that if he is a Sadducee he will withdraw (Rashi: from the High Priesthood); or alternatively, so that he not become haughty.",
             sourceRefs: [
               {
                 sourceType: "gemara",
-                lineId: "yoma-019a-l32",
-                vilnaLine: 32,
-                note: "South placement confirmed"
+                lineId: "yoma-019a-l36a",
+                vilnaLine: 36,
+                note: "Why not; if he is a Sadducee he will withdraw"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l36b",
+                vilnaLine: 37,
+                note: "So that he not become haughty"
               }
             ]
           },
           {
             id: "step-05",
-            type: "question",
-            label: "Why impose such difficulty on the KG?",
+            type: "proof",
+            label: "Otherwise: both chambers side by side, or one",
             speaker: "Gemara",
-            text: "Why does the seven-day preparation impose all this physical difficulty on the KG? The Gemara answers: to prevent his ego from becoming puffed up. The difficulty keeps him focused and humble.",
+            text: "For if you do not say so, let them set up both chambers next to each other, or one should suffice him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l36b",
-                vilnaLine: 36,
-                note: "Rationale for imposed difficulty"
+                vilnaLine: 37,
+                note: "Otherwise both chambers side by side, or one would suffice"
               }
             ]
           }
@@ -44515,13 +44559,13 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The six Azara chambers from 19a-s01",
-          "The KG's daily routine during seven days preparation"
+          "The High Priest's two chambers, the Parhedrin chamber and the Chamber of the House of Avtinas, one in the north and one in the south",
+          "During the seven days of separation they sprinkled on the High Priest toward evening (Rashi points to the start of the chapter for this)"
         ],
         misconceptions: [
           {
-            misconception: "The walking back and forth in the KG's daily routine is an accidental or unavoidable byproduct of the Temple's layout.",
-            correction: "The Gemara presents it as deliberately preserved: the Sages wanted the KG to experience some physical difficulty during his preparation so that his elevated status would not inflate his ego."
+            misconception: "The Gemara concludes that the Parhedrin chamber stood in the south.",
+            correction: "It says only that this stands to reason, and then rejects the reason given (sparing the High Priest walking), because he is burdened on purpose. This amud brings no other proof of which chamber stood where."
           }
         ],
         relatedSugyot: [
@@ -44536,30 +44580,30 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two routing diagrams: (A) Parhedrin in south - efficient morning route; (B) Parhedrin in north - roundabout route. Shows why south is preferred.",
-            type: "sequence"
+            item: "Two routines side by side: Parhedrin in the south (immerse, learn in the north, serve, sprinkling, immerse and rest in the south) and Parhedrin in the north (immerse and learn in the south, serve, sprinkling, immerse in the south, walk back north to rest)",
+            type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "Why does the Gemara conclude that the Parhedrin chamber was in the south of the Azara rather than the north?",
-            answer: "Because the KG's morning routine requires going south to the Water Gate area for immersion. If Parhedrin were in the north, he would walk south for immersion and then back north to Beit Avtinas, an inefficient double circuit that a south placement avoids."
+            question: "If the Parhedrin chamber were in the north, what extra walk would the High Priest have?",
+            answer: "After the evening sprinkling he goes to the south to immerse, and then he would have to walk back to the north to rest."
           },
           {
-            question: "After concluding south is more efficient, why does the Gemara still defend the KG's remaining back-and-forth walking as necessary rather than streamlining it further?",
-            answer: "Because the Sages deliberately preserved some physical difficulty in the KG's preparation to prevent his elevated status from inflating his ego, not because the routine could not be made easier."
+            question: "What two reasons does the Gemara give for burdening the High Priest even more?",
+            answer: "If he is a Sadducee he will withdraw; or alternatively, so that he not become haughty."
           }
         ],
-        finalRuling: "Parhedrin is in the south. The imposed difficulty is intentional and serves a mussar function: keeping the KG humble.",
+        finalRuling: "",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
-          "Parhedrin chamber",
-          "north vs south",
-          "KG routine",
-          "immersion logistics",
-          "humility",
-          "Azara layout"
+          "kohen-gadol",
+          "lishkat-parhedrin",
+          "beit-avtinas",
+          "tevilah",
+          "tzedukim",
+          "humility"
         ],
         review: {
           content: "ai_generated",
@@ -44575,24 +44619,24 @@ const DAF_CONTENT = {
           startLineId: "yoma-019a-l38",
           endLineId: "yoma-019a-l38",
           startVilnaLine: 38,
-          endVilnaLine: 38
+          endVilnaLine: 40
         },
         display: {
-          title: "God's agent or Israel's agent? The question opens, the answer waits for 19b",
-          whats: "A brief but theologically significant debate: do the kohanim act as agents (shlichim) of God when offering sacrifices, or as agents of the Jewish people? This distinction has practical halakhic consequences - if they are God's agents, a kohen who is forbidden from benefiting from a particular person could still bring that person's sacrifice. If they are Israel's agents, such service would be forbidden.",
-          hint: "The agency question (shlichut) matters: if kohanim = God's agents, then the person offering has no legal 'hand' in the service (God is the effective party). If kohanim = Israel's agents, then the person's status (e.g., a vow against the kohen) affects whether the service is valid."
+          title: "Are the priests agents of the Merciful One? A challenge from the Mishnah",
+          whats: "On the Mishnah's words 'and they said to him: my master, High Priest', the Gemara asks whether this is a refutation of Rav Huna son of Rav Yehoshua, who said that these priests are agents of the Merciful One. Rashi explains that the Mishnah teaches 'you are our agent'. Rashi, not the Gemara, also gives the practical difference of Rav Huna son of Rav Yehoshua's statement: if a person is forbidden by vow to benefit from a priest, the priest may still offer his sacrifices. The Gemara begins the reasoning for his statement ('for if you say they are our agents'), and the sentence breaks off at the foot of the amud.",
+          hint: "Why might the Mishnah's 'you are our agent' seem to refute Rav Huna son of Rav Yehoshua?"
         },
         learning: {
-          learnerQuestion: "When a kohen offers someone's sacrifice, is he legally acting on behalf of God, or on behalf of the person who brought the offering?",
-          coreTension: "The classification is not just abstract theology: if a person has vowed not to benefit from a particular kohen, the answer determines whether that kohen may still bring his sacrifice, since the case turns on whose agent the kohen actually is.",
-          coreMove: "The Gemara frames the question as a live dispute with practical stakes rather than settling it here: if kohanim are God's agents, the offerer has no direct legal 'hand' in the kohen's actions, so a forbidden-benefit vow would not block the service; if kohanim are Israel's agents, the personal relationship between kohen and offerer carries through and a forbidden-benefit vow could disqualify it.",
+          learnerQuestion: "Do the Mishnah's words 'you are our agent' refute Rav Huna son of Rav Yehoshua, who said the priests are agents of the Merciful One?",
+          coreTension: "In the Mishnah the elders call the High Priest their agent (Rashi: 'you are our agent'), while Rav Huna son of Rav Yehoshua says the priests are agents of the Merciful One.",
+          coreMove: "The Gemara suggests the Mishnah is a refutation of Rav Huna son of Rav Yehoshua, quotes his statement, and begins his reasoning: 'for if you say they are our agents'. Rashi adds the practical difference: if a person is forbidden by vow to benefit from a priest, the priest may still offer his sacrifices.",
           takeaway: {
             type: "open_question",
-            text: "Some halakhic questions are introduced with their full practical stakes laid out before any resolution is reached, and the sugya's job at that stage is to make clear why the answer matters, not to supply it yet."
+            text: "The Gemara raises the Mishnah's 'you are our agent' as a possible refutation of Rav Huna son of Rav Yehoshua; on this amud the question stays open, and the reasoning for his statement breaks off at the foot of the page."
           },
-          ahaMoment: "Agency law (shlichut) applied to Temple service: who is the 'real' party when a kohen brings a sacrifice? The answer determines whether personal legal relationships between the kohen and the offerer matter at all.",
-          learningBlocker: "Learners often expect every question the Gemara raises to be answered within the same sugya, and may search this page for a resolution that the text deliberately withholds until 19b.",
-          memoryAnchor: "Kohanim: shlichei shamayim (God's agents) vs shlichei Yisrael (Israel's agents). God's agents: a forbidden-benefit vow does not block the service. Israel's agents: it might. Answer on 19b."
+          ahaMoment: "Rashi shows what is at stake: if the priests are agents of the Merciful One, a vow that forbids a person benefit from a priest does not stop that priest from offering his sacrifices.",
+          learningBlocker: "Learners may look for an answer on this page, but the amud ends in the middle of the reasoning for Rav Huna son of Rav Yehoshua's statement, and the discussion continues on the next amud.",
+          memoryAnchor: "'You are our agent' (the Mishnah, per Rashi) against 'agents of the Merciful One' (Rav Huna son of Rav Yehoshua). Rashi: the vow case."
         },
         lines: [
           { id: "yoma-019a-l38", kind: "gemara", he: "וְאָמְרוּ לוֹ אִישִׁי כֹּהֵן גָּדוֹל וְכוּ׳. לֵימָא תִּהְוֵי\nתְּיוּבְתָּא דְּרַב הוּנָא בְּרֵיהּ דְּרַב יְהוֹשֻׁעַ. דְּאָמַר רַב הוּנָא בְּרֵיהּ דְּרַב\nיְהוֹשֻׁעַ: הָנֵי כָּהֲנֵי — שְׁלוּחֵי דְרַחֲמָנָא נִינְהוּ, דְּאִי אָמְרַתְּ שְׁלוּחֵי דִידַן נִינְהוּ",
@@ -44602,16 +44646,22 @@ const DAF_CONTENT = {
         argumentFlow: [
           {
             id: "step-01",
-            type: "question",
-            label: "Are kohanim agents of God or agents of Israel?",
+            type: "challenge",
+            label: "Is the Mishnah a refutation of Rav Huna son of Rav Yehoshua?",
             speaker: "Gemara",
-            text: "The question arises: when a kohen offers a sacrifice, is he acting as God's agent (and the service proceeds regardless of the kohen's personal relationship with the offerer) or as Israel's agent (and personal legal relationships between kohen and offerer could invalidate the service)?",
+            text: "On the Mishnah's 'they said to him: my master, High Priest', the Gemara asks: shall we say this is a refutation of Rav Huna son of Rav Yehoshua, who said: these priests are agents of the Merciful One? It begins his reasoning, 'for if you say they are our agents', and the sentence breaks off at the foot of the amud. (Rashi: the Mishnah teaches 'you are our agent'.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
                 lineId: "yoma-019a-l38",
                 vilnaLine: 38,
-                note: "Agency question introduced"
+                note: "Shall we say it refutes Rav Huna son of Rav Yehoshua"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-019a-l38",
+                vilnaLine: 40,
+                note: "Agents of the Merciful One; 'if you say they are our agents'"
               }
             ]
           }
@@ -44621,13 +44671,13 @@ const DAF_CONTENT = {
         ],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "Basic shlichut (agency) principles in halacha",
-          "Forbidden-benefit vows (nedarim) that could block kohen-offerer relationships"
+          "Agency (shelichut): an agent acts on behalf of the one who sent him",
+          "A vow forbidding benefit (mudar hanaah): a person forbidden by vow to benefit from another"
         ],
         misconceptions: [
           {
-            misconception: "The question of whether kohanim are God's agents or Israel's agents is purely theological speculation with no practical consequence.",
-            correction: "It directly determines a practical case: whether a kohen bound by another person's forbidden-benefit vow may still bring that person's sacrifice."
+            misconception: "The sage in this topic is Rav Huna, the well-known amora.",
+            correction: "The page names him Rav Huna son of Rav Yehoshua, twice."
           }
         ],
         relatedSugyot: [
@@ -44638,30 +44688,27 @@ const DAF_CONTENT = {
         ],
         visualizableElements: [
           {
-            item: "Two diagrams: (A) shlichei shamayim - kohen -> God -> sacrifice, offerer has no direct connection; (B) shlichei Yisrael - offerer -> kohen (as agent) -> sacrifice, kohen-offerer relationship matters",
+            item: "Two sides: the Mishnah's 'you are our agent' (as Rashi quotes it) and Rav Huna son of Rav Yehoshua's 'agents of the Merciful One'",
             type: "contrast"
           }
         ],
         quizSeeds: [
           {
-            question: "What is the practical halakhic difference between kohanim being 'God's agents' versus 'Israel's agents' when it comes to a forbidden-benefit vow against a specific kohen?",
-            answer: "If kohanim are God's agents, the kohen can still bring that person's sacrifice because the offerer has no direct legal hand in the kohen's act. If kohanim are Israel's agents, the personal relationship carries through and the vow could block the kohen from performing that service."
+            question: "Whom does the Gemara suggest the Mishnah refutes, and what did he say?",
+            answer: "Rav Huna son of Rav Yehoshua, who said: these priests are agents of the Merciful One."
           },
           {
-            question: "According to Rashi, what position does Rav Huna take on this question, and what is the practical upshot?",
-            answer: "Rav Huna holds that kohanim are shelichei shamayim, agents of Heaven. The upshot is that even a kohen whom the offerer has vowed not to benefit from can still bring that person's sacrifice, since the vow does not reach an act done on God's behalf."
+            question: "According to Rashi, what is the practical difference of saying the priests are agents of the Merciful One?",
+            answer: "If a person is forbidden by vow to benefit from a priest, that priest is still permitted to offer his sacrifices (Rashi cites Nedarim 35b)."
           }
         ],
-        finalRuling: "Question posed; answer given on 19b.",
+        finalRuling: "",
         difficulty: "advanced",
         alternateAngles: [],
         topicTags: [
-          "agency law",
-          "shlichut",
+          "shelichut",
           "kohanim",
-          "sacrifice",
-          "shlichei shamayim",
-          "shlichei Yisrael"
+          "korbanot"
         ],
         review: {
           content: "ai_generated",
@@ -44673,17 +44720,17 @@ const DAF_CONTENT = {
       {
         he: "לִשְׁכַּת פַּרְהֶדְרִין",
         translit: "Lishkat Parhedrin",
-        en: "KG's personal separation chamber during the seven days before Yom Kippur, located on the south side of the inner courtyard."
+        en: "The Parhedrin chamber, one of the High Priest's two chambers (Rashi: he slept there). The Gemara does not know whether it stood in the north or the south; it says it stands to reason it was in the south, and then rejects that reason."
       },
       {
         he: "לִשְׁכַּת פַּרְוָה",
         translit: "Lishkat Parvah",
-        en: "Parvah Chamber - south side of the Azara, with a sanctified immersion pool on its roof used for five of the KG's Yom Kippur immersions."
+        en: "The Chamber of the Parva, one of the three southern chambers of the courtyard, where consecrated hides were salted. The High Priest's immersion house for Yom Kippur was on its roof, and the baraita places all his immersions of that day there except one (Rashi: the first)."
       },
       {
-        he: "שְׁלִיחֵי שָׁמַיִם",
-        translit: "shlichei shamayim",
-        en: "Agents of Heaven - one position on kohanim's status: they act for God, not for the individual offerer."
+        he: "שְׁלוּחֵי דְרַחֲמָנָא",
+        translit: "shluchei deRachmana",
+        en: "Agents of the Merciful One: Rav Huna son of Rav Yehoshua's description of the priests (Rashi: in offering the sacrifices)."
       }
     ],
     rashiLines: [
