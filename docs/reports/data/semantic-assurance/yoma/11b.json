@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "11b",
- "candidateFingerprint": "b464f29a78b367f0d59af5d587ad43c8fdbb310918b8afbfe3322aba47b8fcab",
+ "candidateFingerprint": "ba15d4f88411c5fc221a1a078f31ab3dab4e99a6a5846e70133af6f48de4ec73",
  "layerFingerprints": {
-  "writeup": "f854cd0c263daa7cd2f10c5e40904cf02d4549d3e9040006e530ae79c3546cf2",
+  "writeup": "2945869e10ed10c1e152d597aa9d3ea04cf7c0a29ef021a96f0d3079569b978f",
   "rashiEn": "1c4c28cf467be783bbca5cf23a594c0cf092dbab03b407e455bf75e254037824",
   "rashiLink": "5ed23ad7a19807338c3aba426944654dc427461435590ef86109b9af18a0e6d7",
-  "segmentEn": "beb19f6e5faf040c5b81a9e5f7dd66b2b0797ced2831b8a12807409e6edcd552",
+  "segmentEn": "b1991b66b9324b20bfbfd3b948df1e915659f98611179623078afcfb1895c511",
   "layout": "aac60737e62a6639af8af7a40ec7c31ebbde249ad15daaf7e536b4a656acf78a",
   "rashiHe": "be069647d159ddf896b05eb2a0d06db3dac467d26a8df54b7b02f74b183b2d26"
  },
@@ -254,27 +254,165 @@
     "handback": "ab69852b787272a8468b6cb1864819b876ea3088acec0a9c56ff5df83b74e7c4"
    },
    "ledgerEntries": 231,
-   "ledgerClaims": 485,
+   "ledgerClaims": 485
+  },
+  {
+   "reviewId": "mc1-11b-c7",
+   "contextId": "ae8d4cde4c5d748c8",
+   "role": "confirmation",
+   "candidateFingerprint": "01963e5ad207f773fcc80dfe6e775510874c4c738e319a262f4002707d9c2e34",
+   "reviewerModel": "opus",
+   "agentId": "ae8d4cde4c5d748c8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "fb1c8eb44cb37cbca5e67920c9c7e57489700b7a2ae4144dc94c3150b6191043",
+    "handback": "e8c4d9244370cab7f26a388b704fc78ca4df2453d9297400762e6b11dc39bc82",
+    "key": "c1d796d89c0b9775a30f2d49a244d852302b5932931b474d8cc0fadc0987b1aa"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c8",
+   "contextId": "a563f26d3c389d4ae",
+   "role": "confirmation",
+   "candidateFingerprint": "01963e5ad207f773fcc80dfe6e775510874c4c738e319a262f4002707d9c2e34",
+   "reviewerModel": "sonnet",
+   "agentId": "a563f26d3c389d4ae",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "eb27abd45d48b5f512d28773c35ed08d44d166c91f6bda1df0c6cfa78e278526",
+    "handback": "adfd4c08590ed0c2d921d87802a3ee3b75b181be2b6d10e003691cc738a82e6b",
+    "key": "cf2c0d398c5bb4674ccc8c7e895c41b9db51db034e90b73b9eaec39ed7957fca"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l4",
+   "contextId": "adfdde58a48035b8d",
+   "role": "ledger",
+   "candidateFingerprint": "01963e5ad207f773fcc80dfe6e775510874c4c738e319a262f4002707d9c2e34",
+   "reviewerModel": "sonnet",
+   "agentId": "adfdde58a48035b8d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "59d0802334768c13cdf683ba638e8725d5ed66c8246cd1e0f54dbaacb490aa75",
+    "handback": "e3bdd4effa51d167eacdf2c7a3fc8b6077ebcfb14d2523cb49921637bbd8d35d"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 536
+  },
+  {
+   "reviewId": "mc1-11b-c9",
+   "contextId": "a608578c04a9f3aaa",
+   "role": "confirmation",
+   "candidateFingerprint": "ba15d4f88411c5fc221a1a078f31ab3dab4e99a6a5846e70133af6f48de4ec73",
+   "reviewerModel": "opus",
+   "agentId": "a608578c04a9f3aaa",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "de8256a85af7ff878210762de94c53b2d2b74acf9f520c3132d465d739f4f35d",
+    "handback": "c089e1d0eca02559333ed8a735b95c504b89bbf4447f01ca47f79fbbbb5f2a39",
+    "key": "4e7d5c5123eafa20325cbe08e99ea6df093383ad7228dfd0b3aa84a40b1c5629"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-c10",
+   "contextId": "a0e847cef13e36b1c",
+   "role": "confirmation",
+   "candidateFingerprint": "ba15d4f88411c5fc221a1a078f31ab3dab4e99a6a5846e70133af6f48de4ec73",
+   "reviewerModel": "sonnet",
+   "agentId": "a0e847cef13e36b1c",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "2d2d4549ba98d1d10cc49a6e046e471f4a67a3dbf02e563478d7837c2dbe61e0",
+    "handback": "9339137b26c3315117868bbc790261bb20125bf3dcf421ac45d9522077adb0cf",
+    "key": "3b0128eee2765b4c1c4dfbc282358f93c036ec0051ee4620d82a92fa3a62f505"
+   }
+  },
+  {
+   "reviewId": "mc1-11b-l5",
+   "contextId": "a3662791765b34667",
+   "role": "ledger",
+   "candidateFingerprint": "ba15d4f88411c5fc221a1a078f31ab3dab4e99a6a5846e70133af6f48de4ec73",
+   "reviewerModel": "sonnet",
+   "agentId": "a3662791765b34667",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "1b1719446a3899436bb20099040f4834784294846553d6b426e6ce5231040a2a",
+    "handback": "14d3c4c89adc5298e2f8b7ff30b91f0f28e3cece133d586949c1574f291df36b"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 589,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "997f553554e51b56a14b51cca50d62ba8d3016f45f3b45a9c78eacaf4c4d6838",
- "independentRulingsSha256": "37094ea4d6a2a390c712d4826b7e83288714b28d736f6213078bda8aa029100e",
+ "adjudicationSha256": "4e00536fd9fd00bdfd8d38d6aaa8e26ee0287ab124ca2e4d017da2abe140e42a",
+ "independentRulingsSha256": "0340706275c31f790bc26cd77546a99b9f4186e0ab0c737522d69e50b1396bb1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
- "ownerLayerFlags": [
-  "mc1-11b-c1 F11: Sefaria's English on segment yoma-011b-l15 names Rava as the speaker of 'said to him', where the Hebrew אמר ליה names no speaker and Rava is the one being answered. Owner layer (the shown Gemara English); flagged for the owner, not changed here."
- ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
- "withdrawn": {
-  "date": "2026-12-17",
-  "reason": "Withdrawn so the shown Sefaria English can be corrected: Rava named as the speaker who answers Rava at l15. Five outside sources and two blind outside checkers confirmed the error (docs/reports/sefaria-english-outside-check-2026-12-17.md). The page is re-measured after the correction."
+ "notes": [
+  "Measured again on 2026-12-18 after an owner-approved correction of the shown Sefaria English (docs/reports/sefaria-english-outside-check-2026-12-17.md). The first round on the corrected page (mc1-11b-c7, mc1-11b-c8, ledger mc1-11b-l4) found one S2 in the ledger: the s03 misconception correction rested on line 37, outside the topic. The correction was rewritten from the topic's own lines. Two fresh blind reviews of the repaired page (mc1-11b-c9 opus, mc1-11b-c10 sonnet), a new ledger audit (mc1-11b-l5) and an independent sonnet adjudicator (mc1-11b-i6) ruled on it.",
+  "c9 F13 (logged S3): Sefaria's plain-text gloss supplies Rav Shmuel bar Yehuda as the speaker of אמר ליה where the Hebrew names no one. It goes to the Sefaria English candidate list for the outside-source procedure.",
+  "Independent ruling on the l5 ledger item s03 prerequisiteKnowledge[1]: a first blind run (mc1-11b-i7, agent a37913b89155f3582) ruled it REJECTED, but its hand-back did not name its review id, so a second blind run (mc1-11b-i8, agent a7371f6a322251ab9) ruled again, also REJECTED, and is the one kept. The lead had logged it S3; the lower ruling stands."
+ ],
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KRVACmjgvA2iBcEqjt7snsL",
+  "date": "2026-12-18",
+  "reason": "Six versions of 11b went to reviewers: four in the first measurement and two after the owner-approved Sefaria English correction (the corrected page, then the repaired page). The fifth version's only S2 came from the ledger, so the escalation route, which needs open S1 or S2 review findings, could not apply. The owner did not rule on this page by name; on 2026-12-17 the owner told Claude to stop pausing for decisions (this message and cmsg_01S9Qp6SdGLURg9CpaL7vX2KCoeKtMv4drnVFm9LTHeL1d) and later to override the rule that kept waiver pull requests for the owner. The final version has two clean reviews on two models and an independent ruling on every finding."
  }
 }

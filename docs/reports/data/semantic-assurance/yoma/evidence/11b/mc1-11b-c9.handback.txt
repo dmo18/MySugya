@@ -1,0 +1,21 @@
+I reviewed Yoma 11b as review mc1-11b-c9. The findings file is at /tmp/mc3/11b/c9/findings.json, and reviewer_selfcheck.py printed "OK: form checks pass". I read the Hebrew page and Rashi first and wrote my own reading of the page before opening the write-up. Then I checked every write-up field, all 39 Rashi lines, all 16 segments, every source link and every line range.
+
+Summary:
+1. Write-up S1 (2):
+   - sugyot[0].prerequisiteKnowledge[0] says Rav Yehuda held barns and storehouses "are liable" according to everyone. He held they are exempt (11a: סתמא דברי הכל פטור).
+   - sugyot[2].argumentFlow[2].speaker is "Baraita", but "ביתך למה לי כדרבא" is the Gemara speaking.
+2. Write-up S2 (5):
+   - sugyot[1].learning.coreMove credits "the Mishnah", but the agreement is in a baraita (דתניא).
+   - sugyot[1].learning.reasoningPattern.notes says Abaye gives "three cases", but he gives two (doubt).
+   - sugyot[2].finalRuling holds a made-up "halacha follows" line (P3).
+   - The sentence "a doubt is always treated stringently" is added in sugyot[2].learning.ahaMoment and again in sugyot[3].display.whats.
+3. Rashi English S1 (5):
+   - Rashi 1 and Rashi 12 have each other's English.
+   - Rashi 9 and Rashi 23 have each other's English.
+   - Rashi 34 says "implied as exempt" where the Hebrew חייב משמע means "implied as obligated".
+4. The Rashi links, the source links (only P2-level shared-line points at most) and the line ranges are clean.
+5. Gemara English shown, S3 (1, doubt): segment l15 names "Rav Shmuel bar Yehuda" as the speaker, but the Hebrew only says "he said to him" (א"ל).
+
+Not checked: the Hebrew letters against a printed Vilna scan, which is not in the packet.
+
+Review id: mc1-11b-c9. Findings: S1 = 7, S2 = 5, S3 = 1.

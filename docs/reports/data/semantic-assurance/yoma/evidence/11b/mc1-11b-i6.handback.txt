@@ -1,0 +1,15 @@
+I wrote the rulings to /tmp/adj3/11b/rulings.json. Reviewers: mc1-11b-c9 and mc1-11b-c10. Ledger rulings are under the top-level "ledgerRulings", keyed as in to-rule.json.
+
+I checked every finding against the clean packet. For each plant-matched finding I read the whole clean field, not just the quoted words. I also looked at the Hebrew on the cited lines. In 24 of the 25 plant-matched findings, the quoted error exists only in the planted text. The clean field is correct. The one exception is c9 F13, which is not plant-matched. I found no real error beside any plant.
+
+- c9 F1 to F12: PLANTED.
+- c9 F13: CONFIRMED at S3, as the reviewer filed it. Sefaria's plain-text gloss names Rav Shmuel bar Yehuda as the speaker of "אמר ליה", but the Hebrew names no one. The write-up says the speaker is unnamed. I did not add `ownerLayer`, because this is not an S1 or S2.
+- c10 F1 to F12: PLANTED.
+- c10 F13: REJECTED (S3). Rashi 39 is only the Rashi catchword "דכרכים". It is not a comment explaining next-amud Gemara, so P14 does not apply. Under P1 a catchword is not a finding. Linking it to the Gemara catchword row l42 is the natural placement.
+- Ledger "yoma-011b-s01|display.whats": CONFIRMED at S3. This is a P15 placement-only mention of the previous amud.
+- Ledger "yoma-011b-s02|prerequisiteKnowledge[0]": CONFIRMED at S3. The Hebrew never names the handbreadth unit. The unit is correct and appears in the shown English.
+
+No S1 or S2 CONFIRMED rulings.
+
+Adjudicator id: mc1-11b-i6
+Verdict counts: CONFIRMED 3 (c9 F13, plus the two ledger rulings), REJECTED 1 (c10 F13), PLANTED 24 (12 in c9, 12 in c10), SPILLOVER 0.

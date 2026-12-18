@@ -1,0 +1,11 @@
+Ledger audit mc1-11b-l4 for Yoma 11b, filled in place at /tmp/mc/11b/l4/ledger.json.
+1. Entries filled: 231 across 4 topics (yoma-011b-s01 to s04). The daf-level summary and glossary entries sit in topic 0. METADATA entries carry a specific note.
+2. Claims quoted: 536. Every quote was found on its cited line by the checker, and no quote was changed just to satisfy it.
+3. Defects recorded: S1=0, S2=1, S3=8. The S2 is in topic 3 (yoma-011b-s03), misconceptions[0].correction. It says the challenging baraita excludes synagogues and study halls, but that sits on line 37, outside the topic's range of lines 24 to 36. The S3s are:
+ - Six fields in topic 0 (display.shortSummary, display.whats, learning.coreTension, learning.takeaway.text, misconceptions[0].misconception, quizSeeds[0].question). They name mezuza as the subject, but lines 1 to 10 never mention it. Only background items may rest on 11a.
+ - prerequisiteKnowledge[0] in topic 1 (yoma-011b-s02). It names the handbreadth (tefach) as the unit, but the Hebrew gives bare numbers.
+ - prerequisiteKnowledge[1] in topic 2 (yoma-011b-s03). It says a mezuza is fixed on the doorpost, which is not stated in lines 24 to 36.
+ The S2 sets `found: true` for reference_outside_declared_line_range in topic 2's sweep. The S3 defects leave their sweep categories false.
+4. Other fields: dafEndState is COMPLETE for topics 0 to 2 and MID_SENTENCE for topic 3 (the third answer breaks off at the catchword והא). Topic 0 has a continuity declaration for 11a lines 46 to 51, which its four previous-amud background quotes use. The checker says nothing on a missing finalRuling, so I treated it as not authored.
+5. Checker result: FAIL, solely because of the 9 recorded defects. They need a repair or a lead ruling of S3 or NONE. No quote problems remain. I found no problem in the Sefaria English or the layout to report to the owner.
+mc1-11b-l4: entries=231 claims=536 defects S1=0 S2=1 S3=8

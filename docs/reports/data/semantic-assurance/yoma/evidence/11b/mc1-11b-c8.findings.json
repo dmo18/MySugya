@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-11b-c8",
+ "daf": "11b",
+ "pageReading": "Lines 1-9: end of baraita on mezuza, three yakhol/talmud lomar exclusions from 'bayit' (not for dwelling, not for honor, sacred). Line 9-10 tiyuvta. 10-15: Rav Shmuel bar Yehuda teaches six gates exempt, Rava: you began six and ended seven; reply: Median gate is tannaitic. 15-24: baraita on dome (R. Meir obligates, Rabbis exempt, agree if ten at foot), Abaye narrows to ten high, three at foot, under four wide, carve to complete: R. Meir holds carve, Rabbis not. 24-31: baraita synagogue, woman, partners obligated in mezuza; obvious? lest you say your house not hers/theirs; rejected by long-life verse; your house for Rava's way of entering. 31-36: parallel baraita on nega'im; 'his' teaches the one who will not lend vessels. 36-42: synagogue and nega'im challenged by baraita; answers: R. Meir/Rabbis, both Rabbis with/without residence, third answer both without residence, breaks off at catchword והא.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Mishnah/baraita/Gemara)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "יכול שאני מרבה אף הר הבית והלשכות"
+   },
+   "problem": "Step 3 is still the baraita (same 'yakhol ... talmud lomar' as steps 1 and 2); the Gemara speaks only at tiyuvta.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (Rashi reversed)",
+   "quote": "whoever desires life is implied to be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כל החפץ בחיים חייב משמע"
+   },
+   "problem": "Rashi says whoever desires life is implied obligated (חייב); the quiz in the same topic says obligated.",
+   "fix": "Rashi: whoever desires life is implied to be obligated."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מי שמייחד ביתו לו"
+   },
+   "problem": "finalRuling is filled with the topic's takeaway text, presented as a halachic ruling; the topic states no ruling in so many words.",
+   "fix": "null"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "פרט למשאיל כליו לאחרים"
+   },
+   "problem": "Sentence about a later general rule is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "with a Mishnah that excludes synagogues and study halls",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והתניא יכול יהיו"
+   },
+   "problem": "The challenge is a baraita (והתניא), not a Mishnah.",
+   "fix": "with a baraita that excludes synagogues and study halls"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversal obligated/exempt",
+   "quote": "the Sages obligated it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ר\"מ מחייב וחכמים פוטרין"
+   },
+   "problem": "In the baraita on a synagogue without a residence R. Meir obligates and the Sages exempt.",
+   "fix": "R. Meir obligates a synagogue without a residence and the Sages exempt it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye first states three cases all agree are nothing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואין ברגלה ג' ולאו כלום היא"
+   },
+   "problem": "Abaye states two cases (under three at the foot; three at the foot but not ten high), as the notes themselves list.",
+   "fix": "Abaye first states two cases"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi opposite",
+   "quote": "liable' - for there is no gate without a width of four handbreadths,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "וחכמים פוטרין"
+   },
+   "problem": "Hebrew says the Sages exempt (פוטרין); English says liable, with the reason (no gate without width four) contradicting it. Rashi 6 English ends 'and the Sages'.",
+   "fix": "exempt' - for there is no gate..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi opposite",
+   "quote": "that it is exempt; for even if all is closed from ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שחייבת שאפי' שהכל סתום"
+   },
+   "problem": "Hebrew says it is obligated (שחייבת).",
+   "fix": "that it is obligated; for even if..."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "room in it to carve and widen the hollow above",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     25
+    ],
+    "quote": "התחלה לומר חקוק והשלם"
+   },
+   "problem": "English of the two lines is exchanged: line 19 Hebrew is 'beginning to say carve and complete: alternatively there is', line 25 Hebrew is 'in it to carve and widen the hollow above'.",
+   "fix": "Swap the two English texts"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sefaria English wording beyond spot reading",
+  "S3 source-link shared-line placements not enumerated"
+ ]
+}
