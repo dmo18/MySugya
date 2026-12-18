@@ -1281,14 +1281,37 @@ try:
         del sys.modules["validate_enrichment_contracts"]
     import validate_enrichment_contracts as VEC
 
-    daf_28, sid_28 = "19b", "yoma-19b-s03"
-    doc28 = load_learning(daf_28)
-    sug28 = next(s for s in doc28["sugyot"] if s["id"] == sid_28)
-    ORIGINAL_INVALID_HINT = sug28["display"]["hint"]
-    fp28 = VEC.fingerprint_occurrence("hint_not_a_question", sid_28, "display.hint",
-                                      ORIGINAL_INVALID_HINT)
+    # The sugya is chosen from the live data, not hard-coded: certification
+    # repairs fix baselined hints one daf at a time (19b's was fixed in the
+    # 16a to 20b campaign), so a fixed pick goes stale. Take the first
+    # baseline occurrence whose sugya still carries that exact invalid hint.
     real_baseline = json.loads(
         (ROOT / "scripts/baselines/yoma_enrichment_contract_debt.json").read_text())
+    daf_28 = sid_28 = ORIGINAL_INVALID_HINT = fp28 = doc28 = sug28 = None
+    for occ in sorted(real_baseline["occurrences"].get("hint_not_a_question", []),
+                      key=lambda o: o["sugyaId"]):
+        cand_sid = occ["sugyaId"]
+        cand_daf = cand_sid.split("-")[1].lstrip("0")
+        try:
+            cand_doc = load_learning(cand_daf)
+        except Exception:
+            continue
+        cand = next((s for s in cand_doc["sugyot"] if s["id"] == cand_sid), None)
+        if cand is None:
+            continue
+        cand_hint = (cand.get("display") or {}).get("hint")
+        if not isinstance(cand_hint, str):
+            continue
+        cand_fp = VEC.fingerprint_occurrence("hint_not_a_question", cand_sid,
+                                             "display.hint", cand_hint)
+        if cand_fp == occ["fingerprint"]:
+            daf_28, sid_28, ORIGINAL_INVALID_HINT, fp28 = cand_daf, cand_sid, cand_hint, cand_fp
+            doc28, sug28 = cand_doc, cand
+            break
+    check("28 (setup). the live data still has a baselined-invalid display.hint to test with",
+          sid_28 is not None, "no remaining hint_not_a_question baseline occurrence")
+    if sid_28 is None:
+        raise SystemExit(1)
     real_fps_28 = {o["fingerprint"] for o in real_baseline["occurrences"].get("hint_not_a_question", [])
                   if o["sugyaId"] == sid_28}
     check("28. picked a REAL baselined-invalid value: its fingerprint matches the "

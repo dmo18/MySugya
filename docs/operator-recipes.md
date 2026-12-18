@@ -91,6 +91,17 @@ previous amud) test the previous amud, not this one: seed with
 which steps the rng seed until no plant touches those fields (a re-roll, as
 the standard allows; the key keeps the seed it used, so it recomputes).
 
+A repair can fix a value that a test fixture relied on being wrong. On
+19b the write-up PR failed CI because `test_worker_pipeline_integration.py`
+check 28 hard-coded `yoma-19b-s03` as a sugya whose `display.hint` still
+carried baselined debt. The fix is to choose such samples from the live
+data (the first baseline occurrence still present), never to keep a wrong
+value so a test passes. When a fixture names a daf you are about to
+repair, fix the fixture in its own tooling PR first.
+
+When two sessions land PRs on the same main, take turns by message: a
+measured page's write-up and record PRs count as one turn.
+
 ## Landing a PR while other sessions are landing theirs
 
 Main requires the `build` check and an up-to-date branch, and every PR
