@@ -1,0 +1,130 @@
+{
+  "reviewId": "mc1-13a-c3",
+  "daf": "13a",
+  "pageReading": "Lines 1-2: (continuing Rabba bar bar Chana citing R. Yochanan from the foot of 12b) the halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid. Lines 2-4: Rav Yehuda citing Rav: halacha like R. Yosei, and R. Yosei concedes that if the first dies the second returns to his service. Lines 4-5: Gemara: obvious! Lest you say he is a tzarah in lifetime, it teaches us. Lines 5-8: the Mishnah's R. Yehuda: they prepare another wife too; Gemara: do not the Rabbanan also worry about 'lest'? Answer: impurity is common, death is not. Lines 8-12: Mishnah: they said to him, if so there is no end; Gemara: they spoke well; R. Yehuda: we worry for one death, not two; Rabbanan: if there is worry, even for two. Lines 12-15: Gemara: let the Rabbanan say so for themselves (Rashi: impurity of two); answer: the Kohen Gadol is diligent; if so why prepare another priest? Making a rival makes him more diligent. Lines 15-32: Is preparation enough? 'his house' (Lev 16): betroth, marry (then two houses), divorce (difficulty returns); conditional get: that you die (perhaps she does not, two houses); that you not die (perhaps she does not, her counterpart dies, no house); that one of you dies (perhaps neither, two houses); and furthermore Rava: wine all my life and yours is not keritut, so-and-so's life is keritut; that your counterpart not die: perhaps she dies mid-service and it is revealed retroactively (cut off, continues 13b). Rashi 8-15: the sugya's answers cannot stand; it teaches 'if you say so, one can answer thus'. Rashi 22-25: so-and-so's life case: she may remarry after so-and-so's death, it is a get from today, no adultery liability, it is only like a concern lest she drink wine.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.oneLine"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid / invalid)",
+      "quote": "service done by the second priest in violation is invalid",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "שאם עבר ועבד עבודתו כשרה"},
+      "problem": "The Gemara says the second priest's service, if he transgressed and served, is valid (kesheira). The oneLine says invalid, contradicting the page and the topic's own whats and misconception.",
+      "fix": "Two rulings follow R. Yosei: if the second priest transgressed and served, his service is valid, and Rav adds that if the first dies the second returns to his service."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav",
+      "hebrew": {"src": "g", "lines": [4, 5], "quote": "פשיטא מהו דתימא הויא ליה צרה מחיים"},
+      "problem": "Step 3 is the anonymous Gemara's answer to its own 'pshita' (mahu deteima ... kamashma lan), explaining Rav's statement. It is not said by Rabba bar bar Chana or Rav Yehuda citing Rav.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S2",
+      "doubt": true,
+      "rule": "S2 wrong layer credited",
+      "quote": "Gemara",
+      "hebrew": {"src": "g", "lines": [2, 3], "quote": "אמר רב יהודה אמר רב הלכה כר' יוסי"},
+      "problem": "Step 1 holds two reported amoraic rulings (the first begun by Rabba bar bar Chana citing R. Yochanan at the foot of 12b, the second by Rav Yehuda citing Rav), but its speaker is given as the anonymous Gemara.",
+      "fix": "Rabba bar bar Chana citing R. Yochanan (opened at the foot of 12b); Rav Yehuda citing Rav"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[0].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Mishnah vs baraita)",
+      "quote": "The Gemara quotes the baraita",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "ר' יהודה אומר אף אשה אחרת מתקינין לו"},
+      "problem": "R. Yehuda's statement is quoted from the Mishnah (the step's own speaker, the summary and the Mishnah's 'amru lo' that follows all say so), not from a baraita.",
+      "fix": "The Gemara quotes the Mishnah: R. Yehuda says they even prepare another wife for him [lest his wife die]."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [7, 8], "quote": "טומאה שכיחא מיתה לא שכיחא"},
+      "problem": "Nothing on the page states or derives a general rule that doubts are treated stringently; the page itself limits concern (death is not common, not two deaths). The sentence is added and even runs against the takeaway's own content.",
+      "fix": "Delete the last sentence."
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.oneLine", "sugyot[2].display.whats", "sugyot[2].display.hint", "sugyot[2].learning.coreTension", "sugyot[2].learning.memoryAnchor", "sugyot[2].argumentFlow[0].text", "sugyot[2].argumentFlow[1].text", "sugyot[2].argumentFlow[3].text", "sugyot[2].misconceptions[1].correction", "sugyot[2].visualizableElements[1].item", "sugyot[2].quizSeeds[0].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "three houses",
+      "hebrew": {"src": "g", "lines": [18, 20], "quote": "הוה ליה שני בתים ורחמנא אמר וכפר בעדו ובעד ביתו ולא בעד שני בתים"},
+      "problem": "The Gemara's objection throughout is 'two houses' (shnei batim), as the summary correctly says. The topic says 'three houses' everywhere (and 'three outcomes' in visualizableElements[1], where there are two).",
+      "fix": "Replace 'three houses' with 'two houses' in every listed field, and 'The three outcomes' with 'The two outcomes' in visualizableElements[1]."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [31, 32], "quote": "ודילמא מייתא חברתה בפלגא דעבודה ואיגלי מלתא למפרע"},
+      "problem": "The topic is unresolved and cut off at the foot of the amud (its own takeaway is open_question); no ruling is stated on these lines. finalRuling must be empty.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en", "rashi[25].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line",
+      "quote": "woman here, since it is only like a concern lest she drink",
+      "hebrew": {"src": "r", "lines": [5], "quote": "מתה בו ביום נמצא גט למפרע"},
+      "problem": "The English of Rashi 5 and Rashi 25 are exchanged. Rashi 5 says 'she dies on that day, the get is found retroactively', but its English speaks of a concern lest she drink; Rashi 25 (איש שאינו אלא כחשש שמא תשתה) is given the English of line 5.",
+      "fix": "rashi[5].en: 'she dies on that day, the get is found to be valid retroactively, and there is'; rashi[25].en: 'woman, since it is only like a concern lest she drink'."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[10].en", "rashi[23].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line",
+      "quote": "so-and-so's death, and also from today it is a get,",
+      "hebrew": {"src": "r", "lines": [10], "quote": "להן תשובות רבות ואינו אלא"},
+      "problem": "The English of Rashi 10 and Rashi 23 are exchanged. Rashi 10 says 'many rebuttals to them, and it is only that'; Rashi 23 (מיתת פלוני וגם מהיום הוא גט) says 'so-and-so's death, and also from today it is a get'.",
+      "fix": "rashi[10].en: 'many rebuttals to them, and it is only that'; rashi[23].en: 'so-and-so's death, and also from today it is a get,'."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en", "rashi[24].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line",
+      "quote": "so that if she acted corruptly there is no liability [as] a married",
+      "hebrew": {"src": "r", "lines": [11], "quote": "מלמדין אותנו ואם תאמר כן יש"},
+      "problem": "The English of Rashi 11 and Rashi 24 are exchanged. Rashi 11 says 'they teach us: if you say so, there is'; Rashi 24 (שאם קלקלה אין כאן חיוב אשת) says 'so that if she acted corruptly there is no liability [as] a married'.",
+      "fix": "rashi[11].en: 'they teach us: and if you say so, there is'; rashi[24].en: 'so that if she acted corruptly there is no liability [as] a married'."
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en"],
+      "severity": "S3",
+      "rule": "S3 wording",
+      "quote": "Since it says",
+      "problem": "דאמרי is 'since they (the Rabbanan) say', not an impersonal 'it says'.",
+      "fix": "Since they say: if there is reason to be concerned, ..."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 29, "segmentsChecked": 13},
+  "notChecked": ["conceptRefs lists (Sefaria refs) were not checked for completeness against segments; they are not a learner-facing claim."]
+}

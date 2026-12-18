@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-13a-c6",
+ "daf": "13a",
+ "pageReading": "Lines 1-5: halacha like R. Yosei; if second priest served his service is valid (1-2); Rav Yehuda in Rav's name: if the first dies the second returns (2-3); Gemara: obvious? mahu deteima, hoveya leih tzarah (4-5). 5-15: Mishnah R. Yehuda also prepares another wife; Rabbanan, impurity common, death not (5-8); Sages: no end; Gemara: well said, R. Yehuda concerns for death of one not two, Rabbanan: even two (8-12); let Rabbanan say so themselves, KG is diligent, why prepare another priest, a rival makes him more diligent (12-15). 15-32: is designation enough, beito, betroth, marry, two houses, divorce, difficulty returns (15-21); conditions: you die (22-23), you not die (23-25), one of you dies (25-27), Rava on severance (27-29), counterpart not die, cut off at le-mafrea (30-32, continues 13b).",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[0].label",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rav Yehuda concedes that if the second priest transgressed and served",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הלכה כר' יוסי ומודה ר' יוסי שאם עבר"
+   },
+   "problem": "The Hebrew says the halacha follows Rabbi Yosei, and Rabbi Yosei concedes. The topic names Rav Yehuda in his place throughout, and Rav Yehuda is only the reporter of Rav.",
+   "fix": "Halacha follows R. Yosei, and R. Yosei concedes that if the second priest transgressed and served, his service is valid.",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei then reports in Rav's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The Hebrew has Rav Yehuda reporting in Rav's name, not R. Yosei.",
+   "fix": "Rav Yehuda then reports in Rav's name.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei citing Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The speaker who cites Rav is Rav Yehuda; R. Yosei is the sage whose view is ruled like.",
+   "fix": "Unnamed on this amud (the first ruling); Rav Yehuda citing Rav",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda citing Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "פשיטא מהו דתימא"
+   },
+   "problem": "Step 3 is the Gemara's answer 'mahu deteima... kamashma lan', not a statement of Rav Yehuda or of an unnamed first ruling; the speaker copies step 1.",
+   "fix": "Gemara",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda holds that once the first Kohen Gadol returns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הלכה כר' יוסי ומודה ר' יוסי"
+   },
+   "problem": "The view that the second priest is fit neither as High Priest nor as common priest is R. Yosei's (the Gemara rules like him), not Rav Yehuda's.",
+   "fix": "R. Yosei holds that once the first Kohen Gadol returns...",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for the death of three we are not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למיתה דתרתי לא חיישינן"
+   },
+   "problem": "The Hebrew says death of two (דתרתי, דתרין); the topic says three throughout (oneLine, whats, coreMove, step 3 and 4, misconceptions, visualizable item, quiz answers), and Rashi 2 says two.",
+   "fix": "for the death of two we are not concerned; even for the death of two; impurity of two",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[2].item",
+    "sugyot[1].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one death or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "למיתה דתרתי לא חיישינן"
+   },
+   "problem": "Same number error (three for two) in the remaining fields: label 'one death or three', oneLine 'against three', coreMove and misconception 'not of three', 'impurity of three'.",
+   "fix": "two in each place",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "אמרי לך רבנן טומאה שכיחא"
+   },
+   "problem": "finalRuling is filled in on a topic whose own takeaway says the page states no ruling between the sides; no ruling is stated in the lines.",
+   "fix": "Empty string",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah says 'his house', not two houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ורחמנא אמר וכפר בעדו ובעד"
+   },
+   "problem": "It is the Torah (רחמנא, the verse) that says 'his house', not the Mishnah.",
+   "fix": "the Torah says 'his house', not two houses",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הא קיימא הא ודילמא מייתא חברתה"
+   },
+   "problem": "No Rambam or later ruling appears on the page; an outside claim presented as part of the topic.",
+   "fix": "Delete the sentence.",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 reversed term",
+   "quote": "The keritut requirement for a invalid get",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אין זה כריתות"
+   },
+   "problem": "Keritut is required for a valid get; an invalid get is the opposite. The page says a get with a permanent connection is not severance and so does not divorce.",
+   "fix": "The keritut requirement for a valid get",
+   "doubt": true,
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi opposite",
+   "quote": "the get is found to be invalid retroactively",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נמצא גט למפרע"
+   },
+   "problem": "Rashi says the get is found to be a get retroactively (so only one house), not invalid; the same topic's writeup says it is a get retroactively.",
+   "fix": "the get is found to be a get retroactively",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "on her being alive - was it a get at all? 'this is not a severance' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "להשיב כן ואינו משיב כל תשובות"
+   },
+   "problem": "The English of Rashi 12 and Rashi 19 are exchanged: Rashi 12 says 'to answer so, and it does not answer all rebuttals'; Rashi 19 says 'in her life - was it a get? this is not severance'.",
+   "fix": "Rashi 12: a way to answer thus, and it does not answer all the rebuttals; Rashi 19: on her being alive - was it a get at all? 'this is not a severance' -",
+   "id": "F13"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged",
+   "quote": "This ('if') is the catchword anticipating 13b's opening comment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "על מכונה ודילמא לא מייתה"
+   },
+   "problem": "English of Rashi 15 and Rashi 29 are exchanged: Rashi 15 means 'in its place; and perhaps she does not die', Rashi 29 is the catchword 'if'.",
+   "fix": "Rashi 15: in its place. 'and perhaps she does not die' - and there is not; Rashi 29: 'If' - catchword",
+   "id": "F14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether Sefaria English matches other editions; Tosafot not in packet"
+ ]
+}

@@ -1,0 +1,12 @@
+I wrote /tmp/adj3/13a/rulings.json. It has rulings for both reviews and one ledger ruling under the key `ledgerRulings`.
+
+I checked every finding against the clean packet text, not just the quoted words. In every `plantMatch` finding (mc1-13a-c5 F1-F11, mc1-13a-c6 F1-F14) the clean text is correct and the Hebrew supports it, so I ruled PLANTED. For example, the clean write-up says "two houses", "valid get" and "R. Yosei", and the clean Rashi English lines match their Hebrew. No other error sits in any of those fields.
+
+Findings that are not planted catches:
+- **mc1-13a-c5 F12 (Rashi 1, "Since it says"):** CONFIRMED S3. כיון דאמרי is plural, so this is a wording point only.
+- **mc1-13a-c5 F13 (Rashi 29 link to l32):** REJECTED. l32 לְמַפְרֵעַ is real Gemara text (Yoma.13a.13), and it is the last Gemara line before the catchword. Linking Rashi "אם" there is the placement P14 describes.
+- **Ledger defect (`yoma-13a-s02|prerequisiteKnowledge[0]`):** CONFIRMED S3. The verse "וכפר בעדו ובעד ביתו" is first quoted on lines 15-20, in the next topic, outside s02's range of 5-15. It is still shown on this same amud, so I kept it at S3.
+
+I did not use `ownerLayer` on any ruling.
+
+Adjudicator id: mc1-13a-i6. Rulings by verdict: PLANTED 23, CONFIRMED 2 (c5 F12 and the ledger defect), REJECTED 1, SPILLOVER 0.
