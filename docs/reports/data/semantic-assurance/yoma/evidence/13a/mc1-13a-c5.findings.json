@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-13a-c5",
+ "daf": "13a",
+ "pageReading": "Lines 1-2: the halacha follows R. Yosei (continuing R. Yochanan's ruling begun at the foot of 12b), and R. Yosei concedes that if the second priest transgressed and served, his service is valid. Lines 2-4: Rav Yehuda in Rav's name: halacha like R. Yosei, and R. Yosei concedes that if the first dies, the second returns to his service. Lines 4-5: pshita; mahu deteima he would be a tzarah mechayim, kamashma lan. Lines 5-8: Mishnah quoted: R. Yehuda says they even prepare another wife; Gemara: the Rabbanan are concerned for 'lest' (impurity), why not death? Answer: impurity common, death not. Lines 8-12: Mishnah: amru lo, if so there is no end; Gemara: they spoke well; R. Yehuda: concern for one death, not two; Rabbanan: if concern, even for two. Lines 12-15: let the Rabbanan say so for themselves (Rashi: concern for impurity of two, no end); answer: KG is zariz (Rashi: guards from impurity; death not in our hands); if zariz why a replacement? making a rival makes him more zealous. Lines 15-32: is preparation enough? 'beito' - betroths; not married yet - marries; then two houses, verse excludes two houses - divorces; difficulty returns - divorce on condition: (1) that you die (Rashi: on YK; get retroactively valid) - perhaps she does not die, two houses (l22-23); (2) that you not die - perhaps she lives, get valid, the other dies, no house (l23-25); (3) that one of you dies - perhaps neither, two houses (l25-27); furthermore is such a get valid? Rava: not drinking wine all the days of my life and yours is not keritut, of so-and-so is keritut (l27-29); (4) that your counterpart not die - perhaps she dies mid-service and it becomes clear retroactively... cut off; l32 'lemafrea' is the catchword. Rashi 8-15: the answers of this sugya cannot stand; it teaches 'if you say, one can answer thus'.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ולא בעד שני בתים"
+   },
+   "problem": "The Gemara's objection is that marrying the second woman gives him two houses (shnei batim), and the verse excludes two houses. Throughout this topic the write-up says three houses.",
+   "fix": "two houses (and in visualizableElements[1]: 'The two outcomes the Gemara objects to: two houses ('not for two houses') vs. left without a house')",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ודילמא מייתא חברתה בפלגא דעבודה"
+   },
+   "problem": "The topic is unresolved and cut off at the foot of the amud (takeaway open_question); no ruling is stated on these lines, and the field presents the open discussion as a halachic conclusion.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "The keritut requirement for a invalid get",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כריתות בעינן"
+   },
+   "problem": "Severance is what a valid get requires (Rashi: we require severance; Rava: without it the get is not severance). 'invalid' reverses it.",
+   "fix": "The keritut requirement for a valid get",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ומודה ר' יוסי שאם מת"
+   },
+   "problem": "The page says nothing about later generations' practice; the added sentence is not on the amud.",
+   "fix": "Delete the sentence.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's Sages say it to R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמרו לו"
+   },
+   "problem": "'Amru lo: im ken ein ladavar sof' is the Mishnah's Sages (as the rest of the topic and the shown English say: 'It was taught in the mishna'), not a baraita.",
+   "fix": "The Mishnah's Sages say it to R. Yehuda",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to Gemara)",
+   "quote": "The Gemara states, let them also be concerned for the impurity of two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "חיישינן נמי לטומאה דתרי"
+   },
+   "problem": "The Gemara only says 'let them say it for themselves'; that they should be concerned for the impurity of two and there would be no end is Rashi's explanation, as step-04 itself marks it.",
+   "fix": "Rashi explains: let them also be concerned for the impurity of two, and there would be no end.",
+   "id": "F6"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "the get is found to be invalid retroactively",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "נמצא גט למפרע"
+   },
+   "problem": "Rashi says that if she dies that day the document turns out to be a get retroactively (so only one house remains). 'invalid' reverses it and contradicts the next line ('there is only one house').",
+   "fix": "the get is found to be a get retroactively",
+   "id": "F7"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (P7)",
+   "quote": "this is a severance. And she may remarry after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אין זה כריתות"
+   },
+   "problem": "Line 19 reads 'bechayeha mi hava get: ein zeh keritut' (on her life - is it a get? 'this is not severance'); the English shown belongs to line 22 and says the opposite.",
+   "fix": "on her life - is it a get? 'This is not severance.'",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (P7)",
+   "quote": "on her being alive - was it a get at all? 'this is not a severance' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הרי זה כריתות. ותינשא לאחר"
+   },
+   "problem": "Line 22 reads 'harei zeh keritut. vetinasei le-acher' (this is severance, and she may marry another after); its English was exchanged with line 19 and says 'not a severance'.",
+   "fix": "this is severance. And she may remarry after",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (P7)",
+   "quote": "This ('if') is the catchword anticipating 13b's opening comment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שאם קלקלה אין כאן חיוב אשת"
+   },
+   "problem": "Line 24 is content (so that if she acted corruptly there is no liability of a married woman); its English is the catchword note that belongs to line 29.",
+   "fix": "so that if she acted corruptly there is no liability [as] a married",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi English not of its line",
+   "quote": "so that if she acted corruptly there is no liability [as] a married",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שאם קלקלה אין כאן חיוב אשת"
+   },
+   "problem": "Line 29 is only the catchword 'אם'; it shows the English of line 24 (exchanged).",
+   "fix": "'If' - catchword; the comment continues on 13b.",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Since it says:",
+   "problem": "כיון דאמרי is plural: since they (the Rabbanan) say. 'it says' blurs who says it.",
+   "fix": "Since they [the Rabbanan] say:",
+   "id": "F12"
+  },
+  {
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[29].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 / P1 catchword placement",
+   "doubt": true,
+   "problem": "The Rashi catchword 'אם' begins 13b's comment 'אם מתה חבירתה', which explains words on 13a l30-31 ('ואי מיתה הא הא קיימא הא'). It is linked to the Gemara catchword row l32 rather than to l29b, the last Gemara segment before the catchword, as P14 describes. Flagged with doubt because a bare catchword entry may follow its own convention.",
+   "fix": "Link to yoma-013a-l29b (or keep, if the catchword convention is ruled to apply).",
+   "id": "F13"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 327,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The verse number Leviticus 16:6 in sugyot[1].prerequisiteKnowledge[0] versus 16:11 in the shown English: the phrase appears in several verses of Leviticus 16 and I cannot confirm from the page which one the Mishnah cites.",
+  "conceptRefs completeness was not judged.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

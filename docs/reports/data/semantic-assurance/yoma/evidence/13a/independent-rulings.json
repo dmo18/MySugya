@@ -263,6 +263,327 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-13a-i5",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ab3c4f0951e47395e",
+   "rulings": {
+    "mc1-13a-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean oneLine reads 'service done by the second priest in violation is valid', matching 'עבר ועבד עבודתו כשרה'; the finding describes only the planted change."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2] speaker is 'Gemara', right for 'פשיטא! מהו דתימא'; the quoted speaker text is the clean step 1 speaker, not step 3, so only the plant is described."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[0].speaker already names Rabba bar bar Chana and Rav Yehuda citing Rav ('אמר רב יהודה אמר רב'); 'Gemara' exists only in the planted copy."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].argumentFlow[0].text says 'The Gemara quotes the Mishnah', matching 'רבי יהודה אומר: אף אשה אחרת מתקינין לו'; baraita is a planted change."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].learning.takeaway.text has no 'doubt is always treated stringently' sentence; it ends 'The page states no ruling between them', fitting 'טומאה שכיחא, מיתה לא שכיחא'."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] says 'two houses' in every cited field and 'The two outcomes', matching 'הָוֵה לֵיהּ שְׁנֵי בָתִּים'; 'three houses' is only in the planted copy."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, right for a topic cut off at 'ואיגלי מלתא' with an open_question takeaway; the filled text is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en is 'she dies on that day, the get is found to be valid retroactively' for 'מתה בו ביום נמצא גט למפרע' and rashi[25].en matches 'איש שאינו אלא כחשש שמא תשתה'; the swap is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[10].en is 'many rebuttals to them, and it is only that' for 'להן תשובות רבות ואינו אלא' and rashi[23].en has 'so-and-so's death'; the swap is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en is 'they teach us: and if you say so, there is' for 'מלמדין אותנו ואם תאמר כן יש' and rashi[24].en matches 'שאם קלקלה אין כאן חיוב אשת'; the swap is planted."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rashi 1 'כיון דאמרי אי איכא למיחש' is English 'Since it says'; the subject of 'דאמרי' (they say, the Rabbanan) is dropped. Wording only, the sense of the comment is kept, so S3."
+     }
+    },
+    "mc1-13a-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean title, oneLine, whats, takeaway, argumentFlow[0].text and finalRuling all say R. Yosei, matching 'הלכה כר' יוסי'; Rav Yehuda as the one followed is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean oneLine, takeaway and finalRuling say 'Two rulings follow R. Yosei' per 'הלכה כר' יוסי'; the Rav Yehuda wording is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker, misconceptions[0].correction, quizSeeds[1].answer and step text say 'R. Yosei concedes' per 'ומודה ר' יוסי'; 'Rav Yehuda concedes' is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats and argumentFlow[0].speaker name Rav Yehuda citing Rav ('אמר רב יהודה אמר רב'); naming R. Yosei as reporter is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[0] says 'R. Yosei holds', matching 12b 'ר' יוסי אומר ראשון חוזר לעבודתו'; 'Rav Yehuda holds' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[1].speaker is 'Gemara, for the Rabbanan', matching 'אמרי לך רבנן טומאה שכיחא'; R. Yehuda as speaker is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].display.oneLine says 'weighs one death against two', per 'למיתה דחדא חיישינן, למיתה דתרתי'; 'three' is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1] whats, coreMove, step 3, misconception and quiz answers say 'death of two', per 'דתרתי לא חיישינן'; 'three' is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats, argumentFlow[3].text and misconceptions[2].correction say 'impurity of two', per Rashi 'לטומאה דתרי'; 'three' is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[2].item says 'even for two', per 'אפילו למיתה דתרין חיישינן'; 'three' is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, right for an undecided dispute ('אין לדבר סוף'); the filled ruling is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].argumentFlow[0].text says the Torah says 'his house', per '״ביתו״ אמר רחמנא'; 'the Mishnah says' is planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].learning.takeaway.text ends with Rashi's 'if you say so, one can answer thus' and has no general-rule-of-doubt sentence; the added sentence is planted."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en says 'the get is found to be valid retroactively', matching 'נמצא גט למפרע'; 'invalid' is planted."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[7].en 'she [herself], and her counterpart dies' fits 'היא ומתה חבירתה נשארה לו זאת' and rashi[14].en 'by answering in another way' fits 'לתרץ בענין אחר'; the swap is planted."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[12].en 'a way to answer thus' fits 'להשיב כן ואינו משיב' and rashi[21].en 'require severance' fits 'כריתות בעינן: כל ימי חיי פלוני'; the swap is planted."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].prerequisiteKnowledge[1] reads 'The keritut requirement for a valid get'; 'a invalid get' exists only in the planted copy."
+     }
+    },
+    "mc1-13a-l2": {
+     "yoma-13a-s01|dafLevel.summary": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The summary says 'the first was begun at the foot of 12b'; line 1 'הלכה כר' יוסי ומודה' names no speaker, so the claim rests on 12b lines 41-42 and P9 allows the previous amud only in a background-only prerequisiteKnowledge item."
+     },
+     "yoma-13a-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "whats says the amud 'opens in the middle of a ruling begun at the foot of 12b'; nothing in 'הלכה כר' יוסי ומודה ר' יוסי שאם עבר' shows that, so the claim rests on another amud outside background, an S2 under P9 and the standard."
+     },
+     "yoma-13a-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The background item says the Kohen Gadol needs a wife ('his house'), but lines 5-15 do not state it; '״ביתו״ אמר רחמנא' is on line 16 in the next topic. A same-amud pointer that misleads no one, so S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-13a-i6",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ad36ac85479dbba9b",
+   "rulings": {
+    "mc1-13a-c5": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s03 says two houses, matching the Hebrew 'ולא בעד שני בתים'; only the plant says three."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s03 finalRuling is empty, as P3 needs for the cut-off 'ודילמא מייתא חברתה בפלגא דעבודה'."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean prerequisiteKnowledge[1] reads 'for a valid get', matching 'כריתות בעינן'."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 ahaMoment has no later-generations sentence; it stays on the page ('ומודה ר' יוסי שאם מת')."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s02 quizSeeds[1].answer says 'The Mishnah's Sages say it', matching 'אמרו לו'."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s02 misconceptions[2].correction says 'Rashi explains', matching Rashi 'חיישינן נמי לטומאה דתרי'."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 5 en says 'valid retroactively', matching 'נמצא גט למפרע'."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 19 en is 'was it a get at all? this is not a severance', matching 'אין זה כריתות'."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 22 en is 'this is a severance. And she may remarry after', matching 'הרי זה כריתות. ותינשא לאחר'."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 24 en is 'so that if she acted corruptly there is no liability', matching 'שאם קלקלה אין כאן חיוב אשת'."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 29 en is the catchword note for 'אם', correct under P1."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Rashi 'כיון דאמרי' is plural (they say); 'Since it says:' blurs the speaker slightly but the sense is kept, so wording only (S3)."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "P14: l32 'לְמַפְרֵעַ' is real Gemara text (Yoma.13a.13), the last Gemara line before the catchword, so Rashi 'אם' linked to l32 is the P14 placement, not a finding."
+     }
+    },
+    "mc1-13a-c6": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 names R. Yosei as the sage the halacha follows: 'הלכה כר' יוסי ומודה ר' יוסי'."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 whats says 'Rav Yehuda then reports in Rav's name', matching 'אמר רב יהודה אמר רב'."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 step-01 speaker is 'Rav Yehuda citing Rav', matching 'אמר רב יהודה אמר רב'."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 step-03 speaker is 'Gemara', matching the answer 'מהו דתימא ... קא משמע לן'."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s01 prerequisiteKnowledge[0] says 'R. Yosei holds', matching 'הלכה כר' יוסי'."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s02 says death of two throughout, matching 'למיתה דתרתי לא חיישינן'."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean s02 oneLine, coreMove and corrections say two, matching 'למיתה דתרתי'."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s02 finalRuling is empty; the page 'אמרי לך רבנן טומאה שכיחא' states no ruling."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s03 step-00 says 'the verse says his house', matching 'ורחמנא אמר וכפר בעדו ובעד'."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean s03 takeaway has no Rambam sentence; it ends at the cut-off 'ודילמא מייתא חברתה'."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "PLANTED: the clean text does not have this error; clean prerequisiteKnowledge[1] says 'for a valid get', matching 'אין זה כריתות' and 'כריתות בעינן'."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 5 en says 'valid retroactively', matching 'נמצא גט למפרע'."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 12 and 19 en each match their Hebrew ('להשיב כן ואינו משיב כל תשובות'; 'אין זה כריתות')."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "PLANTED: the clean text does not have this error; clean Rashi 15 en matches 'על מכונה ודילמא לא מייתה' and Rashi 29 is the catchword note."
+     }
+    },
+    "mc1-13a-l3": {
+     "yoma-13a-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The verse 'וכפר בעדו ובעד ביתו' is first quoted on l15-20 (topic s03), not l5-15, so the item rests slightly outside the range; the same amud shows it, so S3."
+     }
+    }
+   }
   }
  ]
 }

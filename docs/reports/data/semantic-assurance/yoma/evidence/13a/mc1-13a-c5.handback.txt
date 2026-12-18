@@ -1,0 +1,22 @@
+I reviewed Yoma 13a blind, using only the packet, the brief and the standard. I read the Hebrew and Rashi before any English. The findings file is /tmp/mc3/13a/c5/findings.json, and `reviewer_selfcheck.py` reports "OK: form checks pass".
+
+1. **Write-up, S1 wrong number (F1).** The third topic (sugyot[2]) says "three houses" in 11 fields. The Gemara says "two houses" (שני בתים, line 20).
+2. **Write-up, other S1 and S2 errors:**
+   - **F2 (S2, P3):** sugyot[2].finalRuling has a bottom line ("The halacha follows this conclusion") on a discussion that is unresolved and cut off at the foot of the amud.
+   - **F3 (S1):** sugyot[2].prerequisiteKnowledge[1] says keritut is required for an "invalid" get. It should say "valid".
+   - **F4 (S2):** sugyot[0].learning.ahaMoment adds "accepted practice in later generations". The page says nothing about that.
+   - **F5 (S2, wrong layer):** sugyot[1].quizSeeds[1].answer credits "the baraita's Sages". The words are the Mishnah's Sages (אמרו לו).
+   - **F6 (S2, wrong layer):** sugyot[1].misconceptions[2].correction credits Rashi's explanation (impurity of two) to "The Gemara states".
+3. **Rashi English (rashiEn):**
+   - **F7 (S1):** rashi[5] translates נמצא גט למפרע as "found to be invalid retroactively". It means the get turns out to be valid retroactively.
+   - **F8, F9 (S1):** the English of rashi[19] and rashi[22] is swapped, so "not severance" and "severance" sit on the wrong lines.
+   - **F10 (S1), F11 (S2):** the English of rashi[24] and rashi[29] is swapped. Line 24 shows the catchword note, and the catchword line 29 shows line 24's content.
+4. **S3 items:**
+   - **F12:** rashi[1] translates כיון דאמרי as "Since it says". The Hebrew is plural: "since they [the Rabbanan] say".
+   - **F13 (rashiLink, doubtful):** the Rashi catchword אם (rashi[29]) is linked to the Gemara catchword row l32. P14 may call for l29b instead.
+5. **Clean and not checked:** I found no problems in the line ranges, the source links, the speakers, the summary, the glossary, or the shown Gemara English. Not checked:
+   - the verse number Leviticus 16:6 against 16:11 (the phrase appears in several verses of that chapter);
+   - whether the conceptRefs lists are complete;
+   - the Hebrew letters against a printed Vilna.
+
+Review id mc1-13a-c5: S1 6, S2 5, S3 2 (13 findings in total).

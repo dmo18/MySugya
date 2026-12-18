@@ -1,0 +1,14 @@
+The ledger for Yoma 13a is filled and written to /tmp/mc3/13a/l3/ledger.json. I could not run a checker, because none was in the folder. In its place I ran my own script, which confirmed that every quote is an exact substring of the line or Rashi entry it cites.
+
+- **Entries filled:** 204 across the three topics (s01, s02, s03), 659 claims quoted. METADATA entries carry a specific note and no quote.
+- **Page-level fields:** the glossary entries and the page summary may use any line of the page, so they quote lines from other topics. Every other claim stays inside its own topic's line range.
+- **Rashi:** quoted only under the topic lines it is shown beneath.
+- **Previous amud:** the two s01 `prerequisiteKnowledge` items quote 12b (lines 34, 35, 40, 41, 42) with `src: "p"` and `previousAmudContext: true`.
+- **Defects:** one, an S3 on yoma-13a-s02 `prerequisiteKnowledge[0]`. It cites the verse "for himself and for his house" (Lev 16:6) and the Yom Kippur purpose of the wife. Neither appears in lines 5-15, since the verse is first quoted on lines 19-20 in the next topic. I quoted only line 6, "אף אשה אחרת מתקינין לו". It needs a lead ruling of S3 or NONE, or a repair.
+- **Not recorded as defects:** I found no S1 or S2. I checked every `sourceRef` line and note against the printed lines and found them sound (P2-type neighbouring-segment cases at most). Two other points I judged not worth a defect:
+  - Rashi 4, "perhaps she will die", is written in the write-up as "the first will die", which is a reasonable reading.
+  - The s03 end-of-amud wording "retroactively" uses the catchword on line 32, which is printed on this page, so I counted it as supported.
+- **Sweep and end state:** all 16 stale-content categories are `found: false` for all three topics, each with a note naming what I read. `dafEndState` is COMPLETE for s01 and s02 and MID_SENTENCE for s03. The fourth objection breaks off after "ואיגלי מלתא", and line 32 "למפרע" is only the catchword. `importsNextDafConclusion` is false everywhere, because the write-up only says the sentence continues and does not state what it continues with.
+- **Owner's layers:** I found nothing to report in the Sefaria English or the Hebrew layout.
+
+Review id: mc1-13a-l3
