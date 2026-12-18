@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-14b-c5",
+  "daf": "14b",
+  "pageReading": "Lines 1-3 (to השמש): end of the 14a discussion. The quoted mishna ends 'ראשי גבעולין ויזה'; Abaye answers that even if the mishna is R. Akiva (who holds sprinkling makes a pure person impure), the High Priest serves all day, toward evening they sprinkle on him, he immerses and waits for sunset. Lines 3-15: the mishna 'ומקטיר את הקטורת ומטיב את הנרות' implies incense before lamps; contradiction from the Tamid list (inner altar, menorah, incense). Rav Huna (line 7): the tanna of Tamid is R. Shimon Ish HaMitzpa. Gemara objects (8-14): we hear the opposite of him, Tamid's mishna has west-south at the southwest corner, and a teaching says R. Shimon Ish HaMitzpa changes in the Tamid: west and then south. R. Yochanan (14-16): the tanna of Seder Yoma is R. Shimon Ish HaMitzpa. Lines 16-20: Yoma against Yoma, the lottery mishna (second lottery includes the menorah, third lottery new priests for incense). Abaye (20-22): two lamps here, five lamps there. Gemara (22-24): does the incense interrupt? But Abaye's tradition of the order has the Tamid blood interrupt. Answer (24-28): that is Abba Shaul, this is the Rabbis; baraita: not tend then burn but burn then tend; Abba Shaul: tend then burn. Lines 28-31: Abba Shaul's verse (Exodus 30:7); 'and the Rabbis? What is the Merciful One saying:' cut off at the catchword בעידן. Rashi: dip the stalk tops; three Tamid mishnayot in order; R. Shimon disagrees with the anonymous Tamid mishna; two gifts that are four on two diagonal corners; lotteries; for the Rabbis incense between five and two lamps, for Abba Shaul blood between, all lamps before incense.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.title", "sugyot[0].display.oneLine", "sugyot[0].display.whats", "sugyot[0].display.hint", "sugyot[0].learning.learnerQuestion", "sugyot[0].learning.coreTension", "sugyot[0].learning.coreMove", "sugyot[0].learning.learningBlocker", "sugyot[0].learning.takeaway.text", "sugyot[0].argumentFlow[0].label", "sugyot[0].argumentFlow[0].speaker", "sugyot[0].argumentFlow[0].text", "sugyot[0].misconceptions[0].misconception", "sugyot[0].misconceptions[0].correction", "sugyot[0].quizSeeds[0].question", "sugyot[0].quizSeeds[0].answer", "sugyot[0].visualizableElements[1].item", "sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "R. Akiva answers the difficulty raised from Abaye's view (see Before you start): even if the mishna follows Abaye",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אביי אמר אפילו תימא ר\"ע"},
+      "problem": "Abaye is the one who answers, and R. Akiva is the tanna whose view (sprinkling makes the pure impure) raised the difficulty. The topic exchanges them throughout, including the background item, where Rav Hisda on 14a said the mishna is not R. Akiva's.",
+      "fix": "Abaye answers the difficulty raised from R. Akiva's view: even if the mishna follows R. Akiva, the priest serves all day... (swap the two names in every listed field)."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [1, 2], "quote": "אביי אמר אפילו תימא"},
+      "problem": "The topic is an analytical answer reconciling the mishna with R. Akiva; no ruling is stated on the lines.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.learningBlocker"],
+      "severity": "S1",
+      "rule": "S1 reversed statement (agrees / disagrees)",
+      "quote": "Its role is only to show that R. Shimon agrees with Tamid's anonymous mishna, so Tamid cannot be his.",
+      "hebrew": {"src": "g", "lines": [12], "quote": "המצפה משנה בתמיד"},
+      "problem": "The teaching shows R. Shimon Ish HaMitzpa changing (disagreeing with) Tamid's mishna; 'agrees' reverses it and makes the conclusion incoherent.",
+      "fix": "Its role is only to show that R. Shimon disagrees with Tamid's anonymous mishna, so Tamid cannot be his."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [14, 15], "quote": "אלא אמר ר' יוחנן"},
+      "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[1].prerequisiteKnowledge[1]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "Blood of a burnt offering is put on three opposite corners of the altar",
+      "hebrew": {"src": "r", "lines": [22], "quote": "שתי מתנות שהן ארבע בשתי קרנות"},
+      "problem": "The page (mishna lines 9-11 and Rashi 21-23) has two gifts on two diagonally opposite corners, northeast and southwest, not three corners.",
+      "fix": "Blood of a burnt offering is put as two gifts that are four, on two diagonally opposite corners of the altar"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Abaye",
+      "hebrew": {"src": "g", "lines": [22, 23], "quote": "למימרא דבקטורת מפסיק להו והא אביי מסדר מערכה"},
+      "problem": "The challenge is posed by the Gemara against Abaye, citing Abaye's traditional order; Abaye is not the speaker.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].misconceptions[1].correction"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The Gemara states that he tends all the lamps first, with the blood of the daily offering between the five and the two.",
+      "hebrew": {"src": "r", "lines": [58], "quote": "את כולם קודם להקטרת והפסקה בדם התמיד"},
+      "problem": "The Gemara says only 'tends and then burns'; the explanation that all lamps come first with the blood as the pause is Rashi's.",
+      "fix": "Rashi explains that he tends all the lamps first, with the blood of the daily offering between the five and the two."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en", "rashi[48].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "(24b) it explains why they disperse and go back and gather, so that there will be a stirring of",
+      "hebrew": {"src": "r", "lines": [1], "quote": "שיטביל ראשי גבעולין ויזה"},
+      "problem": "Rashi 1 is about dipping the stalk tops; its English belongs to Rashi 48 (דף כד: מפרש למה מתפרדין), and Rashi 48 carries Rashi 1's English ('That he may dip the tops of the stalks').",
+      "fix": "Rashi 1: 'That he may dip the tops of the stalks and sprinkle' - meaning: so that he dips them in a dipping that will be. Rashi 48: (24b) it explains why they disperse and go back and gather, so that there will be a stirring of"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[11].en", "rashi[54].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "teaching 'incense first' means regarding the two lamps, and that which we learned 'cleaning first' means regarding the first five. 'but Abaye' - further ahead in the third chapter (ibid.) he arranges",
+      "hebrew": {"src": "r", "lines": [11], "quote": "בהלכות סדר התמיד: והא איפכא"},
+      "problem": "Rashi 11 says 'with the laws of the order of the Tamid. But the opposite'; Rashi 54 is the one about two lamps and five and 'but Abaye'. Their English is exchanged.",
+      "fix": "Rashi 11: with the laws of the order of the Tamid. 'But the opposite. Rashi 54: teaching 'incense first' means regarding the two lamps... he arranges"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[13].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says the opposite",
+      "quote": "that we hear that he agrees with the unattributed mishna of tractate",
+      "hebrew": {"src": "r", "lines": [13], "quote": "דשמעינן ליה דפליג אסתמיה"},
+      "problem": "דפליג means he disagrees, not agrees.",
+      "fix": "that we hear that he disagrees with the unattributed mishna of tractate"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 118, "rashiLinesChecked": 59, "segmentsChecked": 10},
+  "notChecked": ["relatedSugyot target yoma-14a-s03 and conceptRefs mappings cannot be verified from the packet", "Hebrew letters against a printed Vilna"]
+}

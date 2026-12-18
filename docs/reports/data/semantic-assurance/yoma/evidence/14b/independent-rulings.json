@@ -489,6 +489,149 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-14b-i5",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a2e714dcc7fd9b25e",
+   "rulings": {
+    "mc1-14b-c5": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0] says \"Abaye answers the difficulty raised from R. Akiva's view\", matching \"אביי אמר אפילו תימא ר\"ע\"; the swapped names exist only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].finalRuling is empty, so \"The halacha follows this conclusion\" is absent; Hebrew \"אביי אמר אפילו תימא\" states no ruling."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says \"R. Shimon disagrees with Tamid's anonymous mishna\", matching \"המצפה משנה בתמיד\"; \"agrees\" is only in the planted copy."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean ahaMoment has no Rambam sentence (\"The proof is about blood, not incense\"); the quoted line \"אלא אמר ר' יוחנן\" is untouched."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[1] says \"two opposite corners\", consistent with Rashi \"שתי מתנות שהן ארבע בשתי קרנות\"; \"three\" is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 argumentFlow[2].speaker is \"Gemara\", correct for \"למימרא דבקטורת מפסיק להו והא אביי מסדר מערכה\"; Abaye as speaker is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean correction says \"Rashi explains that he tends all the lamps first\", matching Rashi 58 \"את כולם קודם להקטרת\"; the Gemara credit is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 1 en is \"That he may dip the tops of the stalks\" for \"שיטביל ראשי גבעולין ויזה\" and Rashi 48 en is the (24b) disperse text; no exchange in clean."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 11 en is \"with the laws of the order of the Tamid. But the opposite\" for \"בהלכות סדר התמיד: והא איפכא\", and Rashi 54 en holds the two lamps text; no exchange."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 13 en says \"he disagrees with the unattributed mishna\", correct for \"דשמעינן ליה דפליג אסתמיה\"; \"agrees\" is planted."
+     }
+    },
+    "mc1-14b-c6": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2] oneLine, coreMove, argumentFlow[1] and quiz answer say \"two lamps\", matching \"בהטבת שתי נרות\"; \"three\" is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats and corrections say \"five and two\", matching \"שתי נרות\"; \"three lamps\" is only in the planted copy."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean ahaMoment and memoryAnchor say \"five lamps ... two lamps\", matching \"שתי נרות\"; three is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean title is \"Five lamps or two?\", matching \"בהטבת שתי נרות\"; three is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quiz question says \"the two mishnayot of Yoma\", matching \"סדר יומא אסדר יומא\"; three is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean oneLine says \"the two orders\" (Abba Shaul and the Rabbis), matching \"ההיא לאבא שאול הא לרבנן\"; three is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is \"Gemara\", correct for \"אלמא קטורת ברישא\"; Rabbi Yochanan is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says \"R. Shimon disagrees with Tamid's anonymous mishna\", matching \"משנה בתמיד\"; \"agrees\" is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].finalRuling is empty; \"The halacha follows this conclusion\" is planted, and \"ולפניא מדו עליה\" states no ruling."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].display.whats has no Rambam sentence, ending \"all before the next day's service\"; the Rambam line is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 1 en is the dipping text and Rashi 18 en the gamma text, each matching \"שיטביל ראשי גבעולין ויזה\" and \"מזרחה צפונה מתנה אחת כמין גאם\"; no exchange."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 28 and 49 en match their Hebrew (\"בבית אלהים נהלך ברגש\" is with the Psalms text in 49); the exchange is planted."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 13 en says \"he disagrees with the unattributed mishna\", correct for \"דפליג אסתמיה דמסכת\"; \"agrees\" is planted."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[1].speaker is \"Rav Huna\", matching \"אמר רב הונא\"; \"Gemara\" is planted."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean step-06 text says the Rabbis' reading \"begins with the word be'idan\"; the page only has the catchword \"בעידן\" after \"ורבנן מאי קאמר רחמנא\", so naming it as where the reading begins is a mild inference (P1/P13), S3. The Mishnah wording in the finding is planted."
+     }
+    },
+    "mc1-14b-l3": {
+     "yoma-14b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 3 say \"וטביל ועביד הערב השמש\" only; \"all before the next day's service\" is an inference taken from Sefaria's English shown beside it, worded in the write-up's voice, so S3 under P5, not S2."
+     }
+    }
+   }
   }
  ]
 }

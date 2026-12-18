@@ -1,0 +1,377 @@
+{
+ "reviewId": "mc1-11a-c4",
+ "daf": "11a",
+ "pageReading": "l1-3: baraita, all gates no mezuza except Nicanor (Parhedrin chamber inside); Gemara: Rabbis not R. Yehuda (decree for a decree)? even R. Yehuda, one decree. l6-10 baraita on 'your gates'. l10-17 Abaye asks Rav Safra on Machoza gates; akra of Kuvei rejected; Abaye: danger, baraita on checking. l19-25 R. Yehuda: examiner in Tzippori, 1000 zuz; R. Elazar objection; fixed harm differs, Samuel. l26-51: Rav Kahana taught before Rav Yehuda: storehouses exempt because women ne'otot = bathe; Rav Yehuda objects (stam obligated? cattle barn exempt); adorn reading (Rav Yehuda); Rav Kahana objects from baraita; Rav Kahana: for me stam is tannaitic dispute; baraita on 'your house'; each reads it by own view (Kahana: bathe, dispute on stam; Yehuda: dispute on adorning); l48 challenge to Rav Yehuda from 'your gates' baraita, cut off at 'bet' catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "to teach us the immersion house, even though it has no",
+   "problem": "Helper English is that of a different printed line; it does not translate this line.",
+   "fix": "Use: surrounded by mountains and forests for several parasangs, which one can leave only by way of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מוקפת הרים ויערים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "surrounded by mountains and forests for several parasangs, which one can leave only by way of",
+   "problem": "Helper English is that of a different printed line; it does not translate this line.",
+   "fix": "Use: to teach us the immersion house, even though it has no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לאשמועינן בית הטבילה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "and it might have entered your mind to say it is a dwelling; it teaches us",
+   "problem": "Helper English is that of a different printed line; it does not translate this line.",
+   "fix": "Use: that belongs to the public, one may not impose much trouble",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "אין להטריח עליו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another Rashi line",
+   "quote": "that belongs to the public, one may not impose much trouble",
+   "problem": "Helper English is that of a different printed line; it does not translate this line.",
+   "fix": "Use: and it might have entered your mind to say it is a dwelling; it teaches us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דירה היא אשמעינן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "all [agree it is] liable.",
+   "problem": "Hebrew says all agree it is exempt (פטור); English says liable.",
+   "fix": "all [agree it is] exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דכולי עלמא פטור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "problem": "The baraita on 'your gates' is introduced by 'The Rabbis taught', not by Abaye.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בשעריך אחד"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Yehuda reads 'women ne'otot in them' as bathing and Rav Kahana as adorning; each",
+   "problem": "Rav Kahana taught the baraita (bathe, 'rochatzot') and Rav Yehuda objected and proposed 'adorn'; the display fields give these the other way round (Rav Yehuda teaches before Rav Kahana, and the challenge at the end is said to be against Rav Kahana, though l48 says it is against Rav Yehuda).",
+   "fix": "Rav Kahana reads ne'otot as bathing and Rav Yehuda as adorning; the amud ends with a challenge to Rav Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תני רב כהנא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Yehuda answers that each reading meets a tannaitic dispute: Rav Kahana would have to call the adorning case a dispute",
+   "problem": "Rav Kahana is the one who says 'for me too the plain case is a tannaitic dispute' (l36, l41 'Rav Kahana: bathe'); Rav Yehuda holds adorn. Whole learning block exchanges them, and says the last challenge is against Rav Kahana though l48 'וּלְרַב יְהוּדָה' shows it is against Rav Yehuda.",
+   "fix": "Exchange Rav Kahana and Rav Yehuda throughout.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לדידי נמי סתמא תנאי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda teaches before Rav Kahana",
+   "problem": "Hebrew: Rav Kahana taught before Rav Yehuda, and Rav Yehuda objected. The text and speaker have them reversed (the step's own source note says Rav Kahana teaches).",
+   "fix": "Speaker Rav Kahana; Rav Kahana teaches before Rav Yehuda, who objects.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תני רב כהנא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana proposes that ne'otot means adorn themselves",
+   "problem": "Rav Kahana is the one who objects to the 'adorn' reading (l33-34 'Rav Kahana said to him'); adorn is Rav Yehuda's proposal.",
+   "fix": "Speaker Rav Yehuda proposes adorn; Rav Kahana objects from a baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רב כהנא ושהנשים מתקשטות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda argues that Rav Kahana would have to say the adorning case is a tannaitic dispute",
+   "problem": "Speaker of 'for me too the plain case is a tannaitic dispute' is Rav Kahana, arguing against Rav Yehuda's adorn reading.",
+   "fix": "Rav Kahana argues that Rav Yehuda must call the adorning case a tannaitic dispute and for him the plain case is one too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לדידי נמי סתמא תנאי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda reads: the four storehouses are exempt in the plain case",
+   "problem": "Lines 41-44 (exempt in the plain case, some obligate in the plain case, bathhouse of public and individual) are Rav Kahana's reading; lines 45-48 (adorning disputed, plain exempt by all) are Rav Yehuda's. The step reverses them.",
+   "fix": "Rav Kahana reads ... ; Rav Yehuda reads ... (exchange the names).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב כהנא מתרץ לטעמיה"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "according to Rav Kahana all agree the plain case is exempt",
+   "problem": "The challenge from the 'your gates' baraita is to Rav Yehuda (whose view is that the plain case is exempt by all), not to Rav Kahana.",
+   "fix": "according to Rav Yehuda; baraita on 'your gates' against Rav Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "יהודה סתמא דברי"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "In the teaching Rav Yehuda brings, why are a hay house",
+   "problem": "Rav Kahana brings the teaching; adorn is Rav Yehuda's reading. Quiz and misconception state the opposite.",
+   "fix": "Exchange the two names in these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תני רב כהנא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion: Rav Kahana (bathe) and ",
+   "problem": "finalRuling states a halachic ruling the lines never give; the topic's own resolution says it is not settled, and the text also names the sages the wrong way.",
+   "fix": "null",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב כהנא מתרץ לטעמיה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No Rambam or ruling appears on the page.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "היכא דקביע היזקא"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (baraita called Mishnah)",
+   "quote": "Why does the Temple-gates Mishnah not amount",
+   "problem": "The gates statement is the baraita 'the Rabbis taught' (see 10b context and the Gemara's 'is the baraita...'), not a Mishnah.",
+   "fix": "Why does the Temple-gates baraita not amount ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חוץ משער ניקנור"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "number",
+   "quote": "the chamber and the gate are not three decrees",
+   "problem": "The Gemara speaks of two decrees (a decree for a decree) and one; 'three' is not on the page.",
+   "fix": "are not two decrees"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Segment English and layout (owner layers) only skimmed",
+  "Vilna line text vs pointed text not compared word by word"
+ ]
+}

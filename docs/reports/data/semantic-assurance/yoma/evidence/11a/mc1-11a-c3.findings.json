@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-11a-c3",
+ "daf": "11a",
+ "pageReading": "Lines 1-6: the baraita (begun at the foot of 10b, 'kol') says none of the gates there had a mezuza except the Nicanor Gate, inside which was the Parhedrin chamber. Gemara (3-6): let us say it is the Rabbis and not R. Yehuda, since for R. Yehuda the chamber itself is a decree and shall we decree a decree for a decree? Answer: even R. Yehuda, it is all one decree. Lines 6-10: baraita (tanu rabbanan) on 'bishearecha': gates of houses, courtyards, provinces, towns all obligated, from Deut 6:9. Lines 10-17: Abaye asks Rav Safra why the abulei of Machoza have no mezuza; Rav Safra: they reinforce the akra of Kuvei; Abaye: the akra itself should need one, it has a dwelling for the prison guard, as the baraita on a synagogue with an attendant's dwelling. Lines 17-26: rather Abaye: because of danger, citing the baraita (private mezuza checked twice in a shavua, public twice in a yovel) and R. Yehuda's incident of the artavin in the upper market of Tzippori from whom a kasdor took 1000 zuz; Gemara objects from R. Elazar (agents of a mitzva are not harmed) and answers where harm is fixed it is different, I Sam 16:2. Lines 26-31: Rav Kahana teaches before Rav Yehuda: hay house, cattle house, wood house, storehouses exempt because women neotot there, meaning bathe; Rav Yehuda objects: then plain ones are obligated, but a baraita exempts a cattle barn. Lines 32-35: Rav Yehuda reads neotot as adorn (exempt even though they adorn); Rav Kahana objects from a baraita that a barn where women adorn is obligated. Lines 36-40: Rav Kahana: you must call adorn a tannaitic dispute, for me the plain case is a tannaitic dispute too, citing the 'beitecha' baraita (exempt, and some obligate; in truth they said bathroom, tannery, bathhouse, immersion house and where women neotot are exempt); each amora explains it by his view. Lines 41-45: Rav Kahana's reading (dispute in plain case; neotot = bathe; public and private bathhouse). Lines 45-48: Rav Yehuda's reading (dispute in adorning case, plain case all exempt; filth). Lines 48-51: challenge to Rav Yehuda from the 'bishearecha' baraita including barn, coops, hay and wine and oil stores; cut off at 'yachol sheani marbeh af' and catchword 'beit'. Rashi 30-37: Rav Kahana: dispute in plain, adorning all obligate; Rav Yehuda: dispute in adorning, plain all exempt.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Yehuda reads 'women ne'otot in them' as bathing and Rav Kahana as adorning ... Rav Yehuda teaches before Rav Kahana ... Why does Rav Kahana reject 'bathe' as the meaning of ne'otot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "תני רב כהנא קמיה דרב יהודה"
+   },
+   "problem": "Throughout the display fields Rav Kahana and Rav Yehuda are exchanged. Rav Kahana teaches before Rav Yehuda and reads ne'otot as bathe; Rav Yehuda objects and reads adorn; the amud ends with a challenge to Rav Yehuda (line 48-49, ולרב יהודה סתמא).",
+   "fix": "Exchange the two names in every sentence: Rav Kahana teaches and reads 'bathe' (dispute in the plain case); Rav Yehuda objects and reads 'adorn' (dispute in the adorning case, plain exempt by all); the final baraita is cited against Rav Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Yehuda answers that each reading meets a tannaitic dispute ... Rav Yehuda: ne'otot = bathe; the dispute is over the plain case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "רב כהנא ושהנשים מתקשטות בהן פטורין"
+   },
+   "problem": "The learning fields give Rav Yehuda the 'bathe' reading and the tannaitic-dispute argument and say the last challenge is against Rav Kahana. On the page Rav Kahana objects and argues 'for me too the plain case is a tannaitic dispute', Rav Kahana reads bathe, and the challenge is ולרב יהודה.",
+   "fix": "Exchange Rav Kahana and Rav Yehuda throughout these fields (Rav Kahana: bathe, dispute in the plain case; Rav Yehuda: adorn, plain case exempt by all; last challenge against Rav Yehuda)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (argumentFlow speakers and texts exchanged)",
+   "quote": "Rav Yehuda teaches before Rav Kahana that a hay house ... Rav Kahana proposes that ne'otot means adorn themselves ... according to Rav Kahana all agree the plain case is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ולרב יהודה סתמא דברי הכל פטור"
+   },
+   "problem": "Step 1 speaker should be Rav Kahana (he teaches), step 2 Rav Yehuda (he proposes adorn), step 3 Rav Kahana (he argues tannaitic dispute); steps 5 and 6 assign the two readings and the final challenge to the wrong amora. The steps' own source notes have it right.",
+   "fix": "Step 1 speaker Rav Kahana, step 2 Rav Yehuda, step 3 Rav Kahana; exchange the names in the texts and labels of steps 1, 2, 3, 5 and 6."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "In the teaching Rav Yehuda brings ... bathe for Rav Yehuda, adorn for Rav Kahana ... Rav Yehuda keeps 'bathe'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא מאי נאותות מתקשטות"
+   },
+   "problem": "Misconception, visual items and quiz seeds also exchange the two amoraim: the teaching is Rav Kahana's, he keeps 'bathe'; Rav Yehuda proposes 'adorn' and Rav Kahana brings the baraita against it.",
+   "fix": "Exchange Rav Kahana and Rav Yehuda in these fields."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "so a plain storehouse would be exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "טעמא דרוחצות הא סתמא חייבין"
+   },
+   "problem": "The objection is that if the reason is bathing, a plain storehouse would be obligated, against the baraita exempting a cattle barn. Saying 'exempt' removes the contradiction.",
+   "fix": "so a plain storehouse would be obligated"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ולרב יהודה סתמא דברי הכל פטור"
+   },
+   "problem": "The topic is unresolved and cut off on this amud (its own resolution says 'Not settled'), so finalRuling must be empty; the page states no halacha.",
+   "fix": "null"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches that gates of houses, courtyards, provinces and towns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ר בשעריך אחד שערי בתים"
+   },
+   "problem": "It is a baraita (tanu rabbanan), not a Mishnah.",
+   "fix": "A baraita teaches that gates of houses, courtyards, provinces and towns"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ר בשעריך אחד שערי בתים"
+   },
+   "problem": "Step 1 is the baraita taught by the Sages; Abaye first speaks on line 10.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "היכא דקביע היזקא שאני"
+   },
+   "problem": "The page says nothing about later practice; the sentence adds a claim beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "are not three decrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כולה חדא גזירה היא"
+   },
+   "problem": "The question is about a decree for a decree, i.e. two decrees (chamber and gate); nothing on the page counts three.",
+   "fix": "The Gemara answers that the chamber and the gate are not two decrees: 'it is all one decree.'",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "filth. 'and coops' - a place where chickens are raised. ... to anoint David, at the word of God. 'the house of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "למשוח את דוד"
+   },
+   "problem": "Rashi 21 says 'to anoint David at the word [of God]. Beit [otzarot]' but its English is that of Rashi 42 ('filth. And coops: place where chickens are raised'), and vice versa.",
+   "fix": "rashi[21].en: \"to anoint David, at the word of God. 'the house of\"; rashi[42].en: \"filth. 'and coops' - a place where chickens are raised.\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between lines",
+   "quote": "where they adorn themselves, all obligate; and Rav Yehuda ... to say' - when you explained 'ne'otot' as 'adorn themselves'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "כי פרשת נאותות מתקשטות"
+   },
+   "problem": "Rashi 30 says 'to say: when you explained ne'otot as adorn' and Rashi 35 says 'adorning, all obligate; and Rav Yehuda'; the English of the two lines is exchanged.",
+   "fix": "rashi[30].en: \"to say' - when you explained 'ne'otot' as 'adorn themselves'\"; rashi[35].en: \"where they adorn themselves, all obligate; and Rav Yehuda\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite (exempt / liable)",
+   "quote": "all [agree it is] liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "דכולי עלמא פטור"
+   },
+   "problem": "Rashi says that for Rav Yehuda the plain case is exempt by all, not liable.",
+   "fix": "all [agree it is] exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi link for entries that comment on next-amud Gemara: none found on this page beyond the catchword.",
+  "Sefaria English was read against the Hebrew but not checked against any outside edition."
+ ]
+}

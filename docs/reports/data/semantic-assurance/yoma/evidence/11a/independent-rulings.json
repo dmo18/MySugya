@@ -319,6 +319,172 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-11a-i5",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a364e9b3761c3fbf5",
+   "rulings": {
+    "mc1-11a-c3": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 display fields already say 'Rav Kahana reads ... as bathing and Rav Yehuda as adorning' and 'Rav Kahana teaches before Rav Yehuda', matching תני רב כהנא קמיה דרב יהודה; the exchange is only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 learning fields give Rav Kahana 'bathe' and 'the plain case may be one too' and end 'against Rav Yehuda', matching לדידי נמי סתמא תנאי and ולרב יהודה סתמא; the finding describes only a planted swap."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow step 1 speaker is Rav Kahana, step 2 Rav Yehuda, step 3 Rav Kahana, and steps 5 and 6 are right ('according to Rav Yehuda all agree the plain case is exempt'), matching ולרב יהודה סתמא דברי הכל פטור."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean misconception, visual items and quizSeeds say 'the teaching Rav Kahana brings' and 'bathe for Rav Kahana, adorn for Rav Yehuda', matching אלא מאי נאותות מתקשטות; no exchange exists in the clean page."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 coreTension reads 'so a plain storehouse would be obligated', which is right per טעמא דרוחצות הא סתמא חייבין; the 'exempt' wording is only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is null and the resolution says 'Not settled on this amud', consistent with the cut-off ולרב יהודה סתמא דברי הכל פטור; the stated halacha is a plant."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 shortSummary says 'A baraita teaches that gates of houses ...', correct for ת\"ר בשעריך אחד שערי בתים; 'Mishnah' appears only in the planted copy."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 argumentFlow[0].speaker is 'Baraita', correct for ת\"ר בשעריך; Abaye first speaks later, so 'Abaye' is only a plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 ahaMoment ends 'God told him to take a heifer and say I have come to sacrifice' with no later-practice sentence; nothing like 'accepted practice' follows היכא דקביע היזקא שאני in the clean field."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 coreMove reads 'the chamber and the gate are not two decrees: it is all one decree', matching כולה חדא גזירה היא; 'three' is not in the clean text."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[21].en is 'to anoint David, at the word of God' for למשוח את דוד ע\"פ הדיבור and rashi[42].en is 'filth. and coops - a place where chickens are raised' for זוהמא: ולולין; no exchange in the clean page."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[30].en is 'to say - when you explained ne'otot as adorn themselves' for כי פרשת נאותות מתקשטות and rashi[35].en 'where they adorn themselves, all obligate' for מתקשטות דכ\"ע חייבין; both correct."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'all [agree it is] exempt', correct for דכולי עלמא פטור; 'liable' is only in the planted copy."
+     }
+    },
+    "mc1-11a-c4": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[2].en is 'surrounded by mountains and forests for several parasangs', exactly translating מוקפת הרים ויערים; the mismatch is a planted swap with rashi[41]."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[41].en is 'to teach us the immersion house, even though it has no', correct for לאשמועינן בית הטבילה אע\"ג דליכא; the finding describes only the planted exchange."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[14].en is 'that belongs to the public, one may not impose much trouble', correct for שהוא של רבים אין להטריח עליו; the wrong English is only planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[28].en is 'and it might have entered your mind to say it is a dwelling; it teaches us', correct for וס\"ד אמינא דירה היא אשמעינן; planted swap only."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en says 'all [agree it is] exempt', matching דכולי עלמא פטור; the word 'liable' exists only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 argumentFlow[0].speaker is 'Baraita', correct for ת\"ר בשעריך אחד; 'Abaye' is a plant."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 display fields say Rav Kahana teaches (bathe) and Rav Yehuda objects (adorn), with the end challenge against Rav Yehuda, matching תני רב כהנא; the reversal is a plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 learning fields, including coreMove ('Rav Kahana answers ... Rav Yehuda would have to call the adorning case a dispute') and coreTension, are right per לדידי נמי סתמא תנאי; the swap is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[0] has speaker Rav Kahana and text 'Rav Kahana teaches before Rav Yehuda', matching תני רב כהנא קמיה דרב יהודה; only the planted copy reverses it."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[1] is Rav Yehuda proposing 'adorn' with Rav Kahana objecting from a baraita, matching רב כהנא ושהנשים מתקשטות; the exchange is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2] is Rav Kahana arguing 'Rav Yehuda would have to say the adorning case is a tannaitic dispute, and for his own reading the plain case is too', per לדידי נמי סתמא תנאי."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[4] gives 'Rav Kahana reads: the four storehouses are exempt in the plain case' and Rav Yehuda the adorning reading, matching רב כהנא מתרץ לטעמיה; swap only in the plant."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[5] says 'according to Rav Yehuda all agree the plain case is exempt' and the baraita on your gates is against him, matching ולרב יהודה סתמא דברי הכל פטור."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds and misconception read 'the teaching Rav Kahana brings' and 'Rav Yehuda reads it as adorning', matching תני רב כהנא; the exchange is only in the planted copy."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is null and resolution says 'Not settled on this amud'; the lines at רב כהנא מתרץ לטעמיה give no halacha, so the filled-in ruling is a plant."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 display.whats has no Rambam sentence; it ends with 'as Samuel's fear of Saul shows', so the claim beyond the page next to היכא דקביע היזקא is only in the planted copy."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 quizSeeds[1].question reads 'Why does the Temple-gates baraita not amount to a decree for a decree', so 'Mishnah' is a plant; the source is a baraita cited as חוץ משער ניקנור."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s01 coreMove reads 'are not two decrees: it is all one decree', matching כולה חדא גזירה היא; 'three' appears only in the planted copy."
+     }
+    }
+   }
   }
  ]
 }

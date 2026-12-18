@@ -1,0 +1,333 @@
+{
+ "reviewId": "mc1-15b-c9",
+ "daf": "15b",
+ "pageReading": "L1-2: end of Rabba bar Sheila's answer from 15a: tohoro is the altar's body itself (top), verse Exodus 24:10 'like the very sky latohar'. L2-4: Gemara asks why olah-style placing before chatat-style; answer: since it is an olah, it comes first. L5-9: why northeast and southwest and not southeast then northwest; amri: olah needs a yesod and the southeast corner had none. L9-14: why northeast first and not southwest first; since the Master said all turns are only to the right toward the east, he meets that one first (Rashi: up the ramp on the south, turning right he meets southeast first, no base, so goes on to northeast). L14-19: how do we know the olah takes the chatat's procedure and not the chatat (of Rosh Chodesh, Rashi) the olah's; not so, 'upon the olat hatamid', a chatat matter cast on the olah. L19-25: Mishna in Tamid: the memuneh said bring a lamb from the Chamber of Lambs; it was in the northwest corner; four chambers: lambs, seals, Beit HaMoked, showbread. L26-31: contradiction (Middot): four chambers of the Beit HaMoked, two in sacred and two in non-sacred ground, stakes divide; the southwest was the chamber of sacrificial lambs; list continues on 16a (catchword דרומית). Unresolved at amud's end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "the ramp by way of the south and turn to the east, so too for all blood placements, even though he places them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הקטורת שנשרף עליו בבקר"
+   },
+   "problem": "The English belongs to Rashi 43 (going up the ramp by the south). Rashi 2 says: the incense burned on it in the morning, and he rakes it this way and that and sprinkles on the spot.",
+   "fix": "the incense that was burned on it in the morning, and rakes it this way and that, and sprinkles on the spot"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "the incense that was burned on it in the morning, and rakes it this way and that, and sprinkles on the spot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בכבש דרך הדרום ופונה למזרח"
+   },
+   "problem": "The English belongs to Rashi 2. Rashi 43 says he goes up the ramp by way of the south and turns east; so too for all blood placements, even though he places them.",
+   "fix": "the ramp by way of the south and turn to the east, so too for all blood placements, even though he places them"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "calf, goat, male, sinner' - these being tokens for a sheep, a ram, a bull, and the three animals of a leper; whoever requests libations comes to the one appointed over the seals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מזבח העולה לזבחה של עולה"
+   },
+   "problem": "The English belongs to Rashi 61 (the Shekalim seals). Rashi 6 continues the Zevachim quote: 'the altar of the burnt-offering', for the slaughter of an olah there must be (a base beneath it).",
+   "fix": "the altar of the burnt-offering\": for the slaughtering of a burnt-offering there must be"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "the altar of the burnt-offering\": for the slaughtering of a burnt-offering there must be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "עגל גדי זכר חוטא"
+   },
+   "problem": "The English belongs to Rashi 6. Rashi 61 lists the seal inscriptions calf, goat, male, sinner and explains them.",
+   "fix": "calf, goat, male, sinner' - these being tokens for a sheep, a ram, a bull, and the three animals of a leper; whoever requests libations comes to the one appointed over the seals"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "place its steps to the south, so that the beginning of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "יסוד לה: כיון דאמר"
+   },
+   "problem": "The English belongs to Rashi 27. Rashi 20 says: (no) base for it. 'Since the Master said, etc.'",
+   "fix": "base for it. 'Since the master said, etc.' -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "base for it. 'Since the master said, etc.' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "תן מעלותיו לדרום"
+   },
+   "problem": "The English belongs to Rashi 20. Rashi 27 says: place its steps to the south, so that the beginning of (its turns faces east).",
+   "fix": "place its steps to the south, so that the beginning of"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the word in the Mishnah 'like the very sky for latohar'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דכתיב וכעצם השמים"
+   },
+   "problem": "The words are a verse (דכתיב, Exodus 24:10), not a Mishnah.",
+   "fix": "the word in the verse 'like the very sky for latohar'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; prerequisiteKnowledge must not contradict the context lines",
+   "quote": "he sprinkles from it on the tohoro of the altar eight times",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "על טהרו של מזבח שבע פעמים"
+   },
+   "problem": "The mishna cited on 15a says seven times (שבע פעמים), not eight.",
+   "fix": "he sprinkles from it on the tohoro of the altar seven times"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "עולה טעונה יסוד"
+   },
+   "problem": "Nothing on the page speaks of doubts or stringency; the topic only explains the order of sprinkling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "היא קדמה ברישא"
+   },
+   "problem": "The topic is purely analytical (reasons for an order already given); no halachic ruling is stated in so many words, and the field restates the takeaway as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three in sacred ground and three in non-sacred ground",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שתים בקודש ושתים בחול"
+   },
+   "problem": "The source says two chambers in sacred ground and two in non-sacred ground (four in all), not three and three.",
+   "fix": "two in sacred ground and two in non-sacred ground"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     26
+    ],
+    "quote": "תנן התם"
+   },
+   "problem": "Only two sources are set against each other (the Tamid mishna, תנן התם line 19, and the source raised against it, ורמינהו line 26), giving two locations; the topic's own finalRuling and other fields say two.",
+   "fix": "two sources / the two locations"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "היא היתה לשכת טלי קרבן"
+   },
+   "problem": "The page says nothing about later practice; it only raises an unresolved contradiction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when unresolved",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו ארבע לשכות"
+   },
+   "problem": "The topic's resolution is that the contradiction is open at the end of the amud; P3 requires finalRuling to be empty, and presenting it as a halacha is false.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The Gemara's reading of the verse: cast a matter of the chatat upon the olah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מידי דחטאת שדי אעולה"
+   },
+   "problem": "The topic is a verse derivation, not a halachic ruling; P3 asks for an empty field on purely analytical topics. Content is accurate.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "loose fit",
+   "quote": "Olah blood applications require a yesod below",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "עולה טעונה יסוד"
+   },
+   "problem": "Both items are stated on this page itself (lines 7 to 8), so they are content of the topic, not prerequisites.",
+   "fix": "Move to the topic body or drop."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 8
+ },
+ "notChecked": [
+  "Whether the project correction in segments[yoma-015b-l09].en matches the owner-approved wording; its content agrees with Rashi 34-45.",
+  "Rashi readings were checked against the printed lines only, without other editions."
+ ]
+}

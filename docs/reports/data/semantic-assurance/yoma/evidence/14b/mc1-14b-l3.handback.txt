@@ -1,0 +1,16 @@
+Ledger auditor mc1-14b-l3, amud 14b. I filled /tmp/mc/14b/l3/ledger.json in place.
+
+1. Entries filled: 171 in all (s01 46, s02 54, s03 71). 403 claims are quoted. METADATA entries, such as step types, takeaway types, difficulty and element types, carry a one-sentence note and no quote.
+2. Defects recorded: S1=0, S2=0, S3=1. The S3 is on yoma-14b-s01 display.whats. It says immersion and the sunset wait come "all before the next day's service". Lines 1 to 3 do not say that. Only Sefaria's English for that segment adds it, and I read it as an entailed inference (P5), so I rated it S3.
+3. Checker result: FAIL, with one problem reported twice, namely that S3 defect. Every quote is on its cited line and inside the topic's range. No lead ruling exists yet. It passes once the lead repairs the phrase or rules S3 or NONE. I wrote no leadRuling.
+4. Other entries:
+ - dafEndState is COMPLETE for s01 and s02 and MID_SENTENCE for s03 (the Rabbis' reading is cut off at "בעידן" on line 31).
+ - All 16 sweep categories per topic are found=false, each with a note naming what I read.
+ - The s01 prerequisite rests on 14a lines 18 to 20 and 45. I added a continuity declaration for it (previousAmud 14a, lines 18 to 45) so the previous-amud quotes pass.
+ - conceptRefs such as Yoma.14b.2 match the Sefaria segment refs. I quoted each one's own segment.
+5. For the owner's layers, I read the Sefaria English only briefly and noted no problem. Two small points, neither put in the sweep:
+ - The glossary Hebrew points הַמִּצְפֶּה with a segol, while the page segments have הַמִּצְפָּה with a qamats.
+ - The glossary writes קְטֹרֶת where the page has קְטוֹרֶת.
+ Both are the same words, so I treated them as spelling style.
+
+mc1-14b-l3: entries=171 claims=403 defects S1=0 S2=0 S3=1

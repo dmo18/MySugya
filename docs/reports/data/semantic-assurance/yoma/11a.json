@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "11a",
- "candidateFingerprint": "1c8cf7f2b4217ac089513fd036694a93aaccc2f6c3f79c2403e529be3ff0fe10",
+ "candidateFingerprint": "f05eb28eafbdb8cbf68a34a9416a5f84bda414c0b67c57845d441c5ca85796a8",
  "layerFingerprints": {
   "writeup": "e1402f90658f6934c03a4ff2975e6701dbb0ee0b15c8f3026a3bfdf72bc660b2",
   "rashiEn": "9ae1923e22cfd55a011d240760a4ee1f13dc4e3b3d22bde144f5211d3fcbff69",
   "rashiLink": "3e47963707b20ce14b73a6eed7f01f3a3596f34834ddc2b460278fffc7437827",
-  "segmentEn": "7e8a8e7b88e76b903d8e1a809517593cb4b380ed377eebe1de6be3fcd2da5428",
+  "segmentEn": "2a51ace2ae4a3e1ae2e9546462ebbca6c8da65a192af3156ad1540e5c74928bb",
   "layout": "7e6dd15fae67147459f4058ef20d5bef9b2fbfa26ffbaa6e34d5fff602b881a8",
   "rashiHe": "1dc3ff71aadc7a708e3cbc28553e8fb874766db111a8dc1e824a5f87836a6dd8"
  },
@@ -124,8 +124,7 @@
     "handback": "4b8e8c1981784fadbbde86eeb5e6df1109e04cfe4bdbc11a6d732b22f0919b27"
    },
    "ledgerEntries": 169,
-   "ledgerClaims": 456,
-   "ledgerCheck": "PASS"
+   "ledgerClaims": 456
   },
   {
    "reviewId": "mc1-11a-l2",
@@ -148,16 +147,83 @@
     "handback": "864770f98b1ae57022c4499fae920ae87c6cf37b71b23617eaa9514f3b53f5be"
    },
    "ledgerEntries": 169,
-   "ledgerClaims": 504,
+   "ledgerClaims": 504
+  },
+  {
+   "reviewId": "mc1-11a-c3",
+   "contextId": "a034030360ac27b42",
+   "role": "confirmation",
+   "candidateFingerprint": "f05eb28eafbdb8cbf68a34a9416a5f84bda414c0b67c57845d441c5ca85796a8",
+   "reviewerModel": "opus",
+   "agentId": "a034030360ac27b42",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "06fdbfe4ccd06030a8c354cfae686f4e39bc41658f487ac9043292d38a8ef678",
+    "handback": "172b3fb7eaa043110bd8b31864c60fc7116bc9065929a6c6c029c3a80c456ba0",
+    "key": "e51fb8f274c1001a45899c2eb76b61cfce67bfce285070f17f2eb273a1096c05"
+   }
+  },
+  {
+   "reviewId": "mc1-11a-c4",
+   "contextId": "abcc0a2b6c9d0b0e3",
+   "role": "confirmation",
+   "candidateFingerprint": "f05eb28eafbdb8cbf68a34a9416a5f84bda414c0b67c57845d441c5ca85796a8",
+   "reviewerModel": "sonnet",
+   "agentId": "abcc0a2b6c9d0b0e3",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "22938f6c6bfcea2dc7d27ceedfa8686e6310040d9183f616571273a84ba9c8ec",
+    "handback": "018283d03b6f3d2fd54e757c87ad6949bdcac5ec7e3dac4054e3a238c8a6be8c",
+    "key": "2eef062eac1ee1fadde570a68e94dd5bf8700d83bce94ecc59a252e00bf2fa8b"
+   }
+  },
+  {
+   "reviewId": "mc1-11a-l3",
+   "contextId": "a7b17166a2ac0c3f0",
+   "role": "ledger",
+   "candidateFingerprint": "f05eb28eafbdb8cbf68a34a9416a5f84bda414c0b67c57845d441c5ca85796a8",
+   "reviewerModel": "sonnet",
+   "agentId": "a7b17166a2ac0c3f0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "d56ce9cdc3e075214e3041f8b0ea4105c443fa60922944880f868877f3d27f6e",
+    "handback": "2ebf8dca2aef8569cfb087f868a8925ec1719c62bd1e1b3d84879a6f5a3a1008"
+   },
+   "ledgerEntries": 169,
+   "ledgerClaims": 407,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "372838a452d5a97771b1afd8cb54553f2cdb3213c289d4512404f7b52423841e",
- "independentRulingsSha256": "f9d648ef81e3d439f1af6be85615b5759f409b030ff5cc7e06283cd4fec09591",
+ "adjudicationSha256": "40b635010a0db932616f69fa974f36cb8e4cd10f5743955cacbd2708a65fb8f5",
+ "independentRulingsSha256": "6681ddba48af4d1a85d9b942f0b3f3679c54625705da4cc23afc937e5fea4d99",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerFlaggedFindings": [
   "mc1-11a-c1 F13"
@@ -170,8 +236,8 @@
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
- "withdrawn": {
-  "date": "2026-12-17",
-  "reason": "Withdrawn so the shown Sefaria English can be corrected: \"Rabbi Yehuda\" for רב יהודה at l26. Five outside sources and two blind outside checkers confirmed the error (docs/reports/sefaria-english-outside-check-2026-12-17.md). The page is re-measured after the correction."
- }
+ "notes": [
+  "Measured again on 2026-12-17 after an owner-approved correction of the shown Sefaria English (docs/reports/sefaria-english-outside-check-2026-12-17.md). Only the shown English changed; the write-up, Rashi English and links are as in the previous measured version. Two fresh blind reviews (mc1-11a-c3, mc1-11a-c4, opus and sonnet), a new ledger audit (mc1-11a-l3) and an independent sonnet adjudicator ruled on the corrected page.",
+  "The owner-layer flag on the shown Sefaria English listed above was corrected as an overlay in modules/yoma/assets/en_corrections.json on 2026-12-17."
+ ]
 }

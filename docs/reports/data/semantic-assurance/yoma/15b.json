@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "15b",
- "candidateFingerprint": "6146c144a32a9d8fed5df3c7d2eec756a674e9ad86b9f0b9f9c9f88470705d77",
+ "candidateFingerprint": "841fd570a98b288d6a3cbe6c8c0d0b26704bf17f0edb254a1d69546f6ca81906",
  "layerFingerprints": {
   "writeup": "8cd9b41b066f4451d29338706be7c472670ff91f40b0926199987e4dad33cbc2",
   "rashiEn": "094c26dd43800c7f7247fc2399c9d1d6a3a6c99a3eb87d16bb7dbd8413b2fa2b",
   "rashiLink": "3a637d19c84897f4de13db1c199d93d23e87734c3f45b1dd2423b0623bc180ce",
-  "segmentEn": "70001623f3106dbe71efcbe2403d7e82b74e2396bda310e83e8de4f05d80164a",
+  "segmentEn": "13f51289b4013889d12e41fc0e2e364e11065519cfb54e6c91d000f688b683b7",
   "layout": "0adf4eae6a60f1b7308c2c87700affa1e4bf6c89d652127cbedce087fb664399",
   "rashiHe": "e240831bc8c2302e6dc3865b2011840f9ce99e8ce38e49a33eafc092485befdf"
  },
@@ -344,16 +344,83 @@
     "handback": "72aedd02143300b5f837df77730f47afe272b33bfbb11eea7a67e66e9619a059"
    },
    "ledgerEntries": 176,
-   "ledgerClaims": 388,
+   "ledgerClaims": 388
+  },
+  {
+   "reviewId": "mc1-15b-c9",
+   "contextId": "aa6400b1bcd1fd8c8",
+   "role": "confirmation",
+   "candidateFingerprint": "841fd570a98b288d6a3cbe6c8c0d0b26704bf17f0edb254a1d69546f6ca81906",
+   "reviewerModel": "opus",
+   "agentId": "aa6400b1bcd1fd8c8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "3fccfa182542c8c347f2cc182055d9e9036699fe55b03eae063ec7dccf427576",
+    "handback": "0bb632fad1be82c802021387360d4642fc42d4e917ef1cdba1d6c6131297c66c",
+    "key": "85d042348b38953fdc33a2825673f430989619c43ffa42fa9105d6c1e3576bb8"
+   }
+  },
+  {
+   "reviewId": "mc1-15b-c10",
+   "contextId": "a747d844fb76a9ab3",
+   "role": "confirmation",
+   "candidateFingerprint": "841fd570a98b288d6a3cbe6c8c0d0b26704bf17f0edb254a1d69546f6ca81906",
+   "reviewerModel": "sonnet",
+   "agentId": "a747d844fb76a9ab3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8d41ed7d75c44329f2385e15d771448af3e3bb385182d4a152fd7432ba7c9426",
+    "handback": "1e0641673ad9cba3b78a9b643682c4de1c4e10fc346ebda64e0eae9a17158131",
+    "key": "cc9e044e9fb2cf1eefa8570b2e4bc1256dc1b40335b68e26ad4d381b3d1eff82"
+   }
+  },
+  {
+   "reviewId": "mc1-15b-l6",
+   "contextId": "a6fb7c65fcfb00c40",
+   "role": "ledger",
+   "candidateFingerprint": "841fd570a98b288d6a3cbe6c8c0d0b26704bf17f0edb254a1d69546f6ca81906",
+   "reviewerModel": "sonnet",
+   "agentId": "a6fb7c65fcfb00c40",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f35d429588f79c4d4c8e93ee4a0ace7cc46142d9220f6b023a178d6539ad65f0",
+    "handback": "6d89e75b30b4e0e6d08f28b3fdd8ee25211388d3e588fe5b6be362cdc714a948"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 326,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "fb58f74ca148ec44ae19ae1eeaa2bfc19f296f42d01e37e1f0195e129dfa524b",
- "independentRulingsSha256": "04825333353a28584db42423176765e8a95394a429f5eb62f1a2c3d11245e35c",
+ "adjudicationSha256": "a712594276c472750f890d9b5a82b68297bbaa61b8099716542651be4226a536",
+ "independentRulingsSha256": "1fabc3fe4e65e4fa382beb59db8efeebe637e2a7a2203458905505c7f165f98f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 2
  },
  "ownerLayerFlags": [
   "mc1-15b-c7 F15: Sefaria's English on segment yoma-015b-l09 explains 'that one he meets first' by slaughter in the north, while Rashi explains it by turning right from the ramp. Owner layer (the shown Gemara English); flagged for the owner, not changed here."
@@ -364,15 +431,13 @@
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
  ],
  "notes": [
-  "Reviews mc1-15b-c5, c6, l3 and l4 were run on a packet byte-identical to the v3 page (built before the Rashi line 9 bracket fix reached the built data), so they are listed as reviews of v3. Independent adjudicators mc1-15b-i5 and i6 were each run twice: the first runs did not name their id in their hand-back, so they were run again with their id; the first-run rulings agreed on every S1/S2 (none confirmed) and are not used."
+  "Reviews mc1-15b-c5, c6, l3 and l4 were run on a packet byte-identical to the v3 page (built before the Rashi line 9 bracket fix reached the built data), so they are listed as reviews of v3. Independent adjudicators mc1-15b-i5 and i6 were each run twice: the first runs did not name their id in their hand-back, so they were run again with their id; the first-run rulings agreed on every S1/S2 (none confirmed) and are not used.",
+  "Measured again on 2026-12-17 after an owner-approved correction of the shown Sefaria English (docs/reports/sefaria-english-outside-check-2026-12-17.md). Only the shown English changed; the write-up, Rashi English and links are as in the previous measured version. Two fresh blind reviews (mc1-15b-c9, mc1-15b-c10, opus and sonnet), a new ledger audit (mc1-15b-l6) and an independent sonnet adjudicator ruled on the corrected page.",
+  "The owner-layer flag on the shown Sefaria English listed above was corrected as an overlay in modules/yoma/assets/en_corrections.json on 2026-12-17."
  ],
  "roundLimitWaiver": {
   "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KXybsFgazUyFBHFrmDpDpa8",
   "date": "2026-12-17",
   "reason": "Owner chose 'Waive for 8a and 15b only': the superseded version 4454171d of 15b has three ledger audits (l2, l3, l4) because the lead built a review packet before the Rashi line 9 fix reached the built data, so a second round (c5, c6, l3, l4) reviewed that same version again. Every audit is listed; the final version has one ledger audit (l5) and two clean reviews on two models."
- },
- "withdrawn": {
-  "date": "2026-12-17",
-  "reason": "Withdrawn so the shown Sefaria English can be corrected: a reason (slaughter in the north) that Rashi does not give at l09. Five outside sources and two blind outside checkers confirmed the error (docs/reports/sefaria-english-outside-check-2026-12-17.md). The page is re-measured after the correction."
  }
 }
