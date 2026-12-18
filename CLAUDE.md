@@ -72,6 +72,7 @@ MySugya/
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
     measured_pr.py              Builds a measured page's write-up PR and record PR branches from one work folder
     content_lints.py            Regression lints for defect classes found on certified pages
+    sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
     build_image_prompts.py      On-demand infographic prompt builder (never stored in module data)
