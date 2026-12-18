@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-12b-c15",
+  "daf": "12b",
+  "pageReading": "L1-3: the amud opens inside Rav Pappa's answer begun at the foot of 12a: 'his service initiates him'; proof from a baraita (מי לא תניא): the vessels Moses made were consecrated by anointing, later vessels by their use in the service; here too his service initiates him. L4-6: Rav Dimi: on the common priest's belt Rabbi and R. Elazar b. R. Shimon dispute, one says kilayim, one says linen (unassigned). L6-12: the Gemara (תסתיים) tries to show Rabbi says kilayim from a baraita (only difference between High Priest and common priest is the belt, Rabbi; R. Elazar b. R. Shimon: not even the belt); when? not the rest of the year (eight vs four garments), so Yom Kippur; rejected (אמרי לא): rest of the year, in the shared garments. L13-19: Ravin: High Priest's belt on Yom Kippur all agree linen, rest of year all agree kilayim; dispute only on the common priest's belt all year: Rabbi kilayim, R. Elazar b. R. Shimon linen. L19-28: Rav Nachman bar Yitzchak: we learned it too: 'upon his flesh', why 'shall he put on'? R. Yehuda: to include turban and belt for terumat hadeshen; R. Dosa: to include the High Priest's Yom Kippur garments, fit for a common priest; Rabbi: two objections (High Priest's Yom Kippur belt is not the common priest's belt; garments used for severe sanctity used for light sanctity?), rather it includes worn garments. L29-31: R. Dosa follows his reasoning: 'and he shall leave them there' teaches genizah; R. Dosa: only not to be used on another Yom Kippur. L31-41: baraita: disqualification, another appointed; first returns; second: R. Meir all High Priesthood commandments on him; R. Yosei fit for neither; R. Yosei's incident of Yosef ben Elem of Tzippori, Sages ruled likewise, reasons enmity and raising in holiness. L41-42: Rabba bar bar Chana citing R. Yochanan: 'halakha' (catchword, continues on 13a). Rashi 57-61 explain 13a Gemara and sit under l41 per P14; Rashi 62 is the Rashi catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.oneLine", "sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.coreMove", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[0].text", "sugyot[1].argumentFlow[1].text", "sugyot[1].argumentFlow[4].label", "sugyot[1].argumentFlow[4].text", "sugyot[1].argumentFlow[5].label", "sugyot[1].argumentFlow[5].speaker", "sugyot[1].argumentFlow[5].text", "sugyot[1].misconceptions[0].correction", "sugyot[1].quizSeeds[0].answer"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker / P8 names",
+      "quote": "Rabbi Elazar son of Rav Nachman bar Yitzchak",
+      "hebrew": {"src": "g", "lines": [18, 19], "quote": "ורבי אלעזר בר' שמעון אומר של בוץ אמר רב נחמן בר יצחק"},
+      "problem": "Throughout the topic the names Rabbi Shimon and Rav Nachman bar Yitzchak are exchanged: the tanna is Rabbi Elazar son of Rabbi Shimon, and the one who says 'we learned it too' (אף אנן נמי תנינא) is Rav Nachman bar Yitzchak, not Rabbi Shimon (also in the hint, memoryAnchor, step-06 label/speaker/text: 'Rabbi Shimon cites a baraita').",
+      "fix": "Rabbi Elazar son of Rabbi Shimon; Rav Nachman bar Yitzchak says a baraita supports this (step-06 speaker: Rav Nachman bar Yitzchak)."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rav Nachman bar Yitzchak",
+      "hebrew": {"src": "g", "lines": [6, 6], "quote": "תסתיים דרבי הוא"},
+      "problem": "The attempted proof (תסתיים) is the anonymous Gemara; Rav Nachman bar Yitzchak speaks only from line 19. The step's own text says 'The Gemara suggests'.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[1].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer",
+      "quote": "A Mishnah is cited",
+      "hebrew": {"src": "g", "lines": [1, 1], "quote": "מי לא תניא כל הכלים"},
+      "problem": "תניא introduces a baraita, not a Mishnah; the step's speaker field itself says 'citing a baraita'.",
+      "fix": "A baraita is cited"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [3, 3], "quote": "הכא נמי עבודתו מחנכתו"},
+      "problem": "The topic is an analytical answer about initiation; no ruling is stated on its lines. A derived 'halacha follows' bottom line is beyond the page.",
+      "fix": "(empty)"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "he puts on the nine garments",
+      "hebrew": {"src": "p", "lines": [42, 42], "quote": "אמר אביי לובש שמונה ומהפך בצינורא"},
+      "problem": "Abaye on 12a says he puts on eight garments (שמונה), not nine.",
+      "fix": "he puts on the eight garments"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure/impure)",
+      "quote": "does not become pure for relatives",
+      "hebrew": {"src": "r", "lines": [56, 56], "quote": "ואינו מטמא לקרובים"},
+      "problem": "Rashi says he does not become impure (אינו מטמא) for relatives; 'pure' reverses it.",
+      "fix": "does not become impure for relatives"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.takeaway.text"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [41, 42], "quote": "אמר רבה בר בר חנה א\"ר יוחנן הלכה"},
+      "problem": "Nothing on the page speaks of later practice; the halakha statement is cut off at the foot of the amud, and the sentence also contradicts the takeaway's own 'cut off'.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en", "rashi[39].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English exchanged",
+      "quote": "garments of the High Priest in which he served within [the inner sanctum]",
+      "hebrew": {"src": "r", "lines": [1, 1], "quote": "עבודתו מחנכתו. עבודת יוה\"כ עצמה"},
+      "problem": "The English of Rashi 1 and Rashi 39 is exchanged. Rashi 1 says 'His service inducts him: the Yom Kippur service itself, valid only through a [High Priest]'; Rashi 39 (בגדי כהן גדול ששימש בהן לפנים) says 'garments of the High Priest in which he served within'.",
+      "fix": "rashi[1].en: 'His service inducts him' - the Yom Kippur service itself, which is valid only through a; rashi[39].en: garments of the High Priest in which he served within [the inner sanctum]"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[32].en", "rashi[41].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English exchanged",
+      "quote": "the days of the year - lest you say 'and he shall leave them there'",
+      "hebrew": {"src": "r", "lines": [32, 32], "quote": "והוה ליה למיכתב ומכנסי"},
+      "problem": "The English of Rashi 32 and Rashi 41 is exchanged. Rashi 32 (בשרו וגו' והוה ליה למיכתב ומכנסי) is 'his flesh, etc' - and it should have written 'and linen trousers'; Rashi 41 (ימות השנה שלא תאמר והניחם שם) is 'the days of the year - lest you say and he shall leave them there'.",
+      "fix": "Exchange the two English lines back."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[57].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says the opposite (valid/invalid)",
+      "quote": "his service is invalid",
+      "hebrew": {"src": "r", "lines": [57, 57], "quote": "ככהן גדול עבודתו כשירה"},
+      "problem": "Rashi says his service in eight garments is valid (כשירה), as the next line explains (he is indeed a High Priest).",
+      "fix": "his service is valid"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 150, "rashiLinesChecked": 62, "segmentsChecked": 15},
+  "notChecked": ["relatedSugyot targets (7b, 12a, 13a topic ids) cannot be checked from this packet", "verse wording beyond what the page and Rashi quote was not checked against an outside text"]
+}

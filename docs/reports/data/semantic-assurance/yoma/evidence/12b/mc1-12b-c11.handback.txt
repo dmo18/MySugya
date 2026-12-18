@@ -1,0 +1,24 @@
+I found 11 problems on Yoma 12b: 6 at S1, 4 at S2 and 1 at S3. My findings are in /tmp/mc3/12b/c11/findings.json, and `reviewer_selfcheck.py` reports no form problems.
+
+I read the Hebrew page and Rashi first, then checked every write-up field (about 95), all 62 Rashi lines and all 15 segments.
+
+**S1 (6)**
+- The speaker of the Yosef ben Elem story (`sugyot[2].argumentFlow[1]`) is given as Rabba bar bar Chana. It is Rabbi Yosei, inside the baraita.
+- `sugyot[2].display.whats` says the replacement priest "is permitted a widow". Rashi says ומוזהר על האלמנה, so he is forbidden one.
+- Rashi 40 English says the garments are "invalid" for the common priest. The Hebrew says valid (שכשרים).
+- Rashi 57 English says the service is "invalid". The Hebrew says valid (עבודתו כשירה).
+- The English of Rashi 33 and Rashi 49 is swapped between the two lines.
+- `sugyot[0].prerequisiteKnowledge[0]` says "nine garments". The 12a context lines say eight (לובש שמונה). The Hebrew I quoted for this finding is from 12b line 1, because the 12a line is not one I can cite. The check passed, but the quote does not show eight against nine.
+
+**S2 (4)**
+- `sugyot[0].finalRuling` is filled in on a topic that states no ruling (P3).
+- `sugyot[0].display.whats` credits Rashi's explanation to the Gemara.
+- `sugyot[1].display.whats` adds "This became the accepted practice in later generations", which is not on the page.
+- `sugyot[1].learning.ahaMoment` adds a Rambam ruling, which is not on the page.
+
+**S3 (1, marked doubt)**
+- `sugyot[0].argumentFlow[0].speaker` says "Rav Pappa". That is correct, but his name appears only on 12a. P15 may make this S2.
+
+**Not checked:** the related-topic targets, Rashi's references to Yoma 23b and Tamid, and the "Tosefta" wording in the English shown for segment l31. I also left to the lead whether the Rashi catchword (Rashi 62) belongs under the Gemara catchword row.
+
+mc1-12b-c11: S1 6, S2 4, S3 1

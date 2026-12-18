@@ -663,6 +663,782 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-12b-i6",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a390333b3ad6e00d0",
+   "rulings": {
+    "mc1-12b-c9": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s01 whats says 'valid only by a High Priest', matching Rashi 'שאינה כשירה אלא בכהן'; the word invalid exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 fields name Rav Nachman bar Yitzchak for 'אמר רב נחמן בר יצחק אף אנן'; Rabbi Yehuda appears only for 'דברי ר' יהודה' in the clean text, so the swap is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 whats, argumentFlow[5].text and visualizableElements[1] credit 'מצנפת ואבנט להרמת הדשן דברי ר' יהודה' to Rabbi Yehuda; the wrong credit is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[3].text says 'Rashi explains that on this reading', matching Rashi 18-19 'דכהן גדול בשל כלאים ואשמעינן דשל הדיוט דבוץ'; crediting the Gemara is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 argumentFlow[1].speaker is 'Rabbi Yosei', right for 'אמר ר' יוסי מעשה ביוסף בן אלם'; Rabba bar bar Chana there is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 ahaMoment has no sentence about later practice; the halakha line 'הלכה' is cut off and the clean text claims nothing, so the addition is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds[1].question says 'What two reasons', matching 'משום איבה ... משום מעלין בקודש ולא מורידין'; 'three' is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is empty, right for the cut-off 'אמר רבה בר בר חנה א\"ר יוחנן הלכה'; the filled ruling is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 21 English 'wear equally, namely the tunic and the trousers' translates 'שוין בהם דהיינו כתונת ומכנסים'; the exchange is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 54 English translates 'שאינו אלא מלא מחתה ... ואין שם לכלוך בגדים'; the exchange is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 22 English 'and the turban, there is nothing between them except' translates 'ומצנפת ואבנט אין ביניהם אלא'; the exchange is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 35 English 'the turban and the belt, because it is written only' translates 'משום דלא כתיב אלא'; the exchange is planted."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 40 English says 'valid for the common priest', matching 'שכשרים להדיוט כל'; 'invalid' is planted."
+     }
+    },
+    "mc1-12b-c10": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 whats contains no general rule about doubt; the sentence on 'עבודתו מחנכתו' is only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 7 English 'b'Rabbi Shimon,' etc, and we do not read' translates 'ברבי שמעון כו' ולא גרסינן ביום'; the swap is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 22 English 'and the turban, there is nothing between them except' translates 'ומצנפת ואבנט אין ביניהם אלא'; the swap is planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 30 English 'the removal of the ashes it is written' translates 'תרומת הדשן כתיב'; the swap is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 33 English 'upon his flesh,' since it already wrote at the start' translates 'בד על בשרו דהא כתיב ברישיה'; the swap is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 57 English says 'his service is valid', matching 'עבודתו כשירה' and 'דהא כה\"ג הוא'; 'invalid' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 finalRuling is empty and the takeaway is open_question on 'לא נחלקו אלא באבנטו של כהן הדיוט'; the filled ruling is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean coreMove says 'Rashi explains that the first is linen', matching Rashi 44-46 'לא זהו אבנטו הכשר להדיוט ... של בוץ'; crediting the Gemara is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 takeaway has no Rambam sentence; nothing on 'שני אינו ראוי' mentions him, so the addition is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 argumentFlow[2].speaker is 'Rabba bar bar Chana in the name of Rabbi Yochanan', matching 'אמר רבה בר בר חנה'; 'Rabbi Yosei' is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds[1].question says 'What two reasons', matching 'משום איבה ... משום מעלין בקודש'; 'three' is planted."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Rashi 58-61 ('שחוזר שני לעבודתו', 'פשיטא', 'מהו דתימא') explain 13a's Gemara yet link only l41, while l42 'הלכה' is the last Gemara line; P14 makes any other placement S2, so raised from S3. Rashi 57 ('שאם עבר ועבד') begins such a comment and likewise lacks l42."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12b-i7",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a14345c173e99b83b",
+   "rulings": {
+    "mc1-12b-c11": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[2].argumentFlow[1].speaker is 'Rabbi Yosei', correct for 'אמר רבי יוסי: מעשה ביוסף בן אלם'; the finding describes only the planted change."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 display.whats says 'is forbidden a widow', matching Rashi 'ומוזהר על האלמנה'; only the plant says permitted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=40 English reads 'which are valid for the common priest', matching 'שכשרים להדיוט'; only the plant says invalid."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=57 English reads 'his service is valid', matching 'עבודתו כשירה'; only the plant says invalid."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=33 English is 'upon his flesh,' since it already wrote at the start' for 'בד על בשרו דהא כתיב ברישיה', and n=49 is the worn-out/cooked text for 'שחקים דוקא'; the exchange is only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s01 prerequisiteKnowledge[0] says 'puts on the eight garments', matching 12a 'לובש שמונה ומהפך בצינורא'; only the plant says nine."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 finalRuling is empty; the quoted 'The halacha follows this conclusion' sentence exists only in the planted copy."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 display.whats reads 'Rashi explains that the Yom Kippur service is valid only by a High Priest', crediting Rashi correctly ('עבודת יוה\"כ עצמה שאינה כשירה אלא בכהן'); only the plant credits the Gemara."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 display.whats has no 'accepted practice in later generations' sentence; the dispute stays open ('רבי דוסא אומר שלא ישתמש בהן'). Only the plant adds it."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 learning.ahaMoment has no Rambam sentence; only the planted copy adds it."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean s01 argumentFlow[0].speaker is 'Rav Pappa', a name that stands only at the foot of 12a ('ורב פפא אמר / עבודתו'); this amud's line 1 'עבודתו מחנכתו' names no speaker. P15: a speaker named only on the previous amud, outside a background-only prerequisiteKnowledge item, is S2 (13a precedent)."
+     }
+    },
+    "mc1-12b-c12": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=11 English is 'Priest serves in [a belt] of kilayim, and [the baraita] says', matching 'גדול משמש בשל כלאים וקאמר'; the swap is only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=45 English is 'the belt fit for the common priest - for behold it is', matching 'אבנטו הכשר להדיוט שהרי הוא'; swap only in the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=19 English is 'the common priest's is linen, and as for your objection that there is plenty of difference anyway', matching 'ודקאמרת טובא איכא'; swap only in the plant."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=58 English is 'since he is indeed a valid High Priest...', matching 'דהא כה\"ג הוא אלא דאמרו רבנן'; swap only in the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 display.whats says 'It rejects this: the baraita may speak of the rest of the year', matching 'אמרי לא'; 'accepts' is only in the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 argumentFlow[6].speaker is 'Rabbi Dosa', matching 'רבי דוסא אומר להביא'; only the plant names Rav Nachman bar Yitzchak."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 argumentFlow[7] label and text say 'two objections', matching 'שתי תשובות בדבר'; 'three' is only in the plant."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 learningBlocker says 'the High Priest's two belts', matching Ravin 'ביום הכפורים... של בוץ, בשאר ימות השנה... של כלאים'; 'three' is only in the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 memoryAnchor reads 'two names, two views, no match', matching 'רבי ורבי אלעזר ברבי שמעון'; 'three' is only in the plant."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s02 coreTension has no 'between the three priests'; it speaks of the baraita about the two priests ('אין בין כהן גדול לכהן הדיוט'). Only the plant is wrong."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 takeaway.text has no 'general rule that a doubt is always treated stringently' sentence; only the plant adds it."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 display.whats opens 'A baraita: if a disqualification befell', matching 'תנו רבנן: אירע בו פסול'; 'Mishnah' is only in the plant."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is empty; the Rabbi Yochanan statement stops at 'אמר רבה בר בר חנה אמר רבי יוחנן: הלכה'. The filled ruling is only in the plant."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 argumentFlow[2].speaker is 'Rabba bar bar Chana in the name of Rabbi Yochanan', matching 'אמר רבה בר בר חנה'; only the plant says Rabbi Yosei."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Clean s01 argumentFlow[0].speaker 'Rav Pappa' rests on 12a's last line 'ורב פפא אמר עבודתו'; line 1 of 12b 'עבודתו מחנכתו' names no speaker. P15: a speaker named only on the previous amud outside background is S2."
+     }
+    },
+    "mc1-12b-l6": {
+     "yoma-12b-s01|learning.learningBlocker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Line 3 says only 'עבודתן מחנכתן' (their service initiates them) while 'מקדשתן' is kept for Moses's anointed vessels; saying the baraita says they 'were consecrated' by use is loose wording, but the Sefaria gloss ('renders them fit') supports the sense and no learner is misled about who or what, so S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12b-i8",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a1708a87e5463f66e",
+   "rulings": {
+    "mc1-12b-c13": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean text has Rabbi Meir on the first view (l33 'דברי ר' מאיר') and Rabba bar bar Chana for Rabbi Yochanan (l41 'א\"ר יוחנן'); only the planted exchange is wrong, clean oneLine, whats, steps and misconceptions are correct."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[1].speaker is Rabbi Yosei, matching l35 'אמר ר' יוסי מעשה'; the finding reports only the planted change."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is empty, as P3 requires for an open question; the text 'הלכה' (l42) is cut off. Finding describes only the planted fill."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment has no Rambam or later-practice sentence; it rests on 'איבה' and 'מעלין בקודש ולא מורידין' (l35). Only the plant is wrong."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[1] says 'becoming impure for relatives', matching Rashi 'ואינו מטמא לקרובים'; only the planted 'pure' is wrong."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[0].prerequisiteKnowledge[0] says 'eight garments', matching 12a context 'אמר אביי לובש שמונה ומהפך בצינורא'; only the plant says nine."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean oneLine says 'cites a baraita in support', correct for l19 'תנינא ... דברי רבי יהודה' (a baraita); only the plant says Mishnah."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 15 reads 'and it teaches us that the common priest's is kilayim' for 'ואשמועינן דשל הדיוט דכלאים' and Rashi 29 reads 'is the one who says it is of kilayim' for 'הוא דאמר של כלאים'; the swap is only in the planted copy."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 24 reads 'and Rav Dimi there is no substantive difference' for 'לרב דימי ליכא מידי' and Rashi 46 reads 'linen, whereas the common priest's, all the days' for 'של בוץ ודכהן הדיוט כל הימים'; both correct, the swap is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 40 reads 'which are valid for the common priest' for 'שכשרים להדיוט'; only the plant says invalid."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "Rashi 62 'כיון' is a catchword that opens a comment on 13a's Gemara and is linked to l42, the catchword row 'הלכה'. P14 says the catchword row is not a Gemara line and such Rashi shows under l41 ('אמר רבה בר בר חנה א\"ר יוחנן'); placed elsewhere it is S2. Reviewer's S3 is raised to S2 per P14."
+     }
+    },
+    "mc1-12b-c14": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is 'Rav Dimi', matching l4 'כי אתא רב דימי אמר'; only the plant says Rabbi Yehuda."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean oneLine, whats, coreTension and step-01 text all say Rav Dimi reports, matching l4 'כי אתא רב דימי אמר'; the Rabbi Yehuda wording is planted only."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean memoryAnchor reads 'Rav Dimi: two names, two views, no match', matching l4 'כי אתא רב דימי אמר'; only the plant is wrong."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean misconception reads 'Rav Dimi and Ravin give opposite reports', matching l4 'כי אתא רב דימי' and l13 'כי אתא רבין'; only the plant is wrong."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean correction says Rav Dimi did not specify, matching Rashi 25 'לא פירש הי מינייהו' and l4; the Rabbi Yehuda wording is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean step-06 text says 'Rabbi Yehuda says it includes the turban and the belt', matching l21-22 'להביא מצנפת ואבנט ... דברי ר' יהודה'; the Rav Dimi wording is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'Rabbi Yehuda reads \"he shall put on\" as including the turban and belt', matching l21-22 'דברי ר' יהודה'; only the plant says Rav Dimi."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[1].item names 'Rabbi Yehuda (turban and belt)', matching 'להביא מצנפת ואבנט ... דברי ר' יהודה'; only the plant is wrong."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, matching its open_question takeaway (P3); only the plant fills it."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean quizSeeds[1].question says 'What two reasons', matching l35 'כ\"ג משום איבה כהן הדיוט משום מעלין בקודש' (two reasons); only the plant says three."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment has no later-practice sentence and rests on 'איבה' and 'מעלין בקודש ולא מורידין'; only the plant adds it."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[1] says 'becoming impure for relatives', matching Rashi 'ואינו מטמא לקרובים'; only the plant says pure."
+     },
+     "F13": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 15 reads 'and it teaches us that the common priest's is kilayim' for 'ואשמועינן דשל הדיוט דכלאים'; the Rashi 45 English there is planted."
+     },
+     "F14": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 45 reads 'the belt fit for the common priest - for behold it is' for 'אבנטו הכשר להדיוט'; the Rashi 15 English there is planted."
+     },
+     "F15": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 2 reads 'High Priest, and his performing it inducts him ... Their anointing consecrated them' for 'משיחתן מקדשתן'; the Dosa English there is planted."
+     },
+     "F16": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 55 reads 'Dosa follows his reasoning ... and leave them there' for 'דוסא לטעמיה ... והניחם שם'; the Rashi 2 English there is planted."
+     },
+     "F17": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 40 reads 'which are valid for the common priest' for 'שכשרים להדיוט'; only the plant says invalid."
+     },
+     "F18": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean whats of sugyot[0] says 'Rashi explains that the Yom Kippur service is valid only by a High Priest', matching Rashi 1 'עבודת יוה\"כ עצמה שאינה כשירה אלא בכהן'; only the plant credits the Gemara."
+     }
+    },
+    "mc1-12b-l7": {
+     "yoma-12b-s03|display.hint": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew l35 'ואמרו חכמים: ראשון חוזר לעבודתו ... כהן גדול משום איבה. כהן הדיוט משום מעלין בקודש ולא מורידין' gives the two reasons with no named speaker (Sefaria shows 'The Gemara explains'), while the write-up gives them to 'Rabbi Yosei and the Sages'; the page cannot decide the layer and the hint is a hedged question, so a minor attribution point, S3 (P5)."
+     },
+     "yoma-12b-s03|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew l35 'ואמרו חכמים: ראשון חוזר לעבודתו ... כהן גדול משום איבה. כהן הדיוט משום מעלין בקודש ולא מורידין' gives the two reasons with no named speaker (Sefaria shows 'The Gemara explains'), while the write-up gives them to 'Rabbi Yosei and the Sages' as their reasoning; unattributed in the Hebrew, nothing contradicts it, S3 (P5 inference worded as the write-up's)."
+     },
+     "yoma-12b-s03|learning.learningBlocker": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew l35 'ואמרו חכמים: ראשון חוזר לעבודתו ... כהן גדול משום איבה. כהן הדיוט משום מעלין בקודש ולא מורידין' gives the two reasons with no named speaker (Sefaria shows 'The Gemara explains'), while the write-up gives them to Rabbi Yosei's own ruling-out; the reason sits inside his narrated incident and the Hebrew does not contradict it, so S3 (P5)."
+     },
+     "yoma-12b-s03|misconceptions[0].correction": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Hebrew l35 'ואמרו חכמים: ראשון חוזר לעבודתו ... כהן גדול משום איבה. כהן הדיוט משום מעלין בקודש ולא מורידין' gives the two reasons with no named speaker (Sefaria shows 'The Gemara explains'), while the write-up gives them to Rabbi Yosei ('because one raises in holiness and does not lower' = 'מעלין בקודש ולא מורידין'); the Hebrew does not decide the speaker, S3 (P5)."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12b-i9",
+   "adjudicatorModel": "sonnet",
+   "agentId": "ad7d9ce0c83e0007a",
+   "rulings": {
+    "mc1-12b-c15": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean page names Rabbi Elazar son of Rabbi Shimon and Rav Nachman bar Yitzchak correctly, matching 'אמר רב נחמן בר יצחק: אף אנן נמי תנינא' and 'רבי אלעזר ברבי שמעון'; step-06 speaker is Rav Nachman bar Yitzchak. The finding describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-02 speaker is 'Gemara', right for 'תסתיים דרבי הוא'; Rav Nachman bar Yitzchak appears only in step-06. The finding describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean step-02 text says 'A baraita is cited', right for 'מי לא תניא כל הכלים'. The finding describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty, as the analytical 'הכא נמי עבודתו מחנכתו' requires. The finding describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean prerequisiteKnowledge[0] says Abaye 'puts on the eight garments', matching 'לובש שמונה ומהפך בצינורא'. The finding describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'does not become impure for relatives', matching Rashi 'ואינו מטמא לקרובים'. The finding describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway text ends 'begins at the foot of the amud and is cut off'; no later-practice sentence exists for 'אמר רבה בר בר חנה א\"ר יוחנן הלכה'. The finding describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=1 English is 'His service inducts him... valid only through a' and n=39 is 'garments of the High Priest in which he served within', each matching its Hebrew ('עבודתו מחנכתו', 'בגדי כהן גדול ששימש בהן לפנים'). The finding describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=32 English is 'his flesh, etc... it should have written' and n=41 is 'the days of the year - lest you say', matching 'והוה ליה למיכתב ומכנסי' and 'ימות השנה שלא תאמר והניחם שם'. The finding describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=57 English reads 'his service is valid', matching 'עבודתו כשירה'. The finding describes only a planted change; the clean text is right."
+     }
+    },
+    "mc1-12b-c16": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=35 English is 'the turban and the belt, because it is written only' and n=40 is 'on Yom Kippur, which are valid for the common priest', matching 'מצנפת ואבנט. משום דלא כתיב אלא' and 'ביום הכפורים שכשרים להדיוט'. The finding describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=36 English is 'linen garment... shall wear, to teach you' and n=50 is 'a pot for his master', matching 'מדו בד ובמכנסים כתב ילבש ללמדך' and 'קדרה לרבו לא ימזוג'. The finding describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-08 label and text say 'two objections', matching 'שתי תשובות בדבר'. The finding describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean learningBlocker says 'the High Priest's two belts', matching Ravin 'ביום הכפורים דברי הכל של בוץ... בשאר ימות השנה של כלאים'. The finding describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean memoryAnchor says 'Rav Dimi: two names, two views, no match', matching 'רבי ורבי אלעזר ברבי שמעון חד אמר... וחד אמר'. The finding describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'is forbidden a widow', matching Rashi 'ומוזהר על האלמנה'. The finding describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0] ahaMoment has no Rambam sentence; it speaks only of 'עבודתו מחנכתו' as in the Hebrew. The finding describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2] ahaMoment has no general-rule-of-doubt sentence; it ends at 'משום מעלין בקודש ולא מורידין'. The finding describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, right for the cut-off 'אמר רבה בר בר חנה... הלכה'. The finding describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean whats says 'Rashi explains that the Yom Kippur service is valid only by a High Priest', correctly attributing 'שאינה כשירה אלא בכהן גדול' to Rashi, not the Gemara. The finding describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Page cannot clearly decide whether the reasons ('כהן גדול משום איבה, כהן הדיוט משום מעלין בקודש ולא מורידין') belong to Rabbi Yosei's report or to the Gemara's explanation; the Hebrew has no marker, but Sefaria's shown English says 'The Gemara explains', and step-02 is labelled speaker Rabbi Yosei while the reasons sit inside it. Ruled at reviewer's severity on doubt; logged S3, never fails a page (P5 attribution minor)."
+     }
+    },
+    "mc1-12b-c17": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=13 English is 'there is plenty of difference anyway. rather, is it not - on Yom', matching 'טובא איכא: אלא לאו ביום'. The finding describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=51 English is 'But this does not seem right to me', matching 'ואין נראה בעיני דבשלמא גבי'. The finding describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=57 English reads 'his service is valid', matching 'עבודתו כשירה'. The finding describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi n=1 English reads 'valid only through a', matching 'שאינה כשירה אלא בכהן'. The finding describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats, step-03 speaker and text, and misconception correction say Rabba bar bar Chana in the name of Rabbi Yochanan, matching 'אמר רבה בר בר חנה אמר רבי יוחנן'. The finding describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-06 speaker is Rav Nachman bar Yitzchak, matching 'אמר רב נחמן בר יצחק: אף אנן נמי תנינא'. The finding describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean step-08 label and text say 'two objections', matching 'שתי תשובות בדבר'. The finding describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean coreMove says 'Rashi explains that the first is linen and the common priest's is kilayim', correctly crediting Rashi (n=44-46 'שהרי הוא של בוץ ודכהן הדיוט כל הימים דכלאים'). The finding describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean learningBlocker says 'the High Priest's two belts', matching 'ביום הכפורים דברי הכל של בוץ... בשאר ימות השנה... של כלאים'. The finding describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty, right for the analytical 'עבודתו מחנכתו'. The finding describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0] takeaway text has no doubt or stringency sentence; it stays on 'הכא נמי עבודתו מחנכתו'. The finding describes only a planted change; the clean text is right."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean prerequisiteKnowledge[1] says 'becoming impure for relatives', matching Rashi 'ואינו מטמא לקרובים'. The finding describes only a planted change; the clean text is right."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Rashi's Hebrew is 'דהיינו כתונת ומכנסים ומצנפת ואבנט, אין ביניהם אלא אבנט', so the shared garments listed do include the belt (four garments, as the common priest wears four); the step's '(Rashi: tunic, trousers, turban and belt)' and the glossary 'tunic, trousers, turban, belt' are accurate. The finding misreads the list."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-12b-i10",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a30046ea871277f67",
+   "rulings": {
+    "mc1-12b-c18": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean sugyot[1].argumentFlow[0].speaker is 'Rav Dimi', matching 'כי אתא רב דימי אמר'; the finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text already has Rav Nachman bar Yitzchak citing the baraita ('אמר רב נחמן בר יצחק אף אנן') and Rabbi Dosa on the Yom Kippur garments ('רבי דוסא אומר להביא'); no swap in the clean fields, only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].display.whats already says 'Rashi explains that the Yom Kippur service is valid only by a High Priest' ('שאינה כשירה אלא בכהן'); describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway.text has no Rambam sentence ('הכא נמי עבודתו מחנכתו' is all it rests on); describes only a planted addition."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty; the finding describes only a planted 'The halacha follows' text ('עבודתו מחנכתו מי לא תניא')."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'does not become impure for relatives', matching Rashi 'ואינו מטמא לקרובים'; only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean quiz question says 'What two reasons', matching 'משום איבה' and 'משום מעלין בקודש'; only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[6].en is 'the belt of the common priest, Rabbi and Rabbi Eliezer' and rashi[25].en 'did not specify which of them said it is of', matching 'לא פירש הי מינייהו'; only a planted exchange."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[38].en is 'garments. Rabbi Dosa says: to include' and rashi[57].en the 'he does not serve in the Temple' text, matching 'ר' דוסא אומר להביא' and 'אינו משמש במקדש'; only a planted exchange."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[40].en says 'which are valid for the common priest', matching 'שכשרים להדיוט'; only a planted change."
+     }
+    },
+    "mc1-12b-c19": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean learningBlocker says 'The baraita says they were initiated by their use', matching 'מי לא תניא כל הכלים'; only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway.text has no later-generations sentence ('הכא נמי עבודתו מחנכתו'); only a planted addition."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is empty; only a planted ruling ('הכא נמי עבודתו מחנכתו')."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].speaker is 'Gemara', matching the question 'אימת אי נימא'; only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[6].speaker is 'Rabbi Dosa', matching 'רבי דוסא אומר להביא'; only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[7] says 'Rabbi's two objections', matching 'שתי תשובות בדבר'; only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean learningBlocker says 'the High Priest's two belts', matching Ravin 'ביום הכפורים דברי הכל'; only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean memoryAnchor says 'two names, two views', matching 'רבי ורבי אלעזר ברבי שמעון'; only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'is forbidden a widow', matching Rashi 'ומוזהר על האלמנה'; only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[1].en says 'valid only through a', matching 'שאינה כשירה אלא בכהן'; only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en reads 'Priest serves in [a belt] of kilayim, and [the baraita] says', matching 'גדול משמש בשל כלאים'; only a planted exchange."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[52].en reads 'the taking out of the ashes ... further on (23b)', matching 'הוצאת הדשן אמרינן לקמן'; only a planted exchange."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en reads 'in those that are equal', matching 'בהנך דשוין'; only a planted exchange."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[28].en reads 'we too have learned this - that Rabbi', matching 'אף אנן נמי תנינא'; only a planted exchange."
+     }
+    }
+   }
   }
  ]
 }

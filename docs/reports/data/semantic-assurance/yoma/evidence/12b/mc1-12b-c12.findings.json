@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-12b-c12",
+ "daf": "12b",
+ "pageReading": "Line 1-3: continuing from 12a, 'his service initiates him', proved by baraita on Moses's vessels (anointing) vs later vessels (service). Lines 4-6: Rav Dimi, Rabbi and R. Elazar b. R. Shimon dispute common priest's belt, kilayim vs linen. Lines 6-13: Gemara proof Rabbi=kilayim from baraita 'only difference is the belt'; asks when; Yom Kippur; rejected: rest of year, shared four garments. Lines 13-19: Ravin: HP belt linen on YK, kilayim otherwise by all; dispute only common priest's belt; Rabbi kilayim, R. Elazar linen. Lines 19-28: Rav Nachman bar Yitzchak baraita on 'upon his flesh': R. Yehuda turban and belt; R. Dosa HP's YK garments fit for common priest; Rabbi two answers, then shechakin. Lines 29-31: R. Dosa follows his view on 'leave them there'. Lines 31-40: baraita: disqualified HP replaced, first returns; second: R. Meir all HP mitzvot, R. Yosei neither; Yosef ben Elem incident; reasons eivah and ma'alin. Line 41-42: Rabba bar bar Chana citing R. Yochanan: 'halakha', cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the belt fit for the common priest - for behold it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "גדול משמש בשל כלאים"
+   },
+   "problem": "Rashi 11 says the High Priest serves in kilayim and the baraita says; the English is the translation of Rashi 45 (the belt fit for the common priest).",
+   "fix": "High Priest serves in [a belt] of kilayim, and [the baraita] says"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "Priest serves in [a belt] of kilayim, and [the baraita] says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אבנטו הכשר להדיוט"
+   },
+   "problem": "Rashi 45 explains 'the belt fit for the common priest - for behold it is [linen]'; the English shown is the translation of Rashi 11.",
+   "fix": "the belt fit for the common priest - for behold it is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "since he is indeed a valid High Priest, only the Sages said he should not serve that way because of rivalry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ודקאמרת טובא איכא"
+   },
+   "problem": "Rashi 19 ends the comment on 'there is plenty of difference'; the English shown is the translation of Rashi 58 (about the second priest serving in eight garments).",
+   "fix": "and as for your objection that there is plenty of difference anyway - ... 'that the second returns to his service' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the common priest's is linen, and as for your objection that there is plenty of difference anyway -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דהא כה\"ג הוא אלא דאמרו רבנן"
+   },
+   "problem": "Rashi 58 says he is a valid High Priest but the Sages said not to serve because of rivalry, in four garments invalid; English shown belongs to Rashi 19.",
+   "fix": "since he is indeed a valid High Priest, only the Sages said he should not serve that way because of rivalry; but in four garments it is certainly invalid, since he is missing garments."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "It accepts this: the baraita may speak of the rest of the year",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמרי לא לעולם בשאר ימות"
+   },
+   "problem": "The Gemara rejects the Yom Kippur suggestion (אמרי לא, actually the rest of the year); 'accepts' reverses it and contradicts the same sentence.",
+   "fix": "It rejects this: the baraita may speak of the rest of the year"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רבי דוסא אומר להביא"
+   },
+   "problem": "Step 7 is Rabbi Dosa's position (a baraita), not Rav Nachman bar Yitzchak speaking.",
+   "fix": "Rabbi Dosa, in a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שתי תשובות בדבר"
+   },
+   "problem": "Hebrew says two answers; the text itself lists two; summary says two.",
+   "fix": "two objections"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "High Priest's three belts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כהן גדול ביום הכפורים"
+   },
+   "problem": "According to Ravin the High Priest has two belts (linen on Yom Kippur, kilayim rest of year), not three.",
+   "fix": "the High Priest's two belts",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, doubt",
+   "quote": "three names, three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבי ורבי אלעזר ברבי שמעון"
+   },
+   "problem": "Rav Dimi names two sages with two views, not three names and three views.",
+   "fix": "two names, two views, no match",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "between the three priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אין בין כהן גדול לכהן הדיוט"
+   },
+   "problem": "The baraita compares two priests, the High Priest and the common priest.",
+   "fix": "between the High Priest and the common priest"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא נחלקו אלא באבנטו"
+   },
+   "problem": "Nothing on this amud mentions a general rule about doubt; added claim beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "A Mishnah: if a disqualification befell",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אירע בו פסול"
+   },
+   "problem": "The passage is introduced by תנו רבנן, a baraita, not a Mishnah (oneLine and the argument flow say baraita).",
+   "fix": "A baraita: if a disqualification befell"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   },
+   "problem": "No ruling is stated on the page; the Rabbi Yochanan statement is cut off, and the field restates the takeaway. Must be empty.",
+   "fix": "empty string"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבה בר בר חנה"
+   },
+   "problem": "Step 3 is Rabba bar bar Chana quoting Rabbi Yochanan, as its own text says; speaker field names Rabbi Yosei.",
+   "fix": "Rabba bar bar Chana, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 speaker named only on previous amud",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עבודתו מחנכתו"
+   },
+   "problem": "This amud names no speaker for 'his service initiates him'; Rav Pappa appears only on the foot of 12a.",
+   "fix": "Gemara (continuing from the end of 12a)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "relatedSugyot targets (7b, 13a, 12a ids) not checkable from packet",
+  "Sefaria English only compared for gross errors"
+ ]
+}

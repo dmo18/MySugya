@@ -1,0 +1,14 @@
+mc1-12b-l8
+1. Entries filled: 193 across the 3 topics (yoma-12b-s01, s02, s03). These cover SEMANTIC and METADATA entries, and the dafLevel entries sit under s01.
+2. Claims quoted: 385, each with Hebrew copied from the cited Gemara line, Rashi entry or segment. Previous-amud quotes (src "p", from 12a lines 35-45) are used only for the topic-1 speaker "Rav Pappa (continued from 12a)" and prerequisiteKnowledge[0]. They are marked previousAmudContext, and topic 1 carries a `continuity` block (12a lines 33-45).
+3. Defects recorded: none (S1 0, S2 0, S3 0). No field needed a defect entry, and I wrote no leadRuling.
+4. Per-topic fields: dafEndState is MID_SENTENCE for all three topics, since the amud ends "אמר רבה בר בר חנה א"ר יוחנן / הלכה". The staleContentSweep is filled with notes, and every category is found:false.
+5. Checker result: `ledger-check` prints "ledger check: PASS" with no problems.
+
+Two things the lead may want to check:
+- The glossary entries for kilayim and butz quote only the Hebrew term. The "wool and linen" and "fine linen" definitions are lexical, and the page does not state them.
+- Rabbi Dosa's "not to be used on another Yom Kippur" completes on line 31, outside topic s02 (lines 4-30). I rested it on Rashi entries 42-43 and on line 30's "רבי דוסא אומר שלא".
+
+Nothing to report on the Sefaria English or the Hebrew layout.
+
+The filled ledger is at /tmp/mc5/12b/l8/ledger.json. The fill script is /tmp/mc5/12b/l8/fill.py.

@@ -1,0 +1,19 @@
+Review of Yoma 12b. The findings file is /tmp/mc3/12b/c12/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+
+I read the Hebrew first, then Rashi, then the write-up field by field. I checked 14 segments, 62 Rashi lines and the whole write-up: summary, glossary and three topics.
+
+Main problems:
+- **Rashi English swapped between lines:** 11 and 45 are exchanged, and 19 and 58 are exchanged (F1-F4, S1). Each English line translates the other line's Hebrew.
+- **Topic 2 (belt), wrong direction:** the whats says the Gemara "accepts" the Yom Kippur suggestion, but the Hebrew has the Gemara reject it ("אמרי לא לעולם").
+- **Topic 2, wrong speaker:** argumentFlow[6] names Rav Nachman bar Yitzchak where Rabbi Dosa speaks.
+- **Topic 2, wrong numbers:** "three objections" where the Hebrew says two; "High Priest's three belts" where Ravin gives two. "Three names, three views" is probably wrong too (doubtful).
+- **Topic 2, added claim:** the takeaway adds a "general rule that a doubt is always treated stringently", which is not on the page.
+- **Topic 3 (replacement High Priest), wrong layer:** the whats says "A Mishnah", but the passage opens with תנו רבנן, a baraita.
+- **Topic 3, finalRuling:** it is filled in although no ruling is stated and the Rabbi Yochanan statement is cut off. Under P3 it must be empty.
+- **Topic 3, wrong speaker:** argumentFlow[2] names Rabbi Yosei; the speaker is Rabba bar bar Chana quoting Rabbi Yochanan.
+- **Topic 1, speaker only on previous amud:** argumentFlow[0] names Rav Pappa, who appears only at the foot of 12a. This is S2 under P15.
+- **Minor (S3):** "between the three priests" in topic 2's coreTension.
+
+Not checked: whether the relatedSugyot targets (7b, 12a, 13a) are the right ones, because the packet does not show them. I compared the Sefaria English shown only for gross errors and found none.
+
+Review id mc1-12b-c12. Findings: S1 = 8, S2 = 6, S3 = 1 (15 in total). Of these, F8 (S1) and F9 (S2) are marked doubtful.

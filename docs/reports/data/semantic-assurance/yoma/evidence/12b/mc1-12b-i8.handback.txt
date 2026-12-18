@@ -1,0 +1,19 @@
+Rulings for Yoma 12b are in /tmp/adj4/12b/rulings.json. It follows the brief's format, with ledger rulings under "ledgerRulings".
+
+I checked every finding against the clean text in packet.json, reading the whole field each finding touches and not only the quoted words. The clean text is correct everywhere the planted findings point. These were verified:
+- Speakers: Rav Dimi on the first report, Rabbi Yehuda on the turban and belt reading, Rabbi Meir and Rabbi Yosei on the replacement, and Rabbi Yosei telling the Yosef ben Elem incident.
+- Wording: "eight garments", "impure for relatives", "baraita" and "two reasons".
+- Fields that should be empty or free of added claims: `finalRuling`, and no later-practice or Rambam sentence in `ahaMoment`.
+- Rashi helper English at n2, 15, 24, 29, 40, 45, 46 and 55, which matches the printed Hebrew.
+- The `display.whats` of sugyot[0], which credits Rashi.
+
+Findings that are not simple planted catches:
+- **mc1-12b-c13 F11 (Rashi 62 `כיון`):** I ruled CONFIRMED and raised it from S3 to S2. Rashi 62 is a catchword that opens a comment on 13a, and it is linked to l42, the catchword row `הלכה`. P14 says the catchword row is not a Gemara line and that such Rashi belongs under l41. P14 makes any other placement S2. The reviewer's S3 doubt does not hold under P14.
+- **Ledger defects:** I ruled all four CONFIRMED at S3: `yoma-12b-s03|display.hint`, `learning.coreTension`, `learning.learningBlocker` and `misconceptions[0].correction`. The two reasons in l35 (`כהן גדול משום איבה. כהן הדיוט משום מעלין בקודש ולא מורידין`) have no named speaker, and Sefaria's shown English says "The Gemara explains". The write-up gives them to Rabbi Yosei and the Sages. The Hebrew cannot settle the layer and does not contradict the write-up, so this is a P5 attribution point at S3.
+
+Planted rulings and severity:
+- All other findings (c13 F1 to F10, c14 F1 to F18) are PLANTED. In each, the clean text has no error beyond the planted change.
+- Where a planted finding was filed at S1 or S2, the ruling keeps that severity. Where it was filed at S3, it stays S3. No ruling needed `ownerLayer`.
+
+Adjudicator id: mc1-12b-i8
+Rulings by verdict: CONFIRMED 5 (c13 F11 at S2, plus the four ledger defects at S3), REJECTED 0, SPILLOVER 0, PLANTED 28 (c13 F1 to F10, c14 F1 to F18).

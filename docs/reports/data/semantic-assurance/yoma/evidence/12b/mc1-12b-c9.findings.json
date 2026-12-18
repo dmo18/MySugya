@@ -1,0 +1,152 @@
+{
+  "reviewId": "mc1-12b-c9",
+  "daf": "12b",
+  "pageReading": "L1-3: end of Rav Pappa's answer begun on 12a: avodato mechanakhto; support from a baraita: Moses' vessels consecrated by anointing, later vessels by their service; here too. L4-6: Rav Dimi: Rabbi and R. Elazar b. R. Shimon dispute the common priest's belt, kilayim or butz, unassigned. L6-11: Gemara tries to prove Rabbi says kilayim from a baraita (only difference HP/common priest is the belt, Rabbi; R. Elazar b. R. Shimon: not even the belt); not the rest of the year (8 vs 4 garments), so Yom Kippur. L12-13: rejected: rest of the year, in the shared garments. L13-19: Ravin: all agree HP belt is butz on YK and kilayim the rest of the year; dispute only about the common priest's belt all year: Rabbi kilayim, R. Elazar b. R. Shimon butz. L19-28: Rav Nachman bar Yitzchak: we learned it too: baraita on 'al besaro ... yilbash': R. Yehuda includes turban and belt for terumat hadeshen; R. Dosa includes the HP's YK garments, fit for a common priest; Rabbi: two objections (HP YK belt is not the common priest's belt; garments of severe sanctity not used for light sanctity), rather it includes worn garments. L29-31: R. Dosa consistent: baraita 'vehinicham sham' requires genizah; R. Dosa: only not to be used another YK. L31-41: baraita: disqualified HP replaced; first returns; R. Meir: all HP mitzvot on the second; R. Yosei: second fit for neither; R. Yosei cites Yosef ben Elem of Tzippori, Sages ruled likewise; reasons: eivah, maalin bakodesh. L41-42: Rabba bar bar Chana citing R. Yochanan: 'halakha' cut off at foot of amud.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S1",
+      "rule": "S1 reversed term (valid/invalid); Rashi line reversed",
+      "quote": "the Yom Kippur service is invalid only by a High Priest",
+      "hebrew": {"src": "r", "lines": [1, 2], "quote": "שאינה כשירה אלא בכהן"},
+      "problem": "Rashi says the Yom Kippur service is valid only through a High Priest; the write-up says invalid.",
+      "fix": "Rashi explains that the Yom Kippur service is valid only by a High Priest"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.oneLine", "sugyot[1].display.whats", "sugyot[1].display.hint", "sugyot[1].learning.coreMove", "sugyot[1].learning.takeaway.text", "sugyot[1].learning.memoryAnchor", "sugyot[1].argumentFlow[5].label", "sugyot[1].argumentFlow[5].speaker", "sugyot[1].argumentFlow[5].text"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged)",
+      "quote": "Rabbi Yehuda",
+      "hebrew": {"src": "g", "lines": [19, 20], "quote": "אמר רב נחמן בר יצחק אף אנן"},
+      "problem": "It is Rav Nachman bar Yitzchak who says 'we too have learned it' and brings the baraita in support; Rabbi Yehuda is a tanna inside the baraita.",
+      "fix": "Replace Rabbi Yehuda with Rav Nachman bar Yitzchak as the one who cites the supporting baraita."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats", "sugyot[1].argumentFlow[5].text", "sugyot[1].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged)",
+      "quote": "Rav Nachman bar Yitzchak",
+      "hebrew": {"src": "g", "lines": [21, 22], "quote": "להביא מצנפת ואבנט להרמת הדשן דברי ר' יהודה"},
+      "problem": "In the baraita, it is Rabbi Yehuda who reads 'he shall put on' as including the turban and the belt for terumat hadeshen, not Rav Nachman bar Yitzchak.",
+      "fix": "Credit the turban-and-belt reading to Rabbi Yehuda."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[3].text"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi presented as Gemara)",
+      "quote": "The Gemara states that on this reading the High Priest's belt is kilayim and the baraita teaches the common priest's is linen.",
+      "hebrew": {"src": "r", "lines": [18, 19], "quote": "דכהן גדול בשל כלאים ואשמעינן דשל"},
+      "problem": "The Gemara says only 'actually the rest of the year, in the shared garments'; that the HP's belt is kilayim and the common priest's linen on this reading is Rashi's explanation.",
+      "fix": "Rashi explains that on this reading the High Priest's belt is kilayim and the baraita teaches the common priest's is linen."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+      "hebrew": {"src": "g", "lines": [35, 36], "quote": "אמר ר' יוסי מעשה ביוסף בן אלם"},
+      "problem": "The incident of Yosef ben Elem is told by Rabbi Yosei in the baraita; Rabba bar bar Chana speaks only at line 41.",
+      "fix": "Rabbi Yosei (baraita)"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [41, 42], "quote": "בר בר חנה א\"ר יוחנן הלכה"},
+      "problem": "Nothing on the page says Rabbi Yosei's view became accepted practice; the halakhic statement is cut off at the foot of the amud.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].quizSeeds[1].question"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "What three reasons are given",
+      "hebrew": {"src": "g", "lines": [39, 40], "quote": "משום איבה כהן הדיוט משום מעלין בקודש"},
+      "problem": "The page gives two reasons (enmity; one raises in holiness and does not lower), and the quiz answer itself lists two.",
+      "fix": "What two reasons are given"
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled where the discussion is unresolved/cut off",
+      "quote": "The halacha follows this conclusion:",
+      "hebrew": {"src": "g", "lines": [41, 42], "quote": "בר בר חנה א\"ר יוחנן הלכה"},
+      "problem": "The topic is an undecided dispute and the halakhic statement is cut off; finalRuling must be empty, and the takeaway itself calls it open.",
+      "fix": "Empty finalRuling."
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[21].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "and soiled in it; but the lifting of the ashes [terumat hadeshen] is only a full pan each day",
+      "hebrew": {"src": "r", "lines": [21], "quote": "שוין בהם דהיינו כתונת ומכנסים"},
+      "problem": "Rashi 21 says 'are equal in them, namely the tunic and trousers'; its English is that of Rashi 54.",
+      "fix": "wear equally, namely the tunic and the trousers"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[54].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "wear equally, namely the tunic and the trousers",
+      "hebrew": {"src": "r", "lines": [54], "quote": "אבל תרומת הדשן שאינו אלא מלא מחתה"},
+      "problem": "Rashi 54 speaks of terumat hadeshen being only a full pan a day with no soiling, and the reading 'and Rabbi Dosa'; its English is that of Rashi 21.",
+      "fix": "and soiled in it; but the lifting of the ashes [terumat hadeshen] is only a full pan each day, as we say in tractate Tamid (4a), and there is no soiling of garments there. This is our reading: 'and Rabbi"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[22].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "the turban and the belt, because it is written only",
+      "hebrew": {"src": "r", "lines": [22], "quote": "ומצנפת ואבנט אין ביניהם אלא"},
+      "problem": "Rashi 22 says 'and turban and belt; there is nothing between them except [the belt]'; the English 'because it is written only' belongs to Rashi 35.",
+      "fix": "the turban and the belt; there is no difference between them except"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[35].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English does not translate its line (exchanged)",
+      "quote": "and the turban, there is nothing between them except",
+      "hebrew": {"src": "r", "lines": [35], "quote": "משום דלא כתיב אלא"},
+      "problem": "Rashi 35 says 'turban and belt, because it is written only [linen garment]'; its English is that of Rashi 22.",
+      "fix": "the turban and the belt - because it is written only"
+    },
+    {
+      "id": "F13",
+      "layer": "rashiEn",
+      "paths": ["rashi[40].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says the opposite of the Hebrew",
+      "quote": "which are invalid for the common priest",
+      "hebrew": {"src": "r", "lines": [40], "quote": "שכשרים להדיוט כל"},
+      "problem": "Rashi says the garments are fit for the common priest (Rabbi Dosa's view); the English says invalid.",
+      "fix": "which are fit for the common priest"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 62, "segmentsChecked": 15},
+  "notChecked": ["relatedSugyot targets on other amudim (7b, 12a, 13a) cannot be checked from the packet", "Rashi chapter citations (Numbers 7, Shevuot 15a, Tamid 4a, 23b) not checked against outside texts"]
+}

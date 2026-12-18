@@ -1,0 +1,155 @@
+{
+ "reviewId": "mc1-12b-c17",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: Rav Pappa's answer continued from 12a: his service initiates him, proved by the baraita that Moses's vessels were consecrated by anointing and later vessels by service. Lines 4-6: Rav Dimi reports Rabbi and R. Elazar son of R. Shimon disagree on the common priest's belt (kilayim vs linen). Lines 6-12: attempted proof from the baraita 'only difference is the belt', first read as Yom Kippur, rejected: rest of the year, in the shared garments. Lines 13-19: Ravin specifies: High Priest's belt linen on Yom Kippur, kilayim otherwise, all agree; dispute only on the common priest's belt, Rabbi kilayim, R. Elazar linen. Lines 19-28: Rav Nachman bar Yitzchak: baraita on 'upon his flesh... yilbash': R. Yehuda includes turban and belt for removal of ashes; R. Dosa includes the High Priest's Yom Kippur garments; Rabbi gives two answers (the belt is not the common priest's belt; garments of severe sanctity not used for light) and includes shechakin. Lines 29-31: R. Dosa follows his reasoning (genizah baraita). Lines 31-41: baraita: disqualified High Priest, replacement appointed: first returns; R. Meir: all High Priest mitzvot on the second; R. Yosei: second fit for neither; incident of Yosef ben Elem; reasons eivah and ma'alin bakodesh. Line 41-42: Rabba bar bar Chana said R. Yochanan said: halakha (catchword), continued on 13a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": ["rashi[13].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to its Hebrew line (P7)",
+   "quote": "But this does not seem right to me, for granted, regarding",
+   "hebrew": {"src": "r", "lines": [13], "quote": "אלא לאו ביום"},
+   "problem": "The English is the translation of entry 51 ('this does not seem right to me, for granted regarding...'); entry 13 says 'plenty of difference exists. Rather, is it not on Yom Kippur'. The English of 13 and 51 are exchanged.",
+   "fix": "there is plenty of difference anyway. 'Rather, is it not' - on Yom"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[51].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English unrelated to its Hebrew line (P7)",
+   "quote": "there is plenty of difference anyway. 'rather, is it not' - on Yom",
+   "hebrew": {"src": "r", "lines": [51], "quote": "ואין נראה בעיני דבשלמא גבי"},
+   "problem": "The English belongs to entry 13; entry 51 says 'But this does not seem right to me, for granted, regarding'.",
+   "fix": "But this does not seem right to me, for granted, regarding"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": ["rashi[57].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "his service is invalid,",
+   "hebrew": {"src": "r", "lines": [57], "quote": "עבודתו כשירה"},
+   "problem": "Rashi says that if the second served in eight garments his service is valid (כשירה), since he is a valid High Priest, as the next entry says; the English says invalid.",
+   "fix": "his service is valid,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": ["rashi[1].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English reverses the Hebrew (P7)",
+   "quote": "which is invalid only through a",
+   "hebrew": {"src": "r", "lines": [1], "quote": "שאינה כשירה אלא בכהן"},
+   "problem": "שאינה כשירה אלא בכהן means the service is valid only through a High Priest. 'Invalid only through' reverses it.",
+   "fix": "which is valid only through a"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[2].display.whats", "sugyot[2].argumentFlow[2].speaker", "sugyot[2].argumentFlow[2].text", "sugyot[2].misconceptions[2].correction"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "Rabbi Yochanan bar bar Chana begins a statement in the name of Rabba",
+   "hebrew": {"src": "g", "lines": [41], "quote": "אמר רבה בר בר חנה"},
+   "problem": "The Hebrew is Rabba bar bar Chana quoting Rabbi Yochanan. The write-up has Rabbi Yochanan bar bar Chana speaking in Rabba's name, exchanging the two sages, in the topic's whats, the step-03 speaker and text, and the third misconception's correction.",
+   "fix": "Rabba bar bar Chana begins a statement in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[5].speaker"],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravin",
+   "hebrew": {"src": "g", "lines": [19], "quote": "אמר רב נחמן בר יצחק"},
+   "problem": "Step 6 (lines 19-21) is spoken by Rav Nachman bar Yitzchak, not Ravin (whose report is step 5, lines 13-19). Its own label and text name Rav Nachman bar Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[7].label", "sugyot[1].argumentFlow[7].text"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi raises three objections",
+   "hebrew": {"src": "g", "lines": [24], "quote": "שתי תשובות בדבר"},
+   "problem": "Rabbi says two responses (שתי תשובות); the step says three, in both label and text. The summary and learning fields also say two.",
+   "fix": "Rabbi raises two objections"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.coreMove"],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's explanation put in the Gemara's mouth)",
+   "quote": "The Gemara states that the first is linen and the common priest's is kilayim.",
+   "hebrew": {"src": "g", "lines": [25], "quote": "לא זה הוא אבנטו של"},
+   "problem": "The Gemara only says Rabbi holds the High Priest's Yom Kippur belt is not the common priest's belt. That the first is linen and the other kilayim is Rashi's explanation (Rashi 44-46), stated elsewhere as 'Rashi:'. The sentence is also awkwardly attached after a semicolon.",
+   "fix": "Rashi explains that the first is linen and the common priest's is kilayim."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.learningBlocker"],
+   "severity": "S2",
+   "rule": "S1 wrong number (doubt)",
+   "quote": "the High Priest's three belts",
+   "hebrew": {"src": "g", "lines": [14], "quote": "כהן גדול ביום הכפורים"},
+   "problem": "Ravin gives the High Priest two belts (linen on Yom Kippur, kilayim the rest of the year), as the same sentence goes on to say; 'three' is wrong.",
+   "fix": "the High Priest's two belts",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[0].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line filled for an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [1], "quote": "עבודתו מחנכתו מי לא תניא"},
+   "problem": "No halakhic ruling is stated in lines 1-3; the topic is an analytical answer. A bottom line 'The halacha follows this conclusion' is the write-up's own ruling.",
+   "fix": "empty finalRuling"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.takeaway.text"],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {"src": "g", "lines": [3], "quote": "הכא נמי עבודתו מחנכתו"},
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency; the lines are about initiation by service.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": ["sugyot[2].prerequisiteKnowledge[1]"],
+   "severity": "S2",
+   "rule": "S1 reversed term (doubt)",
+   "quote": "becoming pure for relatives",
+   "hebrew": {"src": "r", "lines": [56], "quote": "ואינו מטמא לקרובים"},
+   "problem": "The High Priest may not become impure for relatives; the item says becoming pure, reversing the restriction.",
+   "fix": "becoming impure for relatives",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[3].text", "glossary[1].en"],
+   "severity": "S2",
+   "rule": "S2 Rashi misreported (doubt)",
+   "quote": "Rashi: tunic, trousers, turban and belt",
+   "hebrew": {"src": "r", "lines": [22], "quote": "ומצנפת ואבנט אין ביניהם אלא"},
+   "problem": "Rashi lists tunic, trousers and turban as the garments they share and says there is nothing between them except the belt; he does not count the belt among the shared garments. The step and the glossary say he counts the belt among them.",
+   "fix": "Rashi: tunic, trousers and turban; the belt is the only difference",
+   "doubt": true
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 150, "rashiLinesChecked": 62, "segmentsChecked": 14},
+ "notChecked": ["Sefaria English accuracy beyond a reading against the Hebrew; no verse lookup beyond the cited numbers", "Rashi 61 meaning of צנורא taken as in the English"]
+}

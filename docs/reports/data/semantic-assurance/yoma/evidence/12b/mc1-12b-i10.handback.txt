@@ -1,0 +1,23 @@
+mc1-12b-i10: I ruled on all 24 findings, 10 from mc1-12b-c18 and 14 from mc1-12b-c19. I wrote rulings.json to /tmp/adj6/12b-v9/rulings.json.
+
+Counts:
+- CONFIRMED: 0
+- REJECTED: 24
+- PLANTED: 0
+- SPILLOVER: 0
+
+No finding is CONFIRMED, so no S1, S2 or S3 stands against the clean page.
+
+For each finding I read the whole clean field and the Hebrew it cites. In every case the clean packet already has the correct text, and the finding describes only a planted change. For example:
+- Clean text has Rav Dimi as speaker and Rav Nachman bar Yitzchak citing the baraita.
+- Rashi's service is "valid only through a" High Priest.
+- Rashi says "impure for relatives" and "forbidden a widow".
+- The quiz asks "two reasons".
+- Rabbi gives "two objections".
+- The memory anchor says "two names, two views".
+- `finalRuling` is empty and the takeaway has no later-practice sentence.
+- The Rashi English lines match their Hebrew, with no exchanged pairs: 6/25, 38/57, 11/52 and 20/28.
+
+I found no real error in any of the fields these findings touch. The `severity` in each ruling copies the reviewer's own severity.
+
+Totals: 24 REJECTED, 0 CONFIRMED, 0 PLANTED, 0 SPILLOVER.

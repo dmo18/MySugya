@@ -1,0 +1,17 @@
+mc1-12b-i9. I ruled on all 34 findings from mc1-12b-c15 (10), c16 (11) and c17 (13) and wrote /tmp/adj6/12b-v8/rulings.json.
+
+Counts: CONFIRMED 1, REJECTED 33, PLANTED 0 (not a verdict I can give), SPILLOVER 0.
+
+**Rejected (33):** I read each finding against the whole clean field and the cited Hebrew. The clean text was right in every one.
+- All Rashi English findings (c15 F8, F9, F10; c16 F1, F2; c17 F1 to F4) describe exchanged or reversed English that the clean page does not have. Examples: rashi n=57 reads "his service is valid", and n=1 reads "valid only through a". These describe only planted changes.
+- All writeup findings on names and numbers describe only planted changes. The clean page has "Rabbi Elazar son of Rabbi Shimon" and "Rav Nachman bar Yitzchak". It also has "Rabba bar bar Chana in the name of Rabbi Yochanan", "two objections", "two belts", "eight garments", "impure for relatives" and "forbidden a widow".
+- The "beyond the page" findings (Rambam, doubt treated stringently, later practice) and the "bottom line filled in" findings (finalRuling) also describe only planted changes. The clean page has none of those sentences, and both finalRuling fields are empty.
+- c16 F10 is rejected. The clean write-up already says "Rashi explains that the Yom Kippur service is valid only by a High Priest".
+- c17 F8 is rejected. The clean coreMove already credits Rashi with the first-linen, common-priest-kilayim point.
+- c17 F13 is rejected on the merits. Rashi's Hebrew reads "דהיינו כתונת ומכנסים ומצנפת ואבנט אין ביניהם אלא אבנט". The belt is in the shared list, so the step and glossary wording is accurate.
+
+**Confirmed (1):** mc1-12b-c16 F11, S3, speaker attribution (P5, minor). In sugyot[2].argumentFlow[1].text, the reasons "enmity" and "one raises in holiness" sit under the speaker Rabbi Yosei. Sefaria's English says "The Gemara explains", and the Hebrew has no marker. The page cannot decide this, so I ruled CONFIRMED at the reviewer's severity, as the brief requires. It is a logged S3 and never fails a page.
+
+None of the findings touches Sefaria's English shown on a segment, so I set no `ownerLayer`.
+
+Final count: CONFIRMED 1, REJECTED 33, PLANTED 0, SPILLOVER 0.

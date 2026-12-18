@@ -1,0 +1,13 @@
+I filled /tmp/mc3/12b/l6/ledger.json and recorded one S3 defect (none at S2 or S1). I did not find a ledger checker in the folder, so `measured_cert.py ledger-check` has not been run. I checked the quotes with my own inline script instead. It confirmed every quote is a substring of its cited line, Gemara lines are inside the topic's range, and Rashi entries are linked under that topic's lines. It found 0 errors.
+
+- **Entries filled:** all entries in the three topics (s01 lines 1-3, s02 lines 4-30, s03 lines 31-42). The SEMANTIC ones have claims and the METADATA ones have a specific note.
+- **Claims quoted:** 473. The Hebrew sources are Vilna Gemara lines (`g`), Rashi entries (`r`) and previous-amud lines (`p`).
+- **Previous-amud claims:** s01 Rav Pappa as speaker and s01 prerequisiteKnowledge[0] are quoted from the previous amud with `previousAmudContext` true. No other field rests on it.
+- **Defect:** one S3, on s01 `learning.learningBlocker`. It says the baraita says the later vessels "were consecrated" by use. Line 3 says only עבודתן מחנכתן ("their service initiates them"). קדושה/מקדשתן is reserved for the anointing of Moses's vessels. This S3 needs a lead ruling before the checker passes.
+- **End states:** s01 COMPLETE, s02 COMPLETE, s03 MID_SENTENCE (the amud ends with "אמר רבה בר בר חנה א"ר יוחנן / הלכה"). All 48 stale-content sweep items are `found: false`, each with a topic-specific note.
+- **Not defects, for the lead:**
+  - s02's last words for Rabbi Dosa ("ישתמש בהן יוה"כ אחר") stand at the head of l31, outside the s02 range 4-30. That is a P11 coordinate point. I quoted Rashi 43 for that claim instead.
+  - s01's "replacement High Priest" wording rests on the previous amud for the identity of "him", but no field names the previous amud, so I did not flag it. I quoted Rashi 1-2 instead.
+- **Owner layers:** I noticed no problems in the Sefaria English or the Hebrew layout.
+
+Review id: mc1-12b-l6

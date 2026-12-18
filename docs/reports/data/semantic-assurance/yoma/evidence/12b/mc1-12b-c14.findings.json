@@ -1,0 +1,367 @@
+{
+ "reviewId": "mc1-12b-c14",
+ "daf": "12b",
+ "pageReading": "Lines 1-3: the replacement High Priest's service initiates him (baraita: Moses's vessels anointed, later vessels by use). Lines 4-6: Rav Dimi reports Rabbi and R. Elazar b. R. Shimon dispute whether the common priest's belt is kilayim or fine linen. Lines 6-13: proof from the baraita 'only difference is the belt', pushed to Yom Kippur, rejected (rest of year, shared four garments). Lines 13-19: Ravin specifies Rabbi kilayim, R. Elazar b. R. Shimon linen. Lines 19-28: Rav Nachman bar Yitzchak cites baraita: Rabbi Yehuda says 'yilbash' includes mitznefet and avnet for ash removal; Rabbi Dosa the Yom Kippur garments; Rabbi two replies and includes worn garments. Lines 29-31: Rabbi Dosa follows his reasoning on 'and he shall leave them there'. Lines 31-41: baraita, replaced High Priest: first returns; R. Meir second keeps all High Priest mitzvot; R. Yosei second fit for neither; incident of Yosef ben Elem; reasons enmity and one elevates in holiness. Line 41-42: Rabba bar bar Chana in R. Yochanan's name: 'halakha' (catchword/continues on 13a).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "problem": "The dispute about the common priest's belt is reported by Rav Dimi, not Rabbi Yehuda.",
+   "fix": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda reports",
+   "problem": "Reporter named as Rabbi Yehuda; Hebrew says Rav Dimi came and said it.",
+   "fix": "Rav Dimi reports",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda: two names",
+   "problem": "Rav Dimi, not Rabbi Yehuda, gave the unspecified report.",
+   "fix": "Rav Dimi: two names, two views, no match.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda and Ravin",
+   "problem": "The earlier report is Rav Dimi's.",
+   "fix": "Rav Dimi and Ravin give opposite reports of the dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda did not specify",
+   "problem": "It was Rav Dimi who did not specify (Rashi 24-26).",
+   "fix": "Rav Dimi did not specify who holds which view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "כי אתא רב דימי אמר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi says it includes",
+   "problem": "The statement that 'he shall put on' includes the turban and belt is Rabbi Yehuda's (line 22 'divrei Rabbi Yehuda'), not Rav Dimi's.",
+   "fix": "Rabbi Yehuda says it includes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi reads",
+   "problem": "Same exchange: the reading belongs to Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda reads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi (turban and belt)",
+   "problem": "Same exchange: the turban and belt reading is Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda (turban and belt)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "להביא מצנפת ואבנט להרמת הדשן דברי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "finalRuling is filled for a topic whose own takeaway says the dispute is not decided; the page states no halachic ruling here.",
+   "fix": "Empty string",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אף אנן נמי תנינא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons",
+   "problem": "Only two reasons are given (enmity; one raises in holiness and does not lower), and the answer lists two.",
+   "fix": "What two reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "איבה כהן הדיוט משום מעלין בקודש"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "P5 / beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Claims later practice; nothing on the page says this.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שני אינו ראוי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "becoming pure for relatives",
+   "problem": "The High Priest may not become impure for relatives; 'pure' reverses the restriction.",
+   "fix": "becoming impure for relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואינו מטמא לקרובים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the belt fit for the common priest",
+   "problem": "English of Rashi 45 stands here; Rashi 15 says 'and it teaches us that the common priest's is kilayim'.",
+   "fix": "and it teaches us that the common priest's is kilayim,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואשמועינן דשל הדיוט דכלאים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and it teaches us that the common priest's is kilayim,",
+   "problem": "English of Rashi 15 stands here; Rashi 45 says 'the belt fit for the common priest - for behold it is [linen]'.",
+   "fix": "the belt fit for the common priest - for behold it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אבנטו הכשר להדיוט"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Dosa follows his reasoning",
+   "problem": "English belongs to Rashi 54/55 (Rabbi Dosa follows his reasoning), not to Rashi 2 (the service initiates him to High Priesthood; anointing).",
+   "fix": "and he performs it, initiating him to the High Priesthood; 'their anointing consecrates them' - as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "משיחתן מקדשתן"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "High Priest, and his performing it inducts him",
+   "problem": "English belongs to Rashi 2, not to Rashi 55 (Dosa follows his reasoning, 'and leave them there').",
+   "fix": "'Rabbi Dosa follows his reasoning, as it was taught: and he shall leave them there, etc.' ... 'all'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "והניחם שם כל"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "which are invalid for the common priest",
+   "problem": "Hebrew says the garments are valid (שכשרים) for the common priest.",
+   "fix": "which are valid for the common priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שכשרים להדיוט"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P4/layer",
+   "quote": "The Gemara states that the Yom Kippur service is valid only by a High Priest",
+   "problem": "The claim comes from Rashi 1, not the Gemara text.",
+   "fix": "Rashi explains that ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "עבודת יוה\"כ עצמה שאינה כשירה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "layout of segments and line breaks",
+  "relatedSugyot targets other than 12a/13a (7b not verified)"
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-12b-c19",
+ "daf": "12b",
+ "pageReading": "Lines 1-3 (continuing Rav Pappa from 12a): his service initiates him, proved from baraita on Moses's vessels. Lines 4-6 Rav Dimi: Rabbi and R. Elazar b. R. Shimon dispute the common priest's belt (kilayim vs linen). Lines 6-13 Gemara tries to prove Rabbi holds kilayim from baraita 'only difference is the belt', asks 'when', rejects proof (rest of year, shared garments). Lines 13-19 Ravin specifies: HP belt linen on YK, kilayim rest of year; dispute only on common priest, Rabbi kilayim, R. Elazar linen. Lines 19-30 Rav Nachman bar Yitzchak: baraita on 'upon his flesh' (R. Yehuda: turban and belt; R. Dosa: YK garments fit for common priest; Rabbi two responses, includes worn garments); R. Dosa consistent with genizah baraita. Lines 31-41 baraita: disqualified HP replaced, first returns, R. Meir all HP mitzvot on second, R. Yosei fit for neither, Yosef ben Elem incident, reasons enmity / one raises and does not lower. Lines 41-42 Rabba bar bar Hana in R. Yohanan's name: 'halakha', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah says they were initiated by their use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מי לא תניא כל הכלים"
+   },
+   "problem": "The source is a baraita (introduced by 'wasn't it taught'), not a Mishnah.",
+   "fix": "The baraita says they were initiated by their use in the service."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הכא נמי עבודתו מחנכתו"
+   },
+   "problem": "Claim about later practice is not on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הכא נמי עבודתו מחנכתו"
+   },
+   "problem": "No ruling is stated in so many words by the topic's lines; a bottom line is filled in.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אימת אי נימא"
+   },
+   "problem": "The question 'when?' is the Gemara's; Rav Nachman bar Yitzchak speaks only at line 19.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker (doubt)",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רבי דוסא אומר להביא"
+   },
+   "problem": "The step is Rabbi Dosa's statement within the baraita; labelled with Rav Nachman bar Yitzchak.",
+   "fix": "Rabbi Dosa (in the baraita)",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שתי תשובות בדבר"
+   },
+   "problem": "The Hebrew says two responses; the step itself lists two plus the inclusion of worn garments, and the whats says two.",
+   "fix": "Rabbi's two objections"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (doubt)",
+   "quote": "the High Priest's three belts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ביום הכפורים דברי הכל"
+   },
+   "problem": "Ravin gives the High Priest two belts (linen on Yom Kippur, kilayim the rest of the year).",
+   "fix": "the High Priest's two belts",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (doubt)",
+   "quote": "three names, three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי ורבי אלעזר ברבי שמעון"
+   },
+   "problem": "Rav Dimi names two sages and gives two views.",
+   "fix": "two names, two views",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "is permitted a widow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ומוזהר על האלמנה"
+   },
+   "problem": "Rashi says he is warned (forbidden) regarding a widow; the English reverses it.",
+   "fix": "is forbidden a widow"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'His service inducts him' - the Yom Kippur service itself, which is invalid only through a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינה כשירה אלא בכהן"
+   },
+   "problem": "English says 'invalid only through a High Priest'; Hebrew says valid only through a High Priest.",
+   "fix": "which is valid only through a"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the taking out of the ashes [hotza'at hadeshen] we say further on (23b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "גדול משמש בשל כלאים"
+   },
+   "problem": "English belongs to another Rashi line (hotza'at hadeshen, 23b), not this Hebrew.",
+   "fix": "High Priest serves in [a belt] of kilayim, and he says"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Priest serves in [a belt] of kilayim, and [the baraita] says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "הוצאת הדשן אמרינן לקמן"
+   },
+   "problem": "English belongs to another Rashi line; Hebrew says 'the taking out of the ashes we say further on (23b)'.",
+   "fix": "the taking out of the ashes [hotza'at hadeshen] we say further on (23b)"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "kilayim. 'we too have learned this' - that Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "בהנך דשוין"
+   },
+   "problem": "English belongs to rashi 28; this line explains 'in those that are equal'.",
+   "fix": "'in those that are equal' - in those garments that both"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'in those that are equal' - in those garments that both",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אף אנן נמי תנינא"
+   },
+   "problem": "English belongs to rashi 20; this line says kilayim, 'we too have learned this', that Rabbi.",
+   "fix": "kilayim. 'we too have learned this' - that Rabbi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot targets on other amudim (7b, 12a, 13a) and conceptRefs could not be checked from the packet",
+  "Sefaria English was checked only against the Hebrew on the page; no external verse lookup beyond the cited verse numbers"
+ ]
+}
