@@ -1,0 +1,708 @@
+{
+ "reviewId": "mc1-20b-d2",
+ "daf": "20b",
+ "pageReading": "Lines 1-10: Gemara asks how, if midnight is from the Torah, we advance and delay the ash removal; R. Yochanan: all night until morning, add a morning to the morning of the night, so no fixed hour; therefore ordinary day at keriat hagever, Yom Kippur from midnight (High Priest weakness), Festivals from the first watch (mishna's reason). Lines 11-27: what is keriat hagever: Rav says call of the man, R. Sheila says call of the rooster; Rav at R. Sheila's town as amora; proverb of flute and weavers; Rav's recollection of R. Chiyya who said nothing; R. Sheila: is the Master Rav, let the Master rest; Rav: comb his wool, or we elevate in holiness; baraita like Rav (Gevini the crier, voice three parasangs) and a baraita like R. Sheila (named, content on next amud). Lines 28-45: Agrippa sent Gevini gifts; yet the High Priest was greater (voice heard in Jericho, ten parasangs, though weakness and daytime); R. Levi: sun's sphere sawing like a carpenter, dust, Nebuchadnezzar; baraita: sun sound and Rome mask each other; three sounds travel, some say birth too; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Chiyya",
+   "problem": "The rooster view and the visit to the guest town belong to R. Sheila, not R. Chiyya. R. Chiyya appears only in Rav's recollection.",
+   "fix": "Replace R. Chiyya by R. Sheila in the dispute and in the guest scene.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "רבי שילא אמר קרא תרנגולא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "when I stood before R. Sheila",
+   "problem": "Rav recalls standing before R. Chiyya, who said nothing; it is R. Sheila who then offers that Rav rest. The two sages are exchanged.",
+   "fix": "Rav: when I stood before R. Chiyya ... he did not object. Once R. Sheila realized this was Rav, he offered to let him rest.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כי הוה קאימנא עליה דר' חייא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "meaning R. Sheila already accepted his interpretation",
+   "problem": "The proverb says the interpretation was accepted by greater scholars and that R. Sheila, like weavers, cannot appreciate it. Sheila did not accept it.",
+   "fix": "meaning greater scholars already accepted his interpretation, and R. Sheila cannot appreciate it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אבוב לחרי זמר לגרדאי לא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "citing that R. Sheila had already accepted the same interpretation from him",
+   "problem": "Same reversal: Rav's flute proverb says R. Sheila does not appreciate it; R. Sheila did not accept it. Also R. Chiyya and R. Sheila are exchanged here.",
+   "fix": "citing that greater scholars had already accepted it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אבוב לחרי זמר לגרדאי לא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "being validated by R. Sheila",
+   "problem": "R. Sheila held the opposite view (rooster), so he did not validate Rav's interpretation.",
+   "fix": "pride in his interpretation despite R. Sheila's objection.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "רבי שילא אמר קרא תרנגולא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah supports Rav",
+   "problem": "The source is a baraita (תניא), not a Mishnah.",
+   "fix": "A baraita supports Rav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כותיה דרב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Dispute unresolved",
+   "problem": "finalRuling holds a statement that the dispute is unresolved; the topic's own resolution concerns an open dispute, and on this amud the second baraita's content is not given, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תניא כותיה דרב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "the dispute is left standing",
+   "problem": "The page only announces a baraita for Sheila's view; its content and any conclusion lie on the next amud, so saying the dispute is left standing is beyond the page.",
+   "fix": "Say the page cites a baraita for each view and the discussion continues.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כותיה דרב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P1",
+   "quote": "the Gemara leaves the dispute open rather than declaring a winner",
+   "problem": "Same: the Gemara's conclusion is not on this amud.",
+   "fix": "Say only that a baraita is cited for each view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כותיה דרב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "A statement about later practice that nothing on the page says.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מאי קריאת הגבר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason",
+   "quote": "a rooster's crow is natural and variable across seasons and locations",
+   "problem": "An added reason and practical implication not on the page.",
+   "fix": "Delete the added reasoning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר קרא גברא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "What R. Yochanan accepts is treating it as the Torah-fixed deadline",
+   "problem": "R. Yochanan rejects midnight as a Torah-fixed time; the sentence says he accepts it.",
+   "fix": "What R. Yochanan rejects is treating midnight as the Torah-fixed deadline.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא אמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "established elsewhere (Zevachim)",
+   "problem": "Zevachim and a boundary between burning and ash removal are nowhere on this page.",
+   "fix": "Delete the Zevachim claim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא אמר ר' יוחנן"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Each day type follows practical need.",
+   "problem": "A derived summary, not named as a source's ruling; it also states R. Yochanan's view as a flat ruling.",
+   "fix": "Name it as R. Yochanan's reading or leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הלכך בכל יום תורמין את המזבח"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 number",
+   "quote": "three Leviticus verses",
+   "problem": "The previous amud cites two verses, not three.",
+   "fix": "two verses"
+  },
+  {
+   "id": "F16",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "lineRange",
+   "quote": "49",
+   "problem": "The page has 45 printed lines; the range ends at 49.",
+   "fix": "endVilnaLine 45"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation of content",
+   "quote": "purification",
+   "problem": "The High Priest's voice heard in Jericho was his confession over his bull (Please God), not an announcement of purification before the mikveh.",
+   "fix": "the High Priest's confession on Yom Kippur.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמר אנא השם"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "also reached Jericho",
+   "problem": "Only the High Priest's voice is said to reach Jericho; the gates and psalms are not on the page.",
+   "fix": "Delete other sounds.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ונשמע קולו ביריחו"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed fact",
+   "quote": "before dawn",
+   "problem": "The High Priest's confession was in the day (here it is day, there night at Gevini's call). The write-up reverses day and night and adds immersion before dawn.",
+   "fix": "Jericho: daytime, the High Priest on Yom Kippur; Gevini: night.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "והכא יממא והתם ליליא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed fact",
+   "quote": "at night",
+   "problem": "Jericho sound was by day, Gevini's by night; the text says the reverse.",
+   "fix": "Gevini by night, the High Priest by day.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "והכא יממא והתם ליליא"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "bigger miracle",
+   "problem": "The Gemara says the High Priest was superior to Gevini and the distance is greater; it does treat it as the greater feat, and the extra weakness and daytime make it greater still.",
+   "fix": "The Gemara treats the Jericho feat as greater.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "כ\"ג משובח ממנו"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "wonder",
+   "problem": "The same reversal: the Gemara does present the greater distance as the greater wonder.",
+   "fix": "Reword to say the High Priest's voice is greater despite the difficulties.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כ\"ג משובח"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Levi: the sun's sphere produces a constant roar",
+   "problem": "Step on lines 40 onward is the baraita (תנו רבנן) about the sun's sphere and Rome; R. Levi speaks at lines 35-38.",
+   "fix": "Attribute to the Sages' baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אלמלא גלגל חמה נשמע קול"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong step",
+   "quote": "If Temple sounds reached 10 parasangs at night",
+   "problem": "This step covers R. Levi's answer (line 35); presenting it as a question wrongly shifts it.",
+   "fix": "Make this step R. Levi's statement.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אין קולו של אדם נשמע ביום"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "behind the firmament",
+   "problem": "R. Levi says only the sun's sphere saws through the sky; passage behind the firmament at night and a mingling with Rome's din are not on the page. The baraita says each sound would mask the other.",
+   "fix": "Say what R. Levi says and what the baraita says.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שמנסר ברקיע"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "other side of the firmament",
+   "problem": "Same invention of a far side of the firmament where sun and Rome cancel.",
+   "fix": "Delete.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שמנסר ברקיע"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "far side of the firmament",
+   "problem": "Narrative/aggadic topic must have an empty finalRuling; this one also states the invented firmament mechanism.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "שלש קולות הולכין"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The rabbis asked him not to accept them, lest other priests become jealous.",
+   "problem": "Nothing on the page says the rabbis asked him to refuse the gifts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "שיגר לו מתנות"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that they understand",
+   "problem": "English belongs to another Rashi line (the end of entry 41); it does not translate this Hebrew.",
+   "fix": "both for burning that which is not yet consumed and for removal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בין להקטרה שאין מעוכלין"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "both for burning that which is not yet consumed",
+   "problem": "English belongs to entry 6.",
+   "fix": "in the language that they understand. 'And he was explaining, keriat hagever'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "וקא מפרש קרות הגבר"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in their eyes; and it is a proverb",
+   "problem": "English belongs to entry 49.",
+   "fix": "consuming in the limbs once the fire has taken hold of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עיכול באברים שמשלה בהן האור"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "consuming in the limbs once the fire has taken hold of them",
+   "problem": "English belongs to entry 8.",
+   "fix": "in their eyes; and it is a proverb, meaning: this explanation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ומשל הוא כלומר פירוש זה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "before you, who are not as great as them",
+   "problem": "English belongs to entry 52.",
+   "fix": "trodden in a winepress, for there they gathered the ash of all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הנדרך בגת ששם כנסו אפר"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "trodden in a winepress",
+   "problem": "English belongs to entry 29.",
+   "fix": "before you, who are not as great as them, and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "לפניך שאינך גדול כמותם"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Is the master not Rav",
+   "problem": "Rashi's lemma is a statement of recognition (Is the Master Rav?); the added negation reverses it.",
+   "fix": "'Is the master Rav'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מר הוא רב"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids",
+  "Sefaria English owner layer"
+ ]
+}

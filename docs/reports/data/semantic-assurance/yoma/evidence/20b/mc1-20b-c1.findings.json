@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-20b-c1",
+ "daf": "20b",
+ "pageReading": "L1-2: the Gemara closes Rav Kahana's objection (begun on 20a): if midnight is Torah law, how may removal be advanced (Rashi deletes 'how delayed'). L2-5: R. Yochanan: 'all the night' implies until morning; 'until morning' means give a morning to the morning of the night. Rashi: whole night valid for removal; the extra morning is midnight for burning limbs. L5-11: therefore (Gemara): every day at keriat hagever or near it before or after; Yom Kippur from midnight for the High Priest's weakness; Festivals from the first watch since Israel and offerings are many, as the mishna's reason says. L11-12: Rav: keriat hagever = the man called; R. Sheila: the rooster called. L13-23: Rav, unrecognized, served as R. Sheila's amora, rendered 'man called'; R. Sheila said say rooster; Rav: flute for nobles, weavers do not accept; R. Chiyya said nothing; R. Sheila: are you Rav? rest; Rav: if you hired yourself, comb his wool; some say: raise in holiness, do not lower. L24-28: a baraita for each; for Rav: Gevini the crier called priests, Levites, Israelites, heard three parasangs. L28-33: Agrippa heard him and sent gifts; still the High Priest superior, Ana Hashem heard in Jericho; Rabba bar bar Chana citing R. Yochanan: ten parasangs. L33-35: though here weakness and day, there none and night. L35-40: R. Levi: voice not heard by day because the sun's sphere saws the sky; the day's dust is called La; Nebuchadnezzar's verse. L40-44: baraitot: sun and Rome's tumult; three sounds cross the world (sun, Rome, departing soul; some say birth). L45: catchword ויש; the 'some say' continues on 21a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "removing the ash before midnight would be valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מחצות דאורייתא היא היכי מקדמינן"
+   },
+   "problem": "The objection is that if midnight divides the night by Torah law, removal before midnight would be invalid; that is why the mishna's first-watch start is hard. The field says it would be valid, which removes the tension.",
+   "fix": "removing the ash before midnight would be invalid"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the verse makes the whole night valid both for burning limbs not yet consumed and for removing ash that is consumed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הכי דריש הכתוב הכשר כל הלילה בין להקטרה"
+   },
+   "problem": "The Gemara on lines 2 to 5 says only 'give a morning to the morning of the night'. That the whole night is valid for both burning and removal, that the morning of the night is dawn and the extra morning is midnight, is Rashi (entries 5 to 17), not the Gemara.",
+   "fix": "Rashi explains that the verse makes the whole night valid both for burning limbs not yet consumed and for removing ash that is consumed"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the mishna's four start times follow from each day's need",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "בכל יום תורמין את המזבח"
+   },
+   "problem": "The page gives three start times: every day at keriat hagever, Yom Kippur from midnight, Festivals from the first watch (lines 5 to 9). The topic's own visualizable element says three.",
+   "fix": "the mishna's three start times follow from each day's need"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+   },
+   "problem": "Nothing on the page says which reading became accepted practice; the Gemara only says a baraita accords with each view and leaves the dispute standing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this page keriat hagever has two readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רב אמר קרא גברא רבי שילא אמר קרא תרנגולא"
+   },
+   "problem": "This topic is an undecided dispute plus narrative; the page states no ruling, and the field presents the takeaway as halacha. Under P3 finalRuling must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara measures the High Priest's voice against Gevini's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מפני מה אין קולו של אדם נשמע ביום"
+   },
+   "problem": "This topic is narrative and aggadic (voices, the sun's sphere, Rome); no ruling is stated on these lines. The field presents an analytical takeaway as halacha. Under P3 it must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 / S1 wrong speaker",
+   "quote": "Rabba explains why a voice is not heard by day as at night",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לוי מפני מה אין קולו של אדם"
+   },
+   "problem": "The teaching on why a voice is not heard by day (the sun's sphere sawing the sky) is R. Levi's (דא\"ר לוי, line 35), not Rabba's. The topic credits it to Rabba throughout, while its own finalRuling, topic tag and the page summary correctly say R. Levi.",
+   "fix": "Replace 'Rabba' with 'R. Levi' in every listed field (e.g. 'R. Levi explains why a voice is not heard by day as at night')."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "P8 / S1 wrong name",
+   "quote": "R. Levi bar bar Chana citing R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואמר רבה בר בר חנה"
+   },
+   "problem": "The distance Jerusalem to Jericho is given by Rabba bar bar Chana citing R. Yochanan (line 32), not 'R. Levi bar bar Chana'.",
+   "fix": "Rabba bar bar Chana citing R. Yochanan"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "before the freeborn plays a pleasant, sweet tune",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ימות החג והוא באמצע המזבח"
+   },
+   "problem": "Rashi 30 says the ash of all the festival days was gathered there and the heap was in the middle of the altar; its English is the gloss of entry 46 (the flute before nobles).",
+   "fix": "festival period, and it was in the middle of the altar,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "festival period, and it was in the middle of the altar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "לפני בני חורים זמר נאה וערב"
+   },
+   "problem": "Rashi 46 continues the flute proverb (esteemed before nobles, a pleasant sweet tune); its English belongs to entry 30 about the ash heap.",
+   "fix": "before the freeborn plays a pleasant, sweet tune:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "to rise and translate before Rabbi Chiyya, who is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שהן שומעין וקא מפרש קרות הגבר"
+   },
+   "problem": "Rashi 41 ends the amora gloss ('that they understand') and opens the lemma 'and he was explaining keriat hagever'; its English is entry 54's.",
+   "fix": "that they understand. 'And he was explaining, keriat hagever'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "that they understand. 'And he was explaining, keriat hagever'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "לקום ולתרגם לפני ר' חייא שהוא"
+   },
+   "problem": "Rashi 54 says Rav is accustomed to rise and translate before R. Chiyya; its English is entry 41's.",
+   "fix": "to rise and translate before Rabbi Chiyya, who is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "to finish it. 'Gevini the crier' - Gevini the proclaimer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "שלחש לו ר' שילא קרות הגבר לשון"
+   },
+   "problem": "Rashi 43 says R. Sheila had whispered keriat hagever to him in the Hebrew tongue; its English is entry 59's (Gevini, 'as the master said', Ana Hashem).",
+   "fix": "that which Rabbi Sheila had whispered to him, 'keriat hagever,' in the"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English not of its line (exchanged)",
+   "quote": "that which Rabbi Sheila had whispered to him, 'keriat hagever,' in the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "גביני כרוז גביני המכריז"
+   },
+   "problem": "Rashi 59 finishes the lesser man completing the lecture and glosses Gevini the crier, 'as the master said' (39b) and Ana Hashem; its English is entry 43's.",
+   "fix": "to finish it. 'Gevini the crier' - Gevini the proclaimer. 'As the master said' - further on, in the fourth chapter (39b). 'He had already said, I beseech You, LORD' - there was already once an incident where the High Priest"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 118,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "relatedSugyot and requiresUnderstanding ids on 20a and 21a (yoma-020a-s02, yoma-020a-s03, yoma-021a-s02): the content of those topics is not in the packet.",
+  "Rashi 17 to 20 explain the Gemara's 'therefore' (line 5) but are linked only to segment l02; they continue the comment that begins on l02, so not reported."
+ ]
+}

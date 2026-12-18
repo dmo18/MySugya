@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-20b-c4",
+ "daf": "20b",
+ "pageReading": "Lines 1-2: Gemara asks if midnight is Torah law how do we advance (or delay) the ash removal; R. Yochanan: 'all the night' means until morning, so 'until morning' gives a morning to the morning of the night (lines 2-4). Lines 5-10: therefore ordinary day at keriat hagever or near it, Yom Kippur from midnight (weakness of the High Priest), festivals from first watch, per the mishna's reason. Lines 11-12: what is keriat hagever: Rav 'the man called', R. Sheila 'the rooster'. Lines 13-23: Rav at R. Sheila's place acts as amora, the flute proverb, R. Chiyya silent, 'Is the master Rav', 'if you hired yourself comb his wool' or 'one raises in holiness'. Lines 24-28: a baraita accords with Rav and one with R. Sheila; Gevini the crier's call, heard three parasangs. Lines 28-33: Agrippa heard him and sent gifts; the High Priest superior, his Ana Hashem heard in Jericho, ten parasangs (Rabba bar bar Chana, R. Yochanan). Lines 33-35: weakness and day against none and night. Lines 35-39: R. Levi: the sun's sphere saws like a carpenter; the dust is called la; Nebuchadnezzar. Lines 40-44: baraitot on sun and Rome, and three sounds incl. a soul leaving, some say birth; line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan: why is a person's voice not heard by day as at night?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לוי מפני מה אין"
+   },
+   "problem": "The explanation that the sun's sphere keeps a voice from being heard by day is introduced by 'for R. Levi said' (line 35), not R. Yochanan. The topic credits R. Yochanan throughout (and the misconception says R. Yochanan speaks on lines 35 to 40), while its own finalRuling says R. Levi.",
+   "fix": "Replace R. Yochanan with R. Levi in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar bar Chana citing R. Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "יוחנן מירושלים ליריחו"
+   },
+   "problem": "The Jerusalem to Jericho distance is reported by Rabba bar bar Chana citing R. Yochanan (line 33), not R. Levi.",
+   "fix": "Rabba bar bar Chana citing R. Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "R. Yochanan answers from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ממשמע שנא' כל הלילה"
+   },
+   "problem": "R. Yochanan derives his answer from the verse 'all the night ... until morning', not from the Mishnah.",
+   "fix": "R. Yochanan answers from the verse."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "the whole night invalid for removal (R. Yochanan, per Rashi)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "הכשר כל הלילה"
+   },
+   "problem": "Rashi says R. Yochanan's verse makes the whole night valid (fit) for removal, not invalid.",
+   "fix": "the whole night valid for removal (R. Yochanan, per Rashi)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (P5 in the mouth of the page)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הלכך בכל יום"
+   },
+   "problem": "Nothing on the page mentions a rule that a doubt is treated stringently; the claim is added from outside.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תניא כותיה דרב"
+   },
+   "problem": "Same invented claim about a doubt being treated stringently; nothing on lines 11 to 27 says it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three readings, a man's call (Rav) and a rooster's call (R. Sheila)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר קרא גברא"
+   },
+   "problem": "The takeaway says keriat hagever has three readings but names two; the Gemara gives two (Rav, R. Sheila).",
+   "fix": "keriat hagever has two readings."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three versions of Rav's answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דאמרי הכי"
+   },
+   "problem": "The question says three versions but the Gemara gives two (the proverb, and 'some say' maalin bakodesh), as the answer lists.",
+   "fix": "What two versions of Rav's answer..."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אלמלא גלגל חמה"
+   },
+   "problem": "The topic is narrative and analytical and states no ruling; finalRuling presents a restated takeaway as a halacha and says 'the halacha follows', which the lines do not say.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "of the proclamation announces and says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עיכול באברים שמשלה בהן האור"
+   },
+   "problem": "The English of Rashi 8 and Rashi 34 are exchanged. Rashi 8 (about consuming in the limbs by fire) is shown with the English of the crier's proclamation, and Rashi 34 (the officer in charge of the proclamation says 'stand up') with 'consuming in the limbs once the fire has taken hold'.",
+   "fix": "Rashi 8: 'consuming in the limbs once the fire has taken hold of them'. Rashi 34: 'the officer in charge of the proclamation announces and says, stand up,'."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "Gevini the crier",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "וכיון שלא נתן זמן"
+   },
+   "problem": "The English of Rashi 16 and Rashi 59 are exchanged: Rashi 16 shows the Gevini/Agrippa comment, Rashi 59 the 'did not give a specific time within that morning' clause.",
+   "fix": "Rashi 16: 'and since it did not give a time within that morning, ...'. Rashi 59: 'to finish it. Gevini the crier ...'."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "to rise and translate before Rabbi Chiyya",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "לקום ולתרגם לפני"
+   },
+   "problem": "The English of Rashi 33 and Rashi 54 are exchanged: 33 (first watch, 'the man called') carries the translating-before-R. Chiyya English and 54 carries 'first watch. The man called - the officer in charge'.",
+   "fix": "Swap the two English lines back."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids pointing to other amudim (not in the packet)",
+  "Rashi 19 and 20 are linked only to l02 although their words explain the opening of l05 (possible S3, not reported)",
+  "difficulty label of topic 3 (intro) not judged"
+ ]
+}

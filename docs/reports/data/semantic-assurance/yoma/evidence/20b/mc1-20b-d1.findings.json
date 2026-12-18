@@ -1,0 +1,585 @@
+{
+ "reviewId": "mc1-20b-d1",
+ "daf": "20b",
+ "pageReading": "Lines 1-2: end of Rav Kahana's objection (begun 20a): if midnight is Torah law, how can removal be earlier (Festivals); the words 'how later' are bracketed (Rashi 1: not read). Lines 2-5: R. Yochanan: 'all night' already implies until morning, so 'until morning' means give a morning to the morning of the night; Rashi 13-17: that second morning is midnight, after which no burning is needed, and the whole night is fit for removal, so the Sages fixed the time by need. Lines 5-11: therefore ordinary day at or near keriat hagever; Yom Kippur from midnight for the High Priest's weakness (Rashi 22: all is on him alone); Festivals from the first watch, many people and offerings (Rashi 24-32: much ash to take to the tapuach), as the Mishnah's reason states. Lines 11-12: Rav: keriat hagever = the man called; R. Sheila: the rooster called. Lines 13-23: Rav as R. Sheila's amora interprets 'the man called'; R. Sheila: say rooster; Rav: flute proverb; when I did so before R. Chiyya he said nothing; R. Sheila: is the master Rav? rest; Rav: if you hired yourself comb his wool, or (some say) one elevates in holiness. Lines 24-28: baraita supports Rav and baraita supports R. Sheila (only Rav's quoted here): Gevini the crier's call, heard three parasangs. Lines 28-33: Agrippa heard it and sent gifts; yet the High Priest was greater: his 'Ana Hashem' was heard in Jericho, ten parasangs (Rabba bar bar Chana for R. Yochanan). Lines 33-35: though here weakness and there none, here day and there night. Lines 35-40: R. Levi: by day voices are not heard because the sun's sphere saws the sky; that sawdust is called La; Nebuchadnezzar's verse. Lines 40-44: baraita: sun and Rome's crowds each mask the other; baraita: three sounds travel the world, sun, Rome, soul leaving body, some say also birth; the sentence continues on 21a (catchword line 45).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something the line does not; P7",
+   "quote": "priests, to your service,' as is taught in the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     35
+    ],
+    "quote": "אפילו דשן המעוכל יפה"
+   },
+   "problem": "The English of Rashi 3 and Rashi 35 is exchanged. Line 3 says even well-consumed ash, and half is for removal; line 35 says 'priests to your service, as taught in the baraita'.",
+   "fix": "rashi[3]: 'even ash that is well consumed - but did you not say that half of it is for removal, from which it follows that the first half'; rashi[35]: 'priests, to your service,' as is taught in the baraita'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something the line does not; P7",
+   "quote": "the sage delivering the discourse, and the sage whispers to him in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     39
+    ],
+    "quote": "שאין צריך להקטיר מן השכמה ואילך"
+   },
+   "problem": "The English of Rashi 15 and Rashi 39 is exchanged. Line 15 says there is no need to burn from that early hour onward; line 39 is about the sage who whispers to the translator.",
+   "fix": "rashi[15]: 'that there is no need to burn from that early hour onward;'; rashi[39]: 'the sage delivering the discourse, and the sage whispers to him in'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something the line does not; P7",
+   "quote": "before you, who are not as great as them, and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     52
+    ],
+    "quote": "אבוב לחרי זמר. חליל שהוא חשוב"
+   },
+   "problem": "The English of Rashi 45 and Rashi 52 is exchanged. Line 45 opens the lemma 'a pipe for free men, it plays'; line 52 says 'before you, who are not as great as them, and'.",
+   "fix": "rashi[45]: ''A pipe for free men, it plays' - a flute that is fitting'; rashi[52]: 'before you, who are not as great as them, and'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite of the Hebrew; P7",
+   "quote": "meaning its name is not so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "כן שמו לשון אין"
+   },
+   "problem": "Rashi says the sawdust's name is so, namely La, a word meaning 'no'. The English says its name is not so, and gives the lemma as 'is not so named', reversing the point that La is its name.",
+   "fix": "''La is its name' - so is its name, a word meaning 'no''; lemma: 'And this sawdust, La is its name'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הלכך בכל יום תורמין את המזבח"
+   },
+   "problem": "Nothing on the page says anything about practice in later generations; the Gemara only explains the Temple schedule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (accepts/rejects)",
+   "quote": "What R. Yochanan accepts is treating it as the Torah-fixed deadline",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא אמר ר' יוחנן"
+   },
+   "problem": "In the write-up's own account R. Yochanan answers the objection by not treating midnight as the Torah-fixed point (אלא introduces a different derivation). 'accepts' reverses this.",
+   "fix": "What R. Yochanan rejects is treating it as the Torah-fixed deadline"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "R. Yochanan turns the Mishnah's apparent redundancy into a feature",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "איני יודע שהוא עד הבקר"
+   },
+   "problem": "The redundancy R. Yochanan expounds is in the verse ('all night ... until morning'), not in the Mishnah.",
+   "fix": "R. Yochanan turns the verse's apparent redundancy into a feature"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The ash removal schedule is flexible, not Torah-fixed at midnight. Each day type follows practical need.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "הלכך בכל יום תורמין את המזבח"
+   },
+   "problem": "The lines state a concrete schedule (ordinary day at the cock-crow or near it, Yom Kippur from midnight, Festivals from the first watch). The bottom line given is the write-up's own interpretive summary, not a rule stated on the lines.",
+   "fix": "Every day the altar ash is removed at or near keriat hagever; on Yom Kippur from midnight; on Festivals from the first watch (Gemara, lines 5-9).",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradicted by Rashi on the lines (doubtful between S1 and S2)",
+   "quote": "the real deadline is dawn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     17
+    ],
+    "quote": "כרחך הוא חצות לילה"
+   },
+   "problem": "Rashi on R. Yochanan's derivation says the second 'morning' given inside the night is midnight, that there is no need to burn from that hour onward, and that the whole night is fit for removal. The write-up says the deadline is dawn and that midnight was only Rav's reading, which the page does not say.",
+   "fix": "R. Yochanan derives a second 'morning' within the night, which Rashi identifies as midnight; since removal is valid all night, the Sages set its time by need.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "glossary[5].en",
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary reason not on the line",
+   "quote": "Weakness of the High Priest from fasting",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "שהרי עליו לבדו הוא"
+   },
+   "problem": "Rashi on חולשא דכ\"ג at line 7 explains it as the whole service falling on him alone, so he must rise earlier; fasting is not the reason given there.",
+   "fix": "Weakness of the High Priest, since the whole service falls on him alone",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number through the topic",
+   "quote": "three options",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     23
+    ],
+    "quote": "קרא גברא רבי שילא אמר קרא תרנגולא"
+   },
+   "problem": "There are two readings of keriat hagever (man, rooster) and two versions of Rav's reply (comb the wool; some say, one elevates in holiness). The topic says three in several fields ('three options', 'three completely different pictures', 'three equally literal meanings', 'the three readings').",
+   "fix": "two options / two completely different pictures / two equally literal meanings / the two readings"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Sheila replied with three options",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "אמרי אינשי אי תגרת ליה"
+   },
+   "problem": "R. Sheila said 'let the master rest'; it was Rav who replied with the proverb about combing wool or, in another version, 'one elevates in holiness'.",
+   "fix": "Rav replied in one of two versions"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "instead of being settled by Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+   },
+   "problem": "The page cites baraitot for each side; no Mishnah is involved in settling the dispute. Naming the Mishnah credits the wrong layer.",
+   "fix": "instead of being settled by a baraita",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S3",
+   "rule": "P3 finalRuling must be empty for an unresolved dispute",
+   "quote": "Dispute unresolved; both Rav (man's call) and R. Sheila (rooster's call) have baraita support.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "תניא כותיה דרב תניא כותיה דרבי שילא"
+   },
+   "problem": "The statement is accurate but is not a ruling; under P3 finalRuling should be empty for an unresolved topic.",
+   "fix": "Leave finalRuling empty.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].argumentFlow[1].text",
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of the High Priest's call",
+   "quote": "the voice of the KG announcing purification to the mikveh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "וכבר אמר אנא השם ונשמע קולו ביריחו"
+   },
+   "problem": "The High Priest's voice heard in Jericho was his saying 'Ana Hashem' (Rashi 60: confessing over his bull on Yom Kippur), not an announcement of purification or immersion.",
+   "fix": "the voice of the KG saying 'Ana Hashem' in his confession over his bull on Yom Kippur"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Other Temple sounds also reached Jericho.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ונשמע קולו ביריחו"
+   },
+   "problem": "The page reports only the High Priest's voice reaching Jericho. Gates opening, psalms and other Temple sounds are not on this amud.",
+   "fix": "Delete the claim about other Temple sounds."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (day/night)",
+   "quote": "the Jericho-range sounds happened specifically before dawn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "והכא יממא והתם ליליא"
+   },
+   "problem": "The Gemara says the High Priest's call (heard in Jericho) was by day and Gevini's was at night, which makes the High Priest's feat greater. The write-up puts the Jericho sound at night and Gevini by day, reversing the argument.",
+   "fix": "the High Priest's call reached Jericho by day, while Gevini's call was at night, so the High Priest's voice was the greater feat"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "the Gemara treats the greater distance as ordinary and explainable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "משובח ממנו דאמר מר"
+   },
+   "problem": "The Gemara states that the High Priest was superior to Gevini and stresses that his voice carried farther despite weakness and daylight. It does not treat the Jericho distance as ordinary or explained away.",
+   "fix": "the Gemara presents the greater distance as proof that the High Priest was superior, all the more so since he was weak and it was day"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added cosmology)",
+   "quote": "at night the sun passes through the celestial roof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     42
+    ],
+    "quote": "מפני גלגל חמה שמנסר ברקיע"
+   },
+   "problem": "The page says only that the sun's sphere sawing through the sky masks voices by day, and (a baraita) that the sun's sound and Rome's crowd noise each mask the other. Nothing says the sun passes behind the firmament at night or that its roar meets Rome's there.",
+   "fix": "By day the noise of the sun's sphere drowns out voices; a baraita adds that the sun's sound and the noise of Rome's crowds each keep the other from being heard."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[2].type"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer/speaker credited",
+   "quote": "R. Levi: the sun's sphere produces a constant roar as it traverses the sky",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "אלמלא גלגל חמה נשמע קול"
+   },
+   "problem": "Step l40 (Yoma.20b.11) is a baraita (ת\"ר) about the sun and Rome, and the three sounds that travel across the world; it is credited to R. Levi. R. Levi's own statement is step l35, which is presented as an anonymous question about the High Priest immersing.",
+   "fix": "l35: R. Levi explains why voices carry less by day; l40: a baraita: were it not for the sun's sphere, Rome's crowd noise would be heard, and vice versa; three sounds travel from end to end of the world."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מפני מה אין"
+   },
+   "problem": "No later ruling is on the page, and this aggadic passage has no ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added event)",
+   "quote": "The rabbis asked him not to accept them, lest other priests become jealous.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "לביתו שיגר לו מתנות"
+   },
+   "problem": "The page says only that Agrippa sent Gevini gifts; nothing about rabbis asking him to refuse them or jealousy of priests.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 finalRuling filled on an aggadic topic",
+   "quote": "Aggadic: Temple sounds reached Jericho. Night is quieter than day because the sun's roar and Rome's din cancel each other on the far side of the firmament.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מפני גלגל חמה שמנסר ברקיע"
+   },
+   "problem": "The topic is aggadic, so finalRuling must be empty; the text also repeats claims not on the page (other Temple sounds, the far side of the firmament).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (glossary term not on the page)",
+   "quote": "the firmament through which the sun passes at night",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שמנסר ברקיע"
+   },
+   "problem": "The word כפה is not on this amud (the page says רקיע), and the sun passing through it at night is not stated here.",
+   "fix": "Replace with רקיע: the sky, through which the sun's sphere saws by day.",
+   "doubt": true
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong recipient",
+   "quote": "sending gifts to the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שיגר לו מתנות"
+   },
+   "problem": "Agrippa sent the gifts to Gevini (לו), not to the Temple.",
+   "fix": "sending gifts to Gevini"
+  },
+  {
+   "id": "F26",
+   "layer": "lineRange",
+   "paths": [
+    "sugyot[2].lineRange"
+   ],
+   "severity": "S3",
+   "rule": "P11 line range edge",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "וקול נשמה בשעה"
+   },
+   "problem": "The range ends at line 49, but the amud has 44 Gemara lines plus the catchword on line 45.",
+   "fix": "endVilnaLine 44",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary content left out",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     43
+    ],
+    "quote": "והאי חירגא דיומא"
+   },
+   "problem": "The topic never mentions the sawdust named La with Nebuchadnezzar's verse, or the baraita of three sounds that travel the world (and some say birth, cut off at the foot of the page).",
+   "fix": "Add a step for the La sawdust and the three-sounds baraita."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids pointing to other amudim (yoma-020a-s02, yoma-020a-s03, yoma-021a-s02) cannot be checked from the packet",
+  "Whether R. Sheila's supporting baraita is the one on 21a cannot be checked; only the context lines are available",
+  "Segment English for l01 renders the bracketed (והיכי מאחרינן), which Rashi 1 says is not read; owner layer, not filed"
+ ]
+}
