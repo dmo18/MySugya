@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-19b-c1",
+ "daf": "19b",
+ "pageReading": "L1-3: end of the 19a challenge (is there anything we cannot do and our agents can?); answer: they say to him, we adjure you by our understanding and the court's. L4-9: Mishnah quote, he and they turn aside and weep; Gemara: he because suspected of being a Sadducee, they because of R. Yehoshua ben Levi (one who suspects the innocent is stricken in his body); why all this: so he not prepare outside and bring in as the Sadducees do. L9-22: baraita of the Sadducee who prepared outside, his father's warning (we fear the Pharisees), his answer from 'for in the cloud I will appear'; two endings: died within a few days, thrown on the dung heap, worms from his nose; or some say struck as he came out (R. Chiya: angel struck him, calf's foot between his shoulders, Ezekiel 1:7). L22-33: Mishnah's R. Zecharya ben Kevutal; Rav Chanan bar Rava taught Chiya bar Rav 'Kefutal', Rav gestured 'Kevutal'; he was reciting Shema; challenge from R. Yitzchak bar Shmuel bar Marta and R. Elazar Chisma's baraita forbidding gestures in Shema; answer: first paragraph vs second. L34-40: baraita on ve-dibarta bam (not in prayer; not other matters), R. Acha (fixed not casual), Rava (idle talk: positive commandment), Rav Acha bar Yaakov (negative commandment, Ecclesiastes 1:8). L40-42: Mishnah on keeping the High Priest awake (tzerada finger, stand and refresh once on the floor, occupy him until slaughter time). L42-43: Rav Yehuda: tzerada is the rival of the thumb; Rav Huna demonstrated, sound through Rav's house. L44-45: Rav Yitzchak: 'al chadat', show kidda. L45-49: tanna: by mouth not instruments, verse Psalms 127:1; notables of Jerusalem stayed awake; Abba Shaul: outlying areas too, but they sinned. L49-52: Abaye or R. Nachman bar Yitzchak: Nehardea; Elijah to Rav Yehuda brother of Rav Sala Chasida; 'what does the Holy One say? He said:' left open. L53 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, with Rabbi Chiya's teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הוא פורש ובוכה שחשדוהו צדוקי"
+   },
+   "problem": "Step 2 (why the High Priest wept) is the Gemara's own explanation of the Mishnah on lines 4-5; no baraita and no Rabbi Chiya speak there (Rabbi Chiya appears only on line 18).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three accounts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "עד שמת והוטל"
+   },
+   "problem": "The baraita gives two accounts of the Sadducee's end: he died within a few days (line 16) and 'some say' he was struck as he came out (lines 17-18). The step label itself says 'Two accounts of his end'.",
+   "fix": "two accounts"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (claim about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שלא יתקן מבחוץ ויכניס"
+   },
+   "problem": "The page says only why the oath was administered; nothing on the amud speaks of what became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (permitted/forbidden)",
+   "quote": "Gesturing during Shema is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הקורא את שמע לא ירמוז בעיניו"
+   },
+   "problem": "The challenge says the opposite: one reciting Shema may not hint, wink or point, so how could Rav gesture.",
+   "fix": "Gesturing during Shema is forbidden"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first paragraph requires concentration",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "צריך בו כוונה"
+   },
+   "problem": "The Gemara (line 33) says only 'this in the first paragraph, that in the second'; the reason that the first paragraph requires concentration, with the verse 'upon your heart', is Rashi's.",
+   "fix": "Rashi explains that the first paragraph requires concentration"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Yitzchak demonstrated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מחוי רב הונא"
+   },
+   "problem": "Rav Huna is the one who demonstrated the snap and the sound went through Rav's study hall (line 43); Rav Yitzchak is the one who said 'al chadat', something new (line 44). The topic exchanges the two throughout (whats, steps 2 and 3 text and speaker, coreMove, quiz 1), while the source notes have it right.",
+   "fix": "Rav Huna demonstrated ... ; Rav Yitzchak said: 'something new'; step 3 speaker: Rav Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בקש להתנמנם פרחי כהונה"
+   },
+   "problem": "The topic is a descriptive Mishnah with explanations and a narrative cut off at the foot of the amud; no line states a halachic ruling, and the text is the takeaway restated as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "backward, and even if his whole body entered except",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הכי קאמרי ליה"
+   },
+   "problem": "Rashi 1 explains 'this is what they say to him'; its English is the English of Rashi 24 (the tzara'at house). Rashi 24 in turn carries Rashi 1's English.",
+   "fix": "'This is what they say to him' - this that they say to him, 'you are our agent,' they do not say"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "'This is what they say to him' - this that they say to him, 'you are our agent,' they do not say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דרך אחוריו ואפילו נכנס כולו"
+   },
+   "problem": "Rashi 24 speaks of one who enters the afflicted house backward, even his whole body; the English shown is Rashi 1's.",
+   "fix": "backward, and even if his whole body entered except"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "'No man shall be able to speak' - he has no permission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הן לא יאמינו לי"
+   },
+   "problem": "Rashi 8 cites Exodus 4, 'behold they will not believe me', as the source for being stricken in the body; the English shown is Rashi 43's.",
+   "fix": "as it is written (Exodus 4), 'behold, they will not believe me,' etc.,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English exchanged",
+   "quote": "as it is written (Exodus 4), 'behold, they will not believe me,' etc.,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לא יוכל איש לדבר"
+   },
+   "problem": "Rashi 43 glosses 'no man shall be able to speak' as 'he has no permission'; the English shown is Rashi 8's.",
+   "fix": "'No man shall be able to speak' - he has no permission"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed (pure/impure)",
+   "quote": "he remains impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מחוטמו טהור"
+   },
+   "problem": "Rashi says one who entered backward with all but his nose is pure (טהור); the English says impure, reversing the proof that the nose enters last.",
+   "fix": "he remains pure"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi Hebrew and Gemara letters against a printed Vilna (not in scope)",
+  "relatedSugyot targets on other amudim (not in packet)"
+ ]
+}

@@ -1,0 +1,870 @@
+{
+ "reviewId": "mc1-19b-d1",
+ "daf": "19b",
+ "pageReading": "L1-3: end of the 19a challenge to Rav Huna son of Rav Yehoshua: if priests were our agents, could agents do what we cannot? Answer: the elders say 'we adjure you by our understanding and the court's'. L4: Mishnah quote, he turns aside and weeps and they turn aside and weep. L5-7: he weeps because they suspected him of being a Sadducee; they weep because Rabbi Yehoshua ben Levi said one who suspects the innocent is afflicted in his body. L7-9: why all this: so he does not prepare the incense outside and bring it in as Sadducees do. L9-22: baraita: a Sadducee did so; leaving joyfully, his father met him: 'though we are Sadducees we fear the Pharisees'; he answered he long wished to fulfil 'for in the cloud I appear on the kapporet'. Within a few days he died, was cast on a dung heap, worms from his nose; some say he was struck on leaving (Rabbi Chiya: a sound in the courtyard, an angel struck his face, priests found a calf's hoof mark between his shoulders, Ezekiel 1:7). L22-33: Mishnah quote Rabbi Zekharya ben Kevutal; Rav Chanan bar Rava taught Chiya bar Rav 'Kefutal' before Rav, Rav signaled with his hand 'Kevutal'; why not say it? he was reciting Shema; challenge from Rabbi Yitzchak bar Shmuel bar Marta and baraita of Rabbi Elazar Chisma forbidding winking, lip signs and pointing during Shema; answer: first paragraph forbidden, second paragraph (Rav) allowed. L34-40: baraita: ve-dibarta bam, 'bam' and not in prayer; 'bam' you may speak, not other matters; Rabbi Acha: make them fixed; Rava: idle talk violates a positive commandment; Rav Acha bar Yaakov: a negative commandment (Ecclesiastes 1:8). L40-42: Mishnah: if he wished to doze, young priests snapped the tzerada finger, said 'My master High Priest, stand and cool off once on the floor', kept him busy until the slaughter time. L42-43: Rav Yehuda: tzarta deda, the thumb's rival; Rav Huna demonstrated, sound filled Rav's study hall. L44-45: Rav Yitzchak: 'something new', i.e. show the kidda. L45-47: tanna: not with harp or lyre but with the mouth, 'Unless the Lord builds the house'. L47-48: notables of Jerusalem stayed awake so he would hear noise. L48-49: Abba Shaul (baraita): outlying towns did so too in memory of the Temple but came to sin. L49-52: Abaye or Rav Nachman bar Yitzchak: that is Nehardea; Elijah told Rav Yehuda brother of Rav Sala Chasida about virgins violated in Nehardea on Yom Kippur; 'what does the Holy One say?' 'He said:' cut off; L53 catchword lefetach. Rashi: oath by court's understanding (1-3); suspicion of outside incense (4-7); Moses' hand leprous for suspecting (8-9); Sadducee derivation from 'in the cloud' (10-20); nose first to enter (20-26); peh/bet (27-29); gestures (30-34); first paragraph needs kavanah (34-36); bam audible, prayer whispered (36-40); bam = Torah, not levity (41-42); no permission (43); hafeg, kidda, psalm, notables, sin, Nehardea (44-67); catchword (68).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew (exchanged lines)",
+   "quote": "should he come, and only then do I appear upon the Ark-cover. 'From his nose' -...on Yom Kippur on the coal-pan, as it is written (Leviticus 16),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "ביה\"כ על המחתה כדכתיב"
+   },
+   "problem": "The English of Rashi 12 and Rashi 20 is exchanged. Rashi 12 reads ביה\"כ על המחתה כדכתיב (ויקרא טז), Rashi 20 reads יבא ואז אראה על הכפורת: מחוטמו.",
+   "fix": "rashi[12].en: 'on Yom Kippur on the coal-pan, as it is written (Leviticus 16),'; rashi[20].en: 'should he come, and only then do I appear upon the Ark-cover. From his nose -'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something other than the Hebrew (exchanged lines)",
+   "quote": "at the break of dawn in the east. Gemara: 'The rival of this one' -...concentration, as it is said concerning it (Deuteronomy 6), 'and these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "כוונה שנאמר בו"
+   },
+   "problem": "The English of Rashi 35 and Rashi 52 is exchanged. Rashi 35 reads כוונה שנאמר בו (דברים ו) והיו, Rashi 52 reads בהאיר המזרח: גמ' צרתה דדא.",
+   "fix": "rashi[35].en: 'concentration, as it is said concerning it (Deuteronomy 6), and these'; rashi[52].en: 'at the break of dawn in the east. Gemara: The rival of this one -'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "his nose, he remains impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מחוטמו טהור"
+   },
+   "problem": "Rashi says טהור: one who enters a tzaraat house backward with all but his nose is pure. The English reverses it.",
+   "fix": "his nose, he is pure"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en",
+    "rashi[59].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording (mood/person)",
+   "quote": "novelty he showed us. 'He demonstrated the kidah bow' -",
+   "problem": "The Gemara has the young priests say to the High Priest אחוי קידה, an imperative ('show'), and Rashi's הראה לנו is the request 'show us'. The English renders both as past narrative.",
+   "fix": "novelty, show us. 'Show the kidah bow' -",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of a ruling",
+   "quote": "hand signals are not speech and are permitted even during the first paragraph, where only the mouth is restricted ('bam' = with the mouth)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "The page forbids gesturing during Shema (lines 28-32, ולא יורה באצבעותיו) and resolves Rav's gesture only by saying the prohibition applies in the first paragraph and Rav's was in the second (line 33). Gestures are not permitted in the first paragraph, and bam is not used to permit them.",
+   "fix": "gesturing during Shema is forbidden in the first paragraph; Rav's gesture was during the second paragraph, where it is allowed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading account of the story",
+   "quote": "his father confirmed he was a Sadducee...his father confirmed he had been a Sadducee",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אף על פי שצדוקין אנו מתיראין אנו מן הפרושים"
+   },
+   "problem": "The father met him as he came out, before any death, and warned that although they are Sadducees they fear the Pharisees. He did not confirm anything after a death.",
+   "fix": "his father met him on his way out and warned him that even Sadducees fear the Pharisees."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 undecided report presented as the only account",
+   "quote": "was struck dead...was found dead on the way out...struck dead on exit...was struck dead immediately upon leaving",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "לא היו ימים מועטין עד שמת"
+   },
+   "problem": "The baraita first says he died within a few days and was cast on a dung heap with worms coming from his nose; only 'some say' (ויש אומרים) he was struck on leaving. The write-up gives only the second version as what happened.",
+   "fix": "within a few days he died (some say he was struck by an angel as he came out)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we adjure you by your own understanding of the law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "משביעין אנו עליך על דעתינו ועל דעת בית דין"
+   },
+   "problem": "The oath is על דעתינו ועל דעת בית דין, by our understanding and the court's, precisely not by his own.",
+   "fix": "we adjure you by our understanding and the understanding of the court"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong detail",
+   "quote": "with a wound between his shoulders in the shape of a finger",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ככף רגל עגל בין כתפיו"
+   },
+   "problem": "The priests found the likeness of a calf's hoof between his shoulders, not a finger.",
+   "fix": "with the mark of a calf's hoof between his shoulders"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 fabricated statement put in a speaker's mouth",
+   "quote": "His father told those who mourned: 'Though he was a Sadducee, he kept his practice and it killed him; he had to die.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "פגע בו אביו אמר לו בני אף על פי"
+   },
+   "problem": "The father met the son as he left and warned him that though they are Sadducees they fear the Pharisees; the son answered with the verse. There is no mourning scene and no such statement. Also 'immediately found dead' merges the two versions (lines 16-18).",
+   "fix": "On his way out his father met him: 'My son, although we are Sadducees, we fear the Pharisees.' The son said he had long wanted to fulfil the verse. Within a few days he died; some say an angel struck him as he came out."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (speaker)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-019b-l09",
+    "quote": "תָּנוּ רַבָּנַן: מַעֲשֶׂה בְּצַדּוּקִי"
+   },
+   "problem": "The story is a baraita (תנו רבנן), and the striking is Rabbi Chiya's teaching (דתני רבי חייא), not the Gemara's own narration.",
+   "fix": "Baraita (with Rabbi Chiya's teaching)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "Sadducee incense practice is valid and dangerous",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שלא יתקן מבחוץ ויכניס כדרך שהצדוקין"
+   },
+   "problem": "The page treats preparing the incense outside as the forbidden Sadducee practice the oath prevents; it is not valid.",
+   "fix": "(field should be empty, see next finding)"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The Pharisaic ruling (incense inside) is the normative halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שלא יתקן מבחוץ ויכניס כדרך שהצדוקין"
+   },
+   "problem": "The topic is explanation and narrative; no line states a ruling in so many words. The field is the write-up's own derivation.",
+   "fix": "empty"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "P8 name as the Hebrew names him",
+   "quote": "Rav Huna's earlier position",
+   "problem": "The opinion on 19a is that of Rav Huna son of Rav Yehoshua (רב הונא בריה דרב יהושע); plain 'Rav Huna' names a different amora, who appears later on this page.",
+   "fix": "Rav Huna son of Rav Yehoshua's earlier position",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[2].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "Elders' tears: pain of suspicion",
+   "problem": "The elders' weeping and Rabbi Yehoshua ben Levi's dictum are in segment yoma-019b-l04 (lines 5-7); the link names yoma-019b-l07, which begins later on line 7.",
+   "fix": "lineId yoma-019b-l04, vilnaLine 5"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis (reason)",
+   "quote": "Having to perform this suspicion-laden ceremony was itself painful",
+   "problem": "The page's reason for the elders' weeping is Rabbi Yehoshua ben Levi's dictum that one who suspects the innocent is afflicted in his body, i.e. fear of punishment, not the pain of the ceremony.",
+   "fix": "They wept because one who suspects the innocent is afflicted in his body.",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content of the gesture",
+   "quote": "to give a hand-sign indicating he will address someone shortly...would signal with his hand to indicate 'I will attend to you in a moment.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ומחוי ליה רב בידיה קבוטל"
+   },
+   "problem": "Rav's hand sign corrected the name being taught, showing it is Kevutal (with bet), not Kefutal (Rashi 28-29). It did not say he would attend to someone shortly.",
+   "fix": "Rav signaled with his hand that the name is Kevutal, not Kefutal, because he was reciting Shema."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "Nothing on the page concerns doubts or stringency.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Bam means mouth, not hands: why Rav's Shema-time gesture was never an interruption...a hand gesture, which involves no speech, falls outside its scope even during the first paragraph's stricter requirements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "The Gemara rules gesturing forbidden while reciting Shema (lines 28-32) and answers only by distinguishing first paragraph (forbidden) from second (Rav). The bam baraita (line 34) is a separate teaching about prayer and other speech and is not used to permit gestures.",
+   "fix": "Gesturing is forbidden in the first paragraph; Rav's gesture was in the second paragraph."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "Hand signals are permitted during Shema, including the first paragraph, because the interruption rule targets speech alone...gestures and hand signals are not considered interruptions to Shema recitation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "Line 33 restricts the prohibition to the first paragraph; in the first paragraph a gesture is forbidden (ולא יורה באצבעותיו, line 29).",
+   "fix": "Gesturing is forbidden in the first paragraph and permitted in the second, where Rav gestured."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "so anything outside that channel, like a silent gesture, is not covered even if it looks disruptive...speech interrupts Shema, gesture does not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ולא יורה באצבעותיו"
+   },
+   "problem": "The page says a gesture during Shema is forbidden (in the first paragraph) and earns the verse ולא אותי קראת יעקב; gesture does interrupt.",
+   "fix": "The dividing line is the paragraph: gesture is forbidden in the first and permitted in the second."
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "First paragraph: no speech, but gestures OK...that limits it to oral speech rather than to concentration in general",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "Gestures are not OK in the first paragraph (line 33 with lines 28-32).",
+   "fix": "First paragraph: no gestures. Second paragraph: gesture allowed (Rav)."
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "Gestures involve no speech, so they fall outside the prohibition even in the strict first paragraph...Gestures do not involve the mouth and are not speech, so they do not constitute a forbidden interruption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "The page forbids gestures in the first paragraph; Rav's gesture is acceptable only because it was in the second paragraph.",
+   "fix": "Rav's gesture was in the second paragraph, where gesturing is permitted; in the first paragraph it is forbidden."
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Hand signals during Shema: forbidden (not speech)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "The page forbids gesturing only in the first paragraph and permits it in the second (line 33). A flat 'forbidden' with the reason 'not speech' is not the page's ruling.",
+   "fix": "(see next finding: the field should be empty or state the Gemara's distinction)"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Second paragraph: same rules with slightly more flexibility for greetings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "בם ולא בתפלה"
+   },
+   "problem": "Greetings are not on the page and the field is the write-up's own derivation; no line states this ruling.",
+   "fix": "empty, or: 'Gesturing is forbidden in the first paragraph of Shema and permitted in the second (Gemara).'"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah says 've-dibartem bam'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ת\"ר ודברת בם בם ולא בתפלה"
+   },
+   "problem": "The bam derivation is a baraita (תנו רבנן), not a Mishnah, and it is not about the first paragraph versus the second.",
+   "fix": "A baraita expounds 've-dibarta bam'"
+  },
+  {
+   "id": "F27",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "First paragraph: must be audible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ודברת בם"
+   },
+   "problem": "The bam teaching stands on line 34 (segment yoma-019b-l34); the link goes to line 26 (the challenge from Rabbi Yitzchak bar Shmuel).",
+   "fix": "lineId yoma-019b-l34, vilnaLine 34"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "During the second paragraph of Shema, verbal interruptions for prayer are not permitted. However, for urgent speech (like a greeting or responding to someone who greets you), there is more flexibility.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     33
+    ],
+    "quote": "הא בפרק ראשון הא בפרק שני"
+   },
+   "problem": "Line 33 says only that the second paragraph is where Rav's gesture was acceptable. 'Not in prayer' (line 34) refers to the Amida, and greetings are not on the page.",
+   "fix": "The Gemara answers: the prohibition applies in the first paragraph; Rav gestured in the second."
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "Between the first and second paragraphs, and between the second paragraph and 'Emet ve-Yatziv,' certain greetings and responses are permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "רבי אחא אומר ודברת בם עשה אותן קבע"
+   },
+   "problem": "Lines 36-40 hold Rabbi Acha (make Torah fixed), Rava (idle talk violates a positive commandment) and Rav Acha bar Yaakov (a negative commandment). Nothing about greetings between paragraphs is on the page.",
+   "fix": "Rabbi Acha: make words of Torah fixed. Rava: idle chatter violates a positive commandment (bam, not other matters). Rav Acha bar Yaakov: a negative commandment (Ecclesiastes 1:8)."
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "glossary[2].en",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P6 variant form",
+   "quote": "from ve-dibartem bam",
+   "problem": "The verse word is וְדִבַּרְתָּ (ve-dibarta), singular.",
+   "fix": "from ve-dibarta bam",
+   "doubt": true
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 detail",
+   "quote": "Required for Shema's first verse at minimum",
+   "problem": "Rashi on line 33 says the first paragraph requires kavanah (בפרק ראשון. צריך בו כוונה), not the first verse.",
+   "fix": "Required in Shema's first paragraph (Rashi).",
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong description of where the page ends",
+   "quote": "The page ends with a description of what they would do with the KG in the early morning hours when the time for the tamid slaughter approached.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "דא\"ל אליהו לרב יהודה אחוה דרב"
+   },
+   "problem": "The page ends with Abba Shaul on the outlying towns, Abaye's identification of Nehardea and Elijah's words to Rav Yehuda, cut off at the catchword.",
+   "fix": "The page ends with Abba Shaul's report that the outlying towns also stayed awake and came to sin, and the story of Elijah and Nehardea."
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later authority",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בקש להתנמנם פרחי כהונה"
+   },
+   "problem": "No ruling of the Rambam is on the page.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בקש להתנמנם פרחי כהונה"
+   },
+   "problem": "Nothing on the page speaks of later generations' practice.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "the vigil ends with the formal dawn announcement that opens the tamid slaughter...until the Hebron-light announcement signals the tamid slaughter can begin...the acting overseer asks: 'Has the morning light reached Hebron?'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "עד שיגיע זמן השחיטה"
+   },
+   "problem": "The page says only 'until the time of slaughter arrives' (Rashi: at the light of the east). The Hebron announcement is not on this page, and step 6 cites line 49, which is Abaye's statement about Nehardea.",
+   "fix": "The vigil lasted until the time for slaughtering the morning tamid (Rashi: when the east grew light)."
+  },
+  {
+   "id": "F36",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content",
+   "quote": "This refers to the mixed-gender (men and women together) Simchat Beit HaShoeva celebrations that occurred in the Temple court during Sukkot...It refers to the Sukkot Simchat Beit HaShoeva celebrations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אף בגבולין היו עושין כן זכר למקדש אלא שהיו חוטאין"
+   },
+   "problem": "Abba Shaul says that in the outlying towns people stayed awake on this night in memory of the Temple and came to sin; Abaye locates it in Nehardea on Yom Kippur (lines 49-52). It has nothing to do with Sukkot or the Temple court.",
+   "fix": "In the outlying towns people also stayed awake that night in memory of the Temple, and men and women mingling led to sin (Abba Shaul; Abaye: in Nehardea)."
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishna says 'they did not sleep - but they were sinning.'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "תניא אבא שאול אמר"
+   },
+   "problem": "This is a baraita in the name of Abba Shaul (תניא אבא שאול אמר), not the Mishnah and not the Gemara.",
+   "fix": "speaker: Abba Shaul (baraita)"
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content and speaker",
+   "quote": "would show the KG novel things (Torah insights, entertainment)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר רב יצחק על חדת מאי היא אמרי ליה אחוי קידה"
+   },
+   "problem": "Rav Yitzchak says they asked for something new, and the Gemara says the new thing was a demonstration of kidda. Torah insights and entertainment are not on the page, and the step is Rav Yitzchak's, not the Gemara's alone.",
+   "fix": "Rav Yitzchak: they said to him 'something new', meaning 'show us the kidda bow'."
+  },
+  {
+   "id": "F39",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[1].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Entertainment methods during the vigil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אמר רב יצחק על חדת"
+   },
+   "problem": "The novelty and kidda are on lines 44-45 (segment yoma-019b-l44); line 42 is the tzerada question.",
+   "fix": "lineId yoma-019b-l44, vilnaLine 44"
+  },
+  {
+   "id": "F40",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "walk on the cold stone floor of the Temple ('al gavia') barefoot (as required during the Yom Kippur service)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "הפג אחת על הרצפה"
+   },
+   "problem": "Line 44 quotes the Mishnah's 'cool off once on the floor' and then Rav Yitzchak's על חדת. 'al gavia', cold stone, and barefoot are not on the page.",
+   "fix": "They would tell him to stand and refresh himself once on the floor."
+  },
+  {
+   "id": "F41",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker (named amora given as Gemara)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רב יהודה צרתה דדא"
+   },
+   "problem": "The identification of tzerada is Rav Yehuda's (and Rav Huna demonstrated it); the step names only the Gemara.",
+   "fix": "Rav Yehuda",
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs"
+   ],
+   "severity": "S2",
+   "rule": "P2 wrong Vilna line",
+   "quote": "Identification of the tzarda finger-snap",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "מאי צרדא אמר רב"
+   },
+   "problem": "The identification is on lines 42-43 (segment yoma-019b-l42); the link goes to line 40, the Mishnah.",
+   "fix": "lineId yoma-019b-l42, vilnaLine 42"
+  },
+  {
+   "id": "F43",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "All methods (finger-snap, floor-walking, Torah study, Psalm singing) are legitimate and permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "ומעסיקין אותו עד שיגיע זמן השחיטה"
+   },
+   "problem": "No line states this ruling; it is the write-up's derivation, and 'Torah study' as a method is not on the page.",
+   "fix": "empty"
+  },
+  {
+   "id": "F44",
+   "layer": "writeup",
+   "paths": [
+    "glossary[5].en",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen agreement",
+   "quote": "pressing big toes to the ground",
+   "problem": "Rashi 60 says נועץ גודליו בארץ, which the Rashi English beside it gives as 'his thumbs'. The write-up says big toes.",
+   "fix": "pressing his thumbs to the ground",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Sefaria English (segmentEn) and layout were read for comparison only; no owner-layer findings filed.",
+  "The 'big toes' versus 'thumbs' reading of gudal cannot be settled from the page alone (filed S3 with doubt).",
+  "topicTags and conceptRefs checked only for gross error."
+ ]
+}
