@@ -1,0 +1,10 @@
+I wrote /tmp/adj2/18b/rulings.json. Every finding is judged against the clean packet-v2.json. I rejected 23 of the 24 reviewer findings, because each one describes an error that is not in the clean page (a planted change in the reviewer's copy). The exception is c2 F13, which I confirmed as S3 under P2. The step-07 link names line 16, but the answer words stand on line 17, the shared last line of that segment.
+
+Ledger defects:
+- `yoma-18b-s01|argumentFlow[step-01].speaker`: CONFIRMED S3 (loose speaker label).
+- `yoma-18b-s01|prerequisiteKnowledge[0]`: REJECTED. P9 allows it, because the topic starts at line 1 and 18a does end with the impurity baraita.
+- `yoma-18b-s01|quizSeeds[1].answer`: CONFIRMED S3 (P5, entailed inference worded as the write-up's own).
+
+I made no ownerLayer rulings.
+
+mc1-18b-i2: CONFIRMED=3 REJECTED=24 SPILLOVER=0

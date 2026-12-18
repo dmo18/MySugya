@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-18b-c3",
+ "daf": "18b",
+ "pageReading": "Lines 1-2a: end of the 18a baraita list of five things that bring impurity: cress (שחלים), purslane, eggs, arugula. Lines 2-3: verse (II Kings 4:39) ויצא אחד אל השדה ללקט אורות; tanna in Rabbi Meir's name: this is arugula. Lines 3-4: Rabbi Yochanan: called orot because it brightens the eyes. Lines 4-6: Rav Huna: one who finds arugula eats it if he can, otherwise passes it over his eyes. Lines 6-7: Rav Pappa: border arugula (Rashi 2: grows on the border with no other seed to weaken it). Lines 7-9: Rav Giddel in the name of Rav: a guest should not eat eggs nor sleep in the host's cloak (Rashi 3-4: emission, disgrace; the host covers himself with it by day). Lines 9-11: Rav in Darshish and Rav Nachman in Shekhantziv announced 'who will be mine for the day' (Rashi 6-7). Lines 11-16: challenge from baraita of R. Eliezer ben Yaakov: do not marry wives in two lands lest children marry, brother sister, father daughter, mamzerut, verse ומלאה הארץ זמה. Line 17: answer: Sages have publicity (Rashi 10-11: their name is called on their children). Lines 17-19: challenge from Rava: a woman asked to marry who agreed must sit seven clean days (Rashi 12-13: from the day she agreed, lest desire caused bleeding). Lines 19-20: answer: they informed in advance, sending a messenger. Lines 20-22: alternative: only seclusion (Rashi 13-15: no relations; married man does not desire like unmarried), bread in basket. Lines 23-28: Mishnah: court elders hand the High Priest to the priestly elders, they take him up to the House of Avtinas, adjure him (we are agents of the court, you our agent) by Him whose name dwells in this House not to change anything; he withdraws and weeps, they withdraw and weep (Rashi 16-27: incense scooping, Sadducee, explained in Gemara 19b). Lines 28-31: if scholar he expounds, else scholars expound before him; if used to reading he reads, else they read before him, from Job, Ezra, Chronicles; Zekharya ben Kevutal: I often read Daniel before him (Rashi 28-33: keep him awake so no emission). Line 32: catchword גמ' of 19a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "it is the orot of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ויצא אחד אל השדה ללקט אורות"
+   },
+   "problem": "Orot comes from the quoted verse (II Kings 4:39, 'and one went out to the field to gather orot'), not from a Mishnah.",
+   "fix": "it is the orot of the verse 'And one went out into the field to gather orot' (in Rabbi Meir's name)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (claim about later practice)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "מכריז מאן הויא ליומא"
+   },
+   "problem": "The page only reports Rav's and Rav Nachman's announcements and answers two challenges; nothing on the page says this became accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Continuation of the list from the previous amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב כי מקלע לדרשיש מכריז"
+   },
+   "problem": "Step 5 is the Gemara's report of Rav and Rav Nachman announcing 'who will be mine for the day', not a continuation of the 18a list of foods.",
+   "fix": "Gemara (report about Rav and Rav Nachman)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna; Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואי בעית אימא יחודי הוו מיחדי להו"
+   },
+   "problem": "The second answer (seclusion; bread in the basket) is the Gemara's anonymous alternative answer ('ve-i baeit eima'), not Rav Huna and Rav Pappa, who speak only about arugula on lines 4 to 7.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (claim about later practice)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "זכריה בן קבוטל אומר פעמים הרבה קריתי לפניו בדניאל"
+   },
+   "problem": "The Mishnah describes the Temple procedure and Zekharya ben Kevutal's experience; it says nothing about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מסרוהו זקני בית דין לזקני כהונה"
+   },
+   "problem": "This topic is a descriptive Mishnah procedure; the bottom line copies the write-up's own takeaway and labels it a halachic conclusion, a ruling the page does not state in so many words.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "That a seminal emission makes a person ritually pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   },
+   "problem": "A seminal emission makes a person ritually impure; that is why Rashi says they keep the High Priest awake so he does not sleep and see an emission.",
+   "fix": "That a seminal emission makes a person ritually impure"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "If he was a Sage, he expounds' - on a matter of law, throughout",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "ביצים. שמביאין לידי קרי ומתגנה על בני הבית"
+   },
+   "problem": "Rashi 3 explains 'eggs' (they bring on an emission and he is disgraced before the household) and opens 'he shall not sleep in the cloak'; the English belongs to Rashi 28.",
+   "fix": "eggs' - since they bring [him] to a seminal emission, and he [the guest] is disgraced before the household. 'He shall not sleep in the cloak"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "since they bring [him] to a seminal emission, and he [the guest] is disgraced before the household",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "אם היה חכם דורש. בדבר הלכה כל"
+   },
+   "problem": "Rashi 28 says 'If he was a scholar he expounds: on a matter of law, all...'; the English shown is Rashi 3's comment on eggs.",
+   "fix": "'If he was a Sage, he expounds' - on a matter of law, throughout"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "and they would not have relations with them; rather, one who is married to a woman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שהוא מתכסה בה ביום שלא ימצא עליה קרי"
+   },
+   "problem": "Rashi 4 says the host covers himself with the cloak by day, so no emission should be found on it; the English shown belongs to Rashi 14.",
+   "fix": "of the host' - for he [the host] covers himself with it by day, so that a seminal emission not be found on it. 'When"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "for he [the host] covers himself with it by day, so that a seminal emission not be found on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "ואין נזקקין להן אלא שהנשוי אשה"
+   },
+   "problem": "Rashi 14 says they did not have relations with them, but one married to a woman...; the English shown is Rashi 4's comment on the host's cloak.",
+   "fix": "and they would not have relations with them; rather, one who is married to a woman"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "etc., and it is a difficult service, as explained further on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "רבנן קלא אית להו. ושמם"
+   },
+   "problem": "Rashi 10 ends 'another province' and opens 'The Sages have publicity: and their name'; the English shown is Rashi 21's text about the difficult incense service.",
+   "fix": "another province. 'The Sages have publicity' - and their name"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match the line (P7)",
+   "quote": "another province. 'The Sages have publicity' - and their name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ועבודה קשה היא כדלקמן"
+   },
+   "problem": "Rashi 21 says 'etc., and it is a difficult service, as below'; the English shown is Rashi 10's text about the Sages' publicity.",
+   "fix": "etc., and it is a difficult service, as explained further on"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Spelling of the vernacular glosses in Rashi 1 (karshin, polpor, aruga) against the Old French was not checked beyond the transliteration.",
+  "Segment English (owner layer) was read against the Hebrew; no finding there."
+ ]
+}

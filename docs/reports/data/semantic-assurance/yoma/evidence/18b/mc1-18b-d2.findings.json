@@ -1,0 +1,574 @@
+{
+ "reviewId": "mc1-18b-d2",
+ "daf": "18b",
+ "pageReading": "Lines 1-2: the fifth food, arugula (gargir), then the verse 'orot' (II Kings 4:39), R. Meir's explanation (arugula), R. Yochanan on why called orot, Rav Huna (eat it or pass it over his eyes), Rav Pappa (the border variety). Lines 7-10: Rav Giddel quoting Rav: a guest should not eat eggs nor sleep in the host's garment; Rav at Darshish and Rav Nachman at Shekhantziv announce 'who will be (my wife) for the day'. Lines 11-16: objection from baraita of R. Eliezer ben Yaakov (not marrying in two states, mamzerim); answer: the Rabbis have a reputation. Lines 17-19: second objection from Rava: a woman who agreed to marry must sit seven clean days; answer: the Rabbis informed them, sending messengers beforehand. Lines 20-22: alternative answer: only seclusion (yichud), since one with bread in his basket is not like one without. Lines 23-28 mishna: elders of court hand him to elders of priesthood, take him up to Beit Avtinas, adjure him not to change anything, they leave and weep. Lines 28-31: if a scholar he expounds, otherwise scholars expound before him; if accustomed to read, he reads, otherwise they read before him from Job, Ezra, Chronicles; Zekharya ben Kevutal read Daniel. Line 32: catchword. Left open: no snapping of fingers or other methods on this page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "since these are matters that draw",
+   "problem": "The English of this printed line translates the later comment on Job and Ezra (entry 32); this line is about arugula growing on the border.",
+   "fix": "'On the border, around which there is no other seed, so that it not weaken its strength. He shall not eat'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הגדל על המיצר שאין סביבותיו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "growing on the border, around which there is no other seed",
+   "problem": "The English of this line translates entry 2 (arugula on the border); the Hebrew is about Job and Ezra drawing the heart.",
+   "fix": "'From Job and Ezra, etc.' - since these are matters that draw",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "באיוב ובעזרא וכו'"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "is called after their children",
+   "problem": "English translates entry 10-11 (their name is called after their children, she must wait seven); Hebrew is about the host's cloak.",
+   "fix": "'of the host' - which he covers himself with by day, so that a seminal emission not be found on it. 'When",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "של בעל הבית שהוא מתכסה בה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "which he covers himself with by day",
+   "problem": "English translates entry 4 (the host's cloak); Hebrew is about their name being called after their children.",
+   "fix": "'is called after their children. 'She must wait seven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "קרוי על בניהם"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "does not know how to expound, they expound before him",
+   "problem": "English translates entry 31; Hebrew says 'and it is a difficult service, as in what follows'.",
+   "fix": "'etc., and it is a difficult service, as explained further on'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ועבודה קשה היא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says another comment",
+   "quote": "and it is a difficult service, as explained further on",
+   "problem": "English translates entry 21; Hebrew says he cannot expound so they expound before him.",
+   "fix": "'law, but does not know how to expound, they expound before him'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ואינו יודע לדרוש דורשין לפניו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction/timing",
+   "quote": "After this temporary marriage ends, the woman needs seven clean days before remarrying.",
+   "problem": "Rava says a woman who was proposed to and agreed must sit seven clean days before the marriage, not after a marriage ends.",
+   "fix": "'A woman who agreed to marry must first wait seven clean days, so how could they marry on the day they proposed?'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "צריכה לישב שבעה נקיים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction/timing",
+   "quote": "the woman then required seven clean days before remarrying",
+   "problem": "Same reversal: seven days precede the marriage and arise as an objection, they are not the Gemara's resolution after a marriage.",
+   "fix": "state the two answers: messengers announced in advance, or only seclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "תבעוה להנשא ונתפייסה צריכה לישב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong timing and speaker",
+   "quote": "After such a temporary marriage ends (the scholar leaves), the woman must wait seven clean days",
+   "problem": "Rava states the rule for a woman who agreed to marry (before marriage); it is raised as an objection by the Gemara quoting Rava, not a ruling after the scholar leaves. The step also rests on line 20, which is the second answer, not Rava's rule on line 17.",
+   "fix": "Speaker Rava (as the Gemara's objection); seven clean days before she may marry, sourceRef line 17",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "והאמר רבא תבעוה להנשא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong timing",
+   "quote": "after the traveling scholar departs",
+   "problem": "Seven clean days are required after she agrees and before marrying.",
+   "fix": "Why must a woman who agreed to marry sit seven clean days first?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "צריכה לישב שבעה נקיים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing words",
+   "quote": "woman rejects - proper kiddushin performed",
+   "problem": "Women agreed (נתפייסה), not rejected; seven days come before the marriage, not after the departure.",
+   "fix": "woman agrees - seven clean days - marriage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "תבעוה להנשא ונתפייסה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "glossary[1].en",
+    "sugyot[0].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "counted after any blood-sighting before the woman may be with another man",
+   "problem": "The page uses seven clean days for a woman who agreed to marry, from the day she agreed (Rashi 12), not after a blood-sighting.",
+   "fix": "Seven clean days a woman who agreed to marry must count before the marriage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "צריכה לישב שבעה נקיים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].display.hint",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 added reason / undecided presented as decided",
+   "quote": "proper kiddushin",
+   "problem": "The page never says proper kiddushin was performed; the second answer says the Sages only arranged seclusion without marriage. Public announcement and consent are also not stated as legal conditions.",
+   "fix": "Say the Gemara gives two answers: advance messengers, or only seclusion (yichud), and does not call it kiddushin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יחודי הוו מיחדי להו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "What four factors made Rav and Rav Nachman's traveling marriages halakhically valid",
+   "problem": "The question presupposes four factors, the answer lists three, and neither is on the page.",
+   "fix": "Ask what two answers the Gemara gives",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבנן אודועי הוו מודעו להו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].glossary[0].en",
+    "glossary[0].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "requiring the same legal betrothal as any marriage",
+   "problem": "Page says nothing that these were formal kiddushin; the second answer says they were only secluded.",
+   "fix": "Remove the claim of formal kiddushin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יחודי הוו מיחדי להו"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "No such general rule appears anywhere on the page.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והשחלים וחלגלוגות והביצים והגרגיר"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "described as halakhically valid under specific conditions",
+   "problem": "No ruling is stated in so many words; the page records two possible answers.",
+   "fix": "Leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יחודי הוו מיחדי להו"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "Why this is forbidden",
+   "problem": "Label says forbidden while its text says the practice was permissible.",
+   "fix": "Why this is not a concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "קלא אית להו"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[3].sourceRefs[0].lineId"
+   ],
+   "severity": "S2",
+   "rule": "wrong source link",
+   "quote": "children from such temporary marriages might not know their father",
+   "problem": "The children concern comes from the baraita of Rabbi Eliezer ben Yaakov on line 11 (a man marrying in two states), but step 4 is linked to line 17, which is Rava's seven-days objection.",
+   "fix": "Link to line 11 and describe it as the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "לא ישא אדם אשה במדינה"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].alternateAngles[0].desc"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The Gemara presents them straightforwardly as historical practice.",
+   "problem": "Page does not mention later authorities; the Gemara objects to the practice twice, so it is not simply presented straightforwardly.",
+   "fix": "Remove or state only what the page says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רבנן קלא אית להו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure",
+   "quote": "would render the KG ritually pure",
+   "problem": "A seminal emission makes him impure, not pure.",
+   "fix": "would render the KG ritually impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "summary",
+    "sugyot[1].display.title",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].topicTags[6]"
+   ],
+   "severity": "S2",
+   "rule": "P1 beyond page",
+   "quote": "young priests snap their fingers",
+   "problem": "Finger-snapping, dancing and music are not on this amud; the mishna here ends with reading Job, Ezra, Chronicles and Zekharya on Daniel.",
+   "fix": "Remove the finger-snapping, dancing and music claims",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "קורין לפניו ובמה קורין לפניו"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "No ruling by the Rambam appears on the page.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "חכם דורש ואם לאו"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond page",
+   "quote": "continuing until the time arrives to begin the morning service",
+   "problem": "The page does not describe stages ending at the morning service.",
+   "fix": "Describe only the lessons and readings on the page",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "קורין לפניו ובמה קורין לפניו"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The all-night vigil is mandatory: the KG must stay awake until dawn",
+   "problem": "The mishna describes the procedure but states no ruling that he must stay awake until dawn.",
+   "fix": "Leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "חכם דורש ואם לאו"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "formally handed to the Beit Avtinas family",
+   "problem": "Elders of the priesthood take him up to the House of Avtinas; it is a place here, not a family handing him over.",
+   "fix": "handed to the Elders of the priesthood who take him up to the House of Avtinas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "והעלוהו בית אבטינס"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S3",
+   "rule": "P9",
+   "quote": "The KG's eight-day preparation period",
+   "problem": "The previous amud, line 15, says he is kept familiar with the service for all seven days.",
+   "fix": "The KG's seven-day preparation period"
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "S3",
+   "quote": "If he is not a scholar but is able to learn",
+   "problem": "Text adds a clause not in the Hebrew: the mishna says Torah scholars expound before him.",
+   "fix": "If he is not a scholar, Torah scholars expound before him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ואם לאו תלמידי חכמים דורשים לפניו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Prerequisite item about 18a only checked against the context lines",
+  "Segment English (Sefaria) read but no owner-layer issue found"
+ ]
+}

@@ -1,0 +1,6 @@
+Review mc1-18b-c4 is done. The findings file is /tmp/rev/mc1-18b-c4/findings.json, and reviewer_selfcheck.py reports "OK: form checks pass".
+S1 (6): wrong speaker "Continuation of the list from the previous amud" at s01 step 10, which should be the Gemara. Wrong speaker "Zekharya ben Kevutal" at s02 step 1, which should be the Mishnah. "makes a person ritually pure" in s02 prerequisiteKnowledge, which should say impure. Rashi helper English is swapped between entries 4 and 22, 5 and 8, and 10 and 32.
+S2 (4): "orot of the Mishnah" in s01 whats, since orot is in the verse. "accepted practice in later generations" in the s01 takeaway is beyond the page. s01 finalRuling restates the takeaway and breaks P3. "The baraita pairs" in the s02 takeaway credits the wrong layer, since it is a Mishnah.
+S3 (1): the step 7 sourceRef gives vilnaLine 16 while its own note says the answer stands on line 17 (P2).
+Not checked: relatedSugyot targets on 18a and 19a (outside the packet), and the Sefaria English and layout layers (flagged for the owner).
+mc1-18b-c4: S1=6 S2=4 S3=1

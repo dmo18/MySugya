@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-18b-c1",
+ "daf": "18b",
+ "pageReading": "18b lines 1-22 (Gemara, topic s01): line 1 ends the 18a baraita list of five things bringing impurity (cress, purslane, eggs, arugula). Lines 1-3: verse 'went out to the field to gather orot', taught in R. Meir's name = arugula. Lines 3-4: R. Yochanan, called orot because it lights the eyes. Lines 4-6: Rav Huna, one who finds arugula eats it or passes it over his eyes. Lines 6-7: Rav Pappa, border arugula. Lines 7-9: Rav Giddel quoting Rav, a guest should not eat eggs nor sleep in host's cloak. Lines 9-11: Rav in Darshish and Rav Nachman in Shekhantziv announce 'who will be [mine] for the day'. Lines 11-16: challenge from baraita of R. Eliezer ben Yaakov (not marry wives in two lands, brother marries sister, mamzerut, verse 'the land full of lewdness'). Line 17: answer, the Sages have publicity. Lines 17-19: challenge from Rava, a woman who was asked and agreed must sit seven clean days. Lines 19-20: answer, they sent messengers ahead. Lines 20-22: alternatively only seclusion, bread in the basket. Lines 23-31 (Mishnah, topic s02): court elders hand him to priestly elders, up to House of Avtinas, oath (lines 25-28) by Him who rests His name in this House not to change anything; he and they withdraw and weep (28). Lines 28-31: if a scholar he expounds, else scholars expound; if used to reading he reads, else they read before him from Job, Ezra, Chronicles; Zekharya ben Kevutal: often read Daniel. Line 32: catchword gemara. Rashi: 1-2 vernacular names and border; 3-4 eggs bring keri, host covers himself with cloak by day; 5-7 Darshish, a wife for the day; 8-11 son and daughter of two lands, name called on children; 11-13 seven days from consent lest desire caused blood; 13-15 mere seclusion without relations; 16-27 Mishnah: elders who read the order of the day, priestly elders teach incense scooping (Lev 16), Avtinas where incense made, oath against Sadducee practice, ishi=my master, weeping explained in Gemara; 28-33 expounding all night so he not sleep and see keri, books that draw the heart; 34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav and Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רב נחמן כד מקלע לשכנציב"
+   },
+   "problem": "The sage who announced 'who will be mine for the day' in Shekhantziv is Rav Nachman, not Rav Huna (line 10). The summary and the step-05 source note correctly say Rav Nachman.",
+   "fix": "Rav and Rav Nachman; 'when Rav Nachman came to Shekhantziv'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "eat it or pass it over the eyes (Rav Nachman)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אמר רב הונא המוציא גרגיר"
+   },
+   "problem": "The saying about eating arugula or passing it over the eyes is Rav Huna's (lines 4 to 6), not Rav Nachman's. The summary and the step-03 source note say Rav Huna.",
+   "fix": "(Rav Huna); speaker 'Rav Huna; Rav Pappa'; 'Rav Huna: one who finds arugula...'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara tests a report of the Sages' conduct",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     21
+    ],
+    "quote": "אמרי רבנן קלא אית להו"
+   },
+   "problem": "The topic is narrative and analytical (a report of conduct and answers to challenges); the page states no halachic ruling, and the text is the takeaway restyled as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Mishnah pairs a formal oath",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "משביעין אנו עליך"
+   },
+   "problem": "finalRuling is the write-up's own derived summary of the Mishnah's procedure labelled as a halacha conclusion; no ruling is stated in so many words in that form.",
+   "fix": "Leave finalRuling empty (or state only the Mishnah's own procedure named as the Mishnah's)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "ואם לאו קורין לפניו"
+   },
+   "problem": "Nothing on the page speaks of later generations' practice; this is an added claim beyond the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states, he does not sleep and have a seminal emission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   },
+   "problem": "The reason (so he will not sleep and have an emission) is Rashi's (Rashi line 29), not a statement of the Gemara; the Mishnah gives no reason and the Gemara on this Mishnah begins only on the next amud.",
+   "fix": "as Rashi explains, he does not sleep and have a seminal emission"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "That a seminal emission makes a person ritually pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שלא יישן ויראה קרי"
+   },
+   "problem": "A seminal emission makes a person ritually impure; that is why Rashi says they keep him awake so he will not see keri. 'Pure' reverses it.",
+   "fix": "That a seminal emission makes a person ritually impure"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker/layer credited",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "זכריה בן קבוטל אומר"
+   },
+   "problem": "The step is Zekharya ben Kevutal's own statement in the first person, an individual tanna quoted within the Mishnah, not the anonymous Mishnah.",
+   "fix": "Zekharya ben Kevutal (in the Mishnah)",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "והשחלים וחלגלוגות והביצים"
+   },
+   "problem": "The list of cress, purslane, eggs and arugula is the end of a baraita (introduced on 18a with ת\"ר), not a statement of the Gemara.",
+   "fix": "Baraita (cited by the Gemara)",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its Hebrew line (exchanged)",
+   "quote": "'The house of Avtinas' - they would make",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שהוא מתכסה בה ביום"
+   },
+   "problem": "Rashi 4's Hebrew is about the host covering himself with the cloak by day; its English belongs to Rashi 22 (House of Avtinas, 47b). Rashi 22's English ('for he [the host] covers himself with it by day') belongs to Rashi 4. The two lines' English are exchanged.",
+   "fix": "rashi[4]: \"of the host' - for he [the host] covers himself with it by day, so that a seminal emission not be found on it. 'When\"; rashi[22]: \"(47b). 'The house of Avtinas' - they would make\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its Hebrew line (exchanged)",
+   "quote": "incumbent upon him on Yom Kippur, as it is stated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מאן הויא ליומא"
+   },
+   "problem": "Rashi 6's Hebrew is the lemma 'who will be for the day' and 'is there a woman who will marry'; its English belongs to Rashi 19 (the incense scooping incumbent on him on Yom Kippur). Rashi 19 shows Rashi 6's English. Exchanged.",
+   "fix": "rashi[6]: \"'Who will be [mine] for the day' - is there a woman who will marry\"; rashi[19]: \"incumbent upon him on Yom Kippur, as it is stated\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its Hebrew line (exchanged)",
+   "quote": "in the Gemara (below, 19b). 'My lord' - my master",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ועבודה קשה היא"
+   },
+   "problem": "Rashi 21's Hebrew says 'etc., and it is a difficult service, as below'; Rashi 26's Hebrew is 'in the Gemara (19b). Ishi: my master'. Their English is exchanged.",
+   "fix": "rashi[21]: \"etc., and it is a difficult service, as explained further on\"; rashi[26]: \"in the Gemara (below, 19b). 'My lord' - my master\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 78,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Sefaria English checked for meaning only, not for every editorial gloss.",
+  "Line 24 reads והעלוהו בית אבטינס; whether the print has a word dropped cannot be shown from the packet."
+ ]
+}
