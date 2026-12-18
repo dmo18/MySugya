@@ -61,6 +61,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -69,6 +70,44 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TRAILER = ""
 TITLE = "Yoma"
+
+
+KNOWN_FINDING_LIST = re.compile(r"^verification/[^/]+/[^/]*_(exceptions|differences)\.json$")
+
+
+def _entries(node, out):
+    """Every dict that sits in a list anywhere in a known-finding file."""
+    if isinstance(node, list):
+        for x in node:
+            if isinstance(x, dict):
+                out.add(json.dumps(x, sort_keys=True, ensure_ascii=False))
+            _entries(x, out)
+    elif isinstance(node, dict):
+        for v in node.values():
+            _entries(v, out)
+    return out
+
+
+def check_known_finding_removals(dest: Path, daf: str) -> None:
+    """A write-up PR may only remove known findings about its own daf.
+
+    Copying a known-finding list from a worktree where several pages were
+    repaired at once removes the other pages' entries too; those pages'
+    data is still unrepaired on main, so the gate fails (20a carried 20b's
+    lineRange removal on 2026-12-18). Refuse instead of landing that.
+    """
+    rel = str(dest.relative_to(ROOT))
+    if not KNOWN_FINDING_LIST.match(rel):
+        return
+    base = json.loads(sh("git", "show", f"HEAD:{rel}"))
+    now = json.loads(dest.read_text(encoding="utf-8"))
+    removed = _entries(base, set()) - _entries(now, set())
+    m = re.match(r"^0*(\d+)([ab])$", daf)
+    own = re.compile(r"(?<![0-9])0*%s%s(?![0-9a-z])" % (m.group(1), m.group(2))) if m else re.compile(re.escape(daf))
+    foreign = sorted(e for e in removed if not own.search(e))
+    if foreign:
+        raise SystemExit(f"files/{rel} removes known findings that are not about {daf}; keep them for their own page's PR:\n  "
+                         + "\n  ".join(foreign))
 
 
 def sh(*cmd: str) -> str:
@@ -144,6 +183,7 @@ def content(work: Path, plan: dict, module: str, base: str) -> None:
                 shutil.copy(f, dest)
                 if sh("git", "ls-files", str(dest.relative_to(ROOT))).strip() == "":
                     raise SystemExit(f"files/{f.relative_to(extra)} is not a tracked file; the write-up PR only changes existing files")
+                check_known_finding_removals(dest, daf)
     sh("npm", "run", "-s", f"build:{module}")
     commit(f"{TITLE} {daf}: repair of the write-up from the measured certification")
     ref = sh("git", "rev-parse", "HEAD").strip()

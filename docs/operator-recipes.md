@@ -102,6 +102,13 @@ repair, fix the fixture in its own tooling PR first.
 When two sessions land PRs on the same main, take turns by message: a
 measured page's write-up and record PRs count as one turn.
 
+A write-up PR removes only its own daf's known findings. When several
+pages are repaired in one worktree, a copied `structure_exceptions.json`
+also drops the next page's entries, and the gate fails because that page
+is still unrepaired on main (20a carried 20b's lineRange entry on
+2026-12-18). `measured_pr.py content` now refuses a `files/` known-finding
+list that removes an entry not about its daf.
+
 ## Landing a PR while other sessions are landing theirs
 
 Main requires the `build` check and an up-to-date branch, and every PR
