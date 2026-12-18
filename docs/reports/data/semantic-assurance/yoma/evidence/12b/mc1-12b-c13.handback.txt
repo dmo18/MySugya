@@ -1,0 +1,28 @@
+I reviewed Yoma 12b and found 11 problems: 7 at S1, 3 at S2 and 1 at S3. The findings file is /tmp/mc4/12b/c13/findings.json, and `reviewer_selfcheck.py` reports "OK: form checks pass".
+
+1. **Page reading:**
+   - **l1-3:** Rav Pappa's answer ends: his service initiates him, just as the vessels made after Moses were initiated by their use.
+   - **l4-19:** Rav Dimi reports that Rabbi and Rabbi Elazar son of Rabbi Shimon disagree about the common priest's belt. The Gemara tries to prove who holds which view, and the proof is rejected. Ravin then names them: Rabbi says kilayim, Rabbi Elazar son of Rabbi Shimon says linen.
+   - **l19-31:** Rav Nachman bar Yitzchak supports this from a baraita on Leviticus 6:3 with Rabbi Yehuda, Rabbi Dosa and Rabbi. Rabbi Dosa is shown to be consistent through "and he shall leave them there".
+   - **l31-41:** A baraita: Rabbi Meir puts all the High Priesthood commandments on the replacement. Rabbi Yosei says he is fit for neither office, citing Yosef ben Elem, with enmity and "one raises in holiness" as the reasons.
+   - **l41-42:** Rabba bar bar Chana, in the name of Rabbi Yochanan, says "halakha" and the sentence is cut off. l42 is the catchword.
+
+2. **S1 findings (7):**
+   - **F1:** Rabbi Meir and Rabbi Yochanan are exchanged throughout sugyot[2] (16 paths, including the title, oneLine, whats, takeaway, argumentFlow and misconceptions).
+   - **F2:** sugyot[2].argumentFlow[1].speaker names Rabba bar bar Chana for the Yosef ben Elem incident; Rabbi Yosei tells it.
+   - **F5:** sugyot[2].prerequisiteKnowledge[1] says "becoming pure for relatives"; it should say impure.
+   - **F6:** sugyot[0].prerequisiteKnowledge[0] says "nine garments"; the 12a context line says eight (לובש שמונה). The form check cannot accept a quote from 12a, so the Hebrew field quotes 12b l1 only as an anchor. The evidence is the 12a context line.
+   - **F8:** The English of Rashi 15 and 29 is swapped.
+   - **F9:** The English of Rashi 24 and 46 is swapped.
+   - **F10:** Rashi 40 says "invalid for the common priest"; כשרים means valid.
+
+3. **S2 findings (3):**
+   - **F3:** sugyot[2].finalRuling is filled with "The halacha follows this conclusion"; under P3 it must be empty.
+   - **F4:** sugyot[2].learning.ahaMoment adds a Rambam ruling that is not on the page.
+   - **F7:** sugyot[1].display.oneLine says "cites a Mishnah"; the source is a baraita.
+
+4. **S3 finding (1, marked doubtful):** F11. The Rashi catchword (Rashi 62) is linked to the Gemara catchword row l42, where P14 puts it under l41. P1 may make this not a finding, so the lead should rule on it.
+
+5. **Not checked:** I could not check the relatedSugyot ids or Rashi's references to other tractates (Shevuot 15a, Tamid 4a, Yoma 23b) from the packet. I found nothing wrong in the Gemara English shown beside the Hebrew (segmentEn).
+
+Review id mc1-12b-c13: S1 7, S2 3, S3 1.

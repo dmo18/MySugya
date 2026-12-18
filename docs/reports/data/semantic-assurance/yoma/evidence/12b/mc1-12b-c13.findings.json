@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-12b-c13",
+ "daf": "12b",
+ "pageReading": "l1-3: end of Rav Pappa's answer (begun at foot of 12a): his service initiates him; proof from a baraita: Moses' vessels consecrated by anointing, later vessels by their use; so here. l4-6: Rav Dimi: belt of common priest disputed by Rabbi and R. Elazar b. R. Shimon, one kilayim one butz, unassigned (Rashi: no 'on Yom Kippur' in reading). l6-11: Gemara: conclude Rabbi says kilayim from baraita (only difference HP/common priest is the belt - Rabbi; R. Elazar b.R.S.: not even belt); when? rest of year has many differences (8 vs 4), so Yom Kippur. l12-13: rejected: rest of year, in the shared garments. l13-19: Ravin: HP belt YK all agree butz, rest of year all agree kilayim; dispute only on common priest's belt all year: Rabbi kilayim, R. Elazar b.R.S. butz (Rashi: no real difference from Rav Dimi except attribution). l19-28: Rav Nachman bar Yitzchak: we learned it too (baraita on Lev 6:3): extra 'yilbash' includes turban and belt for terumat hadeshen - R. Yehuda; R. Dosa: HP's YK garments fit for common priest; Rabbi: two answers - HP YK belt not the common priest's belt; garments of severe sanctity not used for light sanctity; rather includes worn garments. l29-31: R. Dosa consistent: 'vehinicham sham' - require genizah; R. Dosa: not to be used another YK. l31-41: baraita: disqualified HP replaced; first returns; second bears all HP mitzvot - R. Meir; R. Yosei: second fit for neither; R. Yosei: incident of Yosef ben Elem of Tzippori, Sages said same; HP due to enmity, common priest because one raises in sanctity and does not lower. l41-42: Rabba bar bar Chana in name of R. Yochanan: 'halakha' - cut off, continues 13a; l42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].misconceptions[2].correction",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Rabbi Yochanan says all the commandments of the High Priesthood are upon the replacement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "דברי ר' מאיר"
+   },
+   "problem": "Throughout this topic Rabbi Meir and Rabbi Yochanan are exchanged. The baraita's first view (all High Priesthood commandments on the second) is Rabbi Meir's (l33 דברי ר' מאיר); the statement cut off at the foot of the amud is Rabba bar bar Chana in the name of Rabbi Yochanan (l41 א\"ר יוחנן), not Rabbi Meir.",
+   "fix": "Rabbi Meir says all the commandments of the High Priesthood are upon the replacement; at the foot of the amud Rabba bar bar Chana begins a statement in the name of Rabbi Yochanan."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ר' יוסי מעשה"
+   },
+   "problem": "The incident of Yosef ben Elem is told by Rabbi Yosei (l35), inside the baraita; Rabba bar bar Chana only speaks on l41.",
+   "fix": "Rabbi Yosei (in the baraita)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "א\"ר יוחנן הלכה"
+   },
+   "problem": "The topic's dispute is unresolved on this amud; the halakha statement is cut off after the word הלכה (takeaway is open_question). finalRuling must be empty under P3.",
+   "fix": ""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority / later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "א\"ר יוחנן הלכה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a codified ruling; the only halakha statement is cut off at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure / impure)",
+   "quote": "on becoming pure for relatives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואינו מטמא לקרובים"
+   },
+   "problem": "The High Priest's restriction is on becoming impure for (the corpses of) relatives, as Rashi 56 lists; 'pure' reverses it.",
+   "fix": "on becoming impure for relatives"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he puts on the nine garments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עבודתו מחנכתו מי"
+   },
+   "problem": "The context line of 12a reads אמר אביי לובש שמונה ומהפך בצינורא: Abaye says he puts on the eight garments, not nine. (Hebrew of the previous amud is not citable by the checker; the cited 12b words are only an anchor for the topic; the evidence is 12a context line 42.)",
+   "fix": "he puts on the eight garments"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.oneLine"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "cites a Mishnah in support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אף אנן נמי תנינא על בשרו"
+   },
+   "problem": "What Rav Nachman bar Yitzchak cites is a baraita (a midrash on Leviticus 6:3 with Rabbi Yehuda, Rabbi Dosa and Rabbi), as the topic's whats, step-06 and the shown English all say; not a Mishnah.",
+   "fix": "cites a baraita in support"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "is the one who says it is of kilayim. 'on his flesh' - concerning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואשמועינן דשל הדיוט דכלאים"
+   },
+   "problem": "The English of Rashi 15 and Rashi 29 are swapped. Rashi 15 says 'and it teaches us that the common priest's is kilayim'; Rashi 29 (הוא דאמר של כלאים: על בשרו. גבי) says 'is the one who says it is of kilayim. on his flesh - concerning'.",
+   "fix": "rashi[15].en: and it teaches us that the common priest's is kilayim,; rashi[29].en: is the one who says it is of kilayim. 'on his flesh' - concerning"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "linen, whereas the common priest's, all the days,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לרב דימי ליכא מידי אלא דרב דימי"
+   },
+   "problem": "The English of Rashi 24 and Rashi 46 are swapped. Rashi 24 says 'and Rav Dimi there is no substantive difference, except that Rav Dimi'; Rashi 46 (של בוץ ודכהן הדיוט כל הימים) says 'of linen, whereas the common priest's, all the days,'.",
+   "fix": "rashi[24].en: and Rav Dimi there is no substantive difference, except that Rav Dimi; rashi[46].en: of linen, whereas the common priest's, all the days,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite",
+   "quote": "which are invalid for the common priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שכשרים להדיוט"
+   },
+   "problem": "כשרים means valid/fit: Rabbi Dosa's reading is that the Yom Kippur garments are fit for the common priest (also l23 שהן כשרין לכהן הדיוט).",
+   "fix": "which are valid for the common priest"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[62].links"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "P14 / P1 catchword placement",
+   "quote": "This ('since') is the catchword anticipating 13a's opening comment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "כיון"
+   },
+   "problem": "The Rashi catchword כיון (start of a comment on 13a's Gemara) is linked to l42, the Gemara catchword row. P14 says Rashi on the next amud's Gemara shows under the last Gemara line before the catchword (l41); the catchword row is not a Gemara line for this rule. Rated S3 with doubt because P1 treats a Rashi catchword's presence as not a finding; the lead may rule P14 (S2).",
+   "fix": "Link rashi[62] to yoma-012b-l41."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot ids (7b, 12a, 13a topics) not in packet; only checked that they are plausible.",
+  "F6 rests on a context line of 12a (line 42: לובש שמונה), which the Hebrew quote field cannot cite; the anchor quote is from 12b l1.",
+  "Rashi tractate page references (Shevuot 15a, Tamid 4a, Yoma 23b) not verifiable from the packet."
+ ]
+}

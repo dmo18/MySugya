@@ -1,0 +1,11 @@
+mc1-12b-c15
+
+Findings file: /tmp/mc5/12b/c15/findings.json (10 findings). The self-check passes.
+
+1. Names in topic s02: Rabbi Shimon and Rav Nachman bar Yitzchak are swapped throughout the topic. It says "Rabbi Elazar son of Rav Nachman bar Yitzchak" where the page has Rabbi Elazar son of Rabbi Shimon, and it credits "Rabbi Shimon" with the support "we learned it too". This affects 15 fields, including the step-06 speaker (S1). Separately, the step-02 speaker should be "Gemara", not Rav Nachman bar Yitzchak (S1).
+2. Topic s01: step-02 says "A Mishnah is cited" for a baraita (מי לא תניא) (S2). Its finalRuling holds a derived "The halacha follows this conclusion" (S2 under P3). Its background item says Abaye's "nine garments", but the previous amud has eight (שמונה) (S1).
+3. Topic s03: the whats field says "does not become pure for relatives", but Rashi says אינו מטמא, which means he does not become impure (S1). The takeaway adds "This became the accepted practice in later generations", which is not on the page (S2).
+4. Rashi English: two pairs of lines have their English swapped, Rashi 1 with 39 and Rashi 32 with 41 (S1 each). Rashi 57 says "his service is invalid" where the Hebrew says כשירה, valid (S1). Rashi links, line ranges, source links and the English shown beside the Gemara had no findings. Rashi 57 to 61 and the catchword Rashi 62 are placed correctly under P14.
+5. Not checked: the relatedSugyot targets, because the packet does not contain them, and verse wording beyond what the page and Rashi quote.
+
+Counts: S1 7, S2 3, S3 0 (review mc1-12b-c15, 10 findings).

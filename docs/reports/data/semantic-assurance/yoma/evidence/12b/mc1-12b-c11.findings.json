@@ -1,0 +1,136 @@
+{
+  "reviewId": "mc1-12b-c11",
+  "daf": "12b",
+  "pageReading": "L1-3: continuation of Rav Pappa's answer begun at the foot of 12a: 'his service initiates him'; proof from a baraita: the vessels Moses made were consecrated by anointing, later vessels by their service; here too his service initiates him. L4-6: Rav Dimi: Rabbi and R. Elazar b. R. Shimon dispute the common priest's belt, one kilayim, one butz, unassigned. L6-11: Gemara tries to prove Rabbi says kilayim from the baraita 'no difference between Kohen Gadol and hedyot except the belt' (Rabbi) vs 'not even the belt' (REBS); rest of year has many differences (eight vs four), so it must be Yom Kippur. L12-13: rejected: rest of year, in the garments both share. L13-19: Ravin: Kohen Gadol's belt on Yom Kippur all agree butz, rest of year all agree kilayim; dispute only over hedyot's belt year round, Rabbi kilayim, REBS butz. L19-28: Rav Nachman bar Yitzchak: we learned it too: 'al besaro ... yilbash' includes mitznefet and avnet for terumat hadeshen (R. Yehuda); R. Dosa: includes Kohen Gadol's Yom Kippur garments, fit for hedyot; Rabbi: two objections (the Yom Kippur belt is not the hedyot's belt; garments of severe sanctity used for light sanctity?), so yilbash includes worn garments. L29-31: Gemara: R. Dosa consistent: 'vehinicham sham' teaches geniza; R. Dosa: only not used on another Yom Kippur. L31-41: baraita: disqualified High Priest replaced; first returns; R. Meir: all High Priesthood mitzvot on the second; R. Yosei: second fit for neither office; R. Yosei cites Yosef ben Elem of Tzippori, Sages ruled same; reasons eivah and maalin bakodesh. L41: Rabba bar bar Chana said R. Yochanan: L42 catchword 'halakha', continues on 13a.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[1].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabba bar bar Chana in the name of Rabbi Yochanan",
+      "hebrew": {"src": "g", "lines": [35, 36], "quote": "אמר ר' יוסי מעשה ביוסף בן אלם"},
+      "problem": "The incident of Yosef ben Elem is told by Rabbi Yosei inside the baraita; Rabba bar bar Chana only begins speaking on line 41.",
+      "fix": "Rabbi Yosei (in the baraita)"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S1",
+      "rule": "S1 reversed term (Rashi)",
+      "quote": "is permitted a widow",
+      "hebrew": {"src": "r", "lines": [56], "quote": "ומוזהר על האלמנה"},
+      "problem": "Rashi says the replacement is warned against (forbidden) a widow, as a High Priest; the write-up says he is permitted one.",
+      "fix": "is forbidden to marry a widow"
+    },
+    {
+      "id": "F3",
+      "layer": "rashiEn",
+      "paths": ["rashi[40].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "which are invalid for the common priest",
+      "hebrew": {"src": "r", "lines": [40], "quote": "שכשרים להדיוט"},
+      "problem": "Rashi says the High Priest's Yom Kippur garments are valid (kesherim) for the common priest, per Rabbi Dosa; the English says invalid.",
+      "fix": "which are valid for the common priest"
+    },
+    {
+      "id": "F4",
+      "layer": "rashiEn",
+      "paths": ["rashi[57].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "his service is invalid,",
+      "hebrew": {"src": "r", "lines": [57], "quote": "ככהן גדול עבודתו כשירה"},
+      "problem": "Rashi says if he transgressed and served in eight garments his service is valid (kesheira), since he is a High Priest; the English says invalid, and contradicts rashi[58].",
+      "fix": "his service is valid,"
+    },
+    {
+      "id": "F5",
+      "layer": "rashiEn",
+      "paths": ["rashi[33].en", "rashi[49].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged between two lines)",
+      "quote": "worn-out garments specifically, because of garments in which one cooked",
+      "hebrew": {"src": "r", "lines": [33], "quote": "בד על בשרו דהא כתיב ברישיה"},
+      "problem": "The English of Rashi 33 and Rashi 49 is exchanged. Rashi 33 says 'linen upon his flesh, since it is written at the start'; Rashi 49 says 'worn-out specifically, because garments in which he cooked'. The rashi[49].en text currently reads \"upon his flesh,' since it already wrote at the start\".",
+      "fix": "rashi[33].en: \"upon his flesh,' since it already wrote at the start\"; rashi[49].en: \"worn-out garments specifically, because of garments in which one cooked\""
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 wrong number; prerequisiteKnowledge contradicts the previous-amud context (P9)",
+      "quote": "he puts on the nine garments",
+      "hebrew": {"src": "g", "lines": [1], "quote": "עבודתו מחנכתו"},
+      "problem": "The context lines of 12a read 'לובש שמונה ומהפך בצינורא': Abaye says he puts on the eight garments, not nine. (Hebrew quote cites the continuation on this amud; the contradicting words are on 12a line 42 in the context.)",
+      "fix": "he puts on the eight garments"
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line filled on an analytical topic",
+      "quote": "The halacha follows this conclusion: On this amud the replacement High Priest needs no separate initiation: his own service initiates him, as later vessels were initiated by their use.",
+      "hebrew": {"src": "g", "lines": [3], "quote": "הכא נמי עבודתו מחנכתו"},
+      "problem": "The topic is an amora's answer and supporting analogy; no line states a halacha ruling. The write-up derives the ruling itself.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F8",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.whats"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi as Gemara)",
+      "quote": "The Gemara states that the Yom Kippur service is valid only by a High Priest, so performing it initiates him into the High Priesthood.",
+      "hebrew": {"src": "r", "lines": [1, 2], "quote": "עבודת יוה\"כ עצמה שאינה כשירה אלא בכהן"},
+      "problem": "This explanation is Rashi's (Rashi 1-2), not stated by the Gemara.",
+      "fix": "Rashi explains that the Yom Kippur service is valid only by a High Priest, so performing it initiates him into the High Priesthood."
+    },
+    {
+      "id": "F9",
+      "layer": "writeup",
+      "paths": ["sugyot[1].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added later practice)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "רבי דוסא אומר שלא ישתמש בהן"},
+      "problem": "Nothing on the page says any view became accepted practice; the dispute is left as a dispute.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F10",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later ruling)",
+      "quote": "The Rambam rules in accordance with this view.",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "רבי אומר שתי תשובות בדבר"},
+      "problem": "The Rambam's ruling is not on the page; the takeaway itself says the dispute is not decided here.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F11",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[0].speaker"],
+      "severity": "S3",
+      "doubt": true,
+      "rule": "P15 (speaker named only on the previous amud)",
+      "quote": "Rav Pappa",
+      "hebrew": {"src": "g", "lines": [1], "quote": "עבודתו מחנכתו"},
+      "problem": "The speaker is correct per the context (12a ends 'ורב פפא אמר עבודתו'), but the name stands only on the previous amud. Under P15 (13a precedent) naming content found only on the previous amud in a non-background field may be S2; I rate it S3 with doubt since the attribution is true and prerequisiteKnowledge[0] gives the background.",
+      "fix": "Rav Pappa (his answer, begun on 12a) or keep with background note only."
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 62, "segmentsChecked": 15},
+  "notChecked": [
+    "relatedSugyot targets (7b, 12a, 13a topics) cannot be verified from the packet.",
+    "Rashi 52 (Yoma 23b) and Rashi 54 (Tamid page reference) cross-references not checked against those tractates.",
+    "segments[yoma-012b-l31].en says 'in the Tosefta' where the Hebrew says only תנו רבנן; not filed, a baraita found in the Tosefta, cannot be checked from the page.",
+    "rashi[62] (Rashi catchword) is linked to the Gemara catchword segment l42; whether P14 wants it elsewhere is left to the lead."
+  ]
+}

@@ -1,0 +1,14 @@
+I filled /tmp/mc4/12b/l7/ledger.json. No checker script was in the folder, so I couldn't run the official one. I wrote my own check, build_l7.py, in the same folder, and it passed for the quotes and Rashi links. It confirms that every quote is on its cited line or Rashi entry. It also confirms that each quote is at least two words, or one word of four or more letters. Gemara lines stay inside each topic's range, except in `dafLevel.*` entries, where any line is allowed. Rashi entries link into their topic. I did not use any `src: "s"` quotes.
+
+- **Entries filled:** 193 across 3 topics (s01 58, s02 84, s03 51). Of these, 469 claims carry a quote. METADATA entries (types, difficulty, takeaway types) carry a specific one-sentence note and no quote.
+- **Previous amud:** only `prerequisiteKnowledge[0]` on s01 rests on 12a. It uses 5 claims from 12a lines 35-45, each marked `previousAmudContext`. s01's `continuity` is filled with previousAmud 12a, lines 35 to 45, and a justification.
+- **Defects:** there are 4 S3, no S1 and no S2. The three listed first sit on `yoma-12b-s03` `learning.coreTension`, `learning.learningBlocker` and `misconceptions[0].correction`. The same attribution problem is the fourth: `display.hint`.
+  - On lines 39-41, "enmity" and "one raises in holiness and does not lower" are unattributed on the page. These four fields present them as the reasoning of Rabbi Yosei and the Sages.
+  - The checker will fail on these until the lead repairs them or rules S3.
+- **End states and sweep:** `dafEndState` is COMPLETE for s01 and s02, and MID_SENTENCE for s03. s03 ends with the catchword row הלכה, so Rabba bar bar Chana's statement is cut off. All 16 sweep categories are `found: false` for every topic, each with a note naming what I looked at.
+- **No finding raised:**
+  - s02 ends at line 30 in the middle of Rabbi Dosa's sentence, and its end is on the head of line 31. Under P11 the topic owns that segment, and Rashi 43 backs the claim from inside the range.
+  - The write-up says kilayim is wool and linen. The Hebrew does not say so, so I judged it an ordinary glossary gloss, not a finding.
+- **Owner-layer note:** I saw no problem to report in the Sefaria English or the Hebrew layout.
+
+Review id: mc1-12b-l7

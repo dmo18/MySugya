@@ -1,0 +1,130 @@
+{
+ "reviewId": "mc1-12b-c16",
+ "daf": "12b",
+ "pageReading": "L1-3: end of Rav Pappa's answer begun on 12a: his service initiates him, proved from the baraita that Moses's vessels were consecrated by anointing and later vessels by service. L4-6: Rav Dimi: Rabbi and R. Elazar b. R. Shimon disagree on the common priest's belt (kilayim vs linen), not saying who holds which. L6-11: attempt to prove Rabbi says kilayim from the baraita 'only the belt' (Rabbi) / 'not even the belt' (R. Elazar); when? the rest of the year has many differences (8 vs 4), so Yom Kippur. L12: rejected: rest of the year, in the shared garments. L13-19: Ravin: HP belt on YK linen, rest of year kilayim, all agree; dispute only on the common priest's belt, Rabbi kilayim, R. Elazar linen. L19-21: Rav Nachman bar Yitzchak: baraita on 'upon his flesh... yilbash' includes turban and belt for removal of the ashes (R. Yehuda). L22-23: R. Dosa: includes HP's YK garments, fit for a common priest. L24-28: Rabbi: two responses (HP's YK belt is not the common priest's; garments of severe sanctity used for light sanctity) and yilbash includes worn garments. L29-31: R. Dosa follows his reasoning on 'and he shall leave them there' (genizah vs not used on another YK). L31-41: baraita: disqualified HP, replacement appointed, first returns; R. Meir: all HP commandments on the second; R. Yosei: second fit for neither; incident of Yosef ben Elem of Tzippori; reasons eivah and ma'alin bakodesh. L41-42: Rabba bar bar Chana in R. Yochanan's name: 'halakha', cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": ["rashi[35].en", "rashi[40].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English not translating its Hebrew line (swapped English)",
+   "quote": "on Yom Kippur, which are valid for the common priest during all",
+   "hebrew": {"src": "r", "lines": [35], "quote": "מצנפת ואבנט. משום דלא כתיב אלא"},
+   "problem": "The English of Rashi 35 belongs to the Hebrew of Rashi 40 (ביום הכפורים שכשרים להדיוט כל), and the English of Rashi 40 ('the turban and the belt, because it is written only') belongs to Rashi 35. Each line shows the other's translation.",
+   "fix": "Rashi 35: 'the turban and the belt, because it is written only'; Rashi 40: 'on Yom Kippur, which are valid for the common priest during all'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": ["rashi[36].en", "rashi[50].en"],
+   "severity": "S1",
+   "rule": "S1 Rashi English not translating its Hebrew line (swapped English)",
+   "quote": "a pot for his master, he should not pour a cup for his master in them.",
+   "hebrew": {"src": "r", "lines": [36], "quote": "מדו בד ובמכנסים כתב ילבש ללמדך"},
+   "problem": "Rashi 36 Hebrew (for the trousers it wrote 'shall wear' to teach you...) is shown with the English of Rashi 50 (cooked a pot for his master...), and Rashi 50's English ('linen garment,' and for the trousers it wrote 'shall wear,' to teach you) belongs to Rashi 36.",
+   "fix": "Exchange the English of Rashi 36 and Rashi 50."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": ["sugyot[1].argumentFlow[7].label", "sugyot[1].argumentFlow[7].text"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections",
+   "hebrew": {"src": "g", "lines": [24], "quote": "שתי תשובות בדבר"},
+   "problem": "Rabbi says there are two responses (שתי תשובות), and the step itself lists two; the label and text say three. The summary and whats say two.",
+   "fix": "Rabbi's two objections; Rabbi raises two objections."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.learningBlocker"],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the High Priest's three belts",
+   "hebrew": {"src": "g", "lines": [14], "quote": "ביום הכפורים דברי הכל"},
+   "problem": "Ravin gives the High Priest two belts (linen on Yom Kippur, kilayim the rest of the year), not three; the text itself goes on to list two.",
+   "fix": "the High Priest's two belts"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": ["sugyot[1].learning.memoryAnchor"],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered",
+   "doubt": true,
+   "quote": "three names, three views",
+   "hebrew": {"src": "g", "lines": [5], "quote": "רבי ורבי אלעזר ברבי שמעון"},
+   "problem": "Rav Dimi names two sages and two views (kilayim, linen), not three.",
+   "fix": "Rav Dimi: two names, two views, no match."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": ["sugyot[2].display.whats"],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden/permitted); Rashi on the lines contradicts",
+   "quote": "is permitted a widow",
+   "hebrew": {"src": "r", "lines": [56], "quote": "ומוזהר על האלמנה"},
+   "problem": "Rashi says the replacement is warned against (forbidden) a widow, as every High Priest. The write-up says permitted; its own misconception correction says the restriction on a widow applies.",
+   "fix": "is forbidden a widow"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": ["sugyot[0].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {"src": "g", "lines": [1], "quote": "עבודתו מחנכתו"},
+   "problem": "A ruling of the Rambam is not on this amud nor in the Rashi on it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": ["sugyot[2].learning.ahaMoment"],
+   "severity": "S2",
+   "rule": "beyond the page (general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {"src": "g", "lines": [40], "quote": "משום מעלין בקודש ולא"},
+   "problem": "The page states the principle 'one raises in holiness and does not lower' and the enmity reason; nothing on it makes this a source for a rule about doubt being treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": ["sugyot[2].finalRuling"],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an undecided / cut-off topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {"src": "g", "lines": [41], "quote": "אמר רבה בר בר חנה"},
+   "problem": "The topic is a dispute (Rabbi Meir vs Rabbi Yosei) with the halakha statement cut off at the foot; the field states a ruling and merely repeats the takeaway. The page does not say whose view is the halakha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": ["sugyot[0].display.whats"],
+   "severity": "S3",
+   "rule": "P5 / P7 attribution, minor",
+   "quote": "The Gemara states that the Yom Kippur service is valid only by a High Priest",
+   "problem": "That the service is valid only by a High Priest is Rashi's explanation (and Sefaria's gloss), not stated in the Gemara's Hebrew.",
+   "fix": "Rashi explains that the Yom Kippur service is valid only by a High Priest."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": ["sugyot[2].argumentFlow[1].text"],
+   "severity": "S3",
+   "rule": "P5 attribution, minor",
+   "doubt": true,
+   "quote": "The reasons are given: not as High Priest because of enmity",
+   "problem": "Step speaker is Rabbi Yosei, but the two reasons (איבה, מעלין בקודש) are the Gemara's explanation after the Sages' statement.",
+   "fix": "Say the Gemara gives the reasons."
+  }
+ ],
+ "counts": {"writeupFieldsChecked": 95, "rashiLinesChecked": 62, "segmentsChecked": 14},
+ "notChecked": ["Sefaria English l31 says 'in the Tosefta' where the Hebrew says only תנו רבנן; not shown on the page, not filed.", "relatedSugyot ids and conceptRefs not verifiable from packet."]
+}

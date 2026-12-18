@@ -1,0 +1,20 @@
+mc1-12b-c18
+
+1. Findings are in /tmp/mc6/12b/c18/findings.json (reviewId mc1-12b-c18, daf 12b). There are 10 findings and the self-check passes ("OK: form checks pass").
+2. Write-up, S1:
+   - sugyot[1].argumentFlow[0].speaker says "Rabbi Dosa", but this step is Rav Dimi's report (line 4).
+   - Through the whole of topic 2, Rav Nachman bar Yitzchak and Rabbi Dosa are swapped, in 18 fields: oneLine, whats, hint, coreMove, ahaMoment, memoryAnchor, steps 6, 7 and 9, misconceptions[2], visualizableElements[1] and quizSeeds[2].
+   - sugyot[2].display.whats says "does not become pure for relatives", but Rashi 56 says impure (מטמא).
+3. Write-up, S2:
+   - sugyot[0].display.whats credits to the Gemara an explanation that is Rashi's (Rashi 1-2).
+   - sugyot[0] takeaway adds "The Rambam rules in accordance with this view".
+   - sugyot[0].finalRuling is filled in with a halacha the lines never state (P3).
+   - sugyot[2].quizSeeds[1] asks for "three reasons", but the page gives two. I filed this one as S2 with doubt.
+4. Rashi English, S1:
+   - Lines 6 and 25 have each other's English.
+   - Lines 38 and 57 have each other's English.
+   - Line 40 says "invalid", but the Hebrew says the garments are fit (שכשרים) for the common priest.
+   - All Rashi links and the shown Gemara English checked out. Under P14 the comments on the next amud are placed correctly under l41.
+5. Not checked: the content of the relatedSugyot targets (7b, 12a, 13a), because it is not in the packet, and the conceptRefs values. Checked: 150 write-up fields, 62 Rashi lines and 15 segments.
+
+mc1-12b-c18: S1 = 6, S2 = 4, S3 = 0.

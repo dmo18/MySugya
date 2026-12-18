@@ -1,0 +1,11 @@
+I ruled on all 26 reviewer findings and the 1 ledger defect for Yoma 12b, and wrote /tmp/adj3/12b/rulings.json (ledger ruling under "ledgerRulings").
+
+- **Planted catches (24):** all 24 findings with `plantMatch` true are PLANTED. For each, I read the whole clean field and found it correct. That covers the speakers, the eight garments, the Rashi English for n=11, 19, 33, 40, 45, 49, 57 and 58, `finalRuling` empty, "Rashi explains", "rejects", "two objections", "two belts", "baraita", and no Rambam or "accepted practice" sentence. The error exists only in the planted copy, so no real error hides in those fields.
+- **c11 F11 (non-plant): CONFIRMED, raised from S3 to S2.** The speaker "Rav Pappa" in `sugyot[0].argumentFlow[0]` stands only on 12a ("ורב פפא אמר / עבודתו"). Line 1 of 12b names no speaker. Under P15 a speaker named only on the previous amud, outside background, is S2.
+- **c12 F15 (non-plant): CONFIRMED S2.** It is the same finding as c11 F11, under P15.
+- **Ledger defect `yoma-12b-s01|learning.learningBlocker`: CONFIRMED S3.** The write-up says the baraita says the later vessels "were consecrated" by use. Line 3 says only "עבודתן מחנכתן", and "מקדשתן" is kept for the anointing of Moses's vessels. This is loose wording that Sefaria's gloss supports, so I kept it at S3.
+
+No ruling needed `ownerLayer`.
+
+Adjudicator id: mc1-12b-i7
+Rulings: 2 CONFIRMED, 24 PLANTED, 0 REJECTED, 0 SPILLOVER (reviewer findings), plus 1 CONFIRMED ledger ruling. Total 27 rulings: 3 CONFIRMED, 24 PLANTED.

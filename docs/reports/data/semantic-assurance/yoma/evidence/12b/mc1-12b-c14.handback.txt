@@ -1,0 +1,23 @@
+Review mc1-12b-c14 of Yoma 12b is done. The findings file is /tmp/mc4/12b/c14/findings.json, and `reviewer_selfcheck.py` passes with "OK: form checks pass".
+
+1. **Whole page of Rav Dimi / Rabbi Yehuda swap (topic s02, F1-F8):**
+   - Rabbi Yehuda is named where the Hebrew has Rav Dimi, who reports the belt dispute (line 4). This is in the speaker of step 1, the oneLine, whats, coreTension, memoryAnchor and misconception 2 and its correction.
+   - Rav Dimi is named where the Hebrew has Rabbi Yehuda, who says "yilbash" includes the turban and belt (line 22). This is in the text of step 6, the whats and visualizableElements[1].
+2. **Rashi English (F13-F17):**
+   - The English of Rashi 15 and 45 is swapped.
+   - The English of Rashi 2 and 55 is swapped.
+   - Rashi 40 says the High Priest's Yom Kippur garments are "invalid" for the common priest. The Hebrew says they are valid (שכשרים).
+3. **Other writeup errors:**
+   - F9: topic s02's finalRuling is filled ("The halacha follows this conclusion...") although the topic's own takeaway says the dispute is undecided (P3).
+   - F10: topic s03's quiz question asks for "three reasons", but only two are given.
+   - F11: topic s03's ahaMoment adds "This became the accepted practice in later generations", which is not on the page.
+   - F12: topic s03's prerequisiteKnowledge[1] says "becoming pure for relatives". The restriction is on becoming impure.
+   - F18: topic s01's whats credits the Gemara with a statement that comes from Rashi 1.
+4. **Checked and clean:**
+   - The segment English shown beside the Hebrew.
+   - Rashi links, including the catchword and P14 placements.
+   - Source refs and line ranges.
+   - The glossary and the page summary.
+5. **Not checked:** the layout of segments and line breaks, and whether the relatedSugyot target 7b fits.
+
+Review id: mc1-12b-c14. Findings: S1 = 15, S2 = 2, S3 = 1.
