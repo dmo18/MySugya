@@ -611,6 +611,330 @@
      }
     }
    }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i5",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a67780fee91edceb8",
+   "rulings": {
+    "mc1-11b-c7": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean oneLine reads 'The amud opens at the end of a baraita' (ת\"ל בית מה בית העשוי לכבוד, a yakhol/talmud lomar baraita); 'Mishnah' exists only in the planted copy."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[3].speaker is 'Gemara' for תיובתא תני רב שמואל; 'Baraita' is only the planted change."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].finalRuling is null; the quoted 'The halacha follows this conclusion' is not in the clean text (תיובתא is a refutation, no ruling)."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s02 step-01 says 'six gates are exempt from mezuza' matching ששה שערים פטורין מן המזוזה; 'liable' is only planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean text says 'the same three houses' / three houses (בית הכנסת ובית האשה ובית השותפין); 'four houses' appears only in the planted copy."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s03 whats has no later-practice sentence; it ends with פרט למשאיל כליו לאחרים at the head of line 36. The sentence is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean notes read 'the verse says (an inclusive verse)' for אמר קרא למען ירבו; 'the Mishnah says' is only the planted change."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[5].en is 'in Media. ... that it is breached' for במדי: שאינו מקורה. שהוא פרוץ and rashi[11].en 'that it is obligated' for שחייבת שאפי' שהכל סתום; the exchange is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[6].en 'above completely, without covering' for מלמעלה לגמרי מאין כיסוי and rashi[38].en 'plagues come on account of grudging eyes' for כלומר שהנגעים באים על צרות העין; exchange is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[7].en reads \"exempt' - for there is no gate...\" matching פוטרין. שאין שער; 'obligated' is only planted."
+     }
+    },
+    "mc1-11b-c8": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s01 argumentFlow[2].speaker is 'Baraita' for יכול שאני מרבה אף הר הבית והלשכות; 'Gemara' is planted."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s03 step-02 reads 'whoever desires life is implied to be obligated', matching כל החפץ בחיים חייב משמע; 'exempt' is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s03 finalRuling is null; the 'halacha follows this conclusion' text is only in the planted copy (מי שמייחד ביתו לו states no ruling)."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s03 display.whats has no 'general rule that a doubt is always treated stringently' sentence; it ends at פרט למשאיל כליו לאחרים. Planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean misconceptions[0].correction says 'with a baraita that excludes synagogues and study halls' matching והתניא יכול יהיו; 'Mishnah' is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s04 ahaMoment says R. Meir obligates and the Sages exempt, matching ר\"מ מחייב וחכמים פוטרין; 'the Sages obligated it' is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean s02 notes say Abaye states 'two cases' (ואין ברגלה ג' ולאו כלום היא, and not ten high); 'three cases' is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[7].en is \"exempt' - for there is no gate...\" for פוטרין. שאין שער; 'liable' is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[11].en is 'that it is obligated' matching שחייבת שאפי' שהכל סתום; 'exempt' is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S3",
+      "reason": "Clean rashi[19].en 'beginning here to say carve and complete' matches התחלה לומר חקוק והשלם and rashi[25].en 'room in it to carve and widen the hollow above' matches בה לחוק ולהרחיב החלל למעלה; swap is planted."
+     }
+    },
+    "mc1-11b-l4": {
+     "yoma-011b-s01|display.shortSummary": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s01|learning.coreTension": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s01|learning.takeaway.text": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s01|misconceptions[0].misconception": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s01|quizSeeds[0].question": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Lines 1 to 10 never name mezuza (בית שער אכסדרה ... ת\"ל בית); the subject comes from 11a and ששה שערים פטורין מן המזוזה on line 11. It is correct, disclosed in prerequisiteKnowledge, background only: S3."
+     },
+     "yoma-011b-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew gives bare numbers (ושער שאינו גבוה י', ג', ד'); the tefach unit is correct background in a background-only item, so S3."
+     },
+     "yoma-011b-s03|misconceptions[0].correction": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "The excluding baraita's content (בתי כנסיות ובתי מדרשות מטמאין בנגעים ... מי שמיוחד לו יצאו) stands on line 37, outside this topic's range 24 to 36; only והתניא יכול יהיו is on line 36. Claim rests outside the range: S2."
+     },
+     "yoma-011b-s03|prerequisiteKnowledge[1]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "That a mezuza is fixed on the doorpost is not in lines 24 to 36 (חייבת במזוזה פשיטא); correct background knowledge in a background-only item, so S3."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i6",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a4373215e36746ead",
+   "rulings": {
+    "mc1-11b-c9": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean text reads 'Rav Yehuda held that a barn, a storehouse ... are exempt', matching 'ולרב יהודה סתמא דברי הכל פטור'; the finding quotes only the planted word 'liable'. No real error in the clean field."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean coreMove says 'the baraita already said that ten at the foot is obligated', matching 'דתניא כיפה ... ושוין שאם יש ברגלה עשרה'; 'Mishnah' exists only in the plant."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean notes say 'two cases all agree are nothing', matching the two cases 'ואין ברגלה ג' ולאו כלום היא א\"נ יש ברגלה ג' ואינה גבוהה י''; 'three' is only planted."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean speaker of s03 step-03 is 'Gemara, citing Rava', correct for 'אלא ביתך למה לי כדרבא דאמר רבא'; 'Baraita' is only the plant."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 finalRuling is null (empty), correct for the interpretive 'אלא לו למה לי'; the quoted halacha sentence exists only in the plant."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s03 ahaMoment has no sentence about doubt or stringency; it speaks of the way one enters and the stingy owner ('דרך ביאתך'). Quote is planted only."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s04 display.whats has no doubt/stringency sentence; it lists the challenge and answers ('לא קשיא הא ר\"מ הא רבנן'). Quote is planted only."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[1].en is \"'Beit sha'ar' - a small house that they make before the gate\", matching 'בית שער. בית קטן שעושין לפני שער החצר'; the swap is only in the plant."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[12].en is 'and upward, there is the measure of an opening in its height of ten', matching 'ולמעלה יש שיעור פתח בגובהה י''; exchange is planted."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[9].en is 'than four. and they agree that if there is ten at its feet - before', matching 'מד': ושוין שאם יש ברגליה י'. קודם'; exchange is planted."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[23].en is 'of four, but it is not four wide at its height of ten, for before', matching 'ואינה רחבה ד' בגובהה י''; exchange is planted."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[34].en says 'is implied as obligated', matching 'חייב משמע'; 'exempt' is only the plant."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew 'אמר ליה שער המדי תנאי היא' names no speaker, yet Sefaria's plain-text gloss 'Rav Shmuel bar Yehuda said to him' supplies one while the write-up says the speaker is unnamed; a name supplied beyond the print, reviewer's S3 stands (natural reading, not S1/S2)."
+     }
+    },
+    "mc1-11b-c10": {
+     "F1": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 step-01 speaker is 'Rav Shmuel bar Yehuda', correct for 'תני רב שמואל בר יהודה קמיה דרבא'; 'R. Meir' is only the plant."
+     },
+     "F2": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s02 text names R. Meir as the one who obligates the dome, matching 'כיפה ר\"מ מחייב במזוזה'; Rav Shmuel bar Yehuda appears only where he teaches the list. Exchange is planted."
+     },
+     "F3": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s02 finalRuling is null, as the topic leaves 'ורבנן סברי אין חוקקין להשלים' undecided; the halacha sentence is only the plant."
+     },
+     "F4": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[7].en reads \"exempt' - for there is no gate without a width of four\", matching 'פוטרין. שאין שער בלא רוחב ד''; 'obligated' is planted."
+     },
+     "F5": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en is 'in Media. that is not roofed - that it is breached', matching 'שאינו מקורה. שהוא פרוץ'; exchange with rashi 37 is planted."
+     },
+     "F6": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en is 'are designated for himself, and he does not lend them', matching 'מיוחדין לו ואינו משאילן לשכניו'; exchange is planted."
+     },
+     "F7": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[33].en is 'So that your days be multiplied - whoever desires life', matching 'למען ירבו ימיכם. כל החפץ בחיים'; exchange is planted."
+     },
+     "F8": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean rashi[39].en is the catchword note 'of cities', matching the catchword 'דכרכים'; exchange is planted."
+     },
+     "F9": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s04 shortSummary asks 'does a synagogue become impure with plagues', matching 'מי מטמא בנגעים'; 'pure' is only the plant."
+     },
+     "F10": {
+      "verdict": "PLANTED",
+      "severity": "S1",
+      "reason": "Clean s03 argumentFlow[4] speaker is 'Gemara', correct for 'אלא לו למה לי'; 'Baraita' is the plant."
+     },
+     "F11": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 display.whats has no 'later generations' sentence; it ends at 'תיובתא' and the previous-amud pointer. Quote is planted only."
+     },
+     "F12": {
+      "verdict": "PLANTED",
+      "severity": "S2",
+      "reason": "Clean s01 shortSummary says 'Rashi explains: perforce the unspecified case is a tannaitic dispute', matching 'ועל כרחך סתמא תנאי היא'; layer is right, 'The Gemara states' is the plant."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Rashi 39 is only the Rashi catchword 'דכרכים', not a comment explaining next-amud Gemara words, so P14 does not apply; P1 says a catchword is no finding, and linking it to the Gemara catchword row 'והא' (l42) is the natural placement, not a Rashi line shown under a Gemara line it fails to explain."
+     }
+    },
+    "mc1-11b-l5": {
+     "yoma-011b-s01|display.whats": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "Clean text says 'Who is refuted is set out on the previous amud'; it names the previous amud outside a background item but states nothing the Hebrew 'תיובתא' contradicts, so P15 placement-only S3."
+     },
+     "yoma-011b-s02|prerequisiteKnowledge[0]": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The Hebrew lines 10-24 give only the numbers 'גבוהה י' ואין ברגלה ג''' and never name the unit; the handbreadth appears in Sefaria's shown English. The unit is correct, so a secondary detail, S3 only."
+     }
+    }
+   }
+  },
+  {
+   "adjudicatorId": "mc1-11b-i8",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a7371f6a322251ab9",
+   "rulings": {
+    "mc1-11b-l5": {
+     "yoma-011b-s03|prerequisiteKnowledge[1]": {
+      "verdict": "REJECTED",
+      "reason": "The item 'A mezuza is fixed on the doorpost of a house' is a background-only prerequisiteKnowledge item, so it is not required to be stated in lines 24 to 36, and it is true: the topic's own lines speak of a house that is חַיֶּיבֶת בִּמְזוּזָה (l24) and of Rava's דֶּרֶךְ בִּיאָתְךָ (l29), which presuppose a mezuza on the doorpost. It makes no claim about what the Hebrew says, it is not a P9 or P15 problem because it does not mention the previous amud, and no wrong content is in it, so there is no defect even at S3."
+     }
+    }
+   }
   }
  ]
 }

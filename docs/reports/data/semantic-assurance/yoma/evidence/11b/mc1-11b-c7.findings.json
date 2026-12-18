@@ -1,0 +1,119 @@
+{
+  "reviewId": "mc1-11b-c7",
+  "daf": "11b",
+  "pageReading": "Lines 1-9: end of the 11a baraita on mezuza (bayit): excludes places not designated for dwelling (gatehouse, portico, balcony, l1-3), places not made for honor (bathroom, tannery, bathhouse, mikveh, l3-6), sacred places (Temple Mount, chambers, courtyards, l7-9). Line 10: Gemara: teyuvta (Rashi 3-4: perforce the unspecified case is a tannaitic dispute). Lines 10-15: Rav Shmuel bar Yehuda teaches before Rava six gates exempt, names seven; Rava: you opened with six and ended with seven. Line 15: reply (amar leih): the Median gate is a tannaitic dispute. Lines 16-18: baraita, dome: R. Meir obligates, Sages exempt; all agree if ten at its foot it is obligated. Lines 18-24: Abaye: all agree ten high with under three at its foot is nothing, three at foot but not ten high is nothing; dispute only ten high, three at foot, under four wide, room to carve: R. Meir chokkin lehashlim, Rabbis ein chokkin. Lines 24-31: baraita: synagogue, woman's house, partners' house obligated in mezuza; obvious? lest you say beitekha not hers/theirs; verse lemaan yirbu yemeikhem; then why beitekha: Rava, derekh biatekha, right foot first. Lines 31-36: another baraita: the same three houses impure with nega'im; lo velo lah/lahen; verse beveit eretz achuzatkhem; lo teaches the stingy owner whom God exposes; excludes one who lends. Lines 36-42: challenge: baraita excludes synagogues and study halls; answers: R. Meir vs Rabbis (mezuza baraita on synagogue with/without residence); or both Rabbis, with/without residence; third answer, both without residence, begins and breaks off (vehā catchword l42).",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].display.oneLine"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "The amud opens at the end of a Mishnah",
+      "hebrew": {"src": "g", "lines": [5, 6], "quote": "ת\"ל בית מה בית העשוי לכבוד"},
+      "problem": "The text continuing at the top of the amud is a baraita (ending on 11a's 'vehatanya'), with yakhol / talmud lomar form, not a Mishnah. The summary and shortSummary call it a baraita.",
+      "fix": "The amud opens at the end of a baraita"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[0].argumentFlow[3].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Baraita",
+      "hebrew": {"src": "g", "lines": [10], "quote": "תיובתא תני"},
+      "problem": "The refutation (teyuvta) is the Gemara's conclusion, not part of the baraita; the step's own label and text say 'The Gemara declares/concludes'.",
+      "fix": "Gemara"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[0].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [10], "quote": "תיובתא תני"},
+      "problem": "The topic states no halachic ruling in so many words; the field is a ruling derived by the write-up (it copies the takeaway) and attributes it to 'the halacha'. The topic is a baraita's derivation ending in a refutation.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[1].argumentFlow[0].text"],
+      "severity": "S1",
+      "rule": "S1 reversed term (exempt / obligated)",
+      "quote": "six gates are liable from mezuza",
+      "hebrew": {"src": "g", "lines": [11], "quote": "ששה שערים פטורין מן המזוזה"},
+      "problem": "The Hebrew says the six gates are exempt (petorin), not liable; the step's own label says 'exempt'.",
+      "fix": "six gates are exempt from mezuza"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.shortSummary", "sugyot[2].learning.ahaMoment", "sugyot[2].argumentFlow[0].label", "sugyot[2].argumentFlow[3].label", "sugyot[2].visualizableElements[1].item"],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "four houses",
+      "hebrew": {"src": "g", "lines": [24, 25], "quote": "בית הכנסת ובית האשה ובית השותפין"},
+      "problem": "Each baraita lists three houses (synagogue, woman's house, partners' house), not four; the page summary says 'the same three houses'.",
+      "fix": "three houses"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (later practice added)",
+      "quote": "This became the accepted practice in later generations.",
+      "hebrew": {"src": "g", "lines": [36], "quote": "פרט למשאיל כליו לאחרים"},
+      "problem": "Nothing on the page speaks of later practice; the sentence adds a claim the page does not make.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.reasoningPattern.notes"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "the Mishnah says (an inclusive verse)",
+      "hebrew": {"src": "g", "lines": [28], "quote": "אמר קרא למען ירבו"},
+      "problem": "The inclusive source in both halves is a verse (amar kra), not a Mishnah.",
+      "fix": "the verse says (an inclusive verse)"
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[5].en", "rashi[11].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "that it is obligated; for even if all is closed from ten",
+      "hebrew": {"src": "r", "lines": [5], "quote": "שאינו מקורה"},
+      "problem": "Rashi 5 (במדי: שאינו מקורה. שהוא פרוץ) and Rashi 11 (שחייבת שאפי' שהכל סתום מי') carry each other's English.",
+      "fix": "rashi[5].en: in Media. 'that is not roofed' - that it is breached; rashi[11].en: that it is obligated; for even if all is closed from ten"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[6].en", "rashi[38].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (exchanged)",
+      "quote": "that is to say, the plagues come on account of grudging eyes.",
+      "hebrew": {"src": "r", "lines": [6], "quote": "מלמעלה לגמרי"},
+      "problem": "Rashi 6 (מלמעלה לגמרי מאין כיסוי: וחכמים) and Rashi 38 (כלומר שהנגעים באים על צרות העין) carry each other's English.",
+      "fix": "rashi[6].en: above completely, without covering. 'and the Sages; rashi[38].en: that is to say, the plagues come on account of grudging eyes."
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[7].en"],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew",
+      "quote": "obligated' - for there is no gate without a width of four handbreadths,",
+      "hebrew": {"src": "r", "lines": [7], "quote": "פוטרין. שאין שער"},
+      "problem": "The lemma is פוטרין, 'exempt' (the Sages exempt the dome), not 'obligated'.",
+      "fix": "exempt' - for there is no gate without a width of four handbreadths,"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 140, "rashiLinesChecked": 39, "segmentsChecked": 16},
+  "notChecked": ["Segment layout and line breaks were read but not compared letter by letter against a printed Vilna; Sefaria English (owner layer) read for agreement only, no conflicts found."]
+}

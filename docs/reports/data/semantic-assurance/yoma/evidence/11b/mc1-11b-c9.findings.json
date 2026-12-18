@@ -1,0 +1,154 @@
+{
+  "reviewId": "mc1-11b-c9",
+  "daf": "11b",
+  "pageReading": "L1-10: end of the baraita (begun on 11a) on mezuza: one might include a gatehouse, portico and balcony - 'house' is designated for dwelling, excluding those not designated for dwelling (L1-3); one might include bathroom, tannery, bathhouse, immersion house - 'house' is made for honor, excluding those not (L3-6); one might include the Temple Mount, chambers, courtyards - 'house' is chol, excluding sacred (L7-9). L10 teyuvta (Rashi: perforce the unspecified case is a tannaitic dispute). L10-15: Rav Shmuel bar Yehuda taught before Rava six exempt gates (hay, cattle, wood, storehouses, Median gate, unroofed gate, gate not ten high); Rava: you opened with six and closed with seven. L15 unnamed reply (amar leih): the Median gate is a tannaitic dispute. L16-18 baraita: kippa, R. Meir obligates, Chachamim exempt; agree that with ten at its foot it is obligated. L18-24 Abaye: all agree ten high with less than three at foot is nothing; three at foot but not ten high is nothing; they dispute only ten high, three at foot, less than four wide with room to carve to four: R. Meir carves to complete, Rabbanan do not. L24-31 baraita: synagogue, woman's house, partners' house obligated in mezuza; obvious? lest you say 'your house' not hers/not theirs; and say so? verse 'so that your days and your children's days be multiplied' - these need life and those not?; then why 'your house'? Rava: the way of your entering, one lifts the right foot first (Rashi: right side as one enters). L31-36 another baraita: same three houses become impure with nega'im; lest you say 'his' not hers/not theirs; verse 'house of the land of your possession'; then why 'his'? one who keeps his house to himself, will not lend vessels, God publicizes him when he empties his house; excludes one who lends. L36-38 challenge: does a synagogue become impure? baraita excludes synagogues and study halls (designated for him). L38-40 answer: R. Meir vs Rabbanan, from their dispute on mezuza for a synagogue without a residence (with residence obligated). L40-41 or both Rabbanan: with residence / without. L41 or both without residence, L42 catchword 'vehah' - continues on 12a.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": ["sugyot[0].prerequisiteKnowledge[0]"],
+      "severity": "S1",
+      "rule": "S1 reversed term (liable for exempt); P9 background must not contradict the context",
+      "quote": "are liable from mezuza according to everyone",
+      "hebrew": {"src": "p", "lines": [48, 49], "quote": "ולרב יהודה סתמא דברי הכל פטור"},
+      "problem": "Rav Yehuda's position on 11a is that the unspecified barn and storehouse are exempt according to everyone, not liable. The item reverses it, which also makes the refutation on line 10 meaningless.",
+      "fix": "From 11a: Rav Yehuda held that a barn, a storehouse and the like, when nothing more is said of them, are exempt from mezuza according to everyone"
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.coreMove"],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited",
+      "quote": "the Mishnah already said that ten at the foot is obligated according to all",
+      "hebrew": {"src": "g", "lines": [16, 17], "quote": "דתניא כיפה ר\"מ מחייב במזוזה וחכמים פוטרים ושוין שאם יש ברגלה עשרה"},
+      "problem": "The agreement that a dome with ten at its foot is obligated is stated in a baraita (דתניא), not a Mishnah.",
+      "fix": "the baraita already said that ten at the foot is obligated according to all"
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": ["sugyot[1].learning.reasoningPattern.notes"],
+      "severity": "S2",
+      "rule": "S1/S2 wrong number",
+      "doubt": true,
+      "quote": "Abaye first states three cases all agree are nothing",
+      "hebrew": {"src": "g", "lines": [18, 20], "quote": "דכ\"ע גבוהה י' ואין ברגלה ג' ולאו כלום היא א\"נ יש ברגלה ג' ואינה גבוהה י' ולאו כלום היא"},
+      "problem": "Abaye states two cases that all agree are nothing (and the note itself lists only two), not three.",
+      "fix": "Abaye first states two cases all agree are nothing"
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": ["sugyot[2].argumentFlow[2].speaker"],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Baraita",
+      "hebrew": {"src": "g", "lines": [29, 30], "quote": "אלא ביתך למה לי כדרבא דאמר רבא דרך"},
+      "problem": "The question 'then why do I need your house' and the answer citing Rava are the Gemara's (Aramaic, citing an amora), not the baraita's.",
+      "fix": "Gemara (citing Rava)"
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": ["sugyot[2].finalRuling"],
+      "severity": "S2",
+      "rule": "P3 bottom line",
+      "quote": "The halacha follows this conclusion",
+      "hebrew": {"src": "g", "lines": [33, 34], "quote": "אלא לו למה לי"},
+      "problem": "The topic is interpretive (why each word is needed); its lines state no ruling in so many words, and the field repeats the takeaway as if it were a halachic ruling.",
+      "fix": "null (empty)"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": ["sugyot[2].learning.ahaMoment"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [30, 31], "quote": "כדרבא דאמר רבא דרך ביאתך"},
+      "problem": "Nothing on the page speaks of doubts or stringency; the sentence adds a claim the page does not make.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": ["sugyot[3].display.whats"],
+      "severity": "S2",
+      "rule": "S2 beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {"src": "g", "lines": [38, 38], "quote": "לא קשיא הא ר\"מ הא רבנן"},
+      "problem": "The topic reconciles two baraitot; it says nothing about doubts being treated stringently.",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": ["rashi[1].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "and upward, there is the measure of an opening in its height of ten",
+      "hebrew": {"src": "r", "lines": [1, 1], "quote": "בית שער. בית קטן שעושין לפני שער החצר"},
+      "problem": "Rashi 1 defines the gatehouse; its English is the English of Rashi 12.",
+      "fix": "'Beit sha'ar' - a small house that they make before the gate of the courtyard, and everyone makes it"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": ["rashi[12].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "'Beit sha'ar' - a small house that they make before the gate of the courtyard, and everyone makes it",
+      "hebrew": {"src": "r", "lines": [12, 12], "quote": "ולמעלה יש שיעור פתח בגובהה"},
+      "problem": "Rashi 12 says 'and upward, there is the measure of an opening in its height of ten'; its English is that of Rashi 1.",
+      "fix": "and upward, there is the measure of an opening in its height of ten"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": ["rashi[9].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "of four, but it is not four wide at its height of ten, for before",
+      "hebrew": {"src": "r", "lines": [9, 9], "quote": "ושוין שאם יש ברגליה י'"},
+      "problem": "Rashi 9 ends the 'less than four' clause and opens the lemma 'and they agree that if there are ten at its feet - before'; the English given belongs to Rashi 23.",
+      "fix": "than four. 'and they agree that if there is ten at its feet' - before"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": ["rashi[23].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English not of its line (exchanged)",
+      "quote": "than four. 'and they agree that if there is ten at its feet' - before",
+      "hebrew": {"src": "r", "lines": [23, 23], "quote": "ואינה רחבה ד' בגובהה י'"},
+      "problem": "Rashi 23 says 'four, but it is not four wide at its height of ten, for before'; the English quotes a lemma (ושוין) that is not on this line, and belongs to Rashi 9.",
+      "fix": "four, but it is not four wide at its height of ten, for before"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": ["rashi[34].en"],
+      "severity": "S1",
+      "rule": "P7 Rashi English says the opposite",
+      "quote": "is implied as exempt",
+      "hebrew": {"src": "r", "lines": [34, 34], "quote": "חייב משמע"},
+      "problem": "Rashi says whoever desires life is implied to be obligated (חייב), not exempt.",
+      "fix": "is implied as obligated."
+    },
+    {
+      "id": "F13",
+      "layer": "segmentEn",
+      "paths": ["segments[yoma-011b-l15].en"],
+      "severity": "S3",
+      "rule": "segmentEn speaker the Hebrew does not name",
+      "doubt": true,
+      "quote": "Rav Shmuel bar Yehuda said to him",
+      "hebrew": {"src": "g", "lines": [15, 15], "quote": "א\"ל שער המדי תנאי היא"},
+      "problem": "The Hebrew says only 'he said to him'; the shown English names Rav Shmuel bar Yehuda, while the write-up correctly says the speaker is unnamed. Likely the natural reading, but the name is supplied, not printed.",
+      "fix": "He said to him (unbold gloss: apparently Rav Shmuel bar Yehuda)"
+    }
+  ],
+  "counts": {"writeupFieldsChecked": 120, "rashiLinesChecked": 39, "segmentsChecked": 16},
+  "notChecked": ["Hebrew letters against a printed Vilna scan (not in packet)", "Whether the Rashi line split and links match the printed page layout beyond word sense"]
+}

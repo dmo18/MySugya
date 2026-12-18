@@ -1,0 +1,20 @@
+Review mc1-11b-c10 of Yoma 11b is done. The findings file is /tmp/mc3/11b/c10/findings.json, and `reviewer_selfcheck.py` printed "OK: form checks pass".
+
+I read the Hebrew first and then Rashi, and only then the write-up and the English. I checked all 14 segments, all 39 Rashi lines and every authored field of all 4 topics, plus the glossary and summary. I counted about 120 write-up fields, which is an estimate.
+
+Main problems found:
+- **Sages swapped in sugya 2 (S1):** the list of six exempt gates is credited to R. Meir, but line 10 says Rav Shmuel bar Yehuda taught it. In the dome dispute the name runs the other way: Rav Shmuel bar Yehuda stands where R. Meir obligates and "carves to complete" (lines 16 and 23). Two findings cover this, each across many fields.
+- **Bottom line on an undecided dispute (S2):** sugya 2's `finalRuling` is filled in, but the topic's own resolution says the dispute is not decided.
+- **Rashi English wrong (S1):**
+  - Rashi 7 says "obligated" for the Hebrew פוטרין, which means exempt.
+  - The English of Rashi 5 and Rashi 37 is swapped.
+  - The English of Rashi 33 and Rashi 39 is swapped.
+- **Reversed term (S1):** the sugya 4 `shortSummary` asks whether a synagogue "become[s] pure with plagues". The Gemara says מטמא, impure.
+- **Wrong speaker (S1):** sugya 3, step 5 credits "Baraita" for the Gemara's "why not say so... then why do I need 'his'".
+- **Beyond the page (S2):** the sugya 1 `whats` says "This became the accepted practice in later generations."
+- **Wrong layer (S2):** the sugya 1 `shortSummary` says "The Gemara states: perforce the unspecified case is a tannaitic dispute". That is Rashi's comment, not the Gemara's.
+- **Doubtful S2:** Rashi 39 is linked to l42, the catchword row. Under P14 it belongs under l41, the last Gemara line.
+
+Not checked: I did not read any outside edition, and I checked verse numbers from memory only. The shown English segments looked sound.
+
+Review id: mc1-11b-c10. Findings: 10 S1, 4 S2 (one of them marked doubtful), 0 S3.
