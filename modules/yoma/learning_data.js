@@ -25375,7 +25375,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "The plague baraita's inclusion of a synagogue is the Gemara's last word.",
-            correction: "The next topic at once challenges it with a baraita that excludes synagogues and study halls from plague impurity."
+            correction: "At the end of line 36 the Gemara at once asks whether a synagogue can contract plague impurity at all (ובית הכנסת מי מטמא בנגעים, והתניא), and the next topic takes up that challenge."
           },
           {
             misconception: "Once the Gemara includes a woman's house and a partners' house, the word 'his' (לו) in the plague verse teaches nothing.",
