@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-18a-c8",
+ "daf": "18a",
+ "pageReading": "Lines 1-11: Gemara on the baraita of 17b (four or five loaves): the Rabbis (six and six, no door payment, from twelve, one less than half = five), R. Yehuda (incoming takes seven, two for the doors; outgoing five; from ten, four), line 7 Rava: all of it is Rabbi who holds like R. Yehuda; Gemara asks what is four, answers a detained watch (from eight, four) or none (from ten, five); line 11 'if so what is Rabbi says always five' - kashya. Lines 12-17 Mishnah: elders read the order, perhaps forgot or did not learn; morning of Yom Kippur eve bulls, rams, sheep at the eastern gate; seven days food not withheld, at nightfall not much. Lines 17-22 Gemara: forgot is fine, but did not learn? baraita (Lev 21:10) greater in strength, beauty, wisdom, wealth; Rav Yosef: First Temple vs Second; Rav Asi reports Marta bat Baitos paid Yannai to appoint Yehoshua ben Gamla. Lines 23-28 goats (tanna) omitted because they come for sin; bull differs; Ravina's saying. Lines 29-35 R. Yehuda ben Nekosa fine flour and eggs; they said all the more heating; Sumakhos for R. Meir: abi / abbi, white wine; baraita zav attributed to food; Elazar ben Pinchas for R. Yehuda ben Beteira: chagbi, gabm, nothing that brings impurity; line 39-41 what does that include: baraita five things, garlic... catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].quizSeeds[0]",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic); P8",
+   "quote": "Rav Asi answers that there is no difficulty: one source speaks of the First Temple and the other of the Second Temple.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב יוסף לא קשיא כאן במקדש ראשון"
+   },
+   "problem": "The Hebrew has Rav Yosef giving the First Temple / Second Temple answer and Rav Asi reporting that Marta bat Baitos brought a tarkava of dinars to Yannai. The topic gives the answer to Rav Asi and the report to Rav Yosef, in the whats, resolution, takeaway, ahaMoment, learningBlocker, steps 05 and 06, the first quiz answer and the topic glossary. The page summary and glossary[2] have it right, so the screen contradicts itself.",
+   "fix": "Rav Yosef answers (step-05 speaker Rav Yosef); Rav Asi reports Marta bat Baitos (step-06 speaker Rav Asi); fix every field listed."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "ואלא מאי ארבע"
+   },
+   "problem": "Step-03 is the Gemara's question 'and what then is four? he needs five!' and its answer 'it is not difficult, this where there is a detained watch'. Rava's own statement ends at 'and he holds like Rabbi Yehuda' (line 8); the text of the step itself says 'The Gemara asks'. The speaker label Rava contradicts the step text.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לעולם חמש קשיא"
+   },
+   "problem": "The topic ends with 'kashya' (a difficulty, unresolved), and nothing on the lines states a halakhic ruling. The finalRuling asserts 'The halacha follows this conclusion' and restates the takeaway.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "in between, whether before it - such as when the festival ended",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ומשמר הנכנס נוטל שש חלות"
+   },
+   "problem": "The English of Rashi 2 translates Rashi 28's Hebrew (בינתים או מלפניה כגון שכלה המועד) and the English of Rashi 28 translates Rashi 2's Hebrew (the incoming watch takes six loaves, no payment for the doors, from twelve).",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English exchanged between two lines",
+   "quote": "to come early before Shabbat - they are not equal;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "למקומם בערב שבת ויש משמר"
+   },
+   "problem": "Rashi 17's Hebrew is 'to their place on the eve of Shabbat, and there is a watch' but its English is 'to come early before Shabbat - they are not equal;', which translates Rashi 31 (להקדים לבא מלפני השבת אינן שוות); Rashi 31 carries Rashi 17's English.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term (impure to pure)",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "בעל קרי טמא באונס"
+   },
+   "problem": "Rashi says a ba'al keri is impure even involuntarily (טמא באונס); the English says pure.",
+   "fix": "one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (impure to pure)",
+   "quote": "A zav is a man made pure by a genital discharge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "A zav is made impure by a discharge, not pure. The topic glossary says impure correctly.",
+   "fix": "A zav is a man made impure by a genital discharge"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited (baraita as Mishnah)",
+   "quote": "The Mishnah says the discharge may be attributed to food",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "תנו רבנן זב תולין לו במאכל"
+   },
+   "problem": "The attribution of a zav's discharge to food is a baraita (תנו רבנן), not the Mishnah; the topic's own step-04 and glossary say baraita.",
+   "fix": "The baraita says the discharge may be attributed to food"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (added later-practice claim)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמרו לו כל שכן שאתה מביאו לידי חימום"
+   },
+   "problem": "Nothing on the page says the Sages' view became accepted practice later; the Sages' objection is stated and nothing more.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "loose wording",
+   "quote": "in three ways: lists of foods",
+   "problem": "Says food is tied to impurity in three ways but lists two (the lists, and the attribution rule).",
+   "fix": "in two ways"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16 places the text",
+   "quote": "Continuing the explanation from the previous amud",
+   "problem": "Only places the text on the previous amud; states no content beyond this page.",
+   "fix": "Drop the phrase."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether Sefaria's English for l09 and l11 explaining detained watch matches Rashi in every detail was read but not checked against the Talmud Sukkah source."
+ ]
+}

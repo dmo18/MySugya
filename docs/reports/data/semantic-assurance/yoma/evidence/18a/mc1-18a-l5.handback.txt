@@ -1,0 +1,7 @@
+Ledger for 18a is filled at /tmp/rev/mc1-18a-l5/ledger.json. The checker still reports FAIL, but only because of the two defects I recorded. They need a lead repair or a lead ruling.
+1. Entries filled: 194 (s01 60, s02 74, s03 60), all with claims or notes. dafEndState is COMPLETE, COMPLETE and MID_SENTENCE. All 16 sweep categories are set per topic with notes, found=false. The s01 continuity declaration cites 17b lines 14-25.
+2. Claims quoted: 557, from Gemara lines, Rashi entries, segments and 17b context lines, all inside the topic ranges. The s01 speaker and prerequisite items rest on 17b and are marked previousAmudContext.
+3. Defects: S1=0, S2=0, S3=2. (a) yoma-18a-s01 argumentFlow[step-01].text opens "Continuing the explanation from the previous amud", which names the previous amud outside a background item (P16, placement only). (b) yoma-18a-s03 learning.coreTension frames the Mishnah versus the baraitot as a "yet" conflict, which the lines never voice (P5, the write-up's own inference).
+4. Checker result: FAIL, with only those two PROBLEM lines (the recorded defects). No quote or form problems remain. I wrote no leadRuling.
+5. Outside the write-up: nothing to report on the Sefaria English or the Hebrew layout.
+mc1-18a-l5: entries=194 claims=557 defects S1=0 S2=0 S3=2

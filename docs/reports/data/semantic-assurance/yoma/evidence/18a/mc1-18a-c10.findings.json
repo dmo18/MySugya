@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-18a-c10",
+ "daf": "18a",
+ "pageReading": "Lines 1-11: continuation of Abaye on 17b: four or five loaves; Rabbis (12 divided, five), Rabbi Yehuda (10 divided, four); Rava: whole baraita is Rabbi, holding like R. Yehuda; Gemara asks what four, answers detained watch (8 divided, four) or not (10, five); asks what Rabbi always five, kashya. Lines 12-17 Mishna: elders read order of the day, animals on Erev YK, food. 17-22 Gemara: unlearned HP; baraita on greatness; Rav Yosef: First vs Second Temple; Rav Asi reports Marta bat Baitos bribe. 23-28 goats, bull, Ravina saying. 29-40: baraitot on foods: R. Yehuda ben Nekosa, Sumakhos in name of R. Meir (avi/avbavi), zav attributed to food, Elazar ben Pinchas for R. Yehuda ben Beteira (chagbavi/gavam), five things begin with garlic; line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב יוסף לא קשיא"
+   },
+   "problem": "Hebrew: Rav Yosef answers First Temple / Second Temple; Rav Asi is only the one who reports the Marta story.",
+   "fix": "Rav Yosef gives the First/Second Temple answer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דאמר ר' אסי תרקבא"
+   },
+   "problem": "The Marta bat Baitos report is Rav Asi's (דאמר רב אסי), not Rav Yosef's; names swapped.",
+   "fix": "Rav Asi reports the tarkava story."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "As Rav Yosef said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דאמר ר' אסי תרקבא"
+   },
+   "problem": "Hebrew says Rav Asi said it.",
+   "fix": "As Rav Asi said"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of Hebrew",
+   "quote": "one with a seminal emission is pure even involuntarily",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "אבל בעל קרי טמא באונס"
+   },
+   "problem": "Hebrew says a baal keri is impure (טמא) even involuntarily.",
+   "fix": "one with a seminal emission is impure even involuntarily"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "sometimes the festival falls on a Monday, and there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומחצה שלם אינו נוטל"
+   },
+   "problem": "Rashi 3 English belongs to Rashi 12 (swapped with rashi 12); it does not translate Rashi 3.",
+   "fix": "Translate Rashi 3: ten he must divide, and he does not take a whole half; one less than half, five he takes. According to Rabbi Yehuda, who says the incoming takes two - without dispute, as payment for the fact that he is"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "he must divide; and since he cannot take a whole half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פעמים שיום טוב חל בשני בשבת"
+   },
+   "problem": "Rashi 12 Hebrew is about the festival falling on Monday and a watch that comes early; English is Rashi 3's.",
+   "fix": "sometimes the festival falls on a Monday, and there is"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "of the king. 'Do not cross paths with him in the market'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "באות ברגל או פעמים שמוצאי יום"
+   },
+   "problem": "English belongs to Rashi 50 (swapped).",
+   "fix": "come for the festival; or sometimes the day after the"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "come for the festival; or sometimes the day after the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "בשוקא קמיה לא תחליף"
+   },
+   "problem": "Hebrew is 'the king's. Do not pass before him in the market'; English is Rashi 15's.",
+   "fix": "of the king. 'Do not cross paths with him in the market' -"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word pure/impure",
+   "quote": "A man made pure by a genital discharge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "זב תולין לו במאכל"
+   },
+   "problem": "A zav is impure from the discharge; the page speaks of impurity throughout.",
+   "fix": "A man made impure by a genital discharge"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P3 / beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אי הכי מאי רבי אומר"
+   },
+   "problem": "The page leaves it a difficulty; nothing says it became practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אי הכי מאי רבי"
+   },
+   "problem": "Topic ends in kashya and its own resolution/takeaway is open_question; finalRuling must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ואלא מאי ארבע"
+   },
+   "problem": "Question 'what then is four' and answer 'not difficult' are the Gemara's, and the step text itself says 'The Gemara asks'. Rava speaks on line 7 only.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "(so The Gemara states)",
+   "hebrew": null,
+   "problem": "Garbled phrase.",
+   "fix": "Remove the parenthesis."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Continuing the explanation from the previous amud:",
+   "hebrew": null,
+   "problem": "Places the text on the previous amud.",
+   "fix": "Remove the phrase."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "in three ways",
+   "hebrew": null,
+   "problem": "Says three ways but gives two.",
+   "fix": "two ways"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew spelling of Rashi lines beyond English comparison",
+  "related sugya ids on other amudim"
+ ]
+}

@@ -1,0 +1,308 @@
+{
+  "reviewId": "mc1-18a-c7",
+  "daf": "18a",
+  "pageReading": "L1-7 (to מפלגא ושקיל ארבע): continuation of Abaye's statement begun at the foot of 17b (ומאי): what is 'four or five'? For the Rabbis the incoming watch takes six, the outgoing six, no payment for closing the doors, so twelve are divided and the High Priest takes one less than half, five (L1-4). For Rabbi Yehuda the incoming takes seven, two as payment for closing the doors, the outgoing five, so ten are divided, one less than half, four (L4-7). L7-8: Rava says the whole baraita is Rabbi, and Rabbi holds like Rabbi Yehuda. L8-9: then what is four, he should take five? L9-11: answer, with a detained watch eight are divided and he takes four, without one ten are divided and he takes five. L11-12: if so, what is 'Rabbi says always five'? Kashya, left unresolved. L12-17 Mishnah: elders of the court read the order of the day before the High Priest, 'my master High Priest, read with your mouth, perhaps you forgot or never learned'; Yom Kippur eve morning they stand him at the eastern gate and pass bulls, rams and sheep before him; all seven days food and drink are not withheld; Yom Kippur eve at nightfall they do not let him eat much because food brings sleep. L17-21 Gemara: forgot is fine, but never learned, do we appoint such? Baraita: greater than his brethren in strength, beauty, wisdom, wealth; Acherim: if he has none his brethren make him great. L21-23 Rav Yosef: First Temple vs Second Temple; Rav Asi: Marta bat Baitos brought a tarkava of dinars to King Yannai to appoint Yehoshua ben Gamla. L23-28: a tanna adds goats; our tanna omits them since they come for sin and he would be distressed; the bull also comes for sin, but it is for him and his brother priests whose sins he knows and can bring to repentance, not all Israel. L28-29 Ravina: folk saying about the sister's son who is a dayyala. L29-31: Rabbi Yehuda ben Nekosa, feed him fine flour and eggs to loosen him; they replied it brings him to heat. L31-35: Sumakhos in the name of Rabbi Meir, not אב\"י / אבב\"י, some add white wine since it brings to impurity. L35-39 (תנו רבנן): a zav's discharge is attributed to food; Elazar ben Pinchas in the name of Rabbi Yehuda ben Beteira, not חגב\"י nor גב\"ם nor anything bringing impurity. L39-40: what does that add? A baraita of five things, garlic first; cut off. L41 והשחלים is the catchword.",
+  "findings": [
+    {
+      "id": "F1",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[0].display.title",
+        "sugyot[0].display.whats",
+        "sugyot[0].learning.learnerQuestion",
+        "sugyot[0].learning.coreTension",
+        "sugyot[0].learning.coreMove",
+        "sugyot[0].learning.takeaway.text",
+        "sugyot[0].learning.ahaMoment",
+        "sugyot[0].learning.learningBlocker",
+        "sugyot[0].learning.memoryAnchor",
+        "sugyot[0].argumentFlow[0].text",
+        "sugyot[0].argumentFlow[1].label",
+        "sugyot[0].argumentFlow[1].speaker",
+        "sugyot[0].argumentFlow[1].text",
+        "sugyot[0].quizSeeds[0].question",
+        "sugyot[0].quizSeeds[0].answer",
+        "sugyot[0].quizSeeds[1].question",
+        "sugyot[0].visualizableElements[0].item",
+        "sugyot[0].visualizableElements[1].item"
+      ],
+      "severity": "S1",
+      "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+      "quote": "Rabbi Yehuda says the whole baraita is Rabbi's, and Rabbi holds like Rava ... Under Rava, the incoming watch takes seven ... Rabbi Yehuda says the entire baraita is Rabbi's view, and Rabbi holds like Rava ... Ten, one less than half: four (Rava)",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          4,
+          8
+        ],
+        "quote": "לר' יהודה דאמר נכנס נוטל שבע שתים בשכר הגפת דלתות"
+      },
+      "problem": "Rava and Rabbi Yehuda are exchanged throughout the topic. The Hebrew gives the seven/five, divide-from-ten calculation to Rabbi Yehuda (L4-7), and it is Rava who says the whole baraita is Rabbi's and that Rabbi holds like Rabbi Yehuda (L7-8: רבא אמר כולה רבי היא וסבר לה כר' יהודה). The summary has it right, so the screen also contradicts itself.",
+      "fix": "Restore the names: the second calculation (incoming seven, ten divided, four) is Rabbi Yehuda's; Rava says the whole baraita is Rabbi, who holds like Rabbi Yehuda; argumentFlow[1].speaker 'Rava'; title and questions refer to Rava's reading."
+    },
+    {
+      "id": "F2",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[1].display.whats",
+        "sugyot[1].argumentFlow[2].text",
+        "sugyot[1].finalRuling",
+        "sugyot[1].prerequisiteKnowledge[0]"
+      ],
+      "severity": "S1",
+      "rule": "S1 wrong number",
+      "quote": "All eight days they do not withhold food and drink",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          15,
+          16
+        ],
+        "quote": "כל שבעת הימים לא היו מונעין ממנו מאכל ומשתה"
+      },
+      "problem": "The Mishnah says all seven days (שבעת הימים), not eight. The page glossary and summary say seven, so the screen contradicts itself.",
+      "fix": "All seven days they do not withhold food and drink from him."
+    },
+    {
+      "id": "F3",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[1].argumentFlow[8].text"
+      ],
+      "severity": "S2",
+      "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+      "quote": "The Gemara states that since he knew you from before, he knows your wealth and your dealings and can find a pretext to take money from you.",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          51,
+          53
+        ],
+        "quote": "מתוך שהיה מכירך מתחילה בקי"
+      },
+      "problem": "The explanation of the folk saying is Rashi's (entries 51-53), not the Gemara's; the Gemara on L28-29 gives only the saying itself.",
+      "fix": "Rashi explains that since he knew you from before, he knows your wealth and your dealings and can find a pretext to take money from you."
+    },
+    {
+      "id": "F4",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[2].display.whats"
+      ],
+      "severity": "S2",
+      "rule": "S2 claim beyond the page (added general rule / later practice)",
+      "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          35,
+          35
+        ],
+        "quote": "זב תולין לו במאכל"
+      },
+      "problem": "Nothing on the page states such a rule; the baraita on L35 is if anything a leniency (a discharge is attributed to food, so he is not a zav).",
+      "fix": "Delete the sentence."
+    },
+    {
+      "id": "F5",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[2].argumentFlow[3].speaker"
+      ],
+      "severity": "S1",
+      "rule": "S1 wrong speaker",
+      "quote": "Rabbi Yehuda ben Nekosa",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          35,
+          35
+        ],
+        "quote": "תנו רבנן זב תולין לו במאכל"
+      },
+      "problem": "The statement that a zav's discharge is attributed to food is an anonymous baraita (תנו רבנן), not Rabbi Yehuda ben Nekosa, whose view is on L29-30.",
+      "fix": "Baraita (the Sages taught)"
+    },
+    {
+      "id": "F6",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[2].finalRuling"
+      ],
+      "severity": "S2",
+      "rule": "P3",
+      "quote": "The halacha follows this conclusion: On this page food is tied to impurity in two ways",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          36,
+          37
+        ],
+        "quote": "אין מאכילין אותו לא חגב\"י ולא גב\"ם"
+      },
+      "problem": "The topic's lines state no halachic conclusion of this kind; the bottom line is the write-up's own analytical summary (copied from the takeaway) presented as halacha. Under P3 it must be empty.",
+      "fix": "Leave finalRuling empty."
+    },
+    {
+      "id": "F7",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[2].glossary[0].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 reversed term (pure for impure)",
+      "quote": "A man made pure by a genital discharge",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          55,
+          55
+        ],
+        "quote": "ואינו זב לטומאת שבעה ולקרבן"
+      },
+      "problem": "A zav is made impure by his discharge (Rashi: a zav for seven-day impurity). The topic's own prerequisiteKnowledge says 'made impure', so the screen contradicts itself.",
+      "fix": "A man made impure by a genital discharge; the baraita here says his discharge may be attributed to food."
+    },
+    {
+      "id": "F8",
+      "layer": "rashiEn",
+      "paths": [
+        "rashi[56].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 Rashi English says the opposite of the Hebrew (P7)",
+      "quote": "but one with a seminal emission is pure even involuntarily",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          56,
+          56
+        ],
+        "quote": "אבל בעל קרי טמא באונס"
+      },
+      "problem": "Rashi says a baal keri is impure (טמא) even when the emission was involuntary; the English says pure.",
+      "fix": "but one with a seminal emission is impure even involuntarily"
+    },
+    {
+      "id": "F9",
+      "layer": "rashiEn",
+      "paths": [
+        "rashi[5].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "barley, and is not cohesive, but like the white of a rotten egg",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          5,
+          5
+        ],
+        "quote": "שכרם הם: בציר חדא מפלגא"
+      },
+      "problem": "Rashi 5 says 'they are their wages. One less than half'; the English shown is the translation of Rashi 57 (zav discharge and examination days).",
+      "fix": "they are their wages. 'One less than half' -"
+    },
+    {
+      "id": "F10",
+      "layer": "rashiEn",
+      "paths": [
+        "rashi[57].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "they are its wages. 'One less than half' -",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          57,
+          57
+        ],
+        "quote": "שעורין ואינו קשור אלא כלובן ביצה המוזרת"
+      },
+      "problem": "Rashi 57 continues the zav discussion (barley dough water, not cohesive, like rotten egg white; 'they do not feed him' during his days of examination); the English shown belongs to Rashi 5.",
+      "fix": "barley, and is not cohesive, but like the white of a rotten egg; whereas semen is cohesive, like the white of an egg that is not rotten. 'They do not feed him' - during his days of examination"
+    },
+    {
+      "id": "F11",
+      "layer": "rashiEn",
+      "paths": [
+        "rashi[9].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "on a Thursday - or after it, that the festival began",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          9,
+          9
+        ],
+        "quote": "מתחלקות לעולם: אלא מאי ארבע"
+      },
+      "problem": "Rashi 9 says '[the two] are never divided. But what is four'; the English shown is the translation of Rashi 29.",
+      "fix": "loaves are never divided. 'But what does four mean -"
+    },
+    {
+      "id": "F12",
+      "layer": "rashiEn",
+      "paths": [
+        "rashi[29].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 Rashi English does not translate its line (P7)",
+      "quote": "loaves are never divided. 'But what does four mean -",
+      "hebrew": {
+        "src": "r",
+        "lines": [
+          29,
+          29
+        ],
+        "quote": "בחמישי בשבת או מאחריה שהתחיל"
+      },
+      "problem": "Rashi 29 says 'on Thursday, or after it, that the festival began'; the English shown belongs to Rashi 9.",
+      "fix": "on a Thursday - or after it, that the festival began"
+    },
+    {
+      "id": "F13",
+      "layer": "segmentEn",
+      "paths": [
+        "segments[yoma-018a-l10].en"
+      ],
+      "severity": "S1",
+      "rule": "S1 added gloss contradicts the Hebrew and Rashi (segmentEn, flag for owner)",
+      "quote": "and the outgoing watch takes two loaves as payment for closing the doors",
+      "hebrew": {
+        "src": "g",
+        "lines": [
+          4,
+          5
+        ],
+        "quote": "נכנס נוטל שבע שתים בשכר הגפת דלתות"
+      },
+      "problem": "Under Rabbi Yehuda, whose view Rava's reading follows, the two loaves for closing the doors go to the incoming watch (L4-5; Rashi 3-4: the incoming watch closes at the end of Shabbat the doors the outgoing watch opened). Sefaria's gloss gives them to the outgoing watch.",
+      "fix": "and the incoming watch takes two loaves as payment for closing the doors"
+    },
+    {
+      "id": "F14",
+      "layer": "writeup",
+      "paths": [
+        "sugyot[0].argumentFlow[0].text"
+      ],
+      "severity": "S3",
+      "rule": "P16 (places the text only)",
+      "quote": "Continuing the explanation from the previous amud",
+      "problem": "A field other than the background item and the P15 speaker label mentions the previous amud; it only places the text.",
+      "fix": "Drop the opening clause; the speaker label already marks the continuation."
+    }
+  ],
+  "counts": {
+    "writeupFieldsChecked": 150,
+    "rashiLinesChecked": 58,
+    "segmentsChecked": 17
+  },
+  "notChecked": [
+    "Hebrew letters against a printed Vilna scan (not in the packet).",
+    "Rashi 48 'two kav' for half a se'ah: the English matches the printed Hebrew תרי קב; whether the printed reading itself is right is outside this page."
+  ]
+}

@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-16b-c5",
+ "daf": "16b",
+ "pageReading": "Lines 1-3a: end of R. Yehuda's baraita begun at the foot of 16a: of the altar's 32 cubits, 10 opposite the Heichal entrance, 11 north, 11 south, so the altar is aligned with the Heichal and its walls. Lines 3-11: the Gemara (stam) challenges Rav Adda bar Ahava: if Middot is R. Yehuda's, do you find the altar in the middle of the courtyard? It quotes Middot: courtyard 187 by 135; east-west 187: Israelites 11, priests 11, altar 32, between Ulam and altar 22, Heichal 100, 11 behind the Kapporet. Lines 12-18a: south-north 135: ramp and altar 62, altar to rings 8, rings 24, rings to tables 4, tables to nanasin 4, nanasin to wall 8, the remainder between ramp and wall and place of nanasin. Lines 18-20: the Gemara repeats: if Middot is R. Yehuda's, is the altar in the middle? Most of the altar stands in the south. Line 21: catchword 'Rather', answer on 17a, left open here. Rashi 1-4 explain the 10/11/11 alignment; 5-10 identify the challenge as the Gemara's against Rav Adda; 11-22 explain the east-west count; 23-35 the south-north count (rings, tables, nanasin, remainder split); 36-61 Rashi's arithmetic: 27 of the altar's cubits lie in the south half, the north edge reaches the doorpost, 2 cubits exposed, with R. Yitzchak bar Yehuda's alternative split 12/13 and Rashi's doubts.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "Middot gives the ramp and the altar together sixty-two cubits, not sixty-three. The page glossary, memoryAnchor and step-03 note say sixty-two, so the screen also contradicts itself.",
+   "fix": "sixty-two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים ושתים"
+   },
+   "problem": "The altar is thirty-two cubits in Middot's east-west count (and in R. Yehuda's baraita at the foot of 16a, ושלשים ושתים אמות היו לו), not thirty-three.",
+   "fix": "thirty-two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three between the Entrance Hall and the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בין האולם ולמזבח עשרים ושתים"
+   },
+   "problem": "Middot gives twenty-two cubits between the Entrance Hall and the altar, not twenty-three.",
+   "fix": "twenty-two between the Entrance Hall and the altar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואי סלקא דעתיך מדות"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the topic is a purely analytical question left open on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "The page states no practice at all; it is an open question about the authorship of Middot. The sentence about later practice rests on nothing on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מזבח באמצע עזרה מי משכחת"
+   },
+   "problem": "The page says nothing about doubts or stringency; it tests Middot's numbers against R. Yehuda's position.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara sets R. Yehuda's altar in the middle of the courtyard against Middot's south-to-north count, and on this amud it leaves open how Middot could be R. Yehuda's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בדרום קאי"
+   },
+   "problem": "The topic is analytical and its resolution says the question is unanswered on this amud and continues with 'Rather'; P3 requires finalRuling to be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Continued from 16a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואי סלקא דעתך מדות ר' יהודה היא"
+   },
+   "problem": "The challenge ואי סלקא דעתך is a new statement by the anonymous Gemara against Rav Adda bar Ahava (Rashi 6-7: פרכא היא דקא פריך הש\"ס לרב אדא); it is not a continuation of the 16a speaker. Step-04 repeats the same Gemara challenge on lines 18-20.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Continued from 16a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נמצא מזבח מכוון"
+   },
+   "problem": "Lines 1-2 continue R. Yehuda's baraita quoted at the foot of 16a (תניא רבי יהודה אומר); P15 asks the label to name that speaker with the continued mark.",
+   "fix": "R. Yehuda, baraita (continued from 16a)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "the place of the nanasin. But as for what we learned here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ואי סתמי מדות רבי יהודה נינהו"
+   },
+   "problem": "The English of Rashi 8 and Rashi 57 are exchanged. Rashi 8 says 'for if the unattributed teachings of Middot are Rabbi Yehuda's'; Rashi 57 (מקום הננסין אבל מה ששנינו כאן) is the text now shown under 8.",
+   "fix": "rashi[8].en: \"for if the unattributed teachings of Middot are Rabbi Yehuda's,\"; rashi[57].en: the text now at rashi[8].en."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "to the tables four - that makes twelve",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "היקף העזרה. הגדולה אורך"
+   },
+   "problem": "The English of Rashi 11 and Rashi 38 are exchanged. Rashi 11 is the lemma 'the circuit of the Courtyard - the great one, length 187'; Rashi 38 (לשולחנות ד' הרי י\"ב) is the text now shown under 11.",
+   "fix": "rashi[11].en: \"the circuit of the Courtyard' - the great one, in length a hundred and eighty-seven,\"; rashi[38].en: the text now at rashi[11].en."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged)",
+   "quote": "the second half between the ramp and the wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ובתוך אותו היקף נבנה הבית"
+   },
+   "problem": "The English of Rashi 12 and Rashi 46 are exchanged. Rashi 12 says 'and within that circuit the Temple building was constructed on the'; Rashi 46 ([השניה] בין כבש לכותל הרי מן המזבח לצפון ס\"ב ומחצה) is the text now shown under 12.",
+   "fix": "rashi[12].en: \"and within that circuit the Temple building was constructed on the\"; rashi[46].en: the text now at rashi[12].en."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 45,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Steinsaltz background in the shown English of segment l01 (heights of the courtyard floor and the altar) rests on facts not on this page; not judged."
+ ]
+}

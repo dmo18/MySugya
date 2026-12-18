@@ -1,0 +1,8 @@
+I wrote /tmp/adj5/18a/rulings.json, with rulings for all 25 reviewer findings and both ledger defects. I judged each against the clean packet.
+
+- **Rejected (22):** 12 of 14 findings from c7 and 10 of 11 from c8. Each describes only a planted change, such as swapped speakers, a changed number, reversed pure/impure, exchanged Rashi English or a filled finalRuling. The clean text is correct in every case.
+- **c7 F13, confirmed S1:** the Sefaria gloss on l10 says "the outgoing watch takes two loaves as payment for closing the doors". The Hebrew on l4-5 ("נכנס נוטל שבע שתים בשכר הגפת דלתות") and Rashi 3-4 give those loaves to the incoming watch. I set `ownerLayer: true`, because the quoted words are Sefaria's English on that segment and appear nowhere in the write-up or the Rashi English. The finding quotes its Hebrew from l4-5 rather than from l10, so the lead should check that against the `ownerLayer` conditions.
+- **c7 F14 and c8 F11, confirmed S3:** step-01 of topic s01 opens with "Continuing the explanation from the previous amud", which falls under precedent P16 because it only places the text.
+- **Ledger defects:** both confirmed S3. Step-01 of s01 has the same P16 sentence. The `coreTension` field of s03 gives the write-up's own framing, which falls under precedent P5.
+
+mc1-18a-i5: CONFIRMED=3 REJECTED=22 SPILLOVER=0

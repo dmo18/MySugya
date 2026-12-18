@@ -23,8 +23,8 @@ with `python3 scripts/generate_rashi_docs.py` and the freshness gate
 from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
-- Current VERSION: 15.861
-- Generated from commit: 0354c019 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Current VERSION: 15.862
+- Generated from commit: ee836f23 (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0354c019 |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0354c019 |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 0354c019 |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0354c019 |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0354c019 |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0354c019 |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0354c019 |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0354c019 |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | ee836f23 |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | ee836f23 |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | ee836f23 |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | ee836f23 |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | ee836f23 |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | ee836f23 |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | ee836f23 |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | ee836f23 |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in

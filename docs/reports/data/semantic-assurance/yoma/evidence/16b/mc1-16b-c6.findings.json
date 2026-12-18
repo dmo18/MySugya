@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-16b-c6",
+ "daf": "16b",
+ "pageReading": "Lines 1-2: end of R. Yehuda's baraita (begun 16a, via Rav Adda bar Ahava): ten cubits of the altar opposite the Sanctuary entrance, 11 north and 11 south, so the altar is aligned with the Sanctuary and its walls. Lines 3-4: Gemara: if Middot is R. Yehuda's, can the altar be in the middle of the courtyard? Lines 5-11: Gemara quotes Middot (east to west): courtyard 187 by 135; Israelites 11, priests 11, altar 32, 22 between Hall and altar, Sanctuary 100, 11 behind the Ark Cover. Lines 12-17: south to north 135: ramp and altar 62, altar to rings 8, rings 24, to tables 4, to nanasin 4, to wall 8, remainder between ramp and wall and nanasin. Lines 18-20: Gemara repeats the question: most of the altar is in the south. Line 21: catchword Ela. Rashi 1-4 explains alignment; 5-22 Middot; 23-61 the count and Rashi's own arithmetic about the entrance being exposed.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the altar thirty-three, twenty-three between the Entrance Hall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מזבח שלשים"
+   },
+   "problem": "Middot gives the altar thirty-two and twenty-two between the Hall and the altar, not thirty-three and twenty-three (shown English also says thirty-two, twenty-two).",
+   "fix": "the altar thirty-two, twenty-two between the Entrance Hall and the altar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the ramp and the altar sixty-three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "The Hebrew has the ramp and the altar at sixty-two, not sixty-three.",
+   "fix": "the ramp and the altar sixty-two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "Ramp and altar are sixty-two cubits in the Hebrew (top-level glossary says sixty-two, so the screen contradicts itself).",
+   "fix": "sixty-two cubits"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sixty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "Quiz answers give sixty-three for the ramp and altar; the Hebrew says sixty-two.",
+   "fix": "sixty-two cubits"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "had thirty-three cubits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מזבח שלשים"
+   },
+   "problem": "The altar had thirty-two cubits in the Hebrew (Middot line on this page and the baraita ending 16a), not thirty-three.",
+   "fix": "had thirty-two cubits"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en",
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "'Nanasin' - low pillars fixed in the ground, with iron",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ננסין עמודים נמוכין"
+   },
+   "problem": "The English of Rashi 20 is the translation of Rashi 31 (nanasin, low pillars) and the English of Rashi 31 ('(52b). Eleven cubits - there was a space') translates the Hebrew of Rashi 20. The two helper lines are swapped.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "that makes fifty-two; and the space of the nanasin, ten and a half cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "הרי נ\"ב ומקום הננסין"
+   },
+   "problem": "The English of Rashi 38 translates the Hebrew of Rashi 42 (fifty-two, nanasin ten and a half) and the English of Rashi 42 translates Rashi 38 (tables four, twelve). Swapped.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English exchanged between two lines",
+   "quote": "and a half, and the entrance's open space would not be exposed a full thread's width",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ולא נתגלה מחלל הפתח"
+   },
+   "problem": "The English of Rashi 46 translates Rashi 55 (entrance not exposed a full thread's width) and the English of Rashi 55 ('the second half between the ramp and the wall...') translates Rashi 46. Swapped.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מזבח באמצע עזרה מי משכחת"
+   },
+   "problem": "The topic's own resolution says the question is left open on this amud and the Gemara states no halacha; a bottom line is not allowed.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הא רובא דמזבח בדרום קאי"
+   },
+   "problem": "Nothing on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מזבח באמצע עזרה מי משכחת"
+   },
+   "problem": "No line on this page states or is the source of a rule about doubt; added claim.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker, doubt; P15/P16",
+   "quote": "Continued from 16a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הכבש והמזבח ששים ושתים"
+   },
+   "problem": "Step 3 is the Gemara quoting the Middot mishna (the south-to-north count starting at line 12); nothing here continues from 16a. The label names no speaker and misplaces the text.",
+   "fix": "Gemara, citing the Middot mishna",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 speaker of a continued statement",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "עשר אמות כנגד פתחו"
+   },
+   "problem": "The page opens inside R. Yehuda's baraita as brought by Rav Adda bar Ahava (16a end), with no new speaker formula, so step 1 should be labelled with that speaker marked continued from 16a; the prerequisite item on the same topic says the words are the baraita's, so the screen conflicts.",
+   "fix": "R. Yehuda's baraita via Rav Adda bar Ahava (continued from 16a)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S3",
+   "rule": "P16 places text only",
+   "quote": "The page opens mid-sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "עשר אמות כנגד פתחו"
+   },
+   "problem": "Mentions the previous amud only to place the text.",
+   "fix": "Reword without the continuation note."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 45,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "Verse and Sefaria-English detail beyond the quoted numbers; Rashi line 61 and the 'Mount of Anointing' details were read but not independently verified against Mishnah Middot."
+ ]
+}
