@@ -1,0 +1,19 @@
+# English correction, Yoma 25b
+
+Owner-approved correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## yoma-025b-l18
+
+- Why: The Gemara says flatly תליסר הוי: if the slaughterer received, there would be thirteen. Rashi (שהרי שלש עשרה עבודות נמנו ... אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן ... נמצא שהוא צריך לקדש ידיו ורגליו בשביל הקבלה), Steinsaltz's own Hebrew, Ritva, Meiri, Soncino (n.8) and Goldschmidt (n.94) all explain that a slaughterer who also receives must wash for the receiving, so there are thirteen as the normal case. The plain-text gloss 'sometimes thirteen ... when a non-priest slaughtered ... an extra priest' imports זימנין דשחיט זר from the earlier side of the question; no commentator checked holds it. Raised to S2 (owner layer) by independent adjudicator mc1-25b-i3 on 2026-12-21.
+- Sefaria: <b>And if it should enter your mind</b> to say that the one who <b>slaughters</b> is the one who <b>collects</b> the blood, then <b>there are</b> sometimes <b>thirteen</b> participants, so thirteen spigots should be needed. On those occasions when a non-priest slaughtered the daily offering, an extra priest would be required to come and collect its blood. Since the collection of blood is a sacred service, it too requires sanctification of the hands and feet. <b>Rather,</b> since there were only twelve spigots, <b>isn’t it</b> correct to <b>conclude from this</b> that it is the one who <b>sprinkles,</b> and not the one who slaughters, who <b>collects</b> the blood? The Gemara concludes: <b>Conclude from this</b> that it is so.
+- Corrected: <b>And if it should enter your mind</b> to say that the one who <b>slaughters</b> is the one who <b>collects</b> the blood, then <b>there are</b> in that case <b>thirteen</b> participants who must sanctify their hands and feet, so thirteen spigots should be needed. Even when a priest slaughters, the slaughter itself needs no sanctification, since it is valid by a non-priest; but a slaughterer who also collected the blood would have to sanctify his hands and feet for the collection, which is a sacred service. <b>Rather,</b> since there were only twelve spigots, <b>isn’t it</b> correct to <b>conclude from this</b> that it is the one who <b>sprinkles,</b> and not the one who slaughters, who <b>collects</b> the blood? The Gemara concludes: <b>Conclude from this</b> that it is so.
+- Outside sources (6, compared in docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md; two blind outside checkers on different models confirmed the error):
+  - Rashi on Yoma 25b: https://www.sefaria.org/api/links/Yoma.25b.9?with_text=1
+  - Steinsaltz Hebrew on Yoma 25b: https://www.sefaria.org/api/texts/Steinsaltz_on_Yoma.25b?context=0
+  - Ritva on Yoma 25b: https://www.sefaria.org/api/texts/Ritva_on_Yoma.25b?context=0
+  - Meiri on Yoma 25b: https://www.sefaria.org/api/texts/Meiri_on_Yoma.25b?context=0
+  - Soncino (1938) Yoma 25b n.8: https://www.halakhah.com/rst/moed/15a%20-%20Yoma%20-%202a-27b.pdf
+  - Goldschmidt German, Yoma 25b n.94: https://www.sefaria.org/api/texts/Yoma.25b?context=0&ven=Talmud+Bavli.+German+trans.+by+Lazarus+Goldschmidt,+1929+[de]
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); the coordinator relayed the standing instruction for the 21a to 30b batch on 2026-12-18. Two blind outside checkers on two models (sef3-chkA opus, sef3-chkB sonnet) both confirmed this line on 2026-12-21, and D said 'Resume' on 2026-12-21 (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K5YfeZLnYxfvkEoyqxdh5s6).
+
+This page has no measured assurance record yet; its measurement, which read this corrected English, is recorded in a separate pull request.
