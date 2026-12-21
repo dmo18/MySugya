@@ -1,0 +1,20 @@
+# English correction, Yoma 26a
+
+Owner-approved correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## yoma-026a-l35
+
+- Why: The closing gloss says that according to Rabbi Yehuda 'there must have been a lottery for carrying the limbs up to the ramp'. The disputed fourth lottery is for taking the limbs from the ramp up to the altar (Mishna: מי מעלה אברים מן הכבש למזבח); carrying the limbs to the ramp belongs to the second lottery and is undisputed. The gloss itself says a few words earlier that Rabbi Eliezer ben Ya'akov denies the lottery 'for taking the limbs up to the altar', so the last clause contradicts the Mishna, Rashi and the line's own logic. Only the last phrase changes.
+- Sefaria: <b>Rava said: Rabbi Eliezer ben Ya’akov,</b> who holds that the same priest who brought the limbs to the ramp also brought them up to the altar, <b>is not of</b> the same opinion as <b>Rabbi Yehuda,</b> who holds that there is no separate lottery for the privilege of carrying the coal pan for the incense. <b>And</b> conversely, <b>Rabbi Yehuda is not of</b> the same opinion as <b>Rabbi Eliezer ben Ya’akov.</b> As, <b>if it would be so</b> that these two Sages agreed with each other, <b>there would be too few lotteries;</b> there would be only three lotteries rather than four. Rather, one must say that according to Rabbi Eliezer ben Ya’akov, who maintains that there was no lottery held for taking the limbs up to the altar, there was a fourth lottery to determine who would carry the coal pan; and according to Rabbi Yehuda, who maintains that there was no lottery for carrying the coal pan, there must have been a lottery for carrying the limbs up to the ramp.
+- Corrected: <b>Rava said: Rabbi Eliezer ben Ya’akov,</b> who holds that the same priest who brought the limbs to the ramp also brought them up to the altar, <b>is not of</b> the same opinion as <b>Rabbi Yehuda,</b> who holds that there is no separate lottery for the privilege of carrying the coal pan for the incense. <b>And</b> conversely, <b>Rabbi Yehuda is not of</b> the same opinion as <b>Rabbi Eliezer ben Ya’akov.</b> As, <b>if it would be so</b> that these two Sages agreed with each other, <b>there would be too few lotteries;</b> there would be only three lotteries rather than four. Rather, one must say that according to Rabbi Eliezer ben Ya’akov, who maintains that there was no lottery held for taking the limbs up to the altar, there was a fourth lottery to determine who would carry the coal pan; and according to Rabbi Yehuda, who maintains that there was no lottery for carrying the coal pan, there must have been a lottery for carrying the limbs from the ramp up to the altar.
+- Outside sources (7, compared in docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md; two blind outside checkers on different models confirmed the error):
+  - Mishna Yoma 2:4: https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.2.4
+  - Rashi on Yoma 26a (לא ר"א בן יעקב אית ליה דר' יהודה): https://www.sefaria.org/api/v3/texts/Rashi_on_Yoma.26a
+  - Soncino English, Yoma 26a n.22: https://www.halakhah.com/pdf/moed/Yoma.pdf
+  - Kollel Iyun Hadaf outline Yoma 26 (5d): https://www.dafyomi.co.il/yoma/points/yo-ps-026.htm
+  - Steinsaltz Hebrew on Yoma 26a:12 and 26a:14: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Yoma.26a
+  - Goldschmidt German, Yoma 26a: https://www.sefaria.org/api/v3/texts/Yoma.26a?version=german
+  - Tosefta Yoma 1:9: https://www.sefaria.org/api/v3/texts/Tosefta_Yoma.1
+- Approval: Owner (D) approved correcting Sefaria English lines confirmed by 2 blind outside checks, decision card 2026-12-09 15:03 UTC; on 2026-12-17 D asked for five outside sources on flagged lines and handed the decision to Claude (message cmsg_01S9Qp6SdGLURg9CpaL7vX2K6DF78k8g2WnFJw6Pdtzeuv); the coordinator relayed the standing instruction for the 21a to 30b batch on 2026-12-18. Two blind outside checkers (opus, sonnet) confirmed it.
+
+This page has no measured assurance record yet; its measurement, which read this corrected English, is recorded in a separate pull request.
