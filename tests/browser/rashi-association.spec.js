@@ -163,8 +163,13 @@ for (const daf of plan.daf_list) {
           // Exact Hebrew text - never a different entry's text (no cross-pairing).
           await expect(entry.locator('.rashi-inline-he')).toHaveText(finding.rashi_he);
 
+          // The English sits in the passage's English paragraph, in a span
+          // keyed to the same entry (the Hebrew and English of a passage are
+          // two paragraphs, so one element cannot hold both).
           if (finding.rashi_en) {
-            await expect(entry.locator('.rashi-inline-en')).toHaveText(finding.rashi_en);
+            await expect(page.locator(
+              `.line[data-gemara-line-id="${lineId}"] + .rashi-inline [data-rashi-en-id="${rashiId}"] .rashi-inline-en`
+            )).toHaveText(finding.rashi_en);
           }
 
           // The full declared target set for this entry, regardless of
@@ -193,9 +198,11 @@ for (const daf of plan.daf_list) {
       );
       for (const lineId of badgeLineIds) {
         await page.locator(`.line[data-gemara-line-id="${lineId}"] .rashi-badge`).click();
+        // Context lines that finish a comment carry data-rashi-context-id;
+        // a boundary entry may not appear as either kind.
         const renderedIds = await page.locator(
-          `.line[data-gemara-line-id="${lineId}"] + .rashi-inline [data-rashi-id]`
-        ).evaluateAll(els => els.map(el => el.getAttribute('data-rashi-id')));
+          `.line[data-gemara-line-id="${lineId}"] + .rashi-inline :is([data-rashi-id], [data-rashi-context-id])`
+        ).evaluateAll(els => els.map(el => el.getAttribute('data-rashi-id') || el.getAttribute('data-rashi-context-id')));
         for (const id of renderedIds) {
           expect(boundaryIds.has(id)).toBe(false);
         }

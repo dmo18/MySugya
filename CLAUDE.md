@@ -404,6 +404,15 @@ including the retired `legacy`, is simply ignored and still renders from
 `linkedGemaraLineIds`. Nothing about renderer choice is persisted to any
 storage.
 
+Under each Gemara line the study view shows whole Rashi comments, not bare
+printed lines (owner request, 2026-12-21). `buildRashiPassages` in
+`shared/rashi_association.js` returns the linked entries exactly as they are
+(each a `[data-rashi-id]` span, highlighted) plus the neighbouring printed
+lines needed to finish each comment they touch (muted, `data-rashi-context-id`,
+at most 3 lines each way, then an ellipsis). A comment ends at a word ending
+in ':'. This is display only: it never changes which entries are linked, and a
+boundary entry is never used as context.
+
 ### Cutover evidence (VERSION 15.338, commit `ef58878`)
 
 Recorded durably so it never has to be re-derived: cutover PR #331, browser

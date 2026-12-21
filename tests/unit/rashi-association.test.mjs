@@ -139,3 +139,60 @@ describe("groupRashiByLinkedId", () => {
     assert.equal(map.get("l1")[0].id, "r3");
   });
 });
+
+describe("buildRashiPassages", () => {
+  const { buildRashiPassages } = require("../../shared/rashi_association.js");
+  const L = (id, he, en, links) => ({ id, he, en, linkedGemaraLineIds: links });
+  // Printed lines: comment A (r1-r3) ends mid r3, comment B runs r3-r4,
+  // comment C opens at the end of r4 and finishes on r5.
+  const rashi = [
+    L("r1", "לרבנן. דפליגי עליה", "'The Rabbis' - who dispute", ["g1"]),
+    L("r2", "ואמרי שש", "and say six", ["g1"]),
+    L("r3", "חמש שקיל: לר' יהודה. בלא", "takes five. 'Rabbi Yehuda' - without", ["g1", "g2"]),
+    L("r4", "מחלוקת: כולה רבי", "dispute. 'It is all Rabbi's", ["g2", "g3"]),
+    L("r5", "היא. פלגא: ואימא", "view' - half. 'And say", ["g3"]),
+    L("r6", "סוף", "end", []),
+  ];
+
+  it("returns the linked entries whole and finishes the comments they touch", () => {
+    const ps = buildRashiPassages(rashi, "g2");
+    assert.equal(ps.length, 1);
+    const lines = ps[0].lines;
+    assert.deepEqual(lines.map(l => [l.entry.id, l.linked]), [
+      ["r1", false], ["r2", false], ["r3", true], ["r4", true], ["r5", false],
+    ]);
+    assert.equal(lines[2].he, rashi[2].he);
+    assert.equal(lines[3].en, rashi[3].en);
+    // Context before keeps the whole comment; context after stops at its close.
+    assert.equal(lines[0].he, "לרבנן. דפליגי עליה");
+    assert.equal(lines[4].he, "היא. פלגא:");
+    assert.equal(lines[4].en, "view' - half.");
+  });
+
+  it("trims the first context line to the comment that runs on", () => {
+    const ps = buildRashiPassages(rashi, "g3");
+    const first = ps[0].lines[0];
+    assert.equal(first.entry.id, "r3");
+    assert.equal(first.linked, false);
+    assert.equal(first.he, "לר' יהודה. בלא");
+    assert.equal(first.en, "'Rabbi Yehuda' - without");
+  });
+
+  it("never uses a boundary (empty-link) entry as context", () => {
+    const ps = buildRashiPassages(rashi, "g3");
+    const ids = ps.flatMap(p => p.lines.map(l => l.entry.id));
+    assert.ok(!ids.includes("r6"));
+  });
+
+  it("caps context and reports that the comment goes on", () => {
+    const long = [L("a", "פתח. א", "", ["g1"])];
+    for (let i = 0; i < 6; i++) long.push(L("c" + i, "ב", "", ["g2"]));
+    const ps = buildRashiPassages(long, "g1", 2);
+    assert.equal(ps[0].lines.length, 3);
+    assert.equal(ps[0].continuesAfter, true);
+  });
+
+  it("returns nothing for a line with no linked Rashi", () => {
+    assert.deepEqual(buildRashiPassages(rashi, "nope"), []);
+  });
+});
