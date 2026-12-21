@@ -1813,7 +1813,7 @@ function StudyPanel({ sugya, title }) {
 // =============================================================================
 // SUGYA
 // =============================================================================
-function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPlace }) {
+function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, rashiLines, lastLineId, vilnaPlace }) {
   const [activeRashiLine, setActiveRashiLine] = useState(null);
 
   const display  = sugya.display  || {};
@@ -1904,24 +1904,8 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
                   vilnaPlace={vilnaPlace}
                 />
                 {linkedRashiEntries && activeRashiLine === line.id && (
-                  <div className="rashi-inline">
-                    {linkedRashiEntries.map((r, ri) => (
-                      <div key={ri}
-                        data-rashi-id={r.id}
-                        data-rashi-daf={r.daf}
-                        data-rashi-vilna-line={r.vilnaLine}
-                        data-rashi-linked-line-id={line.id}
-                        data-rashi-targets={JSON.stringify(r.linkedGemaraLineIds)}
-                      >
-                        <p className="rashi-inline-he" lang="he" translate="no" dir="rtl">{tweaks.nekudot ? r.he : stripNekudot(r.he)}</p>
-                        {r.en && tweaks.showEnglish && (
-                          <p className="rashi-inline-en">
-                            <span dangerouslySetInnerHTML={{__html: enHtml(r.en)}}/>
-                          </p>
-                        )}
-                      </div>
-                    ))}
-                  </div>
+                  <RashiPassages rashiLines={rashiLines} lineId={line.id}
+                    nekudot={tweaks.nekudot} showEnglish={tweaks.showEnglish} />
                 )}
               </div>
             );
@@ -1935,6 +1919,70 @@ function Sugya({ sugya, idx, total, tweaks, linkedRashiMap, lastLineId, vilnaPla
   );
 }
 
+
+// The Rashi under one Gemara line. Each rashiLines entry is one printed
+// Rashi line, so the linked entries often start or stop mid-comment. Each
+// passage shows the whole comments they belong to: the linked entries are
+// marked (one [data-rashi-id] span each, exact text), and the printed lines
+// that finish the comments are shown muted as context.
+function RashiPassages({ rashiLines, lineId, nekudot, showEnglish }) {
+  const passages = useMemo(() => buildRashiPassages(rashiLines, lineId), [rashiLines, lineId]);
+  const he = t => (nekudot ? t : stripNekudot(t));
+  // The space between two marked lines is marked too, so a marked run reads
+  // as one band rather than a chip per printed line.
+  const isLinked = el => el?.props?.className === "rashi-linked";
+  const join = (parts) => parts.flatMap((p, k) => {
+    if (!k) return [p];
+    const sep = isLinked(parts[k - 1]) && isLinked(p)
+      ? <span key={"s" + k} className="rashi-linked rashi-sep"> </span>
+      : " ";
+    return [sep, p];
+  });
+  return (
+    <div className="rashi-inline">
+      {passages.map((p, pi) => {
+        const enLines = p.lines.filter(l => l.en);
+        return (
+          <div className="rashi-passage" key={pi}>
+            <p className="rashi-passage-he" lang="he" translate="no" dir="rtl">
+              {join([
+                ...(p.continuesBefore ? [<span key="b" className="rashi-context">…</span>] : []),
+                ...p.lines.map(l => l.linked ? (
+                  <span key={l.entry.id} className="rashi-linked"
+                    data-rashi-id={l.entry.id}
+                    data-rashi-daf={l.entry.daf}
+                    data-rashi-vilna-line={l.entry.vilnaLine}
+                    data-rashi-linked-line-id={lineId}
+                    data-rashi-targets={JSON.stringify(l.entry.linkedGemaraLineIds)}
+                  ><span className="rashi-inline-he">{he(l.he)}</span></span>
+                ) : (
+                  <span key={l.entry.id} className="rashi-context" data-rashi-context-id={l.entry.id}>{he(l.he)}</span>
+                )),
+                ...(p.continuesAfter ? [<span key="a" className="rashi-context">…</span>] : []),
+              ])}
+            </p>
+            {showEnglish && enLines.length > 0 && (
+              <p className="rashi-passage-en">
+                {join([
+                  ...(p.continuesBefore ? [<span key="b" className="rashi-context">…</span>] : []),
+                  ...enLines.map(l => l.linked ? (
+                    <span key={l.entry.id} className="rashi-linked" data-rashi-en-id={l.entry.id}>
+                      <span className="rashi-inline-en" dangerouslySetInnerHTML={{__html: enHtml(l.en)}}/>
+                    </span>
+                  ) : (
+                    <span key={l.entry.id} className="rashi-context" data-rashi-context-id={l.entry.id}
+                      dangerouslySetInnerHTML={{__html: enHtml(l.en)}}/>
+                  )),
+                  ...(p.continuesAfter ? [<span key="a" className="rashi-context">…</span>] : []),
+                ])}
+              </p>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
 
 let SUGYA_BY_ID = null;
 function resolveRelatedSugyot(ids, selfId) {
@@ -2459,9 +2507,9 @@ function App() {
   const renderedSugyot = useMemo(() => {
     if (!content?.sugyot) return null;
     return content.sugyot.map((s, i) => (
-      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap} lastLineId={lastLineId} vilnaPlace={vilnaLayout.place}/>
+      <Sugya key={s.id} sugya={s} idx={i} total={content.sugyot.length} tweaks={tweaks} linkedRashiMap={linkedRashiMap} rashiLines={content.rashiLines} lastLineId={lastLineId} vilnaPlace={vilnaLayout.place}/>
     ));
-  }, [content?.sugyot, linkedRashiMap, tweaks, lastLineId, vilnaLayout]);
+  }, [content?.sugyot, content?.rashiLines, linkedRashiMap, tweaks, lastLineId, vilnaLayout]);
 
   return (
     <div className="app">

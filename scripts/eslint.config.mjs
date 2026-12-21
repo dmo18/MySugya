@@ -12,6 +12,7 @@ const appGlobals = {
   // concatenated into one scope by the build / dev shell.
   useTweaks: "readonly",
   groupRashiByLinkedId: "readonly",
+  buildRashiPassages: "readonly",
 };
 
 export default [
