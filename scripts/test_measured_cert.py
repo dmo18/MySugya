@@ -59,6 +59,8 @@ def test_hebrew() -> None:
     check(mc.verify_hebrew(p, {"src": "g", "lines": 2, "quote": "רב נחמן"}) is not None, "quote on the wrong line is refused")
     check(mc.verify_hebrew(p, {"src": "g", "lines": 1, "quote": "רב הונא אמר"}) is not None, "invented quote is refused")
     check(mc.verify_hebrew(p, {"src": "g", "lines": 1, "quote": "רב"}) is not None, "too-short quote is refused")
+    check(mc.verify_hebrew(p, {"src": "g", "lines": 3, "quote": "דכל"}) is None, "a short quote that is the whole cited line is accepted")
+    check(mc.verify_hebrew(p, {"src": "g", "lines": [2, 3], "quote": "דכל"}) is not None, "a short quote inside a longer span is refused")
     check(mc.verify_hebrew(p, {"src": "g", "lines": 9, "quote": "רב נחמן"}) is not None, "line past the end is refused")
     check(mc.verify_hebrew(p, "see line 1") is not None, "free-text evidence is refused")
     check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "רב נחמן"}) is not None, "previous-amud quote is refused when the packet has no such line")
