@@ -149,8 +149,10 @@ Rules for the file:
 - `hebrew` is required for S1 and S2. `src` is `g` for Vilna Gemara lines,
   `r` for Rashi entries (use the entry numbers), `s` for a pointed segment
   (then `lines` is the segment id). The quote is checked by program: it must
-  be at least two consecutive Hebrew words copied from those lines. A finding
-  whose quote is not on the page is discarded.
+  be at least two consecutive Hebrew words copied from those lines (one word
+  of four letters or more, or the whole text of the one line cited when that
+  line is a single short word, such as a page-end catchword). A finding whose
+  quote is not on the page is discarded.
 - Do not report something only because you remember a different reading from
   another edition or commentary. If you cannot show it on the page, put it
   in `notChecked`.

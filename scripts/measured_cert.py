@@ -305,7 +305,8 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
     a pointed segment by id (lines: "<segment id>") and p cites Vilna line
     numbers of the previous amud (background items only). The quote must be a run
     of at least two Hebrew words (one is enough when the word has four or
-    more letters) found on those lines after stripping vowels and punctuation.
+    more letters, or when it is the whole text of a single cited line) found
+    on those lines after stripping vowels and punctuation.
     """
     if not isinstance(hebrew, dict):
         return "hebrew evidence must be an object {src, lines, quote}"
@@ -316,8 +317,7 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
     if not q:
         return "hebrew.quote has no Hebrew letters"
     words = q.split(" ")
-    if len(words) < 2 and len(words[0]) < 4:
-        return "hebrew.quote is too short to identify a place on the page"
+    too_short = len(words) < 2 and len(words[0]) < 4
     if src == "s":
         seg = next((s for s in packet["segments"] if s["id"] == lines), None)
         if seg is None:
@@ -335,6 +335,11 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
         hay = heb_norm(" ".join(x["he"] or "" for x in pool[lines[0] - 1: lines[1]]))
     else:
         return "hebrew.src must be g (Gemara Vilna lines), r (Rashi entries), s (segment id) or p (previous amud Vilna lines)"
+    if too_short and q != hay:
+        # A short quote identifies a place only when it is the whole cited
+        # line (24b Rashi 65 is the single catchword שלא; two blind reviewers
+        # could quote nothing longer, 2026-12-21).
+        return "hebrew.quote is too short to identify a place on the page"
     if q not in hay:
         return f"quoted Hebrew is not on the cited lines ({src} {lines})"
     return None
