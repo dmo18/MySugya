@@ -35106,7 +35106,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "dede62a4d9540c6c6602273c9147fcea7dd0874a",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-44b-c1",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-44b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-44b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-44b-c1",
+    "reviewedSemanticFingerprint": "08cb5fd55be8b8f6a38f5efe3449f5f8277ecfb5e5c85e664676601fc62c5dcd",
+    "reviewedSourceFingerprint": "3d8bc89f7f1776bcdd92ce1ae520716323f238156969e8883bdfa799b0a3ee14",
+    "reviewerContextId": "aa2b3322bfc5e8805",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "08cb5fd55be8b8f6a38f5efe3449f5f8277ecfb5e5c85e664676601fc62c5dcd",
+   "sourceFingerprint": "3d8bc89f7f1776bcdd92ce1ae520716323f238156969e8883bdfa799b0a3ee14",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "kiddushin-044b-s01"
   },
   "kiddushin-044b-s02": {
@@ -35123,7 +35137,21 @@
     "sourceFirst": true,
     "verdict": "VERIFIED"
    },
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-44b-c1",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-44b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-44b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-44b-c1",
+    "reviewedSemanticFingerprint": "0d71980c9277a9336f109ace48c31354348f7c5f23f7a8104bcc97ea919335cf",
+    "reviewedSourceFingerprint": "61423028cd40ddea631011ea289241555ca9cda9b2bc2d9b85a228431592f6ae",
+    "reviewerContextId": "aa2b3322bfc5e8805",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "0d71980c9277a9336f109ace48c31354348f7c5f23f7a8104bcc97ea919335cf",
+   "sourceFingerprint": "61423028cd40ddea631011ea289241555ca9cda9b2bc2d9b85a228431592f6ae",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "kiddushin-044b-s02"
   },
   "kiddushin-044b-s03": {
@@ -35140,7 +35168,21 @@
     "sourceFirst": true,
     "verdict": "VERIFIED"
    },
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-44b-c1",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-44b-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-44b-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-44b-c1",
+    "reviewedSemanticFingerprint": "1bd3ce583c881b9937984e79fe2abacf5056d5f93fef5d984ee922305dcd1f85",
+    "reviewedSourceFingerprint": "6b9fb76f62eed35491187aa45469998525edac6ddf111bba755368847c618e18",
+    "reviewerContextId": "aa2b3322bfc5e8805",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "1bd3ce583c881b9937984e79fe2abacf5056d5f93fef5d984ee922305dcd1f85",
+   "sourceFingerprint": "6b9fb76f62eed35491187aa45469998525edac6ddf111bba755368847c618e18",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "kiddushin-044b-s03"
   }
  },
