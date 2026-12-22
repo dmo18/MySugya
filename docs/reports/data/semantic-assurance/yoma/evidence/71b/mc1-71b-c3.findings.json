@@ -1,0 +1,324 @@
+{
+ "reviewId": "mc1-71b-c3",
+ "daf": "71b",
+ "pageReading": "Line 1: end of the verse Job 14:9, finishing R. Berekhya's citation from 71a; Rashi: the scent of water is people of Torah. Lines 2-11: the Mishnah's words about the festive day, then a baraita: everyone follows a High Priest out of the Temple, then leaves him for Shemaya and Avtalyon; he says 'let the sons of the nations come in peace' (Rashi: contempt), and the two answer that those who do Aaron's deed should come in peace and a son of Aaron who does not should not. Lines 11-16: Mishnah: eight garments and four; Urim veTumim consulted in the eight, only for king, head of the court and one the public needs. Lines 16-19: baraita of thread counts 6, 8, 12, 24, 28. Lines 19-26: six from five mentions (linen, six-fold, twisted, other garments, indispensable). Lines 26-31: shesh is linen: R. Yosei b. R. Chanina from bad; wool and flax splitting. Lines 31-41: Ravina from Ezekiel 44:18; Rav Ashi asks who said it before Ezekiel; the reply cites Rav Chisda on Ezekiel 44:9: a received tradition that Ezekiel supported with a verse. Lines 41-46: moshzar is eight: pomegranates learned from the curtain, 24 over three kinds. Lines 46-53: why not 28 from breastplate and ephod (gold); on the contrary, garment from garment (curtain is a tent); rather from the belt. Line 53: Rav Mari: ta'asenu, this and not another. Lines 53-56: Rav Ashi: ve'asita, all makings equal, so 28 is impossible. Line 56: the robe's twelve, verse cut off; line 57 is the catchword kelil.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח ועשה קציר כמו נטע"
+   },
+   "problem": "The line is only the end of a verse. Nothing in the Gemara or Rashi speaks of a practice or of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara's line holds only the words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח ועשה קציר כמו נטע"
+   },
+   "problem": "The line is the end of the verse Job 14:9, not Mishnah text. The rest of the topic correctly calls it a verse.",
+   "fix": "The Gemara's line holds only the words of the verse; the explanation 'people of Torah' is Rashi's."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "walked after the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואזלי בתר שמעיה ואבטליון"
+   },
+   "problem": "Shemaya and Avtalyon are two people. These fields call them 'the three'.",
+   "fix": "Replace 'the three' with 'the two' in all four fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three halves of the answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולא ייתי בר אהרן לשלם"
+   },
+   "problem": "The answer has two halves: sons of the nations who do the deed of Aaron, and a son of Aaron who does not. 'Three halves' is wrong.",
+   "fix": "The two halves of the answer: ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ייתון בני עממין לשלם דעבדין עובדא דאהרן"
+   },
+   "problem": "The topic is a narrative in a baraita. It states no halachic ruling, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].misconceptions[3].misconception",
+    "sugyot[2].quizSeeds[3].question",
+    "sugyot[2].quizSeeds[3].answer",
+    "sugyot[2].glossary[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda said to him: but before Ezekiel came, who said it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר ליה רב אשי הא מקמי דאתי יחזקאל"
+   },
+   "problem": "Rav Ashi asks Ravina this question. Rav Chisda is the author of the statement about Ezekiel 44:9 that the reply cites (line 35, דאמר רב חסדא). The two names are exchanged.",
+   "fix": "Name Rav Ashi as the asker, and Rav Chisda as the author of 'This matter we did not learn from the Torah of Moses', in every listed field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[14].speaker",
+    "sugyot[2].argumentFlow[14].label",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda said: 'and you shall make' (ve'asita) is written",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "רב אשי אמר ועשית כתיב"
+   },
+   "problem": "The teaching from 've'asita', that all the makings be equal, is Rav Ashi's, not Rav Chisda's. The page summary names Rav Ashi correctly, so the screen also contradicts itself.",
+   "fix": "Replace Rav Chisda with Rav Ashi in these fields."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אלא דנין מאבנט"
+   },
+   "problem": "The move to the belt is the Gemara's own answer in the discussion, not a Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "To make it dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "וחד לעכב"
+   },
+   "problem": "לעכב means that the requirement is indispensable. The gloss says the opposite, and argumentFlow[3] and quizSeeds[0] say 'indispensable'.",
+   "fix": "To make it indispensable; what the last of the five mentions teaches."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and they made the tunics of shesh, and the turban",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "באונאת דברים הכתוב מדבר אם"
+   },
+   "problem": "The English belongs to Rashi line 25. This line says that the verse speaks of verbal mistreatment.",
+   "fix": "the verse speaks of verbal mistreatment. If"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the verse speaks of verbal mistreatment. If",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ויעשו את הכתנות שש ואת המצנפת"
+   },
+   "problem": "The English belongs to Rashi line 8. This line quotes the verse about the tunics and the turban.",
+   "fix": "'and they made the tunics of shesh, and the turban"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "chapter of Zevachim (15b), that a priest who is uncircumcised,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מכנסי הבד שש משזר ובד הוא שש"
+   },
+   "problem": "The English belongs to Rashi line 49. This line ends the verse with the linen trousers and says that bad is shesh.",
+   "fix": "the linen breeches of shesh, twisted.' And bad is shesh -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the linen breeches of shesh, twisted.' And bad is shesh -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שני דזבחים דף טו שהכהן ערל"
+   },
+   "problem": "The English belongs to Rashi line 27. This line cites the second chapter of Zevachim about an uncircumcised priest.",
+   "fix": "chapter of Zevachim (15b), that a priest who is uncircumcised,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "his service is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "עבודתו פסולה"
+   },
+   "problem": "פסולה means invalid. The English says the opposite.",
+   "fix": "his service is invalid. As there, twenty-four -"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-071b-l53b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "a number of strands divisible by three, such as the curtain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אלא דנין מאבנט"
+   },
+   "problem": "The added closing gloss gives the curtain as the source item, although the Gemara has just replaced the curtain with the belt. The number is the same (twenty-four), so the count is not affected.",
+   "fix": "..., such as the belt.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 562,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: only the packet was available.",
+  "Verse citations were checked from memory, since no other file or search was allowed."
+ ]
+}

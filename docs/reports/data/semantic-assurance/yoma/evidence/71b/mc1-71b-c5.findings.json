@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-71b-c5",
+ "daf": "71b",
+ "pageReading": "Line 1: end of the verse in Job 14:9, begun on 71a; Rashi: the scent of water is people of Torah. Lines 2-11: the Mishnah's words on the festive day, then a baraita: a High Priest leaves the Temple, the crowd leaves him for Shemaya and Avtalyon; he greets them as sons of the nations (Rashi: contempt), they answer that those who do the deed of Aaron come in peace and a son of Aaron who does not should not. Lines 11-16: Mishnah, eight garments and four, Urim veTumim only for king, head of court, one the public needs. Lines 16-19: baraita, shesh six, moshzar eight, robe twelve, curtain twenty-four, breastplate and ephod twenty-eight. Lines 19-26: five mentions, for linen, six-fold, twisted, other garments, indispensable. Lines 26-31: shesh is linen, R. Yosei b. R. Chanina from bad; wool and flax splitting. Lines 31-41: Ravina from Ezekiel; Rav Ashi objects; reply from Rav Chisda's statement, received tradition supported by a verse. Lines 41-46: moshzar eight from the curtain, twenty-four over three. Lines 46-53: why not breastplate and ephod (gold); on the contrary, curtain is a tent; rather from the belt. Line 53: Rav Mari, ta'asenu. Lines 53-56: Rav Ashi, equal makings; three tens are thirty, two nines and a ten are unequal. Line 56: robe twelve, verse cut off; line 57 catchword kelil.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח"
+   },
+   "problem": "The line is an aggadic verse with Rashi's comment. No ruling and no Rambam appears on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מריח מים יפריח"
+   },
+   "problem": "The topic is a verse with Rashi's explanation; it states no halacha, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the deed of Aaron as pursuing peace, and says the High Priest had wronged them with words.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רודפי שלום"
+   },
+   "problem": "Both explanations are Rashi's (entries 4 to 6). The Gemara gives only the exchange and does not define the deed of Aaron.",
+   "fix": "Rashi explains the deed of Aaron as pursuing peace, and says the High Priest had wronged them with words."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yosei b. Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר רבי יוסי ברבי חנינא"
+   },
+   "problem": "The Hebrew names Rabbi Yosei son of Rabbi Chanina, as the page summary also does.",
+   "fix": "R. Yosei b. R. Chanina"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "דאמר רב חסדא"
+   },
+   "problem": "The statement 'this matter we did not learn from the Torah of Moses' is Rav Chisda's, not R. Chanina's.",
+   "fix": "Rav Chisda (Rav Chisda's statement; Rav Chisda's matter; the matter Rav Chisda learned)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei b. R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אלא דנין מאבנט"
+   },
+   "problem": "The move to the belt is the anonymous Gemara's; no sage is named on these lines. R. Yosei b. R. Chanina speaks only on line 27, about bad.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[14].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three of nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "נעביד תרי דתשעה תשעה וחד דעשרה"
+   },
+   "problem": "The Hebrew says two of nine and one of ten, which makes twenty-eight. Three of nine and one of ten would be four threads and thirty-seven strands.",
+   "fix": "two of nine"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "To make it dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "וחד לעכב"
+   },
+   "problem": "לעכב means the requirement is indispensable. The gloss says the opposite and contradicts the topic's own step.",
+   "fix": "To make it indispensable; what the last of the five mentions teaches."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and when twisted together they are twenty-four. Ta'asenu",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כולה מפרש לקמן: חוטן כפול"
+   },
+   "problem": "The English belongs to Rashi line 56. This line says that all of it is explained below, then opens the next comment.",
+   "fix": "all of this is explained below. Their thread doubled"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "all of this is explained below. Their thread doubled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "וכששוזרן יחד הוו להו"
+   },
+   "problem": "The English belongs to Rashi line 15. This line says that twisted together they are twenty-four, then opens the comment on ta'asenu.",
+   "fix": "and when twisted together they are twenty-four. Ta'asenu"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "type doubled six, so too here twenty-four, and here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ויעשו את הכתנות שש ואת המצנפת"
+   },
+   "problem": "The English belongs to Rashi line 52. This line quotes the verse of the tunics and the turban.",
+   "fix": "'and they made the tunics of shesh, and the turban"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'and they made the tunics of shesh, and the turban",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מין ומין כפול שש אף כאן"
+   },
+   "problem": "The English belongs to Rashi line 25. This line says each type is doubled six, so here too twenty-four, and here.",
+   "fix": "type doubled six, so too here twenty-four, and here"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "his service is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "עבודתו פסולה"
+   },
+   "problem": "פסולה means invalid. The English says the opposite.",
+   "fix": "his service is invalid. As there, twenty-four -"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-071b-l53b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of an added gloss",
+   "quote": "divisible by three, such as the curtain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אלא דנין מאבנט"
+   },
+   "problem": "The unbolded gloss names the curtain as the source, but the Gemara has just set the curtain aside as a tent and ended with the belt. It is offered as an example only, so minor.",
+   "fix": "such as the belt",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 544,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna, and cited verses and cross references (Gittin 57b, Bava Metzia 58b, Zevachim 15b) against their sources: checked from memory only, no outside text was opened.",
+  "writeupFieldsChecked counts every leaf value of the authored topic fields, source links included; the summary and page glossary were read in addition."
+ ]
+}

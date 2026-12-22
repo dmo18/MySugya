@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-61a-c1",
+ "daf": "61a",
+ "pageReading": "Line 1: end of the discussion from 60b: the text is not dealing with the incense. Lines 1-6: Ulla: a goat slaughtered before the bull's blood was applied is nothing; objection from the mishna (only 'sprinkles again', not 'slaughters again'); Ulla explains it of the applications in the Sanctuary, and R. Afes says so too. Lines 7-13: lemma of the mishna and a baraita on Lev. 16:33: innermost place, Sanctuary, altar, courtyards, priests, Israel, Levites; R. Yehuda: all are equated in atonement by the sent goat for other transgressions. Lines 13-19: R. Shimon: the bull's blood and confession do for the priests what the inner goat's blood and the sent goat's confession do for Israel. Lines 19-22: second baraita: each place is a separate atonement. Lines 22-32: spill cases for the inside, Sanctuary and altar: the first view restarts the unfinished set, R. Elazar and R. Shimon resume where he stopped; after the altar is finished all agree it is not indispensable. Lines 32-35: R. Yochanan: both views from one verse, one sin offering (R. Meir) or one purgation (R. Elazar and R. Shimon). Lines 35-43: Rabbi: R. Yaakov distinguished regarding logs; challenged from a baraita with the same dispute for the log; corrected to 'taught'. Lines 43-45: why the head applications are not indispensable: not from 'and what remains' alone, because of the meal offering, but from 'and of the rest' together with 'and what remains'. Line 45: R. Yochanan begins a statement, left open; line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim about later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "Neither the Gemara line nor Rashi mentions the Rambam or any later ruling. The sentence is added from outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara says that the text under discussion is not dealing with the incense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "The line only says what the text under discussion deals with; it states no ruling and no halachic decision. The bottom line must be empty here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Afes said: a goat that he slaughtered before the application of the bull's blood, he has done nothing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אמר עולא שעיר ששחטו קודם מתן דמו של פר לא עשה ולא כלום"
+   },
+   "problem": "The two sages are exchanged throughout the topic. Ulla makes the statement about the goat and Ulla explains the mishna (תרגמא עולא); R. Afes is the one who says the same (וכן אמר ר' אפס). The page summary has them the right way round, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Ulla states the ruling and explains the mishna; \"and so said R. Afes\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah brings the dispute for the log",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ולא והתניא נתן מקצת מתנות שבפנים ונשפך הלוג"
+   },
+   "problem": "The source is introduced by והתניא, so it is a baraita, not a Mishnah. The other fields of the topic call it a baraita.",
+   "fix": "A baraita brings the dispute for the log"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three expressions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "שאני התם דכתיב ומיתר והנותר"
+   },
+   "problem": "The Gemara cites two expressions, ומיתר and והנותר, and the sentences themselves list only two.",
+   "fix": "the two expressions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "because the Mishnahs speak of 'the rest' and then of 'what remains'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "שאני התם דכתיב ומיתר והנותר"
+   },
+   "problem": "The words are quoted with דכתיב: they are verses of the Torah, not Mishnahs.",
+   "fix": "because the verses speak of 'the rest' and then of 'what remains'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (Rashi)",
+   "quote": "one log, and not three logs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "לוג אחד אמרתי לך להיות הכפרה בו ולא שני לוגין"
+   },
+   "problem": "Rashi says \"and not two logs\", not three.",
+   "fix": "one log, and not two logs"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why are the head applications not dispensable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מתנות הראש אין מעכבות מאי טעמא"
+   },
+   "problem": "The Gemara asks why the head applications do not hold back the atonement, that is, why they are not indispensable. \"Not dispensable\" says the opposite, and contradicts the step's own text.",
+   "fix": "Why are the head applications not indispensable?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "of the metzora, that it was not equated to the blood applications",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "המשתלח בשאר עבירות דברי רבי"
+   },
+   "problem": "This English belongs to Rashi line 50. Line 24 says \"that is sent away, for the other transgressions; these are the words of Rabbi [Yehuda]\".",
+   "fix": "that is sent away, for the other transgressions; these are the words of Rabbi"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that is sent away, for the other transgressions; these are the words of Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "של מצורע שלא הושוו למתן דמים"
+   },
+   "problem": "This English belongs to Rashi line 24. Line 50 speaks of the metzora's oil, which was not equated to the blood applications.",
+   "fix": "of the metzora, that it was not equated to the blood applications"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "as it is written (ibid.), 'and of the rest of the oil that is on his palm the priest shall put' etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לי נתן רבי יעקב חילוק בלוג שמן"
+   },
+   "problem": "This English belongs to Rashi line 60. Line 49 says that R. Yaakov gave Rabbi a distinction concerning the log of oil.",
+   "fix": "to me Rabbi Yaakov gave a distinction concerning the log of oil"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to me Rabbi Yaakov gave a distinction concerning the log of oil",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שניה כדכתיב (שם) ומיתר השמן אשר על כפו יתן הכהן"
+   },
+   "problem": "This English belongs to Rashi line 49. Line 60 quotes the verses for the thumb and head applications and opens the next lemma.",
+   "fix": "[second,] as it is written (ibid.), 'and of the rest of the oil that is on his palm the priest shall put' etc. 'The applications on the head': 'and what remains of the oil that is on the priest's palm he shall put on the head of the one being purified' (ibid.). 'To me"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "Then likewise they should not be dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ה\"נ דלא מעכבי"
+   },
+   "problem": "דלא מעכבי means that they are not indispensable. \"Should not be dispensable\" says the reverse and destroys the Gemara's argument from the meal offering.",
+   "fix": "Then likewise they should not be indispensable"
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[3].quizSeeds[1].sourceRefs[0].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "41",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דברי הכל מתנות הראש לא מעכבות"
+   },
+   "problem": "The words that answer this question stand on line 42, not 41. The link names the right segment, whose last line is shared with the next segment, so this is the P2 tooling case.",
+   "fix": "Line 42 when the checker allows it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 383,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "Rashi references to Shevuot 7b and 13b and Menachot 9a against those pages, which are not in the packet.",
+  "Whether the empty link of the Rashi catchword (entry 64) is an authorized boundary entry; the packet does not say."
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-80b-c2",
+ "daf": "80b",
+ "pageReading": "Lines 1-2: unnamed reply continuing 80a: the question was asked about Og, so Beit Shammai are stringent. 2-8: R. Zeira objects (one measure for eating, own measure for drinking); Abaye answers by settling of the mind. 8-12: R. Zeira (all and Og); Abaye: greatly vs a little. 12-17: R. Zeira (fatty meat, vine shoots); Abaye likewise. 17-20: Rava (olive and date in the same time); Abaye: longer does not settle. 20-23: Rava (date and half-pras); Rav Pappa: body impurity is not Torah law. 23-26: Gemara asks from Rav Pappa's verse derivation; answer: rabbinic, verse is support. 26-28: Rav Pappa: meat and salt combine. 29-31: Reish Lakish: brine on vegetable combines; obvious?; might think it a drink. 32-33: Reish Lakish: gross eating on Yom Kippur exempt. 34-36: R. Yirmeya in the name of Reish Lakish: non-priest pays principal not fifth. 37: R. Yirmeya in the name of R. Yochanan begins; 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan",
+   "problem": "The teruma ruling is reported by R. Yirmeya in the name of Reish Lakish, not by R. Yochanan. The shown English and the page summary say R. Yirmeya.",
+   "fix": "R. Yirmeya, in the name of Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "א\"ר ירמיה אמר ר\"ל זר שאכל תרומה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yochanan",
+   "problem": "The closing statement is R. Yirmeya in the name of R. Yochanan; these fields reverse the two sages.",
+   "fix": "R. Yirmeya, in the name of R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "אמר רבי ירמיה אמר רבי יוחנן זר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "Nothing on the page says the halacha follows this; the lines only report Reish Lakish's statements.",
+   "fix": "Reish Lakish's ruling: one who eats in a gross manner on Yom Kippur is exempt, and a non-priest who ate teruma that way pays the principal but not the fifth.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אכילה גסה ביוה\"כ פטור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "excluded by each of the three verses",
+   "problem": "The topic has two verses (which shall not be afflicted, if he eats), not three.",
+   "fix": "excluded by each of the two verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "כי יאכל פרט למזיק"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases side by side",
+   "problem": "There are two cases (Yom Kippur and teruma), and the item itself lists only two.",
+   "fix": "The two cases side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "כי יאכל פרט למזיק"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on these lines or Rashi speaks of doubt or a stringency rule for doubts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "כל אכשורי אוכלא אוכלא הוא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The answer to 'it is obvious' is the anonymous Gemara's, not Rav Pappa's; it explains Reish Lakish.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מהו דתימא משקה הוא קמ\"ל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Rabbis were stringent about it",
+   "problem": "Rashi says the Sages were lenient, not stringent.",
+   "fix": "(Rashi: and the Rabbis were lenient about it)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ואקילו רבנן בה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah is a mere support",
+   "problem": "The mere support is the verse, not the Mishnah.",
+   "fix": "it is rabbinic, and the verse is a mere support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "וקרא אסמכתא בעלמא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "the Sages were stringent regarding it",
+   "problem": "ואקילו means they were lenient.",
+   "fix": "and the Sages were lenient regarding it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ואקילו רבנן בה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "and he is liable",
+   "problem": "ופטור means he is exempt.",
+   "fix": "and he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "ופטור והא כיון דשיעורו גדול"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "on the measure of eating. 'a date's-bulk within the time of eating",
+   "problem": "This English belongs to Rashi line 12; the two were exchanged.",
+   "fix": "longer than the time of eating a half-loaf, it does not combine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "יותר מכדי אכילת פרס אין מצטרף"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "longer than the time of eating a half-loaf, it does not combine",
+   "problem": "This English belongs to Rashi line 6; the two were exchanged.",
+   "fix": "on the measure of eating. 'a date's-bulk within the time of eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "כשיעור אכילה: ככותבת בכדי אכילת"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-080b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "who is smaller than him",
+   "problem": "The Hebrew says only 'his fellow's'; nothing says the fellow is smaller.",
+   "fix": "with the cheekful of his fellow"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Previous amud speaker of the opening reply: not named in the context lines"
+ ]
+}

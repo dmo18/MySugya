@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-78b-c4",
+ "daf": "78b",
+ "pageReading": "Lines 1-10: question of cork (sha'am) on Yom Kippur continued; R. Yitzchak bar Nachmani on R. Yehoshua ben Levi (1-4), Rabba bar bar Chana on R. Elazar of Nineveh (5-8), Rav Yehuda, Abaye, Rava, Rabba bar Rav Huna (8-10). Lines 10-23: Rami bar Chama objects from the amputee's kav; Abaye: pads and pleasure; Rava refutes three ways and answers that all hold it is a shoe, the Shabbat dispute being a decree. Lines 24-37: baraita that children are permitted in all but the sandal; yesterday answer; Shmuel; objection from 'permitted'; growth answer; Abaye from Mother; Rabba's vessels. Lines 37-45: Mishnah follows R. Chananya ben Teradyon in R. Eliezer's name; reasons; Rav and R. Chiyya on thirty days; scorpion (Shmuel). Line 45: new mishnah quote, Rav Pappa's question opens and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].misconceptions[2].misconception",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer",
+    "sugyot[0].quizSeeds[2].question",
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אמר רבא לעולם"
+   },
+   "problem": "Topic 1 gives Rava's objections and answer (lines 15 and 21), and Rava's divlei sandals (line 9), to 'Rav Huna', and calls Rabba bar Rav Huna 'Rabba bar Rava'.",
+   "fix": "Replace 'Rav Huna' with 'Rava' and 'Rabba bar Rava' with 'Rabba bar Rav Huna' throughout the topic."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is permitted to wear a sandal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אסור בנעילת הסנדל"
+   },
+   "problem": "Rashi says wearing the sandal is forbidden on a public fast.",
+   "fix": "as we learned in Tractate Ta'anit (12b): wearing the sandal is forbidden. 'bedihitanei' -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "for scorpions, any person is permitted to wear [shoes]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והוא הדין לשל שעם"
+   },
+   "problem": "This line's English belongs to Rashi line 44.",
+   "fix": "and the same applies to one of cork. 'ktitin' -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "and the same applies to one of cork",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מותר כל אדם לנעול"
+   },
+   "problem": "This line's English belongs to Rashi line 9.",
+   "fix": "for scorpions, any person is permitted to wear [shoes]."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is permitted, but dehitanei and dehutza are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "אסור אבל דהיטני"
+   },
+   "problem": "Rashi says forbidden, not permitted.",
+   "fix": "it is forbidden, but dehitanei and dehutza are not"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: if someone comes to ask, he is told to feed the child and wash him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שאם בא לימלך אומרים לו"
+   },
+   "problem": "This explanation is Rashi's; the Gemara says only that the baraita teaches 'permitted' from the outset.",
+   "fix": "Rashi explains: if someone comes to ask, he is told to feed the child and wash him, and he knows well that it was done today."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "young children are forbidden in all of them except wearing the sandal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "תינוקות מותרין בכולן חוץ"
+   },
+   "problem": "The baraita says children are permitted in all of them except the sandal; this reverses it.",
+   "fix": "young children are permitted in all of them except wearing the sandal."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אם מחמת סכנת עקרב מותר"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Shmuel forbids because of danger of a scorpion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אם מחמת סכנת עקרב מותר"
+   },
+   "problem": "Shmuel permits where there is danger of a scorpion.",
+   "fix": "Shmuel permits where there is danger of a scorpion."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לא ירחצו את פניהם רבי חנניא בן תרדיון אומר"
+   },
+   "problem": "The baraita has two views: the first, anonymous one, and R. Chananya ben Teradyon's in the name of R. Eliezer.",
+   "fix": "The two views in the baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "The topic is only the opening of a question; no ruling is stated, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 308,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan"
+ ]
+}
